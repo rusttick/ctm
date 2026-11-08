@@ -13,14 +13,15 @@
 
 - Five rounds of clarifying questions; the answers are folded into `PROJECT.md` and `RESEARCH_GUIDELINES.md`.
 - Wrote `PROJECT.md`, `RESEARCH_GUIDELINES.md`, `AREAS.md`, `README.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`,
-  `.gitignore` and `claude-permissions.json`.
+  `.gitignore` and the permission rules (now in `.claude/settings.json`, installed by the user).
+- Decided: GitHub is read-only, with anonymous reads allowed; patents are excluded completely.
 - Tested tools and services (results are in `RESEARCH_GUIDELINES.md` § 5.1 and § 12).
 - `instruction.md` is superseded by `PROJECT.md`; the user will delete it.
 
 ## Next steps
 
 1. The user reviews `PROJECT.md`, `RESEARCH_GUIDELINES.md` and `AREAS.md`.
-2. The user adds the rules from `claude-permissions.json` to the Claude Code permissions.
+2. The user removes the four GitHub read denies from `.claude/settings.json`, which anonymous reads now allow.
 3. Start Phase 0, pass `seed`: one subagent per P0 area, using the briefing template in `RESEARCH_GUIDELINES.md` § 13.1.
 4. After the pass, the orchestrator does the § 13 end-of-pass steps, and the user checks the token budget.
 

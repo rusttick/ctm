@@ -6,6 +6,6 @@
 - `STATUS.md` — current state and next steps
 - `PAYWALLED.md` — paywalled, registration- and bot-walled resources, ranked
 - `MANUAL_DOWNLOADS.md` — free items to fetch by hand, ranked
-- `claude-permissions.json` — suggested Claude Code permission rules (GitHub: clone only)
+- `.claude/settings.json` — research-phase Claude Code permissions (gh: clone only; no writes to GitHub)
 - `<AREA>_sources.md`, `<AREA>_digest.md`, `<AREA>_log.md`, `<AREA>_excluded.md` — per-area research (none yet)
 - `*.pdf`, `*.txt`, `*.en.md`, `clones/` — temporary downloads and caches (git-ignored)

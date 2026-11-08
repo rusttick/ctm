@@ -78,7 +78,9 @@ Part details are confidential and must never be written here.
   no manuals, help pages, white papers, application notes, product pages or marketing.
   The project competes with commercial offerings and must be able to make a strong case
   against claims of patent infringement or unauthorised use of IP.
-- Do not reference active patents.
+- Patents are excluded completely: they are not searched, used, referenced or mentioned.
+  Methods a source says are restricted are left out without being described.
+- Later design phases work only from the research collected locally in this folder.
 - When something is legally grey, leave it out.
 - The details are in `RESEARCH_GUIDELINES.md` § IP rules.
 
@@ -115,10 +117,11 @@ Analysis, evaluation matrices and design come after the research phase.
 - Git: the working directory is a git repository and may be used freely.
   Its history may be discarded or rebased before publication, so nothing may depend on it.
   Large and temporary files stay out of git (see `.gitignore`).
-- GitHub: use `gh` only to clone.
-  Perform no other remote GitHub actions.
-  Never act on the user's account, repositories or projects.
-  Suggested permission rules are in `claude-permissions.json`.
+- GitHub is read-only: never write to GitHub in any way, and never act on the user's account, repositories or projects.
+  `gh` is used only to clone.
+  Anonymous reads (web pages, unauthenticated API calls, clones, release assets and large binaries) are allowed.
+  The research-phase permission rules are in `.claude/settings.json`.
+  The user will restore their default permissions when research ends.
 - Do not use services that require an identity (account, API key, email address).
   List them in `PAYWALLED.md` so the user can decide whether to register or buy.
 

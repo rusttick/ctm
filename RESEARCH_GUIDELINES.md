@@ -81,24 +81,16 @@ How we use each category:
 - `PW`, `RW` and `BW` sources are not read by agents.
   Record them by citation and add them to the access lists (§ 9.5, § 9.6).
 
-### 4.2 Patent status (tag every source with one)
+### 4.2 Patents (excluded completely)
 
-- `pat:none-mentioned` — the source does not mention a patent.
-  Agents do not run patent searches to verify this.
-- `pat:expired:<number>:<filing-date>:<grant-date>` — an expired patent used as a public-domain source.
-
-Rules:
-- Never reference an active patent.
-- If a source says its method is patented or patent pending, exclude the source and log it (§ 9.4).
-- Expired-patent test (best guess, recorded for a later audit):
-  - The earliest non-provisional filing date is more than 21 years before the access date.
-  - The grant date is more than 18 years before the access date
-    (this covers pre-1995 US patents, whose term ran 17 years from grant).
-  - Any listed patent term extension or adjustment is added before applying these tests.
-  - If any of these is uncertain, exclude and log.
-- Patent searches must use date filters that only return patents that pass the test,
-  e.g. a Google Patents query with `before:priority:<cutoff>`.
-  Do not open or record patents that fail the test.
+- Do not search patent databases, and do not use any patent document as a source.
+- Do not mention or reference patents anywhere in the research files.
+- If a source states that a method is patented or otherwise restricted,
+  leave out that source and that method entirely.
+  Do not describe, name or summarise the method anywhere.
+- Log the excluded source in the exclusion log (§ 9.4) by identifier only, with reason `ip-restricted`.
+  Do not name the method or the patent.
+- Later design phases work only from the research collected here.
 
 ### 4.3 Commercial-origin material
 
@@ -122,7 +114,7 @@ Rules:
 ### 4.5 Open-source code
 
 - Agents are encouraged to read OSS source code to find out what algorithm is actually implemented.
-- Record the licence (SPDX id and the path of the licence file) and any extra terms (patent clauses, CLAs, notices).
+- Record the licence (SPDX id and the path of the licence file) and any extra terms (CLAs, notices, additional conditions).
 - If a repository has no licence, it is not open source.
   Record it as `licence: none (all rights reserved)`.
   Do not read its code beyond the README.
@@ -143,18 +135,26 @@ Rules:
   Cite the published version and note which copy was read (`read-copy:`).
 - Respect `robots.txt` and published rate limits.
   Make requests one at a time, not in large parallel bursts.
-- GitHub:
-  - Use `gh repo clone` (or anonymous `git clone https://...`) only.
-  - No `gh api`, no GitHub REST/GraphQL calls (authenticated or not),
-    and no WebFetch of github.com or api.github.com pages.
-  - Find repositories through WebSearch, papers, package registries, and project sites hosted elsewhere.
-  - Clone into `clones/<host>__<owner>__<repo>/` using a partial clone so history is available cheaply:
+- GitHub is read-only.
+  - Never write to GitHub in any way:
+    no push, fork, star, watch, issues, PRs, comments, releases, gists, or changes to the user's account,
+    repositories or projects.
+  - `gh` is used only for `gh repo clone`; every other `gh` subcommand is denied in `.claude/settings.json`.
+  - Anonymous reads are allowed: github.com pages through WebFetch, unauthenticated `curl` to the REST API
+    (`https://api.github.com/...`, limited to 60 requests an hour), `raw.githubusercontent.com`,
+    and release assets.
+  - Clone whatever is needed into `clones/<host>__<owner>__<repo>/`.
+    A partial clone keeps the full history but downloads only the files you check out:
     `gh repo clone <owner>/<repo> clones/github.com__<owner>__<repo> -- --filter=blob:none`
-  - Get activity, tags and licence from the local clone (`git log`, `git tag`, licence file).
-  - Release assets and release notes are not in git; if they are needed, note that.
-  - Never push, fork, star, watch, open issues or PRs, or touch the user's account in any way.
-- Other forges (GitLab, Codeberg, SourceForge, Bitbucket, Gitee and others): anonymous `git clone` into `clones/` is allowed.
-  Their public web pages may be read with WebFetch.
+    A full clone is fine when needed.
+  - Download large binaries, datasets or release assets when the research needs them
+    (to the working directory or `clones/`; both are git-ignored).
+  - Get activity, tags and licence from the local clone (`git log`, `git tag`, licence file)
+    to save the API rate limit.
+- Other forges (GitLab, Codeberg, SourceForge, Bitbucket, Gitee and others): read-only.
+  Anonymous `git clone` into `clones/` and reading their public web pages with WebFetch are allowed.
+- WebFetch returns a model summary, not the raw page.
+  When exact text matters, save the page with `curl` to `<slug>.html` and extract the text locally.
 
 ### 5.1 Search services known to work without an identity (tested 2026-11-08)
 
@@ -165,7 +165,7 @@ Rules:
 - OSTI.gov (`www.osti.gov/api/v1/records`) — US DOE reports, `PD`.
 - J-STAGE (`api.jstage.jst.go.jp/searchapi/do`) — Japanese journals.
 - PyPI JSON API, conda-forge (`api.anaconda.org`).
-- Google Patents web pages (expired patents only, § 4.2).
+- GitHub anonymous REST API and web pages; `gh repo clone`.
 - WebSearch and WebFetch tools (general discovery; WebFetch returns a model summary, not raw text).
 
 Known problems:
@@ -249,10 +249,9 @@ Leave a field out if it does not apply; write `unknown` if it applies but is not
 - cite: Family, G.; Family2, G. (Year). Title. Venue Vol(Issue):pages. doi:10.xxxx/yyyy
 - title-orig: <original-language title, if not English>
 - lang: <ISO 639-1 code>
-- type: journal | conference | thesis-phd | thesis-msc | report | standard | book | chapter | preprint | patent-expired | web | course | forum
+- type: journal | conference | thesis-phd | thesis-msc | report | standard | book | chapter | preprint | web | course | forum
 - tier: T1 | T2 | T3 | T4
 - copyright: PD | OL:<licence> | FR | PW | RW | BW
-- patent: pat:none-mentioned | pat:expired:<number>:<filing>:<grant>
 - read-copy: <URL actually read> (<publisher version | AAM | preprint | thesis repository>)
 - found: <YYYY-MM-DD> <service> "<query or snowball step>"
 - areas: <AREA>, <AREA>
@@ -286,7 +285,7 @@ Leave a field out if it does not apply; write `unknown` if it applies but is not
 ### <name>
 - url: <project URL>; repo: <repository URL>; clone: clones/<dir> (if cloned)
 - what: <1–2 lines, own words>
-- licence: <SPDX> (file: <path>); extra-terms: <patent clause, CLA, notices, none>
+- licence: <SPDX> (file: <path>); extra-terms: <CLA, notices, additional conditions, none>
 - version-checked: <version or commit> on <YYYY-MM-DD>; first-release: <year>; last-activity: <YYYY-MM-DD>
 - language/runtime: <...>; build: <...>
 - interfaces: CLI | library (<language bindings>) | GUI | service | Fiji plugin | ...
@@ -336,9 +335,10 @@ This log is the clean-room audit trail and must be kept even after the temporary
 
 One line per excluded item, so that no other agent tries to include it again:
 ```
-<slug or DOI or URL> | <reason: patent-declared | active-patent | commercial-doc | use-restriction:<text> | out-of-scope:<why> | grey:<why>> | <date>
+<slug or DOI or URL> | <reason: ip-restricted | commercial-doc | use-restriction:<text> | out-of-scope:<why> | grey:<why>> | <date>
 ```
 Do not record any content from an excluded item.
+For `ip-restricted`, record only the identifier and the reason code; do not name the method or the restriction.
 Grep every `*_excluded.md` before including a new source.
 
 ### 9.5 Access-blocked items
