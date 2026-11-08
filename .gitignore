@@ -1,19 +1,10 @@
-# Temporary research downloads and caches; deleted when research ends (see RESEARCH_GUIDELINES.md § 7.3).
+# Temporary research downloads, datasets and clones; deleted when research ends (RESEARCH_GUIDELINES.md § 7.3).
+library/
+data/
+clones/
+# Safety net for stray downloads outside those folders.
 *.pdf
 *.part
-*.txt
-*.en.md
-*.html
-*.htm
-*.epub
-*.docx
-*.doc
 *.zip
-*.png
-*.jpg
-*.jpeg
-*.tif
-*.tiff
-clones/
 .DS_Store
 .claude/

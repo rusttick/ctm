@@ -1,7 +1,6 @@
 # PROJECT — Open-source industrial CT metrology process
 
 This file holds the project requirements.
-It replaces `instruction.md` and the clarifications given in the first planning session (2026-11-08).
 Research rules live in `RESEARCH_GUIDELINES.md`.
 Research areas live in `AREAS.md`.
 Current state lives in `STATUS.md`.
@@ -15,14 +14,13 @@ The deliverable is a greenfield pipeline built entirely from open source.
 
 ## Context
 
-The organisation is a metrology service lab that has one X-ray CT scanner.
-The scanner model is unknown.
-Its data opens in Fiji (ImageJ) and shows slices and a 3D view.
+The organisation is a metrology service lab that has several X-ray CT scanners.
+The scanner models will not be disclosed to this project.
+Their data opens in Fiji (ImageJ) and shows slices and a 3D view.
 For now, assume the data is a reconstructed density volume with a calibrated voxel size.
 It may turn out to be projections (radiographs); this will be checked later.
 Assume any data the scanner vendor can produce is available, including from calibration scans.
 Calibration objects may be bought, and calibration scans may be ordered.
-The lab has not used any other CT analysis application.
 Part details are confidential and must never be written here.
 
 ## Scope
@@ -108,9 +106,10 @@ Analysis, evaluation matrices and design come after the research phase.
   Put one point or sentence per line.
   Keep tables small and use footnotes as needed.
   Do not spend effort auditing line width or formatting.
-- Files go in the working directory with a flat layout; organisation can come later.
+- Files live in the project folder, with one subfolder per research area and others as needed
+  (the layout is in `RESEARCH_GUIDELINES.md` § 7).
   `README.md` is a very terse index.
-- Downloaded PDFs stay in the working directory, not in temporary storage.
+- Downloaded PDFs stay in the project folder (`library/`), not in temporary storage.
   There is no size limit.
   Downloads, extracted text and translations are temporary and will be deleted when research ends.
   Citations and the provenance logs are permanent.

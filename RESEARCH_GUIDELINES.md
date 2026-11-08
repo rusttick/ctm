@@ -36,7 +36,7 @@ In scope:
 - Industrial X-ray CT of inanimate engineered objects:
   metals (light to very heavy), polymers (filled and unfilled), elastomers, thermosets, ceramics, glass,
   composites, foams, multi-material parts, inserts and overmoulding, assemblies, electronics and similar.
-- Injection moulding first; any other manufacturing process whose parts can be scanned is also in scope.
+- Any manufacturing process whose parts can be scanned.
 - Lab-based cone-beam and fan-beam X-ray CT, including helical scanning and laminography.
 - Methods from adjacent fields where they transfer:
   CMM metrology, optical 3D scanning and point-cloud GD&T (the point cloud may come from any source),
@@ -147,8 +147,7 @@ How we use each category:
     A partial clone keeps the full history but downloads only the files you check out:
     `gh repo clone <owner>/<repo> clones/github.com__<owner>__<repo> -- --filter=blob:none`
     A full clone is fine when needed.
-  - Download large binaries, datasets or release assets when the research needs them
-    (to the working directory or `clones/`; both are git-ignored).
+  - Download large binaries, datasets or release assets when the research needs them, into `data/` (git-ignored).
   - Get activity, tags and licence from the local clone (`git log`, `git tag`, licence file)
     to save the API rate limit.
   - `git -C` is denied; run git inside a clone with `cd`, e.g. `cd clones/<dir> && git log --since=...`.
@@ -156,7 +155,7 @@ How we use each category:
 - Other forges (GitLab, Codeberg, SourceForge, Bitbucket, Gitee and others): read-only.
   Anonymous `git clone` into `clones/` and reading their public web pages with WebFetch are allowed.
 - WebFetch returns a model summary, not the raw page.
-  When exact text matters, save the page with `curl` to `<slug>.html` and extract the text locally.
+  When exact text matters, save the page with `curl` to `library/<slug>.html` and extract the text locally.
 
 ### 5.1 Search services known to work without an identity (tested 2026-11-08)
 
@@ -194,7 +193,17 @@ Rules:
 
 ## 7. Files and naming
 
-The layout is flat: everything goes in the working directory except `clones/`.
+Layout (paths relative to the project root):
+```
+README.md  PROJECT.md  RESEARCH_GUIDELINES.md  AREAS.md  STATUS.md      shared docs (§ 7.1)
+PAYWALLED.md  MANUAL_DOWNLOADS.md                                       access lists (§ 9.5, § 9.6)
+areas/<AREA>/                                                           one folder per research area (§ 7.2)
+overviews/P<n>.md                                                       phase overviews, layer L4 (§ 10)
+library/                                                                downloads and text caches (§ 7.3), git-ignored
+data/                                                                   large binaries, datasets, release assets, git-ignored
+clones/                                                                 cloned repositories, git-ignored
+```
+New subdirectories may be added when they help; record them here and in `README.md`.
 
 ### 7.1 Shared files (owned by the orchestrating session; subagents do not edit them)
 
@@ -202,21 +211,23 @@ The layout is flat: everything goes in the working directory except `clones/`.
 - `PROJECT.md` — requirements.
 - `RESEARCH_GUIDELINES.md` — this file.
 - `AREAS.md` — the living list of areas, with status and saturation.
-- `STATUS.md` — phase status, last session summary, next steps.
+- `STATUS.md` — phase status, run plan, session log, next steps.
 - `PAYWALLED.md` — paywalled, registration-walled and bot-walled resources, ranked by cost/benefit.
 - `MANUAL_DOWNLOADS.md` — free-to-read items the user should fetch by hand, ranked.
-- `P<n>_overview.md` — phase-level summary (summary layer L4).
+- `overviews/P<n>.md` — phase-level summary (summary layer L4).
 
-### 7.2 Per-area files (owned by the agent working on that area)
+### 7.2 Per-area folder `areas/<AREA>/` (owned by the agent working on that area)
 
 `<AREA>` is the area id from `AREAS.md`, e.g. `P0-07`.
 
-- `<AREA>_sources.md` — one entry per source (layer L1, § 8.1 or § 8.3).
-- `<AREA>_digest.md` — area overview (L3) at the top, topic digests (L2) below.
-- `<AREA>_log.md` — permanent provenance log (§ 9.1).
-- `<AREA>_excluded.md` — temporary exclusion log (§ 9.4); deleted when research ends.
+- `sources.md` — one entry per source (layer L1, § 8.1, § 8.2 or § 8.3).
+- `digest.md` — pass state and area overview (L3) at the top, topic digests (L2) below.
+- `log.md` — permanent provenance log (§ 9.1).
+- `excluded.md` — temporary exclusion log (§ 9.4); deleted when research ends.
 
-### 7.3 Downloads and caches (temporary, git-ignored, deleted when research ends)
+Cross-area searches use globs such as `areas/*/sources.md` and `areas/*/excluded.md`.
+
+### 7.3 Downloads and caches in `library/` (temporary, git-ignored, deleted when research ends)
 
 - Slug: `shorttitle_firstauthor_year`.
   - `shorttitle`: 2–6 meaningful words, lowercase, ASCII, joined with hyphens.
@@ -224,19 +235,20 @@ The layout is flat: everything goes in the working directory except `clones/`.
   - Examples: `ct-dimensional-metrology_kruth_2011`, `beam-hardening-correction_herman_1979`.
   - On a collision, append `-b`, `-c` and so on.
 - The slug is also the source id used in every file.
-- `<slug>.pdf` — downloaded document.
-- `<slug>.txt` — extracted text (`pdftotext -layout`, or `mutool draw -F txt` as a fallback).
-- `<slug>.ocr.pdf` — OCR'd copy when the PDF has no text layer (`ocrmypdf -l <langs>`).
-- `<slug>.html` — saved web page when there is no PDF.
-- `<slug>.en.md` — full English translation, only when needed to avoid repeated work.
-- `clones/` — cloned repositories.
+- `library/<slug>.pdf` — downloaded document.
+- `library/<slug>.txt` — extracted text (`pdftotext -layout`, or `mutool draw -F txt` as a fallback).
+- `library/<slug>.ocr.pdf` — OCR'd copy when the PDF has no text layer (`ocrmypdf -l <langs>`).
+- `library/<slug>.html` — saved web page when there is no PDF.
+- `library/<slug>.en.md` — full English translation, only when needed to avoid repeated work.
+- `data/` — large binaries, datasets and release assets; name subfolders by slug or project name.
+- `clones/` — cloned repositories (§ 5).
 
 Download procedure:
-1. Before downloading, check that `<slug>.pdf` does not already exist,
-   and grep `*_sources.md` and `*_excluded.md` for the DOI or title.
-2. Download to `<slug>.pdf.part`, check it with `pdfinfo` (it may really be an HTML paywall page),
-   then rename it to `<slug>.pdf`.
-3. Extract the text once to `<slug>.txt`, so other agents can read the text instead of the PDF.
+1. Before downloading, check that `library/<slug>.pdf` does not already exist,
+   and grep `areas/*/sources.md` and `areas/*/excluded.md` for the DOI or title.
+2. Download to `library/<slug>.pdf.part`, check it with `pdfinfo` (it may really be an HTML paywall page),
+   then rename it to `library/<slug>.pdf`.
+3. Extract the text once to `library/<slug>.txt`, so other agents can read the text instead of the PDF.
 4. Record the source of the download in the entry (`read-copy:`) and the log.
 
 ## 8. Entry templates
@@ -305,7 +317,7 @@ Leave a field out if it does not apply; write `unknown` if it applies but is not
 
 ## 9. Logs and lists
 
-### 9.1 Provenance log (`<AREA>_log.md`, permanent)
+### 9.1 Provenance log (`areas/<AREA>/log.md`, permanent)
 
 One line per event, appended in time order:
 ```
@@ -333,7 +345,7 @@ This log is the clean-room audit trail and must be kept even after the temporary
   (under about 10 % new).
 - Record the saturation state and the evidence for it in the area digest and in `AREAS.md`.
 
-### 9.4 Exclusion log (`<AREA>_excluded.md`, temporary)
+### 9.4 Exclusion log (`areas/<AREA>/excluded.md`, temporary)
 
 One line per excluded item, so that no other agent tries to include it again:
 ```
@@ -341,7 +353,7 @@ One line per excluded item, so that no other agent tries to include it again:
 ```
 Do not record any content from an excluded item.
 For `ip-restricted`, record only the identifier and the reason code; do not name the method or the restriction.
-Grep every `*_excluded.md` before including a new source.
+Grep every `areas/*/excluded.md` before including a new source.
 
 ### 9.5 Access-blocked items
 
@@ -363,9 +375,9 @@ This ranking is the only judgement allowed during research; it concerns access, 
 - L1 — source entry (§ 8).
 - L2 — topic digest: groups sources by topic and cross-references them.
   Example: "beam hardening correction: linearisation [a, b], iterative polychromatic [c, d], dual-energy [e]".
-- L3 — area overview at the top of `<AREA>_digest.md`: the topics, coverage, gaps, open questions,
+- L3 — area overview at the top of `areas/<AREA>/digest.md`: the topics, coverage, gaps, open questions,
   saturation state and terminology (including original-language terms).
-- L4 — phase overview (`P<n>_overview.md`), written by the orchestrator.
+- L4 — phase overview (`overviews/P<n>.md`), written by the orchestrator.
 
 Digests may group, cluster, cross-reference, list gaps and list open questions.
 Digests must not rank, recommend, judge fitness or pick winners.
@@ -375,7 +387,7 @@ Report numbers as the sources state them, attributed and with their conditions.
 
 - Keep the original-language citation and title; add an English title.
 - Write notes in English.
-- Write a full translation (`<slug>.en.md`) only when several agents or areas will need the details.
+- Write a full translation (`library/<slug>.en.md`) only when several agents or areas will need the details.
   Mark it as a machine translation by the model, with the date.
 - Collect original-language technical terms in the digest's terminology section to help later searches.
 
@@ -391,12 +403,12 @@ The Bash tool cannot run a foreground `sleep`; pace requests by working through 
 - Subagents run on the same model as the orchestrating session.
 - The orchestrating session reads `STATUS.md` and `AREAS.md`, picks areas for the pass, and launches subagents.
 - One subagent per area per pass; areas can run in parallel.
-- Subagents write only their own per-area files and the shared download cache.
+- Subagents write only to their own `areas/<AREA>/` folder and to `library/`, `data/` and `clones/`.
 - At the end of a pass the orchestrator:
-  - checks per-area files for rule violations (§ 4) and duplicates across areas;
+  - checks the area folders for rule violations (§ 4) and duplicates across areas;
   - compiles `PAYWALLED.md` and `MANUAL_DOWNLOADS.md`;
   - updates `AREAS.md` (status, saturation, new areas proposed by agents);
-  - writes or updates `P<n>_overview.md`;
+  - writes or updates `overviews/P<n>.md`;
   - updates `README.md` and `STATUS.md`;
   - may commit the markdown files to git as a checkpoint (never relied on).
 - New areas proposed by agents go into `AREAS.md` as `proposed`, with the reason.
@@ -411,7 +423,7 @@ Work is arranged so an interruption at any moment loses very little:
 - Before launching a batch, the orchestrator marks its areas `active` in `AREAS.md`
   and records the batch in the run plan in `STATUS.md`.
 - Checkpointing by subagents:
-  - At the start of a pass, write a `pass-state:` line at the top of `<AREA>_digest.md`:
+  - At the start of a pass, create `areas/<AREA>/` if needed and write a `pass-state:` line at the top of `digest.md`:
     `pass-state: <pass> in-progress since <YYYY-MM-DD> (<agent-id>)`.
   - Append the log line and the source entry as soon as each source is processed, not in a batch at the end.
   - Every ~10 sources, refresh a short `progress:` note under the pass-state line
@@ -422,10 +434,10 @@ Work is arranged so an interruption at any moment loses very little:
 ### 13.0.1 Recovery in a new session
 
 1. Read `PROJECT.md`, this file, `AREAS.md` and `STATUS.md`.
-2. `grep -l 'in-progress' *_digest.md` lists interrupted passes.
-3. For each one, read the `progress:` note and the tail of `<AREA>_log.md`,
+2. `grep -l 'in-progress' areas/*/digest.md` lists interrupted passes.
+3. For each one, read the `progress:` note and the tail of `areas/<AREA>/log.md`,
    then relaunch that area with the same pass and the instruction to resume from the log.
-4. Check for half-written downloads (`*.part`) and PDFs without a `.txt`; delete or finish them.
+4. Check `library/` for half-written downloads (`*.part`) and PDFs without a `.txt`; delete or finish them.
 5. Update `STATUS.md`, then continue the run plan.
 
 ### 13.1 Subagent briefing template
@@ -437,16 +449,16 @@ You are a research subagent for the project in /Users/done/src/ctm.
 Read PROJECT.md and RESEARCH_GUIDELINES.md in full before doing anything; they are binding.
 Your area: <AREA> — <area title>. Scope note: <scope line from AREAS.md>.
 Pass: <seed | snowball | language sweep: <languages> | gap fill>.
+Your folder: areas/<AREA>/ (sources.md, digest.md, log.md, excluded.md).
 Existing files for this area: <list or "none">. Read them first and do not duplicate entries.
-<If resuming: "This pass was interrupted. Resume from the progress note and the tail of <AREA>_log.md.">
+<If resuming: "This pass was interrupted. Resume from the progress note and the tail of areas/<AREA>/log.md.">
 Checkpoint as you go (§ 13.0): set pass-state first, write each entry and log line immediately,
 refresh the progress note every ~10 sources. The session may end at any moment.
-Before including any source, grep *_sources.md and *_excluded.md across the folder for its DOI or title.
-Write only to <AREA>_sources.md, <AREA>_digest.md, <AREA>_log.md, <AREA>_excluded.md,
-and to download/cache files named by slug (§ 7.3).
+Before including any source, grep areas/*/sources.md and areas/*/excluded.md for its DOI or title.
+Write only to areas/<AREA>/, and to library/, data/ and clones/ using the naming rules (§ 7.3).
 Collect and document; do not rank, recommend or design. No code.
 Stop when the pass is complete, or the area is saturated (§ 9.3), or after about <N> sources in this pass.
-Finish by updating the L3 overview in <AREA>_digest.md, then reply with:
+Finish by updating the L3 overview in areas/<AREA>/digest.md, then reply with:
 counts (included / excluded / blocked / supplanted), saturation estimate, proposed new areas,
 and the most important blocked items.
 ```

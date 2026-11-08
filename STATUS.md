@@ -22,7 +22,7 @@ Phase 0:
 - [ ] B5 language sweeps: B1 areas
 - [ ] B6 language sweeps: B2 areas
 - [ ] B7 gap fill: areas not yet saturated, plus any `proposed` areas
-- [ ] P0 wrap-up: `P0_overview.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
+- [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
 Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.md` are refined first).
 
