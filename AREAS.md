@@ -42,9 +42,9 @@ Scope notes:
   detector physics, focal spot, geometric unsharpness, penetration limits by material and thickness; public data (e.g. NIST XCOM).
 - P0-09: spheres, ball bars, plates, step gauges, hole plates, tetrahedra, multi-material and dimensional phantoms,
   calibration practice, materials and stability of artefacts.
-- P0-10: moulding (voids, sink, weld lines, short shots, flash, warpage, fibre orientation, inclusions, delamination, insert shift),
-  casting, additive manufacturing, composites, ceramics, sintered parts (MIM/CIM/PM), welds and joints, assemblies, electronics;
-  defect definitions, classification standards and acceptance criteria.
+- P0-10: every manufacturing process with equal weight (e.g. additive manufacturing, casting, composites lay-up and moulding,
+  forming, joining and welding, machining, moulding of polymers and elastomers, sintering of powders (MIM/CIM/PM),
+  assembly, electronics manufacture, and any others found); defect definitions, classification standards and acceptance criteria.
 - P0-11: reproducible builds, bit-for-bit reproducibility, provenance models (W3C PROV and others), software and data archival
   (OAIS, Software Heritage), digital preservation of measurement records; concepts only (tools are in P2-12).
 

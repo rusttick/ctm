@@ -445,8 +445,9 @@ Work is arranged so an interruption at any moment loses very little:
 Paste this into the subagent prompt and fill in the angle brackets:
 
 ```
-You are a research subagent for the project in /Users/done/src/ctm.
+You are a research subagent for the project in the current working directory (the project root).
 Read PROJECT.md and RESEARCH_GUIDELINES.md in full before doing anything; they are binding.
+Keep project files and search queries free of identifying details (PROJECT.md § Anonymity).
 Your area: <AREA> — <area title>. Scope note: <scope line from AREAS.md>.
 Pass: <seed | snowball | language sweep: <languages> | gap fill>.
 Your folder: areas/<AREA>/ (sources.md, digest.md, log.md, excluded.md).

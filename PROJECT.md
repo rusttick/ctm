@@ -8,20 +8,28 @@ Current state lives in `STATUS.md`.
 ## Goal
 
 Form an industrial X-ray CT metrology process for First Article Inspection (FAI)[^fai].
-The process must handle injection moulded objects first.
-It must also handle any object that fits in the scanner and produces data.
+The process must handle any object that fits in the scanner and produces data,
+from any manufacturing process; all manufacturing processes have equal priority.
 The deliverable is a greenfield pipeline built entirely from open source.
 
 ## Context
 
-The organisation is a metrology service lab that has several X-ray CT scanners.
+The intended user operates one or more industrial X-ray CT scanners.
 The scanner models will not be disclosed to this project.
-Their data opens in Fiji (ImageJ) and shows slices and a 3D view.
+The data opens in Fiji (ImageJ) and shows slices and a 3D view.
 For now, assume the data is a reconstructed density volume with a calibrated voxel size.
 It may turn out to be projections (radiographs); this will be checked later.
 Assume any data the scanner vendor can produce is available, including from calibration scans.
 Calibration objects may be bought, and calibration scans may be ordered.
 Part details are confidential and must never be written here.
+
+## Anonymity
+
+It must be hard for a reader to work out which organisation is behind this project.
+- Never record the organisation's name, location, industry, customers, staff, scanners, parts or volumes.
+- Do not write anything that suggests the organisation favours one industry, material or manufacturing process.
+- Never put personal identifiers (names, email addresses, account names, local user paths) in project files.
+- Keep search queries and outgoing requests generic: they must not contain identifying details.
 
 ## Scope
 
