@@ -151,6 +151,8 @@ How we use each category:
     (to the working directory or `clones/`; both are git-ignored).
   - Get activity, tags and licence from the local clone (`git log`, `git tag`, licence file)
     to save the API rate limit.
+  - `git -C` is denied; run git inside a clone with `cd`, e.g. `cd clones/<dir> && git log --since=...`.
+  - `git push` is denied, and so is every other write.
 - Other forges (GitLab, Codeberg, SourceForge, Bitbucket, Gitee and others): read-only.
   Anonymous `git clone` into `clones/` and reading their public web pages with WebFetch are allowed.
 - WebFetch returns a model summary, not the raw page.

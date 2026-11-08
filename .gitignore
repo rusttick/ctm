@@ -16,3 +16,4 @@
 *.tiff
 clones/
 .DS_Store
+.claude/

@@ -21,8 +21,9 @@
 ## Next steps
 
 1. The user reviews `PROJECT.md`, `RESEARCH_GUIDELINES.md` and `AREAS.md`.
-2. The user removes the four GitHub read denies from `.claude/settings.json`, which anonymous reads now allow.
-3. Start Phase 0, pass `seed`: one subagent per P0 area, using the briefing template in `RESEARCH_GUIDELINES.md` § 13.1.
+2. Done: the permissions were verified 2026-11-08
+   (gh: clone only; `git push` and `git -C` denied; anonymous GitHub reads work; `.claude/` is git-ignored).
+3. After the user approves, start Phase 0, pass `seed`: one subagent per P0 area, using the briefing template in `RESEARCH_GUIDELINES.md` § 13.1.
 4. After the pass, the orchestrator does the § 13 end-of-pass steps, and the user checks the token budget.
 
 ## Open items
