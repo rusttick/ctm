@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-08)
 
-- Phase 0: in progress; B1 done; B2 prepared but not launched (session ended by the user).
+- Phase 0: in progress; B1 done; B2 launched 2026-11-08 (research session 2).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -15,7 +15,7 @@ Pass bound: about 40 sources per area per pass (seed); later passes are bounded 
 
 Phase 0:
 - [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
-- [ ] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
+- [>] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [ ] B3 snowball: B1 areas, plus P0-12 seed
 - [ ] B4 snowball: B2 areas
 - [ ] B5 language sweeps: B1 areas
@@ -63,10 +63,14 @@ library 187 MB, clones 106 MB.
 
 - Session ended by the user before B2 started; nothing is in progress (no `in-progress` digests, no `.part` files).
 
+### 2026-11-08 — research session 2
+
+- Recovery check clean (no `in-progress` digests, no `.part` files, every PDF has a `.txt`).
+- B2 launched: six background subagents (P0-04, P0-07, P0-08, P0-09, P0-10, P0-11), seed pass.
+
 ## Next steps
 
-1. Start B2 (details below): mark the six areas `active` in `AREAS.md`, mark B2 `[>]` here, commit,
-   then launch six background subagents with the briefing template in `RESEARCH_GUIDELINES.md` § 13.1.
+1. B2 is running (launch details below). If this session ended mid-batch, follow § 13.0.1 recovery.
 2. When B2 finishes, run the end-of-batch steps (§ 13), then continue with B3.
 
 ## B2 launch details

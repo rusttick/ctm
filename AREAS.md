@@ -12,14 +12,14 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-01 | FAI processes across industries                                      | pass:seed |
 | P0-02 | GD&T / GPS dialects and semantics                                    | pass:seed |
 | P0-03 | Input representations: CAD, PMI, characteristic definition           | pass:seed |
-| P0-04 | CT volume and projection data formats and metadata                   | todo   |
+| P0-04 | CT volume and projection data formats and metadata                   | active |
 | P0-05 | Output and report formats                                            | pass:seed |
 | P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | pass:seed |
-| P0-07 | CT metrology standards and performance verification                  | todo   |
-| P0-08 | X-ray physics and material limits                                    | todo   |
-| P0-09 | Reference objects and calibration artefacts                          | todo   |
-| P0-10 | Defect taxonomies by material and process                            | todo   |
-| P0-11 | Reproducibility and long-term archival concepts                      | todo   |
+| P0-07 | CT metrology standards and performance verification                  | active |
+| P0-08 | X-ray physics and material limits                                    | active |
+| P0-09 | Reference objects and calibration artefacts                          | active |
+| P0-10 | Defect taxonomies by material and process                            | active |
+| P0-11 | Reproducibility and long-term archival concepts                      | active |
 | P0-12 | Digital quality infrastructure                                       | todo   |
 
 Scope notes:
