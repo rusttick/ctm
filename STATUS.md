@@ -35,7 +35,8 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
   `.gitignore` and the permission rules (now in `.claude/settings.json`, installed by the user).
 - Decided: GitHub is read-only, with anonymous reads allowed; patents are excluded completely.
 - Decided: serial batches of 5–6 agents on the session model; run until tokens run out, with checkpointing and recovery.
-- Permissions verified 2026-11-08: gh is clone only; `git push`, `git -C` and `git -c` are denied;
+- Permissions verified 2026-11-08: gh is clone only; `git push`, `git -C`, `git -c`,
+  `git --git-dir[=]` and `git --work-tree[=]` are denied;
   anonymous GitHub reads work; `.claude/` is git-ignored.
 - Tested tools and services (results are in `RESEARCH_GUIDELINES.md` § 5.1 and § 12).
 - `instruction.md` is superseded by `PROJECT.md`; the user will delete it.
@@ -48,5 +49,4 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 ## Open items
 
 - Confirm whether the scanner data is a reconstructed volume or projections (user, later).
-- The `--git-dir=` and `--work-tree=` deny rules do not match the `=` form (see the planning session).
 - `uv` shim is broken (not needed for research).
