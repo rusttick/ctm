@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-08)
 
-- Phase 0: in progress; B1 done, B2 launched.
+- Phase 0: in progress; B1 done; B2 prepared but not launched (session ended by the user).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -15,7 +15,7 @@ Pass bound: about 40 sources per area per pass (seed); later passes are bounded 
 
 Phase 0:
 - [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
-- [>] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
+- [ ] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [ ] B3 snowball: B1 areas, plus P0-12 seed
 - [ ] B4 snowball: B2 areas
 - [ ] B5 language sweeps: B1 areas
@@ -61,10 +61,36 @@ library 187 MB, clones 106 MB.
 - Added P0-12 (digital quality infrastructure) and scope additions for the B1 areas in `AREAS.md`.
 - Compiled `PAYWALLED.md` and `MANUAL_DOWNLOADS.md` (17 items for the user to fetch).
 
+- Session ended by the user before B2 started; nothing is in progress (no `in-progress` digests, no `.part` files).
+
 ## Next steps
 
-1. Finish B2, then run the end-of-batch steps (§ 13).
-2. Continue with B3.
+1. Start B2 (details below): mark the six areas `active` in `AREAS.md`, mark B2 `[>]` here, commit,
+   then launch six background subagents with the briefing template in `RESEARCH_GUIDELINES.md` § 13.1.
+2. When B2 finishes, run the end-of-batch steps (§ 13), then continue with B3.
+
+## B2 launch details
+
+Common to every B2 briefing (add to the § 13.1 template):
+- Pass: seed. Existing files: none; create `areas/<AREA>/`. Bound: about 40 sources.
+- Areas running in parallel: P0-04, P0-07, P0-08, P0-09, P0-10, P0-11. Already done: P0-01, P0-02, P0-03, P0-05, P0-06;
+  grep their `sources.md` and `excluded.md` before downloading anything.
+- Helper scripts go in `<session scratchpad>/<AREA>/`.
+- Paywalled standards: use the § 8.2 template from public pages (national stores, ISO committee pages, the Slovak portal),
+  logged as `blocked:PW` with importance hints.
+- Report back: counts, saturation estimate, proposed areas, and the most important blocked items with URL and wall type.
+
+Per-area notes (scope lines are in `AREAS.md`; these add hand-offs between areas):
+- P0-04 data formats: open format specs and standards only, no vendor manuals (§ 4.3); DICONDE (ASTM E2339 and others),
+  HDF5/NeXus, Zarr/OME-Zarr, NRRD, MetaImage, TIFF; the metadata metrology needs. Certificate formats belong to P0-12.
+- P0-07 CT standards: ISO 10360-11, VDI/VDE 2630, ASTM E1441/E1570/E1695/E1672/E1935, ISO 15708, ASME B89.4.23, JIS, GB/T;
+  interlaboratory comparisons; also accreditation and proficiency testing (ISO/IEC 17043), a B1 addition.
+  General uncertainty (GUM, ISO 15530, ISO 14253) is already in P0-06; cross-reference it, do not duplicate it.
+- P0-08 X-ray physics: include public-domain attenuation data (NIST XCOM and similar); material and thickness limits.
+- P0-09 reference objects: artefact designs, materials, stability, calibration practice; NMI and EMPIR outputs.
+- P0-10 defects: every manufacturing process with equal weight; definitions, classification standards, acceptance criteria.
+- P0-11 reproducibility: concepts only (reproducible builds, provenance models, OAIS, Software Heritage, record preservation);
+  tools belong to P2-12; certificate signing belongs to P0-12.
 
 ## Open items
 
