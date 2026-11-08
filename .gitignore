@@ -1,0 +1,18 @@
+# Temporary research downloads and caches; deleted when research ends (see RESEARCH_GUIDELINES.md § 7.3).
+*.pdf
+*.part
+*.txt
+*.en.md
+*.html
+*.htm
+*.epub
+*.docx
+*.doc
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+clones/
+.DS_Store

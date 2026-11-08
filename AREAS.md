@@ -1,0 +1,122 @@
+# AREAS
+
+The living list of research areas.
+Status values: `todo`, `active`, `pass:<seed|snowball|lang|gap>`, `saturated`, `proposed`, `merged-into:<id>`, `dropped:<why>`.
+Saturation is defined in `RESEARCH_GUIDELINES.md` § 9.3.
+Areas may be added, merged or split at any time; record the change in the changelog at the bottom.
+
+## Phase 0 — domain, standards, physics
+
+| id    | area                                                                 | status |
+|-------|----------------------------------------------------------------------|--------|
+| P0-01 | FAI processes across industries                                      | todo   |
+| P0-02 | GD&T / GPS dialects and semantics                                    | todo   |
+| P0-03 | Input representations: CAD, PMI, characteristic definition           | todo   |
+| P0-04 | CT volume and projection data formats and metadata                   | todo   |
+| P0-05 | Output and report formats                                            | todo   |
+| P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | todo   |
+| P0-07 | CT metrology standards and performance verification                  | todo   |
+| P0-08 | X-ray physics and material limits                                    | todo   |
+| P0-09 | Reference objects and calibration artefacts                          | todo   |
+| P0-10 | Defect taxonomies by material and process                            | todo   |
+| P0-11 | Reproducibility and long-term archival concepts                      | todo   |
+
+Scope notes:
+- P0-01: aerospace (AS9102, IAQG), automotive (PPAP/AIAG, VDA), medical device, defence, energy, rail,
+  ISO 9001 generic, and others; process steps, required records, per-cavity / per-tool practice.
+- P0-02: ASME Y14.5, the ISO GPS suite (ISO 1101, 5459, 14405, 8015, 2692, 1660, 17450, ...), DIN, JIS, GB/T, GOST and others;
+  semantics, datums, modifiers, how dialects differ, and how they map onto each other.
+- P0-03: STEP AP203/AP214/AP242 (semantic and presentation PMI), QIF (ISO 23952), JT, IGES, 3D PDF/PRC,
+  2D drawings (vector and scanned), DMIS, plain characteristic lists; every input source, whoever authors it.
+- P0-04: TIFF stacks, RAW plus header, NRRD, MetaImage, HDF5/NeXus, Zarr/OME-Zarr, DICONDE (ASTM E2339 and related), VTK, and others;
+  the metadata needed for metrology (geometry, voxel size, spectrum, filters, detector).
+  Vendor manuals are excluded (§ 4.3); open format specifications and standards are allowed.
+- P0-05: AS9102 forms, PPAP PSW and dimensional results, VDA, QIF Results/Statistics, DMIS output, ISO 10012 records,
+  SPC exchange formats (e.g. AQDEF; its specification comes from a commercial vendor, so check it against § 4.3),
+  CMM report conventions, other industry forms.
+- P0-06: JCGM GUM and its supplements, VIM, ISO 14253 decision rules, ISO 15530 series, MSA (AIAG, VDA 5), Bayesian metrology,
+  task-specific uncertainty, traceability chains.
+- P0-07: ISO 10360-11, VDI/VDE 2630 series, ASTM E1441/E1570/E1695/E1672/E1935, ISO 15708 series, ASME B89.4.23, JIS, GB/T and others;
+  interlaboratory comparisons (CT Audit and others).
+- P0-08: attenuation and interaction physics, spectra, beam hardening, scatter, photon starvation, metal and multi-material effects,
+  detector physics, focal spot, geometric unsharpness, penetration limits by material and thickness; public data (e.g. NIST XCOM).
+- P0-09: spheres, ball bars, plates, step gauges, hole plates, tetrahedra, multi-material and dimensional phantoms,
+  calibration practice, materials and stability of artefacts.
+- P0-10: moulding (voids, sink, weld lines, short shots, flash, warpage, fibre orientation, inclusions, delamination, insert shift),
+  casting, additive manufacturing, composites, ceramics, sintered parts (MIM/CIM/PM), welds and joints, assemblies, electronics;
+  defect definitions, classification standards and acceptance criteria.
+- P0-11: reproducible builds, bit-for-bit reproducibility, provenance models (W3C PROV and others), software and data archival
+  (OAIS, Software Heritage), digital preservation of measurement records; concepts only (tools are in P2-12).
+
+## Phase 1 — theoretical algorithms (draft; refine before Phase 1 starts)
+
+| id    | area                                                                     | status |
+|-------|--------------------------------------------------------------------------|--------|
+| P1-01 | Forward models and CT simulation                                         | todo   |
+| P1-02 | Reconstruction                                                           | todo   |
+| P1-03 | Geometry calibration and misalignment correction                         | todo   |
+| P1-04 | Artefact correction                                                      | todo   |
+| P1-05 | Volume preprocessing: denoising, deconvolution, normalisation            | todo   |
+| P1-06 | Scale and voxel-size calibration and correction                          | todo   |
+| P1-07 | Surface determination and sub-voxel edge localisation                    | todo   |
+| P1-08 | Segmentation, multi-material, partial volume                             | todo   |
+| P1-09 | Surface representation: meshing, point extraction, mesh/point processing | todo   |
+| P1-10 | Registration and alignment                                               | todo   |
+| P1-11 | Geometric feature extraction and fitting                                 | todo   |
+| P1-12 | GD&T / GPS evaluation algorithms                                         | todo   |
+| P1-13 | Nominal–actual comparison, wall thickness, warpage, deformation          | todo   |
+| P1-14 | Defect detection and characterisation                                    | todo   |
+| P1-15 | Microstructure characterisation                                          | todo   |
+| P1-16 | Assembly and multi-part analysis                                         | todo   |
+| P1-17 | Measurement uncertainty estimation and propagation                       | todo   |
+| P1-18 | Data quality assessment and detection of data limitations                | todo   |
+| P1-19 | Learned and data-driven methods across all stages                        | todo   |
+| P1-20 | PMI / GD&T interpretation and feature recognition                        | todo   |
+| P1-21 | Measurement planning and automation                                      | todo   |
+
+Scope notes:
+- P1-01: ray tracing, polychromatic models, Monte Carlo photon transport, detector and focal-spot models, virtual CT.
+- P1-02: analytic (FBP, FDK, helical), algebraic, statistical, model-based iterative, sparse-view, limited-angle,
+  laminography, learned reconstruction.
+- P1-04: beam hardening, scatter, metal and high-density artefacts, rings, cone-beam artefacts, motion and drift,
+  detector lag and afterglow.
+- P1-07: iso-50 %, local adaptive thresholds, gradient-based, model-fitting, sub-voxel methods, multi-material interfaces.
+- P1-10: CAD-to-volume, datum-based, best fit, RPS, ICP variants, robust and global registration.
+- P1-11: least squares, Chebyshev/minimum zone, maximum inscribed / minimum circumscribed, robust fitting, sampling strategies.
+- P1-12: datum reference frames, form, orientation, location, profile, runout, size (ISO 14405), material modifiers, virtual condition.
+- P1-14: voids and porosity, cracks, inclusions, delamination, density variation, foreign bodies; probability of detection.
+- P1-15: fibre orientation and length, filler distribution, foams and cells, other microstructure CT can resolve.
+- P1-17: GUM propagation, Monte Carlo, simulation-based, bootstrap, Bayesian, sensitivity analysis,
+  propagation through a multi-stage pipeline.
+- P1-18: SNR, CNR, MTF and resolution, local quality metrics, detectability limits, per-measurement confidence.
+- P1-19: cross-cutting; every entry records its training-data requirements.
+- P1-20: semantic PMI processing, automatic feature recognition from B-rep, recognition of GD&T in 2D drawings (vector and scanned).
+- P1-21: scan parameter selection, part orientation, automated inspection planning.
+
+## Phase 2 — open-source apps and libraries (draft; refine before Phase 2 starts)
+
+| id    | area                                                            | status |
+|-------|-----------------------------------------------------------------|--------|
+| P2-01 | Reconstruction and CT simulation toolkits                       | todo   |
+| P2-02 | Volume and image processing, segmentation (incl. Fiji/ImageJ)   | todo   |
+| P2-03 | ML frameworks, models, annotation tools for volumetric data     | todo   |
+| P2-04 | Mesh, point cloud and surface processing                        | todo   |
+| P2-05 | CAD kernels; STEP/PMI/QIF/JT/DMIS parsers; drawing/OCR tools    | todo   |
+| P2-06 | Geometric fitting, GD&T/GPS evaluation, metrology libraries     | todo   |
+| P2-07 | Uncertainty, statistics, Monte Carlo, GUM libraries             | todo   |
+| P2-08 | Data formats and I/O libraries                                  | todo   |
+| P2-09 | Visualisation                                                   | todo   |
+| P2-10 | Reporting and document generation                               | todo   |
+| P2-11 | Workflow, orchestration, provenance tracking                    | todo   |
+| P2-12 | Reproducibility and packaging tooling                           | todo   |
+| P2-13 | Public datasets, phantoms, benchmarks, reference data           | todo   |
+| P2-14 | End-to-end open-source CT analysis applications                 | todo   |
+
+Scope notes:
+- P2-12: Nix, Guix, Spack, conda-lock/pixi, containers with pinned digests, reproducible-builds practice,
+  SBOM (SPDX, CycloneDX), Software Heritage; record each tool's constraints.
+- P2-13: CT datasets of engineered objects, phantoms, round-robin data, labelled defect data (needed by P1-19).
+
+## Changelog
+
+- 2026-11-08: initial list created in the planning session.

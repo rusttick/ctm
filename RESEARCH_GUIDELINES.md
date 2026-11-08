@@ -1,0 +1,419 @@
+# RESEARCH_GUIDELINES
+
+Rules for every research session and every research subagent.
+This file is self-contained: a new session or agent should be able to start from this file plus `PROJECT.md`.
+Read `PROJECT.md` first for the goal and scope.
+Read `AREAS.md` for the area list and `STATUS.md` for where work stands.
+
+## 1. Purpose of the research phase
+
+Gather and document as broadly as possible.
+Do not draw conclusions, rank, recommend or decide.
+Do not write code or design anything.
+Do not bake in system assumptions (OS, language, scanner, materials, architecture).
+Analysis comes after the research phase.
+The output is a corpus that a later design process can start from.
+That process might start from an algorithm pipeline and only later pick libraries.
+
+## 2. Phases
+
+- Phase 0 — domain, standards, physics: FAI processes, GD&T dialects, input and output formats,
+  metrology and uncertainty frameworks, CT standards, X-ray physics and material limits,
+  reference artefacts, defect taxonomies, reproducibility and archival concepts.
+- Phase 1 — theoretical algorithm research.
+  Algorithms are documented through the papers that describe them.
+  Include algorithms that have never been implemented.
+  Do not limit the search to software that already exists.
+- Phase 2 — search for open-source apps and libraries.
+  Record facts and stated constraints only; evaluation comes later.
+
+Each phase runs in stages (passes) so the user can budget tokens between them.
+A session works on one phase, or on a stated subset of areas.
+
+## 3. Scope
+
+In scope:
+- Industrial X-ray CT of inanimate engineered objects:
+  metals (light to very heavy), polymers (filled and unfilled), elastomers, thermosets, ceramics, glass,
+  composites, foams, multi-material parts, inserts and overmoulding, assemblies, electronics and similar.
+- Injection moulding first; any other manufacturing process whose parts can be scanned is also in scope.
+- Lab-based cone-beam and fan-beam X-ray CT, including helical scanning and laminography.
+- Methods from adjacent fields where they transfer:
+  CMM metrology, optical 3D scanning and point-cloud GD&T (the point cloud may come from any source),
+  general computer vision, materials-science tomography, NDT.
+- Sources in every language.
+  Cite the original, and translate into English in our notes.
+
+Out of scope:
+- Medical, dental, veterinary, living tissue, plant and biological research
+  (unless a method is purely mathematical and transfers; record why it transfers).
+- Synchrotron-only methods.
+  A method first shown on synchrotron data is in scope if it applies to polychromatic lab sources;
+  note that.
+- Commercial software documentation of any kind (see § 4).
+
+## 4. IP rules
+
+The project works from public-domain and freely available knowledge and respects IP law.
+When in doubt, exclude, and log the exclusion (§ 9.4).
+
+### 4.1 Copyright categories (tag every source with one)
+
+- `PD` — public domain.
+  Examples: US federal government works (NIST, NASA, DOE/OSTI, DTIC public release), works whose copyright expired,
+  works the author dedicated to the public domain (CC0).
+- `OL:<licence>` — open licence, e.g. `OL:CC-BY-4.0` or `OL:CC-BY-NC-ND-4.0`.
+  Still copyrighted; reuse is granted under the stated terms.
+- `FR` — free to read, all rights reserved.
+  Examples: most arXiv papers, theses, university repository copies, author manuscripts.
+- `PW` — paywalled (purchase or subscription).
+- `RW` — registration wall (login, account, API key or email required).
+- `BW` — bot wall (blocks automated access but a human with a browser can read it).
+
+How we use each category:
+- Copyright protects expression, not ideas, methods or facts.
+- We read a source and write notes about its ideas in our own words.
+- Never copy long verbatim passages.
+  A short quotation (one sentence) is allowed only if it is essential, and must be marked and cited.
+- Paraphrase abstracts; do not paste them.
+- Downloaded copies are for local research only.
+  They are never committed, never redistributed, and are deleted when research ends.
+- `PW`, `RW` and `BW` sources are not read by agents.
+  Record them by citation and add them to the access lists (§ 9.5, § 9.6).
+
+### 4.2 Patent status (tag every source with one)
+
+- `pat:none-mentioned` — the source does not mention a patent.
+  Agents do not run patent searches to verify this.
+- `pat:expired:<number>:<filing-date>:<grant-date>` — an expired patent used as a public-domain source.
+
+Rules:
+- Never reference an active patent.
+- If a source says its method is patented or patent pending, exclude the source and log it (§ 9.4).
+- Expired-patent test (best guess, recorded for a later audit):
+  - The earliest non-provisional filing date is more than 21 years before the access date.
+  - The grant date is more than 18 years before the access date
+    (this covers pre-1995 US patents, whose term ran 17 years from grant).
+  - Any listed patent term extension or adjustment is added before applying these tests.
+  - If any of these is uncertain, exclude and log.
+- Patent searches must use date filters that only return patents that pass the test,
+  e.g. a Google Patents query with `before:priority:<cutoff>`.
+  Do not open or record patents that fail the test.
+
+### 4.3 Commercial-origin material
+
+- Forbidden: commercial software manuals, help pages, white papers, application notes, product pages,
+  webinars, marketing, vendor blogs, vendor forum answers about their products, feature lists.
+- Allowed: publications by people employed by companies (peer-reviewed papers, conference papers, theses, standards work),
+  if they were made public without conditions beyond standard copyright.
+- If a paper only mentions that a commercial product was used, record that as a fact.
+  Do not record or infer how that product works internally.
+- Exclude any source that describes the internal workings of a specific commercial product.
+
+### 4.4 Use restrictions
+
+- Exclude and log any source whose terms go beyond standard copyright and could restrict our use:
+  "personal use only", "internal use", "confidential", "proprietary", "not for commercial use of the information",
+  a trademark or proprietary-information notice restricting use, or a "do not use for AI or text mining" notice.
+- NC (non-commercial) and ND (no derivatives) licences restrict reuse of the text, not of the ideas.
+  Include such sources with the `OL:` tag.
+  Our paraphrased notes are not redistribution of the text.
+
+### 4.5 Open-source code
+
+- Agents are encouraged to read OSS source code to find out what algorithm is actually implemented.
+- Record the licence (SPDX id and the path of the licence file) and any extra terms (patent clauses, CLAs, notices).
+- If a repository has no licence, it is not open source.
+  Record it as `licence: none (all rights reserved)`.
+  Do not read its code beyond the README.
+- Credit authors in every note that describes their code.
+
+## 5. Access rules
+
+- Do not use any service that requires an identity: no accounts, no API keys, no email address
+  (not even an email address for a "polite pool").
+  Add such services to `PAYWALLED.md`.
+- Never get around a paywall, bot wall, CAPTCHA, rate limit or login.
+  Do not change the user agent or headers, use proxies or mirrors meant to dodge blocks,
+  or use shadow libraries (Sci-Hub, LibGen, Anna's Archive and similar).
+  If a site blocks access (HTTP 401/403/429, CAPTCHA, a login page), stop, log it,
+  and add free-to-read items to `MANUAL_DOWNLOADS.md`.
+- Legitimate alternative copies are fine and encouraged:
+  an author's accepted manuscript in an institutional repository, arXiv, HAL, Zenodo, or the author's university page.
+  Cite the published version and note which copy was read (`read-copy:`).
+- Respect `robots.txt` and published rate limits.
+  Make requests one at a time, not in large parallel bursts.
+- GitHub:
+  - Use `gh repo clone` (or anonymous `git clone https://...`) only.
+  - No `gh api`, no GitHub REST/GraphQL calls (authenticated or not),
+    and no WebFetch of github.com or api.github.com pages.
+  - Find repositories through WebSearch, papers, package registries, and project sites hosted elsewhere.
+  - Clone into `clones/<host>__<owner>__<repo>/` using a partial clone so history is available cheaply:
+    `gh repo clone <owner>/<repo> clones/github.com__<owner>__<repo> -- --filter=blob:none`
+  - Get activity, tags and licence from the local clone (`git log`, `git tag`, licence file).
+  - Release assets and release notes are not in git; if they are needed, note that.
+  - Never push, fork, star, watch, open issues or PRs, or touch the user's account in any way.
+- Other forges (GitLab, Codeberg, SourceForge, Bitbucket, Gitee and others): anonymous `git clone` into `clones/` is allowed.
+  Their public web pages may be read with WebFetch.
+
+### 5.1 Search services known to work without an identity (tested 2026-11-08)
+
+- OpenAlex API (`api.openalex.org`) — metadata, citation graph (`cites:`, `cited_by`), open-access locations.
+- Crossref API (`api.crossref.org`) — metadata, references where deposited.
+- arXiv API (`export.arxiv.org/api/query`).
+- Zenodo (`zenodo.org/api/records`), HAL (`api.archives-ouvertes.fr`), DOAJ (`doaj.org/api`).
+- OSTI.gov (`www.osti.gov/api/v1/records`) — US DOE reports, `PD`.
+- J-STAGE (`api.jstage.jst.go.jp/searchapi/do`) — Japanese journals.
+- PyPI JSON API, conda-forge (`api.anaconda.org`).
+- Google Patents web pages (expired patents only, § 4.2).
+- WebSearch and WebFetch tools (general discovery; WebFetch returns a model summary, not raw text).
+
+Known problems:
+- Semantic Scholar API: rate-limited (HTTP 429) without a key; a key needs registration → `PAYWALLED.md`.
+- NDT.net (iCT, DIR, WCNDT, ECNDT proceedings): returns 403 to automated clients → `BW`.
+  Look for author copies elsewhere; otherwise add to `MANUAL_DOWNLOADS.md`.
+- Unpaywall needs an email → not used.
+- Agents should try other services (national libraries, thesis portals, regional databases)
+  and record what works in their area log.
+
+## 6. Source quality tiers
+
+- `T1` — standards, peer-reviewed journal articles, reports from national metrology institutes
+  (NIST, PTB, NPL, METAS, LNE, INRiM, NMIJ, KRISS, NIM and others), EURAMET/EMPIR project outputs.
+- `T2` — peer-reviewed conference papers, doctoral theses, government technical reports, books.
+- `T3` — preprints, master's theses, lecture notes and course material, workshop slides, non-peer-reviewed reports.
+- `T4` — Wikipedia, blogs, forums, Q&A sites, personal pages.
+
+Rules:
+- Start broad: lower-tier sources are good for discovering terms and leads.
+- When a higher-tier source covers the same content, replace the lower-tier entry:
+  delete it from the sources file and log `supplanted-by <slug>` in the area log.
+- Keep a lower-tier source only if it adds something the higher-tier sources do not.
+
+## 7. Files and naming
+
+The layout is flat: everything goes in the working directory except `clones/`.
+
+### 7.1 Shared files (owned by the orchestrating session; subagents do not edit them)
+
+- `README.md` — terse index of the folder.
+- `PROJECT.md` — requirements.
+- `RESEARCH_GUIDELINES.md` — this file.
+- `AREAS.md` — the living list of areas, with status and saturation.
+- `STATUS.md` — phase status, last session summary, next steps.
+- `PAYWALLED.md` — paywalled, registration-walled and bot-walled resources, ranked by cost/benefit.
+- `MANUAL_DOWNLOADS.md` — free-to-read items the user should fetch by hand, ranked.
+- `P<n>_overview.md` — phase-level summary (summary layer L4).
+
+### 7.2 Per-area files (owned by the agent working on that area)
+
+`<AREA>` is the area id from `AREAS.md`, e.g. `P0-07`.
+
+- `<AREA>_sources.md` — one entry per source (layer L1, § 8.1 or § 8.3).
+- `<AREA>_digest.md` — area overview (L3) at the top, topic digests (L2) below.
+- `<AREA>_log.md` — permanent provenance log (§ 9.1).
+- `<AREA>_excluded.md` — temporary exclusion log (§ 9.4); deleted when research ends.
+
+### 7.3 Downloads and caches (temporary, git-ignored, deleted when research ends)
+
+- Slug: `shorttitle_firstauthor_year`.
+  - `shorttitle`: 2–6 meaningful words, lowercase, ASCII, joined with hyphens.
+  - `firstauthor`: family name, lowercase ASCII (transliterate).
+  - Examples: `ct-dimensional-metrology_kruth_2011`, `beam-hardening-correction_herman_1979`.
+  - On a collision, append `-b`, `-c` and so on.
+- The slug is also the source id used in every file.
+- `<slug>.pdf` — downloaded document.
+- `<slug>.txt` — extracted text (`pdftotext -layout`, or `mutool draw -F txt` as a fallback).
+- `<slug>.ocr.pdf` — OCR'd copy when the PDF has no text layer (`ocrmypdf -l <langs>`).
+- `<slug>.html` — saved web page when there is no PDF.
+- `<slug>.en.md` — full English translation, only when needed to avoid repeated work.
+- `clones/` — cloned repositories.
+
+Download procedure:
+1. Before downloading, check that `<slug>.pdf` does not already exist,
+   and grep `*_sources.md` and `*_excluded.md` for the DOI or title.
+2. Download to `<slug>.pdf.part`, check it with `pdfinfo` (it may really be an HTML paywall page),
+   then rename it to `<slug>.pdf`.
+3. Extract the text once to `<slug>.txt`, so other agents can read the text instead of the PDF.
+4. Record the source of the download in the entry (`read-copy:`) and the log.
+
+## 8. Entry templates
+
+The values shown are placeholders.
+Leave a field out if it does not apply; write `unknown` if it applies but is not known.
+
+### 8.1 Literature source entry (Phases 0 and 1)
+
+```
+### <slug>
+- cite: Family, G.; Family2, G. (Year). Title. Venue Vol(Issue):pages. doi:10.xxxx/yyyy
+- title-orig: <original-language title, if not English>
+- lang: <ISO 639-1 code>
+- type: journal | conference | thesis-phd | thesis-msc | report | standard | book | chapter | preprint | patent-expired | web | course | forum
+- tier: T1 | T2 | T3 | T4
+- copyright: PD | OL:<licence> | FR | PW | RW | BW
+- patent: pat:none-mentioned | pat:expired:<number>:<filing>:<grant>
+- read-copy: <URL actually read> (<publisher version | AAM | preprint | thesis repository>)
+- found: <YYYY-MM-DD> <service> "<query or snowball step>"
+- areas: <AREA>, <AREA>
+- summary: <2–5 lines, own words: the problem addressed and the contribution>
+- concepts: <terms, algorithm names, model names; include original-language terms>
+- inputs/outputs: <what the method or concept consumes and produces>
+- materials/conditions: <materials, voxel sizes, energies, part types, as stated>
+- reported-results: <accuracies, uncertainties, limits, as stated, with conditions; attributed, not judged>
+- stated-limitations: <limitations as stated by the authors>
+- training-data: <only for learned methods: what data, how much, labels needed>
+- implementations-mentioned: <code links or names given in the source>
+- follow-up: <DOIs or slugs of references or citing works worth chasing>
+```
+
+### 8.2 Standard entry (Phase 0; most are `PW`)
+
+```
+### <slug>
+- cite: <Body> <Number>:<Year> <Title> (edition, status: current | withdrawn | draft)
+- copyright: PW | FR | PD
+- scope: <own-words scope, from the publicly visible abstract or preview>
+- governs: <which process step or quantity it governs>
+- related: <superseded or superseding standards, national equivalents>
+- source-of-info: <URL of the public abstract or preview page>
+- purchase: <seller, price as shown, date checked>
+```
+
+### 8.3 Software entry (Phase 2)
+
+```
+### <name>
+- url: <project URL>; repo: <repository URL>; clone: clones/<dir> (if cloned)
+- what: <1–2 lines, own words>
+- licence: <SPDX> (file: <path>); extra-terms: <patent clause, CLA, notices, none>
+- version-checked: <version or commit> on <YYYY-MM-DD>; first-release: <year>; last-activity: <YYYY-MM-DD>
+- language/runtime: <...>; build: <...>
+- interfaces: CLI | library (<language bindings>) | GUI | service | Fiji plugin | ...
+- os: <stated platforms>; hardware: <GPU API (CUDA, OpenCL, Vulkan, Metal, SYCL), RAM/VRAM notes, as stated>
+- dependencies-of-note: <heavy or constraining dependencies>
+- packaging: <PyPI, conda-forge, Nix, Guix, Spack, Debian, Homebrew, container image, none>
+- reproducibility: <lock files, pinned dependencies, reproducible-build notes, known obstacles>
+- io-formats: <formats read and written>
+- algorithms: <algorithms implemented, linked to Phase 1 slugs where known; from code or docs>
+- training-data: <whether it needs training or pretrained weights; weight licence>
+- pipeline-stages: <stages it could contribute to; descriptive, not evaluative>
+- stated-constraints: <limits stated by the project>
+- found: <YYYY-MM-DD> <service> "<query>"
+```
+
+## 9. Logs and lists
+
+### 9.1 Provenance log (`<AREA>_log.md`, permanent)
+
+One line per event, appended in time order:
+```
+<YYYY-MM-DD> | <agent-id> | <service> | <query, snowball step or URL> | <hits> | <action and slugs>
+```
+Actions: `included`, `excluded`, `supplanted-by`, `blocked:<PW|RW|BW|429|403>`, `no-new`, `dup`.
+Start each session's block with a line naming the pass and the agent.
+This log is the clean-room audit trail and must be kept even after the temporary files are deleted.
+
+### 9.2 Snowballing
+
+- Backward: the references of included sources (Crossref `reference`, OpenAlex `referenced_works`).
+- Forward: works citing included sources (OpenAlex `filter=cites:<id>`).
+- Log every snowball step.
+
+### 9.3 Saturation
+
+- Each area runs in passes:
+  1. seed — reviews, surveys, standards, doctoral theses, textbooks, glossaries;
+  2. snowball — backward and forward citations;
+  3. language sweeps — German, Chinese, Japanese, Korean, French, Italian, Russian, Polish, Czech, Spanish, Portuguese,
+     and any other language the leads point to;
+  4. gap fill — topics named in sources but not yet covered.
+- An area is saturated when the last ten distinct queries or snowball steps returned almost nothing new and relevant
+  (under about 10 % new).
+- Record the saturation state and the evidence for it in the area digest and in `AREAS.md`.
+
+### 9.4 Exclusion log (`<AREA>_excluded.md`, temporary)
+
+One line per excluded item, so that no other agent tries to include it again:
+```
+<slug or DOI or URL> | <reason: patent-declared | active-patent | commercial-doc | use-restriction:<text> | out-of-scope:<why> | grey:<why>> | <date>
+```
+Do not record any content from an excluded item.
+Grep every `*_excluded.md` before including a new source.
+
+### 9.5 Access-blocked items
+
+In the area log, mark them `blocked:PW`, `blocked:RW` or `blocked:BW`, with the citation and a one-line reason why the item matters.
+Also give an importance hint: how many corpus sources cite it, whether it is a primary standard,
+whether there is no free alternative.
+The orchestrator compiles these into `PAYWALLED.md` (resources and services) and `MANUAL_DOWNLOADS.md` (free-to-read items).
+
+### 9.6 Ranking in `PAYWALLED.md` and `MANUAL_DOWNLOADS.md`
+
+Rank by benefit per unit of cost, and state the inputs to the ranking.
+Benefit considers how often the corpus cites it, how many areas it touches, whether it is a primary standard
+or definition, whether there is no free alternative, and its tier.
+Cost considers price, registration burden and access restrictions.
+This ranking is the only judgement allowed during research; it concerns access, not technical merit.
+
+## 10. Summary layers
+
+- L1 — source entry (§ 8).
+- L2 — topic digest: groups sources by topic and cross-references them.
+  Example: "beam hardening correction: linearisation [a, b], iterative polychromatic [c, d], dual-energy [e]".
+- L3 — area overview at the top of `<AREA>_digest.md`: the topics, coverage, gaps, open questions,
+  saturation state and terminology (including original-language terms).
+- L4 — phase overview (`P<n>_overview.md`), written by the orchestrator.
+
+Digests may group, cluster, cross-reference, list gaps and list open questions.
+Digests must not rank, recommend, judge fitness or pick winners.
+Report numbers as the sources state them, attributed and with their conditions.
+
+## 11. Translation
+
+- Keep the original-language citation and title; add an English title.
+- Write notes in English.
+- Write a full translation (`<slug>.en.md`) only when several agents or areas will need the details.
+  Mark it as a machine translation by the model, with the date.
+- Collect original-language technical terms in the digest's terminology section to help later searches.
+
+## 12. Tools available locally (checked 2026-11-08)
+
+`pdftotext`/`pdfinfo` (poppler 26.11), `mutool` 1.28, `qpdf` 12.4, `ocrmypdf` 17.13,
+`tesseract` 5.5 with all language packs, `exiftool` 13.55, `pandoc` 3.13, `python3` 3.13, `curl`, `jq`, `git`, `gh`.
+`uv` is not working (broken pyenv shim) and is not needed for research.
+The Bash tool cannot run a foreground `sleep`; pace requests by working through results between calls.
+
+## 13. Orchestration
+
+- The orchestrating session reads `STATUS.md` and `AREAS.md`, picks areas for the pass, and launches subagents.
+- One subagent per area per pass; areas can run in parallel.
+- Subagents write only their own per-area files and the shared download cache.
+- At the end of a pass the orchestrator:
+  - checks per-area files for rule violations (§ 4) and duplicates across areas;
+  - compiles `PAYWALLED.md` and `MANUAL_DOWNLOADS.md`;
+  - updates `AREAS.md` (status, saturation, new areas proposed by agents);
+  - writes or updates `P<n>_overview.md`;
+  - updates `README.md` and `STATUS.md`;
+  - may commit the markdown files to git as a checkpoint (never relied on).
+- New areas proposed by agents go into `AREAS.md` as `proposed`, with the reason.
+
+### 13.1 Subagent briefing template
+
+Paste this into the subagent prompt and fill in the angle brackets:
+
+```
+You are a research subagent for the project in /Users/done/src/ctm.
+Read PROJECT.md and RESEARCH_GUIDELINES.md in full before doing anything; they are binding.
+Your area: <AREA> — <area title>. Scope note: <scope line from AREAS.md>.
+Pass: <seed | snowball | language sweep: <languages> | gap fill>.
+Existing files for this area: <list or "none">. Read them first and do not duplicate entries.
+Before including any source, grep *_sources.md and *_excluded.md across the folder for its DOI or title.
+Write only to <AREA>_sources.md, <AREA>_digest.md, <AREA>_log.md, <AREA>_excluded.md,
+and to download/cache files named by slug (§ 7.3).
+Collect and document; do not rank, recommend or design. No code.
+Stop when the pass is complete, or the area is saturated (§ 9.3), or after about <N> sources in this pass.
+Finish by updating the L3 overview in <AREA>_digest.md, then reply with:
+counts (included / excluded / blocked / supplanted), saturation estimate, proposed new areas,
+and the most important blocked items.
+```
