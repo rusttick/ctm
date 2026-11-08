@@ -9,12 +9,12 @@ Areas may be added, merged or split at any time; record the change in the change
 
 | id    | area                                                                 | status |
 |-------|----------------------------------------------------------------------|--------|
-| P0-01 | FAI processes across industries                                      | todo   |
-| P0-02 | GD&T / GPS dialects and semantics                                    | todo   |
-| P0-03 | Input representations: CAD, PMI, characteristic definition           | todo   |
+| P0-01 | FAI processes across industries                                      | active |
+| P0-02 | GD&T / GPS dialects and semantics                                    | active |
+| P0-03 | Input representations: CAD, PMI, characteristic definition           | active |
 | P0-04 | CT volume and projection data formats and metadata                   | todo   |
-| P0-05 | Output and report formats                                            | todo   |
-| P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | todo   |
+| P0-05 | Output and report formats                                            | active |
+| P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | active |
 | P0-07 | CT metrology standards and performance verification                  | todo   |
 | P0-08 | X-ray physics and material limits                                    | todo   |
 | P0-09 | Reference objects and calibration artefacts                          | todo   |

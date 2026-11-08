@@ -2,8 +2,8 @@
 
 ## Current state (2026-11-08)
 
-- Phase: research guidelines written; waiting for the user's approval to start Phase 0.
-- Phase 0: not started.
+- Phase: Phase 0 started 2026-11-08 (B1 launched).
+- Phase 0: in progress (B1).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -15,7 +15,7 @@ Research continues until tokens run out; a new session resumes from here (§ 13.
 Pass bound: about 40 sources per area per pass (seed); later passes are bounded by their leads.
 
 Phase 0:
-- [ ] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
+- [>] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
 - [ ] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [ ] B3 snowball: B1 areas
 - [ ] B4 snowball: B2 areas
