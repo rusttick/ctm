@@ -9,17 +9,18 @@ Areas may be added, merged or split at any time; record the change in the change
 
 | id    | area                                                                 | status |
 |-------|----------------------------------------------------------------------|--------|
-| P0-01 | FAI processes across industries                                      | active |
-| P0-02 | GD&T / GPS dialects and semantics                                    | active |
-| P0-03 | Input representations: CAD, PMI, characteristic definition           | active |
-| P0-04 | CT volume and projection data formats and metadata                   | todo   |
-| P0-05 | Output and report formats                                            | active |
-| P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | active |
-| P0-07 | CT metrology standards and performance verification                  | todo   |
-| P0-08 | X-ray physics and material limits                                    | todo   |
-| P0-09 | Reference objects and calibration artefacts                          | todo   |
-| P0-10 | Defect taxonomies by material and process                            | todo   |
-| P0-11 | Reproducibility and long-term archival concepts                      | todo   |
+| P0-01 | FAI processes across industries                                      | pass:seed |
+| P0-02 | GD&T / GPS dialects and semantics                                    | pass:seed |
+| P0-03 | Input representations: CAD, PMI, characteristic definition           | pass:seed |
+| P0-04 | CT volume and projection data formats and metadata                   | active |
+| P0-05 | Output and report formats                                            | pass:seed |
+| P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | pass:seed |
+| P0-07 | CT metrology standards and performance verification                  | active |
+| P0-08 | X-ray physics and material limits                                    | active |
+| P0-09 | Reference objects and calibration artefacts                          | active |
+| P0-10 | Defect taxonomies by material and process                            | active |
+| P0-11 | Reproducibility and long-term archival concepts                      | active |
+| P0-12 | Digital quality infrastructure                                       | todo   |
 
 Scope notes:
 - P0-01: aerospace (AS9102, IAQG), automotive (PPAP/AIAG, VDA), medical device, defence, energy, rail,
@@ -47,6 +48,25 @@ Scope notes:
   assembly, electronics manufacture, and any others found); defect definitions, classification standards and acceptance criteria.
 - P0-11: reproducible builds, bit-for-bit reproducibility, provenance models (W3C PROV and others), software and data archival
   (OAIS, Software Heritage), digital preservation of measurement records; concepts only (tools are in P2-12).
+- P0-12: machine-readable certificates and quality documents: digital calibration certificates (DCC), D-SI units and uncertainty,
+  digital reference-material documents (DRMD), digital certificates of conformity (D-CoC), Asset Administration Shell quality
+  submodels, XML signing (XAdES/XML-DSig), persistent identifiers linking design, inspection and results data.
+  Proposed by P0-03, P0-05 and P0-06 in B1.
+
+Scope additions from B1 (for the snowball and gap-fill passes):
+- P0-01: FAI analogues in sectors that do not use the term (medical IQ/OQ/PQ process validation, nuclear commercial-grade
+  dedication, space MIP/MRR/EIDP, Russian first-lot qualification tests); model-based or digital FAI;
+  sectors not yet searched (shipbuilding, electronics/IPC, castings and forgings, additive build qualification,
+  semiconductor equipment, packaging).
+- P0-02: surface texture indications (ISO 21920, ISO 25178, legacy ISO 1302); process-specific tolerancing
+  (ASME Y14.8, ISO 8062, ISO 10135); legacy dialect editions found on old drawings and mapping between editions
+  (ANSI Y14.5M-1982, ASME Y14.5M-1994, older ISO 1101, DIN 7167, DIN ISO 2768).
+- P0-03: tessellated-only nominals (STL, 3MF, AMF) and how tolerances attach to them; drawing-practice standards and
+  vector drawing formats (ASME Y14.100, ISO 128, ISO 129-1, DXF, ISO 32000-2 / PDF/E, ECMA-363 U3D).
+- P0-05: industry forms not yet searched (rail ISO/TS 22163, nuclear, oil and gas, space ECSS, electronics IPC,
+  NDT report clauses for castings and welds, additive build reports).
+- P0-06: VDI/VDE 2617, DIN 1319, ISO 10012, ISO/TS 23165, ISO 14253-3/-4; task-specific and Bayesian uncertainty theses.
+- P0-07: accreditation and proficiency testing (ISO/IEC 17043, interlaboratory comparisons in general).
 
 ## Phase 1 — theoretical algorithms (draft; refine before Phase 1 starts)
 
@@ -120,3 +140,4 @@ Scope notes:
 ## Changelog
 
 - 2026-11-08: initial list created in the planning session.
+- 2026-11-08: after B1, added P0-12 (digital quality infrastructure) and scope additions for P0-01/02/03/05/06/07.

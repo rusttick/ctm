@@ -1,0 +1,67 @@
+# P0-05 — provenance log
+
+2026-11-08 | p0-05-seed-agent | - | pass: seed start | - | -
+2026-11-08 | p0-05-seed-agent | WebSearch | "SAE AS9102C first article inspection requirement 2023 forms" | 19 | leads; most hits vendor/customer pages (not used, § 4.3)
+2026-11-08 | p0-05-seed-agent | WebFetch | https://iaqg.org/tools/ | - | blocked:403 (site root returns 403 to automated client; BW)
+2026-11-08 | p0-05-seed-agent | curl | https://iaqg.org/wp-content/uploads/2020/02/9102_form_{1,2,3}.doc | 3 | included as9102-forms_iaqg_2020
+2026-11-08 | p0-05-seed-agent | WebSearch | (same query) BSI listing | 1 | included as9102c_sae_2023; blocked:PW — primary aerospace FAI standard, no free alternative for the Rev C text
+2026-11-08 | p0-05-seed-agent | WebSearch | "AIAG Production Part Approval Process PPAP manual edition Part Submission Warrant dimensional results" | 19 | leads only (supplier manuals, Scribd copies not used)
+2026-11-08 | p0-05-seed-agent | WebSearch | "AIAG PPAP 4th edition store price ..." | 18 | included ppap-4_aiag_2006; blocked:PW — primary automotive approval standard; PSW and dimensional results forms; no free official text
+2026-11-08 | p0-05-seed-agent | WebSearch | "VDA Band 2 Produktionsprozess- und Produktfreigabe PPF 2020 Deckblatt Formblätter Prüfergebnisse" | 15 | leads
+2026-11-08 | p0-05-seed-agent | curl | https://vda-qmc.de/wp-content/uploads/2026/01/VDA-2_Gelbband_7.-Auflage-2025.pdf | 1 | excluded (grey:use-restriction, DRM); file deleted; candidate for MANUAL_DOWNLOADS (free, human read)
+2026-11-08 | p0-05-seed-agent | curl | https://vda-qmc.de/wp-content/uploads/2024/03/VDA-QMC-White-Paper-VDA-2-24.pdf | 1 | used as source-of-info only; included vda2-ppf_vda_2026; blocked:PW — primary German automotive approval standard
+2026-11-08 | p0-05-seed-agent | grep | areas/*/sources.md "AS9102C" | 1 | dup as9102c_sae_2023 -> removed; P0-01 holds as9102c-first-article-inspection_sae_2023 (the blocked:PW line above is withdrawn as dup)
+2026-11-08 | p0-05-seed-agent | WebSearch | "QIF Results QIF Statistics information model measurement results NIST paper" | 10 | leads (NIST 2012 INCOM paper, NIST summit slides, qif3 browser)
+2026-11-08 | p0-05-seed-agent | GitHub API | orgs/QualityInformationFramework/repos | 7 | cloned qif-community (BSL-1.0)
+2026-11-08 | p0-05-seed-agent | clone | clones/github.com__QualityInformationFramework__qif-community schemas | - | included qif3-results-statistics-schema_dmsc_2018
+2026-11-08 | p0-05-seed-agent | OpenAlex | search "quality information framework metrology" | 15 | included qif-integrating-metrology_zhao_2012 (NIST copy); lead 10.1016/j.procir.2016.04.106 left for P0-03
+2026-11-08 | p0-05-seed-agent | WebFetch | https://www.iso.org/standard/38019.html | - | blocked:403 (iso.org bot wall)
+2026-11-08 | p0-05-seed-agent | WebSearch | "ISO 10303-219 dimensional inspection information exchange application protocol scope" | 10 | included iso-10303-219_iso_2007; blocked:PW — only STEP AP for inspection results; cited by qif-integrating-metrology_zhao_2012
+2026-11-08 | p0-05-seed-agent | WebSearch | "\"Dimensional Markup Language\" DML AIAG XML measurement results specification" | 10 | leads
+2026-11-08 | p0-05-seed-agent | curl | UNT End-of-Term archive id_ copy of NIST-AIAGDemonstratesMI.pdf | 1 | included metrology-interoperability-demo_rippey_2005 (PD)
+2026-11-08 | p0-05-seed-agent | WebSearch | (same query) DML spec | - | included dml-d23_aiag_2009; blocked:PW — legacy results format; low importance (superseded in practice by QIF per sources), no free text found
+2026-11-08 | p0-05-seed-agent | WebSearch | "DMIS 5.3 ANSI/DMIS 105.3 specification output file format download dmisstandard" | 19 | leads
+2026-11-08 | p0-05-seed-agent | WebFetch | https://qifstandards.org/download-dmis/ | 1 | blocked:RW — free DMIS 5.3 needs name/org/email; included dmis-5-3_dmsc_2016; primary spec for DMIS output; ISO 22093 PW alternative; also relevant to P0-03 (DMIS as input)
+2026-11-08 | p0-05-seed-agent | curl | corpora.tika.apache.org govdocs1 041213/041217 | 0 | DNS failure; not retried
+2026-11-08 | p0-05-seed-agent | grep | areas/*/sources.md "PPAP" | 1 | dup ppap-4_aiag_2006 -> removed; P0-01 holds ppap-4th-edition_aiag_2006 (blocked:PW line above withdrawn as dup)
+2026-11-08 | p0-05-seed-agent | WebSearch | "ISO/IEC 17025:2017 sample preview pdf standards.iteh.ai 7.8 reporting of results calibration certificates" | 20 | included iso-iec-17025_iso_2017 (blocked:PW — primary lab-report standard, cited across metrology; preview only), iso17025-78-crosswalk_nist_2018 (PD)
+2026-11-08 | p0-05-seed-agent | WebSearch | (same) law.resource.org copy of ISO/IEC 17025 | 1 | excluded (grey: incorporation-by-reference repost of a copyrighted standard)
+2026-11-08 | p0-05-seed-agent | WebSearch | "ILAC P14:09/2020 policy for measurement uncertainty in calibration pdf" | 10 | included ilac-p14-uncertainty-calibration_ilac_2020 (read via IAS mirror)
+2026-11-08 | p0-05-seed-agent | OpenAlex | search "digital calibration certificate" | 20 | leads: 10.3390/sci5010011, 10.1016/j.measen.2021.100282, 10.21014/actaimeko.v12i1.1402, 10.1016/j.measurement.2021.109611, 10.5194/jsss-13-71-2024
+2026-11-08 | p0-05-seed-agent | curl | https://www.mdpi.com/2413-4155/5/1/11/pdf | - | blocked:BW (MDPI 403) — Hackel et al. 2023 DCC end-to-end QI, OL:CC-BY, 55 citations, no alternative copy found (DOAJ lists only metadata); MANUAL_DOWNLOADS candidate
+2026-11-08 | p0-05-seed-agent | gitlab1.ptb.de | d-ptb/dcc/xsd-dcc | - | redirect to sign-in (RW); used gitlab.com mirror instead
+2026-11-08 | p0-05-seed-agent | gitlab.com API | groups/ptb%2Fdcc/projects | 5 | cloned xsd-dcc (LGPL-3.0); included dcc-xsd_ptb_2024
+2026-11-08 | p0-05-seed-agent | Acta IMEKO | https://acta.imeko.org/index.php/acta-imeko/article/download/1402/2777 | 1 | included dcc-industrial-application_nummiluikki_2023
+2026-11-08 | p0-05-seed-agent | Zenodo | records?q="Digital System of Units" | 4 | included dsi-guide_hutzschenreuter_2020 (2nd ed., CC-BY-4.0); 1st ed. 3522631 and Chinese 4003413 noted as versions
+2026-11-08 | p0-05-seed-agent | WebSearch | "ISO 10012 measurement management systems ... revision 2025 records metrological confirmation" | 18 | included iso-10012_iso_2026; blocked:PW — primary MMS standard (2026 edition supersedes 2003); vendor blog hits not used
+2026-11-08 | p0-05-seed-agent | WebFetch | standards.iteh.ai ISO 10012 catalog page | 0 | no-new (page body empty to client)
+2026-11-08 | p0-05-seed-agent | OpenAlex | search "AQDEF" | 3 relevant | AQDEF spec itself is vendor-published -> excluded commercial-doc (not fetched); journal/conference items recorded: measurement-devices-same-language_radeck_2017 blocked:BW (EDP Sciences 403), suitable-measurement-processes-valid-information_dietrich_2019 blocked:PW
+2026-11-08 | p0-05-seed-agent | OpenAlex | search "\"Q-DAS\" data format" | 10 | no-new
+2026-11-08 | p0-05-seed-agent | WebSearch | "ISO/IEC 17020:2012 inspection reports and inspection certificates clause 7.4 required content ILAC P15" | 21 | included iso-iec-17020_iso_2012 (blocked:PW — primary inspection-body standard), ilac-p15-iso17020-application_ilac_2020 (FR mirror); law.resource.org 17020 copy not used (same grey reason)
+2026-11-08 | p0-05-seed-agent | WebSearch | "Data Item Description DI-QCIC first article inspection report DID content format" | 18 | included test-inspection-report-did_dod_1997 (PD, UNT archive id_ copy); leads: NDIA 2024 MBSE slides on new FAI-data DID, DI-T-5329
+2026-11-08 | p0-05-seed-agent | curl+WebFetch | https://ndia.dtic.mil/wp-content/uploads/2024/systems/Wed_MBSE_1818999_Ismailov.pdf | 0 | blocked: DNS failure / connection refused (not a wall; retry later); lead: NDIA 2024 MBSE slides on a new DID with FAI data (OMG model-based acquisition)
+2026-11-08 | p0-05-seed-agent | eCFR API | versioner full title-21 part=820 and part=11 (2026-11-01) | 2 | included cfr21-part820-qmsr_fda_2026, cfr21-part11-electronic-records_fda_2026 (PD); note: API requires Accept-Encoding compression (documented requirement, not a block)
+2026-11-08 | p0-05-seed-agent | grep | areas/*/sources.md "21 CFR" | 1 | dup cfr21-part820-qmsr_fda_2026 -> removed; P0-01 holds qmsr-21cfr820_fda_2026 (library files kept for reuse)
+2026-11-08 | p0-05-seed-agent | WebSearch | "ISO 15708-3:2017 computed tomography operation and interpretation test report content clause" | 18 | included iso-15708-3_iso_2025; blocked:PW — CT NDT procedure standard, report clause unseen; iteh page is JS-rendered (no sample link found); overlap with P0-07 (todo)
+2026-11-08 | p0-05-seed-agent | WebSearch | "EN 10204:2004 inspection documents types ... digital material certificate EN 10168 XML schema CEN" | 17 | included en-10204_cen_2004; blocked:PW — primary European material-certificate standard; EN 10168 / digital certificate not covered by this query
+2026-11-08 | p0-05-seed-agent | WebSearch | "digital material certificate standard machine-readable inspection certificate EN 10168 2025 CEN workshop agreement steel XML" | 18 | included digital-reference-material-document_prellwitz_2025; leads: PTB D-CoC, EN 10168:2004 (PW, not yet entered), CEN SMART standards; s1seven.github.io EN10168 schema excluded (commercial vendor material)
+2026-11-08 | p0-05-seed-agent | WebFetch | https://www.dmet.ptb.de/d-coc | 1 | included digital-certificate-of-conformity_ptb_2026 (T3)
+2026-11-08 | p0-05-seed-agent | WebSearch | "IEEE 1636.1 ... ATML IEEE 1671 test results XML schema scope" | 10 | included ieee-1636-1-simica-test-results_ieee_2018; blocked:PW — adjacent-industry results format, low-medium importance
+2026-11-08 | p0-05-seed-agent | WebSearch | "Messprotokoll Koordinatenmesstechnik Richtlinie VDI/VDE 2617 Darstellung Messergebnisse Prüfbericht Inhalt" | 17 | no-new (only tables of contents; VDI/VDE 2617-2.4 annex A7 'Messprotokoll' noted as lead for P0-07)
+2026-11-08 | p0-05-seed-agent | OpenAlex | "first article inspection report automation" | 12 | no-new
+2026-11-08 | p0-05-seed-agent | OpenAlex | "inspection report generation coordinate measuring machine results" | 12 | no-new (planning papers; for P0-03/P1)
+2026-11-08 | p0-05-seed-agent | OpenAlex | "statement of conformity measurement report decision rule reporting" | 12 | included statements-conformity-laboratories_cop_2023
+2026-11-08 | p0-05-seed-agent | WebSearch | "首件检验 航空 标准 HB 首件鉴定 报告 表格 GJB 908" | 9 | included gjb-908-first-article-qualification_cmc_1990, hb-9102-aviation-fai_cac_2008 (both blocked:PW; no free text; medium importance for Chinese supply chains)
+2026-11-08 | p0-05-seed-agent | Copernicus JSSS | doi:10.5194/jsss-13-71-2024 | 1 | excluded (commercial-doc: architecture of a named vendor's calibration system)
+2026-11-08 | p0-05-seed-agent | curl | sciencedirect PDF for doi:10.1016/j.measen.2021.100282 | - | blocked:BW (Elsevier 403) — PDF/A-3 DCC solution (METAS authors), OA publisher licence; MANUAL_DOWNLOADS candidate
+2026-11-08 | p0-05-seed-agent | OpenAlex | filter title_and_abstract.search "quality information framework" | 30 | included qif-technology-survey_michaloski_2016 (NIST PD); dup-check: NIST IR 8102 and jres.124.036 already in P0-03; leads queued: 10.1016/j.aei.2020.101102, 10.24406/publica-7684, 10.1016/j.cad.2025.103860, MSc thesis hdl 1822/101353
+2026-11-08 | p0-05-seed-agent | Fraunhofer publica | doi:10.24406/publica-7684 | 1 | included qif-3d-measurement-metadata_geiger_2026 (CC-BY-NC-ND)
+2026-11-08 | p0-05-seed-agent | PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC13189002/ | 1 | included knowledge-graph-as-inspected_kwon_2020 (author manuscript)
+2026-11-08 | p0-05-seed-agent | GitHub API | repos/admin-shell-io/submodel-templates/contents/published (CC-BY-4.0) | 3 relevant | included idta-02049-quality-control-machining_idta_2025, idta-02032-inspection-documents-steel_idta_2025; "Digital Quality Documents Part 1" folder has no published PDF yet at depth checked
+2026-11-08 | p0-05-seed-agent | GitHub raw | IDTA 02065-1 Digital Quality Documents PDF | 1 | included idta-02065-digital-quality-documents_idta_2026
+2026-11-08 | p0-05-seed-agent | WebSearch | "ASME Y14.45 Measurement Data Reporting standard scope 2021" | 16 | included asme-y14-45-measurement-data-reporting_asme_2021; blocked:PW — the only dedicated GD&T measurement-data-reporting standard found; high importance, no free alternative
+2026-11-08 | p0-05-seed-agent | curl | https://www.asme.org/getmedia/48e248d9-17b4-40e4-82ff-fdc79607437e/Y14-45-2021_ToC.pdf | 1 | downloaded then deleted unread (DRM copy:no; grey) — human can read ToC
+2026-11-08 | p0-05-seed-agent | WebSearch | (EN 10168 results from the digital material certificate query) | - | included en-10168_cen_2004; blocked:PW — content list for steel certificates; medium importance
+2026-11-08 | p0-05-seed-agent | grep | areas/*/sources.md "ILAC-P14" | 1 | dup ilac-p14-uncertainty-calibration_ilac_2020 -> removed; P0-06 holds policy-uncertainty-calibration_ilac_2020 (added in parallel); library copy library/ilac-p14-uncertainty-calibration_ilac_2020.pdf kept
+2026-11-08 | p0-05-seed-agent | - | pass: seed complete | - | 38 entries (19 read, 19 blocked stubs: 15 PW, 3 BW, 1 RW), 6 excluded, 4 dups removed, 0 supplanted; not saturated (~4/10 last steps no-new)
+2026-11-08 | p0-05-seed-agent | - | correction to previous line | - | counts recomputed from sources.md: 38 entries = 20 read + 18 blocked stubs (14 PW, 3 BW, 1 RW)

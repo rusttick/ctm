@@ -110,6 +110,13 @@ How we use each category:
 - NC (non-commercial) and ND (no derivatives) licences restrict reuse of the text, not of the ideas.
   Include such sources with the `OL:` tag.
   Our paraphrased notes are not redistribution of the text.
+- Terms that only forbid reproducing, translating or republishing the text (e.g. the JCGM documents) are tagged `FR`;
+  reading the text and paraphrasing the methods is allowed.
+- A copy-protected (DRM) document whose notice forbids electronic processing is excluded (`use-restriction`),
+  even when it is free to read; the orchestrator lists it in `PAYWALLED.md` under "Human-read only".
+- Use only lawful copies.
+  Full texts of paywalled standards or papers found on document-sharing sites, unofficial reposts
+  or servers not authorised by the publisher are excluded (`grey:unauthorised copy`), even when public.
 
 ### 4.5 Open-source code
 
@@ -169,7 +176,21 @@ How we use each category:
 - GitHub anonymous REST API and web pages; `gh repo clone`.
 - WebSearch and WebFetch tools (general discovery; WebFetch returns a model summary, not raw text).
 
+Found by agents in Phase 0 batch B1 (2026-11-08):
+- Slovak government standards portal API (`normy.normoff.gov.sk/api/standard/?name=...`; `robots.txt` allows it):
+  scope text, edition, adoption and replaced editions for EN/ISO standards; free preview PDFs at `/norma/<id>/nahlad`.
+- NCBI efetch (`eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=...`), no key: NIST author manuscripts in PMC.
+- UNT End-of-Term web archive: raw archived files through `id_` URLs.
+- eCFR API: needs an `Accept-Encoding` compression header.
+- PTB GitLab: `gitlab1.ptb.de` redirects to a login page; the `gitlab.com/ptb` mirror is open.
+- `openstd.samr.gov.cn` lists GB/T standards, but its detail pages return an empty body to curl.
+- JSA webdesk and JISC (Japan) were down for maintenance on 2026-11-08 (JSA said it would reopen on 2026-11-11).
+
 Known problems:
+- Bot walls (403 or challenge pages) seen in B1: iso.org, webstore.ansi.org, sciencedirect.com, mdpi.com,
+  iopscience (serves some PDFs, then HTML), EDP Sciences, journals.pan.pl, journals.sagepub.com, europepmc.org PDFs,
+  iaqg.org, everyspec.com.
+  For ISO standards, use national store pages, ISO committee pages and the Slovak portal instead.
 - Semantic Scholar API: rate-limited (HTTP 429) without a key; a key needs registration → `PAYWALLED.md`.
 - NDT.net (iCT, DIR, WCNDT, ECNDT proceedings): returns 403 to automated clients → `BW`.
   Look for author copies elsewhere; otherwise add to `MANUAL_DOWNLOADS.md`.
@@ -244,8 +265,9 @@ Cross-area searches use globs such as `areas/*/sources.md` and `areas/*/excluded
 - `clones/` — cloned repositories (§ 5).
 
 Download procedure:
-1. Before downloading, check that `library/<slug>.pdf` does not already exist,
-   and grep `areas/*/sources.md` and `areas/*/excluded.md` for the DOI or title.
+1. Before downloading (not just before including), check that `library/<slug>.pdf` does not already exist,
+   and grep `areas/*/sources.md` and `areas/*/excluded.md` for the DOI, title and URL.
+   Never download or read an item another area has excluded.
 2. Download to `library/<slug>.pdf.part`, check it with `pdfinfo` (it may really be an HTML paywall page),
    then rename it to `library/<slug>.pdf`.
 3. Extract the text once to `library/<slug>.txt`, so other agents can read the text instead of the PDF.
@@ -323,8 +345,10 @@ One line per event, appended in time order:
 ```
 <YYYY-MM-DD> | <agent-id> | <service> | <query, snowball step or URL> | <hits> | <action and slugs>
 ```
-Actions: `included`, `excluded`, `supplanted-by`, `blocked:<PW|RW|BW|429|403>`, `no-new`, `dup`.
+Actions: `included`, `excluded`, `supplanted-by`, `blocked:<PW|RW|BW|429|403>`, `no-new`, `dup`, `correction`.
 Start each session's block with a line naming the pass and the agent.
+The log is append-only: never delete or edit earlier lines.
+To correct or withdraw an earlier line, append a `correction` line that refers to it.
 This log is the clean-room audit trail and must be kept even after the temporary files are deleted.
 
 ### 9.2 Snowballing
@@ -397,6 +421,9 @@ Report numbers as the sources state them, attributed and with their conditions.
 `tesseract` 5.5 with all language packs, `exiftool` 13.55, `pandoc` 3.13, `python3` 3.13, `curl`, `jq`, `git`, `gh`.
 `uv` is not working (broken pyenv shim) and is not needed for research.
 The Bash tool cannot run a foreground `sleep`; pace requests by working through results between calls.
+Throwaway helper scripts (download loops, JSON filters) are research tools, not project code.
+Keep them outside the project, in a per-area subfolder of the session scratchpad (e.g. `<scratchpad>/<AREA>/`),
+so parallel agents do not overwrite each other's scripts.
 
 ## 13. Orchestration
 
@@ -447,7 +474,8 @@ Paste this into the subagent prompt and fill in the angle brackets:
 ```
 You are a research subagent for the project in the current working directory (the project root).
 Read PROJECT.md and RESEARCH_GUIDELINES.md in full before doing anything; they are binding.
-Write about the subject matter only: no personal names, accounts or local paths in notes or search queries.
+Write about the subject matter only: no names, accounts or local paths of the people running this project
+in notes or search queries (authors' names in citations and literature queries are fine).
 Your area: <AREA> — <area title>. Scope note: <scope line from AREAS.md>.
 Pass: <seed | snowball | language sweep: <languages> | gap fill>.
 Your folder: areas/<AREA>/ (sources.md, digest.md, log.md, excluded.md).

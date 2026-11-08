@@ -1,0 +1,632 @@
+# P0-01 — FAI processes across industries — sources (L1)
+
+## Aerospace
+
+### as9102c-first-article-inspection_sae_2023
+- cite: SAE AS9102C:2023 Aerospace Series — First Article Inspection Requirements (Rev C, issued 2023-06-28, status: current; 22 pp.)
+- copyright: PW
+- scope: Sets requirements for performing and documenting First Article Inspection (FAI) of aerospace parts and assemblies.
+  The requirements add to, and do not replace, customer, statutory and regulatory requirements; statutory/regulatory requirements take precedence on conflict.
+  Public descriptions (reseller pages, encyclopaedia) state it defines FAI as a complete, independent, documented physical and functional inspection
+  verifying that prescribed production methods produce an acceptable item, and that it supplies the report forms:
+  Form 1 (part number accountability), Form 2 (product accountability: raw material, special processes, functional testing),
+  Form 3 (characteristic accountability, verification and compatibility evaluation), with characteristics uniquely identified on a ballooned drawing or 3D model.
+- governs: when FAI is required (new part, change in design, process, location, tooling, after lapse of production), full vs partial (delta) FAI,
+  required evidence, FAI report (FAIR) content and forms.
+- related: IAQG 9102 (international family); EN 9102:2024 (Europe, ASD-STAN/CEN); SJAC 9102 (Japan; see sjac-9102c-public-comment-draft_sjac_2023); earlier AS9102 (2000), AS9102A (2004), AS9102B (2014);
+  AS9100/EN 9100 (QMS clause 8.5.1.3 production process verification); AS9145 (APQP/PPAP, FAI is a Phase 4 deliverable).
+- source-of-info: https://www.dinmedia.de/en/standard/sae-as-9102c/370387133 ; https://knowledge.bsigroup.com/products/aerospace-series-first-article-inspection-requirements
+- purchase: DIN Media EUR 203.30 incl. VAT (EUR 190.00 excl.), checked 2026-11-08; SAE store page did not render; ANSI webstore HTTP 403.
+- found: 2026-11-08 WebSearch "SAE AS9102C first article inspection requirement standard"
+- areas: P0-01, P0-05
+
+### en-9102-2024-first-article-inspection_asdstan_2024
+- cite: EN 9102:2024 Aerospace series — First article inspection requirements (prepared by ASD-STAN, CEN; supersedes EN 9102:2015; status: current; national adoption by 2024-09; e.g. SIST EN 9102:2024, DIN EN 9102:2025-01 60 pp. DE/EN)
+- copyright: PW (publisher preview of front matter, scope and clauses 1–3 is free to read)
+- read-copy: https://cdn.standards.iteh.ai/samples/76081/618085a7b63c49819e71ececc24f5349/SIST-EN-9102-2024.pdf (publisher preview, 11 pp.; library/en-9102-2024-preview_cen_2024.pdf)
+- scope: Requirements for performing and documenting FAI; complementary to customer and statutory/regulatory requirements, which prevail on conflict.
+  Revision emphasises FAI planning, evaluation and re-accomplishment and aligns with EN 9100.
+  States it was written for aviation, space and defence but may be used by any sector needing a standardised FAI process.
+  Purpose (own words): verify and validate that product-realisation processes can produce characteristics meeting engineering/design requirements,
+  using a multi-disciplinary team; FAI is explicitly not a product-acceptance record (FAI verifies processes via the product;
+  absence of FAI does not mean nonconformance).
+  Applies to assemblies, sub-assemblies, detail parts including castings and forgings, and modified COTS/standard catalogue items, each with its own FAI;
+  flows down to suppliers that produce design characteristics and to special-process suppliers (who may report on a FAIR or a detailed certificate of conformance).
+  Not applicable (unless contracted) to development/prototype parts outside the first production run, unmodified COTS/catalogue items, or deliverable software
+  (these are listed in the assembly FAIR's part-number index).
+- governs: clause 4 structure (from the table of contents): 4.1 FAI planning, 4.2 part requirements, 4.3 digital product definition (DPD) requirements,
+  4.4 evaluation activities, 4.5 nonconformance handling, 4.6 partial FAI or re-accomplishment, 4.7 documentation, retained documented information;
+  Annex B (normative) Forms 1–3 with instructions.
+- definitions noted (own words): design characteristic = dimensional, visual, functional, mechanical and material features/properties that make up the design,
+  including in-process locating features (e.g. additive manufacturing, target-machined or as-cast/as-forged dimensions, weld/braze joint preparation)
+  and process-output material properties (coating thickness, hardness, conductivity);
+  ballooned document / ballooned design characteristic = every characteristic on drawings, purchase order or DPD given a unique sequential identifier;
+  baseline part number = configuration from the previous FAI to which a partial FAI refers;
+  designed tooling = product-specific tooling made to validate characteristics, the definition cites check fixtures and CMM programs as examples;
+  DPD = digital files disclosing requirements, e.g. 3D model with reduced 2D sheets, or 3D model with characteristics as text;
+  FAI = planned, complete, independent, documented inspection/verification that prescribed production processes produced a conforming item;
+  "independent" is explained as mitigating measurement error: verifier differs from producer, operator self-verification is not independent,
+  and verification equipment should differ from production equipment;
+  first production run = initial group of one or more parts from the planned production process;
+  multiple characteristics = identical characteristics at several locations defined once (e.g. "4 places");
+  attribute data = conform/not-conform appraisal.
+- related: SAE AS9102C (Americas), SJAC 9102 (Japan; see sjac-9102c-public-comment-draft_sjac_2023), IAQG 9102 family; normative reference ISO 9000; IAQG online dictionary.
+- source-of-info: https://standards.iteh.ai/catalog/standards/cen/7e1ac91d-1dd8-4d8d-b376-59609c61fd75/en-9102-2024 ; https://www.dinmedia.de/de/norm/din-en-9102/377807227
+- purchase: not priced in the checked pages (iTeh catalogue, DIN Media); checked 2026-11-08.
+- found: 2026-11-08 WebSearch "EN 9102:2024 aerospace series first article inspection requirements ASD-STAN"
+- areas: P0-01, P0-05, P0-03
+
+### en-9100-aerospace-qms_iaqg_2018
+- cite: EN 9100:2018 / SAE AS9100D (2016) / SJAC 9100 — Quality management systems — Requirements for aviation, space and defence organizations (IAQG 9100 Rev D; status: current as cited by the sources read; revision status not checked)
+- copyright: PW
+- scope: Aerospace sector QMS built on ISO 9001:2015. Clause 8.5.1.3 "production process verification" requires production-process verification activities
+  (per fai-in-production-activity_rusu_2019) that can be met by an FAI on a representative item from the first production run; 9102 is one means of compliance, not mandatory for 9100
+  (per 9102-faq-japanese_jaqg_2015, answer F2, Rev C era equivalent of former 7.5.1.1). Also covers key characteristics, special processes, configuration management and counterfeit-part prevention.
+- governs: the QMS requirement that FAI implements in aerospace; EN 9102 and EN 9145 are aligned to it.
+- related: ISO 9001:2015; EN 9102:2024 / AS9102C / SJAC 9102C; EN 9145; EN 9103 / AS9103 (variation management of key characteristics).
+- source-of-info: secondary statements in fai-in-production-activity_rusu_2019 and 9102-faq-japanese_jaqg_2015; certification-body blog pages found by search not used (§ 4.3, grey).
+- purchase: not checked.
+- found: 2026-11-08 WebSearch "EN 9100:2018 AS9100D 8.5.1.3 production process verification first article inspection standard page"
+- areas: P0-01
+
+### en-9145-apqp-ppap-aerospace_asdstan_2018
+- cite: EN 9145:2018 / BS EN 9145:2018 / SAE AS9145 (2016) Aerospace series — Requirements for Advanced Product Quality Planning and Production Part Approval Process (status: current per BSI 2026-11-08)
+- copyright: PW
+- scope: Requirements for performing and documenting APQP and PPAP in aviation, space and defence; complementary to contractual and statutory requirements, which prevail on conflict.
+  APQP is described as running from initial product needs through product definition, production planning, product and process validation (PPAP),
+  product use and post-delivery service. Designed to work together with EN 9100, EN 9102 (FAI), EN 9103 (variation management of key characteristics) and EN 9110.
+  The encyclopaedia entry on FAI states FAI is a Phase 4 (product and process validation) deliverable of AS9145 APQP/PPAP.
+- governs: phase-gated planning that leads to FAI and part approval in aerospace; PPAP package content (details not in public pages).
+- related: AIAG PPAP 4th ed. and APQP (automotive origin); EN 9102 / AS9102; EN 9103 / AS9103; IAQG SCMH 9145 guidance (registration needed).
+- source-of-info: https://knowledge.bsigroup.com/products/aerospace-series-requirements-for-advanced-product-quality-planning-and-production-part-approval-process ;
+  https://standards.iteh.ai/catalog/standards/cen/3a130703-e988-4bf3-b37a-e1f889793361/en-9145-2018
+- purchase: price not shown on BSI page; checked 2026-11-08.
+- found: 2026-11-08 WebSearch "EN 9145 APQP PPAP aerospace standard preview iteh"
+- areas: P0-01, P0-05
+
+### first-article-inspection_wikipedia_2026
+- cite: Wikipedia contributors (2025, last edit 2025-11-16). First article inspection. English Wikipedia. https://en.wikipedia.org/wiki/First_article_inspection (oldid 1322413755)
+- type: web
+- tier: T4
+- copyright: OL:CC-BY-SA-4.0
+- read-copy: https://en.wikipedia.org/wiki/First_article_inspection (library/first-article-inspection_wikipedia_2026.html)
+- found: 2026-11-08 PROJECT.md footnote
+- areas: P0-01
+- summary: Short, flagged-for-quality article. Describes FAI as production-validation of a new or modified process, done by the supplier and reviewed by the purchaser,
+  on the first part or a sample from the first batch, usually as a purchase-order requirement, possibly by a subcontracted metrology lab.
+  Lists purposes: check drawings reflect design changes, verify every process parameter (not only critical dimensions), verify tooling, verify production capability.
+  Distinguishes First Article Test (FAT, special tests often at third-party labs) from FAI.
+  Names AS9102 / EN 9102 / SJAC 9102 and Forms 1–3; mentions characteristic identification by grid zone on 2D sheets or by coordinates on 3D models; links FAI to AS9145 Phase 4 and to PPAP.
+- concepts: FAI, FAIR, First Article Test (FAT), ballooned drawing, Form 1/2/3, enhanced (digital) FAI, SJAC 9102.
+- stated-limitations: article carries "needs more citations" and "essay-like" warnings (2017).
+- follow-up: DCMA "First Article and Production Lot Testing" guidance; Pennella (2006) Managing Contract Quality Requirements (ASQ, pp. 48–49);
+  Bowman (1996) TRB procurement specification guidelines for mass transit vehicle window glazing (rail transit FAI); German/French/Persian language versions.
+
+## Defence and government procurement
+
+### far-subpart-9-3-first-article_gsa_2026
+- cite: US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contractor Testing (Sept 1989; Alt I Jan 1997; Alt II Sept 1989) and 52.209-4 First Article Approval — Government Testing. Text as published on acquisition.gov, read 2026-11-08.
+- type: standard (regulation)
+- tier: T1
+- copyright: PD
+- read-copy: https://www.acquisition.gov/sites/default/files/current/far/compiled_html/subpart_9.3.html ; https://www.acquisition.gov/far/52.209-3 (library/far-subpart-9-3-first-article_gsa_2026.txt, library/far-52-209-3-first-article-contractor-testing_gsa_2026.txt)
+- found: 2026-11-08 WebSearch "DCMA first article testing guidebook FAR 52.209-3 52.209-4 first article approval"
+- areas: P0-01, P0-05
+- summary: Government-procurement form of first article approval: a contractual gate showing the contractor can supply product meeting all acceptance requirements.
+  Before requiring it the contracting officer weighs cost/delivery impact, risk of omitting it, and cheaper alternatives.
+  Typical triggers: product not previously supplied; changes in processes or specifications since earlier supply; production discontinued for an extended period;
+  in-service problem with earlier product; performance-specification products; need for an approved first article as a manufacturing standard.
+  Normal exceptions: R&D, items needing qualification before award (qualified products lists), commercial-market items, fully detailed specifications (unless novel/exacting).
+  Solicitation must state the characteristics the first article must meet, the tests, and the data required in the first article test report;
+  outcomes are approval, conditional approval (with required actions) or disapproval (with reasons, and retest/resubmission at contractor cost).
+  Clause 52.209-3: contractor tests a stated number of units of a lot/item, notifies the government in advance so tests can be witnessed, submits a marked
+  "First Article Test Report"; approved first article may be delivered as part of the quantity if not consumed by tests;
+  production before approval is at contractor risk (Alt II allows authorised early production); Alt I requires first article and production at the same facility;
+  waiver possible when identical or similar supplies were previously accepted.
+- concepts: first article testing and approval, first article test report, conditional approval, disapproval, waiver, manufacturing standard, same-facility requirement, government witness.
+- inputs/outputs: contract technical requirements and tests -> first article(s) + first article test report -> approval decision.
+- stated-limitations: the site notes an ongoing "FAR Overhaul"; text may change; agency supplements (DFARS, DLAD, NFS, etc.) add their own rules.
+- follow-up: DFARS 209.3 / DLAD first article provisions; DCMA first article guidance; MIL-HDBK/MIL-STD documents on first article and production lot testing; NASA NFS.
+
+### mfc-quality-fai-guidebook_lockheed_2024
+- cite: Lockheed Martin Missiles and Fire Control (2026 edition, Rev G). MFC Supplier First Article Inspection Guidebook. 32 pp. Cleared for public release. https://www.f35.com/content/dam/lockheed-martin/eo/documents/suppliers/mfc/mfc-quality-fai-guidebook.pdf
+- type: report (prime-contractor supplier guidance; states it is reference only, not contractually binding)
+- tier: T3
+- copyright: FR (all rights reserved; "cleared for public release"; no use restriction beyond standard copyright found)
+- read-copy: URL above (publisher version; library/mfc-quality-fai-guidebook_lockheed_2024.pdf)
+- found: 2026-11-08 WebSearch "IAQG SCMH 9102 first article inspection guidance material"
+- areas: P0-01, P0-05
+- summary: Defence prime's interpretation of AS9102 for its supply chain (purchase-order text notes invoke FAI; FAI report must be approved before shipment).
+  Gives pre-planning checklist (repeatable process/tooling, released engineering at PO revision, FAI part from first production run and not a qualification unit,
+  certificates of conformance for all parts-list items, 100 % of drawing characteristics, notes and embedded specifications verified, approved special processors,
+  flow-down to sub-tiers, baseline process change control).
+  Equipment: each characteristic must list calibrated measuring equipment/method with sufficient accuracy; gauge R&R advised for close tolerances; reviewer may reject
+  if not confident a valid repeatable measurement is obtainable.
+  Models supplied by the customer must be used at the stated revision; a "reference model" is not used for manufacture or acceptance.
+  Partial FAI triggers listed: design change; change of manufacturing source, process, inspection method, location, tooling, material; change to NC programs
+  or translation to other media; natural or man-made event affecting the process; implementation of a corrective action from a previous FAI; break in production
+  longer than contractually specified (production = activity that changes the state of material).
+  Worked example of ballooning a top-assembly and sub-assembly drawing and filling Forms 1–3; list of common rejection causes
+  (unmeasured dimensions in notes, "OK" instead of actual values, wrong tolerance from title-block defaults, wrong revisions, missing multiple actuals for "n places",
+  visual method used for a dimension, missing certificates, unsigned forms, special-process class mismatch).
+- concepts: FAI plan, ballooning (or sheet/zone referencing), multiple actuals, partial/delta FAI, "not complete" FAI status, corrective action closure,
+  source inspection, mandatory inspection points, special process, variables vs attribute data, certificate of conformance, acceptance tooling approval, gauge R&R.
+- inputs/outputs: PO + released drawing/model-based data set + specifications + material certs -> ballooned drawing + Forms 1–3 + supporting evidence -> approval to ship.
+- stated-limitations: business-unit specific; refers to internal PO text notes not public.
+- follow-up: other prime/supplier FAI guides (aerospace engines, airframers, land systems) for comparison of trigger lists and per-feature recording rules.
+
+## Automotive
+
+### ppap-4th-edition_aiag_2006
+- cite: AIAG (2006). Production Part Approval Process (PPAP), 4th edition (product code PPAP-4; 2nd printing incorporates the July 2006 errata and is stated to be technically equivalent; status: current per AIAG store 2026-11-08). Southfield MI: Automotive Industry Action Group.
+- copyright: PW
+- scope: AIAG describes PPAP as the automotive standard for showing that a supplier understands the customer's engineering design record and specification requirements
+  and that the manufacturing process can consistently produce conforming product during an actual production run at the quoted production rate;
+  it sets the minimum documentation a supplier submits for approval to ship production quantities. Applies to production parts, service parts,
+  production and bulk materials (per secondary description in hermans 2013).
+- governs: PPAP elements (18 commonly listed), submission levels 1–5 with Part Submission Warrant (PSW) at every level, dimensional results, initial process studies,
+  reasons for submission, customer notification of changes; complements APQP, Control Plan, FMEA, MSA and SPC manuals (AIAG "core tools").
+- related: AIAG APQP 3rd ed. (2024) and Control Plan 1st ed. (2024) (per a secondary listing, not verified on AIAG pages); AIAG Service PPAP (SVPPAP-1, supplement);
+  IATF 16949:2016 (clause 8.3.4.4 product approval process); VDA Band 2 (German PPA); SAE AS9145 (aerospace adaptation).
+- source-of-info: https://www.aiag.org/training-and-resources/manuals/details/PPAP-4 ; errata sheet https://www.aiag.org/docs/default-source/training-and-resources/errata-documents/ppap4erratasheet_july06.pdf
+- purchase: AIAG hard copy or single-user e-document USD 60 member / 177 non-member; corporate subscription USD 1,700 / 2,800; translations in Chinese, German, Japanese, Korean, Portuguese, Spanish, Thai; checked 2026-11-08.
+- found: 2026-11-08 WebSearch "aiag.org store PPAP-4 Production Part Approval Process 4th edition"
+- areas: P0-01, P0-05
+
+### new-product-development-ppap-approach_hermans_2013
+- cite: Hermans, J. E.; Liu, Y. (2013). Quality Management in the New Product Development: a PPAP Approach. Quality Innovation Prosperity 17(2):37–51. doi:10.12776/qip.v17i2.150
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY (per OpenAlex best OA location)
+- read-copy: https://www.qip-journal.eu/index.php/QIP/article/download/150/207 (publisher version; library/new-product-development-ppap-approach_hermans_2013.pdf)
+- found: 2026-11-08 OpenAlex search "production part approval process"
+- areas: P0-01
+- summary: Literature review plus qualitative three-supplier case study (power electronics, mechanics, plastic moulding) of introducing AIAG-style PPAP in a non-automotive
+  company's new product development. Lists and explains the 18 PPAP elements in own words from AIAG (2006).
+  Notes that the dimensional results element lists every ballooned characteristic with specification, result and OK/NOK and that usually at least six pieces are reported
+  per product/process combination; initial process studies show SPC for critical characteristics; checking aids include tool calibration and dimensional report of the aid.
+  Case firms selected a subset of elements (process flow, PFMEA, control plan, dimensional report, material/performance tests, capability test, appearance approval,
+  samples, master sample, PSW) according to supplier size and resources.
+- concepts: PPAP elements (design records, authorised engineering change documents, engineering approval, DFMEA, process flow diagram, PFMEA, control plan, MSA,
+  dimensional results, material/performance test records, initial process studies, qualified laboratory documentation, appearance approval report (AAR),
+  sample production parts, master sample, checking aids, customer-specific requirements, PSW); PPAP level chosen per supplier.
+- reported-results: qualitative; suppliers reported improved communication on critical characteristics and drawings; concerns over workload and lack of PPAP know-how.
+- stated-limitations: small qualitative sample (three suppliers, one buyer).
+- follow-up: tools-of-product-quality-planning-ppap 2022 (doi:10.5604/01.3001.0016.2591); MATEC 2018 APQP in aerospace (doi:10.1051/matecconf/201817808013).
+
+## Medical devices
+
+### qmsr-21cfr820_fda_2026
+- cite: US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effective 2026-02-02); eCFR text as of 2026-11-01.
+- type: standard (regulation)
+- tier: T1
+- copyright: PD
+- read-copy: https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-21.xml?part=820 (library/qmsr-21cfr820_fda_2026.xml/.txt)
+- found: 2026-11-08 eCFR versioner API, part 820 (search for medical-device equivalent of FAI)
+- areas: P0-01, P0-11
+- summary: The US device QMS rule now incorporates ISO 13485:2016 by reference (820.7) for the core QMS, with ISO 9000:2015 clause 3 for terms (820.3).
+  820.10 requires a documented QMS complying with ISO 13485 plus listed US rules (UDI under part 830, traceability under part 821, adverse-event reporting part 803);
+  design and development controls (ISO 13485 clause 7.3) apply to class II/III and listed class I devices. 820.35 adds record content for complaints, servicing and UDI;
+  820.45 adds labelling and packaging inspection records. The text itself contains no "first article" term:
+  in this regime the production-start evidence is carried by ISO 13485 design transfer (7.3.8), process validation where output cannot be fully verified (7.5.6),
+  and product monitoring/measurement and release records (8.2.6) (clause numbers per ISO 13485 table of contents; content PW).
+- concepts: QMSR, incorporation by reference, medical device file, design and development, process validation, UDI, records control.
+- stated-limitations: FD&C Act definitions and requirements override ISO 13485 where they conflict.
+- follow-up: GHTF/SG3/N99-10:2004 process validation guidance (blocked BW); FDA QMSR inspection approach; ISO 13485 clause 7.5.6.
+
+### iso-13485-medical-devices-qms_iso_2016
+- cite: ISO 13485:2016 Medical devices — Quality management systems — Requirements for regulatory purposes (3rd edition, 2016-03; status: current per resellers 2026-11-08; adopted in EU as EN ISO 13485:2016+A11:2021)
+- copyright: PW
+- scope: QMS requirements for organisations that must show they consistently provide medical devices and related services meeting customer and regulatory requirements,
+  across life-cycle stages (design, production, storage, distribution, installation, servicing) and for their suppliers; non-applicable clauses must be justified.
+- governs: for FAI-like evidence: design transfer, validation of production processes whose output cannot be verified by later monitoring or measurement
+  (incl. software used in production), monitoring and measurement of product with release authority recorded, records retention for device lifetime.
+- related: 21 CFR 820 QMSR (incorporates it); ISO 9001; GHTF/SG3/N99-10 process validation guidance (IQ/OQ/PQ); ISO/TR 80002-2 (validation of software for QMS).
+- source-of-info: https://iteh.es/catalog/standards/iso/7924095b-e1e7-4fdd-8a12-166c94d0662c/iso-13485-2016 ; https://evs.ee/en/iso-13485-2016 (iso.org returned 403)
+- purchase: not checked (iso.org blocked); resellers list it.
+- found: 2026-11-08 WebSearch "standards.iteh.ai ISO 13485:2016 medical devices quality management systems requirements for regulatory purposes"
+- areas: P0-01
+
+## Automotive (continued)
+
+### iatf-16949-automotive-qms_iatf_2016
+- cite: IATF 16949:2016 Quality management system requirements for automotive production and relevant service parts organizations (1st edition, October 2016; cancels and replaces ISO/TS 16949:2009; status: current 2026-11-08). International Automotive Task Force.
+- copyright: PW
+- scope: Automotive sector supplement to ISO 9001:2015 (used together with it); applies to sites making production and service parts; IATF keeps ISO liaison status for alignment with ISO 9001.
+- governs (clause titles per public FAQ document): 8.3.4.4 product approval process (customer-recognised approval such as PPAP or PPA); 8.5.1.3 verification of job set-ups
+  (first-off/last-off part validation where applicable, with records); 8.5.6.1.1 temporary change of process controls (revalidation when primary control restored);
+  8.6.2 layout inspection and functional testing (layout inspection = complete measurement of all product dimensions on the design record); 9.2.2.4 product audit;
+  7.1.5 measurement system analysis and laboratory requirements.
+- related: ISO 9001:2015; AIAG PPAP; VDA Band 2 (recorded in P0-05 as vda2-ppf_vda_2026); iatf-16949-faqs_iatf_2026.
+- source-of-info: https://www.iatfglobaloversight.org/iatf-169492016/about/
+- purchase: sold via AIAG, VDA QMC and national bodies; price not checked 2026-11-08.
+- found: 2026-11-08 WebSearch "IATF 16949 sanctioned interpretations FAQ pdf iatfglobaloversight 8.5.1.3 verification of job set-ups"
+- areas: P0-01
+
+### iatf-16949-faqs_iatf_2026
+- cite: International Automotive Task Force (2026). IATF 16949:2016 — Frequently Asked Questions (FAQs 1–31, FAQ 31 revised June 2026). 29 pp. https://www.iatfglobaloversight.org/wp/wp-content/uploads/2026/06/IATF-16949-FAQs_June-2026.pdf
+- type: report (standard-owner interpretation)
+- tier: T1
+- copyright: FR
+- read-copy: URL above (issuer PDF, not encrypted; library/iatf-16949-faqs_iatf_2026.pdf)
+- found: 2026-11-08 WebFetch iatfglobaloversight.org FAQ page
+- areas: P0-01
+- summary: Official explanations of existing IATF 16949 requirements. Relevant items:
+  FAQ 21 — layout inspection is only the complete dimensional measurement against the design record (no performance or material tests);
+  product requalification normally means full revalidation to product approval (PPAP or PPA) and exceeds a layout inspection; functional testing covers performance/material;
+  layout-inspection frequency is set by the organisation where the customer does not define it, and ongoing layout inspection is defined in the control plan.
+  FAQ 22 — product audit may cover dimensional, functional and material requirements, packaging and labelling, at risk-based frequency (e.g. VDA 6.5 approach).
+  FAQ 23 — first-off/last-off part validation (8.5.1.3) is done only where applicable/appropriate; no records needed where not performed.
+  FAQ 17 — alternative process controls: when used, revalidate when the primary control is restored.
+- concepts: layout inspection (complete dimensional measurement of all design-record dimensions), product requalification, first-off/last-off validation, product audit, alternative process control.
+- follow-up: IATF 16949 Sanctioned Interpretations (iatfglobaloversight.org SI page); customer-specific requirements of OEMs (public CSR documents).
+
+## Energy and nuclear
+
+### model-authorized-product-realization_snl_2018
+- cite: Sandia National Laboratories; Kansas City National Security Campus (2018). Model Authorized Product Realization (MAP-R) Analysis. Report SAND2018-14160, Unlimited Release, December 2018. 104 pp. OSTI 1761370.
+- type: report
+- tier: T2
+- copyright: FR (DOE/NNSA contractor report, unlimited release; standard DOE disclaimer)
+- read-copy: https://www.osti.gov/servlets/purl/1761370 (OSTI full text; library/model-authorized-product-realization_snl_2018.pdf, text via mutool)
+- found: 2026-11-08 OSTI API q="first article inspection"
+- areas: P0-01, P0-03
+- summary: Workload/time study comparing a drawing-based with a model-based (3D model as authority) product-realisation flow at two suppliers of the US nuclear security enterprise,
+  covering design, manufacturing planning, machining, CMM, in-process inspection, first article inspection and source inspection.
+  Describes FAI as done by the supplier with supplier equipment, measuring all indicated features from the measurement sheet on a sample of parts;
+  the subsequent source inspection by the customer's inspector selects a subset of measurements, reviews how the FAI measurements were made, tries to reproduce them
+  and sometimes measures by an alternate method; FAI findings lead to changes in manufacturing procedures and re-runs.
+  Reports little difference in FAI effort between drawing-based and model-based flows apart from the reference material used (drawing vs 3D model viewer with CMM data).
+- concepts: model-based definition (MBD), part-centric vs drawing-centric product realisation, first article inspection, source inspection, measurement sheet, CMM.
+- reported-results: workload models per activity (figures 4-38 to 4-42); FAI workload similar for both flows.
+- stated-limitations: case study at two suppliers; commercial manufacturing-execution software used (named in source; not recorded here).
+- follow-up: model-based FAI / digital thread literature (NIST MBE, QIF) — likely overlaps P0-03.
+
+### ip-43004-commercial-grade-dedication_nrc_2023
+- cite: US Nuclear Regulatory Commission (2023). NRC Inspection Manual, Inspection Procedure 43004 — Inspection of Commercial-Grade Dedication Programs (change notice 2023). https://www.nrc.gov/reading-rm/doc-collections/insp-manual/changenotices/2023/ip43004.docx
+- type: report (regulator inspection procedure)
+- tier: T2
+- copyright: PD
+- read-copy: URL above (library/ip-43004-commercial-grade-dedication_nrc_2023.docx/.txt)
+- found: 2026-11-08 WebSearch "\"first article\" inspection nuclear power NRC NUREG OR \"NQA-1\" OR \"commercial grade dedication\""
+- areas: P0-01
+- summary: Nuclear-sector analogue of first-article acceptance for safety-related use of commercial items under 10 CFR 50 Appendix B and 10 CFR 21.
+  A documented technical evaluation identifies the item's critical characteristics (those whose verification gives reasonable assurance of the safety function);
+  items whose critical characteristics cannot be verified cannot be dedicated. Four acceptance methods:
+  (1) special tests and inspections after receipt (documented plan listing tests, methods, acceptance criteria and results; visual, dimensional, electrical, mechanical checks;
+  calibrated equipment, qualified personnel; sampling per recognised standards with a documented basis — homogeneity, complexity, lot/batch and heat traceability);
+  (2) commercial-grade survey of the supplier's controls of specific critical characteristics; (3) source verification by witnessing with hold points where characteristics cannot
+  be verified on the finished item; (4) acceptable supplier/item performance record. Results of each method are documented.
+- concepts: commercial-grade dedication (CGD), critical characteristics, technical evaluation, acceptance methods 1–4, source verification, hold points, lot/batch homogeneity, heat traceability.
+- follow-up: ASME NQA-1 (PW); EPRI 3002002982 (CGD guideline; likely RW/PW); EPRI NP-5652, TR-102260; NRC Regulatory Guide 1.164 (dedication) and RG 1.28 (NQA-1 endorsement).
+
+## Rail
+
+### iso-22163-railway-qms_iso_2023
+- cite: ISO 22163:2023 Railway applications — Railway quality management system — ISO 9001:2015 and specific requirements for application in the railway sector (1st edition as International Standard, 2023-07; amended by ISO 22163:2023/Amd 1:2024; replaces ISO/TS 22163:2017; basis of IRIS Certification Rev. 04)
+- copyright: PW
+- scope: Railway-sector QMS requirements on top of ISO 9001:2015 for organisations supplying rolling stock, signalling and components; certification-body pages describe it as
+  including initial sampling (first article inspection) among the rail-specific requirements.
+  Definition (from the EU Agency for Railways terminology collection, quoting ISO 22163:2023): FAI = set of inspection and verification activities to validate a production process.
+  Secondary descriptions (IRIS guideline copies, not read) place the FAI process requirement in clause 8.9 of ISO/TS 22163 (formerly IRIS clause 7.9 / 7.5.8): a documented process to inspect
+  and document a representative item from the first serial run of a new part, or after a change that invalidates a previous FAI, optionally followed by a
+  "first mounting inspection" on the installed product to check interfaces not verifiable at FAI.
+- governs: FAI process (railway), first mounting inspection, project management and configuration management requirements for rail suppliers.
+- related: ISO 9001:2015; IRIS Certification rules Rev. 04 (UNIFE); IRIS Guideline 2 on FAI (2012; circulated on document-sharing sites only, not used); EN 15085 (welding of railway vehicles).
+- source-of-info: https://www.era.europa.eu/era-railway-terminology-collection/firstarticleinspection(fai)/term/international_standard (release 2024-12-01);
+  https://qualityaustria.com/en/product-groups/transport/railway-industry-iris-international-railway-industry-standard-iso-ts-22163
+- purchase: not checked (iso.org 403).
+- found: 2026-11-08 WebSearch "ISO/TS 22163 railway first article inspection FAI requirement clause IRIS"
+- areas: P0-01
+
+## Space
+
+### ecss-q-st-20c-rev2-quality-assurance_ecss_2018
+- cite: ECSS-Q-ST-20C Rev.2 (2018-02-01) Space product assurance — Quality assurance. Noordwijk: ESA Requirements and Standards Division for ECSS. 68 pp. (cancels and replaces Rev.1 of 2013-03-01; status: current at download)
+- type: standard
+- tier: T1
+- copyright: FR (© ESA for the members of ECSS; free download from ecss.nl without login; PDF permits print and copy)
+- read-copy: https://ecss.nl/wp-content/uploads/2018/06/ECSS-Q-ST-20C-Rev.2(1February2018).pdf (issuer; library/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.pdf)
+- found: 2026-11-08 WebSearch "ECSS-Q-ST-20C quality assurance \"first article inspection\" space EN 9102"
+- areas: P0-01
+- summary: European space QA requirements for suppliers. The term "first article inspection" does not occur in the text; the space-sector production-start and acceptance
+  controls are instead: planning of inspections and tests at points of maximum assurance; inspection of all critical characteristics per the critical-item control programme;
+  operator self-inspection not sufficient for critical characteristics; mandatory inspection points (MIPs) agreed with the customer, selected by criteria
+  (irreversible next step, inaccessible later, critical processes, failure history, tests the supplier cannot do, destructive verification, marginal sub-tier history, final inspection),
+  with notice, identifier, procedure reference and location in the flow chart; inspection/test status identification throughout; delivery review board (DRB) and
+  end item data package (EIDP) for acceptance.
+  Clause 5.5.2 requires a Manufacturing Readiness Review (MRR) before making the qualification model and the first flight-standard product of each batch,
+  reviewing product definition differences from the qualification model, documentation status, process verification status, risk dispositions,
+  availability and calibration of measuring/inspection equipment, cleanliness, temperature and humidity — the closest space-sector analogue of FAI planning.
+  Defines inspectability, including unambiguous quantified acceptance criteria and tolerancing methods for dimensional inspection.
+- concepts: mandatory inspection point (MIP), critical characteristic, critical-item control, key characteristics trend analysis, inspectability, DRB/ARB, EIDP, NRB, source inspection, receiving inspection.
+- follow-up: ECSS-Q-ST-70 series (materials and processes, incl. manufacturing process verification); ECSS-M-ST-10 (reviews); NASA equivalents.
+
+## Academic and secondary literature on FAI
+
+### fai-in-production-activity_rusu_2019
+- cite: Rusu, M.; Soare, I.; Boțan, M.; Dragomirescu, A.; Militaru, C. (2019). FAI First Article Inspection in production activity. INCAS Bulletin 11(3):209–222. doi:10.13111/2066-8201.2019.11.3.18
+- type: journal (workshop paper NMAS 2019 published in the institute bulletin)
+- tier: T2
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://bulletin.incas.ro/files/rusu_soare_botan_dragomirescu-militaru_a_1_vol_11_.pdf (publisher version; library/fai-in-production-activity_rusu_2019.pdf)
+- found: 2026-11-08 OpenAlex search "first article inspection"
+- areas: P0-01, P0-05
+- summary: Walks through 9102 Rev B Forms 1–3 field by field (based on IAQG SCMH section 3.2 guidance and EN 9102) and applies them to the production of test specimens
+  for a quick-thermal-shock rig at an aerospace research institute. Links FAI to EN 9100 clause 8.5.1.3 (production process verification).
+  Recording rules restated from the guidance: multiple characteristics may be listed individually or once with min and max measured values, but nonconforming instances separately;
+  go/no-go qualified tooling recorded as attribute; results from automated inspection tooling may be referenced as pass/fail with an attached report only if
+  characteristic numbers are clearly linked and traceable and results are directly comparable to the design characteristic; lab reports must show specific values;
+  visual checks against standard photographs cite the photo number; designed tooling or NC programs used as inspection media are identified by tool number.
+  FAI planning considerations: sequencing inspection of characteristics not measurable in the final product; extracting DPD characteristics not fully defined on 2D drawings
+  (including tolerances for nominal dimensions); deciding the objective evidence for each characteristic.
+- concepts: production process verification (EN 9100 8.5.1.3), FAIR, Form 1/2/3 boxes, mandatory/conditional/optional fields, multiple characteristics, attribute vs variable results,
+  automated inspection reports, designed tooling.
+- inputs/outputs: drawing/DPD, material certificates, special-process certificates -> Forms 1–3.
+- stated-limitations: single worked example on test specimens; based on Rev B (superseded).
+- follow-up: IAQG SCMH 3.2 (RW).
+
+### risk-reduction-dimension-inspection-injection-molded_braga_2017
+- cite: Braga, I. C.; Nedelcu, A.; Udroiu, R. (2017). Risk reduction in dimension inspection of the plastic injection-molded parts from mechatronic devices by using optical 3D measuring techniques. MATEC Web of Conferences 94:04001 (COSME 2017). doi:10.1051/matecconf/20179404001
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-4.0 (per OpenAlex); full text blocked
+- read-copy: abstract only, via OpenAlex API (publisher PDF returned HTTP 403 -> blocked:BW)
+- found: 2026-11-08 OpenAlex search "first article inspection"
+- areas: P0-01, P0-10
+- summary: (from abstract) Mechatronic assemblies built from injection-moulded parts taken from different mould cavities carry a combination risk (haptics, travel to electrical contact).
+  Uses optical 3D scanning at first validation of parts from the tool and while setting injection-machine parameters, to detect shrinkage and warpage, supporting FAI and later production;
+  case study analyses each cavity separately and combinations of parts across cavities, comparing measured data to CAD with colour deviation maps and overlaying cavities (commercial optical inspection software used).
+- concepts: per-cavity first article / first-off validation, multi-cavity tools, cavity-to-cavity variation, shrinkage, warpage, nominal–actual colour map, cavity overlay, assembly combination risk.
+- inputs/outputs: CAD + 3D scan per cavity -> deviation maps, cavity comparison.
+- materials/conditions: thermoplastic injection-moulded parts for mechatronic devices.
+- follow-up: full text (MANUAL_DOWNLOADS candidate).
+
+### wind-turbine-fai-quality-assurance_zhang_2025
+- cite: Zhang, Y.; Gu, W.; Wang, J. (2025). Research on First Article Inspection (FAI)-Driven Quality Assurance Methods for Wind Turbine Installation and Operation & Maintenance and Their Effect on Reliability Improvement. Proc. Int. Conf. on Computer Science and Management Technology (ICCSMT), ACM, pp. 1700–1705. doi:10.1145/3795154.3795425 (SSRN preprint versions 2026)
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY (per OpenAlex)
+- read-copy: abstract only, via OpenAlex API (no OA PDF URL listed)
+- found: 2026-11-08 OpenAlex search "first article inspection"
+- areas: P0-01
+- summary: (from abstract) Transfers FAI from parts manufacturing to energy-sector installation and maintenance: an FAI inspection matrix on the first wind turbine of a site
+  (tower-flange bolt torque deviation, main shaft/gearbox alignment, nacelle levelling, key electrical connections), and a standardised validation checklist after each major maintenance or upgrade.
+- concepts: FAI of installation (first unit), post-maintenance FAI checklist, inspection matrix.
+- reported-results: (as stated) data from 23 wind farms, >300 turbines: first-pass installation rate +8.6 to 12.4 %, unplanned outages in first 3 months −25 % or more, post-repair availability +1.5 to 2.3 points.
+- stated-limitations: not read in full.
+
+### fai-composite-parts-railway_pascu_2018
+- cite: Pascu, C. I.; Gheorghe, S.; Popa, D.; Popa, O. (2018). Aspects about the Quality Control at First Article Inspection (FAI) for Parts Obtained by Materials Composites. Advanced Engineering Forum 27:262–. doi:10.4028/www.scientific.net/aef.27.262
+- type: journal
+- tier: T2
+- copyright: PW
+- read-copy: abstract only, via OpenAlex API
+- found: 2026-11-08 OpenAlex search "first article inspection"
+- areas: P0-01, P0-10
+- summary: (from abstract) Steps for implementing FAI-based quality control for composite prototype parts in the railway sector, with a process diagram and process FMEA to remove error and defect risks in the composite manufacturing route.
+- concepts: FAI for composites, railway, prototype phase, PFMEA.
+- stated-limitations: full text paywalled (blocked:PW; low importance, secondary).
+
+### improving-fai-electronics-production_liakh_2025
+- cite: Liakh, I. M.; Morokhovych, V. S.; Kliap, M. M.; Petrus, V. M. (2025). Analitychni pidkhody do vdoskonalennia First Article Inspection u vyrobnytstvi [Analytical approaches to improving First Article Inspection in production]. Nauka i tekhnika sohodni 5(46):1725–1738. doi:10.52058/2786-6025-2025-5(46)-1725-1738
+- title-orig: Аналітичні підходи до вдосконалення First Article Inspection у виробництві
+- lang: uk (English abstract)
+- type: journal
+- tier: T2
+- copyright: FR (open on publisher site; no licence statement found in the PDF)
+- read-copy: http://perspectives.pp.ua/index.php/nts/article/download/24534/24508 (publisher version; library/improving-fai-electronics-production_liakh_2025.pdf)
+- found: 2026-11-08 OpenAlex search "first article inspection"
+- areas: P0-01, P0-10
+- summary: FAI for electronic-module (PCBA) manufacture at a contract-manufacturing scale, described as a three-stage flow: preparation (kitting, incoming inspection,
+  certificate checks, blocking of nonconforming components with a nonconformance register), SMT (line set-up and calibration, program loading, an "FAI batch" checked by
+  solder-paste inspection (SPI), automated optical inspection (AOI) and X-ray inspection for hidden joints), and assembly (through-hole/DIP mounting, visual inspection to IPC criteria,
+  electrical test, programming, final FAI report). Outcome is FAI PASS (release to series) or FAI FAIL (return to the relevant stage and repeat FAI).
+  For bare PCBs the FAI covers board geometry, hole configuration, layer count/stack-up, track topology, dielectric and metallisation properties to IPC standards.
+  Proposes Pareto and Ishikawa analysis of FAI failures and digital data collection; notes lack of unified FAI practice across companies.
+- concepts: перевірка першого виробу (first-article check), FAI-партія (FAI batch), FAI PASS / FAI FAIL, SPI, AOI, X-ray inspection, IPC acceptability, root-cause analysis.
+- stated-limitations: descriptive; no quantitative evaluation reported.
+
+### supplier-quality-fai-management_chen_2026
+- cite: Chen, K.; Zhang, Q. (2026). Jiyu FAI guanli de gongyingshang zhiliang youhua celüe yanjiu [Research on Supplier Quality Optimization Strategy Based on FAI Management]. Modern Management (Xiandai Guanli) 16(8):329–335. doi:10.12677/mm.2026.168191
+- title-orig: 基于FAI管理的供应商质量优化策略研究
+- lang: zh (English abstract)
+- type: journal
+- tier: T2
+- copyright: OL:CC-BY-4.0
+- read-copy: https://pdf.hanspub.org/mm_1123980.pdf (publisher version; library/supplier-quality-fai-management_chen_2026.pdf)
+- found: 2026-11-08 OpenAlex search "first article inspection"
+- areas: P0-01
+- summary: Chinese industrial (mining-equipment supply chain) view of FAI (首件检验) as a pre-series check of the first or first few parts after new-product launch,
+  process change, equipment adjustment, material change or mould repair, verifying the supplier's process through full-coverage inspection against drawings and specifications;
+  framed as confirming the "6M" conditions (人机料法环测: man, machine, material, method, environment, measurement) and "proving batch-production capability".
+  Lists common problems (no unified checklists, judgement rules or sampling rules per part category; FAI skipped after process change, equipment overhaul, material substitution
+  or restart after long stoppage; paper records and poor traceability). Proposes a closed loop application–inspection–review–judgement–rectification–re-inspection–archiving,
+  a supplier production technical baseline list (inputs plus 6M) whose change requires re-verification, and a case of a housing part.
+- concepts: 首件检验 (first-article inspection), 首件(批)确认 (first piece/lot confirmation), 生产技术基线清单 (production technical baseline list), 人机料法环测 (6M), 技术交底 (technical briefing), 样件 (sample part).
+- reported-results: case-company incoming acceptance rates per supplier before FAI (2024, 52.8 % to 95.1 %, total 87.2 %) as stated; post-FAI results given in the paper.
+- stated-limitations: single-company case.
+
+## Per-cavity / per-tool practice
+
+### supplier-development-manual-section-02_astemo_2026
+- cite: Astemo Americas, Inc. (2026). Quality Assurance Supplier Manual, Section 2 — Supplier Development (Issue 27, 2026-01-11). 53 pp. https://www.am.astemo.com/sites/default/files/2026-01/Section%2002%20-%20Supplier%20Development%20-%20Issue%2027%201-11-26.pdf
+- type: report (automotive tier-1 customer's public supplier manual; pages marked "CONTROLLED" as document-control status)
+- tier: T3
+- copyright: FR (no confidentiality or use-restriction notice found)
+- read-copy: URL above (publisher version; library/supplier-development-manual-section-02_astemo_2026.pdf)
+- found: 2026-11-08 WebSearch "\"each cavity\" \"first article\" OR PPAP dimensional results multi-cavity mold supplier requirements manual pdf"
+- areas: P0-01, P0-05
+- summary: A customer-specific PPAP implementation showing how per-cavity, per-tool and per-line rules are applied in practice:
+  PPAP parts from a significant production run (one hour to one shift, minimum 300 parts unless agreed) using production tooling, gauges, process settings and operators;
+  parts from each position of a multi-cavity die, mould, tool or pattern measured, with each cavity identified;
+  initial submissions need 100 % layout of one piece per cavity on the dimensional results form with the measuring tool/method noted against each measurement,
+  layout parts numbered to correlate with the results and a numbered (ballooned) drawing; dimensional results for each unique process (cells, lines, all cavities, moulds, patterns, dies);
+  re-submissions need only critical and changed/affected dimensions; samples and master samples retained per cavity/tool/line;
+  the customer's own layout department re-measures submitted parts (two-week lead time) before approval.
+  Records retention: PPAP records for part-active life plus one year (plus 50 years where the end customer requires it); master sample for programme life plus three years.
+- concepts: one piece per cavity, 100 % layout, dimensional test results (DTR) form, measurement method per characteristic, numbered drawing, master sample per cavity, significant production run, customer layout verification, record retention.
+- stated-limitations: one company's requirements; refers to AIAG PPAP for the generic rules.
+- follow-up: AIAG PPAP 4th ed. dimensional-results clause (one part per cavity/mould/tool/die/pattern/line) — PW; military specifications requiring cavity identification and per-cavity first article samples (ASSIST).
+
+## Defence (continued)
+
+### model-based-first-article-inspection_ndia_2024
+- cite: Ismailov, A.; Lewis, J. B. (2024). Strategic Standardization: Model-Based First Article Inspection. 27th Annual NDIA Systems and Mission Engineering Conference, Norfolk VA, October 2024. Office of the Under Secretary of Defense for Research and Engineering. 10 slides. Distribution Statement A (DOPSR 24-T-2597).
+- type: conference (slides)
+- tier: T3
+- copyright: PD (US government work, approved for public release, distribution unlimited)
+- read-copy: https://ndia.dtic.mil/wp-content/uploads/2024/systems/Wed_MBSE_1818999_Ismailov.pdf (library/model-based-first-article-inspection_ndia_2024.pdf)
+- found: 2026-11-08 WebSearch "data item description \"first article inspection\" DI-QCIC OR DI-MISC report DoD ASSIST"
+- areas: P0-01, P0-03, P0-05
+- summary: US DoD Joint Strategic Quality Council model-based quality (MBQ) working group (DoD, DCMA, NASA, primes, AIA, SAE/IAQG) chose FAI as the pilot for digitising quality data.
+  Scope: use QIF methodology and AS9102 Forms 1–3 data requirements to validate as-built against as-designed in the digital model.
+  Deliverables: a new Data Item Description (DID) so contractors submit FAI data through a CDRL in a standardised model format (pilot contract planned FY2025),
+  a SysML "MBQ FAI profile" and ontology of FAI data elements, spreadsheet input/export templates producing AS9102C-compliant outputs, QIF XML mapping, guidebook and white paper;
+  intended to align with OMG model-based acquisition domain overlays.
+- concepts: model-based quality (MBQ), model-based FAI, digital thread (as-designed / as-built / as-fielded), DID, CDRL, SysML profile, QIF, AS9102C forms as data.
+- inputs/outputs: digital model + inspection data -> FAI data in SysML/QIF/spreadsheet -> customer digital thread.
+- stated-limitations: DID and guidebook were "in review" at the time; status not confirmed.
+- follow-up: DLA ASSIST DID repository (quicksearch.dla.mil) for the FAI DID; legacy DIDs DI-T-4901 (FAI procedure) and DI-T-4902 (FAI report) cited in older military specifications; QIF (P0-03/P0-05).
+
+## China
+
+### first-article-qualification-procedure_nuaa_2018
+- cite: Nanjing University of Aeronautics and Astronautics (2018). Shoujian jianding kongzhi chengxu [First article qualification control procedure]. Q/NUAA(CX2.3.6)-2018 (institutional procedure under the GJB 9001C military QMS). 8 pp. https://aero.nuaa.edu.cn/_upload/article/files/ff/9c/982d8e9441afa3318ba8934d858b/35865813-a462-46f9-9bc4-30b48333b6d7.pdf
+- title-orig: 首件鉴定控制程序
+- lang: zh
+- type: report (institutional QMS procedure)
+- tier: T3
+- copyright: FR (posted publicly on the university site; no restriction on the document itself; the text requires FAI records to be kept under the organisation's confidentiality rules)
+- read-copy: URL above (library/first-article-qualification-procedure_nuaa_2018.pdf; slow server, downloaded on second attempt)
+- found: 2026-11-08 WebSearch "GJB 908A-2008 首件鉴定 标准 范围 要求"
+- areas: P0-01, P0-05
+- summary: Implements Chinese military first article qualification (首件鉴定), citing GJB 9001C-2017 and GJB 908-1990 (the national military FAI standard, revised as GJB 908A-2008; not public).
+  Definition (own words): complete process and finished-part inspection of the first part, sub-assembly or assembly made in trial and series production, to establish whether the process and equipment can produce conforming product.
+  Scope: first pieces in pre-design-finalisation trial production; in series production, the first piece after major design changes, after major process-plan changes
+  (method, inspection method, tooling, equipment), after transfer to another factory, after non-continuous batch production; and items named in the contract.
+  Selection: an FAI list (首件鉴定目录) covering at least critical parts, important parts and parts with key processes; standard and carry-over parts excluded; first piece made before the batch.
+  Marking of first-piece process plans, tracking cards and parts with a "first piece" stamp; inspection of preceding operations accepted at the next operation where needed.
+  Record minimum: drawing number, name, valid revision of drawing and documents, names and numbers of inspection equipment and gauges, results, conclusion, signatures.
+  An FAI team (with customer representative where contracted) supervises manufacture and holds a qualification meeting judging documents, design conformance, materials,
+  equipment/tooling/gauges status, environment, completeness and truthfulness of records, and operator/inspector qualification; failure leads to nonconformance handling, corrective action and repeat FAI.
+  Records archived: first-piece process documents, quality tracking cards, production-condition control records (materials, equipment/tooling, environment, personnel, measuring instruments),
+  production raw records, FAI list, FAI inspection report (columns: characteristic, drawing requirement, characteristic class, result, inspector), FAI review report.
+- concepts: 首件鉴定 (first article qualification), 首件鉴定目录 (FAI list), 首件鉴定检验报告 (FAI inspection report), 首件鉴定审查报告 (FAI review report), 关键件/重要件 (critical/important parts), 关键工序 (key process), 文实相符 (records match reality), GJB 908A-2008.
+- stated-limitations: university-level implementation; the GJB standard itself is not publicly available.
+- follow-up: GJB 908A-2008 (restricted distribution; record only as citation); HB (aviation industry) standards on first article; GB/T civil standards using 首件检验.
+
+## Russia
+
+### gost-r-15-301-product-development-production_rosstandart_2016
+- cite: GOST R 15.301-2016 Sistema razrabotki i postanovki produktsii na proizvodstvo. Produktsiya proizvodstvenno-tekhnicheskogo naznacheniya. Poryadok razrabotki i postanovki produktsii na proizvodstvo [System of product development and launching into manufacture. Industrial products. Procedure of development and launching into manufacture] (approved by Rosstandart order 1541-st of 2016-10-31, in force 2017-07-01; status: current per catalogue pages)
+- title-orig: ГОСТ Р 15.301-2016 Система разработки и постановки продукции на производство. Продукция производственно-технического назначения. Порядок разработки и постановки продукции на производство
+- lang: ru
+- copyright: unknown (Russian national standard; full texts appear on third-party mirror sites, not used)
+- scope: Procedure for developing industrial products and putting them into production, including acceptance of development results, production launch ("освоение производства")
+  and tests of prototypes and of products made during launch; excludes civil aircraft and ships (per catalogue summaries).
+  In this system the FAI-like step is the qualification test ("квалификационные испытания") of the установочная серия (pilot/installation series) or первая промышленная партия
+  (first industrial lot) made to series documentation, assessing the plant's readiness to produce the product in the required volume with stable characteristics
+  (term defined in GOST 16504-81, per secondary sources); design-document literal (e.g. "O1") assignment follows.
+- governs: launch-into-production gate, qualification tests of first industrial lot, acceptance commission and test report (протокол квалификационных испытаний).
+- related: GOST 16504-81 (test terms); GOST 15.309 (testing and acceptance of products); GOST RV 15 series (defence equivalents, restricted); ESKD GOST 2.103 (design-document stages/literals).
+- source-of-info: https://www.normacs.info/ntds/4758 ; https://www.normacs.info/documents/7035 (catalogue/discussion pages; text not read)
+- purchase: not checked.
+- found: 2026-11-08 WebSearch "ГОСТ Р 15.301-2016 постановка продукции на производство установочная серия квалификационные испытания первой промышленной партии"
+- areas: P0-01
+
+## Japan
+
+### sjac-9102c-public-comment-draft_sjac_2023
+- cite: Society of Japanese Aerospace Companies (SJAC), Japan Aerospace Quality Group (JAQG) (2023). SJAC 9102C Kōkū uchū — shokai seihin kensa yōkyū jikō [Aerospace — First article inspection requirements], public-comment draft V3.1. 21 pp. https://jaqg.sjac.or.jp/document/2023/3e43d7caa1df024227c7cddbd9b0e7fea4bb8d09.pdf
+- title-orig: 航空宇宙工業規格 航空宇宙 初回製品検査要求事項 SJAC 9102C（パブリックコメント募集用公開案 V3.1）
+- lang: ja
+- type: standard (draft for public comment; Japanese regional text of IAQG 9102 Rev C, stated technically equivalent to SAE AS9102 and ASD-STAN prEN 9102)
+- tier: T1
+- copyright: FR (issuer-posted draft, not encrypted; standard notice that unauthorised reproduction or reprinting is prohibited under copyright law)
+- read-copy: URL above (issuer; library/sjac-9102c-public-comment-draft_sjac_2023.pdf)
+- found: 2026-11-08 WebSearch "JIS Q 9102 初回製品検査 航空宇宙 SJAC 9102"
+- areas: P0-01, P0-05, P0-06, P0-03
+- summary: Full requirements text of the Rev C generation of 9102 (draft; final wording may differ). Own-words digest of clause 4:
+  4.1 planning — documented FAI-planning process naming responsible functions, before first production; verify embedded/deliverable software versions;
+  consider: inspection sequencing for characteristics not measurable on the final product, evaluation of DPD characteristics not fully defined on 2D drawings (incl. tolerances on nominals),
+  objective evidence per characteristic (ballooned documents, certificates, reports, plans), approved special processes/labs/sources, key characteristics and critical items (9100/9103),
+  monitoring and measuring equipment of suitable resolution and accuracy with part-specific gauges/tooling identified and traceable — a note advises considering
+  metrological principles such as accuracy ratio and measurement uncertainty when choosing a method; customer FAI review points; events triggering re-FAI.
+  4.2 parts — FAI on one or more representative items from the first production run; assembly-level FAI for assembly-defined characteristics; sub-part characteristics created or altered
+  during assembly may be covered at assembly level, all others by sub-part FAIs.
+  4.3 DPD — when the 2D drawing does not show all requirements, a process to extract, verify and include DPD characteristics in the FAIR (refers to ASME Y14.41 / ISO 16792).
+  4.4 evaluation — check routing/plans, documents, material and special-process certificates, approved sources, nonconformance dispositions, use of designed tooling,
+  that every characteristic (incl. DPD) is individually identified and results traceable to the balloon number, that results come from measurement/inspection/test/verification,
+  and that part marking meets requirements.
+  4.5 nonconformance — record on Form 3 with NC reference; Form 1 flag; corrective action loops; partial or full FAI afterwards on corrected and affected characteristics.
+  4.6 partial/full re-FAI — requirement persists; partial FAI against a baseline part number; similar parts made by identical means may share an FAI with only unique characteristics recorded;
+  evaluation triggers: engineering change affecting characteristics; change of source, process, inspection method, tooling, material/substitute or location; NC program change or media translation;
+  natural or man-made event; corrective action from a previous FAI; production break of two years (last operation to restart) for characteristics that may be affected.
+  4.7 documentation — Annex B Forms 1–3 or equivalents carrying all required (R) and conditionally required (CR) fields with the same numbers; electronic or indelible;
+  every design characteristic has a unique number; reference characteristics may be omitted; characteristics not measurable on the final product verified in process or destructively;
+  results in the drawing's primary units; toleranced characteristics recorded as variables data to the tolerance's number of decimals; attribute data only where no variables method exists
+  (designed or qualified tooling as go/no-go, record the tool value or range) or for untoleranced requirements.
+  4.8 retention — FAIR is a quality record kept during production and at least as long as customer or regulatory requirements, whichever is longer.
+- concepts: 初回製品検査 (FAI), 初回製品検査報告書 (FAIR), 設計特性 (design characteristic), バルーン文書 (ballooned document), ベースラインとなる部品番号 (baseline part number),
+  部分的 FAI (partial FAI), 全体的 FAI (full FAI), 変数データ / 属性データ (variables / attribute data), 測定の不確かさ (measurement uncertainty), 精度比 (accuracy ratio), DPD.
+- stated-limitations: draft for comment; publication date placeholder ("2023-XX-XX") in the file.
+- follow-up: published SJAC 9102C; JIS Q 9100; SJAC 9103 (key characteristics).
+
+### 9102-faq-japanese_jaqg_2015
+- cite: JAQG (2015). 9102 Yoku aru shitsumon to kaitō (FAQ) — 2015/01/28 [9102 Frequently Asked Questions], Japanese translation of the IAQG 9102 Rev B FAQ with explanatory additions. 11 pp. https://jaqg.sjac.or.jp/data/documents/9102_FAQ_20150128.pdf
+- title-orig: よくある質問と回答(FAQ)
+- lang: ja
+- type: report (standard-owner interpretation)
+- tier: T1
+- copyright: FR
+- read-copy: URL above (issuer; library/9102-faq-japanese_jaqg_2015.pdf)
+- found: 2026-11-08 WebSearch "JIS Q 9102 初回製品検査 航空宇宙 SJAC 9102"
+- areas: P0-01, P0-05
+- summary: Interpretations for Rev B (2014–2015), sections on forms use, when to perform FAI, standard catalogue hardware, similar parts, drawing requirements and general questions.
+  Points (own words): CR fields are filled whenever applicable; own forms allowed if same information and field numbers; parts lists, reports and ballooned drawings may be attached
+  and referenced instead of transcribing, if traceability is kept; electronic signatures allowed if the QMS controls them; baseline for partial FAI may be a part made before 9102 applied
+  if verified conforming, without numeric data; a two-year production break normally calls for a full FAI, and choosing partial needs a recorded rationale (possibly customer approval);
+  a change of a drawing-specified process supplier needs a partial FAI; one-off items not intended for continued production are excluded unless contracted;
+  characteristic "type" (major/minor, key, structural) is defined by the design authority, not by 9102; 9102 is one way to meet 9100's production-process verification, not mandatory for it.
+- concepts: CR (conditionally required) fields, attachments in lieu of transcription, baseline part number, one-off items, characteristic type, production break.
+- stated-limitations: Rev B-era; superseded by Rev C guidance in IAQG SCMH; English original prevails on conflict.
+
+## Generic QMS
+
+### iso-9001-qms-requirements_iso_2015
+- cite: ISO 9001:2015 Quality management systems — Requirements (5th edition, 2015-09; amendment and revision status not checked on 2026-11-08 because iso.org returned 403)
+- copyright: PW
+- scope: Generic QMS requirements for any organisation. It contains no FAI clause; FAI-type activities are the means sector standards use to satisfy its production clauses:
+  8.5.1 control of production and service provision (incl. validation and periodic revalidation of processes whose output cannot be verified by later monitoring or measurement),
+  8.6 release of products and services (planned verification before release, records of conformity and of the person authorising release),
+  8.3.4/8.3.5 design verification and outputs, 7.1.5 monitoring and measuring resources (clause titles per the standard's publicly listed contents).
+  Sector supplements built on it: EN/AS 9100 (aerospace; 8.5.1.3 production process verification, met by 9102 FAI), IATF 16949 (automotive), ISO 22163 (rail), ISO 13485 (medical, aligned with the 2003 structure).
+- governs: the generic hook for first-article verification in every ISO 9001-based sector QMS.
+- related: ISO 9000:2015 (vocabulary); EN 9100:2018 / AS9100D; IATF 16949:2016; ISO 22163:2023; ISO 13485:2016.
+- source-of-info: references in iatf-16949-faqs_iatf_2026 and fai-in-production-activity_rusu_2019; iso.org catalogue page not reachable (403).
+- purchase: not checked.
+- found: 2026-11-08 snowball from IATF FAQ and INCAS paper
+- areas: P0-01
+
+## Theses
+
+### alternative-ppap-weapon-systems-readiness_ireland_2017
+- cite: Ireland, W. C. (2017). Selection of an Alternative Production Part Approval Process to Improve Weapon Systems Production Readiness. MSc thesis (Engineering Systems), Naval Postgraduate School, Monterey CA, September 2017. 188 pp. hdl:10945/56139
+- type: thesis-msc
+- tier: T3
+- copyright: PD (work of the US Government, 17 USC 101, per repository rights statement)
+- read-copy: https://calhoun.nps.edu/server/api/core/bitstreams/78a19417-d952-4d99-b3cd-c2d6d1d16352/content (repository; library/alternative-ppap-weapon-systems-readiness_ireland_2017.pdf)
+- found: 2026-11-08 OpenAlex search "production part approval process" (and dissertation filter)
+- areas: P0-01
+- summary: Compares US DoD weapon-system production approval (production readiness reviews, manufacturing readiness levels, part qualification) with non-DoD industrial
+  production approval (automotive APQP/PPAP, aerospace AS9100/AS9102/AS9145), using an analysis of alternatives against GAO-reported causes of poor production outcomes.
+  States that DoD accepts supply-network parts mainly through functional qualification, with first article inspection and acceptance test added case by case through
+  non-standard contract terms, while automotive PPAP demonstrates process capability at production rate across the supply network before production commitment.
+  Proposes measures of performance per readiness objective (e.g. critical characteristics defined, Ppk >= 1.33 for low-rate initial production and Cpk >= 1.67 for full-rate,
+  measurement system evaluation, qualification/ATP/FAI and test, supply-network APQP/MSA/SPC/PPAP).
+- concepts: production readiness review (PRR), manufacturing readiness level (MRL), low-rate initial production (LRIP), full-rate production (FRP), qualification vs process verification, prescriptive QMS.
+- reported-results: qualitative analysis of alternatives; selects automotive-style approval as best fit (author's conclusion, recorded not endorsed).
+- stated-limitations: literature-based; no field trial.
+- follow-up: GAO reports on manufacturing knowledge at production start; DoD MRL deskbook (PD).
+
