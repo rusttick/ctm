@@ -388,6 +388,7 @@ The Bash tool cannot run a foreground `sleep`; pace requests by working through 
 
 ## 13. Orchestration
 
+- Subagents run on the same model as the orchestrating session.
 - The orchestrating session reads `STATUS.md` and `AREAS.md`, picks areas for the pass, and launches subagents.
 - One subagent per area per pass; areas can run in parallel.
 - Subagents write only their own per-area files and the shared download cache.
@@ -400,6 +401,33 @@ The Bash tool cannot run a foreground `sleep`; pace requests by working through 
   - may commit the markdown files to git as a checkpoint (never relied on).
 - New areas proposed by agents go into `AREAS.md` as `proposed`, with the reason.
 
+### 13.0 Running until tokens run out
+
+Research continues until the session's token budget runs out, then resumes in a later session.
+Work is arranged so an interruption at any moment loses very little:
+- Batches are serial: 5–6 subagents at a time; the next batch starts only after the previous one finishes.
+- Each pass is bounded: a subagent finishes its pass and reports, rather than running open-ended.
+  Thoroughness comes from many passes, not from long ones.
+- Before launching a batch, the orchestrator marks its areas `active` in `AREAS.md`
+  and records the batch in the run plan in `STATUS.md`.
+- Checkpointing by subagents:
+  - At the start of a pass, write a `pass-state:` line at the top of `<AREA>_digest.md`:
+    `pass-state: <pass> in-progress since <YYYY-MM-DD> (<agent-id>)`.
+  - Append the log line and the source entry as soon as each source is processed, not in a batch at the end.
+  - Every ~10 sources, refresh a short `progress:` note under the pass-state line
+    (what is done, what queries or leads remain).
+  - At the end of the pass, set `pass-state: <pass> complete <YYYY-MM-DD>` and update the L3 overview.
+- After each batch, the orchestrator does the § 13 end-of-pass steps and commits the markdown files.
+
+### 13.0.1 Recovery in a new session
+
+1. Read `PROJECT.md`, this file, `AREAS.md` and `STATUS.md`.
+2. `grep -l 'in-progress' *_digest.md` lists interrupted passes.
+3. For each one, read the `progress:` note and the tail of `<AREA>_log.md`,
+   then relaunch that area with the same pass and the instruction to resume from the log.
+4. Check for half-written downloads (`*.part`) and PDFs without a `.txt`; delete or finish them.
+5. Update `STATUS.md`, then continue the run plan.
+
 ### 13.1 Subagent briefing template
 
 Paste this into the subagent prompt and fill in the angle brackets:
@@ -410,6 +438,9 @@ Read PROJECT.md and RESEARCH_GUIDELINES.md in full before doing anything; they a
 Your area: <AREA> — <area title>. Scope note: <scope line from AREAS.md>.
 Pass: <seed | snowball | language sweep: <languages> | gap fill>.
 Existing files for this area: <list or "none">. Read them first and do not duplicate entries.
+<If resuming: "This pass was interrupted. Resume from the progress note and the tail of <AREA>_log.md.">
+Checkpoint as you go (§ 13.0): set pass-state first, write each entry and log line immediately,
+refresh the progress note every ~10 sources. The session may end at any moment.
 Before including any source, grep *_sources.md and *_excluded.md across the folder for its DOI or title.
 Write only to <AREA>_sources.md, <AREA>_digest.md, <AREA>_log.md, <AREA>_excluded.md,
 and to download/cache files named by slug (§ 7.3).
