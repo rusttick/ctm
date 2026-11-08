@@ -23,14 +23,6 @@ Assume any data the scanner vendor can produce is available, including from cali
 Calibration objects may be bought, and calibration scans may be ordered.
 Part details are confidential and must never be written here.
 
-## Anonymity
-
-It must be hard for a reader to work out which organisation is behind this project.
-- Never record the organisation's name, location, industry, customers, staff, scanners, parts or volumes.
-- Do not write anything that suggests the organisation favours one industry, material or manufacturing process.
-- Never put personal identifiers (names, email addresses, account names, local user paths) in project files.
-- Keep search queries and outgoing requests generic: they must not contain identifying details.
-
 ## Scope
 
 - FAI standards: as general as possible, covering as many industries as possible.

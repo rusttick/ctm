@@ -447,7 +447,7 @@ Paste this into the subagent prompt and fill in the angle brackets:
 ```
 You are a research subagent for the project in the current working directory (the project root).
 Read PROJECT.md and RESEARCH_GUIDELINES.md in full before doing anything; they are binding.
-Keep project files and search queries free of identifying details (PROJECT.md § Anonymity).
+Write about the subject matter only: no personal names, accounts or local paths in notes or search queries.
 Your area: <AREA> — <area title>. Scope note: <scope line from AREAS.md>.
 Pass: <seed | snowball | language sweep: <languages> | gap fill>.
 Your folder: areas/<AREA>/ (sources.md, digest.md, log.md, excluded.md).
