@@ -67,6 +67,12 @@ library 187 MB, clones 106 MB.
 
 - Recovery check clean (no `in-progress` digests, no `.part` files, every PDF has a `.txt`).
 - B2 launched: six background subagents (P0-04, P0-07, P0-08, P0-09, P0-10, P0-11), seed pass.
+- B2 interrupted shortly after launch; nothing was written (no area folders, no `.part` files).
+
+### 2026-11-08 — research session 3
+
+- Recovery check clean (no `in-progress` digests, no `.part` files, every PDF has a `.txt`, no B2 folders).
+- B2 relaunched from scratch: six background subagents, seed pass, same briefing as the launch details below.
 
 ## Next steps
 
