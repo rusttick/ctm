@@ -8,7 +8,7 @@
 
 ## Run plan
 
-Serial batches of 5–6 subagents (`RESEARCH_GUIDELINES.md` § 13.0).
+Serial batches; at most 2 subagents run at a time (`RESEARCH_GUIDELINES.md` § 13.0); larger batches run in waves of 2.
 Each line is marked `[ ]` todo, `[>]` launched, `[x]` done.
 Research continues until tokens run out; a new session resumes from here (§ 13.0.1).
 Pass bound: about 40 sources per area per pass (seed); later passes are bounded by their leads.
@@ -102,6 +102,7 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - B3 launched: snowball P0-01/02/03/05/06, seed P0-12.
 - All six B3 agents stopped almost at once on the account spend limit (resets 11:40 New York time); little was written.
   Resume each area per § 13.0.1: in-progress digests resume from their log tail; areas without a pass-state line restart the pass.
+- User decision (2026-11-09): spawn at most 2 subagents at a time. Resume B3 in three waves of 2 (e.g. P0-01 + P0-02, P0-03 + P0-05, P0-06 + P0-12).
 - P0-09 left `library/first-intercomparison-ct-dimensional_carmignato_2011` (CT Audit, euspen 2011) for P0-07; pick it up in B4.
 
 ## Next steps

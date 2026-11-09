@@ -465,7 +465,8 @@ so parallel agents do not overwrite each other's scripts.
 
 Research continues until the session's token budget runs out, then resumes in a later session.
 Work is arranged so an interruption at any moment loses very little:
-- Batches are serial: 5–6 subagents at a time; the next batch starts only after the previous one finishes.
+- Batches are serial. At most 2 subagents run at a time (user decision, 2026-11-09); a batch with more areas runs them
+  in waves of 2, and the next batch starts only after the previous one finishes.
 - Each pass is bounded: a subagent finishes its pass and reports, rather than running open-ended.
   Thoroughness comes from many passes, not from long ones.
 - Before launching a batch, the orchestrator marks its areas `active` in `AREAS.md`
