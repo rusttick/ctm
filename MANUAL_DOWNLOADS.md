@@ -8,7 +8,7 @@ primary or official documents with no free alternative first, then sources cited
 then individual papers.
 Items whose terms forbid electronic processing are not listed here; see `PAYWALLED.md` § Human-read only.
 
-Updated after Phase 0 batch B1 (2026-11-08).
+Updated after Phase 0 batches B1 and B2 (2026-11-09).
 
 | done | rank | slug | areas | why |
 |------|------|------|-------|-----|
@@ -48,3 +48,79 @@ URLs:
 15. https://www.sciencedirect.com/science/article/pii/S2212827113005581
 16. https://www.sciencedirect.com/science/article/pii/S2212827116004364
 17. https://doi.org/10.1051/metrology/201709004
+
+## Batch B2
+
+| done | rank | slug | areas | why |
+|------|------|------|-------|-----|
+| [ ] | 18 | scatter-beam-hardening-ct-metrology_lifton_2015          | P0-08 | PhD; scatter and beam hardening in CT metrology |
+| [ ] | 19 | iso-test-survey-material-influence_bartscher_2016        | P0-09, P0-07 | CC-BY-NC-ND; PTB multi-material artefact survey for ISO 10360-11; no other copy |
+| [ ] | 20 | noise-influence-xct-uncertainty-review_rodriguezsanchez_2020 | P0-08 | only review of noise in CT measurement uncertainty |
+| [ ] | 21 | am-interlaboratory-comparison-xct_townsend_2018          | P0-07 | CC-BY; AM interlaboratory comparison |
+| [ ] | 22 | performance-metrics-ct-interlab_villarragagomez_2026     | P0-07 | CC-BY-NC-ND; metrics for CT interlaboratory evaluations |
+| [ ] | 23 | focal-spot-circular-edge-traceable_bircher_2022          | P0-08 | CC-BY; NMI focal-spot method |
+| [ ] | 24 | voids-frp-composites-review_mehdikhani_2019              | P0-10 | voids in FRP review, about 1000 citations |
+| [ ] | 25 | tasmics-tungsten-spectra-20-640kv_hernandez_2014         | P0-08 | author copy; spectrum model 20–640 kV |
+| [ ] | 26 | xct-traceability-am-surface-texture_sun_2022             | P0-09 | CC-BY; NPL roughness reference sample |
+| [ ] | 27 | off-focal-radiation-dimensional-ct_flay_2020             | P0-08 | only open paper on off-focal radiation |
+| [ ] | 28 | diconde-ecndt-2026_498                                   | P0-04 | DICONDE paper, doi:10.58286/33237 |
+| [ ] | 29 | diconde-ndtnet_33306                                     | P0-04 | DICONDE paper, doi:10.58286/33306 |
+| [ ] | 30 | touching-sphere-tetrahedron_leonard_2014                 | P0-09 | cited by three included sources (if free to read) |
+| [ ] | 31 | parallel-grooves-step-gauge_kiekens_2011                 | P0-09 | plane-parallel CT artefact (if free to read) |
+| [ ] | 32 | ball-bar-eight-orientations_hiller_2012                  | P0-09 | ball-bar performance test (if free to read) |
+| [ ] | 33 | am-reference-standards-ct_obaton                          | P0-09 | NDT.net, doi:10.58286/25111 |
+| [ ] | 34 | fibre-length-reference-object_zanini                     | P0-09 | NDT.net, doi:10.58286/23755 |
+| [ ] | 35 | reference-object-ct-dimensional_horvaticnovak_2021       | P0-09 | Croatian open journal (Hrčak) |
+| [ ] | 36 | surface-roughness-xct-am_aloisi_2016                      | P0-09 | CS-NDTE, doi:10.1016/j.csndt.2016.05.005 |
+| [ ] | 37 | spekpy-v2-toolkit-spectra_poludniowski_2021              | P0-08 | CC-BY-NC-ND; open spectrum toolkit paper |
+| [ ] | 38 | tasmip-microfocus-spectra_sisniega_2014                  | P0-08 | micro-focus spectrum model; author copy exists |
+| [ ] | 39 | beam-hardening-cylinder-analytical_nakano_2018           | P0-08 | CC-BY; analytic cupping |
+| [ ] | 40 | formal-account-open-provenance-model_kwasnikowska_2015   | P0-11 | CC-BY; formal OPM semantics |
+| [ ] | 41 | software-citation-principles_smith_2016                  | P0-11 | CC-BY |
+| [ ] | 42 | casting-classification-mmc_mrforum                        | P0-10 | doi:10.21741/9781644901038-9 |
+
+URLs:
+18. https://eprints.soton.ac.uk/378342/1/Thesis%2520Joseph%2520Lifton%2520Final.pdf
+19. https://www.sciencedirect.com/science/article/pii/S2214657116300065/pdf
+20. https://nottingham-repository.worktribe.com/file/4846192/1/
+21. https://nottingham-repository.worktribe.com/file/1068100/1/ (doi:10.1016/j.addma.2018.08.013)
+22. https://doi.org/10.1016/j.tmater.2026.100085
+23. https://iopscience.iop.org/article/10.1088/1361-6501/ac6225/pdf
+24. https://journals.sagepub.com/doi/pdf/10.1177/0021998318772152
+25. https://escholarship.org/uc/item/3cb876g1
+26. https://doi.org/10.1016/j.addma.2021.102558
+27. https://nottingham-repository.worktribe.com/file/5033225/1/
+28. https://www.ndt.net/article/ecndt2026/papers/ECNDT_2026_ID_498.pdf
+29. https://doi.org/10.58286/33306
+30. https://iopscience.iop.org/article/10.1088/0957-0233/25/6/065401
+31. https://iopscience.iop.org/article/10.1088/0957-0233/22/11/115502/pdf
+32. https://iopscience.iop.org/article/10.1088/0957-0233/23/8/085404/pdf
+33. https://doi.org/10.58286/25111
+34. https://doi.org/10.58286/23755
+35. https://hrcak.srce.hr/file/380250
+36. https://doi.org/10.1016/j.csndt.2016.05.005
+37. https://doi.org/10.1002/mp.14945
+38. https://doi.org/10.1118/1.4837220
+39. https://content.iospress.com (article xst18378)
+40. https://kclpure.kcl.ac.uk/portal/files/84916417/fopm.pdf
+41. https://peerj.com/articles/cs-86.pdf
+42. https://www.mrforum.com/product/9781644901038-9
+
+### Check terms first
+
+The repository terms reserve text and data mining and AI use for items that lack their own open licence.
+Before saving, check the item page: if it shows an open licence (e.g. CC BY), save it as above;
+otherwise leave it out (it is human-read only, see `PAYWALLED.md`).
+
+| done | slug | areas | why | URL |
+|------|------|-------|-----|-----|
+| [ ] | cia-ct-comparison-final-report_angel_2013   | P0-07 | CIA-CT interlaboratory comparison, 75 pp | https://orbit.dtu.dk/files/58959939/CIA_CT_Final_Report_01.pdf |
+| [ ] | interaqct-comparison-final-report_dtu       | P0-07 | InteraqCT comparison on assemblies, 74 pp | https://orbit.dtu.dk/files/127873264/InteraqCT_FinalReport.pdf |
+| [ ] | coordinate-metrology-traceable-ct_muller_2013 | P0-09 | DTU PhD: CT ball plate, CT tree, substitution method | https://orbit.dtu.dk/files/77770178/PhD_thesis_Pavel_M_ller..PDF |
+| [ ] | introduction-computed-tomography_cantatore_2011 | P0-08 | DTU CT introduction | https://orbit.dtu.dk/files/51297792/Introduction_to_CT.pdf |
+
+### Screen first
+
+| done | slug | areas | why | URL |
+|------|------|-------|-----|-----|
+| [ ] | ct-measurement-deviations-spatial-resolution_trapp_2022 | P0-08 | Heidelberg dissertation on scatter deviations; two similar theses stated their methods are restricted, so check the text for such a statement before saving | https://archiv.ub.uni-heidelberg.de/volltextserver/32035/ |

@@ -114,6 +114,15 @@ How we use each category:
   reading the text and paraphrasing the methods is allowed.
 - A copy-protected (DRM) document whose notice forbids electronic processing is excluded (`use-restriction`),
   even when it is free to read; the orchestrator lists it in `PAYWALLED.md` under "Human-read only".
+- Publishers' AI-use bans: ASTM (store and astm.org) and IPC (2024 AI statement) prohibit using AI on their standards
+  and related material. Record ASTM and IPC standards by designation, title and edition only; do not read their store
+  pages, previews or texts (`use-restriction`). The orchestrator lists them in `PAYWALLED.md` as human-read only.
+- Accepted-manuscript and repository terms count too: Springer Nature accepted-manuscript terms (academic research only,
+  no commercial use) and repository notices such as "private study or research" trigger `use-restriction`.
+  Repository footers that reserve text and data mining or AI use (seen on DTU Orbit and Huddersfield Pure) apply to items
+  that lack their own open licence; an item's own open licence (e.g. CC BY) governs that item.
+- VDI guidelines are subject to the licensing conditions in the VDI notices: read only VDI's public contents previews
+  and documents VDI publishes free of charge.
 - Use only lawful copies.
   Full texts of paywalled standards or papers found on document-sharing sites, unofficial reposts
   or servers not authorised by the publisher are excluded (`grey:unauthorised copy`), even when public.
@@ -186,6 +195,14 @@ Found by agents in Phase 0 batch B1 (2026-11-08):
 - `openstd.samr.gov.cn` lists GB/T standards, but its detail pages return an empty body to curl.
 - JSA webdesk and JISC (Japan) were down for maintenance on 2026-11-08 (JSA said it would reopen on 2026-11-11).
 
+Found by agents in Phase 0 batch B2 (2026-11-08):
+- Work without walls: euspen knowledge base (open PDFs), BIPM KCDB final reports, PTB OAR (`oar.ptb.de`),
+  BAM OPUS (`opus4.kobv.de/opus4-bam`), Fuji Press IJAT open-access PDFs, EURAMET project-page downloads,
+  CCSDS, OIML, PIC/S, gov.uk, loc.gov, W3C, rfc-editor.org, swhid.org, Copernicus, OSF, Springer open-access PDFs.
+- OpenAlex anonymous search was paused or out of its shared daily budget for most of B2 (HTTP 429; the notice asks for a key,
+  which needs an identity). Lookups by DOI kept working; use Crossref, HAL, Zenodo and OSF as fallbacks.
+- JSA webdesk (JIS previews) was still in maintenance; retry after 2026-11-11.
+
 Known problems:
 - Bot walls (403 or challenge pages) seen in B1: iso.org, webstore.ansi.org, sciencedirect.com, mdpi.com,
   iopscience (serves some PDFs, then HTML), EDP Sciences, journals.pan.pl, journals.sagepub.com, europepmc.org PDFs,
@@ -193,6 +210,10 @@ Known problems:
   For ISO standards, use national store pages, ISO committee pages and the Slovak portal instead.
 - Semantic Scholar API: rate-limited (HTTP 429) without a key; a key needs registration → `PAYWALLED.md`.
 - NDT.net (iCT, DIR, WCNDT, ECNDT proceedings): returns 403 to automated clients → `BW`.
+- More bot walls seen in B2: journals.iucr.org PDFs, Wiley, IOS Press, nature.com, iopscience (captcha), eScholarship,
+  Southampton eprints, Nottingham worktribe, Heidelberg archive (Anubis), DTU Orbit files, CORE downloads, Hrčak,
+  Cranfield DSpace, Huddersfield Pure, kclpure.kcl.ac.uk, peerj.com, mrforum.com, projekte.ffg.at, shop.ipc.org.
+- University of Padova repository files need a university login → `RW`.
   Look for author copies elsewhere; otherwise add to `MANUAL_DOWNLOADS.md`.
 - Unpaywall needs an email → not used.
 - Agents should try other services (national libraries, thesis portals, regional databases)

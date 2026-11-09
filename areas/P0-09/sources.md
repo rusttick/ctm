@@ -624,3 +624,79 @@
 - reported-results: Average length variation about 15 µm over 50-90 %RH; maximum variation 550 ppm for one part (as stated);
   moisture expansion coefficient 69 ± 4 µm per mg weight change (condition-specific).
 - stated-limitations: one polymer and part geometry; coefficient specific to conditions.
+
+### xct-flaw-phantom-photolithography_kim_2025
+- cite: Kim, F. H.; Robinson, S. M.; Klimov, N. N.; Scott, J. H. J. (2025). X-ray computed tomography flaw phantom development: stepper photolithography and deep reactive ion etching — fabrication and reference measurements. NIST Advanced Manufacturing Series AMS 100-63. doi:10.6028/NIST.AMS.100-63
+- lang: en
+- type: report
+- tier: T1
+- copyright: PD (NIST publication)
+- read-copy: https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-63.pdf (publisher)
+- found: 2026-11-08 WebSearch "NIST X-ray computed tomography reference artifact embedded internal defects additive manufacturing nvlpubs pdf"
+- areas: P0-09, P0-10
+- summary: NIST flaw (defect) phantom made in silicon by stepper photolithography and deep reactive ion etching (DRIE):
+  arrays of holes from a few to hundreds of micrometres, in several shapes and Sobol-sequence or clustered distributions,
+  including scalloped cavities imitating metal-AM lack-of-fusion pores; holes turned into fully enclosed pores by
+  adhesive-free silicon direct bonding to a blank chip; sizes and depths calibrated by SEM (top view, stage-tilt, polished
+  cross-sections) as reference values for probability-of-detection and pore-sizing studies.
+- concepts: engineered flaw phantom; ground-truth pore geometry; diameter series in √2 steps (400 µm to 4.4 µm);
+  rectangular slots 200 µm wide with varying height; neighbour-spacing patterns (1x-3x hole diameter); small hole surrounded
+  by six larger holes; direct (fusion) bonding; scalability to wafer-level production of reference materials.
+- materials/conditions: single-crystal silicon chips; hole depths about 30-65 µm.
+- reported-results: Hole volumes estimated with low variability; manufacturing showed high accuracy and reproducibility at
+  micrometre scale (as stated); CT measurements of the phantoms are future work.
+- stated-limitations: cross-section polishing is slow and may not suit smaller holes; alternative bonding (wafer, oxide) and
+  characterisation (optical interferometry, FIB) to be investigated; silicon only (low attenuation).
+- follow-up: NIST AMS 100-16 (AM defect literature review, P0-10); NISTIR 8234 (LPBF tensile specimens with designed defects).
+
+### ct-coordinate-metrology-ptb-overview_bartscher_2013
+- cite: Bartscher, M.; Sato, O.; Illemann, J.; Neuschaefer-Rube, U.; Härtig, F. (2013). Coordinate metrology using computed tomography systems — an overview of PTB's activities with a focus to standardization. Industrial CT Scanning German-Austrian-Danish Workshop, Munich, 2013 (slides).
+- lang: en
+- type: course (workshop slides)
+- tier: T3
+- copyright: FR
+- read-copy: https://www.dti.dk/_/media/54948_Coordinate%20metrology%20using%20computed%20tomography%20systems_Bartscher.pdf (Danish Technological Institute host)
+- found: 2026-11-08 WebSearch "PTB-Mitteilungen Computertomografie Koordinatenmesstechnik Prüfkörper Kalottenwürfel Lochplatte pdf"
+- areas: P0-09, P0-07
+- summary: PTB slide set (cited as ref [57] in hermanek 2017) on artefacts for CT acceptance testing during ISO 10360-11
+  drafting: hole plate with four primitive directions; hole-plate length-error study with and without beam-hardening
+  correction (uni- vs bi-directional errors); a new 28-hole asymmetric hole-plate design measuring 7 lengths in one set-up,
+  with dimensions scaled to tube voltage and material; probing test on an 8 mm ruby sphere with a local pole artefact;
+  structural resolution approaches.
+- concepts: grouping of E-test artefacts by material influence — with material influence (hole plate, calotte plate,
+  calotte cube; internal features) vs negligible material influence (multi-sphere "stylus/probe forest", stylus star);
+  step cylinder as additional material test; quality-assurance provisions before a hole-plate test (correct residual scale
+  error and rotation-axis tilt first, check scale drift after); probing dispersion PForm.Sph.D95%.
+- materials/conditions: hole-plate sizing table for aluminium (low magnification): 90 kV → 18 x 3 mm plate, 1.5 mm holes;
+  130 kV → 30 x 5 mm, 2.5 mm; 225 kV → 48 x 8 mm, 4 mm; 450 kV → 66 x 11 mm, 5.5 mm; 600 kV → 77 x 13 mm, 6 mm;
+  steel at 225 kV → 6 x 1 mm, 0.5 mm holes; ZrO2 and WC listed for 450-600 kV; hole plate scan at 190 kV, 0.3 mm Cu,
+  50 µm voxels, 95 % form dispersion of individual cylinders 3.1 µm (as stated); one hole plate supplied by an instrument maker (fact only).
+- reported-results: Bi-directional error statements judged still necessary for CT E testing; pole-region artefact on a
+  sphere affected about 0.6 % of the hemisphere area and is excluded by the D95% dispersion measure (as stated).
+- stated-limitations: slides; numbers shown graphically.
+
+### rueckfuehrung-koordinatenmessgeraete_jusko_2007
+- cite: Jusko, O.; Neugebauer, M. (2007). Grundlagen der Rückführung von Koordinatenmessgeräten. PTB-Mitteilungen 117(4):354–362 (theme issue Koordinatenmesstechnik).
+- title-orig: Grundlagen der Rückführung von Koordinatenmessgeräten (English: Fundamentals of the traceability of coordinate measuring machines)
+- lang: de
+- type: report (NMI journal article)
+- tier: T1
+- copyright: FR
+- read-copy: https://oar.ptb.de/files/download/310.20070499.pdf (PTB Open Access Repository; whole issue, local library/rueckfuehrung-koordinatenmessgeraete_jusko_2007.txt)
+- found: 2026-11-08 WebSearch "PTB-Mitteilungen Computertomografie Koordinatenmesstechnik Prüfkörper Kalottenwürfel Lochplatte pdf"
+- areas: P0-09, P0-06
+- summary: PTB overview of CMM traceability through calibrated reference standards (Prüfkörper, Normale), from 1D to 3D and
+  micro artefacts: full spheres and rings, step gauges (Stufenendmaß), ball bars (Kugelstab, including a dismountable
+  ball-bar design calibrated element by element), ball plates and hole plates (Kugel-/Lochplatte), sphere polyhedra
+  (Kugelwürfel, Kugeltetraeder) of Zerodur plate or CFRP rods, contour standards, multi-wave form standards, and micro
+  artefacts (micro contour standards, micro calotte cube) with "cooperative" surfaces for tactile, optical and X-ray sensing.
+- concepts: Bezugsnormal (reference standard); Umschlagverfahren (reversal method) simplified by two-sided probing of ball
+  plates; calibration of sphere polyhedra from 1D distance measurements using geometric constraints; CMM tests over at least
+  66 % of the space diagonal (VDI/VDE 2617).
+- materials/conditions: step gauges of cylindrical end gauges fixed by thermal press-fit in a carrier, monolithic, or wrung
+  gauge blocks, 100-2500 mm; ball plate carrier e.g. of glass ceramic with balls set in bores; micro artefacts by wire and
+  sink EDM or diamond turning.
+- reported-results: Sphere form deviation typically below 50 nm (full spheres can be treated as ideal at CMM uncertainty
+  > 0.5 µm); step gauge calibration U = 0.1 µm + 0.5·L (L in m, as printed); ball/hole plate U = 0.5 µm; micro contour standard
+  comparisons agreed partly better than 1 µm (as stated). 3D standards less widespread due to cost and handling.
+- stated-limitations: overview article; CT treated only briefly.

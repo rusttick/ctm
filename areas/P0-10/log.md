@@ -72,3 +72,7 @@
 2026-11-08 | p0-10-seed-agent | J-STAGE API | "金属粉末射出成形 欠陥 脱脂 焼結" / "粉末冶金 欠陥 X線CT" | 10+10 | included density-distribution-powder-compacts-xct_ohashi_1995, debinding-powder-compacts-xct_arakawa_1997, metal-powder-injection-molding-advance_nishiyabu_2009 (library files keep venue-based names *_jjspm_1995, *_jjspm_1997, *_jsms_2009)
 2026-11-08 | p0-10-seed-agent | ÚNMS SR API | name=10110-7, 843-6, 10228-3, ISO 10110 | 4 queries | ISO 10110-7 not in catalogue; EN 843-6:2009 and EN 10228-3:2016 recorded as leads (PW)
 2026-11-08 | p0-10-seed-agent | Crossref | "Quinn Fractography of Ceramics and Glasses NIST Special Publication 960-16" | 4 | included fractography-ceramics-glasses_quinn_2026 (PD, nvlpubs.nist.gov, 4th ed.)
+2026-11-08 | p0-10-seed-agent | OSTI API | "forging defects laps folds classification" / "sheet metal forming defects classification" | 8+8 | no-new (unrelated hits)
+2026-11-08 | p0-10-seed-agent | J-STAGE API | "鍛造 欠陥 かぶり 割れ 分類" / "鍛造品 欠陥 種類" | 10+10 | included defects-cast-forged-steel-products_shimoda_1972 (library file *_safety_1972); 10.11181/hpi1972.10.2923 (acceptance standards of NDT for pressure vessels, 1972) noted as lead
+2026-11-08 | p0-10-seed-agent | Crossref | "assembly inspection computed tomography missing components misalignment defects" | 8 | no-new (medical CT and unrelated hits; assembly recorded as a gap)
+2026-11-08 | p0-10-seed-agent | - | pass: seed complete | 39 entries | digest L3/L2 written; pass-state set to complete; resumed after API reset, nothing redone

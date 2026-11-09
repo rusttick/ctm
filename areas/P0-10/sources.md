@@ -589,3 +589,22 @@
 - materials/conditions: advanced ceramics (alumina, silicon nitride, zirconia, SiC, etc.), glasses, dental ceramics, AM alumina.
 - follow-up: ASTM C1322 (fractography and characterisation of fracture origins in advanced ceramics; ASTM AI-use notice applies → citation only); EN 843-6:2009 (fractographic investigation of monolithic ceramics, PW, record https://normy.normoff.gov.sk/norma/109547/); ISO 10110-7 (optical glass surface imperfections; not in the Slovak catalogue).
 
+### defects-cast-forged-steel-products_shimoda_1972
+- cite: Shimoda, H. (1972). 鋳鍛鋼製品の欠陥について (On defects in cast and forged steel products). 安全工学 Journal of Japan Society for Safety Engineering 11(3):154–161. doi:10.18943/safety.11.3_154 (author name read from an OCR text layer; to verify)
+- title-orig: 鋳鍛鋼製品の欠陥について
+- lang: ja
+- type: journal (review/data paper)
+- tier: T1
+- copyright: FR (J-STAGE free PDF)
+- read-copy: https://www.jstage.jst.go.jp/article/safety/11/3/11_154/_pdf (scanned with OCR layer; local library/defects-cast-forged-steel-products_safety_1972.pdf/.txt)
+- found: 2026-11-08 J-STAGE API "鍛造 欠陥 かぶり 割れ 分類"
+- areas: P0-10
+- summary: Classifies defects of large cast and forged steel products (ingots, forgings, rotors, rolls) by the process stage in which they appear, with failure case examples:
+  (1) casting/ingot defects — V- and A-segregation "ghosts", segregation, non-metallic inclusions including sand inclusions, shrinkage cavities, large, small and hair cracks, surface defects;
+  (2) forging defects — forging cracks, surface cracks, forging laps « 鍛造かぶりきず », « もみ割れ » (internal cracking from working; translation uncertain), cracks during heating for forging and during cooling after forging, overheating and burning;
+  (3) heat-treatment defects — cracks during heating and quench cracks « 焼割れ », distortion, temper embrittlement, mass effect, residual stresses from quenching and tempering, hydrogen-induced micro-cracks (flakes) and hydrogen embrittlement, annealing embrittlement.
+  States that defects from different stages combine: micro-defects from ingot making can grow or vanish in forging or heat treatment, and small forging cracks can grow into large cracks during heat treatment; compares air-cast and vacuum-degassed 75 t ingots by sulphur prints.
+- concepts: 鋳鍛鋼 (cast and forged steel); V偏析 / A偏析 (V/A segregation); 非金属介在物; 収縮孔 (shrinkage cavity); 鍛造割れ; かぶりきず (lap/fold); 焼割れ (quench crack); 白点 / 水素による微小き裂 (hydrogen flakes); overheating; burning.
+- materials/conditions: Ni-Mo-V and Ni-Cr-Mo-V rotor steels; heavy forgings and steel castings.
+- stated-limitations: the author describes the classification as his own and based on limited personal experience (as stated).
+

@@ -12,15 +12,20 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-01 | FAI processes across industries                                      | pass:seed |
 | P0-02 | GD&T / GPS dialects and semantics                                    | pass:seed |
 | P0-03 | Input representations: CAD, PMI, characteristic definition           | pass:seed |
-| P0-04 | CT volume and projection data formats and metadata                   | active |
+| P0-04 | CT volume and projection data formats and metadata                   | pass:seed |
 | P0-05 | Output and report formats                                            | pass:seed |
 | P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | pass:seed |
-| P0-07 | CT metrology standards and performance verification                  | active |
-| P0-08 | X-ray physics and material limits                                    | active |
-| P0-09 | Reference objects and calibration artefacts                          | active |
-| P0-10 | Defect taxonomies by material and process                            | active |
-| P0-11 | Reproducibility and long-term archival concepts                      | active |
+| P0-07 | CT metrology standards and performance verification                  | pass:seed |
+| P0-08 | X-ray physics and material limits                                    | pass:seed |
+| P0-09 | Reference objects and calibration artefacts                          | pass:seed |
+| P0-10 | Defect taxonomies by material and process                            | pass:seed |
+| P0-11 | Reproducibility and long-term archival concepts                      | pass:seed |
 | P0-12 | Digital quality infrastructure                                       | todo   |
+| P0-13 | Defect criticality and fitness-for-purpose acceptance                | proposed |
+| P0-14 | CT-native (volumetric) acceptance criteria versus 2D radiographic ones | proposed |
+| P0-15 | Engineering-material composition and density data                    | proposed |
+| P0-16 | Phase-contrast edge effects in lab micro-CT                          | proposed |
+| P0-17 | Virtual and digital reference objects and their validation           | proposed |
 
 Scope notes:
 - P0-01: aerospace (AS9102, IAQG), automotive (PPAP/AIAG, VDA), medical device, defence, energy, rail,
@@ -53,6 +58,14 @@ Scope notes:
   submodels, XML signing (XAdES/XML-DSig), persistent identifiers linking design, inspection and results data.
   Proposed by P0-03, P0-05 and P0-06 in B1.
 
+- P0-13 (proposed by P0-10 in B2): fracture-mechanics limits (BS 7910, API 579, NASA fracture control), effect-of-defect studies;
+  several sources state that workmanship quality levels are not fitness-for-purpose criteria.
+- P0-14 (proposed by P0-10 in B2): almost all acceptance limits found are 2D (projected area, % porosity, void % of joint area);
+  BDG P 203 and NASA-STD-6030 examples are the only CT-native criteria found; how 2D criteria map to volumetric measures.
+- P0-15 (proposed by P0-08 in B2): alloy, polymer, ceramic and filler compositions and densities needed to compute attenuation of real materials.
+- P0-16 (proposed by P0-08 in B2): phase-contrast edge enhancement in micro-focus lab CT and its effect on surface determination; not searched yet.
+- P0-17 (proposed by P0-09 in B2): virtual or digital reference objects and how they are validated; overlaps P1-01; could merge into P0-09 or P1-01.
+
 Scope additions from B1 (for the snowball and gap-fill passes):
 - P0-01: FAI analogues in sectors that do not use the term (medical IQ/OQ/PQ process validation, nuclear commercial-grade
   dedication, space MIP/MRR/EIDP, Russian first-lot qualification tests); model-based or digital FAI;
@@ -67,6 +80,19 @@ Scope additions from B1 (for the snowball and gap-fill passes):
   NDT report clauses for castings and welds, additive build reports).
 - P0-06: VDI/VDE 2617, DIN 1319, ISO 10012, ISO/TS 23165, ISO 14253-3/-4; task-specific and Bayesian uncertainty theses.
 - P0-07: accreditation and proficiency testing (ISO/IEC 17043, interlaboratory comparisons in general).
+
+Scope additions from B2:
+- P0-04: projection-geometry description conventions (few circular-scan parameters versus a geometry vector per projection).
+- P0-07: AM-specific CT standards (ISO/ASTM TR 52905 and similar); NMI comparison methodology (KCRV, E_n, χ² tests), overlapping P0-06.
+- P0-08: X-ray source stability (focal-spot drift, target wear, off-focal radiation); reconstructing the spectrum from tube and filter
+  metadata; open gaps: scatter physics, photon starvation and noise statistics, free kV-versus-thickness tables.
+- P0-09: artefacts for heavy metals and high-energy CT; artefacts for composites, fibres, foams, elastomers and glass;
+  calibration of the spheres themselves (diameter, form, homogeneity); long-term stability of CFRP frames and adhesives.
+- P0-10: assembly-level defects (missing or misplaced parts, fastener seating, gaps, interference); thin processes: machining,
+  sheet forming, extrusion, rolling, drawing, polymer AM, glass (ISO 10110-7), elastomers, adhesive bonding, PCB fabrication,
+  PM (MPIF 35), foams, coatings, investment and die casting.
+- P0-11: emulation and virtualisation as preservation strategies; archival formats for volumetric and point data (with P0-03/04/05);
+  non-determinism of GPU and machine-learning components; IP status of compression codecs used inside data formats (with P0-04).
 
 ## Phase 1 — theoretical algorithms (draft; refine before Phase 1 starts)
 
@@ -141,3 +167,4 @@ Scope notes:
 
 - 2026-11-08: initial list created in the planning session.
 - 2026-11-08: after B1, added P0-12 (digital quality infrastructure) and scope additions for P0-01/02/03/05/06/07.
+- 2026-11-09: after B2, P0-04/07/08/09/10/11 at pass:seed; proposed P0-13 to P0-17; scope additions from B2.

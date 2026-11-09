@@ -57,7 +57,7 @@ Terminology (with original-language terms where met):
 - Data Exchange: exchange group, data/data_white/data_dark/theta, provenance process table.
 - Zarr/OME-Zarr: group, array, chunk, shard, codec, store, multiscales, axes, coordinateTransformations (scale, translation).
 - Header formats: detached header (.nhdr, .mhd), space directions, space origin, centers (cell/node), ElementSpacing vs ElementSize, qform/sform, pixdim, CELLA/MX, ORIGIN.
-- Geometry: SOD (source–object distance), ODD/ODD (object–detector distance), SDD (source–detector distance), magnification, centre of rotation (CoR) offset, detector tilt/shift, vector geometry (S, D, U, V), laminography.
+- Geometry: SOD (source–object distance), ODD (object–detector distance), SDD (source–detector distance), magnification, centre of rotation (CoR) offset, detector tilt/shift, vector geometry (S, D, U, V), laminography.
 - German terms met in sources: Zerstörungsfreie Prüfung (ZfP, NDT); DGZfP.
 
 ## L2 topic digests

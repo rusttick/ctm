@@ -596,3 +596,22 @@ and from the NITE JCSS guidance, which cites the JIS titles. Retry previews afte
   ζ grows with either a larger error or an under-stated uncertainty; commutability of PT items; operationally defined measurands; EPTIS.
 - inputs/outputs: participant results with uncertainties and the provider's assigned value/SDPA → performance scores and interpretation.
 - follow-up: IUPAC Harmonised Protocol for PT of analytical laboratories (Thompson et al. 2006, cited as [23]); ISO 13528.
+
+### ccl-key-comparison-guidelines-gd3_bipm_2024
+- cite: CCL WG-MRA (2024). CCL-GD-3 Guide to preparation of key comparison reports in dimensional metrology, v1.7 (July 2024; earlier versions 2012–2020). BIPM, Consultative Committee for Length (with templates GD-3.1 protocol, GD-3.2 final report, GD-3.3 executive report).
+- type: report (guidance document)
+- tier: T1
+- copyright: FR (free download from bipm.org; no terms beyond standard copyright seen)
+- read-copy: https://www.bipm.org/documents/20126/2070984/CCL-GD-3-v1.7-Jul+2024.docx (publisher version; converted to text with pandoc)
+- found: 2026-11-08 bipm.org CIPM MRA documents page
+- areas: P0-07, P0-06
+- summary: NMI-level counterpart of laboratory ILC guidance: how pilots of CIPM MRA key and supplementary comparisons in length metrology prepare Draft A, Draft B,
+  final and executive reports. Pilots log results as they arrive to catch blunders and may ask a participant to re-check a suspected outlier once without revealing
+  size or sign; recommends computing the key comparison reference value (KCRV) only after Draft A confirms the results; degrees of equivalence (DoE) at 95 %
+  are compared with each NMI's CMC claims, with example scenarios (e.g. a few E_n slightly above 1 among many measurands such as ball-plate sphere positions
+  may not be significant; artefact damage during circulation).
+  For comparisons with many measurands per participant (section 5.2) it gives a test: accept if all |E_n,i| = |d_i|/(k_i·u(d_i)) ≤ 1; otherwise compute
+  Q = Σ d_i²/u²(d_i) and accept if Q ≤ the 95th percentile of χ² with M degrees of freedom; otherwise investigate.
+- concepts: key comparison; supplementary comparison; pilot laboratory; artefact circulation; KCRV; degree of equivalence (DoE); CMC support; KCDB; normalised error E_n; chi-squared consistency test; multiple-measurand comparison.
+- inputs/outputs: participants' results and uncertainties for (possibly many) measurands on circulated artefacts → KCRV, DoEs, consistency verdicts, CMC support statements.
+- follow-up: CIPM MRA-D-05 (cited, struck through in the source, i.e. superseded; successor G-document not checked); Cox (2002) Metrologia KCRV evaluation (cited).

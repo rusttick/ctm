@@ -48,3 +48,4 @@ Format: <YYYY-MM-DD> | <agent-id> | <service> | <query, snowball step or URL> | 
 2026-11-08 | P0-04-seed | curl | metarepo.nffa.eu/api/v1/schemas/lab_ct; github kit-data-manager/Metadata-Schemas-for-Materials-Science licence and last commit | 1 | included lab-ct-metadata-schema_kit_2024 (CC0-1.0)
 2026-11-08 | P0-04-seed | OpenAlex; NCBI efetch | doi:10.1098/rsta.2020.0192 (PMC8255949) | 1 | included core-imaging-library-part1_jorgensen_2021 (CC-BY-4.0; vendor formats recorded only as named facts)
 2026-11-08 | P0-04-seed | OpenAlex locations; curl | doi:10.1364/OE.24.025129; ir.cwi.nl/pub/24770/24770D.pdf | 1 | included astra-toolbox-fast-flexible_vanaarle_2016
+2026-11-08 | P0-04-seed | - | pass: seed complete; digest L3/L2 written; 35 entries (26 read, 9 blocked:PW), 5 exclusions, 0 supplanted | - | -

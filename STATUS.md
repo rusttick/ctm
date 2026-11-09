@@ -1,8 +1,8 @@
 # STATUS
 
-## Current state (2026-11-08)
+## Current state (2026-11-09)
 
-- Phase 0: in progress; B1 done; B2 launched 2026-11-08 (research session 2).
+- Phase 0: in progress; B1 and B2 done; B3 is next.
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -15,12 +15,12 @@ Pass bound: about 40 sources per area per pass (seed); later passes are bounded 
 
 Phase 0:
 - [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
-- [>] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
+- [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [ ] B3 snowball: B1 areas, plus P0-12 seed
 - [ ] B4 snowball: B2 areas
 - [ ] B5 language sweeps: B1 areas
 - [ ] B6 language sweeps: B2 areas and P0-12
-- [ ] B7 gap fill: areas not yet saturated, plus the B1 scope additions in `AREAS.md` and any `proposed` areas
+- [ ] B7 gap fill: areas not yet saturated, plus the B1 and B2 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-17)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
 Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.md` are refined first).
@@ -35,8 +35,20 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B1    | P0-05 | 38      | 6        | no (≈40 % of seed space) |
 | B1    | P0-06 | 41      | 2        | no        |
 
+| B2    | P0-04 | 35      | 5        | no        |
+| B2    | P0-07 | 36      | 1        | no        |
+| B2    | P0-08 | 38      | 4        | no        |
+| B2    | P0-09 | 26      | 3        | no (stopped early: walls, not lack of sources) |
+| B2    | P0-10 | 39      | 2        | no        |
+| B2    | P0-11 | 41      | 2        | no        |
+
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
+
+B2 end-of-batch check: no duplicate entries across areas (shared DOIs are follow-up references only);
+two P0-08 log lines named an excluded document class and were reworded by the orchestrator (correction line appended);
+no half-written downloads, every PDF has a `.txt`; library 591 MB, clones 106 MB, data 0.4 MB.
+B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-08 21 of 38, P0-10 22 of 39).
 
 ## Session log
 
@@ -77,36 +89,36 @@ library 187 MB, clones 106 MB.
   P0-04 35, P0-07 35, P0-08 30, P0-09 23, P0-10 38, P0-11 41 at bound, overview not yet written).
   No `.part` files. Resume each area per § 13.0.1 (progress note plus log tail), then run the § 13 end-of-batch steps.
 
+### 2026-11-09 — research session 3 (continued)
+
+- After the limit reset, all six agents resumed from their logs and finished their seed passes (215 entries).
+- End-of-batch steps done: rule and duplicate checks, `PAYWALLED.md` (B2 table, new section for AI-use-prohibited
+  ASTM and IPC standards, new walls), `MANUAL_DOWNLOADS.md` (25 items, plus 4 to check terms first and 1 to screen first),
+  `AREAS.md` (statuses, proposed P0-13 to P0-17, B2 scope additions), guidelines § 4.4 and § 5.1.
+- Guideline changes from B2: ASTM and IPC AI-use bans → designation-only entries; Springer Nature accepted-manuscript
+  terms and repository TDM/AI reservations → `use-restriction` unless the item has its own open licence; VDI previews only;
+  new working services and walls in § 5.1.
+- P0-09 left `library/first-intercomparison-ct-dimensional_carmignato_2011` (CT Audit, euspen 2011) for P0-07; pick it up in B4.
+
 ## Next steps
 
-1. B2 is running (launch details below). If this session ended mid-batch, follow § 13.0.1 recovery.
-2. When B2 finishes, run the end-of-batch steps (§ 13), then continue with B3.
+1. Launch B3: snowball pass for P0-01, P0-02, P0-03, P0-05, P0-06, plus the P0-12 seed pass (see below).
+2. After B3, run the end-of-batch steps (§ 13), then B4 (snowball of the B2 areas).
 
-## B2 launch details
+## B3 launch notes
 
-Common to every B2 briefing (add to the § 13.1 template):
-- Pass: seed. Existing files: none; create `areas/<AREA>/`. Bound: about 40 sources.
-- Areas running in parallel: P0-04, P0-07, P0-08, P0-09, P0-10, P0-11. Already done: P0-01, P0-02, P0-03, P0-05, P0-06;
-  grep their `sources.md` and `excluded.md` before downloading anything.
+- Snowball areas: existing files are in `areas/<AREA>/`; agents read them first, follow the `follow-up:` fields and
+  the leads in the digest, and log every snowball step (§ 9.2). Bound: the leads, about 40 new sources at most.
+- OpenAlex anonymous search may be paused; DOI lookups and Crossref `reference` lists are the fallbacks.
+- P0-12 seed: create `areas/P0-12/`; scope line in `AREAS.md`; bound about 40 sources. P0-05 and P0-11 hold related entries
+  (DCC, PDF/A-3, FAIR traceable data, CGPM 2026 Resolution 3); cross-reference them.
+- Remind every agent of the new § 4.4 rules (ASTM/IPC designation only; accepted-manuscript and repository terms).
 - Helper scripts go in `<session scratchpad>/<AREA>/`.
-- Paywalled standards: use the § 8.2 template from public pages (national stores, ISO committee pages, the Slovak portal),
-  logged as `blocked:PW` with importance hints.
-- Report back: counts, saturation estimate, proposed areas, and the most important blocked items with URL and wall type.
-
-Per-area notes (scope lines are in `AREAS.md`; these add hand-offs between areas):
-- P0-04 data formats: open format specs and standards only, no vendor manuals (§ 4.3); DICONDE (ASTM E2339 and others),
-  HDF5/NeXus, Zarr/OME-Zarr, NRRD, MetaImage, TIFF; the metadata metrology needs. Certificate formats belong to P0-12.
-- P0-07 CT standards: ISO 10360-11, VDI/VDE 2630, ASTM E1441/E1570/E1695/E1672/E1935, ISO 15708, ASME B89.4.23, JIS, GB/T;
-  interlaboratory comparisons; also accreditation and proficiency testing (ISO/IEC 17043), a B1 addition.
-  General uncertainty (GUM, ISO 15530, ISO 14253) is already in P0-06; cross-reference it, do not duplicate it.
-- P0-08 X-ray physics: include public-domain attenuation data (NIST XCOM and similar); material and thickness limits.
-- P0-09 reference objects: artefact designs, materials, stability, calibration practice; NMI and EMPIR outputs.
-- P0-10 defects: every manufacturing process with equal weight; definitions, classification standards, acceptance criteria.
-- P0-11 reproducibility: concepts only (reproducible builds, provenance models, OAIS, Software Heritage, record preservation);
-  tools belong to P2-12; certificate signing belongs to P0-12.
 
 ## Open items
 
 - Confirm whether the scanner data is a reconstructed volume or projections (user, later).
 - User: optionally fetch the items in `MANUAL_DOWNLOADS.md` and decide on `PAYWALLED.md` purchases or registrations.
 - `uv` shim is broken (not needed for research).
+- JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07).
+- User: decide on the DTU Orbit items in `MANUAL_DOWNLOADS.md` § Check terms first.

@@ -568,3 +568,119 @@
   detector layer (flat-panel casings, cassettes) is measured via MTF and edge response.
 - concepts: energy-dependent detector unsharpness; edge response function (ERF); MTF low-frequency drop; long-range detector blur ("detector glare"); detector-internal and housing scatter.
 - stated-limitations: Abstract only.
+
+### off-focal-radiation-dimensional-ct_flay_2020
+- cite: Flay, N.; Brown, S.; Sun, W.; Blumensath, T.; Su, R. (2020). Effects of off-focal radiation on dimensional measurements in industrial cone-beam micro-focus X-ray computed tomography systems. Precision Engineering 66:472–481. doi:10.1016/j.precisioneng.2020.08.014
+- lang: en
+- type: journal
+- tier: T1
+- copyright: FR (author copy in the Nottingham repository; bot challenge → BW)
+- read-copy: none (no abstract in OpenAlex)
+- found: 2026-11-08 OpenAlex "scattered radiation industrial cone beam computed tomography" (OA filter)
+- areas: P0-08, P1-04
+- summary: By title: off-focal (extra-focal, secondary) radiation produced outside the primary focal spot of micro-focus tubes and its effect on CT dimensional measurements. Not read.
+- follow-up: MANUAL_DOWNLOADS candidate https://nottingham-repository.worktribe.com/file/5033225/1/2020-9%20Nadia%20PE%20Off-focal%20Radiation
+
+## Standards: detector and focal spot (ASTM; § 8.2; PW)
+
+### astm-e2597-dda-characterization_astm_2022
+- cite: ASTM E2597/E2597M-22 Standard Practice for Manufacturing Characterization of Digital Detector Arrays (current; earlier editions 2007, 2014)
+- copyright: PW
+- scope: Evaluation of digital detector arrays (DDAs) so that one common standard allows quantitative comparison of detectors for NDT; results to be based on at least three
+  detectors of a model. Items evaluated include interpolated basic spatial resolution (iSRb_detector), efficiency (normalised SNR per dose; per digital-radiography-minimum-requirements_ewert_2014
+  measured at 220 kV with 8 mm Cu prefilter), contrast sensitivity, specific material thickness range, image lag and burn-in, and bad pixels; the 2007 edition also listed internal scatter radiation (from search snippets of store and catalogue pages).
+- governs: Detector characterisation: resolution, noise/efficiency, lag (afterglow), burn-in (ghosting), bad pixels, detector-internal scatter — inputs to detector models and to the confidence of projection data.
+- related: ASTM E2737 (DDA performance monitoring), ASTM E2698 (radiographic examination with DDAs), ASTM E2446 (CR classification), ISO 17636-2, iso-19232-5-duplex-wire-unsharpness_iso_2018 (none checked except as noted).
+- source-of-info: https://store.astm.org/e2597_e2597m-22.html (search snippet; page not fetched), https://eshop.normservis.sk/norma/astm-e2597-e2597m-22-1.1.2022.html
+- purchase: ASTM store; price not checked.
+
+### astm-e1165-e2903-focal-spot_astm_2020
+- cite: ASTM E1165-20 Standard Test Method for Measurement of Focal Spots of Industrial X-Ray Tubes by Pinhole Imaging (current); ASTM E2903-18 (reapproved 2024) Standard Test Method for Measurement of the Effective Focal Spot Size of Mini and Micro Focus X-ray Tubes (current)
+- copyright: PW
+- scope: E1165-20: effective size of standard and mini focal spots from 100 µm to several mm for sources up to 600 kV by pinhole imaging (down to 50 µm with less precision);
+  Annex A gives an alternative plaque-hole IQI edge method; smaller spots are referred to E2903. E2903-18: effective focal spot dimensions of 5–300 µm for systems up to 225 kV
+  from radiographs of edges; based on EN 12543-5 (scope text from search snippets of the ASTM store and the iTeh sample).
+- governs: Focal spot size, an input to geometric unsharpness and blur models.
+- related: iso-32543-focal-spot-series_iso_2026 (ISO successors of EN 12543-2/-4/-5); en-12543-focal-spot-scanning-slit_cen_1999; focal-spot-circular-edge-traceable_bircher_2022.
+- source-of-info: https://store.astm.org/e1165-20.html, https://store.astm.org/e2903-18.html, iTeh sample https://cdn.standards.iteh.ai/samples/108184/33c022a53e2d445181590ae1304ea705/ASTM-E1165-20.pdf (not downloaded)
+- purchase: ASTM store / ANSI webstore; prices not checked (ANSI webstore is bot-walled per § 5.1).
+
+## Dual- and multi-energy material discrimination (effective atomic number)
+
+### multi-energy-radiography-theory_naydenov_2005
+- cite: Naydenov, S.V.; Ryzhikov, V.D.; Smith, C.F.; Wood, D. (2005). Multi-Energy Radiography Against Terrorism. Theory and Experiments. arXiv:physics/0504170.
+- lang: en
+- type: preprint
+- tier: T3
+- copyright: FR (arXiv assumed licence 1991–2003 terms)
+- read-copy: https://arxiv.org/pdf/physics/0504170v2 (preprint; local: library/multi-energy-radiography-theory_naydenov_2005.pdf and .txt)
+- found: 2026-11-08 arXiv API abs:"effective atomic number" AND abs:"dual-energy"
+- areas: P0-08, P1-15, P1-14
+- summary: Theory and experiments for multi-energy (dual and triple) radiography, where transmitted radiation is detected in separate energy channels to estimate effective atomic number Zeff
+  independently of density and thickness, using a "radiography reflex" quantity built from the channel signals. Discusses which interaction pair dominates in which energy window
+  (photoeffect and Compton at tens to hundreds of keV; Compton and pair production at a few MeV), and scintillator pairs (ZnSe(Te), CsI(Tl), CdWO4) for low/high-energy detectors.
+  Transfer note: developed for luggage inspection; the material-discrimination physics applies to industrial multi-material objects.
+- concepts: multi-energy radiography; effective atomic number Zeff; energy channels; photoelectric/Compton and Compton/pair-production regimes; sandwich detectors; scintillator choice (Zeff, light yield).
+- reported-results: Dual-energy radiography stated to determine Zeff with accuracy of up to 80–90 %; agreement between theory and experiment within 10 % (as stated); example energy pairs in experiments
+  (effective energies around 62/127 keV and 95/127 keV, as read from figure captions); scintillator thicknesses 0.6 mm ZnSe(Te) and 4 mm CsI(Tl) stated as optimal for their set-up.
+- stated-limitations: Conference-style preprint; accuracy figures are not tied to a defined uncertainty model.
+- follow-up: arXiv:0810.0583 (spectrometric dual-energy radiography with reference samples); Alvarez & Macovski (1976) basis decomposition; arXiv:2204.00096 and 2308.01290 (electron density and Zeff reconstruction, P1 leads).
+
+## Metal and high-density effects
+
+### metal-artifacts-characterization_park_2014
+- cite: Park, H.S.; Choi, J.K.; Seo, J.K. (2014). Characterization of Metal Artifacts in X-ray Computed Tomography. arXiv:1406.0318 (published 2017 in Communications on Pure and Applied Mathematics 70(11):2191–2217, per later citing work; not verified).
+- lang: en
+- type: preprint
+- tier: T3
+- copyright: FR (arXiv non-exclusive distribution licence)
+- read-copy: https://arxiv.org/pdf/1406.0318v1 (preprint; local: library/metal-artifacts-characterization_park_2014.pdf and .txt)
+- found: 2026-11-08 arXiv API all:"characterization of metal artifacts" (lead from beam-hardening-streaks-analysis_katsevich_2025 ref [22])
+- areas: P0-08, P1-04
+- summary: Characterises metal streak artefacts with wavefront sets: with a metal region whose attenuation varies (approximately linearly) with energy over a narrow spectrum,
+  the measured sinogram is no longer the Radon transform of an image and FBP produces streaks determined by the boundary geometry of the metal region.
+  Streaks appear only when the wavefront set of the Radon transform of the metal's characteristic function does not contain that of its square; a sufficient
+  condition for the absence of streaks is given (e.g. related to the convexity/shape of metal regions). Transfer note: motivated by dental/medical implants; purely mathematical and applies to metal in industrial parts.
+- concepts: metal streak artefacts; forward-model mismatch; wavefront set; microlocal analysis; narrow-spectrum linearised energy dependence of metal attenuation; boundary geometry (flat or concave edges, multiple metal regions).
+- stated-limitations: Ignores noise, scatter and photon starvation; narrow-spectrum approximation.
+- follow-up: beam-hardening-streaks-analysis_katsevich_2025 and beam-hardening-microlocal-cone-beam_webber_2026 (generalisations).
+
+## Theses and course reports recorded by citation only (access blocked)
+
+### scatter-beam-hardening-ct-metrology_lifton_2015
+- cite: Lifton, J.J. (2015). The influence of scatter and beam hardening in X-ray computed tomography for dimensional metrology. PhD thesis, University of Southampton. ePrints Soton 378342.
+- lang: en
+- type: thesis-phd
+- tier: T2
+- copyright: FR (institutional repository; OpenAlex lists a licence, not verified)
+- read-copy: none — https://eprints.soton.ac.uk/378342/1/Thesis%2520Joseph%2520Lifton%2520Final.pdf returned a bot check (BW)
+- found: 2026-11-08 OpenAlex "industrial computed tomography dimensional metrology influence factors review"
+- areas: P0-08, P1-04, P1-07
+- summary: By title and citing works: doctoral study of how scatter and beam hardening affect CT dimensional measurements; the step-wedge spectrum-estimation and
+  multi-material linearisation procedure used in beam-hardening-correction-accuracies_deshmukh_2025 and cited in beam-hardening-correction-methods-review_ahmed_2018 comes from this author.
+- follow-up: MANUAL_DOWNLOADS candidate (free thesis).
+
+### introduction-computed-tomography_cantatore_2011
+- cite: Cantatore, A.; Müller, P. (2011). Introduction to computed tomography. DTU Mechanical Engineering, Kgs. Lyngby (course report, March 2011).
+- lang: en
+- type: course
+- tier: T3
+- copyright: FR (DTU Orbit publisher PDF)
+- read-copy: none — https://orbit.dtu.dk/files/51297792/Introduction_to_CT.pdf returned a Cloudflare challenge (BW); Scribd and core.ac.uk copies not used
+- found: 2026-11-08 WebSearch "Cantatore Müller Introduction to computed tomography DTU 2011 pdf orbit"
+- areas: P0-08, P0-07
+- summary: Introductory report on CT for metrology (history, principles, artefact classes); its artefact classification (beam hardening, scatter, geometric, metal, ring) is cited in beam-hardening-correction-methods-review_ahmed_2018. Not read.
+- follow-up: MANUAL_DOWNLOADS candidate.
+
+### ct-measurement-deviations-spatial-resolution_trapp_2022
+- cite: Trapp, P. (2022). Reduction of Measurement Deviations and Spatial Resolution Optimization in CT. Doctoral dissertation, Heidelberg University (volltextserver 32035).
+- lang: en
+- type: thesis-phd
+- tier: T2
+- copyright: FR
+- read-copy: none — archiv.ub.uni-heidelberg.de returned an Anubis bot check (BW)
+- found: 2026-11-08 WebSearch "dissertation scattered radiation industrial cone-beam computed tomography metal parts pdf"
+- areas: P0-08, P1-04
+- summary: From the search snippet only: covers systematic measurement deviations from scattered radiation in industrial cone-beam CT and spatial-resolution optimisation. Not read;
+  must be screened for restricted methods (§ 4.2) before use, as two other scatter theses in this pass were excluded for that reason.
+- follow-up: MANUAL_DOWNLOADS candidate (human screening).
