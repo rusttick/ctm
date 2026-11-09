@@ -603,6 +603,11 @@
 - governs: CT inspection/measurement procedure and (presumably) its documentation; report clause to be confirmed by reading the standard.
 - related: ISO 15708-1 (terminology), -2 (principles, equipment, samples), -4 (qualification); ASTM E1570; VDI/VDE 2630 series (P0-07).
 - source-of-info: https://standards.iteh.ai/catalog/standards/iso/a970eac7-18fd-4082-b5bb-5ff3a193779c/iso-15708-3-2025 ; https://www.evs.ee/en/iso-15708-3-2017 ; https://committee.iso.org/standard/72257.html
+  ; Slovak portal STN EN ISO 15708-3:2025 (https://normy.normoff.gov.sk/norma/141107/, preview /nahlad read 2026-11-09:
+  library/iso-15708-3-operation-interpretation-preview_iso_2025.pdf, front matter and contents only).
+- update 2026-11-09 (snowball): the contents list shows a clause 5.4 "Records and reports" (p. 13) next to 5.2 suitability of testing
+  and 5.3 interpretation and acceptance criteria; clause 4.5 splits analysis into feature/defect testing (4.5.2) and dimensional testing (4.5.3).
+  The report clause text itself is beyond the preview (PW). 32 pp.; STN publication 2025-10-01.
 - purchase: ISO and national bodies; price not checked on 2026-11-08.
 
 ## Material and product inspection documents
@@ -711,3 +716,354 @@
 - inputs/outputs: Certificate/report metadata and conformity statements -> AAS submodel.
 - follow-up: later DQD parts (testing, verification); dcc-xsd_ptb_2024.
 
+
+### ecss-e-st-10-02c-rev1-verification_ecss_2018
+- cite: ECSS-E-ST-10-02C Rev.1 (2018-02-01) Space engineering — Verification. Noordwijk: ESA Requirements and Standards Division for ECSS. 51 pp. (current at download)
+- lang: en
+- type: standard
+- tier: T1
+- copyright: FR (© ESA for the members of ECSS; free download from ecss.nl without login; PDF permits print and copy)
+- read-copy: https://ecss.nl/wp-content/uploads/2018/02/ECSS-E-ST-10-02C-Rev.1(1February2018).pdf (issuer; library/ecss-e-st-10-02c-rev1-verification_ecss_2018.pdf)
+- found: 2026-11-09 snowball from ecss-q-st-20c-rev2-quality-assurance_ecss_2018 (P0-01; EIDP DRD refers to verification documents) and B1 scope addition "space ECSS"
+- areas: P0-05, P0-01
+- summary: Space verification standard whose normative annexes are document requirements definitions (DRDs) for the verification plan,
+  verification control document (VCD), test report, review-of-design report, inspection report and verification report.
+  The inspection-report DRD asks for: product configuration data of the inspected item; per requirement the link to the VCD,
+  traceability to documents used, inspection event location and date, expected finding, conformance or deviation with references,
+  signature and date; comparison with requirements; and a verification close-out judgement.
+  The inspection report may be embedded in the test report when inspection is combined with testing.
+- concepts: DRD (document requirements definition), VCD, verification matrix, verification close-out, status of compliance (yes/no/partial),
+  close-out status (open/closed), as-run procedure, inspection as a verification method, NCR, RFD (request for deviation), NRB.
+- inputs/outputs: requirements list with methods/levels/stages -> per-requirement evidence references and compliance/close-out status.
+- stated-limitations: DRDs define content, not layout or file format; VCD is a living document phased with the life-cycle.
+- follow-up: ECSS-E-ST-10-03 (testing: test specification/procedure DRDs); ECSS-Q-ST-20C Annex B EIDP and Annex D CoC DRDs (entry in P0-01);
+  ECSS-Q-ST-10-09 (nonconformance control; NCR DRD); ECSS-E-ST-10 Annex S.
+
+### ecss-q-st-70-15c-non-destructive-testing_ecss_2021
+- cite: ECSS-Q-ST-70-15C (2021-05-01) Space product assurance — Non-destructive testing. Noordwijk: ESA Requirements and Standards Division for ECSS. 124 pp. (current at download)
+- lang: en
+- type: standard
+- tier: T1
+- copyright: FR (© ESA for the members of ECSS; free download from ecss.nl without login; PDF permits print and copy)
+- read-copy: https://ecss.nl/wp-content/uploads/2021/03/ECSS-Q-ST-70-15C(1May2021).pdf (issuer; library/ecss-q-st-70-15c-non-destructive-testing_ecss_2021.pdf)
+- found: 2026-11-09 ecss.nl product-assurance active-standards list (B1 scope additions "space ECSS" and "NDT report clauses")
+- areas: P0-05, P0-10, P0-07
+- summary: Space NDT standard with normative DRDs for the NDT plan, NDT report (Annex B), NDT procedure and eddy-current instruction.
+  The NDT report DRD lists about 19 general items: procedure/plan reference; environment (date, place, facility, temperature, humidity, illumination);
+  object description (part ID, classification, dimensions, material, quantity, batch, surface condition, manufacturing stage);
+  instruments (maker, model), calibration status, consumables, critical zones, standard vs special fracture-control NDT classification,
+  registration level, acceptance criteria (indications above registration level and above acceptance level), appraisal of indications,
+  any crack-like discontinuities regardless of size, rejected-object details (description, location, size of discontinuities),
+  inspector name, qualification level and signature, applied software and its version, data storage, anomalies.
+  Method-specific items follow; for radiography it defers to ASTM E1742 or EN ISO 17636-1/-2 documentation clauses.
+  It permits a stamped chart instead of a report when nothing is found, and a simplified procedure such as a certificate with a digital stamp.
+  CT is named for castings (to ASTM E1814 or EN ISO 15708-2/-4) and composites (ASTM E1814 or EN ISO 15708-2); EN 13068-3 is cited for CT in general RT.
+- concepts: NDT report DRD, registration level vs acceptance level, appraisal of indications, standard/special fracture-control NDT,
+  Level 3 approval of release with indication, POD demonstration in qualification reports, digital stamp, software version recording.
+- inputs/outputs: inspection data plus object/equipment/personnel metadata -> NDT report with indications appraised against criteria.
+- stated-limitations: layout may follow the EN ISO 3452-1 Annex C example; restrictions on documenting proprietary processes are agreed between supplier and customer.
+- follow-up: EN ISO 3452-1:2013 Annex C (report layout example); EN ISO 17636-1/-2 and ISO 17635 report clauses (P0-10 holds 17635);
+  ECSS-Q-ST-10-09 (NCR DRD); EN 13068-3 (CT, older); ASTM E1742, E1814 (designation only).
+
+### ecss-q-st-70-80c-metallic-pbf-space_ecss_2021
+- cite: ECSS-Q-ST-70-80C (2021-07-30) Space product assurance — Processing and quality assurance requirements for metallic powder bed fusion technologies for space applications. Noordwijk: ESA-ESTEC for ECSS. 88 pp. (current at download)
+- lang: en
+- type: standard
+- tier: T1
+- copyright: FR (© ESA for the members of ECSS; free download from ecss.nl without login)
+- read-copy: https://ecss.nl/wp-content/uploads/2021/08/ECSS-Q-ST-70-80C(30July2021).pdf (issuer; library/ecss-q-st-70-80c-metallic-pbf-space_ecss_2021.pdf)
+- found: 2026-11-09 ecss.nl product-assurance active-standards list (B1 scope additions "space ECSS" and "additive build reports")
+- areas: P0-05, P0-10, P0-01
+- summary: Space requirements for metal powder-bed-fusion parts with normative DRDs for the documents of an AM programme:
+  preliminary manufacturing concept review, AM procedure (AMP), AM verification plan and report (AMVR), hardware fabrication procedure (HFP),
+  hardware production report (HPR), prototype verification plan and report (PVR) and powder management plan.
+  The HPR lists: reference to the HFP, witness-specimen test results, NDT results, reference to the shop traveller, NCR and request-for-waiver references.
+  The AMVR and PVR list: AMP reference, quantity and shape of samples, test description, results, analysis, acceptance criteria and a PASS/FAIL conclusion.
+  X-ray CT is required (100 % on prototypes and, depending on safety class, on flight parts) to detect internal defects per ASTM E1570 and E1441;
+  a note states CT can also give porosity level and defect size, shape and location, and that voxel size should let the smallest acceptable defect span at least two voxels.
+- concepts: AMP, HFP, HPR, AMVR, PVR, PMCR, build job configuration, witness specimens, shop traveller, safety class (1.1, 1.2, 2, 3), RFW.
+- inputs/outputs: build job and witness/NDT results -> production report per hardware item; verification report with PASS/FAIL.
+- materials/conditions: metallic laser/electron-beam powder bed fusion for space hardware.
+- stated-limitations: X-ray CT may be replaced by 2D X-ray if agreed; customised or destructive tests where CT is not technically feasible.
+- follow-up: ISO/ASTM 52901, 52904, 52920, 52930 (AM part and process qualification reporting); NASA-STD-6030 (in P0-10); ASTM E1570/E1441 (designation only; P0-07).
+
+## Sector forms and report clauses (snowball 2026-11-09)
+
+### en-15085-5-railway-welding-inspection-documentation_cen_2023
+- cite: EN 15085-5:2023 Railway applications — Welding of railway vehicles and components — Part 5: Inspection, testing and documentation (current; supersedes EN 15085-5:2007; STN EN 15085-5 published 2023-07-01, 20 pp.)
+- copyright: PW
+- scope: Inspection and testing of welds in railway vehicle manufacture (destructive and NDT), personnel for visual and other NDT,
+  and the documentation issued to declare conformity of welded products. The contents list a first article inspection clause (4.8)
+  with 4.8.2 FAI requirements and 4.8.3 FAI documentation requirements, a documentation clause (6), non-conformance management (7) and traceability (8).
+  The 2023 edition removed the former declaration-of-conformity clause and Annex A and revised the documentation clause.
+- governs: FAI and conformity documentation for welded railway components; NDT type and extent.
+- related: EN 15085-1 to -6; EN ISO 3834-5 (welding quality documents, normative reference); ISO 22163 (P0-01); IRIS Guideline 2 on FAI (2012, not used: only seen on document-sharing sites).
+- source-of-info: https://normy.normoff.gov.sk/norma/136964/ ; preview read 2026-11-09 (front matter, contents, foreword, scope): library/en-15085-5-railway-welding-inspection-documentation-preview_cen_2023.pdf
+- purchase: national standards bodies (STN, DIN Media, BSI); price not checked.
+
+### cfr10-part50-appb-qa-criteria_nrc_2026
+- cite: US NRC. 10 CFR Part 50 Appendix B — Quality Assurance Criteria for Nuclear Power Plants and Fuel Reprocessing Plants (eCFR text retrieved for 2026-11-01).
+- lang: en
+- type: standard (federal regulation)
+- tier: T1
+- copyright: PD
+- read-copy: https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-10.xml?part=50&appendix=Appendix%20B%20to%20Part%2050 (library/cfr10-part50-appb-qa-criteria_nrc_2026.xml, .txt)
+- found: 2026-11-09 snowball from ip-43004-commercial-grade-dedication_nrc_2023 (P0-01; cites 10 CFR 50 App. B) and B1 scope addition "nuclear"
+- areas: P0-05, P0-01, P0-11
+- summary: Eighteen QA criteria for US nuclear plants. Criterion X (inspection) requires inspection by people other than those who did the work,
+  inspection or process monitoring per work operation, and hold points marked in documents. Criterion XII covers calibration of measuring equipment;
+  criterion XIV covers indicating inspection status on items (stamps, tags, labels, routing cards).
+  Criterion XVII (QA records) sets the minimum content of inspection and test records: identification of the inspector or data recorder,
+  type of observation, results, acceptability, and action taken on deficiencies; records must be identifiable and retrievable, with retention
+  duration, location and responsibility defined by the applicant.
+- concepts: QA records, inspection and test records, hold points, inspection status, independent inspection, record retention.
+- inputs/outputs: inspection activity -> record with inspector id, observation type, result, acceptability, deficiency action.
+- stated-limitations: criteria are requirements on a QA programme, not report layouts; implementing detail sits in ASME NQA-1 (endorsed via NRC RG 1.28).
+- follow-up: ASME NQA-1 Requirement 17 (QA records) and Requirement 10 (inspection) (PW); NRC RG 1.28; ASME BPVC Section III data report forms (PW).
+
+### asme-nqa-1-nuclear-qa_asme_2024
+- cite: ASME NQA-1-2024 Quality Assurance Requirements for Nuclear Facility Applications (published 2024-07-24; current)
+- copyright: PW
+- scope: QA programme requirements and guidance for siting, design, construction, operation and decommissioning of nuclear facilities.
+  Part I has 18 requirements derived from the 18 criteria of 10 CFR 50 Appendix B; Requirement 17 is "Quality Assurance Records" and Requirement 10 "Inspection".
+  An ANSI summary says the 2024 edition revised Requirement 2 including its records subpart (content not seen).
+- governs: nuclear inspection and test records, record retention and retrievability.
+- related: cfr10-part50-appb-qa-criteria_nrc_2026; NRC RG 1.28 (endorsement); ip-43004-commercial-grade-dedication_nrc_2023 (P0-01).
+- source-of-info: https://www.asme.org/codes-standards/find-codes-standards/quality-assurance-requirements-for-nuclear-facility-applications ; https://blog.ansi.org/ansi/asme-nqa-1-2024-nuclear-facility-applications/ (search-result summaries only)
+- purchase: ASME and resellers; price not checked.
+
+### iogp-jip33-quality-requirements-specifications_iogp_2022
+- cite: IOGP JIP33 (2019–2026). Quality Requirements Specifications (QRS, IOGP S-6xxQ / S-7xxQ series, e.g. S-616Q line pipe v2022-08, S-619Q unfired fusion-welded pressure vessels v2022-04, S-708Q subsea pipeline valves v2026-03, S-729Q control valves v2022-05), with companion supplementary specifications (S-xxx), information requirements specifications (IRS, S-xxxL) and data sheets; plus IOGP Report 795 JIP33 Quality Requirements Specification Implementation Guide (v1.00, 2022-12-05).
+- copyright: RW
+- scope: Oil-and-gas procurement specifications per equipment type. Search summaries state that each QRS sets manufacturer quality-system, purchaser inspection
+  and traceability requirements, requires quality plans and inspection and test plans (ITPs) with stated content, and is used together
+  with an IRS that lists the documents and records to be delivered (the expected home of manufacturing record book / final documentation requirements). Not read.
+- governs: inspection and test plans, inspection points, delivered documentation in oil-and-gas equipment supply.
+- related: API Spec Q1 (oil-and-gas QMS, PW; not yet entered); EN 10204 / ISO 10474 inspection documents (en-10204_cen_2004).
+- source-of-info: https://idms.iogp.org/Documents/1147 (download form asks for name, company, email, country); search-result listings of iogp.org/bookstore QRS PDF links.
+- purchase: free of charge after entering personal details (identity required -> RW); direct QRS PDF links redirected to the portal home page on 2026-11-09.
+
+### api-spec-q1-oil-gas-qms_api_2023
+- cite: API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural Gas Industry, 10th edition (2023-09; Errata 1 2023-10; later errata and addenda listed by a reseller, not verified)
+- copyright: PW
+- scope: Sector QMS for manufacturers supplying the petroleum and natural gas industry, aligned with ISO 9001:2015 in the 10th edition.
+  Secondary sources state that procedures must define inspection and test methods, frequency and responsible parties,
+  and that the record retention period rose from 5 years (9th edition) to 10 years.
+- governs: inspection/test records and retention in oil-and-gas manufacturing; API Monogram licensing (Annex A).
+- related: iogp-jip33-quality-requirements-specifications_iogp_2022; iso-9001-qms-requirements_iso_2015 (P0-01); ISO 29001 (oil and gas QMS, not checked).
+- source-of-info: https://www.api.org/news-policy-and-issues/news/2023/09/18/api-releases-10th-edition-of-api-spec-q1 ; https://worldoil.com/news/2024/2/1/api-specification-q1-the-significance-of-the-new-10th-edition (trade press summary)
+- purchase: API and resellers; price not checked.
+
+### ipc-electronics-data-exchange-traceability-standards_ipc
+- cite: IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designation and title only (editions not verified; no IPC page, preview or text read, § 4.4):
+  IPC-2591 Connected Factory Exchange (CFX); IPC-1782 Standard for Manufacturing and Supply Chain Traceability of Electronic Assemblies;
+  IPC-2547 Sectional Requirements for Shop-Floor Equipment Communication Messages (CAMX) for Printed Circuit Board Test, Inspection and Rework;
+  IPC-2581 Generic Requirements for Printed Board Assembly Products Manufacturing Description Data and Transfer Methodology.
+- copyright: PW; use-restriction (IPC 2024 AI statement; see P0-10 excluded.md line for IPC standards generally) — human-read only
+- scope: Not recorded (IPC pages and texts not read). Designations come from general knowledge of the electronics domain and are listed so the orchestrator can place them in PAYWALLED.md "Human-read only".
+- governs: machine-to-machine messages carrying test/inspection results (IPC-2591, IPC-2547) and traceability records (IPC-1782) in electronics assembly.
+- related: ieee-1636-1-simica-test-results_ieee_2018 (IEEE/IEC test-results XML); ipc-electronics-acceptability-standards_ipc_2024 (P0-10); ecss-q-st-70-61c-high-reliability-assembly_ecss_2022 (P0-10).
+- source-of-info: none read (designation only).
+- purchase: IPC and resellers; not checked.
+
+### am-common-data-dictionary-model_kuan_2024
+- cite: Kuan, A.; Aggour, K.S.; Li, S.; Lu, Y.; Mohr, L.; Kitt, A.; Macdonald, H. (2024). A Common Data Dictionary and Common Data Model for Additive Manufacturing. Integrating Materials and Manufacturing Innovation 13(1):105-119. doi:10.1007/s40192-024-00341-x
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (also marked as a US Government work)
+- read-copy: https://link.springer.com/content/pdf/10.1007/s40192-024-00341-x.pdf (publisher version; library/am-common-data-dictionary-model_kuan_2024.pdf)
+- found: 2026-11-09 OpenAlex search "additive manufacturing common data dictionary" (B1 scope addition "additive build reports")
+- areas: P0-05, P0-11, P0-04
+- summary: Describes a community AM common data dictionary (AM-CDD, about 830 data items in 15 concept buckets such as AM system, build, material,
+  process control, process data, part design; each with definition, data type, preferred unit, value set and related standards),
+  whose process-agnostic part became ASTM F3490-21 (data pedigree), and a common data model (AM-CDM) built on it with six modules:
+  base, material, system, process, build and test-inspection-characterization (TIC).
+  The TIC class records testing facility (hardware model, software version, calibration schedule), testing conditions, operator and environment,
+  and links to material and processing history. Implemented in SADL/OWL and XML; two use cases curate NIST AMMD and AM Bench 2022 data.
+- concepts: AM-CDD, AM-CDM, data pedigree, TestInspectionCharacterization, ProcessStep, Build, Person/Qualification classes, SADL, OWL, FAIR, data federation.
+- inputs/outputs: build, process and inspection data from heterogeneous stores -> CDM-conformant XML or OWL records for exchange and query.
+- materials/conditions: metal AM (laser powder bed fusion use cases).
+- stated-limitations: TIC is kept high-level because each material system, measurement method and application has its own domain knowledge; CDM still under development at writing.
+- implementations-mentioned: https://github.com/kaggour/AM-CDM (SADL and OWL versions; licence not checked — Phase 2 lead).
+- follow-up: ASTM F3490-21 (designation only); NIST AMS 500-1 (same group, supplanted here); li 2024 JOM data architecture (below); AM Bench data.
+
+### am-standard-data-architecture_li_2024
+- cite: Li, S.; Feng, S.C.; Kuan, A.; Lu, Y. (2024). Toward a Standard Data Architecture for Additive Manufacturing. JOM 76(4):1905-1912. doi:10.1007/s11837-023-06367-4
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (also marked as a US Government work)
+- read-copy: https://link.springer.com/content/pdf/10.1007/s11837-023-06367-4.pdf (publisher version; library/am-standard-data-architecture_li_2024.pdf)
+- found: 2026-11-09 OpenAlex search "additive manufacturing common data dictionary"
+- areas: P0-05, P0-11
+- summary: Proposes a layered data architecture for AM R&D projects to capture material pedigree: project, feedstock material, building and post-processing,
+  microstructure and property measurements, and simulations, implemented in XML and tested on America Makes project data (laser powder bed fusion).
+  Positions measurement records as linked to the material and process history that produced the specimen.
+- concepts: data pedigree, project model, material life cycle, measurement sub-model, XML schema, extensible sub-models.
+- inputs/outputs: AM project records -> hierarchical XML dataset linking measurements to feedstock and process history.
+- stated-limitations: proof of concept covers the material and process models for L-PBF; further sub-models to be integrated.
+- follow-up: am-common-data-dictionary-model_kuan_2024; MTConnect and other cited manufacturing data standards.
+
+### iso-astm-am-part-qualification-data-standards_iso
+- cite: ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM co-publication, § 4.4; editions not verified, no store page read):
+  ISO/ASTM 52901 Additive manufacturing — General principles — Requirements for purchased AM parts;
+  ISO/ASTM 52904 Additive manufacturing — Process characteristics and performance — Practice for metal powder bed fusion process to meet critical applications;
+  ISO/ASTM 52920 Additive manufacturing — Qualification principles — Requirements for industrial additive manufacturing processes and production sites;
+  ISO/ASTM 52951 Additive manufacturing — Data — Data packages for AM parts;
+  ASTM F3490 Standard Practice for Additive Manufacturing — General Principles — Overview of Data Pedigree (F3490-21 per am-common-data-dictionary-model_kuan_2024).
+- copyright: PW; use-restriction for the ASTM-published editions (human-read only)
+- scope: Not recorded from the standards themselves. Designations and the F3490 edition come from corpus sources (P0-10 iso-astm-52900-am-vocabulary_iso_2021 related-list; am-common-data-dictionary-model_kuan_2024).
+- governs: documentation delivered with purchased AM parts, build/production records for critical metal PBF parts, AM data packages and data pedigree.
+- related: ecss-q-st-70-80c-metallic-pbf-space_ecss_2021 (free text covering HPR/AMVR content); nasa-std-6030-am-requirements-spaceflight_nasa_2021 (P0-10).
+- source-of-info: corpus citations only.
+- purchase: ISO, ASTM and national bodies; not checked.
+
+### qif-092-design-usage-guide_zhao_2012
+- cite: Zhao, Y.F.; Kramer, T.; Rippey, W.G.; Stone, R.; Hoffman, M.; Hoffman, S. (2012). Design and Usage Guide for Version 0.92 of the Quality Information Framework Data Model and XML (Extensible Markup Language) Schemas. NIST Technical Note 1777. doi:10.6028/NIST.TN.1777
+- lang: en
+- type: report
+- tier: T1
+- copyright: PD
+- read-copy: https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1777.pdf (publisher version; library/qif-092-design-usage-guide_zhao_2012.pdf)
+- found: 2026-11-09 snowball: follow-up of qif-technology-survey_michaloski_2016; also forward citation of qif-integrating-metrology_zhao_2012 (OpenAlex cites:W2019201967)
+- areas: P0-05, P0-03
+- summary: Design guide for the first public QIF release (library, QMPlans.xsd, QMResults.xsd), the predecessor of the QIF 3.0 Results schema.
+  States design requirements for results: carry all information defined for AS9102a first-article reports; trace results to devices, operators,
+  software and CAD models; allow re-analysis of measured points after a results file is written; support both CAD-based and reverse-engineering
+  (no nominal) results. Introduces the definition/nominal/instance/actual aspects for features and characteristics, PartInstance with an inspection status
+  (pass, fail, rework), and recursive assembly types that map to AS9102a Form 1 blocks for assemblies. QMResults was validated on several test parts.
+  Future requirements listed: AS9103 key characteristics, Z540.3 measuring-equipment management, attribute data (scratches, dents, burrs) per AIAG QMD,
+  and references to point clouds for re-analysis.
+- concepts: QMResults, QMPlans, QMStatistics, characteristic actual, feature actual, PartInstance, AssemblyInstanceType, SequencedPartsInstances,
+  inspection status, primary/alternate units, AS9102a mapping, QMD (Quality Measurement Data, AIAG D-25).
+- inputs/outputs: measured features and characteristics plus part/assembly identity -> QMResults XML file.
+- stated-limitations: v0.92 limited to dimensional characteristics per ASME Y14.5-1994; statistics requirements deferred to a later working group.
+- follow-up: AIAG QMD 1.0 D-25 (attribute/binary data); AS9103 (variation management of key characteristics); ANSI/NCSLI Z540.3-2006; QIF 3.0 (qif3-results-statistics-schema_dmsc_2018).
+
+### uncertainty-representation-data-transfer-standards_rios_2020
+- cite: Ríos, J.; Staudter, G.; Weber, M.; Anderl, R. (2020). A Review, Focused on Data Transfer Standards, of the Uncertainty Representation in the Digital Twin Context. In: Product Lifecycle Management in the Digital Twin Era (PLM 2019), IFIP AICT 565:24-33. Springer. doi:10.1007/978-3-030-42250-9_3
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-4.0 (HAL deposit of the author manuscript carries its own CC BY 4.0 licence)
+- read-copy: https://inria.hal.science/hal-04444734/document (author manuscript; library/uncertainty-representation-data-transfer-standards_rios_2020.pdf)
+- found: 2026-11-09 OpenAlex forward cites of qif-technology-survey_michaloski_2016
+- areas: P0-05, P0-06, P0-03
+- summary: Reviews how measurement uncertainty can be represented in product-data exchange standards.
+  STEP: ISO 10303-41 measure schema and ISO 10303-45 qualified_measure_schema (value_qualifier, uncertainty_qualifier, standard_uncertainty, qualitative_uncertainty)
+  are GUM-based; AP235 (engineering properties, testing and approval) uses all of them; AP242 is limited to design and manufacturing planning.
+  QIF: adopts GUM definitions but uncertainty is optional; MeasuredDecimalType adds optional combinedUncertainty and meanError to SpecifiedDecimalType
+  (decimalPlaces, significantFigures); units can be set file-wide (FileUnits). The authors note that this flexibility allows divergent implementations.
+  Also discusses MTConnect/OPC UA and the URREF uncertainty ontology for data fusion; concludes harmonised uncertainty semantics across STEP, QIF, MTConnect and OPC UA are needed.
+- concepts: qualified_measure_schema, standard_uncertainty, uncertainty_qualifier, AP235, MeasuredDecimalType, combinedUncertainty, meanError, URREF, digital twin.
+- inputs/outputs: measured quantities -> representation with value, unit and uncertainty in exchange formats.
+- stated-limitations: position/review paper; no implementation; deeper analysis of the standards' modelling capabilities left to future work.
+- follow-up: ISO 10303-45 and ISO 10303-235 (PW, not yet entered); MTConnect specifications; SFB 805 uncertainty model papers.
+
+### iso-10303-235-engineering-properties_iso_2019
+- cite: ISO 10303-235:2019 Industrial automation systems and integration — Product data representation and exchange — Part 235: Application protocol: Engineering properties and materials information (2nd edition, current; replaces ISO 10303-235:2009 "Engineering properties for product design and verification", withdrawn 2019-05-27)
+- copyright: PW
+- scope: Per public catalogue summaries: integrated resources for representing engineering property data for product design, validation and other purposes,
+  including description of the manufactured product and its testable sample, location and effectivity of measurement results, and the approval that
+  establishes the validity of measurements; the 2019 edition extends approval to other product characteristics such as structural integrity.
+  Names of properties and test methods, measurement scheduling and evaluation algorithms are out of scope (2009 wording).
+  Per uncertainty-representation-data-transfer-standards_rios_2020 its model includes all STEP uncertainty concepts (ISO 10303-45 qualified measures).
+- governs: exchange of measured property values with uncertainty and approval status in STEP.
+- related: iso-10303-219_iso_2007 (dimensional inspection AP); ISO 10303-45 (material and engineering properties; qualified_measure_schema); ISO 10303-242.
+- source-of-info: https://www.iso.org/es/contents/data/standard/04/41/44144.html (search snippet); https://genorma.com/en/standards/iso-10303-235-2019 (reseller summary, via search snippet)
+- purchase: ISO and resellers; not checked.
+
+### qif-digital-thread-geometry-assurance_roth_2025
+- cite: Roth, M.; Rezaei Aderiani, A.; Morse, E.P.; Wärmefjord, K.; Söderberg, R. (2025). Closing gaps in the digital thread with the Quality Information Framework (QIF) standard for a seamless geometry assurance process. Computer-Aided Design 182:103860. doi:10.1016/j.cad.2025.103860
+- lang: en
+- type: journal
+- tier: T1
+- copyright: BW (publisher licence OL:CC-BY per OpenAlex; publisher site blocks automated access)
+- read-copy: none (abstract from OpenAlex metadata only)
+- found: 2026-11-09 OpenAlex forward cites of qif-integrating-metrology_zhao_2012 (lead queued in seed pass)
+- areas: P0-05, P0-03
+- summary: Per the abstract: uses QIF 3.0 as model-based definition to link product specification and inspection results feature by feature,
+  maps as-designed and as-inspected QIF data onto surface meshes (segmented with QIF B-rep information) for variation simulation,
+  and uses QIF 3.0 results for statistical prediction and digital-twin feeds in geometry assurance.
+- concepts: QIF 3.0, as-inspected data, variation simulation, mesh segmentation, geometry assurance, digital twin.
+- inputs/outputs: QIF MBD + QIF Results -> meshes with per-feature deviations for variation simulation.
+- follow-up: full text needed (MANUAL_DOWNLOADS candidate).
+
+### qif-interoperability-variation-simulation_roth_2025
+- cite: Roth, M.; Goetz, S.; Dharmaraj, M.R.R.; Wärmefjord, K.; Söderberg, R. (2025). On the potential of the Quality Information Framework (QIF) standard driving the interoperability in variation simulation. Proceedings of the Design Society 5 (ICED25):2541-2550. doi:10.1017/pds.2025.10268
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: Cambridge Core publisher PDF (library/qif-interoperability-variation-simulation_roth_2025.pdf)
+- found: 2026-11-09 OpenAlex forward cites of knowledge-graph-as-inspected_kwon_2020
+- areas: P0-05, P0-03, P0-02
+- summary: Studies QIF as a neutral carrier between variation-simulation tools. Notes that QIF links as-designed and as-inspected states of several part instances
+  through Features and Characteristics, so deviations can be held as CharacteristicMeasurement, FeatureMeasurement or MeasuredPointSet elements,
+  connected by integer id references (e.g. from a feature measurement to its point list). Uses this to carry virtual (simulated) as-inspected parts.
+  Limitations stated: QIF is part-oriented, so assembly relations (constraints) cannot be mapped; file size grows strongly with feature count and sample size.
+- concepts: CharacteristicMeasurement, FeatureMeasurement, MeasuredPointSet, QIF id references, virtual as-inspected parts, geometry assurance, MBD.
+- inputs/outputs: QIF MBD + simulated or real deviations -> QIF file usable by another variation-simulation tool.
+- stated-limitations: no assembly-level relations in QIF; large files; tolerance-accumulation methods without variation data gain less.
+- follow-up: qif-digital-thread-geometry-assurance_roth_2025 (CAD journal version, BW).
+
+### step-compliant-inspection-metrology-data_riano_2019
+- cite: Riaño, C.; Álvares, A.J. (2019). Integrated Inspection System STEP-Compliant for the Exchange of Dimensional Metrology Data. Procedia Manufacturing 38:1205-1212 (FAIM 2019). doi:10.1016/j.promfg.2020.01.211
+- lang: en
+- type: conference
+- tier: T2
+- copyright: BW (publisher licence OL:CC-BY-NC-ND per OpenAlex; Elsevier site walls automated access)
+- read-copy: none (abstract from OpenAlex metadata only)
+- found: 2026-11-09 OpenAlex search "inspection report format dimensional measurement results"
+- areas: P0-05, P0-03
+- summary: Per the abstract: a closed-loop CAD/CAM/CNC-inspection architecture in which measurement results are homogenised semantically and syntactically
+  in a neutral ISO 10303 (STEP) data model, so inspection results can drive compensation of manufacturing errors; includes a case study.
+- concepts: STEP-compliant inspection, closed-loop manufacturing, neutral results data model, compensation strategy (likely AP219/AP238 family; not confirmed).
+- follow-up: full text (which STEP parts are used for results).
+
+### iso-3452-1-penetrant-testing-general_iso_2021
+- cite: ISO 3452-1:2021 / EN ISO 3452-1:2021 Non-destructive testing — Penetrant testing — Part 1: General principles (current; STN EN ISO 3452-1 published 2023-10-01, 28 pp.)
+- copyright: PW
+- scope: Penetrant testing method for surface-breaking discontinuities, with process and control testing requirements (not acceptance criteria).
+  Relevant here only for its reporting parts: the contents list clause 9 "Test report" (p. 17) and an informative Annex C "Example of a test report" (p. 27),
+  which ecss-q-st-70-15c-non-destructive-testing_ecss_2021 names as a possible layout for any NDT report.
+- governs: NDT test report layout example used across methods (by reference from ECSS).
+- related: ecss-q-st-70-15c-non-destructive-testing_ecss_2021; ISO 3452-2/-3; ISO 17635 (P0-10).
+- source-of-info: https://normy.normoff.gov.sk/norma/137399/ ; Slovak-language preview (contents only) read 2026-11-09: library/iso-3452-1-penetrant-general-preview_iso_2021.pdf
+- purchase: national standards bodies; not checked.
+
+### qif-4-0-draft_dmsc_2024
+- cite: Dimensional Metrology Standards Consortium (2023–2024). QIF 4.0 (draft revision of ANSI/DMSC QIF 3.0-2018 / ISO 23952:2020), status: draft in working group; ANSI submission intended. Sources: "QIF 4.0 FAQ's" (2023-06-13) and "QIF 4.0 Working Group – Next Steps Outlined" (2024-06-24), qifstandards.org.
+- copyright: FR (standards-consortium web pages; the standard itself, when published, is expected to follow the QIF 3.0 free-with-registration model — not verified)
+- scope: Per the FAQ: adds optical digitizers (point-cloud devices) as measurement resources; allows any combination of SI units;
+  a hierarchy of standard assignments where finer-level assignments override coarser ones; UUID references that can carry their source,
+  replacing the QIF-specific QPId term; more constraints in XSD and duplicated in XSLT conformance checks; most of DMSC Model-Based Characteristics (MBC 1.0) merged in;
+  Plans model to be upgraded. Neither page mentions Results, Statistics or uncertainty changes. The 2024 note targets a completed draft, an internal vote,
+  45-day ANSI public review and ANSI submission; no ISO timeline given. The DMSC download page still listed QIF 3.0 (2018) as latest (search summary, 2026-11-09).
+- governs: next version of the machine-readable dimensional results and statistics format.
+- related: qif3-results-statistics-schema_dmsc_2018; ISO 23952:2020 (P0-03); DMSC MBC 1.0.
+- source-of-info: https://qifstandards.org/?p=5916 ; https://qifstandards.org/?p=7109 (read through WebFetch summaries)
+- purchase: n/a (draft)
+
+### qif-iso23952-elementary-geometries_pereira_2024
+- cite: Pereira, G.C. (2024). Estudo de modelos de informação normalizados da metrologia de geometrias elementares segundo a ISO 23952: Quality Information Framework (QIF). MSc dissertation (Mestrado Integrado em Engenharia Mecânica), Universidade do Minho. hdl:1822/101353
+- title-orig: Estudo de modelos de informação normalizados da metrologia de geometrias elementares segundo a ISO 23952: Quality Information Framework (QIF)
+- lang: pt
+- type: thesis-msc
+- tier: T3
+- copyright: OL:CC-BY-NC-ND-4.0 (licence stated in the dissertation)
+- read-copy: https://repositorium.uminho.pt/bitstreams/16092e1a-ef4e-4981-8503-192a550849ea/download (thesis repository; library/qif-iso23952-elementary-geometries_pereira_2024.pdf)
+- found: 2026-11-09 OpenAlex title search "ISO 23952" (lead queued in the seed pass)
+- areas: P0-05, P0-03
+- summary: (English title: Study of standardised information models for the metrology of elementary geometries according to ISO 23952 QIF.)
+  Describes the four-step metrology process (product definition, inspection planning, execution, analysis and reporting) and the exchange problems between steps,
+  then compares STEP and QIF: it states that AP219 ended up covering only measurement results (the equivalent of QIF Results) and depends on AP242,
+  which lacks some GD&T (e.g. conicity, sphericity), surface finish, thread and weld information; an annex maps PMI between AP242 and QIF.
+  A case study validates one diameter on a circle through QIF MBD -> Results (FeatureMeasurement linked to CharacteristicItem by id) using only neutral formats,
+  with a commercial CAD add-on used as reference (recorded as a fact only); the author notes remaining gaps to reach parity with proprietary software.
+- concepts: processo metrológico, análise e relatórios de informação metrológica (analysis and reporting of metrological information), QIF Results,
+  QIF Statistics, FeatureMeasurement, CharacteristicItem, STEP AP219, AP242, MBE/MBD.
+- inputs/outputs: QIF MBD + measurements -> QIF Results file for a diameter characteristic.
+- stated-limitations: one geometry (circle/diameter) only; future work on other tolerance types and STEP-NC.
+- follow-up: Zhao, Xu, Kramer, Proctor, Horst (2011) "Dimensional metrology interoperability and standardization in manufacturing systems" (CAD); Proctor et al. (2007) interoperability testing for shop-floor measurement (NIST).

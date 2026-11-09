@@ -549,3 +549,420 @@
 - reported-results: authors report that a team creating about fifty 3D masters found PMI application took about 30 % less time than drawing creation, and that all drawing information could be carried as PMI in their case; a commercial CAD/PDM environment was used (fact only).
 - stated-limitations: single company; transition-phase decisions.
 - follow-up: vda-4953_vda_2014; Saab Aeronautics MBD case study; Polish aeronautics case study (ref [2]); Boeing supplier digital product definition quality standard (ref [4], commercial-origin, not to be used)
+
+### pmi-ctc-validation-report2_cheney_2015
+- cite: Cheney, D.C.; Fischer, B.R. (2015). Measuring the PMI Modeling Capability in CAD Systems: Report 2 - Combined Test Case Validation. NIST GCR 15-998. doi:10.6028/NIST.GCR.15-998
+- lang: en
+- type: report
+- tier: T2
+- copyright: PD (contractor report published by NIST, "available free of charge"; the test system "can be used without any restrictions")
+- read-copy: https://nvlpubs.nist.gov/nistpubs/gcr/2015/NIST.GCR.15-998.pdf (publisher copy)
+- found: 2026-11-09 snowball from pmi-modeling-capability-ctc-verification_cheney_2015 follow-up
+- areas: P0-03, P0-11
+- summary: Measures how well PMI survives translation from native CAD models into three neutral/derivative formats (STEP AP242, JT, 3D PDF/PRC), using the NIST combined test case (CTC) models built in four CAD systems and translated by members of the three implementor forums.
+  Each PMI element of each derivative file is matched against the native model and classed as removed, added or changed, separately for representation (semantic) and presentation (graphic); a "no change" percentage summarises each format by element type.
+  States that every translated model had both representation and presentation issues; no translation was free of significant differences.
+- concepts: derivative file validation, representation vs presentation PMI, removed / added / changed elements, extraneous data, PMI element types (annotations, coordinate systems, product geometry, supplemental geometry, model properties, saved views), implementor forums (CAx-IF, JT-IF, 3D PDF IF)
+- inputs/outputs: native CAD test models → derivative STEP/JT/PDF files → per-element comparison counts and percentages
+- materials/conditions: one combined test case (about ten PMI constructs per ASME Y14.5-1994 / Y14.41-2003); CAD versions available early 2013; translators partly pre-release; a commercial CAD validation tool used for comparison (recorded as a fact only)
+- reported-results: as stated, annotations: STEP 76 % representation / 39 % presentation, PDF 48 % / 66 %, JT 52 % / 57 % with about 50 % extraneous data; coordinate systems: JT 83 % / 33 %, STEP 45 % / 45 %, PDF 25 % / 25 %; product geometry near 100 % representation in all formats; saved views presentation PDF 92 %, JT 58 %, STEP 18 %; model properties 42–56 % representation. Authors attribute the differences to translator maturity rather than format capability.
+- stated-limitations: snapshot in time; specific standard and software versions; test case combines constructs and is not a functional fully-toleranced part.
+- follow-up: pmi-ftc-verification-report3_cheney_2015; ISO/PAS 26183:2006 (SASIG PDQ guidelines); ISO 24517-1 (PDF/E-1); NIST TN 1753 (MBE/TDP Summit 2012)
+
+### pmi-ftc-verification-report3_cheney_2015
+- cite: Cheney, D.C.; Fischer, B.R. (2015). Measuring the PMI Modeling Capability in CAD Systems: Report 3 - Fully-Toleranced Test Case Verification. NIST GCR 15-999. doi:10.6028/NIST.GCR.15-999
+- lang: en
+- type: report
+- tier: T2
+- copyright: PD (contractor report published by NIST free of charge; test system usable without restriction)
+- read-copy: https://nvlpubs.nist.gov/nistpubs/gcr/2015/NIST.GCR.15-999.pdf (publisher copy)
+- found: 2026-11-09 snowball from pmi-modeling-capability-ctc-verification_cheney_2015 follow-up
+- areas: P0-03, P0-02
+- summary: Verifies whether four CAD systems (2014 releases) can model the PMI of three fully-toleranced test cases (FTC 6, 8, 9), in which every feature is controlled and all hierarchical datum relationships are accounted for.
+  Classifies findings as representation limitations, presentation-only limitations and style differences, with appendices of examples of each and the full test-case drawings.
+- concepts: fully-toleranced test case (FTC), representation limitation, presentation limitation, style difference, PMI construct, modelling precedence of representation over presentation
+- inputs/outputs: test-case drawings (ASME Y14.5-1994 / Y14.41-2003) → native CAD models with PMI → per-element limitation counts
+- materials/conditions: three prismatic test parts; four commercial CAD systems named in the report (facts only)
+- reported-results: as stated, two systems represented more than 90 % of PMI elements, the other two about 80 %; presentation-only limitations ranged from 3 % to 30 % of elements across systems.
+- stated-limitations: snapshot in time; specific standard and software versions; test cases may not represent typical PMI.
+- follow-up: NIST TN 1820 (MBE Summit 2013); NIST TN 1753; ISO/PAS 26183; LOTAR; STEP Application Handbook (SCRA 2006)
+
+### 3mf-core-specification_3mfc_2025
+- cite: 3MF Consortium (2025). 3D Manufacturing Format — Core Specification & Reference Guide. Version 1.4.0, status Published, 6 February 2025 (first version 1.0, 29 April 2015).
+- lang: en
+- type: standard
+- tier: T1
+- copyright: OL:BSD-2-Clause (repository licence, "Copyright (c) 2018, 3MF Consortium"; specification text carries only a warranty disclaimer)
+- read-copy: https://github.com/3MFConsortium/spec_core (clone clones/github.com__3MFConsortium__spec_core, commit 997b385, 2025-02-11; file "3MF Core Specification.md")
+- found: 2026-11-09 GitHub API (anonymous) orgs/3MFConsortium/repos (B1 scope addition: tessellated-only nominals)
+- areas: P0-03, P0-04, P0-11
+- summary: XML-in-ZIP package format (built on the Open Packaging Conventions) describing one or more 3D objects for manufacturing as triangle meshes with components, transforms, base materials, colours, thumbnails, metadata and digital signatures.
+  Meshes of type "model" must be manifold, consistently oriented with outward normals; a positive fill rule defines insideness for overlapping or self-intersecting meshes; the model element carries an explicit unit (micron to metre, default millimetre).
+  Version 1.3 added triangle sets: named, identifiable groups of triangles inside a mesh that may be referenced externally.
+  The core carries no dimensions, tolerances, datums or other PMI; extensions (materials, beam lattice, slice, production, volumetric, displacement, booleans, toolpath, secure content) add other content.
+- concepts: 3MF, OPC package, 3D payload, model / resources / build, object types (model, solidsupport, support, surface, other), manifold edges, positive fill rule, overlapping order, triangle sets (t:triangleset), unit attribute, required / recommended extensions, MustPreserve
+- inputs/outputs: authoring or slicing software → 3MF package (meshes + metadata) → manufacturing device or other consumer
+- stated-limitations: mesh-only core; producers should avoid self-intersections and degenerate triangles but consumers must accept them.
+- implementations-mentioned: lib3mf (open-source reference implementation, https://github.com/3MFConsortium/lib3mf)
+- follow-up: 3MF extension specs (spec_volumetric, spec_materials, spec_production, spec_booleans; all BSD-2-Clause on GitHub); ISO/IEC adoption of 3MF (to check); ISO/ASTM 52915 (AMF) for comparison
+
+### iso-iec-25422_iso_2025
+- cite: ISO/IEC 25422:2025 Information technology — 3D Manufacturing Format (3MF) specification suite (edition 1, published 2025-06-05, status: current)
+- copyright: PW
+- scope: Per the Standards Council of Canada catalogue page: describes the 3MF format suite — the Core Specification and its extensions, and the components needed to implement it; the suite stays unchanged when a component gets a new edition and changes only when components are added or removed.
+  Per trade-press search summaries (not used as content): extensions named include materials and properties, production, beam lattice, slice, secure content and boolean operations.
+- governs: tessellated (mesh) nominal geometry input from additive manufacturing workflows; no PMI or tolerances in the core.
+- related: 3mf-core-specification_3mfc_2025 (free BSD-2-Clause text of the core and extensions); ISO/ASTM 52915 (AMF); STL (no formal standard).
+- source-of-info: https://ccn-scc.ca/standardsdb/standards/2057251 ; https://www.iso.org/standard/90283.html (not fetched; iso.org bot wall)
+- purchase: ISO; price not captured, 2026-11-09
+
+### iso-astm-52915_iso_2020
+- cite: ISO/ASTM 52915:2020 Specification for additive manufacturing file format (AMF) Version 1.2 (edition 2020, status: current per the Slovak catalogue; replaces the 2016 edition; EN ISO/ASTM 52915:2020)
+- copyright: PW
+- scope: Recorded by designation, title and edition only (RESEARCH_GUIDELINES § 4.4: joint ISO/ASTM standard falls under the ASTM AI-use notice).
+- governs: tessellated nominal geometry (AMF) for additive manufacturing.
+- related: iso-iec-25422_iso_2025 (3MF); 3mf-core-specification_3mfc_2025
+- source-of-info: https://normy.normoff.gov.sk/norma/131542/ (catalogue record: designation, edition, replaced edition)
+- purchase: national bodies and ISO; human-read only per § 4.4
+
+### stl-format-description_loc_2025
+- cite: Library of Congress (2025). STL (STereoLithography) File Format Family. Format description fdd000504, last significant update 2025-02-25, status preliminary. Sustainability of Digital Formats. https://www.loc.gov/preservation/digital/formats/fdd/fdd000504.shtml
+- lang: en
+- type: web
+- tier: T2
+- copyright: PD (US federal government work; one quoted excerpt on the page is reprinted with permission and was not used)
+- read-copy: https://www.loc.gov/preservation/digital/formats/fdd/fdd000504.shtml (WebFetch summary)
+- found: 2026-11-09 direct (loc.gov format descriptions; B1 scope addition STL)
+- areas: P0-03, P0-11, P0-05
+- summary: Describes STL as a triangle-mesh surface format (each facet: three vertices plus an outward unit normal) from late-1980s stereolithography, in ASCII and binary variants.
+  States there is no formal governance and that the original 1988/1989 specification could not be located; descriptions rest on secondary sources.
+  Records what STL does not carry: units, colour (two incompatible binary conventions), other appearance, more than one object, metadata; notes tessellation commonly produces gaps and holes.
+- concepts: STL ASCII / binary, facet normal, vertex ordering, PRONOM x-fmt/108 and fmt/865, media types model/stl and application/sla, DICOM encapsulation (binary only)
+- inputs/outputs: CAD/scan → STL mesh → AM or other consumer
+- stated-limitations: no unit field; single object; no metadata or annotation; no single authoritative specification.
+- follow-up: Chua, Gan, Tong 1997 (CAD–RP interface, Part 1); Szilvási-Nagy & Mátyási 2003 "Analysis of STL files" (Math. Comput. Modelling 38:945-960); NCSA ISDA08-002 (2008); DICOM Supplement 205 (encapsulated STL); LoC entries for 3MF and AMF
+
+### rp-tessellated-3d-geometry_caxif_2024
+- cite: CAx Implementor Forum (CAx-IF) (2019). Recommended Practices for 3D Tessellated Geometry. Release 1.1, 22 August 2019 (file posted 2024-05 on mbx-if.org). 34 pp.
+- lang: en
+- type: standard
+- tier: T2
+- copyright: FR (copyright line "© CAx Interoperability Forum" only; no further terms)
+- read-copy: https://www.mbx-if.org/home/wp-content/uploads/2024/05/rec_prac_3dtess_geo_v11.pdf (library/rp-tessellated-3d-geometry_caxif_2024.pdf/.txt)
+- found: 2026-11-09 snowball from rp-pmi-representation-presentation-ap242_caxif_2024 follow-up (CAx-IF RP list)
+- areas: P0-03, P0-11
+- summary: How AP242 carries triangle-based tessellated geometry (point sets, polylines, triangulated surface sets, tessellated solids and shells) through ISO 10303-42 tessellated entities, with units forced through a global unit context.
+  Distinguishes unstructured tessellated surface sets from "tessellated structured geometry", which keeps one tessellated face/edge/vertex per exact B-rep entity and an optional geometric_link back to the exact surface or curve; the RP recommends keeping that link so measurement and positioning on tessellated entities stay exact, and names PMI presentation linkage as a use case.
+  Defines tessellation accuracy parameters (AP242 Ed. 2: angular deviation, chordal deviation, length-to-height ratio, maximum edge length, long/short edge ratio; stated as not yet tested) and tessellated validation properties (bounding box, number of facets, surface area, centre point, curve length) at part and geometry level.
+- concepts: tessellated_shape_representation, tessellated_shape_representation_with_accuracy_parameters, coordinates_list, triangulated_surface_set, complex_triangulated_surface_set (strips, fans), tessellated_solid / shell / face / edge / vertex, geometric_link, watertight tessellation via connecting edges, tessellated validation properties, levels of detail
+- inputs/outputs: exact B-rep (optional) → AP242 tessellated or structured tessellated geometry with validation properties → viewer / downstream consumer
+- stated-limitations: polygon and curved-triangle tessellations, 2D tessellation, textures, scan results and alternative-shape management out of scope (separate documents); accuracy parameters untested in the forum.
+- follow-up: rp-pmi-representation-presentation-ap242_caxif_2024 § 2 and § 3.4 (semantic PMI "shall only be used when exchanging exact geometry", not with tessellated geometry; application of semantic PMI to tessellated geometry is out of scope); rp-alternative-shapes_caxif_2025; ISO 10303-42 tessellated entities
+
+### rp-geometric-validation-properties_caxif_2024
+- cite: CAx Implementor Forum (CAx-IF) (2023). Recommended Practices for Geometric and Assembly Validation Properties. Release 4.6, 21 April 2023 (file posted 2024-05 on mbx-if.org). 39 pp.
+- lang: en
+- type: standard
+- tier: T2
+- copyright: FR (copyright line only)
+- read-copy: https://www.mbx-if.org/home/wp-content/uploads/2024/05/rec_prac_gvp_v46.pdf (library/rp-geometric-validation-properties_caxif_2024.pdf/.txt)
+- found: 2026-11-09 snowball from rp-pmi-representation-presentation-ap242_caxif_2024 follow-up
+- areas: P0-03, P0-11
+- summary: Defines validation properties written into STEP files so a receiver can check that geometry survived translation: centroid, volume and surface area for solids; centroid and area for surfaces; values for independent curves and points; centroids for instance positioning in assemblies; instance counts and placements for assemblies with external references.
+  Includes the "Cloud Of PointS" (COPS) check — sample points on each face so the receiver can verify the translated face stays within an accepted deviation of the original — stated as required for long-term archiving and certified STEP data delivery.
+- concepts: basic / extended validation properties, COPS (cloud of points), assembly validation properties, centroid, volume, surface area, LOTAR
+- inputs/outputs: exact geometry → property values in the exchange file → receiver-side recomputation and comparison
+- stated-limitations: validation properties for PMI, tessellation and other capabilities live in their own RPs.
+- follow-up: rp-tessellated-3d-geometry_caxif_2024 (tessellated validation properties); EN 9300 (LOTAR) parts on validation properties
+
+### rp-supplemental-geometry_caxif_2025
+- cite: CAx Implementor Forum (CAx-IF) (2025). Recommended Practices for Supplemental Geometry. Release 1.3, 1 August 2025. 13 pp.
+- lang: en
+- type: standard
+- tier: T2
+- copyright: FR (copyright line only)
+- read-copy: https://www.mbx-if.org/home/wp-content/uploads/2025/09/rec_prac_suppl_geo_v13.pdf (library/rp-supplemental-geometry_caxif_2025.pdf/.txt)
+- found: 2026-11-09 snowball from rp-pmi-representation-presentation-ap242_caxif_2024 follow-up
+- areas: P0-03
+- summary: How STEP marks geometry that is not part of the manufactured shape (planes, axes, points, coordinate systems, shells, wireframes, tessellated geometry) so it can be referenced by PMI — e.g. datum reference planes, centre lines, tool targets, named axis placements used for NC programming and coordinate measuring.
+  Adopts the term "supplemental geometry" as defined in ASME Y14.41 and ISO 16792 and lists synonyms used in practice.
+- concepts: supplemental geometry, construction / auxiliary / reference geometry, bound vs unbound elements, tool targets, named axis placements
+- inputs/outputs: CAD supplemental elements → AP242 supplemental geometry referenced by PMI
+- stated-limitations: properties beyond the element name, and styling/presentation, are out of scope.
+- follow-up: asme-y14-41_asme_2019; iso-16792_iso_2021
+
+### rp-alternative-shapes_caxif_2025
+- cite: CAx Implementor Forum (CAx-IF) (2025). Recommended Practices for Alternative Shapes. Release 1.0, 20 October 2025. 16 pp. (authors J. Boy, R. Lipman)
+- lang: en
+- type: standard
+- tier: T2
+- copyright: FR (copyright line only)
+- read-copy: https://www.mbx-if.org/home/wp-content/uploads/2025/10/rec_prac_alt_shapes_v1.pdf (library/rp-alternative-shapes_caxif_2025.pdf/.txt)
+- found: 2026-11-09 snowball from rp-tessellated-3d-geometry_caxif_2024 (out-of-scope pointer)
+- areas: P0-03
+- summary: How one AP242 Part 21 file carries several shapes for the same part or assembly: equivalent representations (precise B-rep plus one or more tessellated levels of detail, or solid plus surface model), different part shapes (e.g. flat blank and formed sheet-metal part), assembly-modified instance shapes (e.g. drilled holes for fasteners, a gasket before and after assembly) and alternative assembly views (as designed vs as manufactured).
+  Selection among shapes on import may be interactive or automatic.
+- concepts: alternative representation, geometric context (same / separate), alternative part shape, alternative instance shape, alternative assembly view, level of detail
+- inputs/outputs: CAD with several shapes per part → single AP242 file → receiver chooses which shape to use
+- stated-limitations: "nested" (multi-file) case and AP242 XML out of scope.
+- follow-up: PDM Schema Usage Guide (CAx-IF/PDM-IF, release 4.3)
+
+### u3d-universal-3d-file-format_ecma_2007
+- cite: Ecma International (2007). ECMA-363 Universal 3D File Format. 4th edition, June 2007 (TC43, now inactive; earlier editions 2004, 2005, 2006). 237 pp.
+- lang: en
+- type: standard
+- tier: T1
+- copyright: FR (free download from Ecma; "© Ecma International 2007, copyright protected document"; no further use terms seen)
+- read-copy: https://ecma-international.org/wp-content/uploads/ECMA-363_4th_edition_june_2007.pdf (library/u3d-universal-3d-file-format_ecma_2007.pdf/.txt)
+- found: 2026-11-09 direct (B1 scope addition ECMA-363)
+- areas: P0-03, P0-11
+- summary: Binary, extensible 3D format intended for downstream reuse and visualisation of CAD data; one of the two 3D stream types embeddable in PDF (the other being PRC).
+  Content is a scene of model, light, view, shader and texture resources; meshes, point sets and line sets with continuous level of detail, progressive streaming and domain-specific compression; the 4th edition adds NURBS free-form curves and surfaces.
+  An optional units scaling factor converts file units to metres (e.g. 0.001 for millimetres); the format defines no dimensions, tolerances or other PMI entities.
+- concepts: U3D, CLOD (continuous level of detail) mesh, progressive streaming, author mesh, node / model / view / light resources, units scaling factor, free-form curve and surface extension
+- inputs/outputs: CAD or visualisation data → U3D stream (stand-alone or inside a PDF) → viewer
+- stated-limitations: does not address rendering, transport reliability or run-time extensibility.
+- follow-up: ISO 32000-1/-2 (PDF 3D annotations: U3D or PRC); iso-14739-1_iso_2014 (PRC); ISO/IEC fast-track submission of edition 2 (outcome not checked)
+
+### iso-32000-2_iso_2020
+- cite: ISO 32000-2:2020 Document management — Portable document format — Part 2: PDF 2.0 (edition 2, 2020, status: current)
+- copyright: BW (offered at no charge through a sponsored-standards programme of the PDF Association; the pdfa.org page returned HTTP 403 to the automated client, and the access route and licence terms could not be checked → treated as registration/bot-walled, not read)
+- scope: Per search summaries and LoC format descriptions (not the text): the PDF 2.0 file format; carries 3D annotations whose 3D streams are U3D (ECMA-363) or PRC (ISO 14739-1), with views, and RichMedia annotations; basis of PDF/A-4 and PDF/A-4e (ISO 19005-4).
+- governs: 3D PDF and 2D PDF drawings used as derivative or viewable product definition (3D PDF / 3Di PDF technical data packages per MIL-STD-31000B, as reported by LoC fdd000495).
+- related: ISO 32000-1:2008 (PDF 1.7); iso-24517-1_iso_2008 (PDF/E-1); ISO 19005-4 (PDF/A-4, PDF/A-4e; held by P0-11); u3d-universal-3d-file-format_ecma_2007; iso-14739-1_iso_2014
+- source-of-info: https://pdfa.org/announcing-no-cost-access-to-iso-32000-2-pdf-2-0/ (search summary only; pdfa.org 403); https://www.loc.gov/preservation/digital/formats/fdd/fdd000495.shtml
+- purchase: no-cost access reported via the PDF Association sponsored-standards page (sponsors are commercial PDF vendors); otherwise ISO; checked 2026-11-09
+
+### iso-24517-1_iso_2008
+- cite: ISO 24517-1:2008 Document management — Engineering document format using PDF — Part 1: Use of PDF 1.6 (PDF/E-1) (edition 1, 26 pp., status: current, confirmed 2022; ISO/TC 171/SC 2)
+- copyright: PW
+- scope: Per LoC format description fdd000495 and search summaries: a constrained profile of PDF 1.6 for exchanging engineering and building documents — allows 3D artwork only as U3D, review comments, layers, XMP metadata, encryption and signatures; forbids external content, arbitrary active code (except JavaScript tied to 3D rendering) and XFA forms; requires embedded fonts and device-independent colour. Does not define distribution, creation/conversion, user interface, or validation methods.
+  LoC reports that a PDF/E-2 draft (ISO 24517-2, on PDF 2.0) stalled, that PDF/A-4e (ISO 19005-4 Annex B) functionally supersedes PDF/E-1, and that practical use of PDF/E-1 was reported as almost none (2018).
+- governs: 2D and 3D engineering drawings delivered as PDF.
+- related: iso-32000-2_iso_2020; ISO 19005-4 (PDF/A-4e; P0-11); u3d-universal-3d-file-format_ecma_2007; LoC fdd000495 (PDF/E-1), fdd000491 (U3D), fdd000496 (PRC), fdd000313 (PDF 1.7 ext. 3, 3D with PRC), fdd000651 (PDF/A-4e)
+- source-of-info: https://www.loc.gov/preservation/digital/formats/fdd/fdd000495.shtml ; https://www.iso.org/standard/42274.html (not fetched; search summary)
+- purchase: ISO and national stores; price not captured, 2026-11-09
+
+### iso-128-series_iso_2022
+- cite: ISO 128 series, Technical product documentation (TPD) — General principles of representation: Part 1:2020 Introduction and fundamental requirements; Part 2:2022 Basic conventions for lines; Part 3:2022 Views, sections and cuts; Part 100:2020 Index (EN ISO 128-x adopted; status: current per the Slovak catalogue, 2026-11-09)
+- copyright: PW
+- scope: Per the Slovak catalogue records: Part 1 gives general rules for executing technical drawings (2D and 3D, manual or computer-based) across mechanical engineering, construction, architecture and shipbuilding, and structures the series, with "technical drawing" read as the whole documentation package specifying the product; Part 2 defines line types, designations and configurations and rules for leader and reference lines and instructions on them; Part 3 gives principles for views, sections and cuts using orthographic projection (ISO 5456-2), pointing to ISO 16792 for views and sections of 3D models.
+- governs: how 2D drawings (vector or raster inputs) present geometry — needed to interpret drawings as an input source.
+- related: replaces ISO 128-1:2003 and older ISO 128-2x/-3x/-4x/-5x parts (consolidated 2020–2022); ISO 128-15 (shipbuilding); ISO 5456-2 (projection); iso-16792_iso_2021; iso-129-1_iso_2018; ASME Y14.3 and Y14.100 (US counterparts)
+- source-of-info: https://normy.normoff.gov.sk/norma/131606/ ; https://normy.normoff.gov.sk/norma/136282/ ; https://normy.normoff.gov.sk/norma/135885/ ; https://normy.normoff.gov.sk/norma/131607/
+- purchase: ISO and national bodies (Part 1 16 pp., Part 2 80 pp., Part 3 60 pp. in the STN editions); price not captured, 2026-11-09
+
+### iso-129-1_iso_2018
+- cite: ISO 129-1:2018 Technical product documentation (TPD) — Presentation of dimensions and tolerances — Part 1: General principles, with Amd 1:2020 (EN ISO 129-1:2019/A1:2021; status: current per the Slovak catalogue; replaces ISO 129-1:2004)
+- copyright: PW
+- scope: Per the Slovak catalogue abstract (translated from Slovak by the model): rules for presenting dimensions and tolerances on any kind of drawing; does not cover the use or meaning of dimensional tolerances (ISO 14405-1 does); describes only the nominal model on the drawing, not tolerancing of the non-ideal skin model (GPS standards do); notes that per ISO 14405 a tolerance indication is unambiguous for linear or angular size of a feature of size and ambiguous otherwise; introduces the terms property indicator, developed length, between, surface indicator, specific note and textual instruction.
+- governs: the presentation layer of dimensions and tolerances on 2D drawings and annotated models, separate from their GPS meaning.
+- related: ISO 14405-1 (P0-02); iso-128-series_iso_2022; iso-16792_iso_2021; ISO 29845 (document types); ASME Y14.5 (P0-02)
+- source-of-info: https://normy.normoff.gov.sk/norma/132821/ ; https://normy.normoff.gov.sk/norma/133386/
+- purchase: ISO and national bodies (72 pp. STN edition, amendment 8 pp.); price not captured, 2026-11-09
+
+### dxf-format-description_loc_2024
+- cite: Library of Congress (n.d., checked 2026-11-09). DXF (AutoCAD Drawing Interchange Format), ASCII family. Format description fdd000446. Sustainability of Digital Formats. https://www.loc.gov/preservation/digital/formats/fdd/fdd000446.shtml
+- lang: en
+- type: web
+- tier: T2
+- copyright: PD (US federal government work)
+- read-copy: https://www.loc.gov/preservation/digital/formats/fdd/fdd000446.shtml (WebFetch summary)
+- found: 2026-11-09 direct (B1 scope addition DXF)
+- areas: P0-03, P0-11
+- summary: DXF is a plain-text sequence of group-code / value pairs organised in Header, Classes, Tables, Blocks, Entities, Objects and Thumbnail sections, mainly carrying 2D drawings and limited 3D (polymesh, 3DFACE, embedded solids); over 60 object types, layers, blocks, viewports, colour.
+  The specification is maintained by a single CAD vendor (published since 1982, documentation now in vendor help; LoC describes it as proprietary but openly documented); some object types are undocumented or only partly documented; version is given by a header variable, UTF-8 from R2007.
+  Descriptive metadata is minimal; vertical-application objects are exploded on export; DWG-to-DXF conversion may lose data.
+- concepts: DXF group codes, sections, $ACADVER version codes (AC1006–AC1032), PRONOM fmt/63, media type image/vnd.dxf, blocks, layers, dimension entities (not detailed by LoC)
+- inputs/outputs: CAD drawing → DXF text file → other CAD/CAM or drawing-interpretation software
+- stated-limitations: vendor-controlled specification; partial documentation; declining use in some CAD/CAM contexts (as stated).
+- follow-up: Ball, A. (2013) Preserving Computer-Aided Design (CAD), DPC Technology Watch Report 13-02; Archaeology Data Service "CAD: A Guide to Good Practice" (2011); the vendor's DXF reference itself is commercial documentation and not used (§ 4.3)
+
+### preserving-cad_ball_2013
+- cite: Ball, A. (2013). Preserving Computer-Aided Design (CAD). DPC Technology Watch Report 13-02, Digital Preservation Coalition. doi:10.7207/twr13-02
+- lang: en
+- type: report
+- tier: T2
+- copyright: FR (© DPC, A. Ball and University of Bath 2013; all rights reserved, standard copyright notice)
+- read-copy: https://www.dpconline.org/docs/dpc-technology-watch-publications/technology-watch-reports-1/896-dpctw13-02-pdf/file (publisher copy; library/preserving-cad_ball_2013.pdf/.txt)
+- found: 2026-11-09 snowball from dxf-format-description_loc_2024 (cited source); Crossref DOI lookup
+- areas: P0-03, P0-11
+- summary: Peer-reviewed technology-watch report on the history, formats and preservation of CAD models.
+  Surveys exchange and viewing formats (IGES, STEP incl. LOTAR, VRML/X3D, U3D, PRC/3D PDF, JT, DWG/DXF/DWF), noting which carry B-rep, meshes, levels of detail and PMI (PRC and JT can; U3D is mesh-only until NURBS in edition 4), and that DXF and IGES have no defined conformance levels, so tools tend to implement partial support and silently drop unrecognised data.
+  Describes preservation approaches: VDA 4958 (OAIS applied to industrial archives with a "requirements model" of the information needed to specify a product or prove compliance), the KIM project's lightweight formats, FACADE, SHAMAN, emulation.
+- concepts: native vs neutral vs lightweight formats, conformance levels, significant properties, requirements model (VDA 4958), OAIS, LOTAR, levels of detail, PMI in PRC and JT
+- inputs/outputs: CAD models and drawings → archival or exchange representations
+- stated-limitations: 2013 snapshot; DXF specs reported insufficient for full implementation from R13 onwards (citing Eiteljorg et al. 2011).
+- follow-up: VDA 4958 (industrial archiving); KIM project (lightweight formats for long-term retention); Eiteljorg et al. 2011 (ADS CAD guide); ISO 14721 (OAIS; likely P0-11)
+
+### en-9300-lotar_asd_2024
+- cite: EN 9300 series, Aerospace series — LOTAR — LOng Term Archiving and Retrieval of digital technical product documentation such as 3D, CAD and PDM data (ASD-STAN / CEN; joint with the LOTAR International project). Parts of interest: -001:2024 Structure; -003 Fundamentals and concepts (STN edition 2026-11); -100 Common concepts for CAD 3D mechanical information (STN 2026-07); -110:2018 CAD mechanical 3D explicit geometry; -115 explicit geometry of assemblies; -120:2023 CAD 3D explicit geometry with graphic PMI; -121:2023 semantic representation of CAD 3D explicit geometry with PMI; -125 graphic PMI on assemblies; -200/-210 PDM data (status: current per the Slovak catalogue, 2026-11-09)
+- copyright: PW
+- scope: Per the Slovak catalogue abstracts: requirements on a digital archive to preserve CAD 3D explicit geometry of single parts without loss relative to the originating CAD system, using an open data format (-110); preservation of PMI presentation and its links to the 3D shape (-120) and of semantic PMI representation and its links to the 3D shape (-121), both building on -110 and on the presentation/representation definitions of -100; -001 sets the structure of the series, which is split into parts so it extends to new archive formats.
+- governs: how long-term archived CAD+PMI (typically STEP AP242 with validation properties) must be preserved and verified — relevant where a nominal model is retrieved from an archive for inspection or re-inspection.
+- related: iso-10303-242_iso_2025; rp-geometric-validation-properties_caxif_2024 (COPS for LOTAR); rp-pmi-representation-presentation-ap242_caxif_2024; preserving-cad_ball_2013 (LOTAR overview); P0-11 (archival)
+- source-of-info: https://normy.normoff.gov.sk/norma/127756/ ; https://normy.normoff.gov.sk/norma/138306/ ; https://normy.normoff.gov.sk/norma/138307/ ; https://normy.normoff.gov.sk/norma/139683/
+- purchase: national bodies (STN edition page counts: -110 43 pp., -120 28 pp., -121 20 pp.); price not captured, 2026-11-09
+
+### asme-y14-100_asme_2017
+- cite: ASME Y14.100-2017 Engineering Product Definition and Related Documentation Practices (title changed in 2017 from "Engineering Drawing Practices"; status: current per retailer listings checked 2026-11-09; supersedes Y14.100-2013 and earlier editions)
+- copyright: PW
+- scope: Per retailer catalogue summaries: essential requirements and reference documents for preparing and revising engineering drawings and associated lists (and, from 2017, product definition more broadly), to be used with ASME Y14.24 (types and applications of drawings), Y14.34 (associated lists) and Y14.35 (revision of drawings).
+- governs: US practice for the drawing/product-definition package that carries characteristics into inspection (title blocks, notes, revisions, drawing types) — the US counterpart of the ISO 128 / ISO 7200 family.
+- related: asme-y14-41_asme_2019; ASME Y14.24, Y14.34, Y14.35, Y14.1 (sheet sizes), Y14.5 (P0-02); iso-128-series_iso_2022; DoD use via MIL-STD-31000B
+- source-of-info: https://www.document-center.com/standards/show/ASME-Y14.100 ; https://shop.standards.ie/en-ie/standards/asme-y14-100-2017-138709_saig_asme_asme_297492 (WebSearch summaries; ANSI preview PDF not opened, webstore.ansi.org is a known bot wall and its copyright-notice preview was not needed)
+- purchase: ASME and resellers; price not captured, 2026-11-09
+
+### open-standards-flexible-manufacturing-mbe_white_2020
+- cite: White, M.; Holterman, E.; Bakker, T.; Maggiano, L. (2020). Open Standards for Flexible Discrete Manufacturing in the Model-Based Enterprise. NIST GCR 20-024. doi:10.6028/NIST.GCR.20-024
+- lang: en
+- type: report
+- tier: T2
+- copyright: FR (cooperative-agreement report published by NIST free of charge; non-federal authors, so not assumed PD)
+- read-copy: https://nvlpubs.nist.gov/nistpubs/gcr/2020/NIST.GCR.20-024.pdf (library/open-standards-flexible-manufacturing-mbe_white_2020.pdf/.txt); only §§ 1–3 used; the organisation profiles and § 4 (capabilities of named commercial software) were not used (§ 4.3)
+- found: 2026-11-09 WebSearch "mapping STEP AP242 PMI to QIF specification NIST Trainer Feeney Hedberg"
+- areas: P0-03, P0-05
+- summary: Compares STEP AP242, JT (ISO 14306) and QIF 3.0 as open carriers of the product definition into an automated machine–inspect–rework cell that ends in a dimensional report, and states the mix chosen for that cell (AP242 for definition and PMI, QIF plans/resources/rules/results/statistics for metrology, MTConnect for device state).
+  Notes for inspection use: JT has a PMI measurement-point entity (ISO 14306 clause 9.2.1.9) storing measurement locations and normals; JT at that time signalled the governing tolerancing standard (ASME Y14.5 vs ISO 1101) only through general notes, so the standard had to be transmitted separately or parsed from notes; CAx-IF external-reference practice then required AP203/AP214 leaf geometry, separating semantic PMI from geometry files.
+  Records that a JT Industrial Application Package was specified as DIN SPEC 91383 for royalty-free neutral implementation, and that many JT consumers read the vendor format rather than the ISO edition.
+- concepts: flexible manufacturing cell, à-la-carte QIF, AP242 XML business object model (ISO 10303-3001), JT IAP (DIN SPEC 91383), PMI measurement point, tolerancing-standard declaration, external references / leaf nodes, LOTAR
+- inputs/outputs: product definition (AP242 / JT / QIF MBD) → CNC and CMM programs → QIF results → disposition (pass, rework, scrap)
+- stated-limitations: architecture stated as under construction; JT CAM support limited at the time; statements about software support not confirmed by the authors.
+- follow-up: DIN SPEC 91383 (JT IAP); ISO 10303-3001 (AP242 XML); ISO 14306 edition 3 (standard declaration); CCAM companion paper on network communication and semantics
+
+### tolerancing-from-stl-data_leirmo_2020
+- cite: Leirmo, T.L.; Semeniuta, O.; Martinsen, K. (2020). Tolerancing from STL data: A Legacy Challenge. Procedia CIRP 92:218-223 (16th CIRP Conference on Computer Aided Tolerancing). doi:10.1016/j.procir.2020.05.180
+- lang: en
+- type: conference
+- tier: T2
+- copyright: BW (OL:CC-BY-NC-ND-4.0 per OpenAlex; publisher PDF returned 403; NTNU repository copy (hdl:11250/2680167) now redirects to a script-only NVA page with no reachable file)
+- read-copy: none (not read)
+- found: 2026-11-09 OpenAlex title_and_abstract.search ("additive manufacturing" AND ("file format" OR "data format") AND (tolerance OR PMI OR GD&T))
+- areas: P0-03, P0-02
+- summary: Not read. Title and venue indicate it addresses specifying and checking tolerances when only STL (tessellated) nominal data exist — the B1 open question on tolerances for tessellated-only nominals.
+- follow-up: manual download candidate; forward citations once read
+
+### geometric-models-standards-am-survey_xiao_2016
+- cite: Xiao, J.; Eynard, B.; Anwer, N.; Le Duigou, J.; Durupt, A. (2016). Geometric Models and Standards for Additive Manufacturing: A Preliminary Survey. Virtual Concept Workshop 2016 "Major Trends in Product Design", Milan. hal-01364825
+- lang: en
+- type: conference
+- tier: T3
+- copyright: FR (HAL deposit under HAL's standard deposit authorisation, no open licence)
+- read-copy: https://hal.science/hal-01364825/document (author deposit; library/geometric-models-standards-am-survey_xiao_2016.pdf/.txt)
+- found: 2026-11-09 OpenAlex title_and_abstract.search AM file format + tolerance/PMI/GD&T; HAL API
+- areas: P0-03, P0-02
+- summary: Short workshop survey comparing STL, AMF and STEP as AM data formats on two criteria — whether they can carry tolerancing and whether they are compatible with PMI.
+  Tabulates STL as carrying neither, AMF as partial for tolerancing and not PMI-compatible, and STEP as carrying both; proposes a combined "STEP-AM" exchange concept; links the topic to skin-model shapes for representing geometric deviations on discrete (mesh / point cloud) geometry.
+- concepts: STL deficiencies (redundancy, no exact geometry, undefined approximation), AMF, STEP AP242, PMI, skin model (continuous and discrete), STEP-AM
+- inputs/outputs: CAD/PMI → AM format; comparison only
+- stated-limitations: preliminary survey; no experiments.
+- follow-up: Lipman & McFarlane 2015 (Exploring model-based engineering concepts for AM, SFF Symposium); NIST TN 1823 (AM technical workshop summary, 2013); Stroud & Xirouchakis 2000 (STL and extensions); Schleich et al. 2014 (skin model shapes, P0-02/P1)
+
+### mbe-concepts-additive-manufacturing_lipman_2015
+- cite: Lipman, R.R.; McFarlane, J.S. (2015). Exploring Model-Based Engineering Concepts for Additive Manufacturing. Proc. 26th Annual International Solid Freeform Fabrication Symposium, Austin TX, pp. 385-400 (NIST pub_id 919076).
+- lang: en
+- type: conference
+- tier: T2
+- copyright: PD (NIST authors; US federal work)
+- read-copy: https://utw10945.utweb.utexas.edu/sites/default/files/2015/2015-31-Lipman.pdf (symposium proceedings copy; library/mbe-concepts-additive-manufacturing_lipman_2015.pdf/.txt)
+- found: 2026-11-09 snowball from geometric-models-standards-am-survey_xiao_2016 (ref [12]); WebSearch for a copy
+- areas: P0-03, P0-02, P0-11
+- summary: Identifies a disconnection in AM between the process-independent CAD geometry with tolerances (used for inspection) and the tessellated geometry and slices actually printed, giving two parallel geometry representations.
+  Compares STL (unstructured facets, repairs needed), AMF (curved triangles, recursive subdivision, materials, metadata including a single tolerance value for the whole part tied to subdivision accuracy; dimensional and geometric tolerances listed only as possible future content), 3MF (mesh, components, materials, metadata, signature; printing-oriented) and STEP AP242 (exact geometry, PMI, several tessellated representations and their associations in one file).
+  States that because AP242 triangulated faces can reference exact surfaces, and tolerances attach to exact geometry, tessellated faces can be inspected against the tolerances associated with them; also covers validation properties, LOTAR, STEP-NC (AP238) and AM-specific tolerancing needs (build orientation, layer thickness, scan direction; analogies to ASME Y14.37 ply tables and Y14.8 grain direction; ASME Y14.46 committee formed 2015).
+- concepts: eight AM information phases (design, raw tessellation, final tessellation, build file, machine data, printed, finished, validated part), dual geometry representations, curved triangles, recursive subdivision, tessellated face linked to exact surface, validation properties, STEP-NC AP238, ASME Y14.46
+- inputs/outputs: CAD + GD&T → tessellated/AM formats → printed part → inspection against design tolerances
+- stated-limitations: overview of standards as of 2015; AP242 Ed. 2 AM content was proposed, not published.
+- follow-up: ASME Y14.46 (product definition for AM; record status); AP242 Ed. 2 AM build placement; ref [6] (eight phases of AM information, likely Kim et al. NIST); ref [54] (tolerance specification issues for AM); Bonnard et al. on STEP-NC for AM
+
+### asme-y14-46_asme_2022
+- cite: ASME Y14.46-2022 Product Definition for Additive Manufacturing (Engineering Product Definition and Related Documentation Practices; issued 8 June 2022; status: current per ASME listing; supersedes the 2017 draft standard for trial use)
+- copyright: PW
+- scope: Per ASME and reseller summaries: definitions of terms and features unique to AM and recommendations for specifying them uniformly in product definition data and related documents, covering design, manufacturing and quality-engineering detail; references to features, parts and processes are interpreted as AM unless otherwise stated.
+  Per ASME's free table of contents: supplemental geometry for AM (coordinate systems, unit vectors for build and gravity direction, build surfaces); geometry, design and process-related characteristics (bounded surface and volume region indicators coupled with feature control frames and profile tolerances, lattice unit cells, material gradients, build direction, nesting in the build volume, free zones, layer thickness, track paths, infill, support-structure exclusion / limiting / required areas, test coupons); product definition data set types (AM design, build, processed and end-product PDDS) with required and optional elements, use of ASME Y14.47 codes and MBD metadata; non-mandatory appendices on AM notes, material transition regions with void and material fraction tolerances, conformance test references and complex geometry.
+- governs: how AM-specific characteristics (including tolerances on regions, transitions and lattices) are defined in the input product definition.
+- related: asme-y14-41_asme_2019; ASME Y14.47 (model organisation schema); ASME Y14.5 (P0-02); ISO/ASTM 52900 (P0-10); mbe-concepts-additive-manufacturing_lipman_2015 (committee formation 2015)
+- source-of-info: https://www.asme.org/codes-standards/find-codes-standards/y14-46-product-definition-additive-manufacturing-(1) (search summary); https://www.asme.org/getmedia/055c1c67-3542-4894-b581-9459000c92e4/Table-of-Contents_Y14-46_2022.pdf (free table of contents, library/asme-y14-46-toc_asme_2022.pdf/.txt)
+- purchase: ASME; price not captured, 2026-11-09
+
+### asme-y14-47_asme_2023
+- cite: ASME Y14.47-2023 Model Organization Practices (Engineering Product Definition and Related Documentation Practices; published 6 June 2023; status: current; supersedes Y14.47-2019)
+- copyright: PW
+- scope: Per ASME and reseller summaries: a model organisation framework for model-based definition with requirements and guidelines for CAD users, giving consumers consistent data content and structure; compliant with the annotated model of ASME Y14.41; mechanical items first, intended as a foundation for any discipline. ASME Y14.46-2022 (TOC) uses Y14.47 codes to state the level of content in a data set type.
+- governs: how an MBD dataset is organised (model groups, views, data-set content levels) — where an automated reader finds the characteristics.
+- related: asme-y14-41_asme_2019; asme-y14-46_asme_2022; MIL-STD-31000B (model organisation appendix, per testing-digital-thread_hedberg_2016); ASME Y14.41.1 (status not found)
+- source-of-info: https://www.asme.org/codes-standards/find-codes-standards/model-organization-practices ; https://www.document-center.com/standards/show/ASME-Y14.47 (WebSearch summaries, 2026-11-09)
+- purchase: ASME; price not captured, 2026-11-09
+
+### parsing-engineering-drawings-donut_khan_2025
+- cite: Khan, M.T.; Yong, Z.; Chen, L.; Tan, J.M.; Feng, W.; Moon, S.K. (2025). Automated Parsing of Engineering Drawings for Structured Information Extraction Using a Fine-tuned Document Understanding Transformer. arXiv:2505.01530v3 (accepted at IEEE IEEM 2025).
+- lang: en
+- type: preprint
+- tier: T3
+- copyright: OL:CC-BY-4.0
+- read-copy: https://arxiv.org/pdf/2505.01530v3 (preprint; library/parsing-engineering-drawings-donut_khan_2025.pdf/.txt)
+- found: 2026-11-09 digest lead (seed: arXiv 2505.01530); arXiv API
+- areas: P0-03, P1-20
+- summary: Raster 2D drawings → oriented-bounding-box detection of nine annotation categories → OCR-free transformer parsing of each crop into structured JSON.
+  For P0-03 the category scheme is the input-side point: GD&T frames, general tolerances, measures (dimensions), materials, notes, radii, surface roughness, threads and title blocks — the classes of characteristic-bearing content a drawing input carries.
+- concepts: 2D engineering drawing parsing, oriented bounding box (YOLOv11-obb), Donut (document understanding transformer), structured JSON output, hallucination rate, semi-automated labelling
+- inputs/outputs: raster drawing images → per-annotation JSON records
+- materials/conditions: 1,367 drawings from public sources; 11,469 patches, 1,000 manually labelled and augmented to 6,000
+- reported-results: as stated, single model across categories outperformed per-category models; precision 94.77 % for GD&T, recall 100 % for most categories, F1 97.3 %, hallucination 5.23 %.
+- stated-limitations: in-house dataset; more drawing types and annotation styles needed.
+- training-data: in-house annotated patches with JSON ground truth (not stated as released).
+- implementations-mentioned: YOLOv11, Donut, CVAT, PyTorch; tesseract cited as baseline OCR
+- follow-up: Khan et al. earlier fine-tuned OCR for GD&T (ref [5]); P1-20 for algorithm coverage
+
+### dimension-requirements-drawings-qc_scheibel_2021
+- cite: Scheibel, B.; Mangler, J.; Rinderle-Ma, S. (2021). Extraction of dimension requirements from engineering drawings for supporting quality control in production processes. Computers in Industry 129:103442. doi:10.1016/j.compind.2021.103442
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://mediatum.ub.tum.de/download/1624520/1624520.pdf (publisher version deposited at TUM; library/dimension-requirements-drawings-qc_scheibel_2021.pdf/.txt)
+- found: 2026-11-09 snowball from ocr-engineering-drawings-quality-control_villenatoro_2023 follow-up; OpenAlex title search
+- areas: P0-03, P1-20
+- summary: DigiEDraw extracts dimension sets (nominal, tolerances) and referenced standards from digital (vector) PDF drawings by converting PDF to positioned text elements and grouping them with density-based clustering (DBSCAN, epsilon tuned iteratively), then presents them in a UI where measured values are entered against each extracted dimension.
+  Input-side points: drawings arrive as raster images (TIFF, PNG, JPEG), CAD formats (DXF, DWG, IGES, STEP) or vector formats (PDF, SVG); the authors state that drawings, not CAD models, usually remain the contractual and quality-control reference because tolerances and applicable standards are added there; references to standards are pulled by regular expressions.
+- concepts: engineering drawing (ED) as contractual reference, digital vs scanned PDF, dimension set, DBSCAN clustering, standards references in title block/notes, drawing quality prerequisites
+- inputs/outputs: digital PDF drawing → dimension sets and standards references → measurement entry and storage
+- materials/conditions: seven real drawings from a production setting
+- reported-results: as stated, recall 0.82–0.93 and precision 0.58–0.88 per drawing (Table 2); overall recall over 88 %.
+- stated-limitations: works best when drawings follow ISO spacing rules, portrait/landscape layout, horizontal or vertical text and standard fonts; diagonal text and overlaps degrade results.
+- implementations-mentioned: https://github.com/DigiEDraw/extraction, https://github.com/DigiEDraw/ui (licence not checked); pdftotext used for PDF parsing
+- follow-up: Henderson 2014 (250 million drawings per year); Labisch & Weber 2008 (drawings as contractual basis); P1-20 for clustering-based extraction
+
+### qif-end-to-end-demo-imts_huang_2016
+- cite: Huang, H.-M.; Michaloski, J.; Campbell, D.; Stone, R.; Kramer, T.; Brown, C.; Brown, R.; Tatarliev, G. (2016). End-to-end Demonstration of the Quality Information Framework (QIF) Standard at the International Manufacturing Technology Show (IMTS) 2014. NISTIR 8102. doi:10.6028/NIST.IR.8102
+- lang: en
+- type: report
+- tier: T2
+- copyright: FR (NIST report with non-federal co-authors; published free of charge)
+- read-copy: https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8102.pdf (library/qif-end-to-end-demo-imts_huang_2016.pdf/.txt); product-specific passages not recorded
+- found: 2026-11-09 snowball from linking-design-tolerancing-metrology_morse_2016 follow-up
+- areas: P0-03, P0-05, P0-01
+- summary: Describes a QIF 2.0 chain demonstrated with several independent tools: CAD MBD → QIF MBD → semantic tolerance-definition check → QIF Plan (inspection scope) → DMIS execution → QIF Results → QIF Statistics.
+  Input-side points: the plan's list of characteristics needing verification is called the Bill of Characteristics (BoC) and carries human-readable designators, universally unique ids, traceability to part features, datums, datum reference frames, tolerances and other product information; a tolerance-definition correctness check precedes plan creation; QIF identifiers are file-local ids plus QIF Persistent Identifiers (QPIds) across files.
+  Traceability items listed: originating CAD system, designer and version; organisation, order number and assembly path; inspection scope (detail or assembly, as in AS9102A FAI); inspection mode (100 %, full/fail, partial/fail, or APQP/KPC/PPAP practice); the adopted tolerancing standard (e.g. ASME Y14.5); security classification.
+  Notes earlier quality-data standards with low uptake (DML, QMD, AP219) and that 2D drawings still dominate as contract documents.
+- concepts: Silos of Quality, Bill of Characteristics (BoC), QIF MBD / Plan / Resources / Rules / Results / Statistics, QPId, inspection scope and mode, adopted standard declaration, semantic tolerance check
+- inputs/outputs: annotated CAD (MBD) → QIF MBD → QIF Plan (BoC) → DMIS → QIF Results/Statistics
+- stated-limitations: QIF 2.0 had no execution component (DMIS used); QIF in an adoption stage; QIF 2.1 adding LOTAR requirements.
+- follow-up: AIAG D-23-2009 (DML v3); ISO 10303-219 (held by P0-05); QIF 2.0 MBD section 7.4 (AsmPath); AS9102A (P0-01)
+
+### gdt-conformance-testing-strategy_frechette_2013
+- cite: Frechette, S.P.; Jones, A.T.; Fischer, B.R. (2013). Strategy for Testing Conformance to Geometric Dimensioning & Tolerancing Standards. Procedia CIRP 10:211-215 (12th CIRP Conference on Computer Aided Tolerancing, 2012). doi:10.1016/j.procir.2013.08.033
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-NC-ND (publisher version per OpenAlex); copy read is the NIST author manuscript (pub_id 911123)
+- read-copy: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=911123 (AAM; library/gdt-conformance-testing-strategy_frechette_2013.pdf/.txt)
+- found: 2026-11-09 snowball from step-tolerancing-portrait_feeney_2015 follow-up; OpenAlex title search
+- areas: P0-03, P0-06
+- summary: Lays out the strategy behind the NIST PMI test system: atomic test cases derived from formalised requirements of ASME Y14.41-2003 (with Y14.5-2009, Y14.6-2001), five GD&T concept categories (directly toleranced dimensions and symbols, basic and reference dimensions, geometric tolerances, datum features and targets, dimensioning and tolerancing constructs), and a three-step test (construct in the system under test, native round trip for presentation, export to neutral format and compare representation against a validated reference instance, or interrogate via API).
+  States that falsification testing can only show non-conformance; that no uniform requirement set existed to test software against ISO 1101 / ISO TC 213 or ASME Y14.5; that GD&T standards still rely heavily on presentation to convey meaning; and that engineering software is a recognised contributor to uncertainty of measured characteristics.
+- concepts: conformance testing, test assertion / atomic test case, coverage problem, falsification testing, derivative model equivalence, representation vs presentation, design-activity vs model/viewer requirements (Y14.41)
+- inputs/outputs: GD&T standard requirements → test cases (native + STEP) → conformance verdicts per implementation
+- stated-limitations: strategy paper; output-translator errors can confound neutral-format representation tests.
+- follow-up: NAS 9300 P120 (AIA, 2010; LOTAR PMI); ISO/IEC Guide 2 (conformance); quintana_2012 (doi:10.1016/j.compind.2011.10.003); pmi-cad-models-verification-guide_lipman_2017 (the resulting test system)

@@ -1,7 +1,7 @@
 # P0-05 — Output and report formats — digest
 
-pass-state: seed complete 2026-11-08
-progress: seed pass finished with 38 entries in sources.md (4 duplicates removed in favour of P0-01/P0-06 entries).
+pass-state: snowball in-progress since 2026-11-09 (p0-05-snowball-agent)
+progress: 2026-11-09 19 new entries so far (ECSS x3, EN 15085-5, 10 CFR 50 App B, NQA-1, IOGP, API Q1, IPC + ISO/ASTM designation stubs, AM-CDM x2, QIF 0.92 guide, Rios 2020, ISO 10303-235, Roth x2, Riano, ISO 3452-1) + ISO 15708-3 update. Remaining: QIF repo versions, IAQG/SCMH, JIS Q 9102, VDA 5/AQDEF alternatives, SPC (ISO 22514), DCC leads to P0-12, forward cites of DSI/17025 crosswalk.
 
 ## L3 area overview
 

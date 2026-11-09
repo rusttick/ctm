@@ -1,7 +1,8 @@
 # P0-06 — Metrology fundamentals: uncertainty, traceability, decision rules — digest
 
-pass-state: seed complete 2026-11-08
-progress: seed pass finished with 41 entries (some are series entries), 2 exclusions, 17 PW and 4 BW items; next pass: snowball.
+pass-state: snowball in-progress since 2026-11-09 (sa-P0-06-snowball)
+progress: 29 new entries so far (Wilhelm forward cites, virtual CMM, Eurolab TR1, OIML G19, VDI/VDE 2617-7/-8/-11, DKD-R 4-5, DKD-L 13-1/-2/-3, DKD-E 13-1, DIN 1319, ISO 14253-3, ISO/TS 14253-4, ISO/TS 23165, ISO 14978, Chunovkina 2013, Cox 2002, CIPM MRA-G-11 + explanations, NIST decision tree, coverage intervals, IUPAC/CITAC multicomponent risk). Remaining leads: theses (task-specific, Bayesian), ISO/IEC Guide 98/99, VIM4 draft, ISO/TS 17865, NIST Uncertainty Machine.
+(seed pass finished 2026-11-08 with 41 entries, 2 exclusions, 17 PW and 4 BW items.)
 
 ## L3 area overview
 

@@ -1,8 +1,8 @@
 # P0-02 — GD&T / GPS dialects and semantics — digest
 
-pass-state: seed complete 2026-11-08
-progress: seed pass done: 41 entries (10 read in full or excerpt, 31 recorded from public abstracts/previews because PW/BW), 4 exclusions.
-Leads left for the snowball and gap-fill passes are listed under "Open leads" below.
+pass-state: snowball in-progress since 2026-11-09 (P0-02-snowball-agent)
+progress: snowball started; working through seed "Open leads" and B1 scope additions (surface texture, process-specific, legacy editions).
+previous: seed complete 2026-11-08 — 41 entries, 4 exclusions.
 
 ## L3 overview
 

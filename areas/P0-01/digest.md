@@ -1,7 +1,7 @@
 # P0-01 — FAI processes across industries — digest
 
-pass-state: seed complete 2026-11-08
-progress: seed pass finished with 31 entries; next passes: snowball, language sweep, gap fill (see L3 gaps).
+pass-state: snowball in-progress since 2026-11-09 (P0-01-snowball)
+progress: 16 new entries so far (APQP/PPAP, FAA PMA/PC orders, medical IQ/OQ/PQ thesis, ISO 11607-2, EN 9103, EN 9162, NPR 8735.2C, Textron QA-SP52, RG 1.164, NISTIR 7749, NAVSEA S9074 welding first article, castings sampling column); remaining: semiconductor, IPC designations, AM (FDA AM guidance, ISO/ASTM 52920 designation), DLAD/DFARS, FTA rail, DoD FAI DID, NATO AQAP, OpenAlex forward cites of remaining seed items.
 
 ## L3 overview
 

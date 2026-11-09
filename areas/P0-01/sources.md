@@ -630,3 +630,343 @@
 - stated-limitations: literature-based; no field trial.
 - follow-up: GAO reports on manufacturing knowledge at production start; DoD MRL deskbook (PD).
 
+
+## Snowball pass additions (2026-11-09)
+
+### Automotive and APQP/PPAP (snowball)
+
+### apqp-dimensional-validation-busbar_alvarado_2026
+- cite: Alvarado Retana, W. M.; Salazar Lozano, M. Á.; Salazar Butzmann, S. G.; Butzmann Álvarez, L. G. (2026). Implementación de APQP para el control y validación dimensional de componentes tipo BUSBAR en la industria automotriz. In: Amaro Rodríguez, I. et al. (eds.), Optimización e innovación. Perspectivas multidisciplinarias en la investigación aplicada, ch. 1, pp. 16–28. Editorial Transdigital. doi:10.56162/transdigitalbc18.1
+- title-orig: Implementación de APQP para el control y validación dimensional de componentes tipo BUSBAR en la industria automotriz
+- lang: es
+- type: chapter
+- tier: T2
+- copyright: OL:CC-BY-NC-SA-4.0
+- read-copy: https://editorial.transdigital.mx/wp-content/uploads/2026/10/C1.pdf (publisher version, whole book; library/apqp-dimensional-validation-busbar_alvarado_2026.pdf)
+- found: 2026-11-09 OpenAlex snowball forward cites:W4319733978 (Rudolf & Roszak 2022)
+- areas: P0-01, P0-06
+- summary: Case study (automotive wire-harness maker, Mexico) structuring new-product dimensional validation of stamped busbar components under APQP/PPAP.
+  Eight steps: drawing analysis to pick critical dimensions; definition of gauges and fixtures; fixture design to avoid mispositioning;
+  2D drawings of the gauges; checking pre-production parts against the drawing (documented as PPAP evidence); visual aids;
+  a Product Inspection Standard (acceptance criteria, measurement points, method, conditions); Gage R&R on the critical dimensions.
+  Each critical characteristic is classified by control type (variables vs attributes), inspection method and instrument.
+- concepts: APQP, PPAP, MSA, Gage R&R, %GRR, number of distinct categories (ndc), critical characteristic, variables vs attribute control, GO/NO-GO gauge,
+  positioning fixture, Product Inspection Standard (Estándar de Inspección de Producto, EIP/PIS), pre-production parts (piezas de preproducción), NPI.
+- inputs/outputs: drawing + customer tolerances -> critical-characteristic list with control type/method/instrument, inspection fixtures, inspection standard, GRR study.
+- materials/conditions: copper busbars for harnesses; instruments: fixtures, digital caliper, GO/NO-GO gauges, visual aids.
+- reported-results: %GRR 8.5 % (repeatability 5.1 %, reproducibility 3.4 %), ndc 6, judged against AIAG criteria (<10 %, ndc ≥ 5); inspection time 14 → 8 min, as stated.
+- stated-limitations: confidentiality prevented showing real fixture designs; single-company case.
+- follow-up: AIAG MSA manual (P0-06); Chaviano-Tovar et al. 2020 on dimensional control (cited).
+
+### ppap-quality-planning-tools_rudolf_2022
+- cite: Rudolf, Ł.; Roszak, M. (2022). Tools of product quality planning in the production part approval process. Archives of Materials Science and Engineering 118(1). doi:10.5604/01.3001.0016.2591
+- lang: en
+- type: journal
+- tier: T1
+- copyright: PW (OpenAlex lists no open-access copy)
+- read-copy: abstract only, via OpenAlex API
+- found: 2026-11-09 seed follow-up field of new-product-development-ppap-approach_hermans_2013 / log line 185 lead
+- areas: P0-01
+- summary: Maps the APQP core quality tools (e.g. DFMEA/PFMEA, control plan, MSA, capability studies) to the APQP phases and to the PPAP evidence required at
+  submission level 3; argues the tools are interdependent and are reused several times during a project rather than produced once.
+- concepts: APQP phases, PPAP submission level 3, core tools, multiple use of quality-planning tools.
+- follow-up: full text (PW); 14 citing works screened in this pass (mostly FMEA/APQP, little FAI content).
+
+### Aerospace (snowball)
+
+### apqp-concept-aerospace-industry_pop_2018
+- cite: Pop, A. B.; Ţîţu, M. A.; Oprean, C.; Ceocea, C.; Sandu, A. V.; Ţîţu, Ş. (2018). Contributions concerning the possibility of implementing the APQP concept in the aerospace industry. MATEC Web of Conferences 178:08013. doi:10.1051/matecconf/201817808013
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-4.0
+- read-copy: abstract only, via OpenAlex API (publisher PDF returned HTTP 403 challenge page -> blocked:BW)
+- found: 2026-11-09 seed follow-up field of new-product-development-ppap-approach_hermans_2013
+- areas: P0-01
+- summary: Argues for carrying the automotive APQP concept into aviation, space and defence product development, with PPAP as the end result
+  that confirms the manufacturing process can consistently meet stated and unstated customer requirements (precursor discussion to AS9145/EN 9145).
+- concepts: APQP, PPAP, aerospace APQP, integrated product development.
+- follow-up: full text (MANUAL_DOWNLOADS candidate, CC-BY); en-9145-apqp-ppap-aerospace_asdstan_2018.
+
+### pma-procedures-order-8110-42d_faa_2014
+- cite: US Federal Aviation Administration (2014, chg 1; chg 2 2023). Order 8110.42D — Parts Manufacturer Approval Procedures. https://www.faa.gov/documentLibrary/media/Order/FAA_Order_8110.42D_with_chg_1.pdf
+- lang: en
+- type: report (regulator order)
+- tier: T2
+- copyright: PD
+- read-copy: URL above (library/pma-procedures-order-8110-42d_faa_2014.pdf/.txt)
+- found: 2026-11-09 WebSearch "FAA Order 8110.42D parts manufacturer approval \"first article inspection\" production inspection system"
+- areas: P0-01
+- summary: Civil-aviation regulator procedure for approving replacement/modification parts (PMA, 14 CFR 21 subpart K). Relevant to FAI:
+  conformity inspections (§ 2-11) confirm that the article conforms to its approved design and that the facility can produce it; they are at the discretion of the
+  certification office in coordination with the manufacturing inspection office; inspection reports from applicants with approved quality systems may be accepted
+  for non-critical articles instead of FAA conformity inspection. The process flowchart places "conformity / first article inspection" after the identicality check;
+  the sample certification plan lists "first article conformity" as a project milestone; reviewers are told to scrutinise original-manufacturer drawing notes
+  that tie supply to engineering-approved first-article samples and source approval.
+  Quality-system approval by the MIDO follows design approval (production procedures moved to Order 8120.22).
+- concepts: PMA, conformity inspection, request for conformity (Form 8120-10), National Automated Conformity Inspection Process (NACIP), first article conformity,
+  identicality, test and computation, source control drawing, critical item, PartSCP (part-specific certification plan).
+- follow-up: FAA Order 8120.22 (Production Approval Procedures); AC 21-43 (production under 14 CFR 21); 14 CFR 21.137 quality system (PD, eCFR); MARPA Document 1100 (industry, not read).
+
+### pma-streamlined-process_faa_2012
+- cite: US Federal Aviation Administration (2012). Order 8110.119 — Streamlined Process for Parts Manufacturer Approval (PMA). Effective 2012-11-30. https://www.faa.gov/documentLibrary/media/Order/8110.119.pdf
+- lang: en
+- type: report (regulator order)
+- tier: T2
+- copyright: PD
+- read-copy: URL above (library/pma-streamlined-process_faa_2012.pdf/.txt)
+- found: 2026-11-09 same WebSearch as pma-procedures-order-8110-42d_faa_2014
+- areas: P0-01
+- summary: Low-risk path for non-safety-significant PMA articles from experienced holders (≥ 4 years, no unresolved alert bulletins, ADs or systemic findings).
+  For such articles the regulator may forgo its initial conformity inspection; the applicant's own first article inspection report then documents conformity to the approved design.
+  Shows risk-based substitution of a supplier FAI report for an authority inspection.
+- concepts: non-safety-significant article, first article inspection report as conformity evidence, MoU, PartSCP, risk-based oversight.
+
+### production-approval-procedures-8120-22b_faa_2025
+- cite: US Federal Aviation Administration (2025). Order 8120.22B — Production Approval Procedures. 2025-09-25 (cancels 8120.22A). https://www.faa.gov/documentLibrary/media/Order/Order_8120.22B.pdf
+- lang: en
+- type: report (regulator order)
+- tier: T2
+- copyright: PD
+- read-copy: URL above (library/production-approval-procedures-8120-22b_faa_2025.pdf/.txt; the faa.gov order-information page returned HTTP 403 to WebFetch, the PDF itself downloaded)
+- found: 2026-11-09 WebSearch "FAA Order 8120.22 production approval procedures \"first article\" pdf" (follow-up of pma-procedures-order-8110-42d_faa_2014)
+- areas: P0-01
+- summary: Regulator procedure for production certificates, PMA and TSO authorisations under 14 CFR part 21; the term "first article" does not appear, the analogue is the
+  authority conformity inspection. Between type certification and production-certificate issue the authority inspects incoming material, installations and finished
+  products and records each on a conformity inspection record (Form 8100-1); as parts of the quality system are provisionally approved, conformity inspection is
+  reduced to spot checks. For PMA the authority decides within 30 days whether to inspect conformity, based on article criticality, applicant history, complexity and
+  supplier control, and verifies manufacturing critical processes needed to achieve design characteristics; an article conformity may be repeated when new articles
+  are added by supplement or when the manufacturer expands or relocates (relocation as re-inspection trigger, cf. 9102).
+  PMA applications must give the drawing revision level that baselines the design for later changes.
+- concepts: conformity inspection record (FAA Form 8100-1), request for conformity (Form 8120-10), provisional approval, spot-check conformity, preliminary certificate management audit,
+  manufacturing critical process, design characteristics, baseline drawing revision, prepositioning of prototype articles.
+- follow-up: AC 21-43; 14 CFR 21.137 (quality system elements, incl. inspection and test).
+
+### Medical devices — process validation (IQ/OQ/PQ) analogue (snowball)
+
+### injection-moulding-validation-heart-valve-packaging_guerra_2020
+- cite: Guerra, M. (2020). Validation of the injection molding process to produce the primary packaging of tissue heart valves. Master's thesis, Biomedical Engineering, Politecnico di Torino (supervisor S. Spriano). https://webthesis.biblio.polito.it/13756/
+- lang: en
+- type: thesis-msc
+- tier: T3
+- copyright: OL:CC-BY-NC-ND-3.0 (repository licence statement on the item page)
+- read-copy: https://webthesis.biblio.polito.it/13756/1/tesi.pdf (thesis repository; library/injection-moulding-validation-heart-valve-packaging_guerra_2020.pdf/.txt)
+- found: 2026-11-09 WebSearch "medical device manufacturing process validation IQ OQ PQ injection moulding open access journal article" (B1 scope addition: medical IQ/OQ/PQ)
+- areas: P0-01
+- summary: Worked example of the medical-device analogue of FAI: re-validation of an already-validated moulding process (polycarbonate jar, lid, retainer shelves of a
+  sterile-barrier package) after the supplier replaced a hydraulic press with an electric one. A validation protocol states equipment, personnel, duration, methods,
+  acceptance criteria, product requirements and statistical sample-size rationale, accompanied by a process FMEA. Only factors affected by the change are re-assessed
+  (material, moulds, operators, environment are held unchanged). IQ = installation documents checked against the supplier's protocol; OQ = 2³ runs at the extreme
+  values of melt temperature, holding time and holding pressure (worst-case challenge), parts inspected for aesthetic, dimensional, mechanical (residual stress by solvent
+  crazing), and functional (leak, opening) characteristics; PQ = three lots at nominal settings (melt temperature stepped 5 °C between lots), incoming inspection by
+  sampling (AQL), and capability study. Variants sharing a mould and settings were not repeated in PQ.
+- concepts: process validation (ISO 13485 7.5.6), revalidation after equipment change, IQ/OQ/PQ, validation technical protocol, worst-case (OQ) runs, critical process parameters,
+  CTQ, AQL sampling (general inspection level I), Cpk/Ppk, process window, aesthetic defect acceptance criteria.
+- inputs/outputs: drawings/specifications and process-parameter ranges -> validated parameter window, inspection results per run, capability indices.
+- materials/conditions: polycarbonate and other thermoplastic packaging parts; dimensions checked with a calibrated 150 mm digital caliper (accuracy 0.02 mm, resolution 0.01 mm).
+- reported-results: sample-size rules stated: minimum 59 parts per component type (company procedure, 5 % significance), 8 parts per OQ run; PQ lots of 163 parts with
+  13 sampled per lot (AQL 1 %, lot size 151–280, one reject rejects the lot); acceptance Cpk > 1.33 and Ppk > 1.33; reported indices exceeded 1.33 (as stated).
+- stated-limitations: single supplier and product family; only the effect of the press change evaluated.
+- follow-up: GHTF/SG3/N99-10 (blocked BW, already logged); ISO 11607-2 (packaging process validation; standard entry below if found).
+
+### iso-11607-2-packaging-process-validation_iso_2019
+- cite: ISO 11607-2:2019 Packaging for terminally sterilized medical devices — Part 2: Validation requirements for forming, sealing and assembly processes (2nd ed.; EN ISO 11607-2:2020, amendments A11:2022 and A1:2023; status: current)
+- copyright: PW (free national preview read: front matter, contents, introduction, scope)
+- scope: Requirements for developing and validating the packaging processes for terminally sterilised medical devices: forming, sealing and assembly of preformed sterile
+  barrier systems, sterile barrier systems and packaging systems; applies to industry and health-care facilities; aseptic manufacture not fully covered.
+- governs: packaging-process validation as the packaging-sector analogue of first-production qualification: clause 4 general requirements (quality system, risk management,
+  sampling, test methods, documentation); clause 5 validation (5.2 installation qualification, 5.3 operational qualification, 5.4 performance qualification,
+  5.5 formal approval, 5.6 process control and monitoring, 5.7 process changes and revalidation); clause 6 assembly.
+- related: ISO 11607-1 (materials and systems); ISO 13485 (iso-13485-medical-devices-qms_iso_2016); supersedes ISO 11607-2:2006; national STN EN ISO 11607-2:2020.
+- source-of-info: https://normy.normoff.gov.sk/norma/130502/ (scope via portal API; preview PDF /norma/130502/nahlad, library/iso-11607-2-2019-preview_iso_2019.pdf)
+- purchase: not priced on the checked page; checked 2026-11-09.
+- found: 2026-11-09 Slovak standards portal API name=ISO 11607-2 (follow-up of injection-moulding-validation-heart-valve-packaging_guerra_2020; B1 scope addition: packaging)
+- areas: P0-01
+
+### en-9103-key-characteristics-variation_asdstan_2023
+- cite: EN 9103:2023 Aerospace series — Quality management systems — Variation management of key characteristics (ASD-STAN/CEN; supersedes EN 9103:2014; IAQG 9103 family, SAE AS9103A in the Americas, SJAC 9103 in Japan; status: current; STN EN 9103:2024, 36 pp.)
+- copyright: PW (free national preview read: foreword, contents, introduction, scope)
+- scope: Variation-management requirements for key characteristics (KCs), mainly for new parts entering ongoing production but also parts already in production and maintenance;
+  applies to all production processes affecting KC variation and to all levels from assemblies down to basic materials including castings and forgings.
+  Requires understanding of process elements affecting KCs, determination of process KCs, control and capability assessment, and a control plan for KCs and process parameters.
+- governs: seven-stage model (from contents): 1 product/KC review (product KCs, process KCs, substitute KCs); 2 control plan, process flow, process risk analysis;
+  3 trial operation to generate data (data-collection plan, trial parts, measurement system analysis, control charts); 4 analysis; 5 action (reaction plan, MSA for incapable process,
+  containment); 6 continued monitoring; 7 process change management; clause 6 control-plan content; Annex B (normative) reaction plans.
+  Link to FAI: KCs are among the items evaluated in 9102 FAI planning (sjac-9102c-public-comment-draft_sjac_2023); 9103 revised to align with EN 9100, 9102, 9138, 9145.
+- related: EN 9102:2024, EN 9145:2018, EN 9100:2018, EN 9138; SAE AS9103A; supersedes EN 9103:2005 and EN 9103:2014 (+AC:2015).
+- source-of-info: https://normy.normoff.gov.sk/norma/138313/ (preview /norma/138313/nahlad; library/en-9103-2023-preview_cen_2023.pdf)
+- purchase: not priced on the checked page; checked 2026-11-09.
+- found: 2026-11-09 Slovak standards portal API name=EN 9103 (seed digest gap: AS9103/EN 9103)
+- areas: P0-01, P0-06
+
+### en-9162-operator-self-verification_asdstan_2018
+- cite: EN 9162:2018 Aerospace series — Aerospace operator self-verification programs (ASD-STAN/CEN; IAQG 9162; status: current; STN EN 9162:2019)
+- copyright: PW (scope only, from the portal API)
+- scope: Basic elements and a standard structure for operator self-verification programmes in aviation, space and defence production (aircraft, weapons platforms, space vehicles,
+  hardware, software, electronics, engines, composites); complementary to contractual and statutory requirements.
+- governs: when production operators may verify their own work; relevant to FAI because 9102 states operator self-verification is not "independent" for FAI
+  (en-9102-2024-first-article-inspection_asdstan_2024).
+- related: EN 9100, EN 9102.
+- source-of-info: https://normy.normoff.gov.sk/api/standard/?name=EN%209162
+- purchase: not checked.
+- found: 2026-11-09 Slovak standards portal API name=EN 9162
+- areas: P0-01
+
+### Space (snowball)
+
+### hardware-qa-program-requirements-npr-8735-2c_nasa_2021
+- cite: NASA (2021, chg 2 2023). NPR 8735.2C — Hardware Quality Assurance Program Requirements for Programs and Projects. NASA Procedural Requirements, 2021-03-12. https://nodis3.gsfc.nasa.gov/npg_img/N_PR_8735_002C_/N_PR_8735_002C_.pdf
+- lang: en
+- type: report (agency procedural requirement)
+- tier: T2
+- copyright: PD
+- read-copy: URL above (NODIS; library/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.pdf/.txt)
+- found: 2026-11-09 WebSearch "NPR 8735.2 Hardware Quality Assurance Program Requirements ... \"first article\" mandatory inspection points" (B1 scope addition: space MIP/MRR); NASA-STD-6030 refers to it for PRR
+- areas: P0-01
+- summary: US space-agency analogue of FAI gates without the term "first article". Production Readiness Reviews mitigate risk where production or documentation errors are likely
+  to cause defects; recommended PRR criteria (Appendix F, adding to NPR 7123.1) include identified critical process controls and limits, identified pre-production,
+  in-process and post-production government mandatory inspection points (GMIPs) with schedules, agreed acceptance data package (ADP) content, and success criteria of
+  sufficient controls against latent defects, data systems that capture conditions and results unique to the production run, and traceability of the produced item to material lots
+  and process conditions. Distinguishes first-party (supplier) verifications, second-party surveillance by the acquirer (QA surveillance plans, mandatory inspection points that
+  must be completed before production continues) and government contract QA; "insight" (parallel surveillance) vs "oversight" (MIPs). Sampling across several attributes under one
+  GMIP record needs a recorded risk assessment; skipped GMIPs go to project risk review. Complex verifications (e.g. NDE, microstructural analysis) need special procedures and training.
+- concepts: production readiness review (PRR), government mandatory inspection point (GMIP), mandatory inspection point (MIP), QA surveillance plan (QASP), insight vs oversight,
+  first-/second-party verification, government contract quality assurance (GCQA), acceptance data package (ADP), inherited item, critical acquisition item.
+- follow-up: NPR 7123.1 (systems engineering; PRR criteria, PD); NASA FAR Supplement 1846.4; 48 CFR 46.4 (PD).
+
+### Aerospace and defence prime-contractor FAI instructions (snowball)
+
+### supplier-fai-instruction-qa-sp52_textron_2018
+- cite: Textron Systems (2018). Supplier First Article Inspection Instruction, QA-SP52 Rev. C (2018-04-30; initial release 2009). https://www.textronsystems.com/sites/default/files/_documents/QASP52_Supplier%20FAI_RevC.pdf
+- lang: en
+- type: report (prime-contractor supplier instruction)
+- tier: T3
+- copyright: FR (publicly posted; marked "uncontrolled if printed"; no proprietary or use-restriction notice found)
+- read-copy: URL above (publisher version; library/supplier-fai-instruction-qa-sp52_textron_2018.pdf/.txt)
+- found: 2026-11-09 WebSearch (NPR 8735.2 query) — follow-up of mfc-quality-fai-guidebook_lockheed_2024 ("other prime/supplier FAI guides ... comparison of trigger lists and per-feature recording rules")
+- areas: P0-01, P0-05
+- summary: Defence prime's flow-down of AS9102 (only when invoked by purchase-order code). Triggers for full/partial FAI repeat the 9102B list (design change affecting fit/form/function;
+  change of source, process, inspection method, location, tooling or material; NC program change or media translation; natural/man-made event; two-year lapse).
+  FAI on product representative of the first production run, preferably the first piece; a nonconformance found at FAI requires rework/repair of the whole lot.
+  Exempt unless directed: catalogue standard hardware, electronic piece parts, software, COTS, raw stock, and items with FAI evidence within the last two years.
+  Every characteristic and drawing note gets a unique number on the drawing and form; variables data in drawing units with calibrated devices; attributes only when no
+  variables method is feasible or no numerical limits; "CMM reports for models" must show the points inspected, tolerances and actual measurements.
+  Notable stated rule: special tools fabricated as an inspection medium (jigs, templates, fixtures) shall not be used for FAI; part-specific gauges/tooling must be qualified and traceable.
+  FAI package adds material certs (to the specification, a plain C of C not accepted), special-process certs (incl. NDT), component conformance evidence, functional test data,
+  and MRB records; build documentation is reviewed against the drawing.
+- concepts: FAI invocation by PO code, first piece of production lot, lot rework on FAI nonconformance, CMM report content for model-based parts, special inspection tooling exclusion,
+  delta FAI, build documentation review, source control drawing items.
+- follow-up: other prime instructions surfaced in the same search (lockheedmartin RMS FAI July 2022 returned 404; cubic S-019 .docx; cav-systems SFAR V3; boeingsuppliers FAI page) — screened next.
+
+### Nuclear (snowball)
+
+### rg-1-164-dedication-commercial-grade-items_nrc_2024
+- cite: US Nuclear Regulatory Commission (2024). Regulatory Guide 1.164, Revision 1 — Dedication of Commercial-Grade Items for Use in Nuclear Power Plants. ADAMS ML24038A310 (Rev. 0: 2017, ML17041A206; draft DG-1415, ML23187A531). Notice: 89 FR 33183 (2024-04-29).
+- lang: en
+- type: report (regulatory guide)
+- tier: T2
+- copyright: PD (full text not read: nrc.gov returned HTTP 403 to automated access for every ADAMS PDF tried -> blocked:BW)
+- read-copy: Federal Register notice only, https://www.govinfo.gov/content/pkg/FR-2024-04-29/html/2024-08963.htm (via WebFetch summary)
+- found: 2026-11-09 follow-up field of ip-43004-commercial-grade-dedication_nrc_2023; WebSearch "NRC Regulatory Guide 1.164 dedication of commercial-grade items for use in nuclear power plants pdf"
+- areas: P0-01
+- summary: Describes methods acceptable to the regulator for dedicating commercial-grade items and services (10 CFR 21, 50, 52) — the nuclear analogue of first-article acceptance.
+  Rev. 1 clarifies dedication requirements and the definition of counterfeit, fraudulent and suspect items; Rev. 0 endorsed, with exceptions, an industry (EPRI) dedication guideline
+  (per search-result snippets; the FR notice does not repeat this). Use of the guide is voluntary for licensees.
+- concepts: commercial-grade dedication, counterfeit/fraudulent/suspect items (CFSI), endorsement with exceptions.
+- follow-up: full text (MANUAL_DOWNLOADS: https://www.nrc.gov/docs/ML2403/ML24038A310.pdf, free, BW); EPRI 3002002982 (likely PW/RW); NEI 17-06 / DG-1402 (digital I&C dedication).
+
+### Model-based / digital FAI (snowball)
+
+### mbe-tdp-requirements_frechette_2011
+- cite: Frechette, S.; Huang, P.; Carlisle, M. et al. (2011). Model Based Enterprise Technical Data Package Requirements. NISTIR 7749, National Institute of Standards and Technology. doi:10.6028/NIST.IR.7749
+- lang: en
+- type: report
+- tier: T1
+- copyright: PD
+- read-copy: https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7749.pdf (library/mbe-tdp-requirements_frechette_2011.pdf/.txt)
+- found: 2026-11-09 OpenAlex search "\"first article inspection\" model-based" (B1 scope addition: model-based FAI)
+- areas: P0-01, P0-03, P0-12
+- summary: Report of a 2010 government–industry workshop and summit on technical data packages (TDPs) in a model-based enterprise, listing issues and proposed solutions by
+  life-cycle phase. FAI-relevant statements: lack of visibility into equipment and process characterisation inhibits producing the complete data set needed by downstream
+  uses such as first article inspection and consumption of characteristics in production planning; the AS9102 first article inspection report is not required as part of a TDP
+  (issue D.14 in the tabulated needs); one sustainment remark notes technical-data validation reviews done without first-article manufacturing.
+- concepts: model-based enterprise (MBE), technical data package (TDP), model-based definition, LOTAR (EN/NAS 9300), CDRL, characteristics consumption in planning, FAIR as TDP element.
+- follow-up: NIST TN 1753 (2012 summit) and TN 1820 (2013 summit; downloaded as library/mbe-summit-report-2013_lubell_2014 — FAI content there is in vendor talk summaries, not used); P0-03 records MIL-STD-31000.
+
+### Shipbuilding and naval (snowball)
+
+### welding-brazing-qualification-s9074-aq-gib-010-248_navsea_1995
+- cite: NAVSEA S9074-AQ-GIB-010/248 Requirements for Welding and Brazing Procedure and Performance Qualification (US Naval Sea Systems Command technical publication; 1995-08-01 edition, a later "Rev 1" exists; status: unknown; Distribution Statement A)
+- copyright: PD (US government work, approved for public release) — text not read: no navy-hosted copy found; navsea.navy.mil returned HTTP 403; copies on third-party sites (everyspec, flippingbook, an engineering-company site) not used
+- scope: Qualification of welding and brazing procedures and of welders/brazers for naval ship construction and repair. Per search-result snippets (not the text): defines a first article test as
+  fabricating and evaluating a production part, or a simulated configuration of one, with an automatic (robotic) welding procedure to validate bead placement and soundness;
+  each weld pass of the first article test assembly is visually examined for placement, profile and fusion, and butt welds are also examined by VT plus RT or UT.
+- governs: first-article validation of automated (robotic) welding programmes in shipbuilding — an example of FAI applied to a process programme rather than a part number
+  (cf. 9102 NC-program-change trigger).
+- related: MIL-STD-1689 / MIL-STD-2035 (NDT acceptance for naval fabrication; not checked); T9074-AS-GIB-010/271 (NDT methods; Distribution A).
+- source-of-info: WebSearch result snippets 2026-11-09 (queries in log); reseller listing https://shop.standards.ie/en-ie/standards/navsea-s9074-aq-gib-010-248-0-737849_saig_navsea_navsea_1792637 (not opened)
+- purchase: reseller listing only (price not checked).
+- found: 2026-11-09 WebSearch "NAVSEA \"first article\" inspection shipbuilding requirements technical publication pdf distribution statement A" (B1 scope addition: shipbuilding)
+- areas: P0-01, P0-10
+
+### Castings and forgings (snowball)
+
+### casting-sampling-process_charbauski_2020
+- cite: Charbauski, D. (2020). The Sampling Process. Casting Source (American Foundry Society buyer magazine), column, 2020-11-03. https://castingsource.com/node/1192
+- lang: en
+- type: web (trade-magazine column)
+- tier: T4
+- copyright: FR (no specific terms notice seen on the page)
+- read-copy: URL above (WebFetch summary)
+- found: 2026-11-09 WebSearch "castings \"first article\" dimensional layout inspection foundry steel founders society research report" (B1 scope addition: castings and forgings)
+- areas: P0-01, P0-10
+- summary: Buyer-side description of first-sample approval for castings, run before serial production under normal daily conditions (not hand-walked samples).
+  The buyer's engineering team sets which evaluations the foundry or a third-party inspector performs. Three groups of checks: metallurgical (chemistry, tensile/yield/elongation,
+  hardness, microstructure, application-specific tests such as Charpy), soundness (internal porosity graded against five ASTM radiographic reference levels from essentially defect-free
+  to gross; radiography preferred because it leaves a permanent record, saw-cut sections at intervals as an alternative; plus surface and visual defects), and dimensional
+  (from critical dimensions only up to a full layout of every drawing dimension; reported as scribed castings with recorded dimensions, full CMM reports, or 3D scans).
+  Process documentation is submitted under the AIAG PPAP framework (control plan, PFMEA, flow diagram) at a level chosen by the buyer. Number of samples not specified.
+- concepts: sample run, first-sample approval, full layout, scribed casting, soundness level, radiographic reference levels, gating/risering adjustment, solidification simulation, PPAP level.
+- follow-up: SFSA white paper "Product Development and First Article Qualification" (2024) — blocked:BW (Cloudflare challenge), see log; ASTM radiographic reference standards for castings (designation only, P0-10).
+
+### Additive manufacturing build qualification (snowball)
+
+### am-medical-devices-technical-considerations_fda_2017
+- cite: US Food and Drug Administration, CDRH/CBER (2017). Technical Considerations for Additive Manufactured Medical Devices — Guidance for Industry and FDA Staff. Issued 2017-12-05 (copy carries a 2024 QMSR transition notice). https://www.fda.gov/media/97633/download
+- lang: en
+- type: report (regulator guidance; nonbinding)
+- tier: T2
+- copyright: PD
+- read-copy: URL above (library/am-medical-devices-technical-considerations_fda_2017.pdf/.txt)
+- found: 2026-11-09 B1 scope additions (additive build qualification; medical process validation) — targeted fetch after dup check (P0-05 holds ISO/ASTM AM qualification standards by designation only; P0-10 holds NASA-STD-6030)
+- areas: P0-01, P0-10
+- summary: AM-specific reading of medical-device process validation (21 CFR 820.75): where output cannot be fully verified by later inspection and test, the process must be validated
+  for all parts within a build, between builds and between machines (machines of the same model with identical parameters can still differ). OQ should challenge build-volume placement
+  (orientation, spacing, packing density, edge vs centre regions) to set placement control limits. Revalidation triggers listed for AM: build-preparation software changes;
+  material changes (supplier, specification, powder reuse, formulation) or handling; changed spacing/orientation in the build volume; software-workflow changes; physically moving the
+  machine; post-processing changes. Acceptance activities may use NDE incl. CT/micro-CT for geometry, morphology and some performance characteristics; the chosen NDE technique should
+  be discussed and documented. Test coupons must be shown representative of the device and of their build-volume region; criteria for rejecting one part vs the whole build are set before testing.
+  Validated test methods required for monitoring and control.
+- concepts: process validation, revalidation triggers, build volume placement, worst-case build, test coupon, witness coupon representativeness, build-cycle rejection criteria,
+  in-process monitoring (melt pool, beam-focus temperature, chamber environment), software workflow validation, NDE (CT, micro-CT) for acceptance.
+- materials/conditions: mainly powder bed fusion metals and polymers for medical devices.
+- stated-limitations: nonbinding recommendations; lists are examples, not exhaustive.
+- follow-up: GHTF SG3 N99-10 (cited as process-validation reference; blocked BW); ISO/ASTM 52920 (P0-05 designation record).
+
+### Semiconductor (snowball)
+
+### copy-exactly-ramp-up-strategy_terwiesch_2004
+- cite: Terwiesch, C.; Xu, Y. (2004). The Copy-Exactly Ramp-Up Strategy: Trading-Off Learning With Process Change. IEEE Transactions on Engineering Management 51(1):70–84. doi:10.1109/TEM.2003.822465
+- lang: en
+- type: journal
+- tier: T1
+- copyright: PW (publisher); a repository copy exists at repository.upenn.edu (not read)
+- read-copy: abstract only, via OpenAlex API
+- found: 2026-11-09 OpenAlex search "\"copy exactly\" semiconductor fab" (B1 scope addition: semiconductor)
+- areas: P0-01
+- summary: Models production ramp-up (lab-like process scaled to volume) as a trade-off between learning (closing gaps between the written process recipe and how it is actually run)
+  and changing the recipe itself. Explains the semiconductor "copy-exactly" practice of freezing the process for a period (no recipe changes) as a policy that delays changes,
+  shown optimal when initial knowledge is low, life cycle short, demand growth steep and learning difficult.
+- concepts: copy exactly, process freeze, production ramp-up, process recipe, yield learning, technology transfer between fabs.
+- stated-limitations: analytical model (abstract level only read).
+- follow-up: MIT LFM theses on cross-site processing in semiconductor fabs (OpenAlex W1567681538, 1998) — not pursued.

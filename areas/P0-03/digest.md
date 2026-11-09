@@ -1,5 +1,6 @@
-pass-state: seed complete 2026-11-08
-progress: seed pass finished with 37 entries (22 read, 15 recorded from public metadata as blocked). Next pass: snowball (see "Leads for the snowball pass" below).
+pass-state: snowball in-progress since 2026-11-09 (P0-03-snowball)
+progress: 25 new entries so far (NIST GCRs, 3MF/AMF/STL/U3D/DXF, CAx-IF tessellated/GVP/suppl./alt-shape RPs, PDF 2.0, PDF/E, ISO 128, 129-1, ASME Y14.100/.46/.47, EN 9300 LOTAR, Ball 2013, White 2020, Xiao 2016, Lipman 2015, Leirmo 2020 blocked); 6 exclusions. Remaining: arXiv 2505.01530, Scheibel 2021, Quintana 2012, Frechette 2013, NISTIR 8102, TN 1820, Minho QIF thesis, forward citations of lipman_2020 / villenatoro_2023.
+previous: seed complete 2026-11-08 with 37 entries (22 read, 15 blocked records).
 
 # P0-03 digest — Input representations: CAD, PMI, characteristic definition
 

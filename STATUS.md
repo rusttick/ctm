@@ -100,6 +100,8 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   new working services and walls in § 5.1.
 - User confirmed (2026-11-09) the ASTM/IPC rule, the DTU check-terms handling and B3.
 - B3 launched: snowball P0-01/02/03/05/06, seed P0-12.
+- All six B3 agents stopped almost at once on the account spend limit (resets 11:40 New York time); little was written.
+  Resume each area per § 13.0.1: in-progress digests resume from their log tail; areas without a pass-state line restart the pass.
 - P0-09 left `library/first-intercomparison-ct-dimensional_carmignato_2011` (CT Audit, euspen 2011) for P0-07; pick it up in B4.
 
 ## Next steps

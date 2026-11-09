@@ -511,3 +511,99 @@
   Adds knowledge rules for choosing geometrical requirements, tolerance types, datums and DRFs, and for refining specifications; a prototype drawing-indication host was built on a commercial CAD platform (fact only).
 - concepts: next-generation GPS; category theory data model; pullback; functor; specification–verification integration; knowledge rules for tolerance type and datum selection; compliance uncertainty
 - follow-up: Lu et al. 2010 Meas. Sci. Technol. 21:115107 (cylindricity, category theory); Lu et al. 2008 Meas. Sci. Technol. 19:105103 (compliance uncertainty of diameter); Qi et al. categorical models (Huddersfield group)
+
+### review-tolerance-information-representation-models_qin_2017
+- cite: Qin, Y.; Qi, Q.; Lu, W.; Liu, X.; Scott, P.J.; Jiang, X. (2018). A review of representation models of tolerance information. Int. J. Adv. Manuf. Technol. 95(5-8):2193–2206. doi:10.1007/s00170-017-1352-4
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://link.springer.com/content/pdf/10.1007/s00170-017-1352-4.pdf (publisher version)
+- found: 2026-11-09 snowball, seed "Open leads" (cited by lu_2011 group; OpenAlex DOI lookup)
+- areas: P0-02, P0-03, P1-20
+- summary: Separates two layers that a computer needs: interpretation models (mathematical meaning of a callout) and representation models (data structures that carry that meaning).
+  Lists interpretation models (offset zone, parametric, vector-equation, variational surface, kinematic, generalised interval, degree-of-freedom, T-map) and reviews ten representation models: EXPRESS (STEP), surface graph, representational primitives, TTRS, UML, XML, category theory, GeoSpelling, relationship model and ontology (OWL/description logic).
+  Compares them against a three-level list of desired capabilities (primary: geometry conforming to standards, unambiguous syntax; intermediate: human- and computer-readable, explicit semantics, reusable, computer-interpretable; advanced: design requirements, reasoning/conformance checking, self-update).
+  States that only EXPRESS is standardised, and that the STEP AP203/AP214 EXPRESS models carry tolerance syntax but not explicit semantics.
+- concepts: interpretation model vs representation model vs presentation model; EXPRESS; TTRS; GeoSpelling; category theory; OWL/SWRL ontology; computer-aided tolerancing (CAT)
+- inputs/outputs: review; inputs are tolerance callouts per ISO 1101 / ASME Y14.5; outputs are a comparison table of model capabilities
+- stated-limitations: covers models published up to 2017; comparison is qualitative
+- follow-up: Roy & Li 1998/1999 polyhedral tolerances (doi:10.1016/S0010-4485(97)00088-2); Wang 2008 generalised intervals (doi:10.1115/1.2936900); Barbau et al. OntoSTEP; Sarigecili thesis (EXPRESS→OWL); Desrochers & Rivière 1997 matrix (doi:10.1007/BF01350821)
+
+### composite-positional-tolerance-semantics-ontology_qin_2016
+- cite: Qin, Y.; Lu, W.; Qi, Q.; Li, T.; Huang, M.; Scott, P.J.; Jiang, X. (2017). Explicitly representing the semantics of composite positional tolerance for patterns of holes. Int. J. Adv. Manuf. Technol. 90(5-8):2121–2137. doi:10.1007/s00170-016-9457-8
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://link.springer.com/content/pdf/10.1007/s00170-016-9457-8.pdf (publisher version)
+- found: 2026-11-09 snowball, seed "Open leads"
+- areas: P0-02, P0-03
+- summary: Uses the ASME Y14.5-2009 composite positional tolerance on a pattern of holes as a worked example of writing tolerance semantics in description logic.
+  Spells out the two tiers of a composite frame: the pattern-locating tolerance zone framework (PLTZF, upper segment, located to the datums) and the feature-relating tolerance zone framework (FRTZF, lower segment, orientation/spacing only), with each hole's axis required to lie in the intersection of both zones; MMC on holes and on a size datum feature are included.
+  Structure knowledge is written as DL terminological axioms, constraints as Horn rules (SWRL), individuals as assertional axioms; the ontology supports consistency checking and inference of implied relations.
+- concepts: composite positional tolerance (CPT); pattern of holes (POH); PLTZF; FRTZF; datum precedence in the lower segment; description logic; OWL; SWRL; semantic interoperability
+- inputs/outputs: input is a CPT callout and its pattern geometry; output is an OWL ontology instance whose reasoner checks consistency
+- stated-limitations: reasoning with SWRL rules is not decidable in general (the authors restrict to DL-safe rules); example limited to one CPT form
+- follow-up: ISO 5458:2018 CZ/SZ equivalent of composite frames (iso-5458 entry); humienny_2021 (composite vs ISO pattern mapping)
+
+### geometric-tolerance-information-intelligent-manufacturing_lemu_2014
+- cite: Lemu, H.G. (2014). Current status and challenges of using geometric tolerance information in intelligent manufacturing systems. Advances in Manufacturing 2(1):13–21. doi:10.1007/s40436-014-0056-3
+- lang: en
+- type: journal
+- tier: T1
+- copyright: FR (free on the publisher site; no licence stated in the metadata)
+- read-copy: https://link.springer.com/content/pdf/10.1007/s40436-014-0056-3.pdf (publisher version)
+- found: 2026-11-09 snowball, seed "Open leads"
+- areas: P0-02
+- summary: Position paper on how geometric tolerance information travels from drawing to shop floor and CMM.
+  Gives a small terminology table ASME Y14.5M-2009 vs ISO 1101:2004 (basic dimension / TED, feature control frame / tolerance frame, variation / deviation, true position / theoretically exact position, reference / auxiliary dimension) and a table of ASME-only symbols at the time (all around, all over, AVG, CR, between, tangent plane, statistical tolerance).
+  Cites an estimate of about 90 % symbol/concept similarity between the two systems, and shows former ISO 1101:1983 indication practices dropped in ISO 1101:2004 (e.g. datum triangle on a common axis).
+  States that ASME rests on the envelope (MMC) principle and ISO on both envelope and independency, and that CMM result interpretation still depends on inspector competence.
+- concepts: dialect terminology mapping; deprecated ISO 1101:1983 practices; tolerance zone forms; envelope vs independency
+- stated-limitations: uses ISO 1101:2004 and ASME Y14.5-2009 (both superseded); qualitative
+- follow-up: ref [14] (source of the 90 % similarity estimate) not chased; Zhao, Pasupathy & Wilhelm 2006 Comput. Ind. 57:319 (tolerance information in measurement processes)
+
+### drf-computational-methods-comparison_berez_2026
+- cite: Berez, J. (2026). Comparison of computational methods for establishing datum reference frames. Procedia CIRP 145:287–292. doi:10.1016/j.procir.2026.08.002
+- lang: en
+- type: conference
+- tier: T2
+- copyright: BW (published under OL:CC-BY-NC-ND; sciencedirect.com returned 403 to curl)
+- read-copy: not read; summary from the OpenAlex abstract metadata
+- found: 2026-11-09 snowball, seed "Open leads"
+- areas: P0-02, P1-12
+- summary: Notes that ASME Y14 and ISO/TC 213 describe datum reference frames differently, and that computational methods can diverge from specification intent.
+  Case study: a DRF from three nominally orthogonal planar datum features, each datum fitted with unconstrained L2, constrained L2 and constrained L1 criteria.
+  Reports (per abstract) that the choice of fitting approach shifts feature positions by amounts on the order of the datum features' form error.
+- concepts: datum reference frame; unconstrained L2 (least squares) vs constrained L2 (tangent, material-side) vs constrained L1 datum fitting; ASME vs ISO datum establishment
+- reported-results: position differences of the order of datum form error (per abstract; no numbers in the abstract)
+- follow-up: its 8 references (OpenAlex W7172495358); asme-y14-5-1 (constrained L2 default); iso-5459 annex on association
+
+### tolerancing-informatics_schleich_2020
+- cite: Schleich, B.; Anwer, N. (2021). Tolerancing Informatics: Towards Automatic Tolerancing Information Processing in Geometrical Variations Management. Applied Sciences 11(1):198. doi:10.3390/app11010198
+- lang: en
+- type: journal
+- tier: T1
+- copyright: BW (published under OL:CC-BY-4.0; mdpi.com returned 403 to curl; no HAL copy found)
+- read-copy: not read; summary from the OpenAlex abstract metadata
+- found: 2026-11-09 snowball, seed "Open leads"
+- areas: P0-02, P0-03
+- summary: Proposes the term "tolerancing informatics" for automatic gathering, processing and sharing of tolerancing information across the product life cycle (industry 4.0, digital twins).
+  Structures existing workflows for processing tolerance specifications and lists research challenges (per abstract).
+- concepts: tolerancing informatics; geometrical variations management; automatic tolerance information processing; digital twin
+- follow-up: its 36 references (OpenAlex W3117891171)
+
+### polyhedral-form-tolerances-representation_roy_1998
+- cite: Roy, U.; Li, B. (1998). Representation and interpretation of geometric tolerances for polyhedral objects — I. Form tolerances. Computer-Aided Design 30(2):151–161. doi:10.1016/S0010-4485(97)00088-2 (part II: size, orientation and position tolerances, CAD 31(4):273–285, 1999)
+- lang: en
+- type: journal
+- tier: T1
+- copyright: BW (Elsevier open archive under OL:CC-BY-NC-ND; sciencedirect.com returned 403 to curl)
+- read-copy: not read; summary from the OpenAlex abstract metadata
+- found: 2026-11-09 snowball, backward from review-tolerance-information-representation-models_qin_2017 (ref 16)
+- areas: P0-02, P1-12
+- summary: Defines form tolerance zones for planar (polyhedral) faces by algebraic constraints on the parameters of variant faces, so that allowed variations become a parameter domain; the variant boundary surfaces simulate form variation with planes for tolerance analysis (per abstract).
+  Listed in qin_2017 as a "degree of freedom" / parametric interpretation model.
+- concepts: variational (parametric) tolerance zone; algebraic constraints on face parameters; degrees of freedom of a planar feature
+- follow-up: part II doi:10.1016/S0010-4485(98)00088-X (not looked up)

@@ -685,3 +685,479 @@ calibration GUM vs Bayesian, optical measurement, pixel/voxel effects and others
 - source-of-info: https://www.sis.se/en/produkter/metrology-and-measurement-physical-phenomena/general/iso217482017
 - purchase: SIS, PDF 2 235 SEK (38 pages), checked 2026-11-08
 
+
+## Snowball pass (2026-11-09)
+
+### Task-specific uncertainty for coordinate measurement (forward citations of Wilhelm 2001 and related)
+
+### uncertainty-complex-surfaces-cmm_vrba_2015
+- cite: Vrba, I.; Palenčár, R.; Hadžistević, M.; Štrbac, B.; Spasić-Jokić, V.; Hodolič, J. (2015). Different Approaches in Uncertainty Evaluation for Measurement of Complex Surfaces Using Coordinate Measuring Machine. Measurement Science Review 15(3):111–118. doi:10.1515/msr-2015-0017
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-ND (per OpenAlex)
+- read-copy: https://sciendo.com/pdf/10.1515/msr-2015-0017 (publisher version; library/uncertainty-complex-surfaces-cmm_vrba_2015.pdf)
+- found: 2026-11-09 OpenAlex forward citations of task-specific-uncertainty-coordinate-measurement_wilhelm_2001 (cites:W2034456101)
+- areas: P0-06
+- summary: Compares two ways to estimate the uncertainty of CMM scanning measurements of a complex (freeform-like) industrial workpiece.
+  Approach 1 decomposes the complex surface into primitives (sphere, torus) and estimates uncertainty on those;
+  approach 2 treats the complex surface as one unknown quantity.
+  Type A from a Taguchi-designed experiment (five factors: scanning speed, point density, probe configuration, scanning direction, part position);
+  Type B from machine specification (MPE) and temperature effects. Reviews the ISO 15530 routes and calibrated-workpiece / modular freeform gauge ideas.
+- concepts: task-specific uncertainty; complex / freeform surfaces; decomposition into primitives; Taguchi design of experiments; Type A / Type B; MPE-based Type B.
+- inputs/outputs: repeated CMM scans under designed factor variation + machine specification + temperatures → combined and expanded uncertainty per characteristic.
+- materials/conditions: industrial workpiece measured on a CMM in scanning mode.
+- reported-results: Type A standard uncertainties from 0.65 µm to 6.47 µm across tasks; total Type B about 0.4 µm (as stated).
+- stated-limitations: experimental approach only; authors state future work on simulation methods.
+- follow-up: Savio & De Chiffre calibrated freeform workpieces / modular freeform gauge (cited); ISO 15530 series (in this area).
+
+### bayesian-part-quality-multistage_papananias_2019
+- cite: Papananias, M.; McLeay, T. E.; Mahfouf, M.; Kadirkamanathan, V. (2019). A Bayesian framework to estimate part quality and associated uncertainties in multistage manufacturing. Computers in Industry 105:35–47. doi:10.1016/j.compind.2018.10.008
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (stated on the article)
+- read-copy: http://bura.brunel.ac.uk/bitstream/2438/29790/1/FullText.pdf (Brunel repository copy of the CC-BY published version; library/bayesian-part-quality-multistage_papananias_2019.pdf)
+- found: 2026-11-09 OpenAlex forward citations of task-specific-uncertainty-coordinate-measurement_wilhelm_2001
+- areas: P0-06, P1-17
+- summary: Builds a Bayesian linear regression model that predicts final-inspection results (comparative coordinate measurement) and their uncertainty
+  from in-process measured coordinates in a multistage manufacturing line; compared with an ANOVA-based analysis and a neural-network model.
+  Two case studies on flatness evaluation; the posterior predictive distribution supplies the uncertainty of the predicted characteristic.
+- concepts: Bayesian linear regression; posterior predictive distribution; multistage manufacturing process (MMP); metrology informatics; comparative coordinate measurement; flatness.
+- inputs/outputs: in-process probe coordinates + calibration set of final inspections → predicted characteristic value with uncertainty.
+- materials/conditions: machined metallic parts; flatness tolerance evaluation; comparator (gauging) system as reference.
+- reported-results: predictions "compared well" with comparator measurements; Bayesian and neural-network models gave similar results (as stated).
+- stated-limitations: case studies on flatness only; part of a larger system still to be developed.
+- follow-up: Forbes 2006 "Measurement uncertainty and optimized conformance assessment" (Measurement 39:808); Forbes 2013 "Uncertainty associated with form assessment in coordinate metrology" (IJMQE 4:17); Papananias et al. 2017 Precision Engineering 49:440.
+
+### task-oriented-uncertainty-cmm-gps_cheng_2018
+- cite: Cheng, Y.; Wang, Z.; Chen, X.; Li, Y.; et al. (2018). Evaluation and Optimization of Task-oriented Measurement Uncertainty for Coordinate Measuring Machines Based on Geometrical Product Specifications. Applied Sciences 9(1):6. doi:10.3390/app9010006
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY (per OpenAlex); access from this agent: BW (mdpi.com)
+- read-copy: none; summary from the OpenAlex abstract only
+- found: 2026-11-09 OpenAlex forward citations of task-specific-uncertainty-coordinate-measurement_wilhelm_2001 (also a seed-digest lead)
+- areas: P0-06
+- summary: (from the abstract) GPS-based model for the task-oriented uncertainty of CMM evaluation of size and geometrical deviations;
+  proposes a systematic optimisation step for when the initial evaluation overestimates the uncertainty;
+  demonstrated on diameter, flatness and perpendicularity examples.
+- concepts: task-oriented uncertainty; GPS; overestimation and optimisation of uncertainty budgets; size and geometrical deviations.
+- follow-up: manual download for full reading.
+
+### statistical-point-cloud-uncertainty_senin_2021
+- cite: Senin, N.; Catalucci, S.; Moretti, M.; Leach, R. K. (2021). Statistical point cloud model to investigate measurement uncertainty in coordinate metrology. Precision Engineering 70:44–62. doi:10.1016/j.precisioneng.2021.01.008
+- type: journal
+- tier: T1
+- copyright: OL (open access per OpenAlex; AAM CC-BY-NC-ND in the Nottingham repository); access from this agent: BW
+- read-copy: none (Nottingham worktribe returned a challenge page, HTTP 403; ScienceDirect is a known bot wall)
+- found: 2026-11-09 OpenAlex search "uncertainty associated with form assessment in coordinate metrology" (snowball from Papananias 2019 references)
+- areas: P0-06, P1-17
+- summary: (from title and bibliographic metadata only; not read) a statistical model of measured point clouds used to study measurement uncertainty in coordinate metrology;
+  point-cloud-based, so it may transfer to CT surface point clouds (to be checked on reading).
+- follow-up: manual download (Nottingham repository AAM); a Padova copy exists but Padova files need a university login (RW).
+
+### optimized-conformance-assessment_forbes_2006
+- cite: Forbes, A. B. (2006). Measurement uncertainty and optimized conformance assessment. Measurement 39(9):808–814. doi:10.1016/j.measurement.2006.04.007
+- type: journal
+- tier: T1
+- copyright: PW
+- read-copy: none
+- found: 2026-11-09 Crossref/OpenAlex, backward reference of bayesian-part-quality-multistage_papananias_2019
+- areas: P0-06
+- summary: (from bibliographic metadata only) NPL paper on choosing acceptance limits to optimise conformance decisions given measurement uncertainty and costs;
+  56 citations in OpenAlex; cited in the conformity-assessment literature alongside JCGM 106.
+
+### virtual-cmm-design-testing_hu_2012
+- cite: Hu, Y.; Yang, Q.; Sun, X. (2012). Design, Implementation, and Testing of Advanced Virtual Coordinate-Measuring Machines. IEEE Transactions on Instrumentation and Measurement 61(5):1368–1376. doi:10.1109/TIM.2011.2175828
+- type: journal
+- tier: T1
+- copyright: FR (repository copy; "Copyright 2011 IEEE", made available through the Brunel open-access fund; BURA: all rights reserved unless otherwise indicated)
+- read-copy: http://bura.brunel.ac.uk/bitstream/2438/6340/6/Fulltext.pdf (repository copy; library/virtual-cmm-design-testing_hu_2012.pdf)
+- found: 2026-11-09 OpenAlex "virtual coordinate measuring machine uncertainty" (is_oa); seed-digest lead "Hu 2011 (Brunel)"
+- areas: P0-06, P1-17
+- summary: Academic virtual CMM (AVCMM): modular software that models the machine and workpiece, simulates machine errors and probing,
+  computes features, and evaluates task-specific uncertainty by Monte Carlo before or after a real measurement.
+  Error data for the simulation come from experiments and from FEA. Validated against a calibrated ring gauge measured at 20 set-ups on a physical CMM,
+  using the ISO/TS 15530-4 style plausibility test |y − y_cal| / sqrt(U_cal² + U²) ≤ 1 on set-up means and on individual results.
+- concepts: virtual CMM; Monte Carlo task-specific uncertainty; error simulation; validation of uncertainty-evaluating software; plausibility criterion (E_n-like ratio); ISO/TS 15530-4.
+- inputs/outputs: machine error model + workpiece model + inspection plan → simulated measurement results and coverage interval per task.
+- materials/conditions: ring gauge bore (calibrated 38.13735 mm, U_cal = 0.09 µm, k = 2); temperature-controlled lab, results corrected to 20 °C.
+- reported-results: plausibility criterion met for 18 of 20 set-ups (90 %, against a nominal 95 %); simulated spread 1.6 µm vs measured 1.1 µm standard deviation (as stated).
+- stated-limitations: prototype omits some uncertainty sources; one set-up deviated (possible form deviation, probing-direction mismatch, unmodelled contributors).
+- follow-up: ISO/TS 15530-4 (in this area); Trenk et al. / PTB virtual CMM literature (cited as [16]).
+
+### virtual-cmm-advanced_hu_2010
+- cite: Hu, Y. (2010). Investigation and development of an advanced virtual coordinate measuring machine. PhD thesis, Brunel University, School of Engineering and Design.
+- type: thesis-phd
+- tier: T2
+- copyright: FR (BURA: all rights reserved unless otherwise indicated)
+- read-copy: https://bura.brunel.ac.uk/bitstream/2438/7507/1/FulltextThesis.pdf (thesis repository; library/virtual-cmm-advanced_hu_2010.pdf)
+- found: 2026-11-09 OpenAlex "virtual coordinate measuring machine uncertainty" (is_oa)
+- areas: P0-06, P1-17
+- summary: Thesis behind virtual-cmm-design-testing_hu_2012, kept because it adds detail the paper lacks:
+  multitier architecture (CMM and workpiece modelling, error simulation, inspection simulation, feature calculation, uncertainty evaluation, 3D view),
+  a collision/contact detection engine, deriving error parameters from FEA as well as experiments, several Monte Carlo options,
+  and principles for using a virtual instrument for planning and for post-hoc uncertainty statements.
+- concepts: AVCMM; Monte Carlo method options; FEA-derived error maps; inspection planning by simulated uncertainty; operator training.
+- stated-limitations: prototype; validation on a limited set of artefacts.
+
+### Decision rules: laboratory-association guidance (snowball from ILAC G8 and Eurachem compliance guide)
+
+### decision-rules-conformity-eurolab-tr1_eurolab_2017
+- cite: Silva Ribeiro, Á.; Gölze, M.; EUROLAB TCQA (2017). Decision rules applied to conformity assessment. EUROLAB Technical Report No. 1/2017 (dated January / November 2017), 14 pp. EUROLAB aisbl, Brussels.
+- type: report
+- tier: T3
+- copyright: FR (free download; no licence stated)
+- read-copy: https://eurolab-d.de/files/eurolab_technical_report_no.1-decision_rules_applied_to_conformity_assessment-2017_final.pdf (copy hosted by EUROLAB-Deutschland, the German EUROLAB member; the eurolab.org page lists the report but its download is a script button); also read: EUROLAB "Cook Book" Doc No. 8 rev. 2018 "Determination of conformance with specifications using measurement uncertainties – possible strategies" (https://www.eurolab.org/_files/ugd/4ce1e3_eca8a6aae4fd4f579181eb537670070b.pdf), a 4-page condensed version of the same content, not entered separately
+- found: 2026-11-09 WebSearch, backward reference of uncertainty-compliance-assessment_williams_2021 and decision-rules-statements-conformity_ilac_2019 (both cite it as other decision-rule guidance)
+- areas: P0-06, P0-05
+- summary: Short report that frames conformity decisions as hypothesis tests with supplier's risk α (type I) and consumer's risk β (type II) and the cost view of Pendrill 2007.
+  Lists the steps of a conformity procedure (measurand, estimate, u(y) and U, tolerance limit(s), acceptance/rejection zones and guard band, decision rule).
+  Gives closed-form Gaussian decision rules for: a single upper or lower limit without guard band (accept if conformance probability Pc ≥ 1 − α);
+  single limit with a guard band G_U = T_U ∓ u(y)·Φ⁻¹(1 − α) for guarded acceptance / rejection (and the common shortcut G = T ∓ U95);
+  a two-sided tolerance interval with and without guard bands. Recommends guard bands when the uncertainty is fixed and a per-result probability test when uncertainty varies between results.
+- concepts: decision rule; acceptance zone; rejection zone; guard band; guarded acceptance; guarded rejection; conformance probability Pc; type I / type II error; supplier's / consumer's risk; in dubio pro reo (99.9 % example from JCGM 106).
+- inputs/outputs: y, u(y), tolerance limit(s), chosen α → accept / reject and Pc, or acceptance limits.
+- stated-limitations: assumes the measurand's PDF is Gaussian (central-limit argument); per-item (specific) risk only, no prior process distribution.
+- notes: some worked examples contain inconsistent numbers between text and formula (e.g. a lower limit stated as 20 kN but 22 used in the calculation; a "lower limit" used as an upper limit in the guard-band example) — observed while reading, recorded as a fact about the document.
+- follow-up: Pendrill 2007 (NCSLI Measure; cost model); EUROLAB leaflet "Decision rules for laboratories' customers"; EUROLAB TR 1/2007 "Measurement uncertainty revisited: alternative approaches to uncertainty evaluation".
+
+### measurement-uncertainty-conformity-legal-metrology_oiml_2017
+- cite: OIML (2017). OIML G 19:2017 (E) The role of measurement uncertainty in conformity assessment decisions in legal metrology. International Organization of Legal Metrology (TC 3/SC 5 Project Group 2), 72 pp.
+- title-orig: (French title) Le rôle de l'incertitude de mesure dans les décisions pour l'évaluation de la conformité en métrologie légale
+- type: standard (international guide, informative)
+- tier: T1
+- copyright: FR (free download from OIML; no licence stated)
+- read-copy: https://www.oiml.org/en/files/pdf_g/g019-e17.pdf (publisher version; library/measurement-uncertainty-conformity-legal-metrology_oiml_2017.pdf)
+- found: 2026-11-09 WebSearch, follow-up lead from P0-05 (iso-iec-17025 decision-rule notes) and citations in ILAC G17
+- areas: P0-06, P0-07
+- summary: Guidance to OIML committees on bringing measurement uncertainty into conformity decisions for measuring instruments (type evaluation and verification),
+  i.e. deciding whether an instrument's error of indication is within its maximum permissible error (MPE).
+  Covers error versus uncertainty, PDFs and probability of conformity, specific risks and decision rules (guarded acceptance, shared risk),
+  decisions that do not explicitly use uncertainty, how to set MPEs and accuracy classes with uncertainty in mind, and suggested text for OIML Recommendations.
+  Defines a maximum permissible uncertainty of the error of indication MPU_EI = f_EI·MPE with f_EI usually 1/3 or 1/5 (1/f_EI = test uncertainty ratio);
+  stresses that U_EI covers the whole test set-up and environment, not only the standard.
+  Annexes: coexistence of error and uncertainty (calibration vs verification), Z-table use, worked uncertainty and risk examples (pressure instrument), measurement capability index C_m, uncertainty for conformity-tested instruments in later use.
+- concepts: error of indication (EI); MPE; maximum permissible uncertainty (MPU); test uncertainty ratio (TUR); shared risk; guard band; probability of conformance / false acceptance; C_m; type evaluation; verification.
+- inputs/outputs: measured error of indication with U_EI, MPE, risk level → pass/fail and conformance probability; guard-banded MPE limits when u_EI is constant.
+- reported-results: worked example: MPE 600 Pa, u_EI 105 Pa at 1 MPa, 5 % consumer's risk (as stated in the guide).
+- stated-limitations: informative guide aimed at OIML documents; expected to become an OIML Document later.
+- follow-up: OIML D 30 (refers to G 19); JCGM 106; reference [20] (MPU usage) and [17] (1/3–1/5 ratio origin) in the guide's list.
+
+### VDI/VDE 2617 — task-specific CMM uncertainty parts (PW; recorded from VDI's public detail pages and contents previews, § 4.4)
+
+### vdi-vde-2617-7-cmm-uncertainty-simulation_vdi_2008
+- cite: VDI/VDE 2617 Blatt 7:2008-09 Genauigkeit von Koordinatenmessgeräten — Kenngrößen und deren Prüfung — Ermittlung der Unsicherheit von Messungen auf Koordinatenmessgeräten durch Simulation / Accuracy of coordinate measuring machines — Characteristics and their checking — Estimation of measurement uncertainty of coordinate measuring machines by means of simulation (status: current; 15 pp.; de/en). A revision project is listed by VDI with a possible publication date of 2027-08.
+- copyright: PW
+- scope: Framework conditions for determining CMM measurement uncertainty by simulation, covering instrument, workpiece, measurement task, measurement strategy and environment.
+  Aims to harmonise the basic procedure without restricting technical realisation; recommends measures that make the procedure transparent to the user
+  and describes methods by which the user can check the simulation. The preview's introduction states that a classical uncertainty budget is very laborious or impossible for most CMM tasks,
+  and that task-specific uncertainty must be considered for conformity decisions per DIN EN ISO 14253-1.
+  The VDI revision project lists planned changes: updated influence quantities, evaluation of results via the E_n factor, presenting uncertainty in DCC-compatible formats,
+  aligning terms with VIM and GUM, restricting the guideline to Monte Carlo or delimiting it from other methods, updated references.
+- governs: simulation-based (virtual CMM) task-specific uncertainty and its verification by the user.
+- related: ISO/TS 15530-4 (iso-ts-15530-4-simulation_iso_2008); VDI/VDE 2617 Blatt 8 and Blatt 11; JCGM 101; gum-compliant-virtual-experiments_wubbeler_2022; DCC (P0-12).
+- source-of-info: https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdivde-2617-blatt-7-genauigkeit-von-koordinatenmessgeraeten-kenngroessen-und-deren-pruefung-ermittlung-der-unsicherheit-von-messungen-auf-koordinatenmessgeraeten-durch-simulation-1 ; contents preview https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/richtlinien/inhaltsverzeichnisse/1468557.pdf ; revision project page …/details/vdivde-2617-blatt-7-…-durch-simulation
+- purchase: VDI / DIN Media, from EUR 71.70 incl. VAT, checked 2026-11-09
+
+### vdi-vde-2617-8-test-process-suitability-cmm_vdi_2018
+- cite: VDI/VDE 2617 Blatt 8:2018-10 Genauigkeit von Koordinatenmessgeräten — Kenngrößen und deren Prüfung — Prüfprozesseignung von Messungen mit Koordinatenmessgeräten / Test process suitability of measurements with coordinate measuring machines (status: current; 47 pp.; de/en; corrigendum Berichtigung 2019-08; earlier edition 2006)
+- copyright: PW
+- scope: Procedure to demonstrate test process suitability (Prüfprozesseignung) of CMM measurements (tactile and optical sensors) by comparing the determined measurement uncertainty with the feature tolerance.
+  Individual uncertainties and their suitability indices are tabulated and combined into one overall suitability index; the tables come as a spreadsheet with examples on CD-ROM.
+  Considers ISO/IEC Guide 98-3, ISO 14253-1, ISO 14253-2 and ISO 15530-3. Applies to time-stable measurement processes and parts from stable, controlled production (repeat measurements possible);
+  transferable to other measuring systems. Explicitly not a basis for accept/reject decisions (those follow decision rules such as ISO 14253-1) and not for CMM acceptance/reverification tests.
+  The preview explains that measurement uncertainty reduces the usable manufacturing tolerance (drawing tolerance minus uncertainty), and that VDA Volume 5 is the related ratio-based approach.
+- governs: uncertainty-to-tolerance ratio (suitability) for a CMM measurement task; matching measurement and manufacturing processes.
+- related: VDI/VDE 2630 Blatt 2.1 (same approach for CT; P0-07); vda5-measurement-test-processes_vda_2021; iso-22514-7-capability-measurement-processes_iso_2026; ISO 15530-3.
+- source-of-info: https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdivde-2617-blatt-8-genauigkeit-von-koordinatenmessgeraeten-kenngroessen-und-deren-pruefung-pruefprozesseignung-von-messungen-mit-koordinatenmessgeraeten ; contents preview https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/richtlinien/inhaltsverzeichnisse/2858037.pdf ; https://www.dinmedia.de/en/technical-rule/vdi-vde-2617-blatt-8/290801485
+- purchase: VDI / DIN Media, from EUR 138.30 incl. VAT, checked 2026-11-09
+
+### vdi-vde-2617-11-cmm-uncertainty-budgets_vdi_2011
+- cite: VDI/VDE 2617 Blatt 11:2011-03 Genauigkeit von Koordinatenmessgeräten — Kenngrößen und deren Prüfung — Ermittlung der Unsicherheit von Messungen auf Koordinatenmessgeräten durch Messunsicherheitsbilanzen / Determination of the uncertainty of measurement for coordinate measuring machines using uncertainty budgets (status: current; 36 pp.; de/en; former edition: draft 2009-07, German only)
+- copyright: PW
+- scope: Simplified analytical (GUM Type B) procedure for task-specific CMM uncertainty using a mathematical model of each measurement task and uncertainty budgets, based on DIN V ENV 13005 (GUM) and DIN 1319-4.
+  Intended where Blatt 7 (simulation software) or Blatt 8 / ISO 15530-3 (calibrated workpiece) cannot be applied, and to identify the contribution of each influence quantity (e.g. to optimise the number and arrangement of points).
+  Applies to measurands whose best estimate is a mean, i.e. Gaussian least-squares results (diameters, distances, angles, position, symmetry, coaxiality per ISO 1101);
+  for extreme-value measurands (form, orientation, run-out) only when local form deviations are captured by a high point density.
+  As a rule, the simplified procedure overestimates the uncertainty; refining it costs more effort; whether that is needed can be judged by the uncertainty-to-tolerance ratio of Blatt 8.
+  Symbols in the preview include the MPE E_MPE = A + L/K, distribution factors b_i, sensitivity coefficients c_i.
+- governs: analytical uncertainty budgets for CMM tasks; results usable for ISO 14253-1 decisions and test process suitability.
+- related: DIN 1319-4 (din-1319-series_din); VDI/VDE 2617 Blatt 7 and 8; ISO 14253-2 (PUMA); ISO 10360-2.
+- source-of-info: https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdivde-2617-blatt-11-genauigkeit-von-koordinatenmessgeraeten-kenngroessen-und-deren-pruefung-ermittlung-der-unsicherheit-von-messungen-auf-koordinatenmessgeraeten-durch-messunsicherheitsbilanzen ; contents preview https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/richtlinien/inhaltsverzeichnisse/1725012.pdf
+- purchase: VDI / DIN Media, from EUR 109.80 incl. VAT, checked 2026-11-09
+
+### cmm-application-guideline-dkd-r-4-5_dkd_2023
+- cite: DKD Technical Committee Length (Grimm, V.; Hageney, J.; Heißelmann, D.; et al.) (2023). Guideline DKD-R 4-5 Application of Coordinate Measuring Machines (CMMs). Edition 12/2023, Revision 0. Physikalisch-Technische Bundesanstalt, Braunschweig and Berlin. doi:10.7795/550.20240123
+- type: report (accreditation application guideline of the German Calibration Service, published by PTB)
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-3.0-DE (stated; commercial use of the contents in calibration laboratories explicitly allowed)
+- read-copy: https://oar.ptb.de/files/download/681c53d853218de84f08e8f6 (PTB OAR, publisher version; library/cmm-application-guideline-dkd-r-4-5_dkd_2023.pdf)
+- found: 2026-11-09 WebSearch "VDI/VDE 2617 Blatt 11 Messunsicherheitsbilanzen" (DKD-R 4-5 cites Blatt 11)
+- areas: P0-06, P0-07, P0-05
+- summary: Implements ISO/IEC 17025 for coordinate measuring systems (tactile, optical, laser tracker, photogrammetry and CT) in measuring rooms and on site.
+  Lists accepted routes to measurement uncertainty: GUM / EA-4/02 / DKD-L 13-1 budgets; calibrated workpiece (ISO 15530-3, VDI/VDE 2617 Blatt 8); VDI/VDE 2617 Blatt 11 budgets;
+  simulation per JCGM 101 and ISO/TS 15530-4 / VDI/VDE 2617 Blatt 7 (e.g. VCMM).
+  Traceability: acceptance test per current standards; ILAC P10 allows internal calibration; calibration by a non-accredited provider only when no NMI or accredited lab offers it.
+  Validity of results: alternative systems, repeats, known similar objects, correlation between characteristics, proficiency testing; intermediate checks with intervals adjusted by risk and after relocation or software release changes.
+  Report minimum content, with test reports adding temperature and, where needed, conformity statement with specification and decision rule.
+  Gives a scope-of-service table with MPE specifications and example expanded uncertainties per instrument type, including a CT example (E(TS),MPE = 5 µm + 20·10⁻⁶·l per VDI/VDE 2617-13; U = 4.5 µm at 10 mm, 6.5 µm at 85 mm, CFRP ball bar).
+- concepts: good laboratory practice for CMMs; routes to task-specific uncertainty; intermediate check; metrological traceability of CMMs; validity of results; report minimum content; decision rule statement.
+- inputs/outputs: (organisational) — requirements on procedures and records.
+- stated-limitations: deviations allowed with accreditation-body agreement where technically justified.
+- follow-up: DKD-L 13-1 (DKD uncertainty guide); ISO/TS 17865 (cited); ISO/TS 23165 (cited); VDI/VDE 2627 (measuring rooms).
+
+### DKD uncertainty guides (German Calibration Service, published by PTB; all OL:CC-BY-NC-ND-3.0-DE with commercial use of contents in laboratories explicitly allowed)
+
+### praxisgerechte-messunsicherheit-dkd-l-13-1_dkd_2012
+- cite: DKD Fachausschuss Messunsicherheit (2012/2019). Leitfaden DKD-L 13-1 Praxisgerechte Ermittlung der Messunsicherheit. Ausgabe 02/2012, Revision 1 (2019). PTB, Braunschweig und Berlin. doi:10.7795/550.20191105
+- title-orig: Praxisgerechte Ermittlung der Messunsicherheit (English: Practical determination of measurement uncertainty)
+- lang: de
+- type: report (accreditation guide)
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-3.0-DE
+- read-copy: https://oar.ptb.de/files/download/681c524b53218de84f08e7af (PTB OAR; library/praxisgerechte-messunsicherheit-dkd-l-13-1_dkd_2012.pdf)
+- found: 2026-11-09 WebSearch "DKD-L 13-1 Leitfaden Messunsicherheit" (cited by cmm-application-guideline-dkd-r-4-5_dkd_2023 as an accepted uncertainty route)
+- areas: P0-06
+- summary: German practical guide to GUM uncertainty budgets for calibration laboratories, aimed at simplifying the work without leaving the GUM.
+  Steps: model building with sub-models, sum/difference and product/quotient models, knowledge about input quantities, identifying and quantifying influence quantities,
+  single-point and multi-point calibration budgets, visualising the budget, expanded uncertainty, self-defined specifications, visualising the calibration result,
+  stating a single value or one uncertainty for a range. States that the expanded uncertainty is needed for conformity decisions (DIN EN ISO 14253) and test-process suitability (VDA 5).
+  Annexes: moments of distributions, analytical and numerical sensitivity coefficients, simplification by fixing environmental conditions or by correction factors,
+  decomposition of a difficult model into sub-models, deviations from calibration conditions, self-defined specifications for uncorrected estimates.
+- concepts: Messunsicherheitsbilanz (uncertainty budget); Untermodell (sub-model); Empfindlichkeitskoeffizient (sensitivity coefficient); Einflussgröße (influence quantity);
+  erweiterte Messunsicherheit; Überdeckungswahrscheinlichkeit (coverage probability); eigendefinierte Spezifikation (self-defined specification); Einwertangabe.
+- follow-up: DKD-L 13-2 and DKD-L 13-3 (below); DAkkS-DKD-5 / DAkkS 71 SD 0 025 (certificate wording).
+
+### validation-uncertainty-budgets-dkd-l-13-2_dkd_2020
+- cite: DKD Technical Committee Measurement Uncertainty (2020). Guide DKD-L 13-2 Validation of measurement uncertainty budgets. Edition 10/2020. PTB, Braunschweig and Berlin. doi:10.7795/550.20211118
+- type: report (accreditation guide)
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-3.0-DE
+- read-copy: https://oar.ptb.de/files/download/681c535e53218de84f08e870 (PTB OAR, English edition; library/validation-uncertainty-budgets-dkd-l-13-2_dkd_2020.pdf)
+- found: 2026-11-09 PTB DKD Technical Committee 13 page (link list)
+- areas: P0-06, P0-11
+- summary: Checklist for validating (and documenting the validation of) an uncertainty evaluation, both for the best measurement uncertainty within a CMC and for the uncertainty stated for an actual measurement.
+  Check areas: formal items, measurand, measuring process, equipment, modelling, sensitivity coefficients, uncertainty analysis, correlations, budget, effective degrees of freedom, presentation of results,
+  and, for actual measurements, verification of the stated uncertainty. One checklist per measurand. Frames uncertainty budgets as QM documents that need validation before release, like software.
+- concepts: validation of uncertainty budgets; CMC / best measurement uncertainty; effective degrees of freedom (Welch–Satterthwaite); correlation check; checklist-based validation record.
+- inputs/outputs: an uncertainty budget and its documentation → validation record.
+
+### rounding-results-uncertainties-dkd-l-13-3_dkd_2021
+- cite: DKD Technical Committee Measurement Uncertainty (2021). Guide DKD-L 13-3 Rounding of Results and Measurement Uncertainties in Calibration Certificates. Edition 11/2021. PTB, Braunschweig and Berlin. doi:10.7795/550.20220114
+- type: report (accreditation guide)
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-3.0-DE
+- read-copy: https://oar.ptb.de/files/download/681c537153218de84f08e87b (PTB OAR, English edition; also German and Spanish editions; library/rounding-results-uncertainties-dkd-l-13-3_dkd_2021.pdf)
+- found: 2026-11-09 PTB DKD Technical Committee 13 page
+- areas: P0-06, P0-05
+- summary: Rules for stating results: compute unrounded value and uncertainty, round the uncertainty to two significant digits, round the result value to the digit fixed by the rounded uncertainty,
+  then state both; rounding per DIN EN ISO 80000-1:2013 Annex B rule B; examples for absolute and relative indications. Does not cover display readings, nominal values or intermediate values.
+- concepts: rounding digit; significant digits of uncertainty; ISO 80000-1 rounding rule B; result value; digit accuracy.
+- inputs/outputs: unrounded y and U → reported y ± U.
+
+### uncertainty-quantisation-dkd-e-13-1_dkd_2020
+- cite: Frieling, R.; Klonz, M.; Funck, T.; Fleischmann, P. M. (2020). Expert report DKD-E 13-1 Measurement uncertainty contribution in the quantisation of measurement values. Edition 10/2020 (approved 12/2019). PTB, Braunschweig and Berlin. doi:10.7795/550.20220715
+- type: report (expert report; authors' views)
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-3.0-DE
+- read-copy: https://oar.ptb.de/files/download/681c538a53218de84f08e89d (PTB OAR, English edition; library/uncertainty-quantisation-dkd-e-13-1_dkd_2020.pdf)
+- found: 2026-11-09 PTB DKD Technical Committee 13 page
+- areas: P0-06, P1-17
+- summary: Analyses the uncertainty contribution of quantisation in digitally indicating instruments, separating "scale uncertainty" (unknown position of the code transitions)
+  from "rounding uncertainty", under ideal-quantiser assumptions (no missing codes, monotonic, negligible hysteresis, equal step width, calibrated offsets corrected).
+  Convolving the two rectangular contributions gives a triangular distribution of width two quantisation steps, combined standard uncertainty about 0.41·(2a);
+  a normal approximation (0.5·(2a)) slightly overestimates. Offered as an alternative view, not a binding replacement for the usual ±0.5 digit rectangular contribution.
+- concepts: quantisation; code jump; scale uncertainty; rounding uncertainty; convolution of rectangular distributions; triangular distribution.
+- inputs/outputs: quantisation step of a digital indication → standard uncertainty contribution.
+- materials/conditions: worked on a digital voltmeter example; the reasoning concerns any quantised reading (relevance to grey-value and voxel quantisation is a transfer, not stated by the source).
+
+### German national basics (DIN; PW)
+
+### din-1319-series_din
+- cite: DIN 1319 Grundlagen der Meßtechnik / Fundamentals of metrology — Teil 1:1995-01 Grundbegriffe (basic terms; 35 pp.); Teil 2:2005-10 Begriffe für Messmittel (terms for measuring equipment; 13 pp.);
+  Teil 3:1996-05 Auswertung von Messungen einer einzelnen Meßgröße, Meßunsicherheit (evaluation of measurements of a single measurand, measurement uncertainty; 24 pp.; doi:10.31030/7204542);
+  Teil 4:1999-02 Auswertung von Messungen; Meßunsicherheit (evaluation of measurements; uncertainty of measurement; 36 pp.; doi:10.31030/8036548). All listed as current by DIN Media on 2026-11-09.
+- lang: de (Part 3 also as English translation)
+- copyright: PW
+- scope: Part 1 defines the basic terms of measurement (measurand, measured value, measurement deviation, etc.); Part 2 the terms for measuring instruments and their use.
+  Part 3: determining the value and uncertainty of a single measurand from measurement data, directly measured or computed from other quantities by a known function; stated (secondary source) to apply also to computer-simulated measurements.
+  Part 4: more general cases than Part 3, e.g. least-squares adjustment and joint evaluation of several measurands that are functions of other quantities.
+  Part 4 is the basis (with the GUM) of VDI/VDE 2617 Blatt 11 (vdi-vde-2617-11-cmm-uncertainty-budgets_vdi_2011).
+- governs: German terminology and evaluation rules for measurement results and uncertainty, pre-dating and alongside the German GUM adoption (DIN V ENV 13005, later DIN EN ISO/IEC Guide 98-3 / DIN SPEC 1333 not checked).
+- related: Part 3 replaces DIN 1319-3:1983-08; Part 4 replaces DIN 1319-4:1985-12 (first issued as "Behandlung von Unsicherheiten bei der Auswertung von Messungen"); Part 1 earlier editions 1968, 1971, 1985; Part 2 earlier 1968, 1980.
+- source-of-info: https://www.dinmedia.de/en/standard/din-1319-4/11195355 ; https://www.dinmedia.de/en/standard/din-1319-3/2742975 ; https://www.dinmedia.de/en/standard/din-1319-1/2440447 ; https://www.dinmedia.de/en/standard/din-1319-2/81716151 ; https://de.wikipedia.org/wiki/DIN_1319 (part contents, T4)
+- purchase: DIN Media; Part 3 PDF EUR 97.40 (English translation EUR 122.10); Part 4 PDF EUR 119.20; checked 2026-11-09
+
+### GPS uncertainty-related standards not covered in the seed pass (PW; recorded from free publisher previews and national portals)
+
+### iso-14253-3-agreement-uncertainty-statements_iso_2011
+- cite: ISO 14253-3:2011 GPS — Inspection by measurement of workpieces and measuring equipment — Part 3: Guidelines for achieving agreements on measurement uncertainty statements (1st edition as IS, 2011-04-15; confirmed 2021; status: current; 12 pp.; EN ISO adoption, STN EN ISO 14253-3:2011)
+- copyright: PW
+- scope: Guidelines and procedures to help customer and supplier reach agreement on a disputed measurement uncertainty statement under ISO 14253-1, avoiding costly disputes.
+  The introduction explains that the common case is a customer questioning a supplier's uncertainty budget (or the measured value), the rarer case a supplier questioning the customer's budget after a rejection.
+  Clause 4 starts with early agreement on the stated expanded uncertainty; the party that prepared the budget must justify its components.
+- governs: resolution of disagreements about uncertainty budgets behind conformity decisions (who justifies what, in what order).
+- related: replaces ISO/TS 14253-3:2002; ISO 14253-1, 14253-2, 14978, 17450-1/-2 (normative references).
+- source-of-info: https://cdn.standards.iteh.ai/samples/53626/c9961fc668344f85bc0903ba0d6bb0ba/ISO-14253-3-2011.pdf (publisher preview via iTeh); https://normy.normoff.gov.sk/api/standard/?name=14253-3
+- purchase: ISO and national bodies; price not recorded, checked 2026-11-09
+
+### iso-ts-14253-4-functional-specification-limits_iso_2010
+- cite: ISO/TS 14253-4:2010 GPS — Inspection by measurement of workpieces and measuring equipment — Part 4: Background on functional limits and specification limits in decision rules (1st edition; status: current per Slovak portal; 19 pp.; CEN ISO/TS 14253-4:2010)
+- copyright: PW
+- scope: Sets out the main assumptions behind the theoretically ideal decision rules of ISO 14253-1, why those rules must be the defaults,
+  and what to consider before applying different decision rules. Applies to specifications in general GPS standards of ISO/TC 213: workpiece specifications (usually specification limits)
+  and measuring-equipment specifications (usually maximum permissible errors).
+- governs: rationale for the default GPS decision rule; relation between functional limits and specification limits.
+- related: ISO 14253-1; ISO/TR 14253-6 (generalised rules); JCGM 106.
+- source-of-info: https://www.evs.ee/en/cen-iso-ts-14253-4-2010 ; https://standards.iteh.ai/catalog/standards/cen/6884cfdc-5c7e-4190-9e2a-2712bbd8afd7/cen-iso-ts-14253-4-2010 ; https://normy.normoff.gov.sk/api/standard/?name=14253-4
+- purchase: ISO and national bodies; price not recorded, checked 2026-11-09
+
+### iso-ts-23165-cmm-test-uncertainty_iso_2006
+- cite: ISO/TS 23165:2006 GPS — Guidelines for the evaluation of coordinate measuring machine (CMM) test uncertainty (1st edition; status: current per AFNOR listing)
+- copyright: PW
+- scope: Guidance on evaluating the test uncertainty of the ISO 10360-2 CMM acceptance / reverification test, as required by the ISO 14253-1 decision rule.
+  Only contributors that pertain to the test itself enter the budget; the CMM's instrumental errors are what the test measures (probing error P, error of indication E) and are not test-uncertainty contributors.
+  The tester is responsible for the test uncertainty (ISO 14253-1 principle that the party performing the measurement carries the uncertainty).
+  Contents: test probing error; test of size (uncertainty contributors, graphical presentation of results); normative background annex; use of an alternative material standard of size; informative uncertainty-budget examples.
+- governs: test uncertainty for CMM performance verification; the template that later "test value uncertainty" concepts (ISO 14253-5) and CT verification (ISO 10360-11, VDI/VDE 2630-1.3) follow.
+- related: ISO 10360-2; ISO 14253-1; ISO 14253-5 (test value uncertainty); P0-07 (CT acceptance tests cite ISO/TS 23165 for test uncertainty).
+- source-of-info: https://cdn.standards.iteh.ai/samples/24236/a05044682e10410d8f7810cc3a6209ae/ISO-TS-23165-2006.pdf (publisher preview via iTeh); https://www.boutique.afnor.org/en-gb/standard/iso-ts-231652006/geometrical-product-specifications-gps-guidelines-for-the-evaluation-of-coo/xs018110/112799
+- purchase: ISO / AFNOR; price not recorded, checked 2026-11-09
+
+### iso-14978-gps-measuring-equipment_iso_2018
+- cite: ISO 14978:2018 GPS — General concepts and requirements for GPS measuring equipment (2nd edition; status: current; 54 pp. in STN EN ISO 14978:2019)
+- copyright: PW
+- scope: General requirements, calibration, and terms and definitions of characteristics of GPS measuring equipment (e.g. micrometers, callipers, gauge blocks, form-measuring instruments);
+  the basis for standards on specific equipment and a tool for companies selecting relevant characteristics. Contents: design characteristics; metrological characteristics (resolution, digital step, error of indication,
+  temperature-related and geometric characteristics); specification of metrological characteristics through MPE functions (constant, proportional, proportional-with-maximum);
+  characteristic curves; calibration responsibilities of supplier and user and measurement uncertainty; data-sheet annex; informative annex on test uncertainty.
+  Terms adopted from ISO/IEC Guide 99 (VIM), ISO/IEC Guide 98-4 (conformity) and ISO 14253-5.
+- governs: how metrological characteristics and MPEs of measuring equipment are defined, specified and calibrated.
+- related: replaces ISO 14978:2006 and Cor.1:2008; ISO 14253-1, -5, ISO/TR 14253-6; ISO/IEC Guide 98-3, 98-4, 99.
+- source-of-info: https://normy.normoff.gov.sk/norma/128831/nahlad/ (free preview, 11 pp.)
+- purchase: ISO and national bodies; price not recorded, checked 2026-11-09
+
+### Evaluation of comparison data (KCRV, degrees of equivalence, consistency) — statistics side; CT/length comparison practice is in P0-07 and P0-09
+
+### inconsistent-key-comparison-data_chunovkina_2013
+- cite: Chunovkina, A. G.; Zviagin, N.; Burmistrova, N. (2013). Evaluation of inconsistent data of key comparisons of measurement standards. ACTA IMEKO 2(2):28–33. doi:10.21014/acta_imeko.v2i2.85
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-3.0
+- read-copy: https://acta.imeko.org/index.php/acta-imeko/article/download/IMEKO-ACTA-02%20%282013%29-02-06/174 (publisher version; library/inconsistent-key-comparison-data_chunovkina_2013.pdf)
+- found: 2026-11-09 OpenAlex search "evaluation of key comparison data" (lead from P0-07 follow-up: Cox 2002, NMI comparison methodology)
+- areas: P0-06, P0-07
+- summary: VNIIM paper on key comparisons with inconsistent data. Classifies methods: consistent data → weighted-mean KCRV and degrees of equivalence (Cox 2002/2007);
+  inconsistent data → additional assumptions needed: largest consistent subset (Cox 2007), random- or fixed-effects laboratory-bias models (X_i = X + B_i),
+  Bayesian model averaging with an assumed number of unbiased labs, or enlarging uncertainties. Interprets equivalence of standards as VIM metrological compatibility of all results and the KCRV
+  (|x_i − x_j| ≤ 2u(x_i − x_j), |x_i − x_ref| ≤ 2u(x_i − x_ref), akin to E_n), and proposes an explicit algorithm that enlarges the uncertainties of only the incompatible results until the set is compatible; illustrated on CCQM-K5.
+- concepts: key comparison reference value (KCRV); degree of equivalence (DoE); weighted mean; consistency (chi-squared) test; largest consistent subset; metrological compatibility; laboratory effect; random-effects model; fixed-effects model; Bayesian model averaging; uncertainty enlargement; travelling-standard drift.
+- inputs/outputs: participants' (x_i, u_i) → KCRV, u(KCRV), DoEs, adjusted uncertainties.
+- stated-limitations: assumes a stable travelling standard (drift excluded); uncertainty enlargement "always a questionable point" needing a sound foundation; CIPM KC rules do not allow participants to change uncertainties.
+- follow-up: Cox 2002 Metrologia 39:589 (doi:10.1088/0026-1394/39/6/10; closed); Cox 2007 Metrologia 44:187 (largest consistent subset; free to read, IOP BW); Decker et al. 2006 CCL recommendations (Metrologia 43 N06; OA, IOP BW); Elster & Toman 2010 Bayesian model averaging (cited [10]).
+
+### key-comparison-data-evaluation_cox_2002
+- cite: Cox, M. G. (2002). The evaluation of key comparison data. Metrologia 39(6):589–595. doi:10.1088/0026-1394/39/6/10
+- type: journal
+- tier: T1
+- copyright: PW
+- read-copy: none
+- found: 2026-11-09 OpenAlex search "evaluation of key comparison data" (lead from P0-07 follow-up)
+- areas: P0-06, P0-07
+- summary: (from bibliographic metadata and citing works only; not read) NPL procedures for evaluating key comparison data with independent results:
+  weighted-mean KCRV with a chi-squared consistency check (procedure A) and the median with Monte Carlo (procedure B); degrees of equivalence. 436 citations in OpenAlex.
+
+### measurement-comparisons-cipm-mra-g-11_bipm_2025
+- cite: CIPM / JCRB (2025). CIPM MRA-G-11 Measurement comparisons in the CIPM MRA: Guidelines for organizing, participating and reporting. Version 1.2, 2025-11-05, 26 pp. BIPM. (Supersedes CIPM MRA-D-05 and CIPM MRA-G-04.)
+- type: standard (CIPM MRA guidance document)
+- tier: T1
+- copyright: OL:CC-BY-4.0 (BIPM site terms, no other statement in the document)
+- read-copy: https://www.bipm.org/documents/20126/43742162/CIPM-MRA-G-11.pdf/ (publisher version; library/measurement-comparisons-cipm-mra-g-11_bipm_2025.pdf); also read: EURAMET Guide No. 4 "EURAMET Guide on Comparisons" v2.0 (04/2021), https://www.euramet.org/Media/docs/Publications/euramet_guides/G-GNP-GUI-004_Guide_on_Comparisons_web.pdf (FR; organisational rules for EURAMET comparisons that repeat G-11 and add hybrid comparisons; not entered separately; library/guide-on-comparisons-euramet-guide-4_euramet_2021.pdf)
+- found: 2026-11-09 WebSearch "CIPM MRA-G-11 Measurement comparisons in the CIPM MRA" (successor of CIPM MRA-D-05 cited in P0-07 source; B2 scope addition)
+- areas: P0-06, P0-07
+- summary: Rules for international comparisons under the CIPM MRA: types (CIPM key and supplementary, RMO key and supplementary, pilot studies; flowcharts), organisation, technical protocol,
+  KCDB registration, participation, outcomes, reporting (Draft A / Draft B / Final Report), disagreements, publication and monitoring.
+  Outcomes: only CIPM key comparisons generate a KCRV (with its standard uncertainty), its method fixed in the protocol; RMO comparisons link through participants common to both;
+  a degree of equivalence (DoE) is the deviation from the KCRV plus its expanded uncertainty at 95 % (often k = 2), shown in a graph of equivalence; relative DoEs allowed.
+  A result counts only with an uncertainty backed by a complete budget; anomalous results trigger a check for numerical errors without revealing size or sign;
+  discrepant results cannot be withdrawn except for reasons not attributable to the participant; results inconsistent with CMCs lead to CMC review.
+- concepts: key comparison; supplementary comparison; pilot study; KCRV; degree of equivalence; graph of equivalence; linking comparisons; Draft A/B; KCDB; CMC support; hybrid comparison (EURAMET).
+- inputs/outputs: participants' results with uncertainty budgets → KCRV, DoEs, report.
+- follow-up: cipm-mra-g-11-explanations_possolo_2021 (statistical rationale for v1.2); CCQM quick reference guide to comparisons (2024-01).
+
+### cipm-mra-g-11-explanations_possolo_2021
+- cite: Possolo, A. (2021). CIPM MRA-G-11 v1.2 — explanations. Document of the JCRB Task Group on Statistical Methods for Key Comparisons, dated 2021-04-29 (circulated as CCT/2022-49), 6 pp. plus tracked-change appendix. BIPM.
+- type: report (committee working document)
+- tier: T1
+- copyright: OL:CC-BY-4.0 (BIPM site terms); the author is a NIST employee
+- read-copy: https://www.bipm.org/documents/20126/64259497/CIPM+MRA+G-11+Draft+proposal/05b1c949-3a9e-f834-0010-c0fbe34ff215 (BIPM; library/cipm-mra-g-11-explanations_possolo_2021.pdf)
+- found: 2026-11-09 WebSearch "CIPM MRA-G-11 Measurement comparisons in the CIPM MRA" (same result list)
+- areas: P0-06, P0-07
+- summary: Rationale from a task group of statisticians from all RMOs for the statistical changes in G-11 v1.2:
+  agree in the protocol how the data-reduction method will be chosen, but choose the actual model only once the data are in, because model choice should depend on the data;
+  account for statistically and substantively significant "dark uncertainty" found when testing mutual consistency;
+  decide inclusion or exclusion of results from the KCRV on substantive grounds, with statistical outlier diagnostics only drawing attention, not deciding;
+  suggests (does not mandate) leave-one-out DoEs as diagnostics: they are uncorrelated with the leave-one-out KCRV (simpler U95), are cross-validated estimates, and enable jackknife uncertainty for the KCRV,
+  at the cost of larger U95 and more complex linking; notes that when a CC finds a KCRV inappropriate, results are expressed as pairwise (bilateral) DoEs.
+- concepts: dark uncertainty; mutual consistency; random-effects model (implied); leave-one-out (cross-validated) degrees of equivalence; statistical jackknife; bilateral DoE; outlier diagnostics vs decision.
+- follow-up: Thompson & Ellison 2011 (dark uncertainty, Accred. Qual. Assur.); Koepke et al. 2017 (Metrologia, consensus building); Possolo et al. 2021; Duewer et al. 2014.
+
+### decision-tree-key-comparisons_possolo_2021
+- cite: Possolo, A.; Koepke, A.; Newton, D.; Winchester, M. R. (2021). Decision Tree for Key Comparisons. Journal of Research of the National Institute of Standards and Technology 126:126007. doi:10.6028/jres.126.007
+- type: journal
+- tier: T1
+- copyright: PD (US federal government work, NIST)
+- read-copy: https://nvlpubs.nist.gov/nistpubs/jres/126/jres.126.007.pdf (publisher version; also PMC10898848; library/decision-tree-key-comparisons_possolo_2021.pdf)
+- found: 2026-11-09 NCBI esearch db=pmc "Possolo[author] uncertainty" (lead from cipm-mra-g-11-explanations_possolo_2021)
+- areas: P0-06, P0-07, P1-17
+- summary: A decision tree (four branching nodes, five leaves) to choose the statistical model and data-reduction procedure for key comparisons and other interlaboratory studies,
+  used after the substantive choice of which results enter the KCRV and which receive DoEs; does not require mutually consistent results.
+  Tests at the nodes: Cochran's Q (mutual consistency; noted to have low power), a symmetry test, and Gaussian-shape tests (Anderson–Darling, Shapiro–Wilk).
+  Leaves: adaptive weighted average (DerSimonian–Laird random effects), weighted median, and three Bayesian hierarchical random-effects models (Gaussian+Gaussian, with Laplace or skew-t/Student tails).
+  Hierarchical models propagate "dark uncertainty" to the KCRV and DoEs. Reanalyses historical CCQM-IAWG comparisons plus radionuclide and thermistor power-sensor examples; R and Stan code given.
+  Positioned as a guide, not an autonomous decision device; not intended to change approved results or CMCs.
+- concepts: KCRV; DoE; Cochran's Q test; heterogeneity; dark uncertainty; random-effects model; DerSimonian–Laird; weighted median; Bayesian hierarchical model; Laplace and skew-t random effects; symmetry test; Shapiro–Wilk; meta-analysis.
+- inputs/outputs: (x_i, u_i, ν_i) from participants → model choice, KCRV with uncertainty, DoEs.
+- implementations-mentioned: R code in the paper; R packages metafor, nortest, symmetry, rstan (Stan); NIST Consensus Builder (cited).
+- stated-limitations: guide only; scientists keep responsibility for model choice.
+- follow-up: Koepke et al. 2017 (Metrologia 54:S34, consensus building); DerSimonian & Laird; NIST Consensus Builder.
+
+### coverage-intervals_stoudt_2021
+- cite: Stoudt, S.; Pintar, A. L.; Possolo, A. (2021). Coverage Intervals. Journal of Research of the National Institute of Standards and Technology 126:126004. doi:10.6028/jres.126.004
+- type: journal
+- tier: T1
+- copyright: PD (US federal government work, NIST; first author at Smith College at publication — tagged PD as published by NIST with the NIST co-authors; treat text as FR if in doubt)
+- read-copy: https://nvlpubs.nist.gov/nistpubs/jres/126/jres.126.004.pdf (publisher version; also PMC10898794; library/coverage-intervals_stoudt_2021.pdf)
+- found: 2026-11-09 NCBI esearch db=pmc "Possolo[author] uncertainty"
+- areas: P0-06, P1-17
+- summary: Reviews GUM coverage intervals against confidence, credible, prediction, tolerance and non-parametric intervals (incl. Hodges–Lehmann, order-statistics slots).
+  GUM coverage intervals are built like confidence intervals but interpreted more like Bayesian credible or tolerance intervals.
+  Shows that intervals from GUM-S1 Monte Carlo samples can have actual coverage of, e.g., the mean very different from nominal; interprets them as covering a stated proportion of the distribution of the output quantity
+  (a "typical" value), not a parameter such as the mean — except special cases such as the average of a Gaussian sample. Includes a Pareto example where no non-trivial interval covers the true mean with stated probability.
+- concepts: coverage interval; confidence interval; credible interval; tolerance interval; prediction interval; Monte Carlo method (GUM-S1); nominal vs actual coverage; Type A evaluation; non-parametric intervals; Weibull example.
+- inputs/outputs: samples or distributions of the output quantity → interval and its interpretation.
+- implementations-mentioned: NIST Uncertainty Machine (https://uncertainty.nist.gov) returns both GUM and Monte Carlo results.
+- follow-up: Possolo & Iyer 2017 RSI "Concepts and tools for the evaluation of measurement uncertainty" (doi:10.1063/1.4974274; PubMed 28147677, no PMC copy found); NIST Uncertainty Machine paper (Lafarge & Possolo 2015, NCSLI Measure).
+
+### Conformity of items with many characteristics (total risk)
+
+### false-decision-risks-multicomponent-iupac-citac_kuselman_2020
+- cite: Kuselman, I.; Pennecchi, F. R.; da Silva, R. J. N. B.; Hibbert, D. B. (2021). IUPAC/CITAC Guide: Evaluation of risks of false decisions in conformity assessment of a multicomponent material or object due to measurement uncertainty (IUPAC Technical Report). Pure and Applied Chemistry 93(1):113–154. doi:10.1515/pac-2019-0906 (online 2020)
+- type: report (IUPAC technical report / guide, peer reviewed)
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-4.0 (stated on the article)
+- read-copy: https://iris.inrim.it/bitstream/11696/66170/1/IUPAC_CITAC%20Guide_Pure%20Appl.%20Chem.%202021.pdf (INRiM IRIS copy of the published version; library/false-decision-risks-multicomponent-iupac-citac_kuselman_2020.pdf)
+- found: 2026-11-09 OpenAlex search "how many shades of grey are in conformity assessment due to measurement uncertainty" (seed follow-up from uncertainty-decision-making-conformity_pendrill_2014)
+- areas: P0-06, P0-01
+- summary: Bayesian treatment of conformity assessment when one item has several controlled properties. Even when each property passes with small particular risk,
+  the total probability of a wrong decision about the item as a whole can be significant and grows with the number of properties.
+  Defines specific (one item) and global (population) consumer's and producer's risks, particular (per property) and total (whole item) — 4(n+1) kinds of risk for n properties.
+  For independent properties the total risk follows from the particular risks via the law of total probability; for correlated true values or measurement results it uses multivariate prior,
+  likelihood and posterior and integrates the joint pdf over the multivariate tolerance domain (total global risk) or evaluates the posterior probability of lying outside the domain given measured values inside it (total specific risk).
+  Implementation remarks: tolerance domain and feasible sub-domain under constraints (e.g. mass balance), prior from production history (normal, lognormal or vague uniform), likelihood from method-validation data, conjugate normal posterior formulas.
+  Worked examples: denatured alcohols, suspended particulate matter, a cold/flu medication, a PtRh alloy.
+- concepts: total consumer's / producer's risk; particular risk; specific vs global risk; multivariate tolerance domain; prior pdf from production data; likelihood; posterior; correlation effects; law of total probability; multivariate acceptance limits (inverse problem, cited).
+- inputs/outputs: per-property tolerance limits, measured values, measurement covariance, prior (process) distribution → specific and global, particular and total risks.
+- materials/conditions: chemical composition examples; the method is stated for any multicomponent "material or object".
+- stated-limitations: the effect of correlation on the risk is not easily predictable; prior requires adequate production data or falls back to a vague prior.
+- implementations-mentioned: R code and Excel spreadsheets in cited companion papers (da Silva et al. 2018, Chemometr. Intell. Lab. Syst. 182:109; and a global-risk spreadsheet paper).
+- follow-up: Kuselman et al. 2018 Talanta 189:666 (alloy; multivariate acceptance limits from total specific risk; INRiM accepted copy); da Silva et al. 2018 tutorial and spreadsheets (INRiM accepted copy); Carobbi & Pennecchi 2016 Metrologia 53:S74 "Bayesian conformity assessment in presence of systematic measurement errors" (IOP, OA).
