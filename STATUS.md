@@ -73,6 +73,9 @@ library 187 MB, clones 106 MB.
 
 - Recovery check clean (no `in-progress` digests, no `.part` files, every PDF has a `.txt`, no B2 folders).
 - B2 relaunched from scratch: six background subagents, seed pass, same briefing as the launch details below.
+- Session stopped by the account spend limit mid-batch; every B2 pass is `in-progress` (entries so far:
+  P0-04 35, P0-07 35, P0-08 30, P0-09 23, P0-10 38, P0-11 41 at bound, overview not yet written).
+  No `.part` files. Resume each area per § 13.0.1 (progress note plus log tail), then run the § 13 end-of-batch steps.
 
 ## Next steps
 
