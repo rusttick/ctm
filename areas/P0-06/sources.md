@@ -1161,3 +1161,67 @@ calibration GUM vs Bayesian, optical measurement, pixel/voxel effects and others
 - stated-limitations: the effect of correlation on the risk is not easily predictable; prior requires adequate production data or falls back to a vague prior.
 - implementations-mentioned: R code and Excel spreadsheets in cited companion papers (da Silva et al. 2018, Chemometr. Intell. Lab. Syst. 182:109; and a global-risk spreadsheet paper).
 - follow-up: Kuselman et al. 2018 Talanta 189:666 (alloy; multivariate acceptance limits from total specific risk; INRiM accepted copy); da Silva et al. 2018 tutorial and spreadsheets (INRiM accepted copy); Carobbi & Pennecchi 2016 Metrologia 53:S74 "Bayesian conformity assessment in presence of systematic measurement errors" (IOP, OA).
+
+### iso-22514-capability-series-other-parts_iso
+- cite: ISO 22514 series Statistical methods in process management — Capability and performance (parts other than Part 7, which has its own entry): Part 1:2014 General principles and concepts;
+  Part 2 Process capability and performance of time-dependent process models (2:2017, superseded by ISO 22514-2:2026 per EVS, valid from 2026-02-06); Part 4:2016 Process capability estimates and performance measures (replaces ISO/TR 22514-4:2007);
+  further parts (e.g. Part 3 machine performance studies, Part 5 attributive characteristics, Part 6 multivariate, Part 8 machine performance of multi-state production processes) not checked in this pass.
+- copyright: PW
+- scope: Part 1: fundamental principles of capability and performance of manufacturing processes — when a capability study is required or useful (production acceptance, supplier confidence, audit, diagnosis);
+  its contents include pre-conditions (specifications, distribution and sample size, materials), data collection with traceability of data and measurement uncertainty (clause 6.2), and terms for performance and capability indices.
+  Part 2: procedure to estimate capability or performance statistics for continuous characteristics, with process results classified into eight time-dependent distribution models, formulae per model,
+  location and dispersion estimation, 0.135 % / 99.865 % quantile methods, one-sided limits; any sector, mainly for large series, possible for small series.
+  Part 4: commonly used capability and performance measures (indices) and how they are estimated and reported.
+- governs: process capability / performance indices (Cp, Cpk, Pp, Ppk and quantile-based variants) that PPAP / FAI capability evidence and SPC reports use (P0-01, P0-05); measurement uncertainty enters as a precondition (Part 1) and via Part 7 (measurement process capability).
+- related: iso-22514-7-capability-measurement-processes_iso_2026; vda5-measurement-test-processes_vda_2021; msa-reference-manual_aiag_2010; ISO 21747 (withdrawn predecessor of Part 2, not checked).
+- source-of-info: https://cdn.standards.iteh.ai/samples/64135/dbf61853327948a6a0c292b5f57cc6f5/ISO-22514-1-2014.pdf ; https://cdn.standards.iteh.ai/samples/71617/8152123015e24ae0bf029028cbb8d796/ISO-22514-2-2017.pdf (publisher previews via iTeh) ; https://www.evs.ee/en/iso-22514-2-2017 ; https://standards.iteh.ai/catalog/standards/iso/6b9ef5e6-01d6-45bf-b980-a339a2ad5839/iso-22514-4-2016
+- purchase: ISO and national bodies; prices not recorded, checked 2026-11-09
+
+### vim4-2cd-vocabulary-metrology_jcgm_2023
+- cite: JCGM-WG2 (2023). International Vocabulary of Metrology — Fundamental and general concepts and associated terms (VIM), fourth edition — Second Committee Draft (VIM4 2CD), document JCGM-WG2:VIM-2023-01, clean version dated 2023-07-31, 77 pp. BIPM.
+- type: standard (committee draft, not a published edition)
+- tier: T1
+- copyright: FR (BIPM-hosted JCGM working document; no licence statement in the draft; the published JCGM terms on reproduction and translation are assumed to apply)
+- read-copy: https://www.bipm.org/documents/20126/115700832/VIM4_2CD_clean/c6d0dfb2-ddbf-059e-1f74-9b025c9c59d8 (BIPM; library/vim4-2cd-vocabulary-metrology_jcgm_2023.pdf); track-changes version and chapter comment/reply files listed on https://www.bipm.org/en/committees/jc/jcgm/wg/jcgm-wg2-vim
+- found: 2026-11-09 WebFetch BIPM JCGM publications page and JCGM-WG2 page (seed follow-up "VIM4 draft status")
+- areas: P0-06, P0-12
+- summary: Status: first committee draft circulated to the eight JCGM organisations in 2021, second draft in 2023; comment replies published; no publication date stated on the WG2 page (next WG2 meeting listed for December 2026); VIM3 (JCGM 200:2012) remains the published edition.
+  The draft broadens the scope to nominal properties and their "examination" (a new chapter 6), alongside quantities, measurement, measurement quality (a merged chapter 3), measuring devices and their properties, and measurement standards (etalons).
+  Each entry is cross-referenced to VIM3/VIM2/VIM1 numbers. New entries include quantities of the same kind, ratio and interval quantities, reference quantity, value of an ordinal quantity, operating condition, primary measurement method, certified value of a CRM,
+  and a family of examination terms (examinand, examined value, examination procedure / result / reliability / traceability, nominal scale, reference nominal property).
+- concepts: VIM4; nominal property; examination (of a nominal property); examinand; ordinal quantity and ordinal scale; ratio vs interval quantity; reference quantity; measurement quality; etalon.
+- stated-limitations: draft, subject to change; foreword placeholder "to be completed" with the final review and publication information.
+- notes: relevant to categorical CT inspection outputs (e.g. defect present / absent, defect class) if those are treated as nominal-property examinations — a transfer noted here, not stated by the source.
+
+### Snowball round 2: forward citations of Wübbeler 2022, Pendrill 2014 and the NIST decision tree
+
+### brief-guide-measurement-uncertainty-iupac_possolo_2024
+- cite: Possolo, A.; Hibbert, D. B.; Stohner, J.; Bodnar, O.; Meija, J. (2024). A brief guide to measurement uncertainty (IUPAC Technical Report). Pure and Applied Chemistry 96(1):113–134. doi:10.1515/pac-2022-1203
+- type: report (IUPAC technical report, peer reviewed)
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-4.0 (stated)
+- read-copy: https://nrc-publications.canada.ca/eng/view/ft/?id=429a2906-bcdb-42af-bf19-b40e3fb49ab0 (NRC Canada repository copy; library/brief-guide-measurement-uncertainty-iupac_possolo_2024.pdf); De Gruyter returned HTTP 202 HTML to the automated client
+- found: 2026-11-09 OpenAlex forward citations of decision-tree-key-comparisons_possolo_2021
+- areas: P0-06, P1-17
+- summary: Compact tutorial on evaluating and expressing uncertainty with classical and Bayesian methods, following the GUM view of uncertain quantities as random variables.
+  Covers measurement and measurement models; Gauss's formula (first-order propagation); probability distributions; maximum likelihood; Monte Carlo methods; nonparametric methods; Bayesian methods; reporting.
+  Examples from chemistry and related sciences (historic analytical chemistry to isotopic compositions and clinical trials); supplementary annotated code reproduces all calculations.
+- concepts: measurement model; Gauss's formula; maximum likelihood estimation; Monte Carlo propagation; bootstrap / nonparametric methods; Bayesian prior and posterior; coverage interval; reporting.
+- implementations-mentioned: annotated computer code in the supplementary material (language not checked).
+- follow-up: Meija 2023 "Ode to Bayesian methods in metrology" (Metrologia; BW, seed log).
+
+### jcgm101-compliant-virtual-experiments_hughes_2025
+- cite: Hughes, F.; Marschall, M.; Wübbeler, G.; Kok, G.; van Dijk, M.; Elster, C. (2025). JCGM 101-compliant uncertainty evaluation using virtual experiments. Measurement: Sensors 38:101731 (XXIV IMEKO World Congress, Hamburg 2024). doi:10.1016/j.measen.2024.101731
+- type: conference (IMEKO World Congress, published in Measurement: Sensors)
+- tier: T2
+- copyright: OL:CC-BY (arXiv version, per OpenAlex)
+- read-copy: https://arxiv.org/pdf/2404.10530 (preprint; library/jcgm101-compliant-virtual-experiments_hughes_2025.pdf)
+- found: 2026-11-09 OpenAlex forward citations of gum-compliant-virtual-experiments_wubbeler_2022
+- areas: P0-06, P1-17, P1-01
+- summary: PTB/VSL extension of Wübbeler et al. 2022: shows how a virtual experiment (forward simulator producing virtual data) combined with real measurement data and Monte Carlo sampling
+  yields results equivalent to a JCGM 101 (GUM-S1) evaluation for a wide class of non-linear measurement models, not only linear ones, giving a reference procedure when a VE exists but the explicit measurement model needed by JCGM 101 does not.
+  Distinguishes the JCGM 101 measurement model (data → measurand) from the forward model of a VE (measurand and influences → data). Numerical generic and metrological examples.
+- concepts: virtual experiment (VE); forward model vs measurement model; JCGM 101 compliance; non-linear models; Monte Carlo; digital twin of a measurement.
+- inputs/outputs: real data + VE forward model + input distributions → JCGM-101-equivalent distribution of the measurand.
+- stated-limitations: equivalence shown for the considered class of non-linear models; Gaussian added noise assumed; other noise models left for future work.
+- follow-up: Hughes et al. 2025 tm – Technisches Messen "bridging JCGM 101 and a Bayesian framework" (doi:10.1515/teme-2024-0110, closed); Kok et al. 2022 Metrology 2:311 (MDPI, BW); "A shared metrological framework for trustworthy virtual experiments and digital twins" (Metrology 2024, MDPI, BW); "Das Virtuelle Koordinatenmessgerät – ein digitaler metrologischer Zwilling" (tm 2023, closed).

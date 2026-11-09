@@ -970,3 +970,120 @@
 - concepts: copy exactly, process freeze, production ramp-up, process recipe, yield learning, technology transfer between fabs.
 - stated-limitations: analytical model (abstract level only read).
 - follow-up: MIT LFM theses on cross-site processing in semiconductor fabs (OpenAlex W1567681538, 1998) — not pursued.
+
+### Defence procurement (snowball)
+
+### dlad-subpart-9-3-first-article_dla_2024
+- cite: Defense Logistics Agency (2024). Defense Logistics Acquisition Directive (DLAD), Subpart 9.3 — First Article Testing and Approval (change 2024-0906, effective 2024-09-06), incl. procurement notes E01, E02, E08, E09, E10, M04, H07, L22. https://www.acquisition.gov/index%2Ephp/dlad/subpart-9.3-%E2%80%93-first-article-testing-and-approval
+- lang: en
+- type: report (agency acquisition regulation supplement)
+- tier: T2
+- copyright: PD
+- read-copy: URL above (library/dlad-subpart-9-3-first-article_dla_2024.html/.txt)
+- found: 2026-11-09 WebSearch "acquisition.gov DLAD 9.3 first article testing and approval ..." (follow-up of far-subpart-9-3-first-article_gsa_2026: DFARS/DLAD provisions)
+- areas: P0-01, P0-05
+- summary: Agency supplement to FAR 9.3 for spare-parts procurement. A first article test (FAT) in a technical data package must be justified against cheaper assurance methods;
+  no FAT for reverse-engineering items, qualified-product codes, commercial items or items lacking technical data. Additional first-article samples may be ordered after a major
+  technical-data change, a production lapse over 90 days, or a change of facility, manufacturing process, material, drawing, specification or source (contractor must notify).
+  Waiver requires the same or similar item delivered within 5 years (3 years for critical safety items) with no change in processes, tooling, facility or manufacturing data, and the same
+  design, method and facility. Contractor-performed FAT reports use DID DI-NDTI-80809B format, are marked with contract and lot numbers, and include confirmation that the same process and
+  facilities will be used for production; 14-day notice before shipment. Government-performed FAT: exhibits shipped with contract, test reports, material certs/process sheets and the drawings used.
+  Approved units are either held by the contractor at the production facility until all production is accepted, or kept by the Government (destroyed in test or kept as manufacturing standard).
+  Schedules split into report/exhibit delivery, government evaluation, and production delivery after approval; "proven source" = has passed FAT and meets waiver criteria.
+- concepts: first article test (FAT), FAT CLIN, FAT waiver, critical safety item, proven source, first article exhibit, manufacturing standard, contractor- vs government-performed FAT,
+  DI-NDTI-80809B (test/inspection report DID), source control drawing, acquisition method suffix code (AMSC).
+- follow-up: DI-NDTI-80809B (ASSIST, PD; check P0-05 DID entry); DFARS 209.3; FAR 52.246-2.
+
+### aqap-2110-quality-design-development-production_nato_2016
+- cite: NATO AQAP-2110 Edition D Version 1 (2016-06) NATO Quality Assurance Requirements for Design, Development and Production (status: current per search results; replaced Edition 3); read as the bilingual Czech defence standard ČOS 051672, 1st ed. (Úřad pro obrannou standardizaci, katalogizaci a státní ověřování jakosti, Praha 2020; in force 2017-06-19; replaces ČOS 051622, 051626, 051630)
+- title-orig: Požadavky NATO na ověřování kvality při návrhu, vývoji a výrobě (cs)
+- copyright: FR (issuer-published Czech/English parallel text, marked "not for sale", © the Czech defence standardisation office; no use-restriction notice found)
+- scope: NATO contractual quality requirements invoking ISO 9001:2015 plus NATO-specific additions, used by acquirers and government quality assurance representatives (GQAR).
+  No first-article clause in the text: the FAI-relevant hooks are notification of the GQAR/acquirer about subcontracts involving critical items, significant work, design or immature technology,
+  and about rejected, reworked or repaired risk items (clause mapped to ISO 9001 8.4); production-control instructions down to material/part/component/subsystem level and
+  workmanship criteria via written standards, representative samples or illustrations (8.5.1); mandatory traceability where failure could cause loss of equipment, performance or life (8.5.2).
+- governs: supplier QMS requirements in NATO defence contracts; first-article requirements, where used, come from the contract (cf. far-subpart-9-3-first-article_gsa_2026, dlad-subpart-9-3-first-article_dla_2024).
+- related: ISO 9001:2015; AQAP-2110-SRD.1 (guidance) and SRD.3 (application within an AS9100 QMS) — Bundeswehr-hosted copies returned HTTP 404; AQAP-2210 (software); EN 9100.
+- source-of-info: https://oos-data.army.cz/cos/cos/051672.pdf (library/aqap-2110-czech-defence-standard-cos-051672_uos_2020.pdf/.txt); edition data from search results (dinmedia, difesa.it, bundeswehr.de)
+- purchase: free from the Czech issuer; NATO original via NSO (not checked).
+- found: 2026-11-09 WebSearch "NATO AQAP-2110 edition D quality assurance requirements design development production \"first article\" nso.nato.int" (seed digest gap: NATO AQAP-2110)
+- areas: P0-01
+
+### qradle-quality-readiness-ppap-e_rosa_2025
+- cite: Rosa, G. J. (2025). QRADLE: Quality Readiness and Advanced Level — a method for quality resources prioritization and allocation using QRL and PPAP-E as part of high-reliability product development in low volume production industries. Doctoral thesis, Space Engineering and Technology, Instituto Nacional de Pesquisas Espaciais (INPE), São José dos Campos. http://urlib.net/sid.inpe.br/mtc-m12e/2025/09.26.18.43
+- lang: en (Portuguese abstract)
+- type: thesis-phd
+- tier: T2
+- copyright: OL:CC-BY-NC-3.0 (licence statement in the thesis)
+- read-copy: http://mtc-m12e.sid.inpe.br/col/sid.inpe.br/mtc-m12e/2025/09.26.18.43/doc/publicacao.pdf (thesis repository; library/qradle-quality-readiness-ppap-e_rosa_2025.pdf/.txt)
+- found: 2026-11-09 OpenAlex search "\"first article\" \"production readiness\"" (also listed in the seed log as an INPE 2025 lead)
+- areas: P0-01, P0-05
+- summary: Low-volume, high-reliability (aerospace/space) adaptation of automotive/aerospace APQP–PPAP. A Quality Readiness Level (QRL) per part number combines TRL, MRL,
+  product/process changes, production quality performance and field reliability, plus FAA-based safety classification and customer impact; low-QRL part numbers receive an
+  expanded PPAP (PPAP-E) of 15 deliverables: design, configuration control*, engineering approval, FMEA, MSA, FAI, control plan, accelerated life test*, composite approval*,
+  workforce training*, visual acceptance criteria, customer requirements, marking/packaging/labelling, special-process approval*, sub-tier management* (*added to the AS9145-type list
+  of design, engineering approval, FMEA, MSA, FAIR, control plan, visual criteria, packaging). The FAIR follows AS9102 Forms 1–3 per part number and is organised as a part-number tree
+  (top assembly → sub-assemblies → components across supplier tiers). A case study and a satellite project apply the method; the thesis also gives HALT/HASS temperature and vibration
+  profiles and checklists for accelerated-test approval.
+- concepts: QRL (quality readiness level), PPAP-E, part-number prioritisation, FAIR tree across tiers, MRL/TRL, sub-tier management, special-process approval, HALT/HASS.
+- reported-results: case study states over 98 % improvement in quality-resource efficiency, a cost-of-poor-quality curve shortened by six years and field reliability improved by two years (as stated; conditions in thesis).
+- stated-limitations: case-study based; mentions that commercial FAIR software exists (fact only, not recorded further, § 4.3).
+- follow-up: AS9145 (en-9145-apqp-ppap-aerospace_asdstan_2018); DoD MRL deskbook (alternative-ppap-weapon-systems-readiness_ireland_2017 follow-up).
+
+### transit-vehicle-qa-program-guidelines_witkin_1976
+- cite: Witkin, S. A. (1976). Quality Assurance Program Guidelines for Application to and Use by Manufacturers of Rail/Guideway Vehicles, Buses, Automatic Train Control Systems, and Their Major Subsystems. Jet Propulsion Laboratory for the US Urban Mass Transportation Administration (UMTA-QA Task IV), JPL 5040-34, August 1976. NTRS 19770010012.
+- lang: en
+- type: report
+- tier: T2
+- copyright: PD (US government-funded report in NASA NTRS)
+- read-copy: https://ntrs.nasa.gov/api/citations/19770010012/downloads/19770010012.pdf (scanned; library/transit-vehicle-qa-program-guidelines_witkin_1976.pdf/.txt; OCR text has scanning errors)
+- found: 2026-11-09 OpenAlex search "\"first article inspection\"" page 3 (seed digest gap: rail/US transit first-article practice)
+- areas: P0-01
+- summary: Early quality-assurance guideline for US urban transit rolling stock and train-control equipment, adapted from aerospace practice. Clause 8.5.2: first article inspection verifies that a production
+  process is set up to produce conforming hardware and that its controlling documents are appropriate; producer FAI is mandatory for high-value or safety-related hardware, hardware made with special,
+  new or numerically controlled tooling or special fabrication processes, and the first item from tooling, jigs and fixtures. The buyer may perform FAI at higher assembly levels to confirm the
+  hardware matches the contract intent and to align producer and transit buyer; buyer FAI is usually mandatory on the first end item. Purchaser representatives perform or witness supplier FAI for
+  the same categories plus hardware built to the vehicle producer's designs; contour-defining tooling and NC programmes/tapes must be proven by first article inspection before production use;
+  source inspection at the highest assembly level where essential characteristics are still accessible.
+- concepts: producer vs buyer first article inspection, first end item, tooling proof by FAI, NC tape proving, source inspection, high-value/safety-related hardware.
+- stated-limitations: guideline (not mandatory); 1976 state of practice.
+- follow-up: APTA rail standards (apta.com, blocked BW in seed); FTA procurement manual (blocked BW, this pass).
+
+### am-quality-assurance-framework-defence_zivkovic_2026
+- cite: Živković, S.; Malbašić, S.; Stepanović, M. (2026). A quality assurance framework for metal additive manufacturing. Proc. 11th International Scientific Conference on Defensive Technologies (OTEH 2026), Belgrade, pp. 850–856. doi:10.5937/OTEH26145Z
+- lang: en
+- type: conference
+- tier: T2
+- copyright: FR (open on the publisher's proceedings site; no licence statement found in the text)
+- read-copy: https://scindeks-clanci.ceon.rs/data/pdf/proc-0095/2026/proc-00952608850Q.pdf (publisher version; library/am-quality-assurance-framework-defence_zivkovic_2026.pdf/.txt)
+- found: 2026-11-09 OpenAlex search "\"first article inspection\"" page 3 (B1 scope addition: additive build qualification)
+- areas: P0-01
+- summary: Defence-sector proposal (Serbia) for certifying metal AM spare parts. Lists FAI among the EN/AS 9100 elements relevant to AM suppliers (with configuration/parameter control, material traceability,
+  risk management, supplier control). Proposed sequence: process qualification by IQ (machine, software, infrastructure, environment), OQ (critical parameters such as laser power, scan speed,
+  layer thickness, hatch spacing, verified on qualification specimens) and PQ (repeated full-chain production runs with dimensional inspection, NDT, destructive and mechanical testing); then part
+  qualification, functional testing under operational conditions per an approved test plan, and finally a certificate of conformity with approval for serial production by the defence ministry.
+  Notes part-to-part variation between machines with identical parameters and feedstock, and computational qualification initiatives (NIST CM4QC) as a future route.
+- concepts: process vs part qualification, IQ/OQ/PQ for AM, certificate of conformity, approval for serial production, ISO/ASTM 52920:2023 (cited), Nadcap AM audit.
+- stated-limitations: short framework paper; no case data.
+
+### Change triggers and re-validation (snowball)
+
+### alternative-manufacturing-changes-safety-critical_bergs_2020
+- cite: Bergs, T.; Hermann, L.; Rey, J.; Barth, S. (2020). Methodology for the identification of alternative manufacturing changes for safety–critical components. Production Engineering 14:297–307. doi:10.1007/s11740-020-00960-1
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://link.springer.com/content/pdf/10.1007/s11740-020-00960-1.pdf (publisher version; library/alternative-manufacturing-changes-safety-critical_bergs_2020.pdf/.txt)
+- found: 2026-11-09 OpenAlex search "\"first article inspection\"" page 4 (results 151-200)
+- areas: P0-01
+- summary: For safety-critical medical and aerospace components, every manufacturing change needs revalidation/recertification (one cited example: changing a cutting-tool geometry for turning an
+  aero-engine part costs about €135 k in revalidation). Proposes a systematic procedure that models the component's characteristics and the process chain (which process steps generate which
+  characteristic), lists process steps able to realise a required characteristic change, and generates alternative manufacturing changes classified by adaptation level (control/parameter level,
+  material level, structural level). States that parameter changes inside an already validated window may need only documentation updates (aerospace generic process validation),
+  material-level changes need validation of the changed process only, and structural changes are usually major and need full revalidation; in medical technology the authority decides major vs
+  minor change and hence full, partial or documentation-only revalidation. Validated on a medical case study (pump housing roughness reduction).
+- concepts: manufacturing change (MC), manufacturing change management (MCM), revalidation extent, validated parameter window, adaptation levels, characteristic–process mapping, recertification cost.
+- reported-results: method applied to a medical pump-housing case; revalidation cost figure for aero-engine tool change cited from literature (as stated).
+- stated-limitations: case study simplified; complex real process chains motivate the method.
+- follow-up: EN 9102 cited as related; their ref [43] (generic manufacturing process validation in aerospace) and [8] (medical change classification).

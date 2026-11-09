@@ -121,6 +121,11 @@ How we use each category:
   no commercial use) and repository notices such as "private study or research" trigger `use-restriction`.
   Repository footers that reserve text and data mining or AI use (seen on DTU Orbit and Huddersfield Pure) apply to items
   that lack their own open licence; an item's own open licence (e.g. CC BY) governs that item.
+- PTB Open Access Repository (`oar.ptb.de`): check each record's rights field (`DC.rights` meta tag) before downloading.
+  Items marked "personal/private use only" or "nur zum eigenen persönlichen Gebrauch" (most PTB-Mitteilungen, PTB-Berichte and
+  DCC-Conference proceedings) are excluded (`use-restriction`); DKD documents there are CC BY-NC-ND and usable.
+  Apply the same check to any repository that shows a per-item rights statement.
+- Joint ISO/ASTM standards are treated like ASTM standards (designation, title and edition only), pending user confirmation.
 - VDI guidelines are subject to the licensing conditions in the VDI notices: read only VDI's public contents previews
   and documents VDI publishes free of charge.
 - Use only lawful copies.
@@ -203,6 +208,13 @@ Found by agents in Phase 0 batch B2 (2026-11-08):
   which needs an identity). Lookups by DOI kept working; use Crossref, HAL, Zenodo and OSF as fallbacks.
 - JSA webdesk (JIS previews) was still in maintenance; retry after 2026-11-11.
 
+Found by agents in Phase 0 batch B3 (2026-11-09):
+- Work without walls: czasopisma.pan.pl (Metrology and Measurement Systems), iris.inrim.it, re.public.polimi.it,
+  research.chalmers.se, sv-jme.eu, tsapps.nist.gov, asme.org `getmedia` front-matter PDFs (tables of contents),
+  din.de table-of-contents downloads, iTeh and EVS standard previews, ECSS document downloads, ETSI and W3C specifications,
+  BIPM SI Digital Framework and admin-shell-io repositories on GitHub.
+- OpenAlex anonymous search worked for some agents and was paused for others; keep Crossref as the fallback.
+
 Known problems:
 - Bot walls (403 or challenge pages) seen in B1: iso.org, webstore.ansi.org, sciencedirect.com, mdpi.com,
   iopscience (serves some PDFs, then HTML), EDP Sciences, journals.pan.pl, journals.sagepub.com, europepmc.org PDFs,
@@ -214,6 +226,7 @@ Known problems:
   Southampton eprints, Nottingham worktribe, Heidelberg archive (Anubis), DTU Orbit files, CORE downloads, Hrčak,
   Cranfield DSpace, Huddersfield Pure, kclpure.kcl.ac.uk, peerj.com, mrforum.com, projekte.ffg.at, shop.ipc.org.
 - University of Padova repository files need a university login → `RW`.
+- More bot walls seen in B3 are listed in `PAYWALLED.md` § Services that block automated access.
   Look for author copies elsewhere; otherwise add to `MANUAL_DOWNLOADS.md`.
 - Unpaywall needs an email → not used.
 - Agents should try other services (national libraries, thesis portals, regional databases)

@@ -46,3 +46,4 @@
 2026-11-08 | p0-09-seed-agent | WebSearch | "euspen knowledge-base \"CT crown\" OR \"replica step gauge\" OR \"ball bar\" computed tomography scale calibration De Chiffre Stolfi" | 10 | no-new (already included items; CORE BW; leads: Cantatore, Angel, De Chiffre euspen 2012 replica step gauges; CT crown euspen 2016 title only)
 2026-11-08 | p0-09-seed-agent | curl | https://www.euspen.eu/knowledge-base/AM2525110.pdf | 1 | excluded (use-restriction: confidential label); file deleted
 2026-11-08 | p0-09-seed-agent | - | pass: seed complete; 26 included, 3 excluded, 15 blocked events, 0 supplanted; digest L3/L2 written | - | -
+2026-11-09 | orchestrator | PTB OAR | rights field of log lines 26 and 41 items | 2 | correction: excluded multi-material-acceptance-testing-ct_borgesdeoliveira_2021 and rueckfuehrung-koordinatenmessgeraete_jusko_2007 (use-restriction, personal-use rights found by P0-12 in B3); entries, digest content and local copies removed

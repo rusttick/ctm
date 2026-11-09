@@ -966,3 +966,113 @@
 - inputs/outputs: GD&T standard requirements → test cases (native + STEP) → conformance verdicts per implementation
 - stated-limitations: strategy paper; output-translator errors can confound neutral-format representation tests.
 - follow-up: NAS 9300 P120 (AIA, 2010; LOTAR PMI); ISO/IEC Guide 2 (conformance); quintana_2012 (doi:10.1016/j.compind.2011.10.003); pmi-cad-models-verification-guide_lipman_2017 (the resulting test system)
+
+### design-manufacturing-inspection-data-assembly_hedberg_2019
+- cite: Hedberg, T.D.; Sharp, M.E.; Maw, T.M.M.; Rahman, M.M.; Jadhav, S.; Whicker, J.J.; Barnard Feeney, A.; Helu, M. (2019). Design, Manufacturing, and Inspection Data for a Three-Component Assembly. J. Res. Natl. Inst. Stand. Technol. 124:124004. doi:10.6028/jres.124.004 (data doi:10.18434/T4/1503154)
+- lang: en
+- type: journal
+- tier: T1
+- copyright: FR (JRES open article; NIST and non-federal (MTC) co-authors, so PD not assumed; dataset under the NIST licensing statement, data dictionaries under the MTConnect and QIF terms)
+- read-copy: https://nvlpubs.nist.gov/nistpubs/jres/124/jres.124.004.pdf (library/design-manufacturing-inspection-data-assembly_hedberg_2019.pdf/.txt); dataset itself not downloaded
+- found: 2026-11-09 lead from P0-01 (coordinator message)
+- areas: P0-03, P0-05, P0-01
+- summary: Data paper for a public technical data package of a three-part assembly made in a NIST–MTC model-based enterprise exercise: an annotated CAD product definition per ASME Y14.41-2012 (native format of one commercial CAD system), ISO 6983 NC programs, MTConnect machine data (raw, cleaned, split per operation and per part), and QIF 2.1 inspection results for first article inspection and for incoming inspection, 20 instances per part.
+  For P0-03 it is a public example of an MBD input paired with the QIF inspection outputs derived from it; requirements-design-manufacturing-inspection_hedberg_2022 reports the experiment built on it.
+- concepts: technical data package, MBD per ASME Y14.41, QIF 2.1 FAIR and incoming-inspection results, MTConnect, SMS Test Bed, digital thread
+- inputs/outputs: annotated CAD → NC code → machining data → QIF results (FAI and receiving inspection)
+- stated-limitations: CAD definition only in one vendor's native format per the directory listing (neutral exports not listed).
+- implementations-mentioned: dataset at https://smstestbed.nist.gov/tdp/mtc
+- follow-up: requirements-design-manufacturing-inspection_hedberg_2022; NIST SMS Test Bed TDP repository (other public MBD test parts); P0-05 for the QIF results side
+
+### semantic-gdt-step-ap242-robotic_mohammed_2023
+- cite: Mohammed, S.K.; Arbo, M.H.; Tingelstad, L. (2024). Using semantic Geometric Dimensioning and Tolerancing (GD&T) information from STEP AP242 neutral exchange files for robotic applications. Int. J. Interact. Des. Manuf. (IJIDeM) 18:6587-6603 (online 2023). doi:10.1007/s12008-023-01242-7
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://link.springer.com/content/pdf/10.1007/s12008-023-01242-7.pdf (publisher version; library/semantic-gdt-step-ap242-robotic_mohammed_2023.pdf/.txt)
+- found: 2026-11-09 OpenAlex forward citations of testing-gdt-implementations-cad_lipman_2020
+- areas: P0-03, P0-02
+- summary: Two ways to put semantic GD&T into AP242 Ed. 2 files and read it back for automation: (1) a single structured Unicode string per annotation (prefix code for annotation type, GD&T symbols as Unicode code points between \X2\ and \X0\ escapes, custom four-letter codes for modifiers and abbreviations, separators between values and regions) stored as a text literal and linked to the part feature through a shape representation, following the CAx-IF PMI Unicode String RP but splitting every value; (2) the standard AP242 tolerance entities per the CAx-IF PMI RP (representation only).
+  Lists seven combinations in which dimensions, feature control frames and datum callouts occur on a model, and states that most CAD systems tested in lipman_2020 lost semantics on AP242 export, needing third-party converters; gives extraction flowcharts and uses the values for worst-case mating-feature bounds in robotic assembly and welding.
+- concepts: semantic PMI in AP242 Ed. 2, PMI Unicode string, TEXT_LITERAL, SHAPE_REPRESENTATION association, application modules (e.g. Part 47 shape tolerance schemas), JSDAI, dimension/FCF/datum combinations, flag notes
+- inputs/outputs: CAD with GD&T → AP242 file (Unicode string or standard entities) → parsed tolerances → robot program parameters
+- stated-limitations: the Unicode-string method is a custom extension of the CAx-IF practice; standard-entity route needs more steps to parse.
+- implementations-mentioned: JSDAI (Java SDAI API) used to edit STEP files
+- follow-up: CAx-IF "PMI Unicode String Specification Examples and Mapping Strategies" RP (v1.0, listed on mbx-if.org); Mohammed et al. earlier paper (ref [31]); Urbas, Vrabič, Vukašinović on displaying PMI (ref [35])
+
+### pmi-semantic-representation-errors-ontology_chen_2024
+- cite: Chen, Y.; Bai, B.; Gan, Y.; Wang, H.; Lin, X.; Chen, Y. (2024). Ontology-based methodology for the intelligent detection of product manufacturing information semantic representation errors in the model-based definition. J. Adv. Mech. Des. Syst. Manuf. (JAMDSM) 18(5):24-00074. doi:10.1299/jamdsm.2024jamdsm0065
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://www.jstage.jst.go.jp/article/jamdsm/18/5/18_2024jamdsm0065/_pdf (publisher version; library/pmi-semantic-representation-errors-ontology_chen_2024.pdf/.txt)
+- found: 2026-11-09 OpenAlex forward citations of testing-gdt-implementations-cad_lipman_2020
+- areas: P0-03, P0-02
+- summary: Classifies semantic representation errors (SREs) in the PMI of an MBD model — errors that may show no visual difference but break machine interpretation — into four aspects and detects them with OWL classes plus SWRL rules over PMI extracted from the CAD model.
+  Associated-object errors: a linear size attached to points or edges instead of two proper geometric elements; a tolerance attached to an inappropriate measured element; a datum feature symbol attached to an edge where a surface is required. Structural-integrity errors: missing (incomplete dimension chain), repeated or redundant dimensions. Parameter errors: misuse of modifiers and inconsistent values among tolerances on the same element (e.g. orientation value must exceed form value; line-element form below surface-element form; circular runout below total runout; line profile below surface profile). Symbol errors are a fourth class.
+- concepts: semantic representation error (SRE), associated object, structural integrity, parameter and symbol errors, tolerance hierarchy rules, 3DPMIOnto, OWL, SWRL, MBD model quality
+- inputs/outputs: MBD model PMI (extracted through a CAD API) → ontology instances → rule inference → list of errors fed back to the designer
+- materials/conditions: prototype with two case studies; PMI extraction used a commercial CAD system's API (fact only)
+- stated-limitations: covers GD&T, datum and roughness annotations; error types defined with experts.
+- follow-up: Chen et al. 2023 (associated-object SRE types in 3D dimension annotation); González-Lluch et al. 2017 and Contero et al. 2002 (CAD model quality); Nzetchou et al. 2022; Asano et al. 2022
+
+### rp-pmi-unicode-strings_caxif_2023
+- cite: CAx Implementor Forum (CAx-IF) (2023). Recommended Practices for PMI Unicode String Specifications. Version 1.0, 25 April 2023 (successor of Revision J, developed at the request of LOTAR International 2009, released 2011). 34 pp.
+- lang: en
+- type: standard
+- tier: T2
+- copyright: FR (copyright line only)
+- read-copy: https://www.mbx-if.org/home/wp-content/uploads/2024/05/rec_prac_unicode_strings_v1_20230425.pdf (library/rp-pmi-unicode-strings_caxif_2023.pdf/.txt)
+- found: 2026-11-09 snowball from semantic-gdt-step-ap242-robotic_mohammed_2023 (ref [53]) and the CAx-IF RP list
+- areas: P0-03, P0-02, P0-11
+- summary: Rules for writing GD&T, surface-texture and weld annotations as structured Unicode strings when translating PMI into STEP: keywords naming the annotation type (e.g. DIM, FCF, DTM, TGT, all-around AAS, all-over AOS, threads, standard holes, spotface, SRF, WLD), Unicode code points for characteristic symbols, delimiters for compartments (\w), grouping (\u), stacked text (\n), concatenation (\x) and fractions (\v), and conventions for bracketed, parenthesised and enclosed characters.
+  References ASME Y14.5-2018, Y14.36-2018, ISO 1101:2017, ISO 14405-3:2016 and ISO 2553:2019.
+  States that graphical and semantic representation of GD&T is out of its scope — the string is a structured text form of the annotation, distinct from AP242 semantic entities.
+- concepts: PMI Unicode string, keyword, compartment, delimiter, four-letter symbol codes, LOTAR origin
+- inputs/outputs: CAD annotation → Unicode string in STEP (text) → parser on the receiving side
+- stated-limitations: not an exhaustive example list; not semantic representation.
+- follow-up: Revision J (2011) examples; semantic-gdt-step-ap242-robotic_mohammed_2023 (extends it with per-value separators)
+
+### raster-drawing-digitisation-legacy-parts_maupou_2024
+- cite: Maupou, C.; Yang, Y.; Fodop, G.; Qie, Y.; Migliorini, C.; Mehdi-Souzani, C.; Anwer, N. (2024). Automatic raster engineering drawing digitisation for legacy parts towards advanced manufacturing. Procedia CIRP 129:234-239 (18th CIRP Conference on Computer Aided Tolerancing). doi:10.1016/j.procir.2024.10.041
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://hal.science/hal-04842487/document (publisher version deposited on HAL; library/raster-drawing-digitisation-legacy-parts_maupou_2024.pdf/.txt)
+- found: 2026-11-09 OpenAlex forward citations of ocr-engineering-drawings-quality-control_villenatoro_2023 (also a seed lead)
+- areas: P0-03, P1-20
+- summary: Four-stage pipeline for raster mechanical drawings of legacy parts: preprocessing and view detection, object recognition (title/information blocks, views, dimensions, GD&T callouts), dimension-set identification (line pool from a probabilistic Hough transform), and GD&T symbol classification.
+  Input-side facts: legacy drawings are often exchanged as raster images or raster PDFs, unlike current CAD-exported vector drawings; the authors' industrial dataset of 217 drawings was 81 % CAD-produced and 19 % hand-drawn, with 52 % scanned documents.
+- concepts: raster vs vector drawing input, legacy part, view detection, dimension set, GD&T callout classification, object detection
+- inputs/outputs: raster drawing → extracted blocks, views, dimensions and GD&T
+- materials/conditions: 217 industrial drawings (80/10/10 split)
+- reported-results: as stated, complete dimension-set identification succeeded in 67 % of cases over the dataset; object-recognition mAP values reported per class (e.g. arrowhead 0.902).
+- stated-limitations: Hough-based line pool sensitive to inter-drawing variation; more object classes (e.g. surface texture) needed.
+- follow-up: vectorisation-based line pools (future work); P1-20 for algorithms
+
+### drawing-ambiguities-reverse-engineering_company_2024
+- cite: Company, P.; Plumed, R.; González-Lluch, C.; Contero, M.; Camba, J.D. (2024). A strategy to classify and resolve ambiguities when reverse engineering drawings to CAD models. Cogent Engineering 12(1). doi:10.1080/23311916.2024.2438810
+- lang: en
+- type: journal
+- tier: T1
+- copyright: BW (OL:CC-BY-4.0 per OpenAlex; publisher PDF behind a bot challenge; RiuNet repository record hdl:10251/220679 showed no reachable file)
+- read-copy: none (not read)
+- found: 2026-11-09 OpenAlex forward citations of ocr-engineering-drawings-quality-control_villenatoro_2023
+- areas: P0-03
+- summary: Not read. Title indicates a classification of ambiguities met when interpreting 2D drawings into CAD models — relevant to drawings as a characteristic input source.
+- follow-up: manual download candidate
+
+### gdt-pmi-mapping-step-stl_hallmann_2019
+- cite: Hallmann, M.; Goetz, S.; Schleich, B. (2019). Mapping of GD&T information and PMI between 3D product models in the STEP and STL format. Computer-Aided Design 115:293-306. doi:10.1016/j.cad.2019.06.006
+- lang: en
+- type: journal
+- tier: T1
+- copyright: PW (no open-access location in OpenAlex; FAU CRIS record has metadata only)
+- read-copy: none (not read)
+- found: 2026-11-09 OpenAlex title_and_abstract.search "product manufacturing information" AND (inspection OR CMM OR metrology); WebSearch for a copy
+- areas: P0-03, P0-02, P1-21
+- summary: Not read. Per the British Library catalogue summary: an automatic method to map PMI/GD&T from STEP models onto STL (tessellated) models of the same part, including a feature-recognition method for tessellated surface models — directly on the B1 question of how tolerances attach to tessellated nominals.
+- follow-up: manual purchase/download candidate; forward citations

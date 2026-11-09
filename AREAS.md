@@ -9,23 +9,26 @@ Areas may be added, merged or split at any time; record the change in the change
 
 | id    | area                                                                 | status |
 |-------|----------------------------------------------------------------------|--------|
-| P0-01 | FAI processes across industries                                      | active |
-| P0-02 | GD&T / GPS dialects and semantics                                    | active |
-| P0-03 | Input representations: CAD, PMI, characteristic definition           | active |
+| P0-01 | FAI processes across industries                                      | pass:snowball |
+| P0-02 | GD&T / GPS dialects and semantics                                    | pass:snowball |
+| P0-03 | Input representations: CAD, PMI, characteristic definition           | pass:snowball |
 | P0-04 | CT volume and projection data formats and metadata                   | pass:seed |
-| P0-05 | Output and report formats                                            | active |
-| P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | active |
+| P0-05 | Output and report formats                                            | pass:snowball |
+| P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | pass:snowball |
 | P0-07 | CT metrology standards and performance verification                  | pass:seed |
 | P0-08 | X-ray physics and material limits                                    | pass:seed |
 | P0-09 | Reference objects and calibration artefacts                          | pass:seed |
 | P0-10 | Defect taxonomies by material and process                            | pass:seed |
 | P0-11 | Reproducibility and long-term archival concepts                      | pass:seed |
-| P0-12 | Digital quality infrastructure                                       | active |
+| P0-12 | Digital quality infrastructure                                       | pass:seed |
 | P0-13 | Defect criticality and fitness-for-purpose acceptance                | proposed |
 | P0-14 | CT-native (volumetric) acceptance criteria versus 2D radiographic ones | proposed |
 | P0-15 | Engineering-material composition and density data                    | proposed |
 | P0-16 | Phase-contrast edge effects in lab micro-CT                          | proposed |
 | P0-17 | Virtual and digital reference objects and their validation           | proposed |
+| P0-18 | Product-standard tolerancing dialects                                | proposed |
+| P0-19 | Conformity decisions across many characteristics                     | proposed |
+| P0-20 | Uncertainty and traceability of machine-learning measurement stages  | proposed |
 
 Scope notes:
 - P0-01: aerospace (AS9102, IAQG), automotive (PPAP/AIAG, VDA), medical device, defence, energy, rail,
@@ -66,6 +69,13 @@ Scope notes:
 - P0-16 (proposed by P0-08 in B2): phase-contrast edge enhancement in micro-focus lab CT and its effect on surface determination; not searched yet.
 - P0-17 (proposed by P0-09 in B2): virtual or digital reference objects and how they are validated; overlaps P1-01; could merge into P0-09 or P1-01.
 
+- P0-18 (proposed by P0-02 in B3): product standards that define their own tolerance terms outside ISO GPS
+  (EN 755-9, EN 12020-2 extrusions; EN 10243 forgings; ISO 1328 gears; ISO 13920 welded constructions); could be P0-02 gap fill.
+- P0-19 (proposed by P0-06 in B3): joint or total risk of a wrong decision across all characteristics of a first article;
+  only the IUPAC/CITAC guide found, nothing for GPS characteristics.
+- P0-20 (proposed by P0-06 in B3): uncertainty and traceability of learned measurement stages; one 2026 review found (PW);
+  overlaps P1-17 and P1-19.
+
 Scope additions from B1 (for the snowball and gap-fill passes):
 - P0-01: FAI analogues in sectors that do not use the term (medical IQ/OQ/PQ process validation, nuclear commercial-grade
   dedication, space MIP/MRR/EIDP, Russian first-lot qualification tests); model-based or digital FAI;
@@ -80,6 +90,17 @@ Scope additions from B1 (for the snowball and gap-fill passes):
   NDT report clauses for castings and welds, additive build reports).
 - P0-06: VDI/VDE 2617, DIN 1319, ISO 10012, ISO/TS 23165, ISO 14253-3/-4; task-specific and Bayesian uncertainty theses.
 - P0-07: accreditation and proficiency testing (ISO/IEC 17043, interlaboratory comparisons in general).
+
+Scope additions from B3:
+- P0-01: GOST 15.309, GJB 908A (2024 edition?), DFARS 209.3 and the DoD FAI data item, API Q1/Q2, ASME NQA-1,
+  classification-society type approval; language sweep leads in the digest.
+- P0-03: additive-manufacturing product definition (ASME Y14.46, AM file formats); quality checks on a supplied definition
+  (semantic-error detection, conformance testing).
+- P0-05: ECSS-Q-ST-10-09 nonconformance DRD, ECSS-E-ST-10-03 test DRDs; construction and medical-device inspection report forms.
+- P0-06: ISO 22514 parts 3, 5, 6, 8.
+- P0-07, P0-09: dimensional-artefact DCCs (gauge blocks, hole plates, CMM), shared with P0-12.
+- P0-12: digital accreditation symbol / accreditation status in seal certificates; GS1 Digital Link (check its IP-policy terms first);
+  links between machine-readable certificates and CT reference objects or CT results (none found).
 
 Scope additions from B2:
 - P0-04: projection-geometry description conventions (few circular-scan parameters versus a geometry vector per projection).
@@ -168,3 +189,4 @@ Scope notes:
 - 2026-11-08: initial list created in the planning session.
 - 2026-11-08: after B1, added P0-12 (digital quality infrastructure) and scope additions for P0-01/02/03/05/06/07.
 - 2026-11-09: after B2, P0-04/07/08/09/10/11 at pass:seed; proposed P0-13 to P0-17; scope additions from B2.
+- 2026-11-09: after B3, P0-01/02/03/05/06 at pass:snowball, P0-12 at pass:seed; proposed P0-18 to P0-20; scope additions from B3.

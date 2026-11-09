@@ -583,3 +583,140 @@ P0-04 diconde-asset-administration-shell_leinenbach_2026; P0-03 rp-cross-domain-
 - stated-limitations: EN schema identifiers shown as placeholders ("ENXXX") as no formal identifier existed at writing; no submodel for quality/inspection evidence is named in the examples.
 - follow-up: en-18223-dpp-system-interoperability_cen_2026; idta-02065-digital-quality-documents_idta_2026 (P0-05) as a candidate content specification; IDTA 02004 Handover Documentation.
 
+### semantic-si-ontology_jordan_2025
+- cite: Jordan, M.; Lanza, G.; Schönhals, S.; Auer, S. (2025). The Semantic SI Ontology: Engineering, Alignment, and Validation of a Semantic SI Model. Proc. IC3K 2025 (KEOD/KMIS), vol. 2, pp. 28–39. SCITEPRESS. doi:10.5220/0013707600004000
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://www.scitepress.org/PublishedPapers/2025/137076/pdf/index.html (publisher HTML rendering of the PDF; library/semantic-si-ontology_jordan_2025.html, .txt)
+- found: 2026-11-09 OpenAlex "SI digital framework"
+- areas: P0-12, P0-06
+- summary: PTB/TIB ontology (SIS) as the OWL counterpart of the D-SI XML schema, so quantity values, kind of quantity, SI unit and uncertainty in DCCs can be reasoned over and linked.
+  Abstract class sis:QuantityValue (close match to the VIM "quantity value") with subclasses for real, complex and constant values; sis:MeasurementUncertainty split into univariate
+  (e.g. ExpandedMU with coverage factor and probability, CoverageIntervalMU), multivariate (covariance-based) and lists of univariate uncertainties.
+  Units and quantity kinds align with the SI Reference Point and QUDT. Describes the XSD-to-OWL transformation and its main loss: OWL has no native ordered sequence, so xs:sequence and xs:list order is lost
+  and must be modelled explicitly. Validation chain: a Python tool generates OWL individuals from D-SI XML, SHACL shapes per class are checked with pySHACL, and OWL reasoners test consistency.
+  Applications: the DCC ontology and the Metadata4Ing engineering-data ontology (whose numerical variables are to subclass sis:QuantityValue and reuse its uncertainty model).
+- concepts: Semantic SI ontology (SIS); D-SI; XSD-to-OWL mapping; QuantityValue; MeasurementUncertaintyUnivariate/Multivariate; ExpandedMU; CoverageIntervalMU; SHACL; OWL reasoning; QUDT and SIRP alignment; Metadata4Ing; DCC ontology.
+- inputs/outputs: D-SI XML -> RDF/OWL individuals -> SHACL validation report and reasoning results.
+- stated-limitations: loss of ordering from XML lists; behaviour on large datasets and in distributed systems is future work.
+- implementations-mentioned: pySHACL (open source); a Python generation toolchain (repository link given in the paper, not inspected).
+- follow-up: si-reference-point_bipm_2026; dsi-guide_hutzschenreuter_2020 (P0-05); DCC ontology (gitlab.com/ptb/dcc ontology-dcc, cited in P0-05).
+
+### cmm-hole-plate-dcc_lin_2023
+- cite: Lin, M.-X.; Hsieh, T.-H. (2023). Geometric Error Parameterization of a CMM via Calibrated Hole Plate Archived Utilizing DCC Formatting. Applied Sciences 13(10):6344. doi:10.3390/app13106344
+- lang: en
+- type: journal
+- tier: T1
+- copyright: BW (publisher licence OL:CC-BY-4.0; MDPI is a known bot wall for automated clients, not tried; not read)
+- read-copy: none (blocked)
+- found: 2026-11-09 lead handed over by P0-05; metadata via Crossref
+- areas: P0-12, P0-07, P0-09
+- summary: Not read. Title indicates a calibrated hole plate used to parameterise CMM geometric errors, with the hole-plate calibration data archived in DCC format,
+  i.e. a dimensional-artefact DCC of the same kind as CT reference objects (hole plates are also used for CT; see P0-09).
+- follow-up: Manual download; compare with dcc-gauge-blocks-dkd-e-4-3_bartl_2024 and dcc-coordinate-metrology_janzen_2024.
+
+### metrology-digitalisation-iiot-thesis_mustapaa_2022
+- cite: Mustapää, T. (2022). Digitalisation of metrology for improving trustworthiness and management of measurement data in industrial IoT systems. Doctoral thesis, Aalto University, Doctoral Theses 139/2022. ISBN 978-952-64-0959-7. http://urn.fi/URN:ISBN:978-952-64-0959-7
+- lang: en
+- type: thesis-phd
+- tier: T2
+- copyright: FR (© author; no further terms on the repository record or in the PDF)
+- read-copy: https://aaltodoc.aalto.fi/items/8d4e52fb-5067-4553-825b-adf6574d6dc2 (thesis repository; library/metrology-digitalisation-iiot-thesis_mustapaa_2022.pdf, 100 pp. summary part)
+- found: 2026-11-09 lead handed over by P0-05; WebSearch "Mustapää doctoral thesis Aalto digital metrology"
+- areas: P0-12, P0-05, P0-11
+- summary: Compilation thesis (SmartCom-linked) on using DCC and D-SI to make industrial sensor data trustworthy. Three strands:
+  (1) a method for data trustworthiness of IoT sensors in collaborative sensing using DCCs, D-SI and cryptographic identifiers;
+  (2) a demonstrator on a smart overhead crane in which each measurement is collected over OPC UA, written as an XML measurement file, signed by an eIDAS signing service,
+  hashed and anchored in a distributed ledger, then stored; on retrieval every record is re-validated against the ledger, and the DCCs of the instruments used can be inspected
+  with their signatures and PKI details (traceability of a measurement record to calibrated instruments);
+  (3) analysis of calibration data management in the pharmaceutical industry and a platform-based, fully digital process (with the DCC as the exchanged object).
+  Concludes that harmonised domain-specific DCC practices and differences in national digital-signature practice are main obstacles, and discusses a separate global PKI for the metrology infrastructure.
+- concepts: DCC; D-SI; data trustworthiness; cryptographic identifiers; digital signature/seal (eIDAS); hash fingerprint; distributed ledger anchoring; OPC UA; traceability of process data to instrument calibrations;
+  calibration management platform; metrology PKI.
+- inputs/outputs: sensor data + instrument DCCs -> signed, ledger-anchored measurement records with verifiable link to instrument calibration.
+- stated-limitations: demonstrators and pilots; early stage of digital metrology; global applicability limited by heterogeneous signature regulation.
+- implementations-mentioned: OPC UA, an open-source distributed ledger (IOTA), SQL database, React UI (facts only).
+- follow-up: Secure exchange of digital metrological data in a smart overhead crane (Sensors 2022, doi:10.3390/s22041548; Aalto ACRIS copy https://acris.aalto.fi/ws/portalfiles/portal/106907318/sensors_22_01548_v2.pdf);
+  Metrological challenges in collaborative sensing (Sensors 2020, doi:10.3390/s20174730; Aalto copy); dcc-industrial-application_nummiluikki_2023 (P0-05).
+
+### gemimeg-ii-metrology-digital_engel_2023
+- cite: Engel, T. (2023). GEMIMEG-II — How metrology can go digital ... Measurement Science and Technology 34(10):104002. doi:10.1088/1361-6501/ace468
+- lang: en
+- type: journal
+- tier: T1
+- copyright: BW (publisher licence OL:CC-BY; iopscience serves a captcha to automated clients, not tried again; not read)
+- read-copy: none (blocked)
+- found: 2026-11-09 lead handed over by P0-05; WebSearch "GEMIMEG-II project digital calibration certificate results"
+- areas: P0-12, P0-05
+- summary: Not read. Per search snippets: status paper of the German GEMIMEG-II project (secure, end-to-end, legally compliant information for networked measurement systems) in its final phase,
+  with the DCC as central element, results to be shown in five "Realbeds", and a "quality of sensing / quality of data" concept. Project pages: https://www.gemimeg.ptb.de/en/project/objectives/
+- follow-up: Manual download; GEMIMEG tool in gitlab.com/ptb/dcc (noted in P0-05 dcc-xsd_ptb_2024).
+
+### secure-exchange-metrological-data-crane_mustapaa_2022
+- cite: Mustapää, T.; Tunkkari, H.; Taponen, J.; Immonen, L.; Heeren, W.; Baer, O.; Brown, C.; Viitala, R. (2022). Secure Exchange of Digital Metrological Data in a Smart Overhead Crane. Sensors 22(4):1548. doi:10.3390/s22041548
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (item licence; the repository cover sheet's research/education-only wording does not govern an item with its own open licence, § 4.4)
+- read-copy: https://acris.aalto.fi/ws/portalfiles/portal/106907318/sensors_22_01548_v2.pdf (publisher version in Aalto repository; library/secure-exchange-metrological-data-crane_mustapaa_2022.pdf)
+- found: 2026-11-09 follow-up from metrology-digitalisation-iiot-thesis_mustapaa_2022 (publisher site MDPI is a bot wall; Aalto copy used)
+- areas: P0-12, P0-11
+- summary: Aalto–PTB demonstrator for tamper-evident industrial measurement records linked to instrument calibrations.
+  Each measurement file (XML) has three parts: metadata (source device/system ID, ISO 8601 timestamp, identifier of the measured object), results expressed with D-SI 1.3.1, and an XML signature.
+  Instruments carry DCCs (schema 3.0.0-rc.2) to prove calibration and traceability; the user interface lets one inspect each instrument DCC, validate its signature and see the signer's PKI.
+  Security requirements: no measurement may be added, removed or altered unnoticed, and DCC authenticity must be verifiable; met by XAdES signatures from an eIDAS-based signing service
+  (built from EU eSignature/CEF example components), plus anchoring each record's hash in a distributed ledger for non-repudiation, and re-validation on every search.
+  Tested against several data-tampering attacks. Explains PKI and X.509 basics and notes that legal validity of signatures depends on jurisdiction (eIDAS in the EU).
+- concepts: measurement-record schema (metadata/results/signature); D-SI; DCC of instruments as traceability evidence; XAdES; eIDAS signing service; X.509 PKI; hash anchoring in a distributed ledger;
+  tamper detection; non-repudiation.
+- inputs/outputs: sensor values over OPC UA -> signed XML measurement record + ledger transaction hash -> validated record with links to instrument DCCs.
+- stated-limitations: demonstrator; device resources and data volumes limit where signing can be done; ledger choice and long-term validity not evaluated in depth.
+- implementations-mentioned: EU eSignature (DSS) example code, IOTA ledger, OPC UA, SQL database (facts only).
+- follow-up: xades-baseline-signatures-en-319-132-1_etsi_2024; time-stamp-protocol-rfc3161_adams_2001 (an alternative proof-of-existence mechanism).
+
+### decentralized-identifiers-did-core_w3c_2022
+- cite: Sporny, M.; Guy, A.; Sabadello, M.; Reed, D. (eds.) (2022). Decentralized Identifiers (DIDs) v1.0: Core architecture, data model, and representations. W3C Recommendation, 19 July 2022. https://www.w3.org/TR/did-core/
+- lang: en
+- type: standard
+- tier: T1
+- copyright: FR (W3C document licence)
+- read-copy: https://www.w3.org/TR/did-core/ (library/decentralized-identifiers-did-core_w3c_2022.html, .txt)
+- found: 2026-11-09 follow-up from verifiable-credentials-data-model-2-0_w3c_2025 and dpp-standards-landscape_walshe_2023 (W3C DIDs listed)
+- areas: P0-12, P0-11
+- summary: URI scheme "did:<method>:<method-specific-id>" for identifiers whose controller can prove control without a central registry, identity provider or certificate authority.
+  A DID resolves to a DID document listing verification methods (public keys), verification relationships (authentication, assertionMethod for issuing credentials, keyAgreement,
+  capability invocation/delegation), service endpoints, controller and alsoKnownAs; representations in JSON and JSON-LD.
+  DID methods (defined elsewhere, e.g. web-domain-based or ledger-based) specify create/resolve/update/deactivate operations; DID URLs add paths, queries and fragments;
+  resolution returns document metadata (created, updated, deactivated, versionId) so earlier versions can be retrieved.
+- concepts: DID; DID subject vs controller; DID document; verification method; assertionMethod; service endpoint; DID method; DID resolution; versionId/versionTime; decentralised PKI alternative.
+- inputs/outputs: DID -> DID document with keys and endpoints, used to verify signatures on credentials or documents (e.g. an issuer of a certificate).
+- stated-limitations: method-specific security and privacy properties vary; the core does not prescribe any registry.
+- follow-up: W3C DID Resolution; did:web method; verifiable-credentials-data-model-2-0_w3c_2025.
+
+### automated-traceability-process-monitoring-dcc_brunner_2026
+- cite: Brunner, N.; Thomas, M.; Deuber, D.; Tiebe, C.; Melzer, M. (2026). Towards fully automated metrological traceability in process monitoring: a demonstrator approach highlighting the benefits of Digital Calibration Certificates (DCCs). Journal of Sensors and Sensor Systems 15:77–87. doi:10.5194/jsss-15-77-2026 (code: doi:10.5281/zenodo.18963210)
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://jsss.copernicus.org/articles/15/77/2026/jsss-15-77-2026.pdf (publisher version; library/automated-traceability-process-monitoring-dcc_brunner_2026.pdf, 11 pp.)
+- found: 2026-11-09 OpenAlex "digital certificate of conformity machine readable" (saturation-check query)
+- areas: P0-12, P0-05, P0-06
+- summary: BAM-led demonstrator monitoring a process temperature with four sensors whose calibrations arrive as DCCs; once a DCC is dropped in, everything runs without metrological or IT expertise:
+  (1) schema validation — the DCC preamble names the schema version and its location, which is read by XPath, downloaded and used for validation (structural and terminology check only);
+  (2) electronic-seal validation in five steps: signature integrity, public-key certificate validity period (2 years in the example), non-revocation (the accreditation body revokes the key
+  certificate if accreditation is suspended or withdrawn), certificate path up to a trusted root, and presence of the "digital accreditation symbol" carried as an OID in the key certificate
+  (shown as three indicators: DCC integrity, issuer authentic, accreditation);
+  (3) receiving inspection against system parameters (right sensor, recalibration interval); then reading reference and measured values via refTypes (basic_referenceValue, basic_measuredValue),
+  fitting a correction (regression) function, determining the uncertainty, correcting live readings and judging process conformity with a three-state indicator
+  (within acceptance / in the uncertainty zone between acceptance and hard limit / out of limits); without calibration a larger uncertainty is applied.
+  Contrasts paper and digital certificates (forgery detection, transcription errors, automation). Code is published.
+- concepts: automated traceability; schema discovery from the DCC preamble; electronic seal; digital accreditation symbol (OID in X.509 certificate); revocation as accreditation status signal;
+  certificate-path validation; refType addressing; calibration-based correction and uncertainty; guard-banded conformity indication.
+- inputs/outputs: DCCs of sensors + live readings -> validated, corrected values with uncertainty and conformity state.
+- stated-limitations: demonstrator; code is a starting point, not production software.
+- implementations-mentioned: Python with the xmlschema module (open source); code on Zenodo (licence not checked).
+- follow-up: Melzer 2026 harmonisation paper (blocked:BW); DAkkS digital accreditation symbol specification (not searched); statements-conformity-laboratories_cop_2023 (P0-05, decision rules).
+

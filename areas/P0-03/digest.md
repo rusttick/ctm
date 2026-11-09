@@ -1,5 +1,5 @@
-pass-state: snowball in-progress since 2026-11-09 (P0-03-snowball)
-progress: 25 new entries so far (NIST GCRs, 3MF/AMF/STL/U3D/DXF, CAx-IF tessellated/GVP/suppl./alt-shape RPs, PDF 2.0, PDF/E, ISO 128, 129-1, ASME Y14.100/.46/.47, EN 9300 LOTAR, Ball 2013, White 2020, Xiao 2016, Lipman 2015, Leirmo 2020 blocked); 6 exclusions. Remaining: arXiv 2505.01530, Scheibel 2021, Quintana 2012, Frechette 2013, NISTIR 8102, TN 1820, Minho QIF thesis, forward citations of lipman_2020 / villenatoro_2023.
+pass-state: snowball complete 2026-11-09
+progress: snowball pass finished: 36 new entries (23 read, 13 recorded from public metadata as blocked), 6 exclusions, 0 supplanted; area total 73 entries.
 previous: seed complete 2026-11-08 with 37 entries (22 read, 15 blocked records).
 
 # P0-03 digest — Input representations: CAD, PMI, characteristic definition
@@ -20,15 +20,28 @@ Topics covered in the seed pass (details in L2 below):
 - 2D drawings: digitisation of raster drawings and OCR of dimensions, tolerances and feature control frames.
 - Linking design definition to inspection data: traceability, persistent identifiers, query-based interoperability.
 
+Topics added in the snowball pass:
+- Tessellated-only nominals: STL (no units, no metadata, no tolerances), 3MF (units, triangle sets, no PMI), AMF (single whole-part tolerance value),
+  AP242 tessellated and "structured tessellated" geometry linked to exact surfaces; semantic PMI in AP242 restricted to exact geometry.
+- Translation validation: NIST CTC/FTC results per format (STEP/JT/3D PDF), geometric and tessellated validation properties, COPS, LOTAR (EN 9300).
+- Supporting STEP practices: supplemental geometry, alternative shapes (B-rep plus tessellated levels of detail), PMI Unicode strings.
+- 3D PDF stack: PDF 2.0 (ISO 32000-2), PDF/E-1 (ISO 24517-1), U3D (ECMA-363), with PRC from the seed pass.
+- Drawing practice and vector formats: ISO 128 series, ISO 129-1, ASME Y14.100, DXF; drawing extraction from vector PDF and raster images.
+- AM product definition: ASME Y14.46 (AM characteristics, regions, lattices, transitions), ASME Y14.47 (model organisation).
+- Characteristic lists and quality of the definition: QIF Bill of Characteristics, semantic representation errors in MBD, GD&T conformance-test strategy.
+- Public MBD test data: NIST three-part assembly TDP with QIF FAI results.
+
 Coverage:
 - Good: the NIST MBE/PMI line of work (test cases, CAD testing, digital-thread experiments), CAx-IF PMI practice, QIF schema structure.
-- Partial: formal standards (all paywalled; recorded from catalogue pages only), drawing digitisation (one review plus one method paper),
-  non-English practice (one French thesis, one Finnish/English thesis, German and Chinese standards by title only).
-- Not yet covered: AP203 and AP214 entries of their own (status unchecked); ISO 32000-2 and PDF/E (ISO 24517) for 3D PDF;
-  ECMA-363 (U3D); ISO 10303-28 (STEP XML); ASME Y14.41.1 and Y14.47 (model organisation); ASME Y14.100, ISO 128 and ISO 129-1 (drawing practice);
-  DXF and other vector drawing formats; ballooned drawings and plain characteristic lists as input (AS9102 forms are held by P0-01/P0-05);
-  tessellated-only inputs (STL, 3MF, AMF) as nominal geometry, which PROJECT.md implies for some manufacturing processes;
-  scanned-drawing datasets; Japanese and Korean MBD practice (JAMA PDQ guidelines are cited by hedberg_2016; JIS/KS counterparts not yet identified), Russian ESKD electronic product model standard (GOST 2.052).
+- Good (after snowball): CAx-IF practices (PMI, tessellation, validation properties, supplemental geometry, alternative shapes, Unicode strings),
+  tessellated-format specifications (3MF free text; STL and DXF via LoC), 3D PDF component specs (U3D free; PDF 2.0 and PDF/E by catalogue).
+- Partial: formal standards (paywalled; ISO 128, ISO 129-1, ASME Y14.46/47/100, EN 9300, ISO/IEC 25422 from catalogue pages);
+  tolerances on tessellated nominals (one read source, lipman_2015; the two dedicated papers, hallmann_2019 and leirmo_2020, are blocked);
+  drawing extraction (four method papers now; algorithms belong to P1-20); non-English practice unchanged since seed.
+- Not yet covered: AP203 and AP214 entries of their own (not in the Slovak catalogue); ISO 10303-28 / -3001 (AP242 XML); ASME Y14.41.1 (status not found);
+  DIN SPEC 91383 (JT IAP); ASME Y14.36 / ISO 21920 surface-texture indications as input (P0-02 may hold); ballooned drawings as input (AS9102 forms held by P0-01/P0-05);
+  scanned-drawing public datasets; Japanese and Korean MBD practice (JAMA PDQ; JIS/KS counterparts), Russian ESKD (GOST 2.052), Chinese GB/T 46849-2025;
+  SVG and other vector drawing formats; point-cloud or scan-derived nominals (reverse-engineered CAD) as input.
 
 Cross-area holdings (not duplicated here):
 - P0-05: qif3-results-statistics-schema_dmsc_2018 (QIF Results/Statistics), dmis-5-3_dmsc_2016 (DMIS 5.3 / ISO 22093, input and output language),
@@ -43,11 +56,20 @@ Open questions raised by the sources (recorded, not answered):
 - How are default/general tolerances, all-over profile notes and "unless otherwise specified" notes represented semantically? (CAx-IF PMI RP 6.3; testing-digital-thread_hedberg_2016 case of a default profile note covering an omitted callout.)
 - How are dimension rounding rules (ASME round-half-even vs ISO round-half-up) handled between systems? (CAx-IF PMI RP 4.1.1 leaves it out of scope.)
 - Semantic PMI is defined only on exact B-rep in AP242; how are tolerances attached when only tessellated nominal geometry exists?
+  (Partly answered by the sources: the CAx-IF PMI RP excludes semantic PMI on tessellated geometry; structured tessellation keeps links to exact faces
+  (rp-tessellated-3d-geometry_caxif_2024, lipman_2015); STL and 3MF carry no tolerances, AMF one whole-part value; ASME Y14.46 adds region indicators;
+  hallmann_2019 maps STEP PMI onto STL but is blocked.)
+- How is the governing tolerancing standard (ASME Y14.5 vs ISO GPS, and edition) declared in the input? (QIF traceability has an "adopted standard" field;
+  JT signalled it only through notes until edition 3 per white_2020.)
+- Which semantic errors in a supplied definition must be detected before inspection planning? (chen_2024 classes; frechette_2013 conformance testing.)
 - How reliable is characteristic extraction from raster drawings, and how are extracted dimensions associated with model features?
 
-Saturation: not saturated.
-Evidence: in the seed pass most queries still returned new relevant items (roughly 22 included reads out of about 30 distinct queries/steps;
-the PMC and OpenAlex dissertation queries each yielded several new leads). Estimate: well under half of the seed-level material collected.
+Saturation: not saturated (estimate after snowball: about 60–70 % of reachable English-language material).
+Evidence: snowball pass ran about 34 distinct queries/steps (log 2026-11-09). Of the last ten steps, six still yielded a new relevant item
+(Hedberg 2019 dataset, Mohammed 2023, Chen 2024, Unicode RP, Maupou 2024, Hallmann 2019 blocked) and four returned nothing new
+(Quintana 2012 copies, JAMDSM 2025, general-tolerance query, bill-of-characteristics query) — about 60 % new, well above the 10 % threshold.
+Forward citations of the core NIST papers are dominated by digital-twin/digital-thread work outside this area, so citation snowballing is thinning,
+but keyword queries on tessellated nominals and drawing inputs still surface new primary items.
 
 Terminology (with original-language terms):
 - MBD (model-based definition), MBE (model-based enterprise), digital thread, TDP (technical data package), 3D master, 3Di PDF.
@@ -62,6 +84,14 @@ Terminology (with original-language terms):
 - German: zeichnungslose Produktdokumentation (ZPD), vereinfachte Zeichnung, 3D-Master, Stammdatenblatt.
 - Finnish: mallipohjainen tuotemäärittely (MBD).
 - Chinese: 技术产品文件 数字化产品定义数据通则 (TPD — digital product definition data practices).
+- Tessellation: STL (ASCII/binary), 3MF (OPC package, triangle sets, positive fill rule), AMF (curved triangles, recursive subdivision),
+  tessellated_shape_representation, structured tessellated geometry, geometric_link, chordal / angular deviation, levels of detail, watertight.
+- Validation: geometric validation properties, COPS (cloud of points), tessellated validation properties, derivative-model equivalence, LOTAR.
+- PDF: PDF 2.0, PDF/E-1, PDF/A-4e, U3D (CLOD mesh), PRC, 3D annotation, 3Di PDF.
+- Drawings: ISO 128 (lines, views, sections), ISO 129-1 (presentation of dimensions; property indicator, textual instruction), ASME Y14.100, DXF group codes.
+- AM definition (ASME Y14.46): bounded surface / volume region indicator, build direction, free zone, track path, support exclusion area, material transition.
+- Quality of definition: semantic representation error (SRE), Bill of Characteristics (BoC), atomic test case, PMI Unicode string.
+- Slovak (catalogue abstracts): indikátor vlastnosti (property indicator), textová inštrukcia (textual instruction).
 
 ## L2 topic digests
 
@@ -109,12 +139,45 @@ Terminology (with original-language terms):
 - Persistent identifiers and traceability: rp-cross-domain-exchange-downstream_caxif_2026, requirements-design-manufacturing-inspection_hedberg_2022, morse_2016.
 - Query-based interoperability: geometric-interoperability-queries_hoffmann_2014; related review standardizing-specification-verification-exchange_srinivasan_2008 (PW).
 
-## Leads for the snowball pass
-- NIST GCR 15-998 and GCR 15-999 (PMI project reports 2 and 3); NIST GCR 16-003; NIST TN 1820 (MBE Summit 2013); NISTIR 8102 (QIF end-to-end demo).
-- Kwon et al. 2020 Adv. Eng. Inform. (PMC13189002; fusing as-designed and as-inspected data via knowledge graphs, QIF + AP242).
-- Frechette, Jones, Fischer 2013 Procedia CIRP 10:211-215 (strategy for testing conformance to GD&T standards); Kindrick et al. (STEP conformance testing).
-- Quintana et al. 2012 Computers in Industry doi:10.1016/j.compind.2011.10.003; Ramnath et al. 2020 IJCIM doi:10.1080/0951192x.2020.1718760 (CAD geometry and PMI interoperability, closed).
-- Scheibel et al. 2021 (dimension extraction from drawings for QC); arXiv 2505.01530 (drawing parsing).
-- Minho 2024 MSc thesis on QIF elementary geometries (pt, hdl:1822/101353); KTH/LiU/Purdue MSc theses on MBD.
-- CAx-IF Persistent IDs RP v1.8; Supplemental Geometry RP; Tessellated 3D Geometry RP; Geometric Validation Properties RP.
-- OpenAlex forward citations of hedberg_2016, quintana_2010 and lipman_2020.
+### Tessellated-only nominals and tolerances on meshes (snowball)
+- Format specifications: 3mf-core-specification_3mfc_2025 (free, BSD-2-Clause; ISO edition iso-iec-25422_iso_2025, PW), stl-format-description_loc_2025,
+  iso-astm-52915_iso_2020 (AMF; designation only per § 4.4), AP242 tessellation in rp-tessellated-3d-geometry_caxif_2024.
+- What each carries, as stated: STL — facets and normals only, no units or metadata; 3MF — explicit unit, manifold meshes, triangle sets, no PMI;
+  AMF — curved triangles and a single whole-part tolerance value, GD&T listed as possible future content (lipman_2015);
+  AP242 — tessellated faces may keep a geometric_link to exact surfaces, but semantic PMI "shall only be used when exchanging exact geometry" (CAx-IF PMI RP § 3.4).
+- Comparisons: mbe-concepts-additive-manufacturing_lipman_2015, geometric-models-standards-am-survey_xiao_2016; blocked: gdt-pmi-mapping-step-stl_hallmann_2019,
+  tolerancing-from-stl-data_leirmo_2020.
+- AM-specific characteristics in the definition: asme-y14-46_asme_2022 (PW; public TOC).
+
+### Translation validation and archiving (snowball)
+- Measured PMI loss per derivative format: pmi-ctc-validation-report2_cheney_2015; CAD capability: pmi-ftc-verification-report3_cheney_2015;
+  test strategy: gdt-conformance-testing-strategy_frechette_2013.
+- In-file checks: rp-geometric-validation-properties_caxif_2024 (centroid, volume, area, COPS), tessellated validation properties (rp-tessellated-3d-geometry_caxif_2024).
+- Archiving: en-9300-lotar_asd_2024 (PW; parts 110/120/121), preserving-cad_ball_2013.
+- Supporting AP242 practices: rp-supplemental-geometry_caxif_2025, rp-alternative-shapes_caxif_2025, rp-pmi-unicode-strings_caxif_2023;
+  semantic-gdt-step-ap242-robotic_mohammed_2023 (Unicode-string vs standard-entity routes).
+
+### 3D PDF stack (snowball)
+- iso-32000-2_iso_2020 (BW), iso-24517-1_iso_2008 (PW; LoC reports little use, PDF/A-4e successor held by P0-11), u3d-universal-3d-file-format_ecma_2007 (free), iso-14739-1_iso_2014 (PRC, seed).
+
+### Drawing practice, vector drawings and extraction (snowball)
+- Practice standards (PW): iso-128-series_iso_2022, iso-129-1_iso_2018, asme-y14-100_asme_2017; model organisation asme-y14-47_asme_2023.
+- Vector formats: dxf-format-description_loc_2024 (vendor-maintained spec excluded as commercial documentation).
+- Extraction: dimension-requirements-drawings-qc_scheibel_2021 (vector PDF, clustering), parsing-engineering-drawings-donut_khan_2025 (nine annotation classes),
+  raster-drawing-digitisation-legacy-parts_maupou_2024 (raster legacy drawings); blocked: drawing-ambiguities-reverse-engineering_company_2024.
+- Numbers as stated: recall 0.82–0.93 per drawing (scheibel_2021); F1 97.3 % on crops (khan_2025); 67 % complete dimension sets (maupou_2024).
+
+### Characteristic lists and definition quality (snowball)
+- QIF Bill of Characteristics, inspection scope/mode and adopted-standard traceability: qif-end-to-end-demo-imts_huang_2016.
+- Semantic error classes in MBD PMI: pmi-semantic-representation-errors-ontology_chen_2024.
+- Standards mix for an automated machine–inspect cell: open-standards-flexible-manufacturing-mbe_white_2020.
+- Public test data: design-manufacturing-inspection-data-assembly_hedberg_2019 (MBD + QIF FAI results).
+
+## Leads for the next passes
+- Manual downloads (free to read, bot-walled): tolerancing-from-stl-data_leirmo_2020 (NTNU/NVA), drawing-ambiguities-reverse-engineering_company_2024 (T&F, RiuNet),
+  doi:10.1016/j.measen.2024.101495 (GD&T transfer CAD to metrology software, OA), goher_2021 (seed).
+- Gap fill: ISO 10303-28 / -3001 (AP242 XML), AP203/AP214 status, DIN SPEC 91383 (JT IAP), ASME Y14.41.1, ISO 16792 revision, Y14.36 / ISO 21920 indications;
+  NIST SMS Test Bed TDP repository (other public MBD parts); CAx-IF PMI Unicode RP Revision J examples; EPDE 2019 MBD paper (Bournemouth eprints, check terms).
+- Language sweep: JAMA/JSME MBD practice (J-STAGE works without walls; Chen et al. JAMDSM papers are Chinese-authored), GB/T 46849-2025 and GB/T 24734 revision,
+  GOST 2.052, VDA 4953 public summaries, French AFNOR/BNAE MBD guides, Korean KS B ISO 16792.
+- Not pursued (excluded): CAx-IF Persistent IDs RP (ip-restricted), NIST GCR 16-003 and 15-1009 (commercial kernel internals), NIST TN 1820 and MBE Summit 2024 slides (notices).

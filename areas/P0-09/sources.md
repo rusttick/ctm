@@ -286,37 +286,6 @@
 - follow-up: Illemann et al. DIR 2015, ECNDT 2018, iCT 2018 (NDT.net, BW); Neugebauer et al. 2007 tm 74:565 (calotte cube);
   Bircher et al. iCT 2019 multi-sphere standards (NDT.net).
 
-### multi-material-acceptance-testing-ct_borgesdeoliveira_2021
-- cite: Borges de Oliveira, F. (2021). Multi-Material Acceptance Testing for Computed Tomography-Based Coordinate Measurement Systems. Dissertation, TU Braunschweig; PTB-Bericht F-66, Physikalisch-Technische Bundesanstalt, Braunschweig. ISBN 978-3-95606-562-0. doi:10.7795/110.20210517
-- lang: en (German Kurzfassung included)
-- type: thesis-phd
-- tier: T1 (PTB report series; also a doctoral thesis)
-- copyright: FR
-- read-copy: https://oar.ptb.de/files/download/110.20210517.pdf (PTB Open Access Repository)
-- found: 2026-11-08 WebSearch "oar.ptb.de computed tomography reference standard hole plate multi-material dimensional"
-- areas: P0-09, P0-07, P0-08
-- summary: Proposes a multi-material (MuMat) acceptance test for CT coordinate measuring systems, extending the ISO 10360
-  probing-error (P) and length-measurement-error (E) concepts, and builds twelve calibrated standards to verify it:
-  compound test spheres of two bonded hemispheres and two-part hole cubes, each in multi- and mono-material versions.
-  Defines classes of attenuation-coefficient ratio and three measurement situations (mono-, inter-, in-material).
-- concepts: MuMat P-test and E-test; compound sphere (two polished 9/16 in hemispheres glued with high-stability epoxy);
-  attenuation-coefficient ratio classes low (<= 0.2), low-moderate, moderate, moderate-high, high (0.8-1);
-  mono-material vs inter-material vs in-material measurands; multi-material hole cube (MM-HC); decision matrix for material
-  selection (attenuation, cost, delivery time, surface/geometry quality, homogeneity, lead content).
-- materials/conditions: spheres in Si3N4, Al2O3 and lead-free optical glass N-SF6 (pairings Al2O3/Si3N4, Si3N4/N-SF6,
-  Al2O3/N-SF6 plus mono-material references); Ti, ZrO2 and SF6 considered as third material; glue gap between halves
-  50-150 µm (optical check); hole cubes in Al, Ti and CFRP-reinforced SiC combinations (see also reiter 2018);
-  example: at 150 kV unfiltered, Si3N4/Al2O3 ratio about 0.9; N-SF6 and Al2O3 attenuate 2.3x and 1.1x Si3N4 (as stated);
-  more extreme pairs (steel/PEEK etc.) by simulation only.
-- reported-results: Multi-material influence found on both P- and E-test results; proposed test judged suitable for
-  multi-material performance verification (as stated). Lead-containing material (grained form) caused local surface offsets
-  in preliminary tests.
-- stated-limitations: one half of a hole cube shifted relative to the other, presumably in transport, requiring
-  re-calibration (dedicated transport case recommended); imperfect manufacture of the Ti/Ti cube degraded tactile and CT
-  results; calibration uncertainty is a main contributor to test-value uncertainty (measuring in several orientations
-  suggested); only a limited range of material combinations; validity across the measurement volume not verified.
-- follow-up: PTB multi-material probing and length tests at iCT 2017 (NDT.net); hermanek 2017 gap standards; ISO 10360-11 (P0-07).
-
 ### cast-freeform-reference-standard_bartscher_2011
 - cite: Bartscher, M.; Ehrig, K.; Staude, A.; Goebbels, J.; Neuschaefer-Rube, U. (2011). Application of an industrial CT reference standard for cast freeform shaped workpieces. International Symposium on Digital Industrial Radiology and Computed Tomography (DIR 2011), Berlin, paper We.4.3.
 - lang: en
@@ -675,28 +644,3 @@
   sphere affected about 0.6 % of the hemisphere area and is excluded by the D95% dispersion measure (as stated).
 - stated-limitations: slides; numbers shown graphically.
 
-### rueckfuehrung-koordinatenmessgeraete_jusko_2007
-- cite: Jusko, O.; Neugebauer, M. (2007). Grundlagen der Rückführung von Koordinatenmessgeräten. PTB-Mitteilungen 117(4):354–362 (theme issue Koordinatenmesstechnik).
-- title-orig: Grundlagen der Rückführung von Koordinatenmessgeräten (English: Fundamentals of the traceability of coordinate measuring machines)
-- lang: de
-- type: report (NMI journal article)
-- tier: T1
-- copyright: FR
-- read-copy: https://oar.ptb.de/files/download/310.20070499.pdf (PTB Open Access Repository; whole issue, local library/rueckfuehrung-koordinatenmessgeraete_jusko_2007.txt)
-- found: 2026-11-08 WebSearch "PTB-Mitteilungen Computertomografie Koordinatenmesstechnik Prüfkörper Kalottenwürfel Lochplatte pdf"
-- areas: P0-09, P0-06
-- summary: PTB overview of CMM traceability through calibrated reference standards (Prüfkörper, Normale), from 1D to 3D and
-  micro artefacts: full spheres and rings, step gauges (Stufenendmaß), ball bars (Kugelstab, including a dismountable
-  ball-bar design calibrated element by element), ball plates and hole plates (Kugel-/Lochplatte), sphere polyhedra
-  (Kugelwürfel, Kugeltetraeder) of Zerodur plate or CFRP rods, contour standards, multi-wave form standards, and micro
-  artefacts (micro contour standards, micro calotte cube) with "cooperative" surfaces for tactile, optical and X-ray sensing.
-- concepts: Bezugsnormal (reference standard); Umschlagverfahren (reversal method) simplified by two-sided probing of ball
-  plates; calibration of sphere polyhedra from 1D distance measurements using geometric constraints; CMM tests over at least
-  66 % of the space diagonal (VDI/VDE 2617).
-- materials/conditions: step gauges of cylindrical end gauges fixed by thermal press-fit in a carrier, monolithic, or wrung
-  gauge blocks, 100-2500 mm; ball plate carrier e.g. of glass ceramic with balls set in bores; micro artefacts by wire and
-  sink EDM or diamond turning.
-- reported-results: Sphere form deviation typically below 50 nm (full spheres can be treated as ideal at CMM uncertainty
-  > 0.5 µm); step gauge calibration U = 0.1 µm + 0.5·L (L in m, as printed); ball/hole plate U = 0.5 µm; micro contour standard
-  comparisons agreed partly better than 1 µm (as stated). 3D standards less widespread due to cost and handling.
-- stated-limitations: overview article; CT treated only briefly.

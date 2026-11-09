@@ -1,71 +1,84 @@
 # P0-01 — FAI processes across industries — digest
 
-pass-state: snowball in-progress since 2026-11-09 (P0-01-snowball)
-progress: 16 new entries so far (APQP/PPAP, FAA PMA/PC orders, medical IQ/OQ/PQ thesis, ISO 11607-2, EN 9103, EN 9162, NPR 8735.2C, Textron QA-SP52, RG 1.164, NISTIR 7749, NAVSEA S9074 welding first article, castings sampling column); remaining: semiconductor, IPC designations, AM (FDA AM guidance, ISO/ASTM 52920 designation), DLAD/DFARS, FTA rail, DoD FAI DID, NATO AQAP, OpenAlex forward cites of remaining seed items.
+pass-state: snowball complete 2026-11-09
+progress: snowball finished with 24 new entries (55 total), 1 new exclusion; next passes: language sweep, gap fill (see L3 gaps).
 
 ## L3 overview
 
-### Scope covered in the seed pass
-- Aerospace (IAQG 9102 family, 9100, 9145), defence procurement (US FAR first article approval, prime-contractor guidance, DoD model-based FAI),
-  automotive (AIAG PPAP, IATF 16949 and FAQ; VDA Band 2 is recorded by P0-05), medical devices (US QMSR, ISO 13485),
-  nuclear (NRC commercial-grade dedication), energy (wind-turbine installation FAI), nuclear-security product realisation (model-based vs drawing-based FAI),
-  rail (ISO 22163), space (ECSS-Q-ST-20C), generic QMS (ISO 9001), electronics/PCBA, composites, injection moulding (per cavity),
-  plus regional systems: Japan (SJAC 9102), China (首件鉴定 / 首件检验), Russia (qualification tests of the first industrial lot), Ukraine (electronics FAI).
-- 31 entries: 15 standards/regulations (9 PW, 6 free), 3 free regulator/standard-owner interpretations, 4 company/institution guidance documents,
-  7 journal/conference papers (4 read in full, 3 abstract only), 1 thesis, 1 encyclopaedia page.
+### Scope covered (seed 2026-11-08 + snowball 2026-11-09)
+- Seed: aerospace (IAQG 9102 family, 9100, 9145), defence procurement (FAR 9.3, prime guidance, DoD model-based FAI), automotive (PPAP, IATF 16949), medical (QMSR, ISO 13485),
+  nuclear (NRC CGD), energy (wind), rail (ISO 22163), space (ECSS-Q-ST-20C), ISO 9001, electronics/PCBA, composites, injection moulding, plus Japan, China, Russia, Ukraine.
+- Snowball added 24 entries: civil-aviation authority conformity (FAA 8110.42D, 8110.119, 8120.22B); US space PRR/GMIP (NPR 8735.2C); defence spares FAT (DLAD 9.3); NATO AQAP-2110 (no FAI clause);
+  a second prime-contractor FAI instruction (Textron QA-SP52); IAQG 9103 key characteristics and 9162 operator self-verification; nuclear RG 1.164 (citation level, text BW);
+  medical/packaging IQ/OQ/PQ (Guerra thesis, ISO 11607-2, FDA AM guidance); AM qualification (FDA AM, Serbian defence AM framework; NASA-STD-6030 cross-referenced to P0-10);
+  shipbuilding (NAVSEA S9074 robotic-weld first article test, snippets only); castings (trade column; SFSA white paper BW); semiconductor (copy-exactly, abstract only);
+  US transit rolling stock (1976 UMTA/JPL QA guideline); model-based FAI (NISTIR 7749); APQP/PPAP (Pop 2018, Rudolf 2022, Alvarado 2026, Rosa 2025 PhD with PPAP-E);
+  change management and revalidation (Bergs 2020).
+- Totals after snowball: 55 entries (31 seed + 24 snowball).
 
 ### Topics (details in L2 below)
 1. What FAI is and is not (definitions across sectors).
 2. When FAI is triggered and when it is repeated (full vs partial/delta).
 3. Process steps (planning, production of the first article, evaluation, nonconformance loop, approval).
-4. Required records and report content (forms, fields, characteristic accountability, retention).
-5. How results are recorded (variables vs attributes, multiple characteristics, automated-inspection reports, measurement method and uncertainty).
+4. Required records and report content.
+5. How results are recorded and measurement-method requirements.
 6. Per-cavity, per-tool, per-line and per-site practice.
-7. Sector analogues where the term "FAI" is not used (medical process validation, nuclear dedication, space MIPs/MRR, Russian qualification tests, IATF layout inspection).
-8. Digital / model-based FAI (DPD characteristics, QIF, SysML, model-based data sets).
+7. Sector analogues where the term "FAI" is not used.
+8. Digital / model-based FAI.
+9. (snowball) Authority conformity inspection vs supplier FAI, risk-based substitution and waivers.
+10. (snowball) Process qualification (IQ/OQ/PQ, preproduction article, frozen process) as the FAI analogue for processes whose output cannot be fully inspected.
 
 ### Coverage and gaps
-- Primary texts read in full or near-full for free: SJAC 9102C draft (Rev C requirements), EN 9102:2024 preview (scope, definitions), FAR 9.3, QMSR, ECSS-Q-ST-20C,
-  IATF FAQ, NRC IP 43004, JAQG 9102 FAQ.
-- Paywalled primary texts not read: AS9102C, EN 9102 body, AIAG PPAP, IATF 16949, ISO 13485, ISO 22163, EN 9145, EN 9100, ISO 9001.
-- Gaps for later passes:
-  - IAQG SCMH 3.2 Rev C guidance (registration wall) and IAQG public pages (bot wall).
-  - AS9103 / EN 9103 key characteristics; AS9145 detail; NADCAP / special-process links.
-  - Medical: GHTF/SG3/N99-10 process validation (bot wall); IQ/OQ/PQ literature; injection-moulding per-cavity validation in medical devices.
-  - Defence: DLA ASSIST DIDs for FAI (legacy DI-T-4901/4902; new MBQ FAI DID), DFARS/DLAD first article provisions, AFMCI 23-110 (bot wall), NATO AQAP-2110 and related.
-  - Energy: API Spec Q1/Q2 and oil-and-gas product qualification; ASME NQA-1; EPRI dedication guidance (likely RW/PW); power-generation and turbine-part FAI.
-  - Rail: IRIS FAI guideline (likely RW via IRIS portal); EN 15085; US transit FTA/APTA first article practice.
-  - Other sectors not yet searched: shipbuilding/marine, electronics IPC (IPC-A-610 / J-STD first article), castings and forgings (first-article layout for castings),
-    additive manufacturing qualification (first article for AM builds), consumer goods, semiconductor equipment, pharmaceutical packaging, firearms.
-  - Languages: German (Erstmusterprüfung, Erstmusterprüfbericht, EMPB, Bemusterung), French (inspection premier article, échantillons initiaux),
-    Chinese (首件检验 GB/T and HB standards, GJB 908A), Japanese (初回製品検査, 初品検査), Korean (초도품검사, 초도생산품), Russian (установочная серия, квалификационные испытания),
-    Polish, Czech, Spanish (inspección de primer artículo), Portuguese (inspeção do primeiro artigo; PPAP theses), Italian.
-  - Doctoral theses on FAI are absent from the seed results; only master-level theses were found (several in Nordic, Slavic and Portuguese repositories).
+- Free primary texts read in this pass: FAA 8110.42D, 8110.119, 8120.22B; NPR 8735.2C; DLAD 9.3; AQAP-2110 (Czech parallel text); FDA AM guidance; UMTA/JPL 1976 guideline; NASA-STD-6030 (via P0-10 text);
+  free previews of EN 9103:2023 and ISO 11607-2:2019.
+- Still paywalled or walled (new in this pass): EN 9103, EN 9162, ISO 11607-2 (PW); RG 1.164 full text (nrc.gov BW); SFSA casting first-article white paper (BW); FTA procurement manual 2026 (BW);
+  Polyte 2026 SSRN practitioner study on FAIR/PPAP documentation failures (BW); MATEC Pop 2018 PDF (BW); NAVSEA S9074 navy-hosted copy (navsea.navy.mil BW).
+- Gaps remaining after snowball:
+  - Russian GOST 15.309 / qualification tests: Russian catalogue sites refused connections; only mirrors found (not used) -> language sweep.
+  - GJB 908A: whether a 2024 edition exists is unconfirmed; Chinese FAI journal papers are closed (cqvip).
+  - DoD FAI DID (MBQ) status after 2024 and DI-NDTI-80809B text (ASSIST) not checked; DFARS 209.3 not read.
+  - Shipbuilding beyond the robotic-weld first article test; classification-society type approval not searched.
+  - Semiconductor equipment: no first-article source found; SEMI standards seen cover safety/power only.
+  - Electronics: IPC standards are recorded by P0-10 (designation only); no free electronics FAI standard text exists in the corpus.
+  - Oil and gas (API Q1/Q2, API 20-series), ASME NQA-1, EPRI dedication guides: not searched in this pass.
+  - Language sweep (de, fr, zh, ja, ko, ru, es, pt, pl, cs, it) not started; OpenAlex screening surfaced closed de/es/ru/zh FAI theses and articles listed in the log as leads.
 
 ### Open questions (for later passes, not answered here)
-- Whether the published SJAC 9102C and AS9102C differ from the 2023 SJAC public-comment draft read here.
-- How sectors define the number of first articles (one representative item vs "usually six pieces" in PPAP vs one per cavity) — sources state different conventions.
-- How automated inspection outputs (e.g. CMM or volumetric reports) are accepted as FAI evidence beyond the 9102 rule that attached reports must be traceable
-  to characteristic numbers and directly comparable to the design characteristic.
-- How measurement uncertainty is expected to be stated in an FAI record (9102C draft only advises considering accuracy ratio and uncertainty when choosing a method).
-- Status of the DoD model-based FAI DID after 2024.
+- Seed questions remain open (published 9102C vs draft; number of first articles; acceptance of automated/volumetric reports; how uncertainty is stated in FAI records; MBQ DID status).
+- Sources disagree on whether product-specific inspection fixtures may be used for FAI: EN 9102 lists designed tooling (check fixtures, CMM programs) as something FAI validates,
+  while one prime instruction forbids special inspection tooling as the FAI medium (supplier-fai-instruction-qa-sp52_textron_2018) — recorded, not resolved.
+- Production-lapse thresholds differ by source: 2 years (9102, Textron), 90 days for an additional first-article sample (DLAD), contract-defined (FAR).
+- How a frozen-process concept (NASA QPP, copy-exactly, validated parameter window) maps onto 9102 partial-FAI rules is not stated by any source read.
 
 ### Saturation state
-- Not saturated. Seed pass only; most of the last ten queries still returned new and relevant material (new sectors or new regional systems),
-  so the new-item rate is well above 10 %.
+- Not saturated overall; the English-language snowball is approaching saturation.
+- Evidence (last ten distinct steps of this pass, from the log): semiconductor WebSearch 0 new; OpenAlex "copy exactly" 1 marginal of 15; IPC grep 0 (dup); DLAD 1; FTA 0 (blocked);
+  AQAP 1 (no FAI clause); OpenAlex backward refs of three seed papers 0 of 27; "first article" + "production readiness" 1 of 15; OpenAlex FAI query results 51-100: 0 included (1 excluded, 1 blocked);
+  results 101-150: 2 of 50; results 151-200: 1 of 50.
+  Over the OpenAlex query pages the new-and-relevant rate fell to about 2-4 % per page; targeted sector queries still yield one primary document each, mostly regulator or agency texts,
+  so the overall new-item rate across the last ten steps is roughly 5-10 %.
+- Crossref/OpenAlex citation graphs of FAI papers are thin (most seed papers have 0-14 citing works and few deposited references), so snowballing yields less than keyword and sector searches.
 
 ### Terminology (original-language terms collected)
-- en: first article inspection (FAI), FAI report (FAIR), first article test (FAT), first article approval, partial/delta FAI, full FAI, baseline part number,
+- en (additions this pass): conformity inspection, request for conformity, first article conformity, first article test (FAT), FAT waiver, proven source, first article exhibit,
+  manufacturing standard, production readiness review (PRR), government mandatory inspection point (GMIP), insight vs oversight, acceptance data package (ADP),
+  preproduction article, AM readiness review (AMRR), qualified part process (QPP), qualified material process (QMP), part production plan (PPP), installation/operational/performance qualification (IQ/OQ/PQ),
+  revalidation, worst-case (OQ) runs, key characteristic (KC), substitute KC, operator self-verification, quality readiness level (QRL), PPAP-E, copy exactly, process freeze,
+  first-sample approval (castings), full layout, scribed casting, soundness level, robotic-weld first article test, buyer vs producer FAI, first end item.
+- es: control y validación dimensional, piezas de preproducción, Estándar de Inspección de Producto (EIP), calibrador GO/NO GO, inspección de primer artículo.
+- cs: Požadavky NATO na ověřování kvality při návrhu, vývoji a výrobě (AQAP-2110), zástupce státního ověřování jakosti (ZSOJ = GQAR).
+- de, fr, ja, zh, ru, uk, ko: see seed terms below (unchanged): Erstmusterprüfung, Erstbemusterung, Erstabmusterung, 首件检验, 首件鉴定, 初回製品検査, установочная серия, квалификационные испытания, перевірка першого виробу, 초도품검사.
+- (seed list) en: first article inspection (FAI), FAI report (FAIR), first article test (FAT), first article approval, partial/delta FAI, full FAI, baseline part number,
   ballooned drawing / ballooning, design characteristic, key characteristic, critical characteristic, multiple characteristics, variables data, attribute data,
   designed tooling, digital product definition (DPD), first production run, layout inspection, first-off/last-off validation, production part approval (PPAP), part submission warrant (PSW),
   master sample, significant production run, run-at-rate, production process verification, mandatory inspection point (MIP), end item data package (EIDP),
   manufacturing readiness review (MRR), commercial-grade dedication, source inspection/verification, first mounting inspection (rail).
-- de: Erstmusterprüfung, Erstmuster, Erstmusterprüfbericht, Bemusterung, Vorlagestufen, Produktionsprozess- und Produktfreigabe (PPF), PPF-Bericht, Deckblatt (from search-result snippets and the P0-05 record).
+- de: Erstmusterprüfung, Erstmuster, Erstmusterprüfbericht, Bemusterung, Vorlagestufen, Produktionsprozess- und Produktfreigabe (PPF), PPF-Bericht, Deckblatt.
 - ja: 初回製品検査 (FAI), 初回製品検査報告書 (FAIR), 設計特性, バルーン文書, 部分的 FAI / 全体的 FAI, ベースラインとなる部品番号, 変数データ / 属性データ, 測定の不確かさ.
-- zh: 首件检验 (first-article inspection, civil), 首件鉴定 (first-article qualification, military), 首件鉴定目录, 首件鉴定检验报告, 首件鉴定审查报告, 关键件/重要件, 关键工序, 人机料法环测, 生产技术基线清单.
-- ru: установочная серия, первая промышленная партия, квалификационные испытания, постановка продукции на производство, освоение производства, литера О1.
+- zh: 首件检验, 首件鉴定, 首件鉴定目录, 首件鉴定检验报告, 首件鉴定审查报告, 关键件/重要件, 关键工序, 人机料法环测, 生产技术基线清单.
+- ru: установочная серия, первая промышленная партия, квалификационные испытания, постановка продукции на производство, освоение производства, литера О1, технологический контроль первой детали.
 - uk: перевірка першого виробу, FAI-партія.
-- ko: 초도품검사 (first article inspection, defence), 초도생산품.
+- ko: 초도품검사, 초도생산품.
 
 ## L2 topic digests
 
@@ -154,6 +167,41 @@ progress: 16 new entries so far (APQP/PPAP, FAA PMA/PC orders, medical IQ/OQ/PQ 
 - Characteristic identification by sheet zone or 3D coordinates [first-article-inspection_wikipedia_2026, mfc-quality-fai-guidebook_lockheed_2024].
 - Cross-reference: QIF and AS9102 form schemas are recorded in P0-03 / P0-05.
 
+### Snowball additions to topics 1-8 (2026-11-09)
+- Definitions: FAI verifies a production process is set up to produce conforming hardware and its controlling documents are adequate [transit-vehicle-qa-program-guidelines_witkin_1976];
+  FAI defined via AS9102 for prime flow-down [supplier-fai-instruction-qa-sp52_textron_2018]; authority "conformity inspection" as the civil-aviation analogue
+  [pma-procedures-order-8110-42d_faa_2014, production-approval-procedures-8120-22b_faa_2025]; "first article test" for a robotic welding programme [welding-brazing-qualification-s9074-aq-gib-010-248_navsea_1995];
+  preproduction article that "follows the intent of AS9102" but extends to material internal quality (NASA-STD-6030 AMR-31, recorded in P0-10 as nasa-std-6030-am-requirements-spaceflight_nasa_2021).
+- Triggers: 9102 list repeated by a prime [supplier-fai-instruction-qa-sp52_textron_2018]; DLAD: major data change, lapse > 90 days, change of facility, process, material, drawing, specification or source
+  [dlad-subpart-9-3-first-article_dla_2024]; authority re-inspection on new articles or relocation [production-approval-procedures-8120-22b_faa_2025]; AM revalidation triggers incl. build-prep software,
+  powder reuse, build layout, machine move [am-medical-devices-technical-considerations_fda_2017]; QPP change rules, added machines [nasa-std-6030 in P0-10]; equipment change revalidation (press swap)
+  [injection-moulding-validation-heart-valve-packaging_guerra_2020]; packaging process changes and revalidation clause [iso-11607-2-packaging-process-validation_iso_2019];
+  extent of revalidation by change level [alternative-manufacturing-changes-safety-critical_bergs_2020]; process freeze in fab ramp-up [copy-exactly-ramp-up-strategy_terwiesch_2004].
+- Exemptions and waivers: FAT not applied to reverse-engineered, qualified-product, commercial or data-less items; waiver after delivery within 5 years (3 for critical safety items) with no changes
+  [dlad-subpart-9-3-first-article_dla_2024]; catalogue hardware, COTS, raw stock and FAI within two years exempt [supplier-fai-instruction-qa-sp52_textron_2018];
+  supplier FAI report replaces authority conformity inspection for non-safety-significant parts [pma-streamlined-process_faa_2012]; spot-check conformity once quality system provisionally approved
+  [production-approval-procedures-8120-22b_faa_2025].
+- Process steps: PRR entrance/success criteria incl. GMIPs and agreed acceptance data package [hardware-qa-program-requirements-npr-8735-2c_nasa_2021]; AMRR before first deliverable part [nasa-std-6030 in P0-10];
+  validation protocol, IQ/OQ (2³ worst-case runs)/PQ (3 lots) [injection-moulding-validation-heart-valve-packaging_guerra_2020]; IQ/OQ/PQ for metal AM then part qualification and functional test
+  [am-quality-assurance-framework-defence_zivkovic_2026]; KC seven-stage model incl. trial parts and MSA [en-9103-key-characteristics-variation_asdstan_2023];
+  APQP dimensional validation steps (critical dimensions, fixtures, inspection standard, GRR) [apqp-dimensional-validation-busbar_alvarado_2026];
+  QRL-based selection of part numbers needing expanded PPAP incl. FAI [qradle-quality-readiness-ppap-e_rosa_2025]; castings sample run under normal conditions [casting-sampling-process_charbauski_2020].
+- Records: FAT report in DID DI-NDTI-80809B format with confirmation that production uses the same process and facility; exhibits shipped with drawings used and certs; retention of approved units
+  as manufacturing standard [dlad-subpart-9-3-first-article_dla_2024]; conformity inspection record Form 8100-1 [production-approval-procedures-8120-22b_faa_2025]; FAIR tree across tiers
+  [qradle-quality-readiness-ppap-e_rosa_2025]; FAIR not part of DoD TDPs (2010 workshop finding) [mbe-tdp-requirements_frechette_2011]; material certs to specification, MRB records in FAI package
+  [supplier-fai-instruction-qa-sp52_textron_2018].
+- Measurement: CMM reports for model-defined parts must show points, tolerances and actuals; special inspection tooling not to be the FAI medium [supplier-fai-instruction-qa-sp52_textron_2018];
+  casting dimensional evidence as scribed castings, CMM reports or 3D scans; radiographic soundness levels [casting-sampling-process_charbauski_2020]; CT/micro-CT named as acceptance NDE for AM devices,
+  choice to be documented [am-medical-devices-technical-considerations_fda_2017]; sample sizes 59 / AQL 13-of-163, Cpk/Ppk > 1.33 [injection-moulding-validation-heart-valve-packaging_guerra_2020];
+  %GRR < 10 %, ndc ≥ 5 criteria applied [apqp-dimensional-validation-busbar_alvarado_2026]; MSA within KC management [en-9103-key-characteristics-variation_asdstan_2023].
+- Per-tool / per-site: first item from tooling, jigs and fixtures; NC tapes proven by FAI [transit-vehicle-qa-program-guidelines_witkin_1976]; build-volume placement limits per machine, machine-to-machine
+  differences [am-medical-devices-technical-considerations_fda_2017, am-quality-assurance-framework-defence_zivkovic_2026]; facility relocation [production-approval-procedures-8120-22b_faa_2025, dlad-subpart-9-3-first-article_dla_2024].
+- Independence: operator self-verification programmes (EN 9162) vs 9102 independence [en-9162-operator-self-verification_asdstan_2018]; producer vs buyer FAI [transit-vehicle-qa-program-guidelines_witkin_1976];
+  first-/second-party and government surveillance [hardware-qa-program-requirements-npr-8735-2c_nasa_2021].
+- Sector analogues: nuclear dedication guide [rg-1-164-dedication-commercial-grade-items_nrc_2024]; NATO contract QMS without FAI clause [aqap-2110-quality-design-development-production_nato_2016];
+  APQP in aerospace [apqp-concept-aerospace-industry_pop_2018]; APQP core-tool mapping [ppap-quality-planning-tools_rudolf_2022].
+
 ### Cross-area notes
 - VDA Band 2 (PPF) is recorded in P0-05 as vda2-ppf_vda_2026; its free online PDF is excluded as grey (DRM) in P0-05 and P0-01.
+- NASA-STD-6030 (P0-10), ISO/ASTM AM qualification standards (P0-05, designation only) and IPC standards (P0-10, designation only) are cross-referenced, not duplicated.
 - Report formats (9102 forms, PSW, QIF Results) overlap with P0-05; measurement uncertainty and MSA overlap with P0-06; DPD/MBD overlap with P0-03.

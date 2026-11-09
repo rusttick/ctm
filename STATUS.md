@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-09)
 
-- Phase 0: in progress; B1 and B2 done; B3 launched 2026-11-09.
+- Phase 0: in progress; B1, B2 and B3 done; B4 is next.
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -16,11 +16,11 @@ Pass bound: about 40 sources per area per pass (seed); later passes are bounded 
 Phase 0:
 - [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
-- [>] B3 snowball: B1 areas, plus P0-12 seed
+- [x] B3 snowball: B1 areas, plus P0-12 seed
 - [ ] B4 snowball: B2 areas
 - [ ] B5 language sweeps: B1 areas
 - [ ] B6 language sweeps: B2 areas and P0-12
-- [ ] B7 gap fill: areas not yet saturated, plus the B1 and B2 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-17)
+- [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
 Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.md` are refined first).
@@ -41,6 +41,12 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B2    | P0-09 | 26      | 3        | no (stopped early: walls, not lack of sources) |
 | B2    | P0-10 | 39      | 2        | no        |
 | B2    | P0-11 | 41      | 2        | no        |
+| B3    | P0-01 | +24 → 55 | 1       | no (English snowball near: 5–10 %) |
+| B3    | P0-02 | +35 → 75 | 5 (+1 orchestrator) | literature near; standards no |
+| B3    | P0-03 | +36 → 73 | 6       | no (≈60 % new) |
+| B3    | P0-05 | +22 → 60 | 0       | no (QIF lineage near) |
+| B3    | P0-06 | +33 → 74 | 0       | no (15–20 %) |
+| B3    | P0-12 | 36 (seed) | 8      | no (≈7 % on last checks) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -48,6 +54,10 @@ library 187 MB, clones 106 MB.
 B2 end-of-batch check: no duplicate entries across areas (shared DOIs are follow-up references only);
 two P0-08 log lines named an excluded document class and were reworded by the orchestrator (correction line appended);
 no half-written downloads, every PDF has a `.txt`; library 591 MB, clones 106 MB, data 0.4 MB.
+B3 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
+the orchestrator excluded three earlier entries after B3 findings (P0-02 lu_2011: Huddersfield terms; P0-09 borgesdeoliveira_2021
+and jusko_2007: PTB OAR personal-use rights), removing entries, digest mentions and local copies, with correction lines in the logs;
+library 791 MB, clones 163 MB.
 B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-08 21 of 38, P0-10 22 of 39).
 
 ## Session log
@@ -103,21 +113,25 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - All six B3 agents stopped almost at once on the account spend limit (resets 11:40 New York time); little was written.
   Resume each area per § 13.0.1: in-progress digests resume from their log tail; areas without a pass-state line restart the pass.
 - User decision (2026-11-09): spawn at most 2 subagents at a time. Resume B3 in three waves of 2 (e.g. P0-01 + P0-02, P0-03 + P0-05, P0-06 + P0-12).
+- B3 completed in three waves of 2 agents after the limit reset; end-of-batch steps done (access lists, AREAS with proposed
+  P0-18 to P0-20 and B3 scope additions, guidelines § 4.4 PTB OAR rights check and § 5.1 services).
 - P0-09 left `library/first-intercomparison-ct-dimensional_carmignato_2011` (CT Audit, euspen 2011) for P0-07; pick it up in B4.
 
 ## Next steps
 
-1. B3 is running (six background subagents). If this session ended mid-batch, follow § 13.0.1 recovery.
-2. After B3, run the end-of-batch steps (§ 13), then B4 (snowball of the B2 areas).
+1. Launch B4: snowball pass for P0-04, P0-07, P0-08, P0-09, P0-10, P0-11, in three waves of 2 agents.
+2. After B4, run the end-of-batch steps (§ 13), then B5.
 
-## B3 launch notes
+## B4 launch notes
 
-- Snowball areas: existing files are in `areas/<AREA>/`; agents read them first, follow the `follow-up:` fields and
-  the leads in the digest, and log every snowball step (§ 9.2). Bound: the leads, about 40 new sources at most.
-- OpenAlex anonymous search may be paused; DOI lookups and Crossref `reference` lists are the fallbacks.
-- P0-12 seed: create `areas/P0-12/`; scope line in `AREAS.md`; bound about 40 sources. P0-05 and P0-11 hold related entries
-  (DCC, PDF/A-3, FAIR traceable data, CGPM 2026 Resolution 3); cross-reference them.
-- Remind every agent of the new § 4.4 rules (ASTM/IPC designation only; accepted-manuscript and repository terms).
+- Snowball areas: agents read their existing files first, follow `follow-up:` fields and digest leads, plus the B2 scope additions
+  in `AREAS.md`; log every snowball step (§ 9.2). Bound: the leads, about 40 new sources at most.
+- Remind every agent of § 4.4 (ASTM/IPC and joint ISO/ASTM designation only; repository and accepted-manuscript terms;
+  PTB OAR rights field).
+- P0-07: pick up `library/first-intercomparison-ct-dimensional_carmignato_2011` (CT Audit, euspen 2011) left by P0-09;
+  retry the JIS B 7440-11 preview (JSA webdesk) if after 2026-11-11.
+- P0-07/P0-09: dimensional-artefact DCCs are in P0-12; cross-reference only.
+- P0-10: the thin processes listed in `AREAS.md`; OpenAlex snowball was impossible in B2.
 - Helper scripts go in `<session scratchpad>/<AREA>/`.
 
 ## Open items
@@ -125,4 +139,6 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - Confirm whether the scanner data is a reconstructed volume or projections (user, later).
 - User: optionally fetch the items in `MANUAL_DOWNLOADS.md` and decide on `PAYWALLED.md` purchases or registrations.
 - `uv` shim is broken (not needed for research).
+- User decisions pending: joint ISO/ASTM standards treated as ASTM (designation only)?; may agents read an open-source IPC CFX SDK
+  repository given IPC's AI statement?; Warwick thesis and other "Check terms first" items in `MANUAL_DOWNLOADS.md`.
 - JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07).

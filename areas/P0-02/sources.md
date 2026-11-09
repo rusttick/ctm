@@ -35,18 +35,28 @@
 - follow-up: humienny_2023 (measurand definitions); ISO 1101:2017; ASME Y14.5-2018
 
 ### iso-gps-asme-definitions-measurands_humienny_2023
-- cite: Humienny, Z.; Zdrojewski, P. (2023). ISO GPS and ASME GDT standards – differences and similarities in definitions of measurands. Metrology and Measurement Systems 30(3). doi:10.24425/mms.2023.147954
+- cite: Humienny, Z.; Zdrojewski, P. (2023). ISO GPS and ASME GD&T standards – differences and similarities in definitions of measurands. Metrology and Measurement Systems 30(4):791–808. doi:10.24425/mms.2023.147954
 - lang: en
 - type: journal
 - tier: T1
-- copyright: BW (published open, DOAJ lists CC-BY-SA; journals.pan.pl serves a "verifying browser" page to curl)
-- read-copy: not read; summary from the OpenAlex abstract metadata
+- copyright: OL:CC-BY-NC-ND-4.0 (licence printed on the article; correction 2026-11-09 of the seed's BW/CC-BY-SA note)
+- read-copy: https://www.czasopisma.pan.pl//Content/130314/art12_int_popr.pdf (publisher version via the czasopisma.pan.pl host, which served the PDF to curl on 2026-11-09)
 - found: 2026-11-08 OpenAlex "ASME Y14.5 ISO GPS comparison"
 - areas: P0-02, P0-06
 - summary: Treats geometrical tolerances as measurands and compares how ISO GPS and ASME Y14.5 define them.
   Shows that the two systems often have different default rules and that some identical graphical indications are interpreted differently, while many arrangements are similar.
   Attributes a general tendency to the defaults: ISO's default independency principle versus ASME's Rule #1 (envelope) and default simultaneous requirement.
 - concepts: measurand definition; default rules; independency principle (ISO 8015); Rule #1; simultaneous requirement (ASME) vs separate requirement (ISO default, SIM modifier)
+- details-read 2026-11-09 (full text): case-by-case differences, ISO 1101/5458/14405/2692 vs ASME Y14.5-2018:
+  position — ASME treats repeated features with the same datums and modifiers as a pattern checked simultaneously (SEP REQT to release), ISO treats them independently unless CZ or SIM is added; ISO 5458:2018 requires SZ/CZ/CZR whenever position applies to several features with an unlocked degree of freedom, while ISO 1101:2017 makes SZ optional (an inconsistency the authors note); common datum written A-A in ISO vs a single letter in ASME;
+  coplanar surfaces — ASME profile on surfaces drawn in one plane treats them as one plane, ISO needs CZ;
+  surface profile — ISO zone is the envelope of spheres centred on the theoretically exact surface (rounded at sharp edges), ASME zone is an offset of the true profile (sharp edges kept); ISO UZ with signed offset vs ASME unequally disposed modifier;
+  envelope — ISO applies (E) only when indicated; reproducing ASME Rule #1 in ISO needs GN (minimum circumscribed) plus LS (spherical local size) per ISO 14405-1; identical-looking ± size callouts mean two-point size in ISO; a straightness tolerance on the axis cancels Rule #1 in ASME;
+  roundness — ASME B89.3.1 defaults (minimum radial separation, 50 UPR filter, 0.25 mm tip) vs ISO default minimum-zone reference with no default filter or tip, which ISO 1101 lets the designer state (e.g. CB 0,25-, G50-);
+  perpendicularity of a pin — ISO default toleranced feature is the extracted median line (ISO 17450-3), ASME the axis of the circumscribed cylinder; ISO needs the minimum-circumscribed modifier to match;
+  composite position frames — used in ISO 5458:1988 but no longer defined in ISO GPS; equivalent control via CZ/SZ and stacked indications.
+  Cites a survey (ref 18) of standards used on drawings in US, multinational and Polish companies.
+- concepts (added): CZ, SZ, CZR, SIM, SEP REQT, A-A common datum, GN, LS, CB, G50-, MRS, UPR, extracted median line
 - follow-up: humienny_2021; ISO 8015:2011; ASME Y14.5-2018 §§ on Rule #1 and simultaneous requirements
 
 ### tech-product-documentation-iso-gps-asme_tornincasa_2019
@@ -132,6 +142,7 @@
 - source-of-info: https://normy.normoff.gov.sk/norma/125188/nahlad (STN preview, 16 pp.); https://www.din.de/de/mitwirken/normenausschuesse/natg/veroeffentlichungen/wdc-beuth:din21:258479779/toc-2748285/download (DIN table of contents)
 - purchase: normy.normoff.gov.sk shop (STN EN ISO, English text) or ISO / any national body; price not shown by the API; checked 2026-11-08
 
+- update 2026-11-09 (snowball, edition mapping): edition chain per the STN catalogue: ISO 1101:1983 (national predecessors here STN 01 4401:1981, STN 01 3137:1981) → ISO 1101:2004 (EN ISO 1101:2005) → ISO 1101:2012 + Cor 1:2013 → ISO 1101:2017. The 2017 foreword lists as main changes vs 2012: filtering of the toleranced feature (with a line type for its illustration); tolerancing of associated features; form characteristics specified via reference-feature association and parameter; constraints on the tolerance zone; clarified all-around / all-over rules; zone direction must now be indicated for roundness on revolute surfaces other than cylinders and spheres (e.g. cones); the from–to symbol retired in favour of the between symbol. Previews of withdrawn editions (/norma/118116, /norma/101571) returned 404.
 ### iso-5459-datums-datum-systems_iso_2024
 - cite: ISO 5459:2024 Geometrical product specifications (GPS) — Geometrical tolerancing — Datums and datum systems (3rd edition, status: current; EN ISO 5459:2024; STN EN ISO 5459:2025)
 - copyright: PW
@@ -313,6 +324,7 @@
 - related: replaces Y14.5-2009 and Y14.5M-1994; math companion ASME Y14.5.1-2019; Y14.41 (digital product definition, P0-03); Y14.43 (gauging); Y14.8 (castings, forgings, moulded parts); ISO counterpart is the ISO GPS suite (1101, 5459, 2692, 1660, 5458, 8015, 14405-1)
 - source-of-info: https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing
 - purchase: ASME, PDF or print US$ 320–380 (three tiers shown), checked 2026-11-08
+- update 2026-11-09 (snowball): the ASME product page lists the edition as Y14.5-2018 (R2024), reaffirmed and on stabilized maintenance, replacing Y14.5-2009; it names as 2018 changes model views in many figures, more emphasis on profile for locating surfaces, revised feature-of-size concept, datum references and degrees of freedom, composite position, surface boundary vs axis interpretation, profile, symbols and modifiers, and separate sections for profile, orientation and form (source: https://www.asme.org/products/codes-standards/y145-1994-dimensioning-and-tolerancing via WebFetch).
 
 ### asme-y14-5-1-mathematical-definition_asme_2019
 - cite: ASME Y14.5.1-2019 Mathematical Definition of Dimensioning and Tolerancing Principles (status: current, stabilized maintenance; revision of Y14.5.1M-1994)
@@ -497,21 +509,6 @@
 - source-of-info: https://www.dinmedia.de/de/norm/din-2769/364625893 ; https://www.din.de/de/mitwirken/normenausschuesse/natg/veroeffentlichungen/wdc-beuth:din21:364625893/toc-3416574/download (TOC); https://normy.normoff.gov.sk/api/standard/?name=EN%2022768
 - purchase: DIN Media; price not checked
 
-### gps-design-inspection-integration-category_lu_2011
-- cite: Lu, W. (2011). Modelling the Integration between the Design and Inspection Process of Geometrical Specifications for Digital Manufacturing. Doctoral thesis, University of Huddersfield. https://eprints.hud.ac.uk/id/eprint/14054/
-- lang: en
-- type: thesis-phd
-- tier: T2
-- copyright: FR (repository terms: free access; copies may be reproduced for personal research/study, educational or not-for-profit purposes with credit — a reproduction permission, no extra restriction on use of ideas noted)
-- read-copy: https://eprints.hud.ac.uk/id/eprint/14054/1/wlufinalthesis.pdf (thesis repository)
-- found: 2026-11-08 OpenAlex "GeoSpelling geometrical product specification"
-- areas: P0-02, P1-20
-- summary: Treats GPS geometrical tolerancing (form, orientation, location) as an information-integration problem between specification and verification, since GPS operators/operations are mathematically rigorous but intricately related.
-  Builds a categorical data model (category theory: objects, morphisms, pullbacks for refined relations, functors for queries and query closure) that holds all elements of a tolerance's design and inspection process.
-  Adds knowledge rules for choosing geometrical requirements, tolerance types, datums and DRFs, and for refining specifications; a prototype drawing-indication host was built on a commercial CAD platform (fact only).
-- concepts: next-generation GPS; category theory data model; pullback; functor; specification–verification integration; knowledge rules for tolerance type and datum selection; compliance uncertainty
-- follow-up: Lu et al. 2010 Meas. Sci. Technol. 21:115107 (cylindricity, category theory); Lu et al. 2008 Meas. Sci. Technol. 19:105103 (compliance uncertainty of diameter); Qi et al. categorical models (Huddersfield group)
-
 ### review-tolerance-information-representation-models_qin_2017
 - cite: Qin, Y.; Qi, Q.; Lu, W.; Liu, X.; Scott, P.J.; Jiang, X. (2018). A review of representation models of tolerance information. Int. J. Adv. Manuf. Technol. 95(5-8):2193–2206. doi:10.1007/s00170-017-1352-4
 - lang: en
@@ -607,3 +604,360 @@
   Listed in qin_2017 as a "degree of freedom" / parametric interpretation model.
 - concepts: variational (parametric) tolerance zone; algebraic constraints on face parameters; degrees of freedom of a planar feature
 - follow-up: part II doi:10.1016/S0010-4485(98)00088-X (not looked up)
+
+### iso-21920-1-surface-texture-indication_iso_2021
+- cite: ISO 21920-1:2021 Geometrical product specifications (GPS) — Surface texture: Profile — Part 1: Indication of surface texture (1st edition, status: current; EN ISO 21920-1:2022; STN EN ISO 21920-1:2024 Slovak translation replacing the 2022 English adoption)
+- copyright: PW
+- scope: Rules for indicating profile surface texture requirements in technical product documentation with graphical symbols; population (batch) specifications are left to ISO 18391.
+  Per the preview's contents: three tolerance acceptance rules (maximum-tolerance rule, now the default; 16 % rule; median rule) with a normative checking procedure for the 16 % rule; mandatory vs optional specification elements; minimal vs complete indications (R-, P-, W-parameters referred to evaluation length or section length); control elements in the symbol: tolerance type, S-filter type and nesting index, L-filter type and nesting index, evaluation length, section length and number of sections, F-operator association method and nesting index, extraction method, OR(n) further requirements, manufacturing process, lay and its direction, profile direction, set-up class Scn; placement on drawings; simplified indications, general (default) texture tolerances, restrictive specification, bilateral tolerances, several process stages; annexes on filter symbols, association symbols, unambiguous-specification indications, and changes from earlier documents.
+  The foreword states it cancels and replaces ISO 1302:2002 (technically revised: new specification elements; maximum-tolerance rule becomes the default).
+- governs: meaning of profile roughness/waviness/primary-profile callouts on drawings and models
+- related: replaces ISO 1302:2002 (which replaced ISO 1302:1992, itself following national rules such as STN 01 3144:1980); companions ISO 21920-2:2021 (terms and parameters; replaces ISO 4287, ISO 13565-2/-3, ISO 12085) and ISO 21920-3:2021 (specification operators; replaces ISO 4288); areal counterpart ISO 25178-1; population specs ISO 18391
+- source-of-info: https://normy.normoff.gov.sk/norma/137941/nahlad (STN preview, Slovak, 9 pp.); API records for ISO 21920 and ISO 1302
+- purchase: normy.normoff.gov.sk shop or ISO / any national body; price not shown; checked 2026-11-09
+
+### iso-21920-3-profile-specification-operators_iso_2021
+- cite: ISO 21920-3:2021 Geometrical product specifications (GPS) — Surface texture: Profile — Part 3: Specification operators (1st edition, status: current; EN ISO 21920-3:2022, STN EN ISO 21920-3:2022)
+- copyright: PW
+- scope: The complete specification operator for profile surface texture: which default settings (filters, nesting indices, lengths, number of sections) apply when the callout does not state them.
+  Per the preview's contents: general defaults; defaults keyed to the Nic or Scn indication; defaults for Ra, Rq, Rz, Rp, Rv, Rzx, Rt depending on whether an upper, a lower or bilateral limits are given; defaults for Pt; default attribute values for height, spatial, material-ratio, volume and feature parameters of ISO 21920-2; default units.
+- governs: how an incomplete roughness callout is completed into an unambiguous measurand
+- related: supersedes ISO 4288:1996 (EN ISO 4288:1997); companions ISO 21920-1/-2
+- source-of-info: https://normy.normoff.gov.sk/norma/134735/nahlad (STN preview, English text, 11 pp.)
+- purchase: as above; checked 2026-11-09
+
+### iso-25178-1-areal-surface-texture-indication_iso_2016
+- cite: ISO 25178-1:2016 Geometrical product specifications (GPS) — Surface texture: Areal — Part 1: Indication of surface texture (1st edition, status: current per STN; EN ISO 25178-1:2016)
+- copyright: PW
+- scope: Rules for indicating areal (3D) surface texture requirements in technical product documentation (drawings, specifications, contracts, reports) with graphical symbols.
+  Per the preview's contents: the areal graphical symbol and positions of requirements; tolerance and parameter definition; manufacturing method, lay, machining allowance; orientation of the evaluation area; coordinate system; digital product definition data (ISO 16792); annexes on unambiguous specifications, examples, intersection planes, ISO special specification elements, GPS matrix.
+  Normative references are ISO 1101:2012, ISO 1302:2002, ISO 14406, ISO 16792, ISO 25178-2:2012, ISO 25178-3:2012.
+  The foreword lists the other parts of the series, including part 72 (XML file format x3p) and parts 6, 70, 71, 601 (instruments and measurement standards).
+- governs: meaning of areal texture callouts (S- and V-parameters, S-F and S-L surfaces)
+- related: ISO 25178-2:2021 (terms and areal parameters; replaces the 2012 edition); ISO 25178-3 (specification operators); profile counterpart ISO 21920-1; ISO 25178-72 x3p format overlaps P0-04
+- source-of-info: https://normy.normoff.gov.sk/norma/123559/nahlad (STN preview, English text, 11 pp.)
+- purchase: as above; checked 2026-11-09
+
+### iso-8062-3-castings-general-tolerances_iso_2023
+- cite: ISO 8062-3:2023 Geometrical product specifications (GPS) — Dimensional and geometrical tolerances for moulded parts — Part 3: General dimensional and geometrical tolerances and machining allowances for castings using ± tolerances for indicated dimensions (2nd edition, status: current; EN ISO 8062-3:2023; STN EN ISO 8062-3:2024 Slovak translation)
+- copyright: PW
+- scope: General dimensional and geometrical tolerances and machining-allowance grades for castings of all cast metals and alloys, by any casting process, as delivered to the purchaser per ISO/TS 8062-2; covers general tolerances called up in or near the title block and individual indications; does not apply to 3D CAD models used without indicated dimensions.
+  The introduction calls it a complementary process-specific tolerance standard (ISO 14638 category), touching chain links A and B for size and A–C for distance, and states it is not fully consistent with ISO GPS rules.
+  Changes listed for the 2023 edition: title and scope now say "± tolerances for indicated dimensions"; definitions of draft and external/internal draft values added; new clauses 4–5 with tables 2–6; casting tolerance grade DCTG 16 replaced by DCTG 15wt to clarify the wall-thickness concept; nominal size used in the straightness, flatness, roundness, parallelism, perpendicularity, symmetry and coaxiality tables (8–11) changed; clause on rejection clarified; Cor 1:2009 note added to table A.3; annex E examples revised.
+  Normative references: ISO 129-1, ISO 1101, ISO 1302, ISO 5459, ISO 8062-1, ISO 10135, ISO 10579.
+- governs: default (general) tolerances and machining allowances on cast parts; relevant to FAI of castings where the drawing invokes ISO 8062-3 grades (DCTG, GCTG, RMAG)
+- related: replaces ISO 8062-3:2007 + Cor 1:2009 (which replaced national rules such as STN 01 4470:1972); ISO 8062-1:2007 (vocabulary for moulded parts); ISO/TS 8062-2 (rules); ISO 10135 (drawing indications for moulded parts); prepared with CEN/TC 190 Foundry technology
+- source-of-info: https://normy.normoff.gov.sk/norma/138046/nahlad (STN preview, Slovak, 10 pp.); API record ISO 8062
+- purchase: normy.normoff.gov.sk shop or ISO / any national body; price not shown; checked 2026-11-09
+
+### iso-10135-moulded-parts-drawing-indications_iso_2007
+- cite: ISO 10135:2007 Geometrical product specifications (GPS) — Drawing indications for moulded parts in technical product documentation (TPD) (2nd edition, status: current per STN; EN ISO 10135:2009; STN EN ISO 10135:2009)
+- copyright: PW
+- scope: Rules and conventions for indicating requirements specific to moulded parts (cast, forged, injection-moulded and similar) in technical product documentation, and the shapes and proportions of the graphical symbols used (per the API scope text).
+- governs: callouts for parting lines, draft, mould-side features, ejector marks and similar moulded-part requirements (topic list from the title and scope; the full contents were not seen)
+- related: replaces ISO 10135:1994 "Technical drawings — Simplified representation of moulded, cast and forged parts" (which replaced national STN 01 3230:1985); referenced by ISO 8062-3:2023; vocabulary in ISO 8062-1:2007
+- source-of-info: https://normy.normoff.gov.sk/api/standard/?name=ISO%2010135 (catalogue record; preview /norma/109035/nahlad returned 404)
+- purchase: as above; checked 2026-11-09
+
+### asme-y14-8-castings-forgings-molded-parts_asme_2022
+- cite: ASME Y14.8-2022 Castings, Forgings, and Molded Parts — Engineering Product Definition and Related Documentation Practices (revision of ASME Y14.8-2009 (R2014); status: current; issued 2022-05-20)
+- copyright: PW
+- scope: US practice for defining cast, forged and molded parts on drawings and in product definition data, used together with ASME Y14.5 for dimensioning and tolerancing.
+  Per the public table of contents: separate-requirements vs combined-requirements drawing methods (casting/forging/molding drawing vs machining drawing); as-cast/as-forged/as-molded surfaces; corner and fillet radii; draft (DFT INCL, +DFT, −DFT, match draft, size at specific locations on a drafted feature); flash extension; ejector pin marks; mold line dimensions and circular mold lines; full feature modifier; die closure; mismatch; parting lines and parting-line symbols (all around / all over this side of parting line); forging plane; grain direction; wall thickness as a refinement of profile of a surface; datum targets, equalizing datums, movable datum target simulators, machined datum features located from cast datum features, machine centres as datum axis, effect of draft and parting line on datums; sample notes and drawings; former practices (movable target symbol, end-item method).
+- governs: interpretation of process-specific callouts and datum schemes on cast, forged and molded parts (raw-part FAI)
+- related: earlier editions ASME Y14.8-2009 (R2014) and ASME Y14.8M-1996 (historical); ISO counterparts ISO 10135 (indications) and ISO 8062 series (tolerances); asme-y14-5 entry
+- source-of-info: https://www.asme.org/getmedia/66e78541-4fb5-48b2-a75b-0d4dfb81eefc/Table-of-Contents_Y14-8_2022.pdf (ASME public front matter and contents, 6 pp.); edition history from retailer listings found by WebSearch
+- purchase: ASME / national retailers; price not checked; checked 2026-11-09
+
+### asme-y14-5-dimensioning-tolerancing_asme_2009
+- cite: ASME Y14.5-2009 Dimensioning and Tolerancing — Engineering Drawing and Related Documentation Practices (revision of ASME Y14.5M-1994 (R2004); status: superseded by ASME Y14.5-2018)
+- copyright: PW
+- scope: The previous US dialect edition, still found on many drawings in circulation.
+  Per the public front matter: sections on scope, definitions and fundamental rules; general tolerancing (direct tolerancing, interpretation of limits, single limits, tolerance accumulation, limits of size, applicability of modifiers on tolerance values and datum references, boundary conditions, angular surfaces, conical and flat tapers, radius, tangent plane, statistical tolerancing); symbology; datum reference frames; form, orientation, location, profile and runout tolerances.
+  Nonmandatory appendices: A "Principal Changes and Improvements" (the edition-to-edition change list vs 1994), B formulas for positional tolerancing, C form, proportion and comparison of symbols (ASME vs ISO symbols), D former practices, E decision diagrams for geometric control.
+  The cover calls it "an international standard".
+- governs: interpretation of drawings made to the 2009 edition; edition mapping 1994 → 2009 (appendix A) and to 2018
+- related: replaces ASME Y14.5M-1994 (R2004), which replaced ANSI Y14.5M-1982, ANSI Y14.5-1973 and USASI Y14.5-1966; lineage begins with the US military standard MIL-STD-8 (1949) and MIL-STD-8A (1953), and a notice to MIL-STD-8C records supersession by ANSI Y14.5 (ANSI webstore listing title, via WebSearch); superseded by asme-y14-5-dimensioning-tolerancing_asme_2018; math companion ASME Y14.5.1M-1994
+- source-of-info: https://asme.org/getmedia/da2ff89e-067b-4160-8e2e-53e6c7da1d3b/17707.pdf (ASME public front matter, 4 pp.); a retailer table of contents at images.techstreet.com was not used
+- purchase: ASME (historical edition) / retailers; price not checked; checked 2026-11-09
+
+### gdt-standards-evolution-1946-1982_arccb_1994
+- cite: US Army Armament Research, Development and Engineering Center, Benét Laboratories (1994). [Comparison of dimensioning and tolerancing standards 1946–1982]. Memorandum report ARCCB-MR-94040, DTIC accession ADA290909. https://apps.dtic.mil/sti/tr/pdf/ADA290909.pdf (exact title and authors not seen)
+- lang: en
+- type: report
+- tier: T2
+- copyright: BW (US government work, PD by origin; apps.dtic.mil returned 403 to curl)
+- read-copy: not read; facts from a WebSearch result summary only
+- found: 2026-11-09 WebSearch "MIL-STD-8C dimensioning tolerancing military standard full text"
+- areas: P0-02
+- summary: Per the search summary, compares symbols and meanings across US dimensioning and tolerancing standards from 1946 to ANSI Y14.5M-1982, including MIL-STD-8B (1959) and MIL-STD-8C (1963), and notes cases where the MIL-STD-8C symbol and meaning equal those of Y14.5M-1982.
+  Directly relevant to reading legacy US drawings (edition mapping), which the B1 scope addition asks for.
+- concepts: legacy dialect editions; MIL-STD-8 series; ASA Y14.5-1957 / USASI Y14.5-1966 / ANSI Y14.5-1973 / ANSI Y14.5M-1982 (lineage as commonly listed)
+- stated-limitations: unknown (not read)
+
+### din-7167-envelope-requirement-without-indication_din_1987
+- cite: DIN 7167:1987-01 Zusammenhang zwischen Maß-, Form- und Parallelitätstoleranzen; Hüllbedingung ohne Zeichnungseintragung (Relationship between tolerances of size, form and parallelism; envelope requirement without individual indication on the drawing) (status: withdrawn)
+- lang: de
+- copyright: PW
+- scope: German legacy rule that made the envelope requirement (Hüllbedingung, Taylor principle) the default for size features on drawings, without any drawing mark; per a search summary of the text, it applies to drawings that do not refer to ISO 8015 (or its German predecessor DIN 2300) in or near the title block.
+  This is the German counterpart of the ASME Rule #1 default, and the opposite of the ISO 8015 independency default; it decides how size and form interact on legacy German drawings.
+- governs: default size–form relation on legacy German drawings (envelope vs independency)
+- related: replaced DIN 7184-1:1972-05; withdrawn with no direct replacement, DIN Media recommends DIN EN ISO 14405-1:2011-04 (modifier (E) for envelope); counterpart principle in iso-8015-gps-fundamentals_iso_2011 (independency default); DIN ISO 8015:1986-06 also withdrawn
+- source-of-info: https://dinmedia.de/en/standard/din-7167/1333468 (WebFetch: titles, status, replaced document, 2 pp.); applicability rule from a WebSearch summary (not verified against the text)
+- purchase: DIN Media, German PDF 36.70 EUR, English 46.10 EUR, checked 2026-11-09
+
+### din-7168-general-tolerances-legacy_din_1991
+- cite: DIN 7168:1991-04 Allgemeintoleranzen; Längen- und Winkelmaße, Form und Lage; Nicht für Neukonstruktionen (General tolerances for linear and angular dimensions and geometrical tolerances; not to be used for new designs) (status: withdrawn)
+- lang: de
+- copyright: PW
+- scope: German national general-tolerance table for linear, angular, form and location tolerances, kept in 1991 only for existing drawings ("not for new designs") after ISO 2768 was adopted as DIN ISO 2768; title-level information only (no abstract on the public page).
+- governs: values of untoleranced dimensions and geometry on legacy German drawings that cite DIN 7168
+- related: replaced DIN 7168-1:1981-05 and DIN 7168-2:1986-07; successor practice DIN ISO 2768-1/-2 (1991), later DIN 2769 and ISO 22081; DIN Media lists 150 citing documents
+- source-of-info: https://www.dinmedia.de/en/standard/din-7168/1676514 (WebFetch)
+- purchase: DIN Media, German PDF 60.10 EUR, English 75.00 EUR, checked 2026-11-09
+
+### din-iso-2768-2-general-geometrical-tolerances_din_1991
+- cite: DIN ISO 2768-2:1991-04 Allgemeintoleranzen; Toleranzen für Form und Lage ohne einzelne Toleranzeintragung; identisch mit ISO 2768-2:1989 (General tolerances; geometrical tolerances for features without individual tolerance indications) (status: withdrawn; DIN Media names DIN EN ISO 22081:2022-10 as replacement)
+- lang: de
+- copyright: PW
+- scope: German adoption of ISO 2768-2:1989. Per the public table of contents: general tolerances for single features (straightness and flatness, roundness, cylindricity) and related features (parallelism, perpendicularity, symmetry, coaxiality, run-out); drawing indications; rejection; annex A on the concept of general geometrical tolerances; annex B further information.
+- governs: default geometrical tolerances (classes H, K, L per ISO 2768-2, class names not seen in the TOC) on drawings that call up ISO 2768 / DIN ISO 2768
+- related: ISO 2768-2:1989 / EN 22768-2:1993 (STN records it as replaced by EN ISO 22081:2021); DIN ISO 2768-1 (linear and angular, also listed withdrawn, edition 1991-06 per a DIN draft); DIN 2769 (seed entry din-2769-general-tolerances_din_2023; a new draft DIN 2769:2026-09 is listed for pre-order, per a WebSearch summary); din-7168-general-tolerances-legacy_din_1991
+- source-of-info: https://www.din.de/de/mitwirken/normenausschuesse/natg/veroeffentlichungen/wdc-beuth:din21:1677248/toc-2398156/download (DIN public table of contents, 1 p.); https://dinmedia.de/en/standard/din-iso-2768-2/1677248 (status via WebSearch summary)
+- purchase: DIN Media; price not checked; 2026-11-09
+
+### asme-y14-5m-dimensioning-tolerancing_asme_1994
+- cite: ASME Y14.5M-1994 (R2004) Dimensioning and Tolerancing (revision of ANSI Y14.5M-1982; status: superseded by ASME Y14.5-2009); math companion ASME Y14.5.1M-1994 Mathematical Definition of Dimensioning and Tolerancing Principles (superseded by Y14.5.1-2019)
+- copyright: PW
+- scope: The US dialect edition behind a large share of legacy drawings and of the first standardised mathematical definition (Y14.5.1M-1994).
+  Front matter (as reported in search results) says the principal changes from 1982 are listed in nonmandatory appendix A; the 2009 edition's appendix A lists the changes from 1994 (asme-y14-5-dimensioning-tolerancing_asme_2009).
+  Edition differences reported only by a practitioner forum (not verified, T4): RFS made the default for tolerances and datum references (RFS symbol no longer required), symmetry tolerance reinstated after its removal in 1982, concentricity defined for axes of coincident surfaces of revolution (RFS only).
+- governs: interpretation of drawings made to the 1994 edition; 1982 → 1994 → 2009 mapping
+- related: lineage MIL-STD-8 (1949) → ASA Y14.5-1957 → USASI Y14.5-1966 → ANSI Y14.5-1973 → ANSI Y14.5M-1982 → ASME Y14.5M-1994 → Y14.5-2009 → Y14.5-2018 (as commonly listed; gdt-standards-evolution-1946-1982_arccb_1994 covers the early part)
+- source-of-info: WebSearch result summaries (ANSI webstore preview title, eng-tips forum thread https://www.eng-tips.com/threads/14-5m-1982-vs-14-m-1994.222236); the ANSI preview PDF returned a bot wall in the seed pass
+- purchase: ASME / retailers (historical edition); price not checked; 2026-11-09
+
+### measurand-iso-gps-verification_frizza_2024
+- cite: Frizza, R.; Balsamo, A. (2024). The measurand in ISO GPS verification. CIRP Annals 73(1):385–388. doi:10.1016/j.cirp.2024.04.063
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (article licence; the INRiM repository cover sheet names the Elsevier user licence, but the item carries its own CC BY licence, which governs per § 4.4)
+- read-copy: https://iris.inrim.it/bitstream/11696/81419/1/2024-07%20CIRP%20Annals%20-%20Measurand%20in%20ISO%20GPS.pdf (INRiM repository; publisher layout)
+- found: 2026-11-09 snowball, forward from iso-gps-asme-definitions-measurands_humienny_2023 (OpenAlex cites:W4392115094)
+- areas: P0-02, P0-06
+- summary: Argues that ISO GPS leaves the derivation of the measurand (a scalar) from a tolerance zone (a portion of space) to the metrologist, which adds definitional uncertainty; ISO 17450-1 gives only two lines on "deviation" for specifications by zone, while ASME Y14.5.1 defines an "actual value" for many tolerances.
+  Classifies ISO GPS tolerances: specification by dimension (size, texture parameters: measurand = deviation of the characteristic from nominal) vs specification by zone (form tolerances with dedicated part standards for roundness, straightness, flatness, cylindricity; all other zone tolerances with no ISO guidance).
+  Proposes a unified measurand: a "gauging zone" identical to the tolerance zone and its datum constraints but of variable width, inflated from zero until it contains the toleranced feature; its final width is the measurand (for profile tolerances, the diameter of the smallest gauging sphere sliding on the reference feature).
+  Extends this to stacked (multiple) tolerances (one measurand each, by independency), patterns per ISO 5458 (gauging zone pattern floating within internal constraints, external constraints to datums applied first) and variable-width zones (an inflation factor times a conventional statistic of the width function, which the authors say should be standardised).
+- concepts: measurand; definitional uncertainty; specification by dimension vs by zone; gauging zone; inflation; actual value (ASME Y14.5.1); specification operator / verification operator / method uncertainty; variable-width tolerance zone
+- inputs/outputs: input is an ISO 1101 / 1660 / 5458 specification and the measured feature; output is a scalar measured value comparable with the tolerance value, or a percentage of tolerance
+- stated-limitations: no proof that the minimum-width solution is unique; conventional statistic for variable-width zones not yet standardised
+- follow-up: Maltauro & Morse 2023, Towards a definition of "Geometric Verification Specifications" within the ISO GPS system, Procedia CIRP 119:339–344; Srinivasan 2001 integrated view of GPS and verification (CAT seminar); Scott 2006 RSm measurand (Meas. Sci. Technol.)
+
+### iso-gps-principles-rules-overview_zupan_2024
+- cite: Zupan, S.; Kunc, R. (2024). Overview of Principles and Rules of Geometrical Product Specifications According to the Current ISO Standards. Strojniški vestnik – Journal of Mechanical Engineering 70(1-2):3–19. doi:10.5545/sv-jme.2023.753
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://www.sv-jme.eu?ns_articles_pdf=/ns_articles/files/ojs30/753/65ba43b273b06.pdf&id=7012 (publisher version)
+- found: 2026-11-09 snowball, forward from iso-gps-asme-same-functional-requirements_humienny_2021 (OpenAlex cites:W3197954186)
+- areas: P0-02
+- summary: Tutorial-style review of the current ISO GPS specification side (verification deliberately left out): organisation of ISO/TC 213 and the matrix model, ISO 8015 principles (invocation, independency, duality, operators, partition), linear and angular size per ISO 14405-1/-2/-3 with modifiers and the envelope requirement (E) needed explicitly because envelope is not implicit in ISO, geometrical tolerances (form, orientation, location, material requirements, runout, profile), datums and degrees of freedom, and other GPS standards (general tolerances, surface texture ISO 21920 profile and ISO 25178 areal, edges ISO 13715:2017).
+  States that frequent revisions over the past 10–15 years and the cost and number of standards make it hard for engineers to stay current, and that point-cloud measurement (optical and laser scanning) is pushing verification standards forward.
+- concepts: ISO GPS matrix; duality principle; independency principle; envelope requirement (E); size modifiers; datum degrees of freedom; general tolerances; edges (ISO 13715)
+- stated-limitations: specification side only; reflects standards current to 2023
+- follow-up: its 26 references (OpenAlex W4391439045)
+
+### gps-verification-additive-manufacturing_moroni_2017
+- cite: Moroni, G.; Petrò, S.; Polini, W. (2017). Geometrical product specification and verification in additive manufacturing. CIRP Annals 66(1):157–160. doi:10.1016/j.cirp.2017.04.043
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-4.0 (accepted manuscript in the Politecnico di Milano repository, licence stated on its cover page)
+- read-copy: https://re.public.polimi.it/bitstream/11311/1029401/9/CIRP%20GA%202017%20GPSVAM.pdf (AAM)
+- found: 2026-11-09 OpenAlex search "Towards a definition of Geometric Verification Specifications ISO GPS" (side hit; snowball step)
+- areas: P0-02, P0-03, P1-12
+- summary: Reviews why ASME GD&T and ISO GPS fall short for additive parts (freeform and topology-optimised shapes, lattices and internal features, graded or multiple materials, build direction and layer effects, machine-readable tolerances through the life cycle), citing Ameta et al. 2015 and Witherell et al. 2016.
+  Proposes a hybrid PMI: standard 3D annotations on the B-rep for mating features plus an enriched voxel model that tags each voxel (layer ID, material ID, mating-surface ID) and holds two voxel sets for the minimum- and maximum-material continua, i.e. a voxel tolerance zone close in meaning to a non-centred surface profile zone.
+  Verification compares a volumetric measurement directly with the volumetric nominal by maximising normalised mutual information (NMI), avoiding surface extraction from the volume.
+- concepts: hybrid PMI; enriched voxel representation; minimum/maximum material continuum; variable tolerance zone; normalised mutual information; volumetric verification
+- inputs/outputs: inputs are a voxelised nominal with tolerance voxel sets and a CT volume; output is an NMI similarity value after registration
+- materials/conditions: simplified bracket made by AM; CT scan at 40 kV, 200 µA, 0.075 s integration, 40.71 µm voxels (a commercial CT system was used, fact only)
+- reported-results: NMI 0.715 between CT and nominal after registration; stiffening branches overlap well, overhanging hinges less (as stated)
+- stated-limitations: data volume of the enriched voxel representation (needs coding); build location and scan direction not addressed; using NMI to state conformity needs further study
+- follow-up: Ameta, Lipman, Moylan, Witherell 2015 J. Mech. Des. 137(11):111401 (role of GD&T in AM, NIST); Witherell, Herron, Ameta 2016 Procedia CIRP 43:339–344; Anselmetti & Pierre 2016 Procedia CIRP 43:220–225 (complementary MMR/LMR writing for complex surfaces)
+
+### geometric-verification-specifications_maltauro_2023
+- cite: Maltauro, M.; Morse, E.P. (2023). Towards a Definition of "Geometric Verification Specifications" Within the ISO GPS System. Procedia CIRP 119:339–344. doi:10.1016/j.procir.2023.03.101
+- lang: en
+- type: conference
+- tier: T2
+- copyright: BW (published under OL:CC-BY-NC-ND; ScienceDirect blocks curl)
+- read-copy: not read; summary from the OpenAlex abstract metadata
+- found: 2026-11-09 snowball, backward from measurand-iso-gps-verification_frizza_2024 (ref 17)
+- areas: P0-02, P0-06
+- summary: Takes the ISO duality principle (verification mirrors specification) and proposes a separate "geometrical verification specification", subordinate to functional and manufacturing specifications, which may evolve as process and inspection knowledge grows; a well-formed one should let any qualified operator perform an appropriate inspection with comparable results across instruments and facilities (per abstract).
+- concepts: duality principle; geometrical verification specification; functional vs manufacturing vs verification specification
+- follow-up: its 11 references (OpenAlex W4383648069); citing works (9)
+
+### gdt-am-pbf-lattices-review_pei_2022
+- cite: Pei, E.; Kabir, I.; Breški, T.; Godec, D.; Nordin, A. (2022). A review of geometric dimensioning and tolerancing (GD&T) of additive manufacturing and powder bed fusion lattices. Progress in Additive Manufacturing 7(6):1297–1305. doi:10.1007/s40964-022-00304-8
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://link.springer.com/content/pdf/10.1007/s40964-022-00304-8.pdf (publisher version)
+- found: 2026-11-09 OpenAlex search "Investigating the role of geometric dimensioning and tolerancing in additive manufacturing" (snowball from moroni_2017 ref 4)
+- areas: P0-02, P0-07
+- summary: Short review of GD&T for additive parts with a focus on powder-bed-fusion lattices.
+  Tabulates which standards address GD&T in general (ASME Y14.5-2018, ISO 1101:2017, ISO 5459, ISO 14405-3, ISO 2692, ISO 5458, ISO 8062, ISO/TS 17863 moveable assemblies, ISO 7083 symbols) vs digital product definition and AM (ASME Y14.41-2019, ASME Y14.46-2017, ISO 16792, ISO 17296-3, ISO/ASTM 52902 test artefacts).
+  Splits lattice tolerancing into size (strut thickness, cell size), form (strut and cell shape), orientation (struts, cells) and position (cells, lattice as a pattern); reports the Total Supplemental Surface (TSS) concept proposed for ASME Y14.46 (a transition surface bounding a lattice region whose allowable variation is specified and verified by CMM, XCT or focus-variation microscopy), and states it does not cover all lattice classes (structured, stochastic, TPMS).
+  Concludes that standardised GD&T artefacts and measurement approaches for lattices and freeform internal features are missing.
+- concepts: lattice GD&T; strut / unit cell tolerances; total supplemental surface (TSS); ASME Y14.46; consolidated parts; internal channels
+- stated-limitations: literature review; limited number of lattice tolerancing studies available
+- follow-up: Ameta, Fox, Witherell 2018 Procedia CIRP 75:69–74 doi:10.1016/j.procir.2018.02.023 (TSS); Praniewicz et al. 2020 Procedia CIRP 92:181–186 doi:10.1016/j.procir.2020.05.182 (registration of optical, CMM and XCT data for supplemental surfaces); Ameta & Witherell 2019 JCISE doi:10.1115/1.4042327 (graded materials); ASME Y14.46 (recorded in P0-03)
+
+### supplemental-surfaces-registration-optical-cmm-xct_praniewicz_2020
+- cite: Praniewicz, M.; Fox, J.; Ameta, G.; Kim, F.; Witherell, P.; Saldana, C. (2020). Exploring Registration of Optical, CMM and XCT for Verification of Supplemental Surfaces to Define AM Lattices: Application to Cylindrical and Spherical Surfaces. Procedia CIRP 92:181–186 (16th CIRP Conference on Computer Aided Tolerancing). doi:10.1016/j.procir.2020.05.182
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=929475 (NIST-hosted copy of the published paper; text layer has overlaid duplicate text, read in part)
+- found: 2026-11-09 WebSearch "nist.gov publications supplemental surfaces lattice tolerancing verification XCT" (backward from gdt-am-pbf-lattices-review_pei_2022 ref 44)
+- areas: P0-02, P0-07, P1-12
+- summary: Applies the ASME Y14.46 theoretical supplemental surface (TSS) idea — an imaginary bounding surface over a lattice region carrying a profile tolerance — to cylindrical and spherical TSS on a laser-PBF lattice, and checks it with focus-variation microscopy (FVM), X-ray CT and a CMM.
+  Compares two registration strategies of the dense FVM/XCT data to CAD (whole-part vs a refined region registration driven by CMM points planned from FVM data) and shows that the reported sphere/cylinder measurand (diameter, centre position) and conformity to the TSS profile tolerance change with point sampling and registration, because the lattice surface topology fluctuates within the region a TSS bounds.
+- concepts: theoretical supplemental surface (TSS); derived supplemental surface; lattice tolerancing; multi-method registration; measurand dependence on sampling
+- inputs/outputs: inputs are CAD with TSS, FVM, XCT and CMM data; outputs are fitted sphere/cylinder parameters and deviation maps
+- materials/conditions: L-PBF metal lattice; XCT at 220 kV, 127 µm detector pitch, 19.94 µm effective voxel size; FVM point spacing 1.76 µm (as stated)
+- reported-results: part measured oversize; refined registration reduces deviations from CAD compared with whole-part registration; spherical measurand did not conform to the TSS profile tolerance (as stated)
+- stated-limitations: results depend on CMM path planning and sampling; only cylindrical and spherical TSS studied
+- follow-up: Ameta, Fox, Witherell 2018 Procedia CIRP 75:69–74 (TSS, BW); Praniewicz et al. 2023 Additive Manufacturing 68 (bearing-area-curve partitioning for TSS verification); Praniewicz et al. 2021 (data registration for multi-method qualification)
+
+### bs-8888-tpd-specification_bsi_2020
+- cite: BS 8888:2020 Technical product documentation and specification (BSI; published 2019-12-31; status: withdrawn 2025-10-30; superseded by BS 8888:2025 per a reseller listing, not confirmed on BSI's page)
+- copyright: PW
+- scope: The UK framework for conveying all or part of a product's design definition or specification by 2D drawings or 3D CAD models, aimed at manufacturing and engineering sectors (electrical, nuclear, automotive, aerospace, medical devices).
+  It works as an index to the ISO system of interlinked standards (ISO GPS and technical product documentation) grouped by application area, adding British and European documents where they give extra guidance; per reseller contents, clause 1 defines "ISO GPS system" and "TPD", clause 2 the underpinning standards, and normative annex A lists the referenced (mostly ISO / BS EN ISO) standards.
+- governs: which ISO GPS / TPD rule set a UK drawing invokes when it cites BS 8888 (the UK dialect is an invocation wrapper around ISO GPS rather than a separate symbol set)
+- related: replaces BS 8888:2017 (and earlier editions back to BS 8888:2000, which replaced BS 308 — lineage commonly cited, not verified here); BS 8888:2025 successor; iso-8015-gps-fundamentals_iso_2011
+- source-of-info: https://knowledge.bsigroup.com/products/technical-product-documentation-and-specification-2 (WebFetch); reseller contents via WebSearch
+- purchase: BSI Knowledge; price not shown; checked 2026-11-09
+- update 2026-11-09: BS 8888:2025 (10th edition, effective about 2025-10-30/31 per resellers and IHS) supersedes the 2020 edition; BSI's own article names as changes general-tolerance guidance aligned with ISO 22081, updated references to ISO 22768-1 [sic, as written by BSI], and newer standards such as ISO 5459:2024; BSI states BS 8888 was built on BS 308 and aligned to ISO GPS/TPD (sources: https://knowledge.bsigroup.com/articles/why-bs-8888-2025-matters-more-than-ever-for-next-gen-engineering, https://knowledge.bsigroup.com/products/technical-product-specification-and-documentation, via WebSearch summary).
+
+
+### csa-b78-2-dimensioning-tolerancing_csa_1991
+- cite: CAN/CSA-B78.2-M91 (R2002) Dimensioning and Tolerancing of Technical Drawings (CSA Group; 1991 edition reaffirmed 2002; replaced the 1986 edition; status: withdrawn per the CSA store listing seen in search results, listed as current by one reseller)
+- copyright: PW
+- scope: Canadian national dialect for dimensioning and geometrical tolerancing on technical drawings; no scope text was reachable (CSA store 403, SCC database 404). Secondary listings place its symbols alongside ISO 1101 and ANSI Y14.5.
+- governs: interpretation of legacy Canadian drawings citing CSA B78.2
+- related: CSA B78.2-1986 (withdrawn); CSA Group distributes ISO GPS standards (e.g. ISO 14405-3) for Canada; asme-y14-5 and iso-1101 entries
+- source-of-info: WebSearch result summaries (csagroup.org store listing, shop.standards.ie); https://store.csastandards.org/store/product/2410216/ returned 403
+- purchase: CSA Group store; price not seen; checked 2026-11-09
+
+### functional-tolerancing-surface-texture-review_berglund_2020
+- cite: Berglund, J.; Söderberg, R.; Wärmefjord, K.; Leach, R.; Morse, E. (2020). Functional tolerancing of surface texture – a review of existing methods. Procedia CIRP 92:230–235. doi:10.1016/j.procir.2020.05.193
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://research.chalmers.se/publication/519809/file/519809_Fulltext.pdf (Chalmers repository; submitted version per OpenAlex, publisher layout)
+- found: 2026-11-09 snowball, forward from tolerancing-managing-uncertainty_morse_2018 (OpenAlex cites:W2883829010)
+- areas: P0-02
+- summary: Notes that the ISO 25178 areal parameters have not gained the industrial uptake expected over ISO 4287 profile parameters (Ra/Sa still dominate), and reviews methods for deriving functionally relevant texture specifications: statistical "black box" correlation of parameters to function, feature parameters, simulation-based approaches, and an approach that specifies texture by discrete dimensions (widths, heights) of designed texture features rather than texture parameters.
+  Concludes that combining simulation of surface function with unambiguous ISO 25178 specifications is an open direction.
+- concepts: functional surface texture specification; ISO 25178 areal parameters; feature parameters; ISO 4287 / ISO 21920 profile parameters; deterministic textures
+- stated-limitations: review; few industrial validations reported
+- follow-up: survey of ISO surface texture parameter use (CIRP J., cited in the paper); iso-21920-1 and iso-25178-1 entries
+
+### recent-iso-tolerancing-standards-digitization_morse_2018
+- cite: Morse, E.; Shakarji, C.M.; Srinivasan, V. (2018). A Brief Analysis of Recent ISO Tolerancing Standards and Their Potential Impact on Digitization of Manufacturing. Procedia CIRP 75:11–18 (15th CIRP Conference on Computer Aided Tolerancing, Milan). doi:10.1016/j.procir.2018.04.080
+- lang: en
+- type: conference
+- tier: T2
+- copyright: BW (published under OL:CC-BY-NC-ND; ScienceDirect blocks curl; NIST publication page has no PDF)
+- read-copy: not read; summary from the NIST publication page abstract (WebFetch)
+- found: 2026-11-09 snowball, backward from iso-gps-principles-rules-overview_zupan_2024 (OpenAlex referenced_works)
+- areas: P0-02, P0-03
+- summary: Calls ISO 1101:2017 a milestone of ISO tolerancing and reviews the newer set of "customer-facing" ISO tolerancing standards, discussing what they promise and what challenges they pose for digitised manufacturing (smart manufacturing / Industrie 4.0), by authors involved in ISO/TC 213 and ASME Y14 (per abstract).
+- concepts: ISO 1101:2017; customer-facing vs supporting GPS standards; digitisation of tolerancing
+- follow-up: Morse, Peng, Srinivasan, Shakarji 2014, Metrological challenges introduced by new tolerancing standards, Meas. Sci. Technol. 25(6):064001 doi:10.1088/0957-0233/25/6/064001 (closed; sampling effects on ISO 14405-1 order-statistics size evaluation)
+- note: volume/pages 75:11–18 verified against OpenAlex biblio
+
+### iso-13920-welding-general-tolerances_iso_2023
+- cite: ISO 13920:2023 Welding — General tolerances for welded constructions — Dimensions for lengths and angles — Shape and position (2nd edition, status: current; EN ISO 13920:2023; STN EN ISO 13920:2024 Slovak translation)
+- copyright: PW
+- scope: General tolerances for linear and angular dimensions and for shape and position of welded structures in four tolerance classes based on customary workshop accuracy; the class is chosen from functional requirements; drawing-stated tolerances always prevail, and the classes can be called up instead of individual tolerances (per the STN API scope text).
+- governs: default tolerances on welded assemblies and weldments whose drawings invoke ISO 13920 classes (process-specific general tolerances, parallel to ISO 2768 / ISO 22081 for machined parts and ISO 8062-3 for castings)
+- related: replaces ISO 13920:1996 (which replaced national STN 05 0235:1977); din-iso-2768-2-general-geometrical-tolerances_din_1991; iso-22081-general-geometrical-size-specifications_iso_2021
+- source-of-info: https://normy.normoff.gov.sk/api/standard/?name=ISO%2013920 (catalogue and scope text); preview not fetched
+- purchase: normy.normoff.gov.sk or ISO / any national body; price not shown; checked 2026-11-09
+
+### iso-3040-cones-dimensioning-tolerancing_iso_2016
+- cite: ISO 3040:2016 Geometrical product specifications (GPS) — Dimensioning and tolerancing — Cones (status: current; EN ISO 3040:2016; STN EN ISO 3040:2016)
+- copyright: PW
+- scope: Definitions of cones (right circular cone, axis perpendicular to the base) and the graphical symbols and methods for dimensioning and tolerancing them on drawings (per the scope text of the 2009 edition in the STN API; the 2016 record has no scope text).
+- governs: how cone angle, taper rate and cone diameter at a gauge plane are specified and toleranced
+- related: edition chain ISO 3040:1990 (Technical drawings) → ISO 3040:2009 → ISO 3040:2016; companion ISO 1119 (series of conical tapers and taper angles); roundness on cones needs an explicit direction indication since ISO 1101:2017 (iso-1101 entry)
+- source-of-info: https://normy.normoff.gov.sk/api/standard/?name=ISO%203040
+- purchase: as above; checked 2026-11-09
+
+### iso-13715-edges-undefined-shape_iso_2017
+- cite: ISO 13715:2017 Technical product documentation — Edges of undefined shape — Indication and dimensioning (status: current; EN ISO 13715:2019; STN EN ISO 13715:2020)
+- copyright: PW
+- scope: Rules for indicating and dimensioning edges whose shape is not geometrically defined (burr, undercut, passing; external and internal edges), with the proportions of the graphical symbols; where a geometrically defined edge shape (e.g. 1 × 45°) is needed, ISO 129-1 applies (per the STN API scope text).
+- governs: acceptance ranges for edge conditions (burr height, chamfer/undercut size) on drawings — an edge callout an inspection must evaluate
+- related: replaces ISO 13715:2000 (edges of undefined shape — vocabulary and indications) and ISO 13715:1994 (corners — vocabulary and indication); cited by iso-gps-principles-rules-overview_zupan_2024
+- source-of-info: https://normy.normoff.gov.sk/api/standard/?name=ISO%2013715
+- purchase: as above; checked 2026-11-09
+
+### iso-20457-plastics-moulded-parts-tolerances_iso_2018
+- cite: ISO 20457:2018 Plastics moulded parts — Tolerances and acceptance conditions (1st edition; status: current per SIS and ISO-based listings; German adoption DIN ISO 20457, which replaced DIN 16742:2013-10, is itself listed by DIN Media as replaced by DIN ISO 20457:2021-06)
+- copyright: PW
+- scope: Feasible manufacturing tolerances for plastic moulded parts, including general tolerances for integral features within a defined datum system, for injection, injection-compression, transfer, compression and rotational moulding of non-porous thermoplastics, thermoplastic elastomers and thermosets; surface imperfections (sink marks, flow structures, roughness, joint lines) are excluded and product-standard tolerances take precedence (per retailer and DIN summaries).
+  Per the public table of contents: general vs direct tolerancing; tolerancing of draft angles; dimensioning and measuring radii; freeform surface specification; moulding shrinkage and anisotropy; stiffness; tolerance grades for features of size determined from process and compound properties (P1–P4) and production expense (P5); geometrical tolerancing; parting line / tool offset; angular dimensions; acceptance conditions for moulded-part production (ABF); annexes on dimensional reference levels and moulding-induced dimensional shift ΔLV, shrinkage causes, process capability validation, causes of dimension/form/location deviations.
+- governs: default and attainable tolerances and acceptance conditions for injection-moulded and other plastic parts (process-specific general tolerances; relevant to FAI per cavity for moulded parts)
+- related: replaces DIN 16742:2013 in Germany (DIN 16901 as earlier predecessor: unverified); ISO 8062 series (castings and moulded-part vocabulary); iso-10135-moulded-parts-drawing-indications_iso_2007; asme-y14-8 (US molded-part drawing practice)
+- source-of-info: https://www.din.de/de/mitwirken/normenausschuesse/fnk/veroeffentlichungen/wdc-beuth:din21:295648340/toc-2889883/download (DIN public contents, 2 pp.); https://www.dinmedia.de/en/standard/din-iso-20457/314652216 and SIS listing via WebSearch summary
+- purchase: ISO / national bodies; price not checked; 2026-11-09
+
+### asme-y14-37-composite-parts_asme_2019
+- cite: ASME Y14.37-2019 Product Definition for Composite Parts (earlier title "Composite Part Drawings"; supersedes ASME Y14.37-2012, now historical; published 2019-06; status: current per BSI Knowledge listing)
+- copyright: PW
+- scope: US process-specific product definition practice for composite parts, giving exceptions and additional requirements to the other ASME Y14 standards (including Y14.5) for defining composite parts on drawings and models; topic headings seen in a retailer preview summary: part identification, composite part definition requirements, composite part process, ply tables (typical ply table, multiple orientation symbol).
+- governs: ply definition, ply orientation and ply tables on composite part definitions — characteristics an FAI of a composite part may need to verify
+- related: asme-y14-8-castings-forgings-molded-parts_asme_2022 (the other US process-specific Y14 standard); P0-03 lead: NIST publication "Analysis of recent standards on composite product models to enable digital transformation" (https://www.nist.gov/publications/analysis-recent-standards-composite-product-models-enable-digital-transformation, not read)
+- source-of-info: WebSearch result summaries (ASME product page https://www.asme.org/codes-standards/find-codes-standards/y14-37-composite-part-drawings, BSI Knowledge listing, ANSI preview listing); ANSI preview not fetched (known bot wall)
+- purchase: ASME / retailers; price not checked; 2026-11-09
+
+### aluminium-extruded-profiles-tolerances-iso-gps_humienny_2021
+- cite: Humienny, Z.; Błaszczyk, M. (2021). Tolerances for aluminium alloy-extruded profiles according to EN 755-9 and EN 12020-2 versus definitions of tolerances according to the ISO GPS system. Journal of Machine Engineering 21(1):121–132. doi:10.36897/jme/133728
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC (per OpenAlex; no licence line found in the extracted text)
+- read-copy: http://jmacheng.not.pl/pdf-133728-63325?filename=Tolerances%20for%20aluminium.pdf (publisher version)
+- found: 2026-11-09 OpenAlex search "ISO 1101 2017 new tolerancing tools changes" (gap query)
+- areas: P0-02
+- summary: Shows that the product standards for extruded aluminium profiles (EN 755-9:2016, EN 12020-2:2016) form a separate, process-specific tolerancing dialect written without regard to ISO GPS, although they cite ISO 1101 normatively.
+  Maps their terms to GPS concepts: "theoretical exact line" ≈ theoretically exact feature; "contour" ≈ line profile tolerance; "convexity–concavity" ≈ straightness/flatness on a restricted area (scope per section or full length unclear); "twist" has several possible interpretations without a datum system; "angularity" means something different from ISO angularity; parallelism examples rely on supports with no datum targets called out.
+  States that broad ± tolerancing of step dimensions does not give a unique CMM verification, and gives two alternative GPS-conformant tolerancing schemes for an example profile (LP two-point size, line profile in the cross-section of lowest circumscribed diameter, OZ/UF modifiers).
+- concepts: product-standard dialects vs ISO GPS; EN 755-9; EN 12020-2; contour, twist, convexity–concavity; LP, OZ, UF modifiers; datum targets on flexible profiles
+- stated-limitations: two proposals only; other GPS alternatives possible
+- follow-up: Oezden, Popa, Danho 2019 IOP Conf. Ser. Mater. Sci. Eng. 564:012047 (ambiguities in industrial technical drawings)
+
+### pattern-specification-rules-iso-gps_petr_2020
+- cite: Petr, K. (2020). Application of new rules for pattern specification according ISO GPS. MM Science Journal 2020(4):4170–4178. doi:10.17973/mmsj.2020_11_2020010
+- lang: en
+- type: journal
+- tier: T2
+- copyright: BW (diamond OA; mmscience.eu returned a Cloudflare challenge to curl)
+- read-copy: not read; summary from the OpenAlex abstract metadata
+- found: 2026-11-09 OpenAlex search "ISO 1101 2017 new tolerancing tools changes" (gap query)
+- areas: P0-02
+- summary: Explains the 2017-era ISO GPS rules for tolerance zone patterns (zones constrained to each other, with or without a datum system that leaves degrees of freedom unlocked), simultaneous requirement and combined zone, all under the ISO 8015 independency principle, with worked component examples (per abstract).
+- concepts: tolerance zone pattern; CZ; SIM; independency principle; ISO 5458:2018
+- follow-up: iso-5458-pattern-combined-specification_iso_2018

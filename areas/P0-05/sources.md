@@ -1067,3 +1067,22 @@
 - inputs/outputs: QIF MBD + measurements -> QIF Results file for a diameter characteristic.
 - stated-limitations: one geometry (circle/diameter) only; future work on other tolerance types and STEP-NC.
 - follow-up: Zhao, Xu, Kramer, Proctor, Horst (2011) "Dimensional metrology interoperability and standardization in manufacturing systems" (CAD); Proctor et al. (2007) interoperability testing for shop-floor measurement (NIST).
+
+### metrology-interoperability-roadmap_nist_2006
+- cite: IMTI, Inc. (2006). A Roadmap for Metrology Interoperability. NISTIR 7381 (document provided to NIST, 2006-08-21; based on the International Metrology Interoperability Summit, NIST, 2006-03-28/30). doi:10.6028/NIST.IR.7381
+- lang: en
+- type: report
+- tier: T2
+- copyright: PD (NIST-distributed report; contractor-prepared, no restriction notice found)
+- read-copy: https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7381.pdf (library/metrology-interoperability-roadmap_nist_2006.pdf)
+- found: 2026-11-09 OpenAlex search "Dimensional metrology interoperability and standardization in manufacturing systems"
+- areas: P0-05, P0-03
+- summary: Workshop roadmap for dimensional-metrology interoperability in four areas: product definition, inspection process definition, execution,
+  and analysis and reporting of quality data. For analysis and reporting it lists deficiencies (no attribute data, large data sets, non-uniform implementation
+  of standards, weak links between traceability and inspection data, lack of statistical standardisation, no link of quality data to ERP)
+  and the multiplicity of results formats at the time (AIMS, a vendor SPC ASCII format, AP219, DMIS, DML, I++).
+  Workshop notes call for complete quality data (which machine produced a feature; "birth certificate"), four data types
+  (characteristics, feature data, raw data, data streams), data reduction without losing critical information, and planning analysis before inspection design.
+- concepts: analysis and reporting of quality data, SPC report, traceability data, attribute data, data types 1-4, DML, AP219, DMIS output, OAGIS/UBL for business systems.
+- stated-limitations: work in progress; actions, readiness levels, timeframes and costs not completed; many issues described as controversial.
+- follow-up: Zhao et al. (2011) Computer Standards & Interfaces doi:10.1016/j.csi.2011.02.009 (repository hdl:2292/6927, page JS-rendered, not read).

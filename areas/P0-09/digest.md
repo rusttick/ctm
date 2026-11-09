@@ -14,10 +14,8 @@ belong to P0-07 and are only cross-referenced here.
 
 Topics and coverage (slugs in sources.md):
 - Reviews and theses: a structured review of CT artefacts by purpose plus a good-practice guide on material choice, design,
-  manufacture, packaging and calibration (reference-standards-traceable-xct_hermanek_2017); PTB multi-material acceptance-test
-  dissertation (multi-material-acceptance-testing-ct_borgesdeoliveira_2021); geometry-calibration review with phantom designs
-  (geometrical-calibration-xct-review_ferrucci_2015); PTB overview slides (ct-coordinate-metrology-ptb-overview_bartscher_2013);
-  PTB CMM-traceability article in German (rueckfuehrung-koordinatenmessgeraete_jusko_2007).
+  manufacture, packaging and calibration (reference-standards-traceable-xct_hermanek_2017); geometry-calibration review with phantom designs
+  (geometrical-calibration-xct-review_ferrucci_2015); PTB overview slides (ct-coordinate-metrology-ptb-overview_bartscher_2013).
 - Multi-sphere standards: sphere forest with 27 ruby spheres on ceramic shanks and an Invar base (dimensional-xct-development_fujimoto_2015);
   CT ball plate with 5 x 5 ruby spheres on CFRP (ct-ball-plate-reference-object_muller_2012); 18-sphere alumina/aluminium
   object and sensitivity of sphere layout to geometry errors (b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021);
@@ -29,7 +27,7 @@ Topics and coverage (slugs in sources.md):
   review in hermanek 2017 (primary papers blocked).
 - Radiographic scale and geometry artefacts: 2D Invar hole-grid foils and reversal radiographs (radiographic-scale-calibration-validation_neuschaeferrube_2022);
   point-marker, helix, ring and grid phantoms (geometrical-calibration-xct-review_ferrucci_2015); CT calibration tube CT2 (hermanek 2017).
-- Multi-material artefacts: compound hemisphere spheres and two-part hole cubes (borgesdeoliveira 2021); Al/Ti hole cube used
+- Multi-material artefacts: Al/Ti hole cube used
   to benchmark beam-hardening corrections (beam-hardening-multi-material-reference_reiter_2018); gap standards (hermanek 2017);
   cast-aluminium workpiece-near standard with added ceramic spheres (cast-freeform-reference-standard_bartscher_2011).
 - Workpiece-like and freeform standards: dismountable cast cylinder head (bartscher 2011); hyperbolic paraboloid freeforms in
@@ -47,7 +45,7 @@ Topics and coverage (slugs in sources.md):
 - Materials and stability: CTE and attenuation tables and selection factors (hermanek 2017); secular change of Zerodur and
   Clearceram vs quartz (long-term-stability-glass-ceramic-scales_takahashi_2011); PEEK/PPS step-gauge stability over one year
   (polymer-step-gauge-stability_angel_2015); hygroscopic expansion of ABS (humidity-length-polymer-parts_gonzalezmadruga_2016);
-  transport damage and instability (borgesdeoliveira 2021 hole-cube shift; L-K5 steel step gauge; Empa step cylinders cracking in advanct 2021).
+  transport damage and instability (L-K5 steel step gauge; Empa step cylinders cracking in advanct 2021).
 
 Cross-references to other areas:
 - P0-07: ISO 10360-11, VDI/VDE 2630-1.3/2.1, ASME B89.4.23, CT Audit and other interlaboratory comparisons; P0-07 holds NIST
@@ -87,7 +85,7 @@ Open questions (documented, not answered):
 Saturation estimate: not saturated.
 In the last ten distinct queries or snowball steps, about half returned at least one new relevant, readable source; new-item
 rate well above 10 %, with access walls (rather than lack of literature) limiting yield.
-Snowball (Hermanek 2017, Borges de Oliveira 2021, Muralikrishnan 2021 reference lists) and NDT.net-free alternative copies
+Snowball (Hermanek 2017, Muralikrishnan 2021 reference lists) and NDT.net-free alternative copies
 are the obvious next steps.
 
 Terminology (with original-language terms):
@@ -108,11 +106,11 @@ Terminology (with original-language terms):
 ### Artefact families by purpose
 - Scale and length error (volume mapping): multi-sphere [fujimoto 2015, muller 2012, muralikrishnan 2021, moroni 2018];
   hole plates [villarragagomez 2017, bartscher 2013]; step gauges [angel 2015]; summary of all families [hermanek 2017].
-- Probing (form/size) and threshold setting: single and paired calibrated spheres [moroni 2018]; compound multi-material spheres [borgesdeoliveira 2021].
+- Probing (form/size) and threshold setting: single and paired calibrated spheres [moroni 2018].
 - Geometry and voxel size: hole-grid foils with reversal radiographs [neuschaeferrube 2022]; multi-sphere + axis shifts and
   in-situ monitoring [advanct 2021]; point-marker/helix/ring phantoms [ferrucci 2015]; CT2 tube [hermanek 2017].
 - Structural resolution: ASFS [flessner 2014]; hourglass [moroni 2018, hermanek 2017].
-- Material influence: MM-HC and compound spheres [borgesdeoliveira 2021, reiter 2018]; gap standards [hermanek 2017];
+- Material influence: multi-material hole cube [reiter 2018]; gap standards [hermanek 2017];
   workpiece-near cast part with inserts [bartscher 2011]; step cylinders [advanct 2021, bartscher 2013].
 - Task-specific / uncertainty (substitution): freeforms [advanct 2021, bartscher 2011]; AM multi-feature [albajez 2021];
   battery cell [yao 2025]; porosity [hermanek 2017, bonato 2025, kim 2025, bircher 2021].
@@ -128,14 +126,13 @@ Terminology (with original-language terms):
 ### Materials (as stated in sources)
 - Frames: CFRP (low attenuation, CTE about 0.2e-6/K) vs ceramic stems (more stable for CMM calibration, cited in muralikrishnan 2021);
   Invar base plates and foils [fujimoto 2015, neuschaefer-rube 2022]; Zerodur, Robax, glass ceramics [takatsuji 2012, takahashi 2011].
-- Features: ruby, alumina, ZTA, Si3N4, zirconia spheres; N-SF6 optical glass [borgesdeoliveira 2021]; aluminium, titanium, SiC,
+- Features: ruby, alumina, ZTA, Si3N4, zirconia spheres; aluminium, titanium, SiC,
   PEEK, PPS, ABS, acrylic, borosilicate, silicon [hermanek 2017, angel 2015, flessner 2014, kim 2025].
-- Joining: epoxy (gap 50-150 µm in compound spheres; CTE above 100e-6/K warned), PEEK screws, direct bonding without adhesive
-  [borgesdeoliveira 2021, hermanek 2017, reiter 2018, kim 2025].
+- Joining: epoxy, PEEK screws, direct bonding without adhesive [hermanek 2017, reiter 2018, kim 2025].
 
 ### Stability and handling evidence
 - Glass ceramics shrink about 0.16-0.23 ppm/yr over two years [takahashi 2011].
 - PPS step gauges within 3 µm and PEEK within 4 µm over one year [angel 2015]; ABS changes about 15 µm over 50-90 %RH [gonzalezmadruga 2016].
-- Transport: hole-cube halves shifted [borgesdeoliveira 2021]; steel step gauge length change with bent case screws [coveney 2020];
+- Transport: steel step gauge length change with bent case screws [coveney 2020];
   ball plate stable despite 10-40 °C and 30-90 %RH in transit [takatsuji 2012]; step cylinders cracked [advanct 2021];
   packaging practice (sealed boxes, foam cases) [hermanek 2017].

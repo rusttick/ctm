@@ -7,7 +7,7 @@ Cost inputs: price as shown on the date checked, registration burden.
 Prices are as recorded by agents on 2026-11-08 and may differ between national stores.
 Full per-item details (scope, related standards, sellers) are in the standard entries in `areas/*/sources.md`.
 
-Updated after Phase 0 batches B1 and B2 (2026-11-08).
+Updated after Phase 0 batches B1, B2 and B3 (2026-11-09).
 
 ## Free registration (RW): low cost, high benefit
 
@@ -24,6 +24,9 @@ Updated after Phase 0 batches B1 and B2 (2026-11-08).
 | 8 | OpenAlex API key | free registration | anonymous search budget ran out or was paused in every B2 area; DOI lookups still worked |
 | — | University of Padova repository (research.unipd.it) files | university login (SSO); not obtainable by registration | author copies of Carmignato/Zanini CT artefact papers; P0-09 |
 | — | AdvanCT (EMPIR 17IND08) scan datasets on Zenodo | access request | CT scans of reference objects; P0-09, P2-13 |
+| 9 | IOGP JIP33 specifications and Report 795 (idms.iogp.org/Documents/1147) | name, company, email | oil and gas quality and information requirements; P0-05, P0-01 |
+| 10 | Science Data Bank deposit of Janzen & Heißelmann 2024 (scidb.cn) | registration | PTB DCC for coordinate metrology; P0-12 |
+| 11 | CIRCABC D-CoC specifications (circabc.europa.eu group 5eaf2706-...) | EU login likely (API 401) | only specification for digital certificates of conformity; P0-12 |
 
 ## Standards and publications (PW)
 
@@ -79,6 +82,29 @@ Ranked within this batch; cost is per item. Slovak portal = normy.normoff.gov.sk
 | 18 | EN 12681-1/-2:2017 founding RT (portal 126522); ISO 8785 (portal 80313) | see portal | P0-10 | casting RT; surface imperfections |
 | —  | Other recorded PW items (ISO 12052:2026, ISO 14721:2025, ISO 16363:2025, ISO/IEC 18670:2025 — free equivalents exist; ISO 17636-1, ISO 5579, EN 12543-1/-3, ISO 19232-5, ISO 10042, ISO 13919, ISO 17635, ISO 18279, ISO 6157, ISO/ASTM TR 52906, ISO/ASTM 52900, AFS International Atlas of Casting Defects 1974, TASMIP, SpekCalc, Demmel & Nguyen 2013) | | | see area logs |
 
+## Standards and publications (PW), batch B3
+
+| rank | item | price seen | areas | why |
+|------|------|------------|-------|-----|
+| 1  | ISO 21920-1/-3:2021 surface texture indication and defaults (Slovak portal 137941) | see portal | P0-02 | replace ISO 1302 and ISO 4288; no free alternative |
+| 2  | Cox 2002 key comparison data, Metrologia 39:589, doi:10.1088/0026-1394/39/6/10 | publisher | P0-06, P0-07 | standard KCRV/χ² procedure, 436 citations |
+| 3  | VDI/VDE 2617 Blatt 8, 11, 7 | EUR 138.30, 109.80, 71.70 | P0-06 | Blatt 8 is the CMM basis of VDI/VDE 2630-2.1 for CT |
+| 4  | ISO/TS 23165:2006 test uncertainty | see stores | P0-06, P0-07 | cited by the CT acceptance-test standards |
+| 5  | EN 15085-5:2023 rail welding FAI documentation (Slovak portal 136964) | see portal | P0-05, P0-01 | only rail standard with explicit FAI-documentation clauses |
+| 6  | ASME Y14.46-2022 product definition for AM; ASME Y14.8-2022 castings, forgings, moulded parts | see ASME | P0-03, P0-02 | no free alternatives |
+| 7  | Hallmann, Goetz, Schleich 2019, CAD 115:293, doi:10.1016/j.cad.2019.06.006 | publisher | P0-03 | only method paper on tolerances on STL nominals |
+| 8  | ASME Y14.5-2009, Y14.5M-1994 (appendix A change lists) | see ASME | P0-02 | edition-to-edition mapping for legacy drawings |
+| 9  | ISO 8062-3:2023 castings (portal 138046); ISO 20457:2018 moulded plastics | see stores | P0-02 | process-specific tolerancing |
+| 10 | EN 9103:2023 key characteristics; EN 9162:2018 operator self-verification (previews read) | see portal | P0-01 | feed 9102 FAI planning |
+| 11 | ISO 128 series (portal 131606), ISO 129-1 (portal 132821), ASME Y14.100-2017, Y14.47-2023 | see stores | P0-03 | drawing practice and model organisation |
+| 12 | EN 9300 LOTAR parts 110/120/121 (portal 138307) | see portal | P0-03, P0-11 | archived CAD with PMI (adds to the B2 EN 9300 row) |
+| 13 | ISO 10303-235:2019 (STEP measured properties with uncertainty) | see ISO | P0-05 | — |
+| 14 | ASME NQA-1-2024; API Spec Q1 10th ed. | see ASME, API | P0-05, P0-01 | nuclear QA records; oil and gas quality |
+| 15 | EN 18219, EN 18223, IEC 61406-1 (product passports, identification link) | see stores | P0-12 | primary identifier and passport standards |
+| 16 | Thompson & Ellison 2011 dark uncertainty doi:10.1007/s00769-011-0803-0; Forbes 2006 doi:10.1016/j.measurement.2006.04.007 | publisher | P0-06 | — |
+| 17 | Humienny 2021 CIRP JMST doi:10.1016/j.cirpj.2021.02.009; Zhao 2011 CSI doi:10.1016/j.csi.2011.02.009; Engel 2025 NDE 4.0 handbook doi:10.1007/978-3-030-48200-8_86-1 | publisher | P0-02, P0-05, P0-12 | reviews |
+| —  | Other recorded PW items (DIN 7167:1987, ISO 11607-2:2019, ISO 3452-1, CSA B78.2-M91 (store BW), Rudolf 2022, Terwiesch 2004, B3 language-sweep leads) | | | see area logs |
+
 ## AI-use prohibited (human-read only, even if bought)
 
 ASTM's store and IPC's 2024 AI statement prohibit using AI on their standards (IPC also forbids text and data mining of metadata).
@@ -87,6 +113,8 @@ Agents record these by designation, title and edition only. A purchased copy can
 - ASTM CT and radiology: E1441, E1570, E1672, E1695-20e1, E1935-97(2019), E1814, E2597/E2597M-22, E1165/E2903. P0-07, P0-08.
 - ASTM casting reference radiographs: E446, E186, E280, E192, E505 (EUR 68.50 at DIN Media), E155, digital E2422, E2868, E2973 (also DRM). P0-10.
 - IPC-A-610, IPC-7095E, J-STD-001 (shop.ipc.org returns 403). P0-10.
+- B3: IPC-2591 (CFX), IPC-1782, IPC-2547, IPC-2581 (P0-05); ISO/ASTM 52901, 52904, 52920, 52951, 52915 (AMF), ASTM F3490 (P0-05, P0-03).
+  Joint ISO/ASTM standards are treated like ASTM standards here (pending user confirmation).
 
 ## Human-read only
 
@@ -95,6 +123,9 @@ Free to read, but the terms forbid electronic processing, so agents cannot use t
 - VDA Band 2, 7th edition (2026), PPF/PPAP for the German automotive industry:
   https://vda-qmc.de/wp-content/uploads/2026/01/VDA-2_Gelbband_7.-Auflage-2025.pdf (P0-01, P0-05).
 - ASTM and IPC standards: see § AI-use prohibited above.
+- PTB Open Access Repository items whose rights field says personal/private use only (most PTB-Mitteilungen, PTB-Berichte and
+  DCC-Conference proceedings): PTB-Bericht F-66 (2021, multi-material CT acceptance testing; P0-09), PTB-Mitteilungen 117(4) 2007
+  and 127(4) 2017/2018 (P0-09, P0-12), DCC-Conference proceedings 2022–2026 and Hackel 2024 (P0-12). DKD documents on OAR are CC BY-NC-ND and usable.
 - DTU Orbit and Huddersfield Pure items without their own open licence: the repository terms reserve text and data mining and AI use.
   Affected so far: CIA-CT Final Report 01 and InteraqCT final report (DTU, P0-07), Müller 2013 DTU PhD (P0-09),
   Cantatore & Müller 2011 DTU CT introduction (P0-08). They are listed in `MANUAL_DOWNLOADS.md` under "Check terms first".
@@ -107,4 +138,7 @@ Added in B2: journals.iucr.org PDFs, onlinelibrary.wiley.com, content.iospress.c
 escholarship.org, eprints.soton.ac.uk, nottingham-repository.worktribe.com, archiv.ub.uni-heidelberg.de, orbit.dtu.dk files,
 core.ac.uk downloads, hrcak.srce.hr, dspace.lib.cranfield.ac.uk, pure.hud.ac.uk, kclpure.kcl.ac.uk, peerj.com, mrforum.com,
 projekte.ffg.at, shop.ipc.org.
+Added in B3: nrc.gov (403), navsea.navy.mil, transit.dot.gov, apps.dtic.mil, ssrn.com, cdn.sfsa.org, matec-conferences.org,
+metrology-journal.org (IJMQE), mmscience.eu, yadda/BazTech (captcha), Deep Blue, store.csastandards.org, pdfa.org,
+tandfonline (bot challenge), opus4-fau (script-only page), degruyterbrill.com (WAF), epj-conferences.org, EUR-Lex (JS challenge).
 Their free-to-read items go to `MANUAL_DOWNLOADS.md`.
