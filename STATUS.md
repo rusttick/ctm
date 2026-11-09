@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-09)
 
-- Phase 0: in progress; B1 and B2 done; B3 is next.
+- Phase 0: in progress; B1 and B2 done; B3 launched 2026-11-09.
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -16,7 +16,7 @@ Pass bound: about 40 sources per area per pass (seed); later passes are bounded 
 Phase 0:
 - [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
-- [ ] B3 snowball: B1 areas, plus P0-12 seed
+- [>] B3 snowball: B1 areas, plus P0-12 seed
 - [ ] B4 snowball: B2 areas
 - [ ] B5 language sweeps: B1 areas
 - [ ] B6 language sweeps: B2 areas and P0-12
@@ -98,11 +98,13 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - Guideline changes from B2: ASTM and IPC AI-use bans → designation-only entries; Springer Nature accepted-manuscript
   terms and repository TDM/AI reservations → `use-restriction` unless the item has its own open licence; VDI previews only;
   new working services and walls in § 5.1.
+- User confirmed (2026-11-09) the ASTM/IPC rule, the DTU check-terms handling and B3.
+- B3 launched: snowball P0-01/02/03/05/06, seed P0-12.
 - P0-09 left `library/first-intercomparison-ct-dimensional_carmignato_2011` (CT Audit, euspen 2011) for P0-07; pick it up in B4.
 
 ## Next steps
 
-1. Launch B3: snowball pass for P0-01, P0-02, P0-03, P0-05, P0-06, plus the P0-12 seed pass (see below).
+1. B3 is running (six background subagents). If this session ended mid-batch, follow § 13.0.1 recovery.
 2. After B3, run the end-of-batch steps (§ 13), then B4 (snowball of the B2 areas).
 
 ## B3 launch notes
@@ -121,4 +123,3 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - User: optionally fetch the items in `MANUAL_DOWNLOADS.md` and decide on `PAYWALLED.md` purchases or registrations.
 - `uv` shim is broken (not needed for research).
 - JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07).
-- User: decide on the DTU Orbit items in `MANUAL_DOWNLOADS.md` § Check terms first.
