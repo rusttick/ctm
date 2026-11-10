@@ -150,7 +150,7 @@ Free to read, but the terms forbid electronic processing, so agents cannot use t
   Cantatore & Müller 2011 DTU CT introduction (P0-08), Stolfi & De Chiffre 2018 (P0-07, B4). They are listed in `MANUAL_DOWNLOADS.md` under "Check terms first".
   The University of Manchester repository makes the same reservation (B4: Ferrucci & Ametova 2021, saved only if the item has its own licence).
 - EMVA 1288 (camera and sensor characterisation; P0-04, P0-08): excluded as use-restriction (rights, trademark and licence notice).
-  Whether a person reads it is a user decision (B4).
+  User decision 2026-11-10: not to be read; noted only.
 
 ## Services that block automated access (BW)
 

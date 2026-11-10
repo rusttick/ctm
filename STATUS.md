@@ -174,5 +174,5 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - User: review the "Check terms first" items in `MANUAL_DOWNLOADS.md` (deferred by the user on 2026-11-09).
 - P0-05 gap fill or P2-08: the open-source IPC CFX SDK repository may now be read (user decision 2026-11-09).
 - JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07; B6 language sweep).
-- User decisions pending from B4: EMVA 1288 human reading (P0-04/P0-08); confirm Lifton 2025 kept (P0-08, § 4.2);
-  confirm the two P0-11 codec exclusions that depend on an excluded specification.
+- User decisions 2026-11-10: EMVA 1288 is not read (noted only); Lifton 2025 stays in P0-08.
+- Pending: the P0-04 exclusion of RFC 1951 (DEFLATE) and the two P0-11 exclusions that depend on it (LoC GZIP and PNG pages).
