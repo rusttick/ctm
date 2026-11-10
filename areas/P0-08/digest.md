@@ -1,7 +1,7 @@
 # P0-08 — X-ray physics and material limits — digest
 
-pass-state: seed complete 2026-11-08
-progress: seed pass finished with 38 entries in sources.md (21 of them blocked PW/BW and recorded from abstracts, store pages or citation only); 4 exclusions.
+pass-state: snowball in-progress since 2026-11-09 (p0-08-snowball-agent)
+progress: 22 new entries (adds Bhatia scatter thesis); 1 excluded. Remaining: HAL focal spot/detector, source stability, bound ~40.
 
 ## L3 area overview
 

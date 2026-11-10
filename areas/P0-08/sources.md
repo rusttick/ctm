@@ -684,3 +684,473 @@
 - summary: From the search snippet only: covers systematic measurement deviations from scattered radiation in industrial cone-beam CT and spatial-resolution optimisation. Not read;
   must be screened for restricted methods (§ 4.2) before use, as two other scatter theses in this pass were excluded for that reason.
 - follow-up: MANUAL_DOWNLOADS candidate (human screening).
+
+## Scatter, detector glare and noise (snowball pass 2026-11-09)
+
+### anti-scatter-grid-industrial-xct_lifton_2025
+- cite: Lifton, J.J.; Tan, Z.J.; Filemon, C. (2025). Performance of a focused 2D anti-scatter grid for industrial X-ray computed tomography. Journal of X-Ray Science and Technology 33(3). doi:10.1177/08953996251325072
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-4.0 (PMC copy licence statement; OpenAlex lists CC-BY for the publisher version; SAGE PDF returned 403 → BW)
+- read-copy: NCBI efetch db=pmc id=13172390 (publisher version XML; local: library/anti-scatter-grid-industrial-xct_lifton_2025.xml and .txt)
+- found: 2026-11-09 OpenAlex "scatter to primary ratio industrial X-ray computed tomography metal" (snowball on the Lifton 2015 thesis lead)
+- areas: P0-08, P1-04
+- summary: Scatter in cone-beam CT of dense metal parts at 450 kV; Compton scattering dominates at these energies and degrades contrast, causes cupping and streaks and blurs edges.
+  An additively manufactured tungsten 2D focused grid (septa 0.1 mm, pitch 2 mm, height 30 mm, ratio 15:1) is placed before a 0.2 mm-pixel flat panel.
+  Signal in the shadow of the 30 mm-thick grid frame is not zero; the authors attribute it to veiling glare (optical-photon spread in the scintillator) and find it linear in the unblocked signal.
+  Detected signal is modelled as primary + object/cabinet scatter + detector glare; a second scan with the grid gives a primary estimate (concept only, for P1-04).
+- concepts: primary vs scattered radiation; Compton dominance at high kV; scatter-induced cupping, streaks and contrast loss; fan-beam collimation vs cone-beam; air-gap method; anti-scatter grid (1D, 2D, focused; grid ratio; septa);
+  veiling glare (detector glare) as a separate additive signal; CNR; edge response and line spread function width as sharpness measure; Compton scatter raises with object density and energy.
+- inputs/outputs: two projection sets (with and without grid) → scatter + glare estimate → corrected projections; CNR and LSF width before/after.
+- materials/conditions: CoCr stepped cylinder (outer 15 and 20 mm, inner 10 mm), IN718 part with internal channels; 400–430 kV, 200–225 µA, 4 mm Sn filter, 1.4 s exposure, 115–140 µm voxels; 450 kV W-target cone-beam system, 400 × 400 mm detector (as stated).
+- reported-results: CNR rose by 14.5 % (CoCr) and 61.5 % (IN718); LSF σ fell from 2.15 to 2.02 px (outer edge) and 2.66 to 2.21 px (inner edge). Noise (σ) of material grey values also rose after scatter removal.
+  Cupping became more visible after scatter removal (scatter and beam hardening interact). Authors state 225–300 kV micro-focus systems penetrate only a few millimetres of steel.
+- stated-limitations: Needs an extra scan; grid left in place causes ring artefacts because septa are half a pixel wide; focal-spot drift and rotary-stage homing errors between the two scans can misalign projections.
+- follow-up: Schörner (2012) TUM thesis (excluded: ip-restricted, do not chase); Jarry et al. 2006 doi:10.1118/1.2358324 (MC scatter characterisation, medical); Bhatia et al. 2016 NDT&E Int 78:52 (thickness-adapted kernels, P1-04);
+  Lazos & Williamson 2012 Med Phys 39:5639 (veiling glare); Liu & Fan 2016 doi:10.1016/j.apradiso.2015.09.003 (grid for MeV flash radiography); Watson et al. 2005 IEEE NSS (MeV grid).
+
+### xray-scatter-defect-detection-pod_andriiashen_2024
+- cite: Andriiashen, V.; van Liere, R.; van Leeuwen, T.; Batenburg, K.J. (2024). Quantifying the effect of X-ray scattering for data generation in real-time defect detection. Journal of X-Ray Science and Technology 32(4):1099–1119. doi:10.3233/XST-230389
+- lang: en
+- type: journal
+- tier: T1
+- copyright: FR (arXiv non-exclusive distribution licence; publisher version at IOS Press not read)
+- read-copy: https://arxiv.org/pdf/2305.12822v2 (preprint; local: library/xray-scatter-defect-detection-pod_andriiashen_2024.pdf and .txt)
+- found: 2026-11-09 arXiv abs:"scatter-to-primary"
+- areas: P0-08, P1-04, P0-10
+- summary: GATE (Geant4) Monte Carlo simulation of cone-beam radiographs of cylinders with ellipsoidal voids in PMMA, aluminium and iron at several tube voltages,
+  with and without scatter; neural detectors trained on each set are compared by probability-of-detection curves.
+  Gives a physics description of how the scattered-photon distribution changes with material and voltage, and how the scatter-to-primary ratio (SPR) varies across a projection.
+- concepts: scatter-to-primary ratio (SPR); Rayleigh vs Compton share; scatter spatial distribution (uniform for low Z, following object shape for high Z); half-value layer (HVL) as material–voltage descriptor;
+  Poisson counting statistics (compound Poisson for energy-integrating detectors); detector electronic noise; scintillator blur; anti-scatter grid metrics (contrast improvement factor);
+  probability of detection (POD), s90 / s90/95.
+- inputs/outputs: object geometry and chemical formula, tube spectrum (xpecgen empirical model), geometry → primary, scatter and SPR images.
+- materials/conditions: PMMA at 90 and 150 kV (HVL 27.8 and 31.7 mm), Al at 90, 150, 300 kV (HVL 4.28, 6.25, 17.9 mm), Fe at 300 and 450 kV (HVL 3.85 and 4.6 mm) (as stated);
+  SOD 200 mm, SDD 300 mm, 0.3 mm pixels, ideal (fully absorbing) detector, 10⁹ photons per projection; cylinder radii 1–25 mm.
+- reported-results: Number of scattered photons rises with voltage and with lower atomic number (as stated); for iron the scatter pattern follows the object shape.
+  Scatter changed s90 by under 5 % in most cases; where 1 < SPR < 5 the detection difference reached about 15 % (about 0.4 mm). Defects above about 1.3 mm were reliably detected without scatter in training.
+- stated-limitations: Ideal detector (no detector scatter, gain or electronic noise); simple shapes; single geometry.
+- implementations-mentioned: GATE / Geant4; xpecgen (empirical tube spectrum generator, lead for P2 and spectrum topic).
+- follow-up: ref [27] SPR dependence on field of view, air gap and energy; ref [35] detector-gain-free Poisson model; refs [38–39] detector noise and scintillator blur; xpecgen (Hernández & Boone-type model; P2 lead).
+
+## Metal and multi-material effects (snowball pass 2026-11-09)
+
+### metal-artifacts-attenuation-phase-microct_glinz_2022
+- cite: Glinz, J.; Zabler, S.; Kastner, J.; Senck, S. (2022). Metal Artifacts in Attenuation and Phase Contrast X-Ray Microcomputed Tomography: A Comparative Study. Experimental Mechanics 62:837–847. doi:10.1007/s11340-022-00835-9
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://link.springer.com/content/pdf/10.1007/s11340-022-00835-9.pdf (publisher version; local: library/metal-artifacts-attenuation-phase-microct_glinz_2022.pdf and .txt)
+- found: 2026-11-09 OpenAlex "photon starvation industrial computed tomography minimum transmission" (is_oa)
+- areas: P0-08, P0-16, P1-04
+- summary: Compares streak artefacts and CNR around four Ø1 mm Ti6Al4V pins in a PA12 block (about 12 × 12 × 25 mm) for attenuation-contrast micro-CT without and with a 0.5 mm Cu pre-filter,
+  with and without a metal-artefact-reduction step, against Talbot–Lau grating-interferometer phase-contrast CT.
+  Explains streaks and cupping as consequences of the polychromatic spectrum (spectrum mean energy shifts upward along the path; FBP high-pass filter turns inconsistencies into bright/dark streaks).
+- concepts: beam hardening; streak and cupping artefacts; hardware pre-filtration trade-off (fewer low-energy photons → less beam hardening but lower photon statistics and CNR); streak index SI (after Cao et al.);
+  CNR; minimum transmission; propagation-based edge enhancement visible in attenuation micro-CT (P0-16 lead); grating-interferometer dark-field and phase signals.
+- materials/conditions: attenuation scans at 100 kV/120 µA without filter and 150 kV/150 µA with 0.5 mm Cu, 8 µm voxels, 2800 projections; phase-contrast scans at 50 kV with 0.045 mm Cu, 11.4 µm voxels,
+  minimum transmission about 7.5 % through the titanium (as stated); reference scan without inserts at 80 kV.
+- reported-results: Without pre-filter severe streaks appear between the inserts; 0.5 mm Cu brings the streak index close to that of the insert-free reference but clearly lowers CNR;
+  artefacts close to the metal surface were not removed by the software correction; phase-contrast data showed the lowest streaking without correction, at lower spatial resolution (larger source).
+- stated-limitations: One specimen geometry and one metal; phase-contrast set-up limited to 50 kV and low energy for titanium; differing voxel sizes between modalities.
+- follow-up: Cao et al. streak index (ref [39]); Chabior et al. beam hardening in grating-interferometry CT (ref [19], P0-16); Zanette et al. CNR in phase contrast (P0-16).
+
+### metal-artifacts-transparency-adc-depth_osipov_2023
+- cite: Osipov, S.P.; Chakhlov, S.V.; Zhvyrblya, V.Yu.; Sednev, D.A.; Osipov, O.S.; Usachev, E.Yu. (2023). The Nature of Metal Artifacts in X-ray Computed Tomography and Their Reduction by Optimization of Tomography Systems Parameters. Applied Sciences 13(4):2666. doi:10.3390/app13042666
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (MDPI; PDF returned 403 → BW)
+- read-copy: abstract only (Crossref and DOAJ metadata)
+- found: 2026-11-09 OpenAlex "photon starvation industrial computed tomography minimum transmission" (is_oa)
+- areas: P0-08
+- summary: Treats metal artefacts as a consequence of radioscopic transparency close to zero (photon starvation), not only beam hardening.
+  A parallel-beam simulation model (sinogram generation, filtered back projection) is used to study how the maximum X-ray energy and the detector ADC bit depth change artefact levels.
+- concepts: radioscopic transparency (transmission) near zero; ADC bit depth / dynamic range as a limit; maximum tube energy; effective atomic number of inclusions; absorbed energy in the object.
+- materials/conditions: Al cylinder Ø200 mm with Ø80 mm central cavity and Ø12 mm inserts, densities 1.5–10 g/cm³, Zeff 13–47; 160 and 225 keV maximum energy (as stated in the abstract).
+- reported-results: At 160 keV, raising ADC depth alone did not reduce the artefact level substantially; raising energy to 225 keV together with 24- or 32-bit ADC did;
+  160 → 225 keV increased the absorbed energy in the object by 26 % (as stated).
+- stated-limitations: Simulation only, parallel-beam geometry (from abstract).
+- follow-up: MANUAL_DOWNLOADS candidate (MDPI open access, BW for agents); same group's Russian-language papers (Tomsk Polytechnic) for a language sweep.
+
+## Penetration limits (snowball pass 2026-11-09)
+
+### digital-industrial-radiology-training-guidelines_iaea_2015
+- cite: International Atomic Energy Agency (2015). Guidelines on Training, Examination and Certification in Digital Industrial Radiology Testing (RT-D). IAEA Training Course Series No. 60 (IAEA-TCS-60), Vienna. Prepared by U. Ewert.
+- lang: en
+- type: report
+- tier: T2
+- copyright: FR (IAEA copyright notice: reproduction or translation needs permission; no restriction on reading or use of the information)
+- read-copy: https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-60_web.pdf (publisher version; local: library/digital-industrial-radiology-training-guidelines_iaea_2015.pdf and .txt)
+- found: 2026-11-09 WebSearch "IAEA training course series industrial radiography pdf tube voltage maximum thickness steel aluminium exposure chart" (gap: free kV-versus-thickness table)
+- areas: P0-08, P0-07, P0-04
+- summary: Training and certification syllabus for digital industrial radiology (CR, DDA, CT) with a technical introduction on image quality.
+  Its Fig. 12 reproduces the recommended maximum X-ray tube voltage versus penetrated thickness (1–1000 mm, 10–1000 kV, log–log) for four material groups from ISO 17636-1/-2,
+  the only freely readable copy of that chart found so far. The text states these maxima are film best practice and that digital detectors can work at higher voltage if SNR is raised.
+  It summarises the "compensation principles": lower contrast (higher kV) compensated by higher SNR; higher detector unsharpness compensated by higher SNR.
+- concepts: maximum tube voltage versus penetrated thickness by material (Cu/Ni alloys, steel, Ti alloys, Al alloys); CNR per thickness difference = SNR · μeff; perception threshold; SRb (detector and image); total unsharpness
+  u_total² = u_detector² + u_geometry²; normalised specific CNR; EPS (equivalent IQI sensitivity); fan-beam (linear detector array) vs cone-beam CT and scatter suppression; structure noise of imaging plates.
+- inputs/outputs: material group and penetrated thickness → recommended maximum kV (figure).
+- materials/conditions: chart curves for copper/nickel and alloys, steel, titanium and alloys, aluminium and alloys; X-ray devices up to 1000 kV.
+- reported-results: Approximate values read from Fig. 12 by eye (log scales; ±10–20 % reading uncertainty): at 1 mm about 125 kV (Cu/Ni), 110 kV (steel), 75 kV (Ti), 40 kV (Al);
+  at about 10 mm about 200 / 170 / 110 / 60 kV; the Cu/Ni and steel curves reach 1000 kV at about 80–100 mm; the Al curve reaches about 500 kV at 1000 mm.
+  For imaging plates with coarse grain, about 20 % lower kV than the chart is proposed; step-wedge example: 80 → 150 kV cut exposure time to 20 % with DDA at equal IQI visibility.
+- stated-limitations: Values are radiographic (single-projection) best-practice limits, not CT-specific; digital detectors permit higher voltages when SNR suffices.
+- follow-up: iso-17636-2-digital-radiography-welds_iso_2022 (source of the chart); EN 14784-2; ASTM E1000, E2002, E2445, E2446, E2597, E746, E1025 (designation only);
+  Jaenisch, Bellon, Ewert "aRTist" radiographic simulation (ref [13], P2 lead); Ewert & Zscherpel IAEA/RCA lecture scripts (refs [10–11]).
+
+## Source stability, focal spot drift and off-focal radiation (snowball pass 2026-11-09)
+
+### thermal-drift-geometric-errors-ct_deoliveira_2014
+- cite: de Oliveira, F.B.; Porath, M.C.; Nardelli, V.C.; Arenhart, F.A.; Donatelli, G.D. (2014). Characterization and Correction of Geometric Errors Induced by Thermal Drift in CT Measurements. Key Engineering Materials 613:327–334. doi:10.4028/www.scientific.net/KEM.613.327
+- lang: en
+- type: journal
+- tier: T2
+- copyright: OL:CC-BY (per OpenAlex; scientific.net returned 403 → BW)
+- read-copy: abstract only (Crossref metadata)
+- found: 2026-11-09 OpenAlex "focal spot drift X-ray source computed tomography thermal" (is_oa)
+- areas: P0-08, P0-07, P1-03
+- summary: Experimental study of thermal drift during industrial CT scans: cabinet heating and changing ambient conditions move the focal spot and distort the manipulator,
+  shifting projections relative to each other and distorting the reconstructed volume. A correction (concept, for P1) re-acquires the first projection at scan end
+  and distributes the measured displacement proportionally over the projections.
+- concepts: focal-spot position drift; thermal drift of manipulator; projection displacement vector; roundness deviation of a precision sphere as drift indicator.
+- reported-results: Roundness deviation measured on a precision sphere was significantly reduced after correction (abstract; no numbers given).
+- stated-limitations: Not stated in the abstract; assumes drift grows linearly with time (implied by proportional correction).
+- follow-up: MANUAL_DOWNLOADS candidate (CC-BY, BW); Vavřík, Jandejsek, Pichotka (2016) JINST 11:C01029 doi:10.1088/1748-0221/11/01/C01029 (tube spot movement correction in micro-CT, IOP BW);
+  X-ray source tracking for focal spot drift, iCT 2020 doi:10.58286/25087 (NDT.net, CC-BY, BW).
+
+### xray-tube-factors-dimensional-ct_flay_2016
+- cite: Flay, N. (2016). An investigation of the factors associated with the X-ray tube and their influence on dimensional measurement in micro-focus cone-beam industrial X-ray computed tomography systems. PhD thesis, University of Southampton. https://eprints.soton.ac.uk/414010/
+- lang: en
+- type: thesis-phd
+- tier: T2
+- copyright: FR (repository rights field "uos_thesis"; PDF returned a 401 bot check → BW)
+- read-copy: none (repository record metadata only)
+- found: 2026-11-09 WebSearch "focal spot drift during CT scan dimensional measurement error ..."
+- areas: P0-08, P0-07
+- summary: Thesis on X-ray tube influences in micro-focus cone-beam CT for dimensional measurement: positional stability (drift) of the focal spot, off-focal radiation,
+  focal spot size and shape, including simulation of focal-spot drift and its effect on a reconstructed sphere (as described in the search-result snippet; not read).
+- concepts: focal spot drift; off-focal radiation; focal spot size and shape; micro-focus tube.
+- follow-up: MANUAL_DOWNLOADS candidate (free thesis, BW); off-focal-radiation-dimensional-ct_flay_2020 (journal paper from the same work); Flay et al. DIR 2015 (NDT.net, BW).
+
+### physical-effects-dimensional-deviations-simulation_yosifov_2026
+- cite: Yosifov, M.; Fernandes, T.L.; Zanini, F.; Carmignato, S.; De Beenhouwer, J.; Sijbers, J.; Kastner, J.; Heinzl, C. (2026). Investigating the influence of individual physical effects on dimensional measurement deviations using XCT simulations. Measurement 263:120168. doi:10.1016/j.measurement.2025.120168
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://imec-publications.be/bitstreams/c00499fd-dbad-4ca5-b31d-9e815f889f4a/download (publisher version in the imec repository; local: library/physical-effects-dimensional-deviations-simulation_yosifov_2026.pdf and .txt)
+- found: 2026-11-09 WebSearch "focal spot drift during CT scan dimensional measurement error open access pdf repository ..."
+- areas: P0-08, P0-07, P0-09, P1-03
+- summary: Real and simulated scans of a calibrated aluminium hole plate (56 holes) are compared, switching single physical effects on and off in a CT simulator:
+  focal-spot blur (Gaussian), detector MTF, Poisson–Gaussian noise and flat-field ("virtual") gain correction. Hole diameters and distances are compared with CMM reference values
+  to attribute dimensional deviations to each effect.
+- concepts: Poisson–Gaussian noise model σ_PG = sqrt(σ_G² + I/K) (photon noise plus electronic/dark noise; K depends on gain, integration time, spectrum); focal-spot blur as Gaussian kernel;
+  detector MTF; gain (flat-field) correction residuals; simulation-based uncertainty contribution analysis; SSIM, PSNR, Jaccard as data-similarity metrics.
+- inputs/outputs: system parameters (tube, detector, geometry, noise parameters) and CAD/surface model → simulated projections → FDK volumes → dimensional deviations per effect.
+- materials/conditions: aluminium hole plate; 110 kV, 155 µA, 1 s integration, 2000 × 2000 px detector, SOD 120.43 mm, SDD 1176.83 mm, magnification 9.77, 20.5 µm voxels, 120 and 1000 projections (as stated).
+  Beam hardening and scatter were not part of the effect set.
+- reported-results: Largest single-effect deviations: gain correction about 0.018 mm and focal-spot blur about 0.016 mm; detector MTF about 0.010 mm; Poisson–Gaussian noise about 0.008 mm (as stated).
+  Simulated 1000-projection data reached SSIM 0.9645 against the real scan.
+- stated-limitations: Single material and simple geometry; one voxel size; detector-noise model does not capture spatial correlation of real detector noise; results not generalised to multi-material or complex parts.
+- implementations-mentioned: SimCT (simulator used); ASTRA Toolbox, aRTist, XSimulation named as alternatives (P2 leads); open_iA (visualisation).
+- follow-up: SimCT reference [51]; gain-correction reference [59]; Hiller et al. simulation studies; Orgeldinger et al. [73]; Rossides et al. [77] (hole plates); Tan et al. [55] (beam hardening and measurement accuracy).
+
+### metal-polymer-material-density-xct_gallardo_2024
+- cite: Gallardo, D.; Díaz, L.-C.; Zanini, F.; Albajez, J.A.; Carmignato, S.; Yagüe-Fabra, J.A. (2024). On the effect of material density in dimensional evaluations by X-ray computed tomography of metal-polymer multi-material parts. CIRP Journal of Manufacturing Science and Technology 54:1–13. doi:10.1016/j.cirpj.2024.08.003
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://zaguan.unizar.es/record/136442/files/texto_completo.pdf (Universidad de Zaragoza repository copy in publisher layout; local: library/metal-polymer-material-density-xct_gallardo_2024.pdf and .txt)
+- found: 2026-11-09 follow-up of metal-polymer-assembly-xct-intensity_gallardo_2025; also in OpenAlex forward citations of Villarraga-Gómez et al. 2020
+- areas: P0-08, P0-09, P1-07
+- summary: Experimental study of how the amount and density of metal in a metal–polymer assembly affects dimensional and surface-texture measurement of the polymer features.
+  Four scenarios on one PETG base (55 × 40 × 17 mm): no metal, steel screws/bolts as inserts, plus 3.85 mm aluminium covering plates, or 2 mm steel covering plates;
+  measurands are four precision spheres of different polymers (PP 0.87, PA6.6 1.11, POM 1.37, PTFE 2.16 g/cm³) and FDM inclined ramps; two CT systems.
+- concepts: density / attenuation contrast between materials; metal-induced noise and artefacts; surface determination errors near low-density features; scatter from metal; filter choice raising kV;
+  form error and Sz as sensitive measurands vs diameters, distances, Sa, Sq as robust measurands.
+- materials/conditions: 130–220 kV with 0–0.85 mm Cu on one system (36.02 µm voxels), 140–195 kV with 2 mm Al or 0.75 mm Cu on the other (47.56 µm voxels), 1500 projections (as stated);
+  XCT expanded uncertainty 12–13 µm for diameters and distances, 6–7 µm for form error; CMM 2.1–2.6 µm.
+- reported-results: Steel coverings produced strong noise and artefacts; ramps could not be extracted in the steel-plate scenario; aluminium had less influence.
+  Lower-density polymers were more affected (larger density difference to the metal). Form error and Sz were most affected; diameters, distances, Sa and Sq were more stable.
+- stated-limitations: One assembly design and two metals; results tendencies rather than general rules; future work to vary sheet thickness, geometry and metal percentage.
+- follow-up: Lifton & Carmignato (2017) Simulating the influence of scatter and beam hardening in dimensional XCT, Meas. Sci. Technol. (ref [10]); ref [23–24] predictive models of achievable accuracy; metal-polymer-assembly-xct-intensity_gallardo_2025 (follow-on study).
+
+## Spectrum estimation from transmission data (snowball pass 2026-11-09)
+
+### xray-spectrum-qde-bezier-estimation_lifton_2021
+- cite: Lifton, J.; Malcolm, A. (2021). Estimating the Product of the X-ray Spectrum and Quantum Detection Efficiency of a CT System and Its Application to Beam Hardening Correction. Sensors 21(9):3284. doi:10.3390/s21093284
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: NCBI efetch db=pmc id=8126163 (publisher version XML; local: library/xray-spectrum-qde-bezier-estimation_lifton_2021.xml and .txt)
+- found: 2026-11-09 OpenAlex "Lifton Carmignato simulating influence scatter beam hardening dimensional"
+- areas: P0-08, P1-04
+- summary: Polychromatic transmission −ln(I/I0) = −ln ∫ W(E) exp(−μ(E)t) dE depends on the effective spectrum W(E) = S(E)·η(E), the tube spectrum times detector quantum detection efficiency.
+  Direct inversion from step-wedge data is ill-conditioned; the paper parameterises W(E) by a rational Bézier curve (6 control points, 8 free parameters) fitted to attenuation measured through
+  known thicknesses of two materials, then checks prediction on a third material. Explains spectrum composition (bremsstrahlung, characteristic lines) and a simple scintillator QDE model.
+- concepts: effective spectrum W(E) (spectrum × QDE); QDE η(E) = 1 − exp(−μ_d(E)·t_d) for a CsI scintillator (photodiode quantum efficiency ignored); ill-conditioned spectrum inversion; EM spectrum estimation (Sidky et al., Zhang et al.);
+  linearisation; cupping; bremsstrahlung vs characteristic X-rays; step wedge; XCOM attenuation look-up.
+- inputs/outputs: transmission through known thicknesses of known materials + XCOM μ(E) → W(E) estimate → predicted attenuation of other materials, linearisation function.
+- materials/conditions: simulation with Boone–Seibert W-anode spectrum 10–100 keV in 3 keV bins, 600 µm CsI (4.51 g/cm³); Al and steel 0.1–1 mm; experiment with Al and steel measurements, Ti held out; Al workpiece CT (as stated).
+- reported-results: Measured vs estimated attenuation within 5 % for all three materials including held-out titanium; beam hardening correction of the Al workpiece removed cupping and raised CNR from 6.8 to 9.6 (+41 %).
+- stated-limitations: Material composition of the object must be known; characteristic lines not the focus; other curve families untested; a per-system database of W(E) at several kV is proposed as future work.
+- follow-up: Sidky et al. (2005) spectrum estimation by EM (ref [18]); Zhang et al. (ref [19]); Boone & Seibert 1997 (tasmip-tungsten-spectra-30-140kv_boone_1997); Lifton & Carmignato (2017) scatter and beam hardening simulation (MST).
+
+## Detectors: photon counting, glare, QDE (snowball pass 2026-11-09)
+
+### photon-counting-ct-element-discrimination-cdte_shibuya_2025
+- cite: Shibuya, K.; Nakasone, S.; Yoshii, T.; Yunoki, A.; Sakai, H.; Kimura, H.; Fujiwara, T.; Takeuchi, T.; Kawarabayashi, J. (2025). Discriminability of selected periods III–IV elements in photon-counting computed tomography using a pixelated CdTe detector. Scientific Reports 15:42645. doi:10.1038/s41598-025-26812-5
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (as stated in OpenAlex; "OPEN" article)
+- read-copy: https://www.nature.com/articles/s41598-025-26812-5.pdf (publisher version; local: library/photon-counting-ct-element-discrimination-cdte_shibuya_2025.pdf and .txt)
+- found: 2026-11-09 OpenAlex "photon counting detector industrial computed tomography non-destructive testing" (is_oa) — gap: photon-counting detectors
+- areas: P0-08, P1-07
+- summary: Industrial photon-counting CT (co-authored by a national metrology institute) of 20 mm cubes of Al, Fe and Cu at 250 kV with a pixelated 1 mm CdTe detector (55 µm pixels, two energy thresholds).
+  Because K-edges of Al, Fe and Cu (1.58, 7.11, 8.98 keV) are too low for room-temperature semiconductor detectors, discrimination uses the change of normalised CT value with the upper energy threshold
+  (60, 120, 180 keV) instead of K-edge imaging; overlap of Fe and Cu distributions is quantified by the Bhattacharyya coefficient.
+- concepts: photon-counting detector (PCD); energy thresholds (lower and second threshold level); K-edge imaging and its limit for light elements; energy-dependent attenuation slope; normalised CT value (Al = 0, air = −1000);
+  elemental map from two threshold images; Bhattacharyya coefficient; detector sensitivity falls with higher threshold (more mAs needed for equal counts).
+- materials/conditions: 250 kV, 1.0 mm focal spot, 1 mm Cu filter at the port (to protect detector electronics), 0.5–6 mA, equal total counts (~1.2–1.7 × 10⁹ per projection), 180 projections over 360°,
+  parallel-beam approximation (source–centre 1555 mm), 2.2 mm reconstruction pixels (as stated).
+- reported-results: Single-threshold images left substantial Fe/Cu overlap even at 180 keV; two-threshold maps reduced overlap by about an order of magnitude: B2 = 0.094 (60–120 keV), 0.265 (120–180 keV), 0.085 (60–180 keV).
+  The larger slope of μ(E) between 60 and 120 keV than between 120 and 180 keV explains the better 60–120 keV result (as stated).
+- stated-limitations: Three metals in simple cube geometry; edge pixels and artefacts not corrected; alloys (Ni, cupronickel, brass) left for future work.
+- implementations-mentioned: commercial CdTe Medipix-based detector used (fact only).
+- follow-up: refs 33–35 (filters, higher-density subjects); refs 40–48 artefact algorithms for PCCT (P1); Medipix/Timepix literature (CERN thesis-2005-032 lead).
+
+### riveted-joints-xct-challenges_schromm_2024
+- cite: Schromm, T.; Beckmann, F.; Moosmann, J.; Berthe, D.; Pfeiffer, F.; Grosse, C. (2024). Challenges in non-destructive X-ray CT testing of riveted joints in the automotive industry. Discover Applied Sciences 6:333. doi:10.1007/s42452-024-05954-7
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://link.springer.com/content/pdf/10.1007/s42452-024-05954-7.pdf (publisher version; local: library/riveted-joints-xct-challenges_schromm_2024.pdf and .txt)
+- found: 2026-11-09 OpenAlex "photon counting detector industrial computed tomography non-destructive testing" (is_oa)
+- areas: P0-08, P0-10
+- summary: Analyses why lab CT struggles with steel self-piercing rivets in aluminium sheet: radiodensity and beam hardening, the coupling of focal-spot size to tube power, and acquisition time.
+  A 12-scan series at constant 43.5 W (70–290 kV, filters 0.5 mm Cu to 1 mm Cu + 0.5 mm Sn) shows how artefacts fall with voltage and filtration and depend on transmission direction;
+  a photon-counting detector scan at 160 kV is compared (a synchrotron comparison in the paper is out of scope here).
+  Notes: the paper also compiles a tube market overview from product data, which is not recorded here (§ 4.3).
+- concepts: focal-spot size vs power coupling (power-density limit of the anode; rule of thumb P ≈ F, i.e. about 1 W per µm of spot diameter, consistent with 43.5 W at 43.47 µm nominal in the paper);
+  anode damage from excessive power density causing extra spectral filtering and spot distortion; penumbra condition F < P/(M − 1) for no spot-induced blur (F spot diameter, P pixel size, M magnification);
+  directional dependence of beam-hardening artefacts; nano/micro/meso/macro focus classes; liquid-metal-jet anode (power density concept); photon-counting vs energy-integrating detectors.
+- materials/conditions: two Al plates 1.5 mm joined by boron-steel 38B2 half-hollow rivets (Ø5.25 mm shaft, Ø8 mm head); 300 kV micro-focus tube, 200 µm detector pixels, M = 6.67, 30 µm voxels, 1700 projections, 334 ms, 3 averages (as stated).
+- reported-results: Scans at 250–290 kV with heavier filtration showed the fewest artefacts in the series; the Al–Al gap and a thin Al foil became visible only at higher kV; residual sheet thickness at the rivet foot was visible at 70 kV in one plane but not another;
+  the photon-counting scan at 160 kV gave better quality than the 12-scan series (as stated); authors conclude lab CT does not yet meet in-line testing needs for such joints.
+- stated-limitations: One joint type; economic feasibility and in-situ reachability are part of the conclusions.
+- follow-up: ref [15] (spot size–power relation); ref [6] (target damage and spectral filtering); Sjölin et al. [9] photon-counting review; Dreier et al. [10] liquid-metal-jet + photon-counting CT.
+
+## Spectrum models (snowball pass 2026-11-09)
+
+### spekpy-web-spectrum-calculations_vorbau_2024
+- cite: Vorbau, R.; Poludniowski, G.G. (2024). Technical note: SpekPy Web—online x-ray spectrum calculations using an interface to the SpekPy toolkit. Journal of Applied Clinical Medical Physics 25(3):e14301. doi:10.1002/acm2.14301
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: NCBI efetch db=pmc id=10929988 (publisher version XML; local: library/spekpy-web-spectrum-calculations_vorbau_2024.xml and .txt)
+- found: 2026-11-09 follow-up of spekpy-v2-toolkit-spectra_poludniowski_2021 (OpenAlex locations → PMC)
+- areas: P0-08, P2
+- summary: Describes a web interface and public JSON API around the open-source SpekPy toolkit: tube spectrum from target material, anode angle, tube potential and multi-layer filtration
+  (445 materials, Z = 1–92), with HVL, mean and effective energy, and the filter thickness needed for a target HVL or kerma reduction.
+  States that SpekPy models only the primary beam leaving the anode (no scatter or fluorescence from filter materials). Medical-physics venue, but the inputs are the same tube and filter metadata an industrial system reports.
+- concepts: spectrum from tube metadata (target, anode angle, kV, inherent and added filtration, air path); physics models ("kqp" and others); HVL; mean and effective energy; reference beam qualities (BIPM).
+- inputs/outputs: target material, anode angle, kV, filter stack → spectrum table (TSV), HVL, mean/effective energy.
+- materials/conditions: test against 15 BIPM tungsten-anode reference beam qualities (25–250 kV) for a 20° W anode with 3.0 mm Be window, filters Al/Cu/Mo plus air 500–1200 mm (as stated).
+- reported-results: First HVL within 1.1–3.5 % of BIPM reference values (mean 1.6 %), all estimates lower than reference; 1.4–6.5 s per calculation via the web service.
+- stated-limitations: Primary beam only (no scatter or filter fluorescence); kV range depends on physics model and target material (queried via the API).
+- implementations-mentioned: SpekPy (Python, open source); SpekPy Web source under GPL-3.0 on request; other spectrum tools named: spektr 3.0 (doi:10.1118/1.4955438, PMC4958109), xpecgen (J. Open Source Softw., Hernández & Fernández 2016), SpekCalc, TASMICS.
+- follow-up: Bujila, Omar & Poludniowski (2020) SpekPy validation doi:10.1016/j.ejmp.2020.04.026; Omar, Andreo & Poludniowski (2020) Parts I–II doi:10.1002/mp.14359, 10.1002/mp.14360 (CC-BY, Wiley BW, not in PMC); Fewell & Shuping 1977 measured spectra; spektr 3.0 and xpecgen for P2.
+
+### spektr3-tasmics-toolkit_punnoose_2016
+- cite: Punnoose, J.; Xu, J.; Sisniega, A.; Zbijewski, W.; Siewerdsen, J.H. (2016). Technical Note: spektr 3.0—A computational tool for x-ray spectrum modeling and analysis. Medical Physics 43(8):4711–4717. doi:10.1118/1.4955438
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (PMC author manuscript licence statement)
+- read-copy: NCBI efetch db=pmc id=4958109 (author manuscript XML; local: library/spektr3-tasmics-toolkit_punnoose_2016.xml and .txt)
+- found: 2026-11-09 reference list of spekpy-web-spectrum-calculations_vorbau_2024 (also a seed lead from the TASMIP search)
+- areas: P0-08, P2
+- summary: Update of a MATLAB spectrum toolkit to use TASMICS (Monte Carlo-based tungsten spectra, defined 20–640 kV) as default instead of TASMIP (measured, 30–140 kV).
+  Spectrum is computed from kV, added Al filtration and kV ripple; attenuation of filters uses NIST XCOM values. A tuning function fits added filtration / scale factors so that calculated tube output matches
+  measured air kerma (or exposure) per mAs for a particular tube; matching by HVL is named as an alternative.
+- concepts: TASMIP vs TASMICS; inherent filtration (1.6 mm Al equivalent in TASMIP); minimally filtered spectra (0.8 mm Be); kV ripple; tube output (mGy/mAs at 100 cm); fluence per air kerma;
+  spectrum "tuning" to a specific tube from dosimeter measurements (after Sisniega et al.); μ/ρ for elements and compounds.
+- inputs/outputs: kV, added filtration, ripple, optional measured tube output → photon fluence per energy bin (1 keV), air kerma, HVL-type quantities.
+- materials/conditions: tungsten anode; toolkit capped at 150 kV for backward compatibility although TASMICS data reach 640 kV (as stated; extension described).
+- stated-limitations: 150 kV cap in the released code; tuning by output only (HVL matching would need code changes); developed for diagnostic tubes.
+- implementations-mentioned: spektr 3.0 MATLAB code, http://istar.jhu.edu/downloads/ (licence not stated in the paper; check in P2).
+- follow-up: tasmics-tungsten-spectra-20-640kv_hernandez_2014; tasmip-microfocus-spectra_sisniega_2014 (tuning approach); Fewell et al. measured spectra.
+
+## High-energy (MeV) CT (snowball pass 2026-11-09)
+
+### mev-cbct-contrast-cupping-hardware_vondeschwanden_2021
+- cite: von Deschwanden, C.; Schielein, R.; Plamondon, M.; Hofmann, J.; Flisch, A.; Kasperl, S.; Hanke, R.; Dommann, A. (2021). Hardware based contrast enhancement and cupping reduction in industrial MeV Cone Beam Computed Tomography. Nuclear Instruments and Methods in Physics Research A 994:165044. doi:10.1016/j.nima.2021.165044
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://www.dora.lib4ri.ch/empa/dload/empa:24429/PDF/view (Empa repository, publisher layout; local: library/mev-cbct-contrast-cupping-hardware_vondeschwanden_2021.pdf and .txt)
+- found: 2026-11-09 seed lead (OpenAlex scatter query, 2026-11-08), copy located via OpenAlex locations
+- areas: P0-08, P1-04
+- summary: Cone-beam CT with a 6 MeV linac and a Gd2O2S:Tb flat panel suffers from strong scatter (single and multiple) and from low, energy-dependent detector conversion efficiency, which together give
+  heavy cupping and contrast loss in steel. Filters placed in front of the detector (Pb, Cu, W, combinations) are compared with equal filters at the source on a steel step cylinder (Ø40–220 mm);
+  Geant4 simulations give scatter-to-primary spectra versus transmission length and the detector's quantum absorption efficiency (QAE) with each filter.
+- concepts: MeV linac CT; fan-beam (collimated line detector) vs cone-beam; scatter-to-primary ratio rising with transmission length, scatter concentrated at lower energies; detector QAE;
+  build-up layer (from portal dosimetry); detector-side vs source-side filtration; cupping and contrast metrics; pair production and bremsstrahlung in simulation models.
+- materials/conditions: 6 MeV linac, tungsten transmission target, 409.6 × 409.6 mm flat panel with 208 µm Gd2O2S:Tb; steel step cylinder, 20 mm steps, outer diameters 40–220 mm with inner hole;
+  1600 projections, 4 frames averaged, FDK reconstruction; filters 2 mm Cu, 5 mm Cu, 2 mm Pb, 1 mm W, Cu + W (as stated).
+- reported-results: All detector-side filters improved the reconstructed signal compared with no filter, and more than the same filter at the source; 2 mm Pb gave the largest contrast gain,
+  5 mm Cu the strongest cupping reduction; benefit largest at long transmission lengths; Pb most suppresses low-energy detection, 5 mm Cu most raises high-energy detection efficiency (simulation).
+  SPR increased with step diameter (as stated).
+- stated-limitations: The filter adds blur through scatter in the filter (PSF effect not yet quantified); one material and geometry.
+- follow-up: Stritt (2017) PhD thesis ETH Zurich "Assessment and Correction of Image Degradation in MeV Cone Beam CT" (seed lead doi:10.3929/ethz-b-000219410); Stritt et al. (2016) Materials Testing 58(2):122 (German: scatter contributions in high-energy CT);
+  Kiunke et al. (2016) NIM B 377:50 (ROSI vs Geant4 at high energy); Jaffray et al. (1995) Med Phys 22:1077 (MeV quantum noise).
+
+### mev-cbct-image-degradation_stritt_2017
+- cite: Stritt, C. (2017). Assessment and Correction of Image Degradation in MeV Cone Beam Computed Tomography. Doctoral thesis, ETH Zurich. doi:10.3929/ethz-b-000202042
+- lang: en
+- type: thesis-phd
+- tier: T2
+- copyright: FR (ETH Research Collection, open access per OpenAlex; ETH returned 429 and the Empa copy 403 → BW)
+- read-copy: none (metadata only)
+- found: 2026-11-09 reference [8] of mev-cbct-contrast-cupping-hardware_vondeschwanden_2021
+- areas: P0-08, P1-04
+- summary: Thesis on which the MeV cone-beam CT filter study is based: assessment of scatter and detector-related image degradation in 6 MeV linac cone-beam CT (from the citing paper; not read).
+- concepts: MeV CBCT; scatter contributions; detector quantum absorption efficiency.
+- follow-up: MANUAL_DOWNLOADS candidate; Stritt et al. (2016) Materials Testing 58(2):122–126 (title-orig: "Quantitative Untersuchung der Streubeiträge in Hochenergie-Röntgencomputertomografie").
+
+### flat-panel-crosstalk-spatial-resolution_karimi_2022
+- cite: Karimi, S.; Townsend, A.; Tringe, J. (2022). Spatial Resolution and Cross-Talk with a Flat Panel. Conference presentation, Lawrence Livermore National Laboratory, LLNL-CONF-839032. OSTI 1884634.
+- lang: en
+- type: conference (slides)
+- tier: T3
+- copyright: PD (US DOE laboratory work, OSTI full text; no citation-restriction notice found)
+- read-copy: https://www.osti.gov/servlets/purl/1884634 (slides; local: library/flat-panel-crosstalk-spatial-resolution_karimi_2022.pdf and .txt)
+- found: 2026-11-09 OSTI API q="cross-talk" flat panel detector CT image quality Karimi (looking for an open copy of doi:10.1109/OJIM.2023.3332342)
+- areas: P0-08, P0-09
+- summary: Measures and models the MTF of a 450 kV industrial cone-beam CT with a Gd2O2S flat panel (0.2 mm pixels) and two focal spots (0.4 and 1.0 mm) using a 50 µm tungsten wire phantom.
+  The first model (source rect, detector rect, reconstruction filter, backprojection) did not match; inter-pixel cross-talk, isolated from the autocovariance of repeated air projections
+  (Wiener–Khinchin: noise power spectrum ∝ |H|² for white input), was the missing and dominant blur term.
+- concepts: detector cross-talk (X-ray, energy dependent; optical, energy independent); autocovariance / noise power spectrum; wire-phantom MTF; PSF/LSF; focal-spot and pixel apertures as rect–sinc terms;
+  log-transform covariance approximation; rings and bands affecting low-frequency MTF.
+- materials/conditions: 100–400 kV, filters 2 mm Al or 2 mm Al + 2 mm Cu, wire in acrylic tube empty or water-filled, magnification factor stated as 0.7857 (source-to-centre / source-to-detector), 300 air views (as stated).
+- reported-results: Model with cross-talk matched measurement within 5 %; changing focal spot from 0.4 to 1.0 mm changed the MTF by only about 5 %; autocovariance was nearly unchanged across spectra and filling (as stated).
+  The follow-on journal paper reports that cross-talk can reduce resolution by over 30 % and noise by about a factor of two, with correlated noise (abstract of doi:10.1109/OJIM.2023.3332342).
+- stated-limitations: Low-frequency measurement affected by calibration (rings, bands); X-ray cross-talk expected to change at higher energies; bored-phantom verification pending.
+- follow-up: Karimi, Hall, Smith & Tringe (2023) The Impact of Cross-Talk in a Flat Panel Detector on CT Image Quality, IEEE Open J. Instrum. Meas., doi:10.1109/OJIM.2023.3332342 (CC-BY; IEEE PDF 418 → BW).
+
+### xcal-model-based-spectral-calibration_li_2025
+- cite: Li, W.; Mohan, K.A.; Sridhar, V.; Liu, X.; Forien, J.-B.; Bendahan, J.; Singh, S.; Buzzard, G.T.; Bouman, C.A. (2025). XCal: model-based approach to X-ray CT spectral calibration. Optics Express. doi:10.1364/OE.566319 (accepted manuscript LLNL-JRNL-871468)
+- lang: en
+- type: journal
+- tier: T1
+- copyright: PD (US DOE laboratory accepted manuscript on OSTI with the standard LLNL disclaimer only; the Optica version is open access, licence not checked)
+- read-copy: https://www.osti.gov/servlets/purl/2588495 (accepted manuscript; local: library/xcal-model-based-spectral-calibration_li_2025.pdf and .txt)
+- found: 2026-11-09 OSTI API q="x-ray spectrum" estimation "computed tomography" transmission measurements (scope addition: spectrum from tube and filter metadata)
+- areas: P0-08, P1-04, P2
+- summary: The effective spectrum of a CT system (source × filters × detector response) is needed for quantitative reconstruction, but its direct estimation from transmission data is ill-posed.
+  XCal models it separably: source spectrum from a pre-computed table over one unknown (target thickness for transmission tubes via Geant4; take-off angle for reflection tubes via SpekPy) interpolated in that parameter;
+  filters by Beer–Lambert with unknown material (discrete choice) and thickness; scintillator detector by absorbed-energy efficiency with unknown material and thickness.
+  Known user settings (kV, chosen filter) enter directly, so one calibration with known objects at several voltages/filters covers later setting changes.
+- concepts: effective spectrum; separable source–filter–detector model; transmission vs reflection anode (target thickness, take-off angle); scintillator energy response via μ and μ_en; multi-energy (multi-kV) calibration improves conditioning;
+  joint discrete (materials) and continuous (thicknesses) parameter search; normalised RMSE; pre-processing of measured data (air normalisation, flux correction from an unattenuated "stamp" region, median filter for outliers, deblurring).
+- inputs/outputs: calibration scans of known objects at several kV/filters + candidate material lists → estimated source parameter, filter materials and thicknesses, scintillator material and thickness → effective spectrum for any setting.
+- materials/conditions: simulations at 50, 100, 150 kV with random Cu/other filters (0–1 mm) and scintillators (1–500 µm), Poisson noise; measured data from a lab micro-CT (cone beam) and from a synchrotron beamline (the synchrotron part is out of scope here).
+- reported-results: Simulated mean NRMSE of the normalised effective spectrum 0.00083–0.00168 for XCal vs 0.0165–0.0324 for a baseline method; filter and scintillator materials identified in >93 % of 100 simulated cases;
+  in leave-one-material-out cross-validation on measured data, transmission NRMS deviation 0.0303 (lowest of the compared methods) and 100 % scintillator identification (as stated).
+- stated-limitations: Source model depends on tables from external simulation software and on candidate material lists; ill-posedness reduced, not removed.
+- implementations-mentioned: open-source Python implementation https://github.com/cabouman/xcal (PyTorch-based; licence to be checked in P2); uses Geant4 and SpekPy.
+- follow-up: reference methods compared ("BWSC", dictionary-based DictSE; refs in paper) for P1-04; SABER deblurring (ref [47]); spekpy-v2-toolkit-spectra_poludniowski_2021.
+
+### ct-voltage-selection-material-density_ostrowska_2024
+- cite: Ostrowska, K.; Sładek, J.A.; Wołkanowski, P.; Dominik, I.; Owczarek, D.; Nykiel, M.; Tomczyk, K.; Stoliński, M. (2024). A New Methodology for Selecting CT Scanning Parameters Depending on the Density of Materials. Materials 17(24):6172. doi:10.3390/ma17246172
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: NCBI efetch db=pmc id=11678745 (publisher version XML; local: library/ct-voltage-selection-material-density_ostrowska_2024.xml and .txt); MDPI and preprints.org copies returned 403
+- found: 2026-11-09 WebSearch "maximum penetrable material thickness industrial computed tomography tube voltage steel aluminium table open access paper"
+- areas: P0-08, P0-07
+- summary: Accredited-laboratory study that builds an empirical curve of minimum tube voltage against material density (samples of similar thickness, so thickness is held roughly constant) on one 180–240 kV-class micro-CT,
+  then interpolates it with cubic splines to fill a parameter-selection table. The lower voltage limit was set by keeping the projection grey-value histogram inside a target range;
+  the upper limit by the system's tube-power protection. Ring artefacts appeared when the histogram left that range.
+- concepts: minimum and maximum tube voltage vs material density; histogram (grey-value) range as exposure criterion; tube head overheating limit for dense materials; cubic-spline interpolation; helium pycnometry for density.
+- materials/conditions: 70–220 kV, 300 µA, 100 ms; densities 0.661–8.429 g/cm³; samples of similar thickness (one example 8.575 mm, 4.621 g/cm³) (as stated).
+- reported-results: Minimum voltage 70 kV (0.66 g/cm³) rising to about 160 kV (7.63 g/cm³); maximum held at 190 kV; materials above about 8.0 g/cm³ could not be scanned without the tube-protection alarm (as stated);
+  plane distances on verification parts within 3.2 µm of CMM values.
+- stated-limitations: Thickness dependence not yet included (planned); single system and its histogram criterion; multi-material parts not handled.
+- follow-up: Fig. 2 of the paper reproduces a maximum-voltage-vs-thickness plot for Cu, Fe, Ti, Al (likely the ISO 17636 chart; see digital-industrial-radiology-training-guidelines_iaea_2015).
+
+### spectrum-estimation-indirect-transmission_zhao_2015
+- cite: Zhao, W.; Niu, K.; Schafer, S.; Royalty, K. (2015). An indirect transmission measurement-based spectrum estimation method for computed tomography. Physics in Medicine and Biology 60(1):339. doi:10.1088/0031-9155/60/1/339
+- lang: en
+- type: journal
+- tier: T1
+- copyright: FR (arXiv non-exclusive distribution licence; IOP version not read)
+- read-copy: https://arxiv.org/pdf/1503.02047v1 (preprint; local: library/spectrum-estimation-indirect-transmission_zhao_2015.pdf and .txt)
+- found: 2026-11-09 OpenAlex "heel effect x-ray tube spectrum industrial computed tomography" (is_oa)
+- areas: P0-08, P1-04
+- summary: Estimates the effective spectrum of a CT scanner from ordinary projections of a phantom of known materials (no dedicated step wedge): the spectrum is a weighted sum of a few model spectra
+  (Geant4 W-target spectra with different Al filtration), and the weights are fitted by minimising the difference between polychromatic forward projections (path lengths from a segmented reconstruction) and measured projections.
+  Medical cone-beam setting; the method is purely physical/mathematical and transfers to lab CT with known calibration objects.
+- concepts: spectrum estimation as ill-posed inverse problem; model-spectra mixture to reduce degrees of freedom; indirect transmission measurement (segmented phantom path lengths); pile-up limiting direct spectrum measurement
+  with energy-resolving detectors at CT flux; Geant4 tube simulation (W target 20°, Be window, Al filters); NRMSE and mean-energy difference as accuracy measures; comparison against SpekCalc.
+- inputs/outputs: raw projections of a phantom with known composition + segmented geometry + model spectra → spectrum weights → effective spectrum.
+- materials/conditions: water-tank (water + PMMA) numerical phantom from CBCT images, 70 kVp simulation; experimental data on a uniform phantom module (as stated).
+- reported-results: Mean-energy difference between true (or SpekCalc reference) and estimated spectra under 0.5 keV for simulation and experiment; robust to the choice of model-spectrum generator (as stated).
+- stated-limitations: Experimental ground-truth spectrum unavailable (comparison with vendor-configured SpekCalc spectra); detector response folded into the estimate.
+- follow-up: Sidky et al. (2005) EM spectrum estimation; Duan et al. step-wedge methods; xray-spectrum-qde-bezier-estimation_lifton_2021 and xcal-model-based-spectral-calibration_li_2025 (later approaches).
+
+## Photon statistics and optimum transmission (snowball pass 2026-11-09)
+
+### transmission-densitometry-xray-gamma_lassahn_1979
+- cite: Lassahn, G.D.; Stephens, A.G.; Taylor, D.J.; Wood, D.B. (1979). X-ray and gamma ray transmission densitometry. Idaho National Engineering Laboratory (EG&G Idaho), CONF-790692-1. 149 pp.
+- lang: en
+- type: report
+- tier: T2
+- copyright: PD (US DOE laboratory report, "distribution of this document is unlimited"; scanned, OCR text layer of moderate quality)
+- read-copy: https://digital.library.unt.edu/ark:/67531/metadc1111930/m2/1/high_res_d/6060412.pdf (UNT Digital Library copy of the DOE report; local: library/transmission-densitometry-xray-gamma_lassahn_1979.pdf and .txt)
+- found: 2026-11-09 OpenAlex "optimal transmission signal to noise ratio x-ray attenuation measurement thickness energy selection" (is_oa) — gap: photon starvation and noise statistics
+- areas: P0-08
+- summary: Self-contained theory and practice of measuring material density from the attenuation of a few X-ray or gamma beams (applied to two-phase flow in pipes).
+  Derives the statistical (Poisson counting) error of an attenuation measurement and shows that for a fixed path length the fractional error is minimised when the path equals two mean free paths
+  (μ·x = 2, i.e. transmission e⁻² ≈ 13.5 %); discusses error from container walls, which grows exponentially with their attenuation; lists the assumptions behind Beer–Lambert use
+  (narrow beam, negligible small-angle scatter, no beam interaction, no dead time/pile-up, negligible statistics) and the corrections when they fail.
+- concepts: Poisson counting statistics (σ = √N); statistical error equation for pulse-counting and current-mode detectors (effective averaging time from electronic filtering); optimum photon energy μ(E)·ρ·x = 2;
+  mean free path; build-up and small-angle scatter entering the detector; collimation to limit scatter; dead time (paralysable e^(−N·τ) and non-paralysable corrections); pile-up; scatter correction from spectra (skewed photopeak); detector gain instability and fatigue.
+- inputs/outputs: source energy, path length, material attenuation, count rate, averaging time → expected statistical error; design choices for beams and energies.
+- materials/conditions: gas–liquid mixtures in pipes; isotopic sources and X-ray tubes; optimum energies about 5–40 keV for a 7.62 cm water path (as stated for the example).
+- stated-limitations: Few-beam densitometry, not tomography; examples oriented to water/steam in steel pipes; error equation covers the main (statistical) component only.
+- follow-up: report reference 4 (dead-time treatment); later CT noise analyses for the same optimum-transmission argument (e.g. Chesler et al. 1976 doi:10.1118/1.594240, PW).
+
+### scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016
+- cite: Bhatia, N. (2016). Scattering correction in cone beam tomography using continuously thickness-adapted kernels. PhD thesis, INSA Lyon (with CEA LIST). HAL tel-01693958; 2016LYSEI092
+- lang: en (French summary appended)
+- type: thesis-phd
+- tier: T2
+- copyright: FR (HAL deposit; footer "© N. Bhatia, 2016, INSA Lyon, tous droits réservés"; no restriction on the method stated)
+- read-copy: https://theses.hal.science/tel-01693958/document (thesis repository; local: library/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.pdf and .txt)
+- found: 2026-11-09 HAL API q=scatter AND tomography AND (industrial OR "non-destructive") with file — follow-up of Bhatia et al. 2016 cited in anti-scatter-grid-industrial-xct_lifton_2025
+- areas: P0-08, P1-04
+- summary: Industrial cone-beam CT at hundreds of kV to 6 MeV has much higher scatter-to-primary ratios than medical CT; scatter comes from the object and, increasingly at high energy, from inside the detector.
+  The thesis reviews scatter-reduction and -correction families (air gap, collimation/limited FOV, grids, beam stops, kernels, Monte Carlo), then models scatter as thickness-dependent convolution kernels
+  and separates object and detector contributions with a four-Gaussian kernel (concepts recorded for P1-04).
+  Physics findings: in the Compton-dominated range, kernels for a given thickness depend on electron density, not atomic number, so equivalent thicknesses can be used across materials;
+  the detector PSF is not constant but depends on the spectrum and therefore on the object thickness in front of it; detector scatter was a major part of the total scatter in the cases studied.
+- concepts: scatter-to-primary ratio (SPR) and its dependence on field of view, air gap and energy; object vs detector scatter (backscatter from material behind the scintillator, optical spread in the scintillator = glare);
+  scatter kernel superposition (SKS); equivalent thickness; electron-density scaling under Compton dominance; spectrum-dependent detector PSF; negative primary estimates at high SPR; collimator-slit validation.
+- inputs/outputs: projections + thickness map (from Beer–Lambert or equivalent thickness) + kernel library (Monte Carlo and/or calibration) → scatter estimate → corrected projections.
+- materials/conditions: aluminium turbine part, iron gear and hub, aluminium cylinders with air inserts, Al slab with Fe cylinder; 400 kV tube with Gd2O2S/a-Si flat panel (127 µm pixels), 150 kV simulations, 6 MeV acquisitions (as stated);
+  kernels simulated with Monte Carlo and a commercial NDT simulation platform (fact only).
+- reported-results: Air gap reduced SPR by a factor 2–6 in the literature reviewed (as stated); thickness-adapted kernels improved reconstruction values especially at object edges; object-only correction was insufficient when detector scatter is significant (as stated).
+- stated-limitations: Detector model approximate in simulation; object and detector contributions entangled in fitting; complex geometries challenge kernel methods.
+- follow-up: Bhatia et al. (2016) NDT&E Int 78:52 doi:10.1016/j.ndteint.2015.11.004 (HAL hal-01272912); Bhatia et al. (2016) JXST doi:10.3233/XST-160583 (HAL hal-01438209); Wils (2011) thesis tel-00708545 (French, acquisition-chain artefacts);
+  thesis ref [26] (backscatter from behind the detector).

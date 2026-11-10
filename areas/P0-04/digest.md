@@ -1,5 +1,5 @@
-pass-state: seed complete 2026-11-08
-progress: seed pass finished with 35 entries (26 read, 9 recorded from public catalogue facts as blocked:PW); 5 exclusions. Next pass: snowball (see "Leads for the snowball pass").
+pass-state: snowball in-progress since 2026-11-09 (P0-04-snowball)
+progress: snowball — 23 included (adds ESRF NXtomo, ImageJ TIFF convention, LoC FITS/NetCDF-4, LoC RFS); 2 excluded (RFC 1951, LoC GeoTIFF page); blocked: TIGRE 2016 (BW), DICONDE dent paper (BW), DLR DICONDE information model (RW). Remaining: dxfile reference, ITK orientation, EMVA 1288 check, saturation queries.
 
 # P0-04 digest — CT volume and projection data formats and metadata
 

@@ -6,3 +6,5 @@ doi:10.1016/j.nima.2011.09.046 | grey:simulates the internal design of a named c
 https://amsdottorato.unibo.it/id/eprint/848/ | ip-restricted | 2026-11-08
 https://www.osti.gov/servlets/purl/9105 (UCRL-JC-132822) | use-restriction: preprint notice "not be cited or reproduced without the permission of the author"; files deleted | 2026-11-08
 http://mediatum.ub.tum.de/doc/1097730 | ip-restricted | 2026-11-08
+https://euspen.eu/knowledge-base/ICE18241.pdf | grey:describes a design detail of a specific commercial system (§ 4.3); files deleted | 2026-11-09
+https://theses.hal.science/tel-02442215 | ip-restricted | 2026-11-09

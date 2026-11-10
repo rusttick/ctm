@@ -75,7 +75,17 @@
 - concepts: IOD, module, macro, attribute tag, value representation (VR), attribute type (1, 1C, 2, 3), SOP class, multi-frame (Enhanced CT, X-Ray 3D), transfer syntax, patient-based coordinate system, direction cosines, Rescale Slope/Intercept, Rescale Type, Hounsfield unit, coded terminology (PS3.16 context groups)
 - inputs/outputs: per-image or multi-frame pixel data plus attribute header; projection (DX, XA) and reconstructed (CT, Enhanced CT, X-Ray 3D) objects
 - stated-limitations: patient-based coordinate system and patient-centric information model; industrial adaptation is left to DICONDE (ASTM E2339 family).
-- follow-up: PS3.3 C.8.15 (Enhanced CT), C.8.11 (DX detector), PS3.10 (file format), PS3.16 Annex P (filter material codes); ISO 12052 (ISO adoption of DICOM)
+- snowball-addendum (2026-11-09): further sections read (saved as library/dicom-ps3_nema_2026.part03_sect_C.8.15.3*.html, part03_sect_C.8.11.4, part10_chapter_7, part16_sect_CID_10006):
+  Enhanced CT (PS3.3 C.8.15.3) moves acquisition metadata into per-frame or shared functional-group macros, so each frame of one multi-frame object can carry its own values:
+  CT Acquisition Type (acquisition type, tube angle, constant-volume flag), CT Acquisition Details (rotation direction, revolution time, collimation widths, gantry/detector tilt, data collection diameter),
+  CT Geometry (distance source to detector, distance source to data collection centre, per X-ray path index), CT Reconstruction (algorithm, kernel, reconstruction diameter and field of view, reconstruction pixel spacing, reconstruction angle, image filter),
+  CT Exposure (exposure time, tube current, mAs, modulation type, dose indices), CT X-Ray Details (kVp, focal spots, filter type and filter material, energy weighting factor), CT Pixel Value Transformation (rescale slope, intercept and type per frame).
+  DX Detector module (C.8.11.4) separates three spacings: Imager Pixel Spacing (centre-to-centre at the front plane of the detector housing, i.e. not corrected for magnification), Detector Element Physical Size and Detector Element Spacing (which differ when there are insensitive gaps);
+  it also carries detector type, configuration, mode, binning, temperature, sensitivity, active area shape/dimensions/origin, field-of-view origin, rotation and flip relative to the physical detector, and date/time of last calibration and exposures since calibration; it states that tiled multi-panel detectors cannot be described accurately by this model.
+  PS3.10 chapter 7 file layout: 128-byte preamble (zeros if unused, not to be relied on), the 4-byte "DICM" prefix, then group 0002 File Meta Information (group length, version, media storage SOP class and instance UIDs, transfer syntax UID, implementation class UID and version name, source/sending/receiving AE titles); explicit-VR transfer syntaxes recommended.
+  PS3.16 CID 10006 X-Ray Filter Material (extensible, version 20190817): molybdenum, aluminium, copper, rhodium, niobium, europium, lead, tantalum, silver, tin, coded with SNOMED CT concept ids (SNOMED CT is a separately licensed terminology; only the code meanings are recorded here); industrial filter materials such as brass or stainless steel are not in the list.
+  PS3.5 § 8.2 and Annex A.4 (table of contents and § 8.2 read; library/dicom-ps3_nema_2026.part05_sect_8.2.html): native pixel data (32-bit length field limits size; float and double-float pixel data elements exist), and encapsulated compressed transfer syntaxes named for JPEG (lossless and lossy), RLE, JPEG-LS, JPEG 2000, High-Throughput JPEG 2000, JPEG XL, deflated image frame, MPEG-2, H.264 and H.265 video; DICOM leaves the clinical acceptability of lossy compression out of scope. Codec texts were not read here (see the codec entries and excluded.md).
+- follow-up: PS3.5 transfer syntaxes and the compressed-pixel-data encapsulation (codec list; check for restriction statements before reading); ISO 12052 (ISO adoption of DICOM); PS3.3 C.8.21 Enhanced XA/XRF and X-Ray 3D geometry details
 
 ### nexus-data-format_koennecke_2015
 - cite: Könnecke, M.; Akeroyd, F.A.; Bernstein, H.J.; Brewster, A.S.; Campbell, S.I.; Clausen, B.; Cottrell, S.; Hoffmann, J.U.; Jemian, P.R.; Männicke, D.; Osborn, R.; Peterson, P.F.; Richter, T.; Suzuki, J.; Watts, B.; Wintersberger, E.; Wuttke, J. (2015). The NeXus data format. J. Appl. Cryst. 48(1):301–305. doi:10.1107/S1600576714027575
@@ -191,6 +201,9 @@
 - inputs/outputs: projection stacks with darks and flats → reconstructed 3D volume with provenance
 - stated-limitations: rotation-axis orientation other than along a detector pixel direction not yet expressible (as stated in the definition).
 - follow-up: NXtransformations base class; NXdetector and NXsource base classes (fields for distances, voltage, filters); NXxbase; contributed definitions for cone-beam laboratory CT if any
+- snowball-addendum (2026-11-09): the definitions repository (clone clones/github.com__nexusformat__definitions, commit 97434b2 of 2026-10-29, licence file LGPL as before) holds no application or contributed definition for laboratory cone-beam CT.
+  Nearest: NXtomophase (phase-contrast tomography; separate detector groups for bright field, dark field and sample images with sequence numbers, x/y pixel size, detector distance, sample rotation angle and x/y/z translations) and NXxbase (single-crystal base; detector pixel sizes and distance, sample orientation matrix).
+  Contributed definitions NXcsg, NXquadric and NXsolid_geometry describe solids by constructive solid geometry and quadric surfaces (a possible way to attach nominal geometry to a sample; not read further); NXarchive is an archival metadata profile for a facility catalogue.
 
 ### nexus-base-classes_niac_2026
 - cite: NeXus International Advisory Committee (2026). NeXus base classes NXsource, NXattenuator, NXfilter, NXdetector, NXtransformations. NeXus manual v2026.01, §3.3.1. https://manual.nexusformat.org/classes/base_classes/
@@ -586,3 +599,447 @@
 - stated-limitations: vector geometry requires the user to compute trajectories carefully (as stated).
 - implementations-mentioned: ASTRA Toolbox (GPLv3, MATLAB and Python interfaces)
 - follow-up: Phase 1 entries on reconstruction and geometric calibration
+
+### ctsimu-scenario-file-format_bam_2023
+- cite: WIPANO CTSimU Project (2023). CTSimU Scenario Descriptions — a data format specification in JSON, version 1.2 (2023-09-05). BAM, Berlin (project 03TNH026A). https://bamresearch.github.io/ctsimu-scenarios/
+- lang: en
+- type: standard
+- tier: T2 (open project specification; government-funded project with national-institute participation; not a formal standard)
+- copyright: OL:Apache-2.0 (stated on the title page: "free to use"; repository BAMresearch/ctsimu-scenarios is Apache-2.0)
+- read-copy: https://bamresearch.github.io/ctsimu-scenarios/ctsimu-scenarios_1.2.pdf (local: library/ctsimu-scenario-file-format_bam_2023.pdf, .txt)
+- found: 2026-11-09 snowball: openCTJSON named in advanct-final-publishable-report_euramet_2021 (P0-09) → WebSearch "openCTJSON BAM geometry reconstruction" → CTSimU repository
+- areas: P0-04, P0-08, P0-09, P0-11
+- summary: JSON file format meant both to document a real industrial CT scan (every parameter with value, unit, standard uncertainty and drifts) and to describe a virtual scan completely for simulation.
+  Sections: file, environment (atmosphere material, temperature), geometry (source, detector, stage), detector, source, samples, acquisition, materials, software-specific settings; plus a separate "metadata" JSON that documents the resulting projection and tomogram files.
+  Geometry is free-form: a right-handed world frame in which source, detector and stage each get a centre point and two orthogonal basis vectors (u, w; v follows), so tilts and offsets are expressed directly rather than through a fixed set of circular-scan parameters.
+  Non-ideal motion is described by ordered "deviations" (translations or rotations about named world/local/sample axes or arbitrary vectors, with optional pivot) and by per-parameter "drifts" (absolute per-frame deviations from frame 0, given inline or from a one-column CSV, linearly interpolated if fewer than frames); each carries a flag "known_to_reconstruction".
+  Helical and other trajectories are expressed as drifts on top of the circular stage rotation; the project derives projection matrices for reconstruction from the description.
+  Detector: pixel count and pitch, bit depth, integration and dead time, image lag (after ASTM E2597 GlobalLag1f), grey-value response (min/max, linear factor/offset on deposited energy, or CSV curve), quantum-efficiency curve, SNR or noise curve, gain mode (documentation only), basic spatial resolution or MTF CSV, bad-pixel map, scintillator, window and front/rear filters.
+  Source: voltage and current, target material/type/thickness and angles, spot profile (Gaussian sigmas, 2D image or 3D RAW volume), spectrum CSV (photons per s·sr·mA per energy bin, filtered by the tube window but not by external filters), window and filter stacks.
+  Acquisition: start/stop angle, CW/CCW, stop-and-go vs continuous, number of projections, whether the final angle is included, frame averaging, dark/flat counts and averaging and whether projections are already corrected, binning, scatter.
+  Materials: density and composition by formula and mass fraction.
+  Referred data: CSV/TSV for 1D curves; TIFF or RAW for 2D/3D, RAW described by type, dimensions, endianness and header size, with row-first index order stated explicitly.
+- concepts: scenario description, world/local/stage/sample coordinate systems ({x,y,z}, {u,v,w}, {r,s,t}), centre + basis-vector placement, deviation, drift, known_to_reconstruction, stop&go vs continuous scan, include_final_angle, projection matrix, metadata file, MSB0 byte order note, RAW header size
+- inputs/outputs: JSON scenario + CSV/TIFF/RAW side files → simulation input or documentation of a real scan; metadata JSON linking projection file patterns (printf-style numbering), dark/flat files, tomogram file, voxel size and the scenario
+- materials/conditions: worked example is a glass-ceramic tetrahedron with an aluminium frame, tilted detector and wobbling axis
+- stated-limitations: no fixed coordinate convention (only right-handedness); binning operation left to software; gain parameter informational only
+- implementations-mentioned: aRTist CTSimU module and CTSimU toolbox (BAM, open source; Phase 2); example scenarios in the GitHub repository; openCTJSON named in the AdvanCT report as a related reconstruction-geometry exchange format (no specification text found yet)
+- follow-up: ASTM E2597 (designation only; P0-08); openCTJSON specification; CTSimU toolbox (Phase 2); ctsimu2-realistic-simulation_reuter_2023 (P0-08)
+
+### 2detect-ct-dataset-machine-learning_kiss_2023
+- cite: Kiss, M. B.; Coban, S. B.; Batenburg, K. J.; van Leeuwen, T.; Lucka, F. (2023). 2DeteCT — A large 2D expandable, trainable, experimental Computed Tomography dataset for machine learning. Scientific Data 10:576. doi:10.1038/s41597-023-02484-6
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: PMC10477177 via NCBI efetch (publisher version; local: library/2detect-ct-dataset-machine-learning_kiss_2023.txt)
+- found: 2026-11-09 snowball: follow-up of cone-beam-ct-walnut-data-collection_dersarkissian_2019
+- areas: P0-04, P0-11
+- summary: Data descriptor of 5,000 fan-beam slices acquired on a laboratory cone-beam micro-CT by reading out only the central detector row, in three acquisition modes (low-noise, high-noise, beam-hardening/no filter) plus out-of-distribution slices.
+  Recorded for its packaging and metadata conventions, not for its samples (a mix of dried plant material and stones; the sample type is out of project scope, the conventions transfer).
+  Packaging: one folder per slice and mode, each with sinogram.tif (uint16, all 3,601 projections over 360° stacked), dark.tif, flat1.tif and flat2.tif (flats before and after each batch), reconstruction.tif (float32) and segmentation.tif (uint8); raw and derived data split into separate Zenodo deposits with their own DOIs.
+  The acquisition table gives tube voltage and power, filter stack (Sn 0.1, Cu 0.2, Al 0.5 mm), exposure, effective detector pixel size (74.8 µm), SOD and SDD (431.020 and 529.000 mm) with a note that these are derived from motor readings, number of projections and angular increment.
+  Notes that the scanner keeps log files of every scan for traceability and that file count, names and dimensions were checked by script; one raw projection file per angle was originally written (540 million files in total) before being merged into sinograms.
+- concepts: fan-beam from central detector row, sinogram TIFF, dark/flat fields before and after batch, motor-reading-derived geometry, magnification factor, out-of-distribution data, split raw vs derived deposits
+- inputs/outputs: raw photon counts (uint16 TIFF) → reference reconstructions (float32 TIFF) and segmentations
+- materials/conditions: FleX-ray lab scanner (90 kV, 90 W max), 1,912 detector pixels used, 60.95 µm resolution as stated
+- stated-limitations: geometry values are motor readings translated into physical quantities, not independently calibrated (as stated in the table footnote)
+- implementations-mentioned: Python scripts for sinogram production, reconstruction and segmentation; imageio; ImageJ named as reader
+- follow-up: FleX-ray scanner paper (Coban et al. 2020, "Explorative imaging and its implementation at the FleX-ray Laboratory", doi:10.3390/jimaging6040018)
+
+### photon-counting-cone-beam-dataset_zhou_2025
+- cite: Zhou, E.; Li, W.; Xu, W.; Wan, K.; Lu, Y.; Chen, S.; Zheng, G.; Xie, T.; Liu, Q. et al. (2025). A cone-beam photon-counting CT dataset for spectral image reconstruction and deep learning. Scientific Data 12:1955. doi:10.1038/s41597-025-06246-4
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: PMC12714755 via NCBI efetch (publisher version; local: library/photon-counting-cone-beam-dataset_zhou_2025.txt)
+- found: 2026-11-09 WebSearch "OpenCT reconstruction file format JSON projection matrices cone beam" (search for openCTJSON lead)
+- areas: P0-04, P0-08
+- summary: Data descriptor for a micro photon-counting CT (two energy thresholds) data set: raw multi-energy projections, acquisition geometry, detector calibration tables and calibration-phantom projections, plus reconstruction code.
+  Recorded for the metadata an energy-resolving detector adds: energy thresholds (15 and 30 keV), per-threshold projections, flat-field calibration from slab stacks of PMMA and aluminium per energy bin; geometry given as SID and SDD (140 and 325 mm), continuous scan, 1,440 views per orbit, four circular orbits at different bed positions.
+  Reconstructions are converted to Hounsfield units from a water-cylinder pre-scan and stored as DICOM; the samples are biological (walnuts) and the HU convention is medical, so only the detector-metadata and packaging aspects transfer.
+- concepts: photon-counting detector (PCD), energy threshold, energy bin, multi-energy flat field, calibration table, multiple circular orbits, HU conversion, DICOM output
+- inputs/outputs: raw two-threshold projections + calibration tables → corrected projections → reconstructions and material decompositions
+- materials/conditions: 80 kV, 200 µA, 0.5 mm Al filter, 100 µm PCD pixels, 2063 × 505 effective pixels (as stated)
+- stated-limitations: rows cropped at detector edges to avoid marginal artefacts (as stated)
+- implementations-mentioned: reconstruction code deposited with the data on Zenodo
+- follow-up: none
+
+### core-imaging-library-part2_papoutsellis_2021
+- cite: Papoutsellis, E.; Ametova, E.; Delplancke, C.; Fardell, G.; Jørgensen, J. S.; Pasca, E.; Turner, M.; Warr, R.; Lionheart, W. R. B.; Withers, P. J. (2021). Core Imaging Library — Part II: multichannel reconstruction for dynamic and spectral tomography. Phil. Trans. R. Soc. A 379:20200193. doi:10.1098/rsta.2020.0193
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: PMC8255950 via NCBI efetch (publisher version; local: library/core-imaging-library-part2_papoutsellis_2021.txt)
+- found: 2026-11-09 snowball: follow-up of core-imaging-library-part1_jorgensen_2021
+- areas: P0-04, P1
+- summary: Second part of the CIL description, on reconstruction of multichannel data (colour, dynamic/time-resolved and hyperspectral/energy-resolved tomography).
+  For data description the relevant point is small: the acquisition geometry object gains a channel dimension (set_channels) next to source/detector positions, panel size and angle list, and subsets of the angle list are sliced into their own geometries for stochastic algorithms; energy channels are otherwise carried as array index, not as a physical energy axis in the geometry.
+  The algorithmic content (vectorial TV, TGV, SPDHG) belongs to Phase 1.
+- concepts: multichannel acquisition geometry, channel axis, dynamic CT, spectral CT, energy-sensitive pixelated detector, data subsets
+- inputs/outputs: multichannel sinograms + acquisition geometry → multichannel reconstructions
+- stated-limitations: regularisation parameters chosen by hand in the examples (as stated)
+- implementations-mentioned: CIL (open source), ASTRA and TIGRE back-ends
+- follow-up: Phase 1 areas for the algorithms
+
+### rtk-3d-circular-geometry_rtk_2026
+- cite: RTK Consortium (2026). 3D projection geometry (ThreeDCircularProjectionGeometry). RTK user documentation, RTK 2.7. https://docs.openrtk.org/en/latest/documentation/docs/Geometry.html ; background: Rit, S.; Brousmiche, S.; Finet, J.; Sharp, G. C.; Steininger, P. (2024). Reconstruction Toolkit (RTK) v2, an Insight Toolkit (ITK) module for tomographic reconstruction. Proc. ICCR 2024, Lyon, pp. 641–644. HAL hal-04753304
+- lang: en
+- type: web
+- tier: T3 (documentation of an open-source project; the RTK v2 paper is T2)
+- copyright: OL:Apache-2.0 (repository RTKConsortium/RTK, LICENSE.TXT); the HAL copy of the paper carries the HAL deposit authorisation only → FR
+- read-copy: https://docs.openrtk.org/en/latest/documentation/docs/Geometry.html (local: library/rtk-3d-circular-geometry_rtk_2024.html); https://hal.science/hal-04753304/document (local: library/reconstruction-toolkit-rtk-v2_rit_2024.pdf, .txt)
+- found: 2026-11-09 snowball for the B2 scope addition (projection-geometry conventions); RTK named alongside ASTRA and TIGRE in core-imaging-library-part1_jorgensen_2021 context; HAL API search "Reconstruction Toolkit" Rit
+- areas: P0-04, P1
+- summary: Describes a third geometry-description convention between "few circular parameters" and ASTRA's free 12-number vectors: nine named parameters per projection, stored per projection only when they vary.
+  Parameters: SourceToIsocenterDistance, SourceToDetectorDistance, GantryAngle (rotation about y), OutOfPlaneAngle (about x), InPlaneAngle (about z), SourceOffsetX/Y, ProjectionOffsetX/Y; Euler order ZXY; angles in degrees in files, radians internally, wrapped to 0–360°; distance unit not enforced (consistency left to the user, mm typical).
+  Each projection also yields a 3×4 projection matrix; the XML geometry file stores the parameters (once if constant, per projection otherwise) plus the matrix "for information", checked for consistency on reading.
+  Fixed frame = tomography frame with isocentre at origin, taken from the radiotherapy standard IEC 61217; SDD = 0 switches to parallel geometry; a cylindrical-detector radius is an optional parameter (added in v2 per the paper).
+  Notes that parameter names need not match what a scanner reports; the project ships readers for several scanners' geometry files (named in the navigation only; vendor contents not recorded).
+  The rotation axis is assumed to be y by some algorithms although the trajectory need not be strictly circular.
+- concepts: ThreeDCircularProjectionGeometry, per-projection parameter set, projection matrix (3×4), IEC 61217 fixed/gantry/receptor coordinate systems, gantry angle, out-of-plane and in-plane detector angles, source and projection offsets, isocentre, SAD/SID naming, cylindrical detector, parallel-beam limit, ITK image origin/spacing/direction
+- inputs/outputs: per-projection parameters ↔ XML geometry file ↔ projection matrices
+- stated-limitations: no unit enforced for distances; only one geometry class; algorithms may assume a y rotation axis
+- implementations-mentioned: RTK (Apache-2.0), ITK remote module, Python wheels itk-rtk; rtkshowgeometry viewer
+- follow-up: IEC 61217 (radiotherapy equipment coordinates; medical, designation only if needed); ITK Software Guide § 4.1.1 image geometry; Rit et al. 2014 J. Phys. Conf. Ser. 489:012079 (RTK v1; iopscience bot wall)
+
+### tomosipo-3d-tomography-python_hendriksen_2021
+- cite: Hendriksen, A. A.; Schut, D.; Palenstijn, W. J.; Viganò, N.; Kim, J.; Pelt, D. M.; van Leeuwen, T.; Batenburg, K. J. (2021). Tomosipo: fast, flexible, and convenient 3D tomography for complex scanning geometries in Python. Optics Express 29(24):40494–40513. doi:10.1364/OE.439909
+- lang: en
+- type: journal
+- tier: T1
+- copyright: FR (HAL deposit authorisation; Optica open-access terms of the published version not checked)
+- read-copy: https://hal.science/hal-03722417/document (submitted/author version per HAL; local: library/tomosipo-3d-tomography-python_hendriksen_2021.pdf, .txt)
+- found: 2026-11-09 snowball for the B2 scope addition (projection-geometry conventions); OpenAlex search "tomosipo"; follows astra-toolbox-fast-flexible_vanaarle_2016 terminology
+- areas: P0-04, P1
+- summary: Python layer over the ASTRA Toolbox whose main point is how acquisition geometry is represented and composed.
+  Every geometry has two forms: a "simple" one for a standard trajectory (circular cone beam: angles, shape, size, source–origin and source–detector distances; single-axis parallel beam) and a "vector" one in which each time step has its own source position, detector centre and detector u/v vectors (cone_vec), or ray direction plus detector frame (parallel_vec).
+  The volume also has a vector form (per-step position and w, v, u axes) so that a moving or rotating object can be expressed; ASTRA has no moving-volume geometry, so tomosipo converts it into equivalent projection-geometry vectors.
+  Geometries are built by composing transforms (translation, rotation, scaling, reflection, perspective) with primitive geometries and can be subsampled or concatenated; they can be rendered (3D, SVG, video) to check them visually.
+  States that computing source/detector vectors by hand with trigonometric formulas is tedious and error-prone, which motivates the composition approach; changing the centre of rotation is shown as a typical adjustment.
+- concepts: simple vs vector geometry, cone_vec, parallel_vec, volume_vec, geometric transform composition, flexible volume geometry, subsampling and concatenation of geometries, geometry visualisation
+- inputs/outputs: geometry objects + projection data arrays (NumPy, PyTorch, CuPy) → projection operator and reconstructions
+- materials/conditions: examples on laboratory micro-CT and synchrotron data (synchrotron examples out of scope)
+- implementations-mentioned: tomosipo (open source), ts_algorithms, ASTRA Toolbox, PyTorch, CuPy
+- follow-up: Phase 2 (tomosipo licence and version)
+
+### zstandard-compression-rfc8878_collet_2021
+- cite: Collet, Y.; Kucherawy, M. (Ed.) (2021). Zstandard Compression and the 'application/zstd' Media Type. RFC 8878 (Informational; obsoletes RFC 8478). IETF. doi:10.17487/RFC8878
+- lang: en
+- type: standard
+- tier: T2 (IETF informational RFC, not standards track — the RFC says so itself)
+- copyright: FR (IETF Trust Legal Provisions, BCP 78; code components under Simplified BSD; no statement restricting use of the method found in the text)
+- read-copy: https://www.rfc-editor.org/rfc/rfc8878.txt (local: library/zstandard-compression-rfc8878_collet_2021.txt)
+- found: 2026-11-09 scope addition (IP status of codecs used inside data formats); Zstandard is a codec in the Zarr v3 codec set (zarr-v3-core-specification_zarr_2023) and an HDF5 registered filter
+- areas: P0-04, P0-11
+- summary: Byte-level description of the Zstandard lossless format, written so that it is independent of CPU type, operating system and file system and usable for streaming with bounded memory.
+  Data consist of independent frames (magic number, frame header with window descriptor, optional dictionary id, optional content size, blocks, optional 32-bit content checksum from xxHash-64) and skippable frames for user metadata; blocks are raw, RLE or compressed (Huffman-coded literals plus FSE-coded sequences with repeat offsets).
+  Defines a dictionary format; decoders are recommended to support windows of at least 8 MB for interoperability; registers the media type application/zstd and the +zstd suffix.
+  Relevant to archival and reproducibility because the format, not a particular library, is specified, and because it carries an integrity checksum per frame.
+- concepts: frame, skippable frame, block (raw, RLE, compressed), window size, dictionary id, content checksum (xxHash-64), FSE (finite state entropy), Huffman coding, repeat offsets
+- inputs/outputs: arbitrary byte stream ↔ zstd frames
+- stated-limitations: informational, not standards track; decoder memory limits are implementation-chosen; decompressors must guard against malicious input (security considerations)
+- implementations-mentioned: reference implementation (zstd library) referred to in the RFC
+- follow-up: Blosc and LZ4 format specifications; HDF5 registered filter list; Zarr v3 codec specifications
+
+### lz4-frame-format_collet_2020
+- cite: Collet, Y. (2013–2026). LZ4 Frame Format Description (version 1.6.5) and LZ4 Block Format Description (revised 2026-10-26). lz4 project documentation, doc/lz4_Frame_format.md and doc/lz4_Block_format.md. https://github.com/lz4/lz4/tree/dev/doc
+- lang: en
+- type: web
+- tier: T3 (format specification maintained by an open-source project)
+- copyright: FR (frame description: permission to copy and distribute for any purpose without charge, with the notice preserved and changes marked; block description carries no separate notice; no statement restricting use of the method found)
+- read-copy: https://raw.githubusercontent.com/lz4/lz4/dev/doc/lz4_Frame_format.md and lz4_Block_format.md (local: library/lz4-frame-format_collet_2020.md, library/lz4-block-format_collet_2020.md)
+- found: 2026-11-09 scope addition (IP status of codecs used inside data formats); LZ4 is a Blosc sub-codec and an HDF5 registered filter
+- areas: P0-04, P0-11
+- summary: Two short documents that define the LZ4 format independently of any implementation.
+  Block format: an LZ77-type byte-oriented sequence of literals plus match copies (token with literal and match lengths, little-endian 2-byte offset), no entropy coder, no framing; end-of-block rules stated.
+  Frame format: magic number, frame descriptor (flags for block independence, block checksum, content size, content checksum, dictionary id; maximum block size 64 KB–4 MB; one-byte header checksum), data blocks (uncompressed flag in the size field), end mark, optional xxHash-32 content and block checksums; skippable frames carry user data; random access is explicitly not a goal.
+  A legacy frame format (fixed 8 MB blocks, no checksum) is described and marked as not to be used by new compressors.
+- concepts: LZ4 block, sequence, token, literals, match offset, frame descriptor, block independence, content checksum, block checksum, skippable frame, legacy frame, xxHash-32
+- inputs/outputs: byte stream ↔ LZ4 frames or raw blocks
+- stated-limitations: no random access within a frame; legacy format too restrictive (as stated)
+- implementations-mentioned: lz4 reference library (BSD-2-Clause per the project; not read)
+- follow-up: Blosc2 format specification
+
+### blosc2-chunk-format_blosc_2026
+- cite: Blosc Development Team (2026). Blosc/Blosc2 Chunk Format (README_CHUNK_FORMAT.rst) and Blosc2 Contiguous Frame Format (README_CFRAME_FORMAT.rst). c-blosc2 repository, main branch, read 2026-11-09. https://github.com/Blosc/c-blosc2
+- lang: en
+- type: web
+- tier: T3 (format description maintained by an open-source project)
+- copyright: OL:BSD-3-Clause (repository LICENSE.txt "BSD License"; no separate notice on the format documents; no statement restricting use found)
+- read-copy: https://raw.githubusercontent.com/Blosc/c-blosc2/main/README_CHUNK_FORMAT.rst and README_CFRAME_FORMAT.rst (local: library/blosc2-chunk-format_blosc_2026.rst, library/blosc2-frame-format_blosc_2026.rst)
+- found: 2026-11-09 scope addition (codecs inside data formats); Blosc named as an OME-Zarr chunk codec in ome-zarr-cloud-optimized_moore_2023 and part of the Zarr v3 codec set
+- areas: P0-04, P0-11
+- summary: Byte layout of Blosc, a meta-compressor that splits a chunk into blocks, applies a filter pipeline and hands each block to an inner codec.
+  Chunk: 16-byte Blosc1 header (format version, inner-codec format version, flags, type size, uncompressed size, block size, compressed size) extended in Blosc2 by 16 or 32 bytes with a six-slot filter pipeline and per-filter metadata, a user-defined codec id and codec metadata; "lazy" chunks keep only offsets plus a trailer for reading from storage; special-value chunks (runs of zeros, NaN, uninitialised) need no data.
+  Filters: byte shuffle, bit shuffle, delta, truncate-precision (a lossy step), plus registered and user-defined ids; inner codecs: BloscLZ, LZ4/LZ4HC, zlib, Zstandard, user-defined (slot 2, formerly Snappy, is now free).
+  Contiguous frame: msgpack-encoded header (magic "b2frame", sizes, type, block and chunk sizes, codec flags), chunk section with offsets, and a trailer holding variable-length user metadata; fixed-size "metalayers" in the header carry structure such as N-dimensional shape.
+  All non-msgpack integers little endian; msgpack integers big endian.
+- concepts: meta-compressor, chunk, block, filter pipeline, byte shuffle, bit shuffle, delta filter, truncate precision (lossy), lazy chunk, special-value chunk, contiguous frame (cframe), super-chunk, metalayer, variable-length metadata (vlmeta), msgpack
+- inputs/outputs: typed array buffers ↔ Blosc chunks and frames
+- stated-limitations: version-dependent header layout (Blosc1 vs Blosc2 extended header)
+- implementations-mentioned: c-blosc2 library; python-blosc2 (not read)
+- follow-up: bitshuffle (Masui et al. 2015, doi:10.1016/j.ascom.2015.07.002); HDF5 registered filter list
+
+### hdf5-registered-filter-plugins_hdfgroup_2026
+- cite: The HDF Group (2026). Registered HDF5 Filter Plugins. hdf5_plugins repository, docs/RegisteredFilterPlugins.md, read 2026-11-09. https://github.com/HDFGroup/hdf5_plugins/blob/master/docs/RegisteredFilterPlugins.md
+- lang: en
+- type: web
+- tier: T3 (registry maintained by the non-profit steward of an open format)
+- copyright: FR (repository COPYING applies to the code; the registry page carries no separate notice)
+- read-copy: https://raw.githubusercontent.com/HDFGroup/hdf5_plugins/master/docs/RegisteredFilterPlugins.md (local: library/hdf5-registered-filter-plugins_hdfgroup_2026.md)
+- found: 2026-11-09 follow-up of hdf5-file-format-specification-4_hdfgroup_2026 ("registered filter plug-ins list"); WebSearch "HDF5 registered filter plugins list"
+- areas: P0-04, P0-11
+- summary: The authoritative registry of HDF5 filter identifiers. A dataset's filter pipeline in the file stores only these numeric ids and parameters, so a reader must have a plugin for each id; the registry is what maps ids to codecs.
+  Id ranges: 0–255 predefined by the library (e.g. deflate, shuffle, Fletcher-32, szip, n-bit, scale-offset), 256–511 temporary testing, 512–32,767 assigned by The HDF Group to third-party plugins, 32,768–65,535 private and untracked.
+  Registered ids met in imaging/volume contexts include Blosc 32001, LZ4 32004, CBF 32006, bitshuffle 32008, JPEG-LS 32012, zfp 32013, fpzip 32014, Zstandard 32015, B³D 32016, SZ 32017, JPEG 32019, BitGroom 32022, Granular BitRound 32023, SZ3 32024, Blosc2 32026, SPERR 32028, TERSE/PROLIX 32029, JPEG2000 32031, BitRound 32032, HTJ2K 32033; several of them are lossy or quantising (zfp, SZ, SZ3, SPERR, BitGroom, BitRound, FFMPEG, JPEG).
+  Each entry lists maintainer, repository, the meaning of the filter parameters (cd_values) and a licence link; the licences range from BSD/MIT/GPL to at least one proprietary end-user licence, so the licence of each codec has to be checked separately.
+- concepts: filter pipeline, filter id, plugin, cd_nelmts/cd_values, dynamically loaded filters, lossless vs lossy (error-bounded, quantisation) filters
+- inputs/outputs: chunked dataset bytes ↔ filtered chunks, identified by filter id in the dataset's object header
+- stated-limitations: the registry gives no guarantee about plugins; help is from each maintainer
+- implementations-mentioned: hdf5plugin (Python), h5py, PyTables, netCDF (as users of particular filters; not read)
+- follow-up: HDF5 dynamically loaded filters RFC (support.hdfgroup.org); zfp (Lindstrom 2014, doi:10.1109/TVCG.2014.2346458) and SZ papers for Phase 1 if lossy compression of volumes is studied
+
+### zarr-v2-storage-specification_zarr_2016
+- cite: Zarr Developers (2016, with later clarifications). Zarr Storage Specification Version 2 (status: superseded by v3). https://zarr-specs.readthedocs.io/en/latest/v2/v2.0.html
+- lang: en
+- type: standard
+- tier: T3 (community specification)
+- copyright: OL:CC-BY-4.0 (zarr-specs repository licence, as recorded for zarr-v3-core-specification_zarr_2023; no restriction statement in the page)
+- read-copy: https://zarr-specs.readthedocs.io/en/latest/v2/v2.0.html (local: library/zarr-v2-storage-specification_zarr_2016.html)
+- found: 2026-11-09 follow-up of zarr-v3-core-specification_zarr_2023 and ome-zarr-cloud-optimized_moore_2023
+- areas: P0-04, P0-11
+- summary: The earlier Zarr layout, still common in existing data (OME-NGFF up to 0.4 is built on it).
+  An array is a key–value store: ".zarray" JSON (zarr_format, shape, chunks, dtype as NumPy-style string with mandatory byte order such as "<f4", compressor object with an "id" or null, fill_value with JSON encodings for NaN and infinities, order "C" or "F" inside each chunk, filters list or null, optional dimension_separator "." or "/"), optional ".zattrs" for user attributes, ".zgroup" for groups; chunks stored under keys such as "0.0" or "0/0".
+  All chunks have the same shape (edge chunks padded); missing chunks read as fill_value (undefined if null).
+  Codec ids refer to an external registry (numcodecs) rather than to the specification itself; the example uses a delta filter and a Blosc/LZ4 compressor.
+  Differences from v3 (zarr-v3-core-specification_zarr_2023): one JSON per array/group in v3 (zarr.json), codec chain incl. array-to-bytes step, sharding, explicit dimension names; v2 has no sharding and no dimension names.
+- concepts: .zarray, .zattrs, .zgroup, dtype string with byte order, compressor, filters, fill_value, C/F order, dimension_separator, logical path normalisation, chunk key
+- inputs/outputs: N-dimensional array ↔ JSON metadata + one stored object per chunk
+- stated-limitations: superseded by v3 (as stated)
+- implementations-mentioned: zarr-python, numcodecs (not read)
+- follow-up: N5 specification; numcodecs codec ids (Phase 2)
+
+### n5-specification_saalfeld_2026
+- cite: Saalfeld, S. et al. (2017–2026). N5 — file-system specification version 4.0.0 (README of the N5 API repository). https://github.com/saalfeldlab/n5
+- lang: en
+- type: web
+- tier: T3 (specification in the README of an open-source project)
+- copyright: OL:BSD-2-Clause (LICENSE.md, Copyright 2017–2026 S. Saalfeld); no restriction statement
+- read-copy: https://raw.githubusercontent.com/saalfeldlab/n5/master/README.md (local: library/n5-specification_saalfeld_2026.md)
+- found: 2026-11-09 follow-up of ome-zarr-cloud-optimized_moore_2023 and zarr-v3-core-specification_zarr_2023 ("N5 specification")
+- areas: P0-04
+- summary: A chunked N-dimensional array container in which every group is a directory with an optional attributes.json, and a dataset is a group with mandatory attributes dimensions, blockSize, dataType and compression (raw, gzip, zlib, bzip2, xz, lz4; extensible, e.g. Blosc and Zstandard add-ons).
+  Chunks are files in a directory tree named by grid position (e.g. 0/4/1/7), may be missing (sparse), may not exceed 2 GB, and end chunks may be smaller (unlike Zarr v2, which pads edge chunks).
+  Each chunk starts with a small big-endian header (mode: default, varlength or object; number of dimensions; size per dimension; optional element count) followed by big-endian data; the specification version is stored as the "n5" attribute of the root group.
+  The API is backend-neutral (file system, HDF5, Zarr, cloud object stores via separate backends).
+  The README does not state the axis order of dimensions relative to memory layout (open question for conversion to and from Zarr).
+- concepts: N5 group, attributes.json, dataset attributes (dimensions, blockSize, dataType, compression), chunk header (mode, ndim, block dimensions), sparse datasets, varlength chunks, backend
+- inputs/outputs: N-dimensional tensors + JSON attributes ↔ directory tree of chunk files
+- stated-limitations: chunk size limit 2 GB; data types limited to listed integers, floats and object
+- implementations-mentioned: n5 (Java), n5-hdf5, n5-zarr, n5-google-cloud, n5-aws-s3, n5-blosc, n5-zstandard (not read)
+- follow-up: none
+
+### nifti-2-format_nifti_2011
+- cite: NIfTI Data Format Working Group (2011). NIfTI-2 format — a 64-bit update to the NIfTI format (approved 2011-03-16). NITRC document. https://www.nitrc.org/docman/view.php/26/1302/nifti2_doc.html
+- lang: en
+- type: standard
+- tier: T3 (community format definition)
+- copyright: FR (no notice on the page; NIfTI-1 itself is a US-government-sponsored public-domain definition, nifti-1-data-format_cox_2004)
+- read-copy: https://www.nitrc.org/docman/view.php/26/1302/nifti2_doc.html (local: library/nifti-2-format_nifti_2011.html)
+- found: 2026-11-09 follow-up of nifti-1-data-format_cox_2004 ("NIfTI-2 (64-bit fields)"); WebSearch "NIfTI-2 format nifti2.h header 540 bytes"
+- areas: P0-04
+- summary: Extends NIfTI-1 to 64-bit sizes without adding fields: dim[8] and vox_offset become int64, pixdim, scaling (scl_slope, scl_inter), calibration range, quaternion and sform rows become double, codes become int, magic grows to 8 bytes; seldom-used legacy fields are dropped and fields reordered for 8-byte alignment.
+  Header size 540 bytes (sizeof_hdr = 540 vs 348), extension flag in bytes 541–544, so data start stays 16-byte aligned; NIfTI-1 and NIfTI-2 are told apart, and byte order detected, from the first four bytes.
+  Same file layouts as NIfTI-1 (.nii, .hdr/.img pair, gzipped); the 16-bit dimension limit of NIfTI-1 (32,767 per axis) is the stated reason for the change — relevant to large industrial CT volumes stored as NIfTI.
+- concepts: sizeof_hdr 348/540, int64 dim, double pixdim, vox_offset, qform/sform, scl_slope/scl_inter, magic "n+2", header extension, byte-order detection
+- inputs/outputs: N-D image + affine header ↔ .nii file
+- stated-limitations: not bitwise compatible with NIfTI-1; NIfTI-1 remains the default output in many tools (as stated in 2011)
+- implementations-mentioned: niftilib; list of neuro-imaging packages that agreed to support it (named only)
+- follow-up: none
+
+### fits-standard-4-0_iau_2018
+- cite: IAU FITS Working Group (2016; language-edited 2018). Definition of the Flexible Image Transport System (FITS), The FITS Standard, Version 4.0 (updated 2016-07-22; language-edited 2018-08-13). International Astronomical Union, Commission B2. https://fits.gsfc.nasa.gov/fits_standard.html
+- lang: en
+- type: standard
+- tier: T1 (formal standard of an international scientific union, maintained since 1981)
+- copyright: FR (no copyright or use notice in the document; distributed by the NASA FITS Support Office)
+- read-copy: https://fits.gsfc.nasa.gov/standard40/fits_standard40aa-le.pdf (local: library/fits-standard-4-0_iau_2018.pdf, .txt)
+- found: 2026-11-09 seed lead "FITS standard 4.0 (NASA)"; follow-up of bigtiff-format-description_loc_2024 (LoC pages for FITS)
+- areas: P0-04, P0-11
+- summary: A self-describing archival format from astronomy, recorded because it is one of the few image formats with an explicit permanence rule and a long track record: "any structure that is a valid FITS structure shall remain a valid FITS structure at all future times" (§ 3.7, paraphrased; deprecation allowed, invalidation not).
+  Structure: 2880-byte blocks; header of 80-character ASCII keyword records (restricted ASCII set), followed by big-endian binary data; primary array plus extensions (IMAGE, ASCII TABLE, BINTABLE), multi-extension files.
+  Data typing and scaling: BITPIX (8, 16, 32, 64 integer; −32, −64 IEEE float); physical value = BZERO + BSCALE × stored value, with BZERO offsets used to store unsigned integers; BLANK for undefined integer pixels; units recommended in an IAU-style unit string syntax.
+  World coordinates: WCS keywords (CRPIX reference pixel, CRVAL value, CDELTi or PCi_j / CDi_j matrices, CTYPE, CUNIT) map pixel indices to physical axes, with alternate descriptions; a time-coordinate chapter.
+  Tiled image compression convention (tiles compressed separately; ZBITPIX/ZNAXIS keywords; quantisation of floats with optional dithering, ZQUANTIZ) with Rice, gzip, IRAF/PLIO and H-compress listed; a CHECKSUM/DATASUM convention for integrity, with implementation guidelines.
+- concepts: 2880-byte block, keyword record, HDU (header–data unit), primary array, IMAGE/BINTABLE extension, BITPIX, BSCALE/BZERO, BLANK, WCS (CRPIX, CRVAL, CDELT, PC, CD, CTYPE, CUNIT), tiled image compression, quantisation/dithering, CHECKSUM/DATASUM, permanence rule ("once FITS, always FITS")
+- inputs/outputs: N-dimensional arrays and tables + ASCII header ↔ .fits file
+- stated-limitations: header keywords limited to 8-character names and restricted ASCII; the standard defines structure, conventions for specific domains are registered separately
+- implementations-mentioned: example C code for the checksum (Appendix J); CFITSIO referred to for compression conventions
+- follow-up: FITS registry of conventions (fits.gsfc.nasa.gov/fits_registry.html)
+
+### pmd-core-ontology-interoperability_bayerlein_2024
+- cite: Bayerlein, B.; Schilling, M.; Birkholz, H.; Jung, M.; Waitelonis, J.; Mädler, L.; Sack, H. (2024). PMD Core Ontology: Achieving semantic interoperability in materials science. Materials & Design 237:112603. doi:10.1016/j.matdes.2023.112603
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (statement printed in the PDF; OpenAlex lists CC BY-NC-ND for the publisher page — the PDF statement was taken)
+- read-copy: https://publikationen.bibliothek.kit.edu/1000169236/152442804 (KIT repository, publisher layout; local: library/pmd-core-ontology-interoperability_bayerlein_2024.pdf, .txt)
+- found: 2026-11-09 follow-up of nano-ct-ontology-eln_kirchner_2026 ("PMDco"); OpenAlex search "PMD core ontology semantic interoperability materials"
+- areas: P0-04, P0-12, P0-11
+- summary: Describes the Platform MaterialDigital core ontology (PMDco), a mid-level OWL 2 ontology between top-level ontologies and domain application ontologies in materials science, maintained openly on GitHub with a community curation process and persistent w3id IRIs.
+  Its core pattern, aligned with W3C PROV-O, is process (activity) – processing node (the device or agent) – object (material, specimen, part) – value object (the carrier for measured or set values and metadata, linked to units); objects derive from other objects, so a specimen's history (heat treatment, cutting, testing) is a provenance chain.
+  The lab-CT ontology in nano-ct-ontology-eln_kirchner_2026 is aligned to this ontology; the paper's own worked examples are heat treatment and tensile testing, not CT.
+- concepts: mid-level ontology, application ontology (AO), top-level ontology (TLO), PMDco classes pmd:Process, pmd:ProcessingNode, pmd:Object, pmd:ValueObject, PROV-O alignment, prov:wasDerivedFrom, community curation, w3id persistent identifiers, OWL 2 reasoning (Pellet, FaCT++)
+- inputs/outputs: domain terms and data records → RDF knowledge graph linked to PMDco
+- stated-limitations: generic top-level terms too abstract and domain terms too specific is the stated motivation; ongoing curation needed (as stated)
+- implementations-mentioned: https://github.com/materialdigital/core-ontology (Phase 2); Protégé named as editor
+- follow-up: PMD application ontologies for imaging/CT if any (later pass); P0-12 for semantic metadata
+
+### tigre-v3-iterative-toolbox_biguri_2025
+- cite: Biguri, A.; Sadakane, T.; Lindroos, R.; Liu, Y.; Sabaté Landman, M.; Du, Y.; Lohvithee, M.; Kaser, S.; Hatamikia, S.; Bryll, R.; Valat, E.; Wonglee, S.; Blumensath, T.; Schönlieb, C.-B. (2025). TIGRE v3: Efficient and easy to use iterative computed tomographic reconstruction toolbox for real datasets. Engineering Research Express 7:015011. doi:10.1088/2631-8695/adbb3a
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (arXiv and publisher)
+- read-copy: https://arxiv.org/pdf/2412.10129 (preprint v1; local: library/tigre-v3-iterative-toolbox_biguri_2025.pdf, .txt)
+- found: 2026-11-09 forward citation of scientific-data-exchange-hdf5_decarlo_2014 (OpenAlex cites:W1995415765); also fills the blocked TIGRE 2016 lead
+- areas: P0-04, P1
+- summary: Update of the TIGRE GPU toolbox; for this area the geometry model and the data-loading remarks matter.
+  Geometry (Appendix B): DSD, DSO, volume size and voxel count (so voxel size follows), origin offset of the volume, centre-of-rotation shift, Euler ZYZ angles per projection (arbitrary rotation axis, e.g. C-arm), detector size and pixel count, detector offset in its own uv frame (origin bottom-left), in-place detector rotations (φ, θ, ψ) for tilt, laminography or tomosynthesis, and curved detectors via a flattening transform.
+  Since v3 every parameter except volume and detector sizes may be given per projection, so the "circular parameters" description becomes a per-projection description without changing to ASTRA-style vectors.
+  States that no standard file format for sinograms exists and that each scanner manufacturer stores measurements and scan parameters its own way, changing between software versions; TIGRE therefore ships loaders for several named medical and micro-CT vendors plus the Data Exchange format (vendor formats recorded here only as the fact that loaders exist; their contents are not recorded, § 4.3).
+- concepts: DSD, DSO, offOrigin, COR shift, Euler ZYZ gantry angles, offDetector, rotDetector, curved detector, per-projection geometry, data loader, Beer–Lambert conversion at load time
+- inputs/outputs: projections + geometry structure + angles → reconstructions (FDK, iterative)
+- materials/conditions: examples include lab micro-CT, medical CBCT, proton CT and neutron tomography (medical and neutron parts out of scope)
+- stated-limitations: image and detector sizes cannot vary per projection
+- implementations-mentioned: TIGRE (open source, MATLAB and Python); DXchange
+- follow-up: TIGRE 2016 paper (doi:10.1088/2057-1976/2/5/055010, blocked:BW in this pass); Phase 2 (TIGRE licence)
+
+### tomobank-tomographic-data-repository_decarlo_2018
+- cite: De Carlo, F.; Gürsoy, D.; Ching, D. J.; Batenburg, K. J.; Ludwig, W.; Mancini, L.; Marone, F.; Mokso, R.; Pelt, D. M.; Sijbers, J.; Rivers, M. (2018). TomoBank: a tomographic data repository for computational x-ray science. Measurement Science and Technology 29(3):034004. doi:10.1088/1361-6501/aa9c19
+- lang: en
+- type: journal
+- tier: T1
+- copyright: FR (author-submitted manuscript on OSTI from a US DOE laboratory; no use restriction beyond copyright found)
+- read-copy: https://www.osti.gov/servlets/purl/1427546 (author submitted manuscript MST-105880.R1; local: library/tomobank-tomographic-data-repository_decarlo_2018.pdf, .txt)
+- found: 2026-11-09 forward citation of scientific-data-exchange-hdf5_decarlo_2014 (OpenAlex cites:W1995415765)
+- areas: P0-04, P0-11
+- summary: Describes a public catalogue of raw tomography data sets and simulated phantoms aimed at algorithm developers, with "reference" and "challenge" catalogues.
+  Data-format practice: data sets are kept in their original form (multi-file TIFF, Data Exchange, EDF and a microscope vendor format are named) and, for equally spaced angular scans, also converted to a single Data Exchange HDF5 file holding raw, dark and flat arrays with the required metadata; parallel-beam sets ship with a reading and reconstruction script.
+  Each data set gets a DOI pointing to a permanent landing page with authors, supporting article, data citation, description and download link; contributors must supply author list, title, description, DOI, licence and raw-data link; bulk transfer through Globus.
+  Mostly synchrotron data (out of project scope); a few laboratory cone-beam micro-CT sets (Elettra TomoLab) are included.
+- concepts: raw-data repository, reference vs challenge catalogue, original format plus normalised Data Exchange copy, per-dataset DOI landing page, simulated phantoms (XDesign), data licence at submission
+- inputs/outputs: contributed raw data + metadata → catalogued, DOI-identified data sets
+- stated-limitations: conversion to Data Exchange only for standard equally spaced angular scans (as stated)
+- implementations-mentioned: TomoPy, XDesign, DXchange, Globus
+- follow-up: none
+
+### tomography-users-research-network_gignac_2024
+- cite: Gignac, P. M.; Aceves, V.; Baker, S.; … De Carlo, F.; … Warnett, J. M.; … Zobek, C. M. (2024). The role of networks to overcome large-scale challenges in tomography: The non-clinical tomography users research network. Tomography of Materials and Structures 5:100031. doi:10.1016/j.tmater.2024.100031
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-4.0
+- read-copy: https://discovery.ucl.ac.uk/10195135/1/1-s2.0-S2949673X24000081-main.pdf (publisher version in UCL Discovery; local: library/tomography-users-research-network_gignac_2024.pdf, .txt)
+- found: 2026-11-09 forward citation of scientific-data-exchange-hdf5_decarlo_2014 (OpenAlex cites:W1995415765)
+- areas: P0-04, P0-11
+- summary: Position paper of an NSF-funded network of non-clinical CT users (NoCTURN) on data and metadata standardisation for reuse; the user base is mostly natural-history and life sciences but the stated problems are the same for engineering CT.
+  Stated situation: raw and metadata files are usually incompatible across scanners even within one manufacturer; metadata fields describing acquisition are named differently and some are proprietary, so users cannot interpret metadata from instruments they have not used; files written during 3D rendering (several named software-specific extensions) are fully or partly proprietary, and only derived products (meshes, JSON, image stacks) are portable; public repositories therefore hold mostly TIFF stacks, plain-text metadata and meshes.
+  Notes that DICOM and OME Bio-Formats are among the few successful metadata standardisations in imaging and that synchrotron communities define metadata well (Data Exchange, NeXus).
+  Organisation: working groups on findability (persistent identifiers for tomography data, repository minimum standards, archiving of data and metadata), on metadata and interoperability, and on accessibility/reuse, plus open-science and coordination committees.
+- concepts: FAIR, FAIROS, data reuse, proprietary metadata, scanner-to-scanner incompatibility, persistent identifiers for CT data, repository minimum standards, Nelson memorandum (US open-access policy)
+- inputs/outputs: (community process) → guidelines and standards under development
+- stated-limitations: network outputs (standards, guidelines) still in development at publication
+- implementations-mentioned: repositories MorphoSource, MorphoBank, Phenome10K, OSF; viewers 3D Slicer, Blob3D, SPIERS (named only)
+- follow-up: NoCTURN metadata outputs (later pass, if published openly)
+
+### nxtomo-esrf-tomography-processing_payno_2022
+- cite: Payno, H.; Paleo, P.; Nemoz, C.; Cloetens, P.; Di Michiel, M.; Rack, A.; Tafforeau, P.; Solé, V. A.; Viganò, N. R. (2022). Overcoming the data processing challenges of unifying tomography techniques at ESRF. J. Phys.: Conf. Ser. 2380:012106 (SRI 2021). doi:10.1088/1742-6596/2380/1/012106
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-3.0 (article; HAL deposit under CC BY 4.0)
+- read-copy: https://cnrs.hal.science/hal-05075985/document (publisher version; local: library/nxtomo-esrf-tomography-processing_payno_2022.pdf, .txt)
+- found: 2026-11-09 forward citation of nexus-data-format_koennecke_2015 (OpenAlex cites:W1980404382, title filter "tomography")
+- areas: P0-04, P0-11
+- summary: Synchrotron facility paper (facility out of scope; the data-format experience transfers) on moving tomography raw data from a legacy image format to HDF5 following NeXus, and on why that alone did not unify data.
+  Stated problem: NeXus fixes conventions but not which fields must exist, so beamlines wrote slightly different, all NeXus-compliant files and every reader needed dedicated extraction code; the answer was to convert everything into the NXtomo application definition, which specifies required fields and names, before reconstruction.
+  The converter (NXtomomill) accepts the legacy format, the APS Data Exchange layout and arbitrary layouts described by a user "description file" that points to where raw data and metadata live; output files are shallow copies built with HDF5 virtual datasets, so the conversion does not duplicate the raw data; a Python API writes NXtomo directly.
+- concepts: NeXus base vs application class, NXtomo compliance, format conversion, description/configuration file, HDF5 virtual dataset (VDS) shallow copy, technique-dependent pre-processing (phase-contrast filtering, XRF elemental fitting, XRD azimuthal integration)
+- inputs/outputs: heterogeneous raw tomography files → NXtomo HDF5 → reconstruction (Nabu)
+- stated-limitations: work in progress at the time; data portal integration planned (as stated)
+- implementations-mentioned: NXtomomill, Nabu, Bliss (open source; Phase 2)
+- follow-up: Phase 2 (NXtomomill licence and NXtomo writer)
+
+### imagej-tiff-description-convention_rasband_2026
+- cite: Rasband, W. S. et al. (ImageJ 1.x source code). ij/io/FileSaver.java (method getDescriptionString) and ij/io/TiffDecoder.java. github.com/imagej/ImageJ, master branch; last change to FileSaver.java at commit 3b62815 (2024-03-25); read 2026-11-09.
+- lang: en
+- type: web
+- tier: T3 (source code of an open-source program, read under § 4.5)
+- copyright: PD (LICENSE.txt: developed at NIH by a federal employee; not subject to copyright under 17 U.S.C. § 105)
+- read-copy: https://raw.githubusercontent.com/imagej/ImageJ/master/ij/io/FileSaver.java and .../TiffDecoder.java (local: library/imagej-tiff-description-convention_rasband_2026.FileSaver.java, .TiffDecoder.java)
+- found: 2026-11-09 follow-up of imagej-user-guide_ferreira_2012 ("how ImageJ stores calibration in its TIFF ImageDescription")
+- areas: P0-04
+- summary: Documents, from the code, how ImageJ (and therefore Fiji, which the project context names as the viewer) writes and reads spatial calibration in a TIFF file — the de facto "TIFF stack with voxel size" convention.
+  Writing: the ImageDescription tag (270) receives a newline-separated key=value text that starts with "ImageJ=<version>" and may contain images, channels, slices, frames, hyperstack, mode, unit (length unit), cf and c0…cn (value-calibration function and coefficients) with vunit (value unit) and zeroclip, finterval/tunit, yunit and zunit when they differ from unit, spacing (z step, i.e. voxel depth, only for stacks), fps, loop, min and max (display range for 16/32-bit), xorigin/yorigin/zorigin when non-zero, info, inverty, name; the text is NUL-terminated and special characters are escaped as for Java properties.
+  Pixel width and height are not in this text: they go into the standard XResolution/YResolution tags (pixels per unit, so pixel size = 1/resolution), with ResolutionUnit 1 (none), 2 (inch; 72 dpi is read as "uncalibrated") or 3 (cm); any other unit (e.g. µm, mm) is carried only by the "unit=" key.
+  Further ImageJ data (ROIs, overlay, properties, slice labels, display ranges) go into the private tags 50838/50839 (MetaDataByteCounts/MetaData, noted in the code as registered with Adobe).
+  Consequence recorded as fact: a reader that ignores ImageDescription sees only XResolution/YResolution in inch or cm and no z spacing.
+- concepts: TIFF ImageDescription, XResolution, YResolution, ResolutionUnit, ImageJ hyperstack keys, spacing (voxel depth), unit/yunit/zunit, value calibration (cf, c0…, vunit), display range (min/max), origin keys, private tags 50838/50839
+- inputs/outputs: ImagePlus with Calibration ↔ TIFF with ImageDescription text + resolution tags
+- stated-limitations: info key written only if ≤ 64 characters without "=" or newline (code condition)
+- implementations-mentioned: ImageJ 1.x (public domain); Fiji (bundles ImageJ 1.x)
+- follow-up: Bio-Formats/OME-TIFF reading of ImageJ TIFFs (Phase 2)
+
+### loc-fits-format-description_loc_2023
+- cite: Library of Congress (2023). Flexible Image Transport System (FITS), Version 3.0. Sustainability of Digital Formats, format description fdd000317 (last significant update 2023-11-28, status full). https://www.loc.gov/preservation/digital/formats/fdd/fdd000317.shtml
+- lang: en
+- type: web
+- tier: T2 (government preservation report)
+- copyright: PD (US federal government work)
+- read-copy: https://www.loc.gov/preservation/digital/formats/fdd/fdd000317.shtml (local: library/loc-fdd000317.html)
+- found: 2026-11-09 follow-up of bigtiff-format-description_loc_2024 ("LoC FDD pages for … FITS"); scope addition (archival formats for volumetric data, shared with P0-11)
+- areas: P0-04, P0-11
+- summary: Preservation assessment of FITS as an archival format for n-dimensional regularly spaced arrays ("n-cubes") and tables, classed by the Library primarily as a dataset format and only secondarily as an image format.
+  Records the design aim of long-term archival use and the backwards-compatibility maxim ("once FITS, always FITS") as the governing rule of the IAU working group; summarises version 3 additions (64-bit integers, variable-length table arrays, WCS conventions) and notes that FITS carries photometric and spatial calibration and origin metadata; no defined colour space.
+  Sustainability factors: openly documented, non-proprietary, maintained under an international scientific union; the licensing factor is recorded as without issues; the header is human-readable ASCII.
+- concepts: n-cube, HDU, WCS, backwards compatibility rule, sustainability factors (disclosure, adoption, transparency, self-documentation, external dependencies, licensing)
+- related: fits-standard-4-0_iau_2018 (the standard itself); format-sustainability-factors_loc_2026 (P0-11, the evaluation framework)
+- follow-up: none
+
+### loc-netcdf-4-format-description_loc_2012
+- cite: Library of Congress (2012). NetCDF-4 (Network Common Data Form, version 4). Sustainability of Digital Formats, format description fdd000332 (last significant update 2012-02-26, status full). https://www.loc.gov/preservation/digital/formats/fdd/fdd000332.shtml
+- lang: en
+- type: web
+- tier: T2 (government preservation report)
+- copyright: PD (US federal government work)
+- read-copy: https://www.loc.gov/preservation/digital/formats/fdd/fdd000332.shtml (local: library/loc-fdd000332.html)
+- found: 2026-11-09 follow-up of bigtiff-format-description_loc_2024 ("LoC FDD pages for … NetCDF"); scope addition (archival formats)
+- areas: P0-04, P0-11
+- summary: Describes netCDF-4 as a self-describing, machine-independent array format whose storage layer is HDF5 (1.8+): a netCDF-4 file is a valid HDF5 file, but it deliberately uses only a subset of HDF5 (no non-hierarchical groups, references, multiple links, user-defined atomic types, stored property lists or HDF5 date/time type), so many HDF5 files are not netCDF-4 files.
+  Additions over netCDF-3: groups, multiple unlimited dimensions, new primitive and user-defined types, per-variable compression and chunking, either byte order (netCDF-3 is always big-endian); a classic-model subtype (netCDF-4C) restricts the data model for compatibility.
+  Assessed for middle- and final-state archiving; community-specific metadata conventions (e.g. CF) are layered on top; licensing factor recorded as without concerns; cites a 2011 NASA working-group recommendation endorsing netCDF-4/HDF5.
+- concepts: netCDF-3 classic and 64-bit offset, netCDF-4 enhanced model, netCDF-4 classic model, HDF5 subset, conventions, chunking, per-variable compression
+- related: hdf5-file-format-specification-4_hdfgroup_2026; loc HDF5 page excluded in the seed pass (excluded.md)
+- follow-up: NASA ESDS-RFC-022 (netCDF-4/HDF5 endorsement; PD) in a later pass
+
+### recommended-formats-statement_loc_2025
+- cite: Library of Congress (2025). Recommended Formats Statement 2025–2026. Washington DC. https://www.loc.gov/preservation/resources/rfs/RFS%202025-2026.pdf (PDF metadata title still reads 2024–2025)
+- lang: en
+- type: report
+- tier: T2 (government preservation guidance)
+- copyright: PD (US federal government work)
+- read-copy: the URL above (local: library/recommended-formats-statement_loc_2025.pdf, .txt)
+- found: 2026-11-09 WebSearch "loc.gov preservation digital formats fdd DICOM Sustainability of Digital Formats NIfTI FITS NetCDF Zarr"; scope addition (archival formats for volumetric data, shared with P0-11)
+- areas: P0-04, P0-11, P0-03
+- summary: The Library's yearly list of "preferred" and "acceptable" formats per content type, judged on its seven format-sustainability factors plus local factors (staff expertise, tool availability, workflow, access).
+  Datasets: platform-independent character-based formats preferred when complete and lossless, then de facto standards; acceptable are non-proprietary, publicly documented formats endorsed by a professional community or agency (CDF and HDF given as examples) and text formats with schema; unencrypted ZIP/tar/7z for transfer; metadata list includes software used to produce, render or compress the data, checksums, permanent version specifiers, identifiers and a key to each data field.
+  Still images: highest resolution and bit depth, uncompressed or lossless, TIFF, JPEG 2000, PNG preferred; metadata may be embedded or in a sidecar file.
+  Design and 3D (reworked in this edition): raster and vector CAD formats (SVG, DXF; acceptable X3D, 3MF, STEP/IFC, PDF/A) and scanned 3D objects (STL, PLY, OBJ, RTI acceptable).
+  Recorded fact: no category or format for volumetric (voxel) or tomographic data appears in this edition (no hits for voxel, volumetric, tomography or DICOM in the text).
+- concepts: preferred vs acceptable formats, sustainability factors, local/institutional factors, sidecar metadata, lossless compression, checksums and version specifiers as deposit metadata
+- related: format-sustainability-factors_loc_2026 (P0-11); loc-netcdf-4-format-description_loc_2012; bigtiff-format-description_loc_2024
+- follow-up: earlier RFS editions only if a change history is needed

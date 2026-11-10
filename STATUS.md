@@ -130,6 +130,8 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   P0-07 notes ISO 10360-11 project abandoned (2018–2020), EN ISO 15708-5 planned, ISO/ASTM PWI 52971, ASTM E3505-25.
 - Blocked items from wave 1 go into `PAYWALLED.md` / `MANUAL_DOWNLOADS.md` at the end of B4 (CIRP 2020 artefact keynote,
   Rep. Prog. Phys. 2022 high-energy XCT review, Thompson 2021 MPE, Ferrucci & Ametova 2021, Ewert 2025, Villarraga-Gómez 2026, ...).
+- Wave 2 (P0-04 + P0-08) launched; both stopped on the account spend limit (resets 1:50 New York time). Both passes are
+  `snowball in-progress`; resume each from its progress note and log tail (§ 13.0.1), then run wave 3 (P0-10 + P0-11).
 
 ## Next steps
 
