@@ -382,6 +382,23 @@ Cross-reference: decision rules (ILAC G8), uncertainty (ILAC G17, P14, EA-4/02) 
 ILAC copyright note as in P0-06 (authorised reproduction encouraged with acknowledgement; tagged FR).
 EA copyright note: copyright held by EA; "may not be copied for resale"; translation allowed; tagged FR.
 
+
+### xct-sensitivity-geometry-errors-nistir8393_muralikrishnan_2021
+- cite: Muralikrishnan, B.; Jaganmohan, P.; Shilling, M.; Morse, E. (2021). Sensitivity to X-ray computed tomography instrument geometry errors as a function of rotation stage position, detector position, and detector size. NISTIR 8393, NIST, Gaithersburg (31 pp.). doi:10.6028/NIST.IR.8393
+- lang: en
+- type: report
+- tier: T1
+- copyright: PD (US federal government work)
+- read-copy: https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8393.pdf (publisher version)
+- found: 2026-11-09 OpenAlex forward citations of doi:10.6028/jres.124.014 (NIST Part I)
+- areas: P0-07, P0-08
+- summary: Data addendum to NIST JRES Part III (xct-performance-magnifications_jaganmohan_2021): full distance-error and form-error sensitivity charts, from single-point ray-tracing simulations
+  of a sphere reference object, for detector geometry errors, rotation-stage Z location error and rotation-stage error motions (axial, radial along X and Z, wobble about X and Z,
+  angular indexing scale error), over combinations of rotation-stage distance, detector distance and detector size; meant to guide choice of test positions for B89.4.23-type tests.
+- concepts: geometry error sources; sensitivity chart; "near" and "far" test positions; distance error vs form error sensitivity; single-point ray tracing; detector size effect.
+- reported-results (as stated): near and far positions give the highest sensitivities; some error sources cause no distance error and some no form error, so both must be tested;
+  the most sensitive position can differ between distance and form error; larger detectors give larger sensitivities because they accommodate a larger reference object.
+- follow-up: NIST JRES Parts I–III (this area); B89.4.23 application paper (P0-09).
 ### iso-iec-17043-proficiency-testing-providers_iso_2023
 - cite: ISO/IEC 17043:2023 Conformity assessment — General requirements for the competence of proficiency testing providers (2nd edition; EN ISO/IEC 17043:2023 + A11:2024; STN 2024-06, 68 pp.; replaces ISO/IEC 17043:2010 "General requirements for proficiency testing", which ILAC P9 states remains valid until May 2026)
 - copyright: PW
@@ -508,6 +525,29 @@ and from the NITE JCSS guidance, which cites the JIS titles. Retry previews afte
 - source-of-info: https://webdesk.jsa.or.jp/preview/pre_jis_b_07442_000_000_2013_j_ed10_ch.pdf (preview; unreachable 2026-11-08)
 - purchase: JSA; price not checked.
 
+
+### xct-measurement-performance_matsuzaki_2022
+- cite: Matsuzaki, K. (2022). X線CTの計測性能 [Introduction of the measurement performance of X-ray CT]. 精密工学会誌 (Journal of the Japan Society for Precision Engineering) 88(12):879-882. doi:10.2493/jjspe.88.879
+- title-orig: X線CTの計測性能
+- lang: ja
+- type: journal (tutorial article)
+- tier: T2
+- copyright: FR (free on J-STAGE; no licence statement on the article page)
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe/88/12/88_879/_pdf (publisher version)
+- found: 2026-11-09 J-STAGE API "X線CT 受入検査"
+- areas: P0-07, P0-09
+- summary: Tutorial by an AIST (NMIJ) author on which CT performance indicators matter for which application (visualisation, NDT, geometry measurement): penetration ability (tube voltage,
+  e.g. ~130 kV resins, ~225 kV aluminium and small steel parts, up to MV for large steel), measurement time, spatial resolution, contrast (density) resolution, structural resolution,
+  and length-measurement capability. Shows AIST artefacts: a contrast-resolution artefact (cylinders of six materials 1.00–3.00 g/cm³ in solutions of varied density), a comb-like
+  structural-resolution artefact of metal plates at varied gaps, and length and probing-error test objects.
+  Standards status as stated in 2022: no valid international standard for CT length-measurement performance; ISO/TC 213/WG 10 discussing it and having just started on structural
+  resolution; national documents JIS B 7442 (terms), ASME B89.4.23 (performance), VDI/VDE 2617-13 (followed by some manufacturers).
+- concepts: 透過能力 penetration ability; 測定時間; 空間分解能 spatial resolution (JIS B 7442 definition: smallest separable distance of two points); コントラスト分解能 / 濃度分解能
+  contrast (density) resolution (JIS B 7442: limit difference of industrial CT values distinguishable from background given noise); 構造分解能 structural resolution (smallest measurable
+  dimension); 長さ測定能力 length-measurement capability; bidirectional, unidirectional and centre-to-centre length errors vs P_Size and P_Form (scale error affects all three lengths;
+  local distortion affects bidirectional length and probing errors only); binning; sub-voxel interpolation (1/5–1/10 voxel stated as common).
+- reported-results: aluminium (2.7 g/cm³) cylinder hard to distinguish in a 2.5 g/cm³ solution (example given).
+- follow-up: JIS B 7442:2013 (this area); JIS B 7440-11:2024 (published after this article); 大竹 2020 "はじめてのX線CTスキャン" (JSPE 86(5):328); AIST artefact papers.
 ### jcss-technical-guidance-cmm-jct20113_nite_2026
 - cite: NITE IAJapan (2026). JCSS技術的要求事項適用指針 登録に係る区分：長さ 校正手法の区分の呼称：形状測定器 計量器等の種類：座標測定機 (JCT20113-09), 9th edition, revised 2026-04-01. National Institute of Technology and Evaluation, Accreditation Center.
 - title-orig: JCSS技術的要求事項適用指針（座標測定機）
@@ -615,3 +655,472 @@ and from the NITE JCSS guidance, which cites the JIS titles. Retry previews afte
 - concepts: key comparison; supplementary comparison; pilot laboratory; artefact circulation; KCRV; degree of equivalence (DoE); CMC support; KCDB; normalised error E_n; chi-squared consistency test; multiple-measurand comparison.
 - inputs/outputs: participants' results and uncertainties for (possibly many) measurands on circulated artefacts → KCRV, DoEs, consistency verdicts, CMC support statements.
 - follow-up: CIPM MRA-D-05 (cited, struck through in the source, i.e. superseded; successor G-document not checked); Cox (2002) Metrologia KCRV evaluation (cited).
+
+## CT interlaboratory comparisons (snowball pass)
+
+### first-intercomparison-ct-dimensional_carmignato_2011
+- cite: Carmignato, S.; Pierobon, A.; Savio, E. (2011). First international intercomparison of computed tomography systems for dimensional metrology. Proceedings of the 11th euspen International Conference, Como, May 2011 (euspen knowledge base paper ICE11114).
+- lang: en
+- type: conference
+- tier: T2
+- copyright: FR (euspen knowledge base free download; no terms beyond standard copyright seen on the knowledge-base page, checked 2026-11-09; tagged as P0-09's euspen entries)
+- read-copy: https://www.euspen.eu/knowledge-base/ICE11114.pdf (publisher, free download; downloaded by P0-09 as library/first-intercomparison-ct-dimensional_carmignato_2011.pdf)
+- found: 2026-11-08 P0-09 WebSearch (euspen knowledge base), handed to P0-07
+- areas: P0-07, P0-09
+- summary: Preliminary results of "CT Audit", the first international interlaboratory comparison of CT systems for dimensional metrology, coordinated by the University of Padova.
+  Four calibrated items circulated in sealed thin plastic boxes (protection, contamination, preventing measurement with other sensors) to 16 CT systems of NMIs, manufacturers,
+  research institutes and industrial users in Europe, America and Asia, March 2010 to February 2011; detailed measurement procedures were prescribed and participants had to state
+  expanded uncertainties and the uncertainty evaluation method. Item stability was checked by tactile CMM calibration before, after and (items 1 and 2) during circulation.
+  This free conference paper is the precursor of the CIRP Annals 2012 journal paper (doi:10.1016/j.cirp.2012.03.021, PW, logged in the seed pass).
+- concepts: CT Audit; interlaboratory comparison (intercomparison); circulated calibrated items: CT tetrahedron (four ruby spheres on a carbon-fibre frame), "pan flute gauge"
+  (five glass tubes of different lengths), PTB calotte cube (75 calottes on three faces of a titanium hollow cube), QFM cylinder (titanium cylinder with a five-sapphire-ball plate);
+  sphere-centre distance; sphere diameter; form error (range of radial deviations from a Gaussian-fitted sphere); outer/inner diameter; tube length; threshold error.
+- inputs/outputs: circulated artefacts + prescribed procedures → participants' values and declared expanded uncertainties vs CMM reference values.
+- reported-results: first eight participants analysed: most measured item-1 sphere distances within 10 µm of reference, but the declared uncertainties were often not consistent with
+  the deviations; form error was harder to measure than dimensions for all participants; outer and inner tube diameters deviated with opposite sign for all participants,
+  attributed to threshold (surface determination) errors. Authors state that no international standard or guideline for CT uncertainty existed at the time.
+- stated-limitations: preliminary, eight of 16 participants; full report announced for mid-2011.
+- follow-up: Carmignato 2012 CIRP Annals (PW); project website www.gest.unipd.it/ct-audit (not checked); Kruth et al. 2011 CIRP keynote.
+
+### performance-testing-dimensional-xct-systems_zwanenburg_2022
+- cite: Zwanenburg, E. A.; Williams, M. A.; Warnett, J. M. (2022). Performance testing of dimensional X-ray computed tomography systems. Precision Engineering 77:179-193. doi:10.1016/j.precisioneng.2022.05.005
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://wrap.warwick.ac.uk/166130/1/WRAP-performance-testing-dimensional-X-ray-computed-tomography-systems-2022.pdf (Warwick repository; publisher CC BY version)
+- found: 2026-11-09 OpenAlex forward citations of doi:10.1016/j.cirp.2012.03.021 (CT Audit) and doi:10.1016/j.addma.2018.08.013
+- areas: P0-07, P0-09
+- summary: Applies VDI/VDE 2630-1.3:2011 uniformly to four (a fifth disregarded) metrology-grade CT systems of different manufacturers with the same test object,
+  to check the manufacturers' sphere-distance MPE statements (SD_MPE; E_MPE not evaluated). A multi-sphere standard (22 ruby spheres on ceramic rods of four lengths,
+  aluminium base, two concentric circles round a centre sphere, seven spatial directions × five test lengths) was made at two scales (2 mm spheres for a small volume,
+  15 mm spheres for a 200 mm volume) to cover the whole measurement volume without repositioning; CMM-calibrated.
+  Test 1 used a prescribed protocol (same alignment, axial scans only, no binning, fixed voxel sizes 14 µm and 100 µm, three repeats); test 2 let manufacturers choose settings.
+- concepts: maximum permissible error E_MPE = A + L/B; length measurement error E = L_ka − L_kr + P_S + P_F; sphere distance error SD and SD_MPE (unidirectional, after VDI/VDE 2634-2);
+  test value uncertainty (Student t, 2 degrees of freedom, thermal term); relative error in voxels; voxel-size-dependent MPE; operator influence on acceptance tests;
+  coverage of the measurement volume by the test object; comparison of VDI/VDE 2630-1.3, ISO/DIS 10360-11 and ASME B89.4.23 test-length requirements.
+- inputs/outputs: calibrated multi-sphere object scanned per protocol → sphere-distance errors vs test length, compared with stated SD_MPE.
+- materials/conditions: ruby spheres, ceramic rods, aluminium base; 20 °C ± 1 °C rooms, ≥ 24 h soak; voxel sizes 14 µm and 100 µm.
+- reported-results: no system complied with its own SD_MPE with these objects; all reached sub-voxel errors; maximum error 0.16–0.43 voxel (low magnification, 100 µm voxel)
+  and 0.49–0.82 voxel (high magnification, 14 µm voxel); higher magnification always gave worse error relative to voxel size; best fixed-gradient fit 11.1 + (L/mm)/50 µm;
+  manufacturer-chosen settings (test 2) did not improve on the prescribed protocol. Notes the ISO DIS conditions (longest test length ≥ 85 % of the volume diagonal, shortest ≤ 20 %,
+  object ≥ 1/3 of the volume diameter) and that B89.4.23 is not compatible with the VDI/ISO approach (8 coplanar spheres, 28 lengths, six lines, three planes, three materials).
+- stated-limitations: the guideline leaves test object design and scan protocol free, which can itself cause failure; ASME B89.4.23 not considered in the design; E_MPE not tested.
+- follow-up: Thompson et al. 2021 MPE determination (doi:10.1088/1361-6501/ac0c49); du Plessis et al. 2019 metal AM round robin (doi:10.1016/j.addma.2019.100837);
+  Stolfi & De Chiffre 2018 (doi:10.1016/j.precisioneng.2017.08.018); Villarraga-Gómez & Smith 2022 magnification (doi:10.1016/j.precisioneng.2021.10.015); ISO 10360-13:2021.
+
+### xct-comparison-campaign-aluminium_obaton_2023
+- cite: Obaton, A.-F.; Tanich, A.; Fischer, N.; Antona, S.; Montagner, F.; Genot, S.; Brzuchacz, S.; De Soete, P.; Duboeuf, K.; Beuvier, T.; Nanjareddy, R.; Coutant, N.; Cochennec, N.; Gay, L. (2023). Dimensional XCT comparison campaign on an aluminium object. Measurement Science and Technology 34(9):094004. doi:10.1088/1361-6501/acd8dd
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://iopscience.iop.org/article/10.1088/1361-6501/acd8dd/pdf (publisher version)
+- found: 2026-11-09 OpenAlex forward citations of doi:10.1016/j.cirp.2012.03.021 (CT Audit)
+- areas: P0-07, P0-06
+- summary: Interlaboratory comparison run by the XCT working group of the French NDT confederation (Cofrend), led by LNE: an aluminium machined part (92 × 78 × 63 mm, large for 225 kV)
+  with seven internal measurands (one cylindricity, three diameters, one coaxiality, one true position, one distance) circulated to seven French XCT users and system suppliers
+  (eight participant data sets, six system brands). Each participant scanned three times and evaluated with its own software under three successive protocols
+  (protocol 1 participant strategy with maximum-inscribed fits; protocol 2 Gaussian least-squares fits and wider local search/safety distances; protocol 3 = 2 plus a volumetric
+  Gaussian filter before segmentation); raw scans were also re-evaluated centrally by two software suppliers to separate operator and software effects.
+  Reference values: tactile CMM, with the CMM MPE used as uncertainty because no calibration uncertainty was supplied. Statistics follow ISO 5725-2/-4 and ISO 13528.
+- concepts: interlaboratory comparison; trueness and precision (ISO 5725); repeatability s_r (pooled, weighted by degrees of freedom); reproducibility s_R; laboratory effect s_L² = s_d² − s_r²
+  (ANOVA); outlier tests; z′ score = (x_lab − x_ass)/√(s_R² + u_ass²); "subvoxel factor" voxel/s_R; influence of measurement strategy, operator, software and filtering; part tilt to avoid
+  reconstruction artefacts.
+- inputs/outputs: circulated part + protocols → participants' values per measurand; trueness, s_r, s_R, z′ scores and a table of influence factors.
+- materials/conditions: machined aluminium; 215–450 kV, 55–85 µm voxels (per-participant scan parameters in an annex); internal features only.
+- reported-results: with protocol 3: diameters trueness < 22 µm, s_R < 29 µm (voxel/s_R > 2.5); distance trueness 8 µm, s_R 15 µm (4.9); position trueness 1 µm, s_R 67 µm;
+  cylindricity trueness 97 µm, s_R 56 µm; coaxiality trueness 92 µm, s_R 143 µm. Measurement strategy had medium-to-high influence on all measurands except distance;
+  operator influence only on cylindricity and coaxiality; software influence only on coaxiality and position; most z′ within [−2, 2].
+  Authors stress that three successive protocols were needed and that dimensional CT needs both CT and dimensional-metrology skills.
+- stated-limitations: eight participants, all from France; CMM reference uncertainty taken from MPE; form and coaxiality measurements affected by image noise; protocol to be revised.
+- follow-up: Obaton et al. 2020 and 2022 iCT papers (reference standards and comparison campaign on machined standards representing AM parts; NDT.net, BW);
+  Dewulf et al. 2022 CIRP keynote (doi:10.1016/j.cirp.2022.05.001; ILC section); ISO 5725-2/-4.
+
+### lab-xct-metal-am-round-robin_duplessis_2019
+- cite: du Plessis, A.; le Roux, S. G.; Waller, J.; Sperling, P.; Achilles, N.; Beerlink, A.; Métayer, J.-F.; Sinico, M.; Probst, G.; Dewulf, W.; Bittner, F.; Endres, H.-J.; Willner, M.; Drégelyi-Kiss, Á.; Zikmund, T.; Laznovsky, J.; Kaiser, J.; Pinter, P.; Dietrich, S.; Lopez, E.; Fitzek, O.; Konrad, P. (2019). Laboratory X-ray tomography for metal additive manufacturing: round robin test. Additive Manufacturing 30:100837. doi:10.1016/j.addma.2019.100837
+- lang: en
+- type: journal
+- tier: T1
+- copyright: FR (journal pre-proof, © Elsevier, deposited in the KU Leuven repository Lirias; no extra terms seen on the record, which is a script-rendered page)
+- read-copy: https://lirias.kuleuven.be/retrieve/ba88bc1b-d70a-4609-8e2f-76d434c4e229 (journal pre-proof, institutional repository)
+- found: 2026-11-09 reference [15] of performance-testing-dimensional-xct-systems_zwanenburg_2022; OpenAlex OA locations
+- areas: P0-07, P0-04
+- summary: Round robin among ten micro-CT laboratories (research, NMI-adjacent, CT and software makers) on the same three Ti6Al4V L-PBF parts, each with a characteristic flaw:
+  a 10 mm cube with subsurface pores, a 60 mm × 40 mm bracket with contour pores and warping, and a 15 mm rod with a layered stop/start flaw. Participants received previously
+  published standard micro-CT scan and analysis protocols (suggested settings and image-analysis steps) but no information about the parts, and answered a fixed questionnaire
+  (flaw identification, porosity %, maximum pore size, surface roughness, warping vs CAD).
+  One laboratory served as reference (participant 1). The authors classify deviations into scanning errors and image-analysis errors and propose protocol changes.
+- concepts: round robin test; standardised micro-CT protocols for AM coupons (porosity, density, surface roughness, powder); qualitative flaw identification vs quantitative measures;
+  subsurface and contour porosity; layer (stop/start) flaw; warping by nominal–actual comparison; threshold/human segmentation error; image quality comparability;
+  shared raw reference data set (supplementary material) for re-analysis.
+- inputs/outputs: three AM coupons + protocols → per-laboratory flaw identification, porosity, maximum pore size, roughness and warping, compared with the reference laboratory.
+- materials/conditions: Ti6Al4V L-PBF; reference scans e.g. 15 µm voxel with 0.5 mm Cu filtration (as stated for the reference protocol).
+- reported-results: all laboratories identified the subsurface pores, contour pores, warping and the layer flaw; quantitative values (porosity %, maximum pore size, roughness,
+  warping) differed among participants, from no value to under- and overestimation; cube porosity values ranged 0.004 % to 0.030 % (reference 0.017 %).
+- stated-limitations: no accepted method to compare image quality among systems; some protocol steps (roughness, CAD alignment) under-specified; reference is one laboratory, not a calibrated value.
+- follow-up: du Plessis et al. 2018 MethodsX "Standard method for microCT-based additive manufacturing quality control" 1–4 (CC BY; doi:10.1016/j.mex.2018.09.006 and siblings);
+  du Plessis & le Roux 2018 round robin (doi:10.1016/j.addma.2018.09.014); ISO/ASTM DTR 52905 and ASTM WK47031 (cited as under development in 2019).
+
+## AM-specific CT and NDT standards (cross-references)
+
+ISO/ASTM TR 52905:2023 (AM metals, NDT, defect detection) is recorded in P0-10 (iso-astm-tr-52905-am-defect-detection_iso_2023); not duplicated here.
+Other joint ISO/ASTM AM documents seen by designation on the Slovak portal (2026-11-09), designation/title/edition only, not recorded as entries:
+ISO/ASTM 52902:2023 (test artefacts, geometric capability of AM systems), ISO/ASTM 52908:2023 (post-processing, inspection and testing of PBF parts),
+ISO/ASTM TS 52930:2021 (IQ/OQ/PQ of PBF-LB equipment), ISO/ASTM 52941:2020 (acceptance tests for laser metal PBF machines, aerospace).
+
+### astm-e3166-nde-metal-am-parts_astm_2020
+- cite: ASTM E3166 Standard Guide for Nondestructive Examination of Metal Additively Manufactured Aerospace Parts After Build (edition 2020 as cited in the corpus leads; developed as work item WK47031; status: current edition not verified)
+- copyright: PW
+- scope: not recorded (ASTM AI-use notice, § 4.4; designation and title only).
+- governs: NDT (including CT) of metal AM aerospace parts after build.
+- related: ISO/ASTM TR 52905 (P0-10); ASTM E1570, E1441 (this area).
+- source-of-info: designation and work-item number from reference [13] of lab-xct-metal-am-round-robin_duplessis_2019 and P0-10 follow-up fields; no ASTM page read.
+- purchase: ASTM (not checked; store pages excluded).
+
+## Applying the acceptance tests (snowball pass)
+
+### threshold-performance-verification-ct_moroni_2016
+- cite: Moroni, G.; Petrò, S. (2016). Impact of the threshold on the performance verification of computerized tomography scanners. Procedia CIRP 43:345-350 (14th CIRP Conference on Computer Aided Tolerancing). doi:10.1016/j.procir.2016.02.082
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://re.public.polimi.it/bitstream/11311/988867/1/Impact%20of%20the%20Threshold%20on%20the%20Performance%20Verification%20of%20Computerized%20Tomography%20Scanners.pdf (Politecnico di Milano repository; publisher layout)
+- found: 2026-11-09 OpenAlex forward citations of doi:10.1016/j.cirp.2012.03.021 (CT Audit)
+- areas: P0-07, P1 (surface determination)
+- summary: Applies the VDI/VDE 2617-13 (= 2630-1.3) probing-error and length-measurement-error tests to a 225 kV NDT-oriented CT system and to a 160 kV µCT system,
+  and shows that the surface-determination threshold alone can turn a pass into a fail. Because the guideline defines |E| = |L_ka − L_kr + P_S| + P_F, E depends on P_S and P_F,
+  unlike the independent ISO 10360 CMM tests, so a threshold bias in sphere size propagates into the length error.
+  Proposes a two-sphere probing artefact: set the threshold so one calibrated sphere's diameter matches, then evaluate P_S and P_F on the other.
+- concepts: VDI/VDE 2617-13 probing error (25 points, Gaussian sphere, P_F, P_S) and length measurement error (five lengths, seven positions, three repeats);
+  ISO 50 % threshold ("50 % method" between histogram peaks); threshold bias as systematic size error; ball plate covering seven positions with one move; test uncertainty.
+- inputs/outputs: calibrated sphere(s) and ball plate scans → P_F, P_S, E(L) vs MPE.
+- materials/conditions: ceramic spheres ø25 mm and ø5 mm; ball plates; 225 kV large system, 160 kV µCT with stated E_MPE = (0.02 L + 20) µm.
+- reported-results: large system: P_F = 68.1 µm, P_S = −104.9 µm; E results consistent with E_MPE = L/10 + 200 µm, or L/5 + 90 µm if P_S is set to zero; attributed to threshold choice.
+  µCT: with the two-sphere threshold, P_F = 3.0 µm, P_S = 2.2 µm (U = 0.8 µm) and the length test passed; with the 50 % threshold P_S = 9.9 µm and the length test failed.
+- stated-limitations: two systems only; the large-system cause was not investigated further.
+- follow-up: Léonard et al. tetrahedron artefact; Welkenhuyzen high-voltage verification ("forest of styli"); Müller ball plate (P0-09); Moroni & Petrò 2018 (in P0-09).
+
+## AM coupon CT protocols proposed as "standard methods" (snowball pass)
+
+### microct-am-qc-standard-methods-series_duplessis_2018
+- cite: du Plessis, A.; Sperling, P.; Beerlink, A.; Tshabalala, L.; Hoosain, S.; Mathe, N.; le Roux, S. G. (2018). Standard method for microCT-based additive manufacturing quality control 1: Porosity analysis. MethodsX 5:1102-1110. doi:10.1016/j.mex.2018.09.005;
+  du Plessis, A. et al. (2018). … 2: Density measurement. MethodsX 5:1117-1123. doi:10.1016/j.mex.2018.09.006;
+  du Plessis, A.; Sperling, P.; Beerlink, A.; Kruger, O.; Tshabalala, L.; Hoosain, S.; le Roux, S. G. (2018). … 3: Surface roughness. MethodsX 5:1111-1116. doi:10.1016/j.mex.2018.09.004;
+  du Plessis, A.; Sperling, P.; Beerlink, A.; du Preez, W.; le Roux, S. G. (2018). … 4: Metal powder analysis. MethodsX 5:1336-1345. doi:10.1016/j.mex.2018.10.021.
+  (Protocol versions also on protocols.io, CC BY, e.g. doi:10.17504/protocols.io.sbueanw; part 5 "witness specimen analysis" exists only there, doi:10.17504/protocols.io.4njgvcn.)
+- lang: en
+- type: journal (method papers; series entry, four papers)
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: PMC full text via NCBI efetch, PMC6159003, PMC6168933, PMC6168927, PMC6215023 (publisher versions; local library/microct-am-qc-standard-method-{porosity,density,surface-roughness,metal-powder}_duplessis_2018.txt)
+- found: 2026-11-09 references [19]–[22] of lab-xct-metal-am-round-robin_duplessis_2019; Crossref query
+- areas: P0-07, P0-04, P0-10
+- summary: Proposes laboratory-level "standard" micro-CT workflows for metal AM quality control on a fixed 10 mm cube coupon (Ti6Al4V), written so that results from different
+  AM systems and CT laboratories are directly comparable; these protocols were the basis of the 2019 round robin (lab-xct-metal-am-round-robin_duplessis_2019).
+  Part 1: porosity (scan settings, tilt of 10–45° in foam to avoid edge artefacts, no de-noising, strong beam-hardening correction, segmentation with minimal user choice, pore
+  morphology classification e.g. subsurface lack of fusion vs build-direction pores). Part 2: mean density from CT total volume (sub-voxel edge, pores included) and balance mass,
+  compared with Archimedes. Part 3: surface roughness of as-built faces from the same scan, compared with a tactile profile. Part 4: powder feedstock analysis (sample preparation,
+  scan, particle and internal-pore/impurity analysis).
+- concepts: standard coupon (10 mm cube); resolution scaling with part size (about 1 µm voxel per mm of part); 15 µm voxel; 200 kV, 0.5 mm filter, 2400 projections, frame averaging;
+  CT density (volume × mass); Archimedes density; CT roughness vs tactile; powder porosity and inclusions; minimal-operator-influence workflow.
+- inputs/outputs: coupon or powder sample → porosity %, pore distribution and morphology, mean density, roughness parameters, particle statistics.
+- materials/conditions: Ti6Al4V L-PBF/laser-built coupons and gas-atomised powder; heavier metals need higher voltage and stronger beam-hardening correction (as stated).
+- reported-results: part 2: nine coupons, CT density agreed well with Archimedes except one outlier, attributed to water infiltration of surface-connected pores in the Archimedes test.
+- stated-limitations: workflows written around one commercial analysis package (named as used; steps described as transferable to other software); single material; no uncertainty statement.
+- follow-up: protocols.io versions; du Plessis 2018 review "X-ray microcomputed tomography in additive manufacturing" (doi:10.1089/3dp.2018.0060); scan-parameter guideline cited as [10].
+
+## Reviews of CT standardisation status (snowball pass)
+
+### overview-industrial-xct-npl-eng32_sun_2012
+- cite: Sun, W.; Brown, S. B.; Leach, R. K. (2012). An overview of industrial X-ray computed tomography. NPL Report ENG 32. National Physical Laboratory, Teddington (63 pp.).
+- lang: en
+- type: report
+- tier: T1
+- copyright: FR (© NPL; "extracts may be reproduced provided the source is acknowledged"; no extra terms on the eprints record)
+- read-copy: https://eprintspublications.npl.co.uk/5385/1/ENG32.pdf (publisher version)
+- found: 2026-11-09 WebSearch "NPL good practice guide X-ray computed tomography dimensional measurement pdf"
+- areas: P0-07, P0-08, P0-09
+- summary: NMI review of industrial CT for traceable dimensional metrology as of 2012; only section 6 (calibration, verification, standards, system capabilities, reference objects,
+  comparisons) was used here; section 7 (summaries of commercial systems) was not used (§ 4.3).
+  States that no international standard then covered CT system calibration or verification; lists ISO 15708-1/-2, the ISO/TC 213 WG 10 working document (based on VDI/VDE 2630,
+  to become part of ISO 10360, not public), ASTM E1695, E1441 and E1570 (as cited); contrasts CT with the ISO 10360-2/-5/-7 CMM verification principle.
+  Describes two early comparisons: a 2009 micro-CMM and micro-CT comparison among VSL, NPL, PTB and METAS (pilot METAS; ball plate, sapphire and silicon nitride spheres,
+  tungsten carbide ring, tetrahedral group of 0.5 mm spheres; ball plate and ring not measured by CT because of size and beam hardening; results unpublished at the time),
+  and CT Audit (fifteen participants; items in polyethylene boxes; detailed procedures, reporting sheets, CAD models and nominal values supplied; anonymous results).
+- concepts: acceptance test, reverification test (ISO 10360-1); system capabilities (spatial resolution, statistical noise, artefacts); MTF via edge response → line spread → Fourier transform;
+  sphere-based PSF/MTF (Grimmer et al.); detectability vs resolution (ISO 15708-1); artefact classes (physics-, scanner-, computer-based); PTB reference objects; NMI comparison.
+- reported-results: CT Audit as summarised: diameters and sphere distances closer to reference than form error; inner and outer tube diameters deviated in a "mirror distribution"
+  (inner mostly negative, outer mostly positive).
+- stated-limitations: snapshot of 2012; standards then in draft.
+- follow-up: METAS-piloted micro-CMM/micro-CT comparison 2009 (results publication not identified); Grimmer et al. sphere MTF method; NPL GPG80 dimensional metrology guide (general, not CT).
+
+## Accreditation and proficiency testing — snowball additions
+
+### measurements-inspection-process-ilac-g27_ilac_2019
+- cite: ILAC (2019). ILAC-G27:07/2019 Guidance on measurements performed as part of an inspection process (2nd edition; 1st endorsed 2017). ILAC Inspection Committee / Accreditation Committee. 31 pp.
+- type: report (accreditation guidance)
+- tier: T2
+- copyright: FR (© ILAC; authorised reproduction encouraged for education, standardisation and accreditation purposes with acknowledgement)
+- read-copy: https://ilac.org/?ddownload=122667 (publisher version)
+- found: 2026-11-09 follow-up field of policy-proficiency-testing_ilac_2024; ILAC guidance-series page
+- areas: P0-07, P0-01, P0-06
+- summary: Guidance for accreditation bodies and inspection bodies on measurements that form part of an inspection under ISO/IEC 17020 (inspection = examination plus conformity
+  determination), and when ISO/IEC 17025 requirements should be applied to them. A three-question sequence: does an element include measurement (Q1); should it be done under
+  17025 accreditation (Q2: scheme owner requires it, subcontracting, offering the measurement separately, showing capability); which individual 17025 requirements are relevant (Q3,
+  through the "bridging" clauses 6.3.1 and 7.1.1–7.1.3 of 17020, depending on how critical the measurement is to the inspection outcome).
+  Annexes compare 17020 and 17025 on independence, metrological traceability, method validation and quality assurance; nine case studies (e.g. magnetic particle and ultrasonic
+  inspection of welds and pressure structures, leak and pressure testing).
+- concepts: inspection vs testing vs examination vs measurement (ISO/IEC 17000, 17020, VIM definitions); conformity assessment body (CAB); bridging clauses; criticality of a measurement to an
+  inspection outcome; 17025 7.7.1 quality-assurance options (PT, other ILCs, reference materials, replicate tests, retesting retained items, intralaboratory comparisons, blind samples);
+  ILAC P9 statement that PT is not a usual element of accreditation for most inspection types.
+- inputs/outputs: an inspection procedure with embedded measurements → applicable accreditation requirements for those measurements.
+- stated-limitations: interprets ISO/IEC 17020:2012 only; adds no new requirements.
+- follow-up: ISO/IEC 17020:2012; ILAC P8:03/2019 (accreditation symbols/claims); ILAC P9 (in this area).
+
+### pt-ilc-participation-policy-urp33_iajapan_2026
+- cite: NITE IAJapan (2026). URP33-03 IAJapan 技能試験及び/又は技能試験以外の試験所間比較への参加に関する方針（第3版）[IAJapan policy on participation in proficiency testing and/or interlaboratory comparisons other than proficiency testing, 3rd edition], 2026-07-13 (1st edition 2025-01-16; replaces the withdrawn URP24 PT policy). National Institute of Technology and Evaluation, Accreditation Center. 16 pp.
+- title-orig: IAJapan 技能試験及び/又は技能試験以外の試験所間比較への参加に関する方針
+- lang: ja
+- type: report (accreditation-body policy)
+- tier: T2
+- copyright: FR (Japanese government agency document; only an "uncontrolled copy when copied or printed" notice, no use restriction)
+- read-copy: https://www.nite.go.jp/data/000156328.pdf (publisher version; 1st edition also seen at https://www.nite.go.jp/data/000155794.pdf)
+- found: 2026-11-09 follow-up field of jcss-technical-guidance-cmm-jct20113_nite_2026; WebSearch "IAJapan URP33 技能試験 試験所間比較 参加 方針 pdf nite.go.jp"
+- areas: P0-07
+- summary: Policy of the Japanese accreditation body for calibration laboratories (JCSS, which includes CT-based CMM calibration under JIS B 7440-11), testing laboratories (JNLA)
+  and reference-material producers (ASNITE). Every registered/accredited body must keep a PT/ILC participation plan with a documented justification that the participation is
+  representative of its scope: decide level (technically equivalent areas and items) and frequency, select schemes, or define an alternative approach when none is available.
+  Minimum: participation at least once every four years per calibration-method class (JCSS) or test-method class; otherwise demonstrate competence by an alternative approach and
+  keep records. Results outside the laboratory's own predefined action criteria must be reported to IAJapan with root-cause actions (Annex D).
+- concepts: 技能試験 PT; 技能試験以外の試験所間比較 ILC other than PT; 参加の正当性評価 justification of participation; 参加のレベル level (技術的に同一とみなされる領域, technically
+  equivalent area; 対象品目 items); 代替アプローチ alternative approach; 処置基準 action criteria; order of preference: (a) PT from an ISO/IEC 17043-accredited provider, (b) other PT
+  (e.g. by learned societies or industry associations), (c) ILC to determine performance, incl. bilateral comparison with an NMI or an accredited laboratory (reference laboratory's
+  CMC expanded uncertainty equal or smaller), (d) ILCs organised for other purposes (NMI key comparisons, RM value assignment, method validation);
+  reasons a PT may be unavailable (no matching scheme, not run within 4 years, full, assigned value too costly, documents not in an understood language);
+  risk factors for level and frequency (internal QC, workload, staff turnover, traceability source, method stability, criticality of data, staff experience), after EA-4/18 and Global ACI-TECH-1-008.
+- inputs/outputs: a laboratory's scope → PT/ILC participation plan, justification record, alternative-approach record.
+- follow-up: Global ACI-TECH-1-008 (M) Policy for proficiency testing and/or interlaboratory comparisons other than PT (cited; successor body document to ILAC P9, not yet checked);
+  Global ACI-MRA-001; Annex C record examples.
+
+### ilcs-other-than-pt-leaflet_eurachem_2024
+- cite: Eurachem EEE-PT working group (2024). Interlaboratory comparisons other than proficiency testing. Eurachem leaflet, 1st English edition (Ed. 1a), March 2024. 2 pp.
+- type: report (leaflet)
+- tier: T3
+- copyright: FR (Eurachem publication; no terms beyond standard copyright seen)
+- read-copy: https://www.eurachem.org/images/stories/leaflets/pt/ILCs/PT_ILC_V1_EN_a.pdf (publisher version)
+- found: 2026-11-09 WebSearch "\"Global ACI-TECH-1-008\" policy proficiency testing interlaboratory comparisons pdf"
+- areas: P0-07
+- summary: Explains what ISO/IEC 17025 7.7.2 "ILCs other than PT" can be and their limits as a substitute for PT. Three ILC types after IUPAC nomenclature: PT (designed to evaluate
+  participants, ISO/IEC 17043), method performance (collaborative) studies, and reference-material certification studies; plus small ILCs (EA-4/21) and split-sample ILCs.
+  Limits of non-PT ILCs: all participants use the procedure under validation, which may not be their routine one; equal-variability statistical models give no per-laboratory performance;
+  extra replication and reporting formats unlike routine work; certification reports may list results without performance evaluation; the laboratory must evaluate the organiser's
+  competence as an external provider (17025 6.6).
+- concepts: PT vs ILC; method performance study / collaborative study; material certification study; small ILC; split-sample ILC; EPTIS.
+- follow-up: Horwitz (1994) Nomenclature of interlaboratory studies, IUPAC Recommendations (Pure Appl. Chem. 66(9):1903-1911); Eurachem leaflet "Let's call a PT scheme a PT scheme!".
+
+### image-quality-ct-standardisation_obaton_2025
+- cite: Obaton, A.-F.; Ewert, U.; Roth, H.; Wilbig, J.; Brouczek, D.; Schwentenwein, M.; Burkhard, S.; Küng, A.; Remacha, C.; Cochennec, N.; Gay, L.; Katić, M. (2025). Determination of the image quality in computed tomography and its standardisation. Journal of Nondestructive Evaluation 44:128. doi:10.1007/s10921-025-01266-x
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-4.0 (the article's own licence; Springer open-access publisher version)
+- read-copy: https://link.springer.com/content/pdf/10.1007/s10921-025-01266-x.pdf (publisher version); the annex (step-by-step use of one commercial analysis package) was not used (§ 4.3)
+- found: 2026-11-09 OpenAlex forward citations of doi:10.1088/1361-6501/acd8dd
+- areas: P0-07, P0-05, P0-04
+- summary: Inventory of industrial CT standards as of 2025 plus the image-quality methodology being standardised in the EMPIR/EMP project SensMonCTII (2024–2027, coordinated by FSB Croatia;
+  LNE, METAS, Kowotest, Safran partners), whose aim is a draft EN ISO 15708-5 on detail detection sensitivity. Defines image quality via MTF (edge of reconstructed cylinder/disk slices),
+  CDF (contrast and noise in the centre), the contrast-detail diagram CDD(D*) = c · CDF(D*)/MTF(1/(2D*)), and the numerical detail detection sensitivity DDS_limit = CDD at 100 % contrast;
+  visual DDS = smallest visible hole in a star-pattern disk IQI. First ceramic disk IQIs (Al2O3, vat photopolymerisation, 32 mm and 50 mm, holes 32–200 µm) were made and scanned.
+- standards-status reported (attributed to the authors):
+  ISO 10360-11: WG 10 work began about 2008; the formal project (2018–2020) was never completed for lack of agreement and was abandoned.
+  ISO/TC 135/SC 5: ISO 15708-1:2024, -2:2025, -3:2017, -4:2017 (minor revisions in 2024); ISO lacks CDF/CDD/DDS.
+  ASTM E07.01 (designations and titles only here): E1441-19, E1672-12(2020), E1570-19 (fan beam), E3375-23 (cone-beam CT examination), E1935-97(2019), E1814-14(2022), E1695-20,
+  E3505-25 (direct determination of CT detail detection sensitivity and numerical detection limit, July 2025), drafts WK71550 (CT examination of AM components) and WK84977
+  (controlling quality of CT dimensional measurements with representative quality indicators, RQIs); the physiological factor c = 3 was in E1695-95(2011), removed in E1695-20
+  and now a user-defined value in E1441-19; a 2022 round robin confirmed c = 3 for circular holes.
+  ISO/TC 261–ASTM F42 JG 59: PWI 52971 "Additive manufacturing — NDT and evaluation — Dimensional measurements on XCT images" (registration ballot agreed March 2025).
+  Also lists ASME B89.4.23-2020, VDI/VDE 2630 parts 1.1, 1.2, 1.3, 1.4, 2.1 and JIS B 7440-11:2024.
+- concepts: image quality; unsharpness, contrast, noise (after ASTM E1695); MTF, MTF10 %, image spatial resolution SR_image; CDF; CDD; physiological factor c; detail detection sensitivity DDS
+  (numerical DDS_limit, visual DDS); disk image quality indicator (IQI) with holes on star spokes; beam-hardening correction influence; penetration length.
+- reported-results: 50 mm disk (44.6 µm voxel): MTF10 % 8.24/7.85 lp/mm, SR_image 60.7/63.7 µm, DDS_limit 80.3/84.7 µm for two beam-hardening corrections;
+  32 mm disk (8.6 µm voxel): MTF10 % 26.89 lp/mm, SR_image 18.6 µm, DDS_limit 24.9 µm. Image quality depended slightly on the BHC and DDS scaled with voxel size;
+  printed holes were rectangular, so the visual DDS was not yet representative.
+- stated-limitations: preliminary; uncertainty of the image-quality metrics not yet evaluated; IQI manufacturing conformity to be improved; dimensional accuracy not addressed.
+- follow-up: ASTM E3505-25, E3375-23, WK84977, WK71550 (designation only); SensMonCTII project outputs (EURAMET); PWI/ISO 52971; ISO 15708-5 draft; Ewert et al. on DDS (ref [9]).
+
+## ASTM E07.01 computed tomography standards — snowball additions (designation only, § 4.4)
+
+### astm-e3375-cone-beam-ct-examination_astm_2023
+- cite: ASTM E3375-23 Standard Practice for Cone Beam Computed Tomographic (CT) Examination (current as listed in 2025)
+- copyright: PW
+- scope: not recorded (ASTM AI-use notice); title indicates the cone-beam counterpart of E1570 (fan beam).
+- related: ASTM E1570-19 (retitled "fan beam" per the 2025 listing), E1441-19, E1695-20.
+- source-of-info: Table 1 of image-quality-ct-standardisation_obaton_2025; no ASTM page read.
+- purchase: ASTM (not checked).
+
+### astm-e3505-ct-detail-detection-sensitivity_astm_2025
+- cite: ASTM E3505-25 Standard Practice for Direct Determination of Computed Tomography (CT) Detail Detection Sensitivity and Calculation of Numerical Detection Limit (published July 2025)
+- copyright: PW
+- scope: not recorded (ASTM AI-use notice); per the citing paper it uses a disk IQI with holes to give a visual DDS and a numerical DDS_limit from the CDD at 100 % contrast.
+- related: ASTM E1695-20, E1441-19; planned EN ISO 15708-5 (SensMonCTII); ASTM drafts WK84977 (RQIs for CT dimensional measurement quality) and WK71550 (CT of AM components), not yet published.
+- source-of-info: image-quality-ct-standardisation_obaton_2025; no ASTM page read.
+- purchase: ASTM (not checked).
+
+### acceptance-reverification-ct-simulative-misalignments_wohlgemuth_2022
+- cite: Wohlgemuth, F.; Hausotte, T.; Schmidt, I.; Kimmig, W.; Imkamp, K. D. (2022). Acceptance and reverification testing for industrial computed tomography – a simulative study on geometrical misalignments. Journal of Sensors and Sensor Systems 11:171-186. doi:10.5194/jsss-11-171-2022
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://jsss.copernicus.org/articles/11/171/2022/jsss-11-171-2022.pdf (publisher version)
+- found: 2026-11-09 OpenAlex forward citations of doi:10.6028/jres.124.014 (NIST Part I)
+- areas: P0-07, P0-08
+- summary: Radiographic simulation study (BAM's aRTist 2 simulator, then reconstruction and surface determination as for real data) of how geometrical misalignments, single and combined,
+  affect the two sphere-based acceptance-test measurands: sphere centre-to-centre distance (SD) errors and probing form errors. Addresses a difference between the draft
+  ISO 10360-11 (German draft E DIN EN ISO 10360-11:2021-04: SD lengths up to 85 % of the maximum distance in the measurement volume) and VDI/VDE 2630-1.3 and ASME B89.4.23 (up to 66 %),
+  in relation to an MPE specified as a linear function of length (ISO 10360-1 definition 9.2).
+  Proposes an automatic worst-case criterion (convex hulls of error vs nominal length using points up to 66 % and all points, with derived MPE lines) to flag "more than linear" growth.
+  Study funded by two CT system manufacturers (stated by the authors).
+- concepts: acceptance and reverification test; sphere distance error; probing form error; MPE linearity (four error patterns: linear, roughly linear, less than linear, more than linear);
+  Pearson correlation as linearity gauge and its insufficiency; convex-hull criterion; scaling misalignments (translations of rotary table, source, detector along the beam) vs
+  detector tilts and dynamic rotary-table errors; 66 % rule from ISO 10360-2/-7/-8; virtual artefact with 132 spheres of 4 mm.
+- inputs/outputs: simulated misalignment sets → SD errors vs nominal length, probing form errors, flagged cases.
+- materials/conditions: simulated aluminium artefact, idealised linear detector; misalignment amplitudes scaled to give SD errors in a 10–20 µm range.
+- reported-results: of 182 simulations, 10 were flagged by the criterion; two were in fact linear, eight involved dynamic rotary-table misalignments that also produced pronounced probing
+  form errors. Scaling misalignments give the smallest form errors but SD errors linear in length; all other misalignments are detectable to some extent by form error.
+  Conclusion (authors): probing form error plus SD lengths up to 66 % suffice to detect each geometrical misalignment studied; no need for 85 %.
+- stated-limitations: simulation only; misalignment magnitudes estimated and reduced; idealised detector and material.
+- follow-up: E DIN EN ISO 10360-11:2021-04 (German publication of the DIS); NIST JRES Parts I–III (in this area); aRTist simulator (BAM; Bellon et al. 2012).
+
+## China — snowball additions
+
+### industrial-ct-dimensional-uncertainty-evaluation_li_2021
+- cite: Li, J.; Li, S.; Cheng, Y.; Liu, Q.; Chen, Y. (2021). 工业计算机断层成像几何尺寸测量不确定度评定 [Uncertainty determination for dimensional measurements with industrial computed tomography]. 无损检测 (Nondestructive Testing) 43(1):24-28. doi:10.11973/wsjc202101007
+- title-orig: 工业计算机断层成像几何尺寸测量不确定度评定
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-3.0 (dc.rights on the article page)
+- read-copy: https://wsjc.mat-test.com/cn/article/pdf/preview/10.11973/wsjc202101007.pdf (publisher version; text extracted with mutool)
+- found: 2026-11-09 WebSearch "JJF 工业计算机断层成像 CT 尺寸测量 校准规范 发布"
+- areas: P0-07, P0-06
+- summary: Applies the ISO/TS 15530-3 calibrated-workpiece method (U = k·√(u_cal² + u_p² + u_w² + u_b²), with u_b = b for an uncorrected system) to a conventional 450 kV NDT CT system
+  (institute-built), using a two-sphere artefact of G10 silicon nitride balls (19.05 mm diameter, 38.10 mm centre distance). Nine repeats instead of the ≥ 20 the standard asks,
+  justified by measurement time. Surface by 50 % iso-value threshold and least-squares sphere fit in a commercial analysis package (named as used).
+  States that China had no recognised specification for industrial CT measurement uncertainty and that CT dimensional results are generally not traceable.
+- concepts: 已校准工件 calibrated workpiece; 测量不确定度评定 uncertainty evaluation; u_cal (from GB/T 31703-2015 G10 ball tolerance ±0.25 µm), u_p (repeatability, type A), u_w (CTE uncertainty
+  × temperature offset × length), u_b (systematic error b = ȳ − x_cal); 等值面阈值分割 iso-surface threshold segmentation (50 %); 刻度误差 scale error from magnification/axis positions;
+  空间分辨率 spatial resolution; 抗阈值涨落 threshold-robust (sphere-centre distance).
+- inputs/outputs: calibrated sphere pair, nine CT scans → uncertainty budget and expanded U for two diameters and the centre distance.
+- materials/conditions: 280 kV, 1.5 mA, 0.4 mm focal spot, 2.5× magnification, 2 mm Fe filter, 1000 projections, 2048² detector of 0.2 mm pixels, FDK with Shepp-Logan filter; 24 °C.
+- reported-results (as stated): b ≈ −29 to −30 µm, about 90 % of the budget; U(k = 2) = 65.6 µm and 64.7 µm (diameters) and 60.7 µm (centre distance); attributed to threshold segmentation,
+  scale error from ordinary-grade axes and limited spatial resolution (~0.125 mm system limit) of an NDT-oriented system.
+- stated-limitations: no prior system calibration/correction; fewer repeats than ISO/TS 15530-3 requires; one artefact.
+- follow-up: 付康 et al. 2018 强激光与粒子束 30(5) (GUM-based CT linear-size uncertainty); 苏宇航 et al. 2016 无损检测 38(2):28-31 (CT uncertainty with calibrated gauge blocks);
+  Shenzhen 2024 工业计量 34(1):20-21,67 (states lack of a CT calibration specification); JJF 2102-2024 (security-screening CT calibration, out of scope).
+
+## Russia (snowball pass)
+
+### xct-information-value-metallic-products_krupnina_2023
+- cite: Krupnina, O. A.; Kosarina, E. I.; Mikhailova, N. A.; Demidov, A. A. (2023). Информативность результатов контроля изделий из металлических материалов методом рентгеновской компьютерной томографии [Information value of the results of examining metallic products by X-ray computed tomography]. Вестник МЭИ (Vestnik MEI) 2023(1):155-165. doi:10.24160/1993-6982-2023-1-155-165
+- title-orig: Информативность результатов контроля изделий из металлических материалов методом рентгеновской компьютерной томографии
+- lang: ru
+- type: journal
+- tier: T1
+- copyright: FR (free download from the journal site; no licence statement found)
+- read-copy: https://vestnik.mpei.ru/index.php/vestnik/article/download/915/812/1719 (publisher version)
+- found: 2026-11-09 WebSearch "ГОСТ Р ИСО 15708 компьютерная томография неразрушающий контроль радиационные методы стандарт"
+- areas: P0-07, P0-05
+- summary: The authors state that Russia has no normative-technical base regulating the choice of CT inspection parameters
+  or methods for assessing CT result quality, and therefore review the US test method for CT system performance (cylindrical/disk test object; MTF, CDF, CDD) as described in the
+  literature, plus artefact types and their mitigation. Recommendations attributed to that method for the test object: material and diameter chosen so attenuation matches the
+  inspected object (preferably the same alloy), diameter filling a large part of the reconstructed slice, sufficient thickness, smooth surface, axis perpendicular to the slice.
+  Groups influences on CT "information value" into five groups: equipment, environment, data processing, object properties, and inspection technique.
+- concepts: информативность (information value) РКТ; пространственное разрешение (spatial resolution); ФПМ/MTF; функция распознавания контраста CDF; диаграмма контраст-детализация CDD;
+  артефакт (any discrepancy between reconstructed and true attenuation coefficients); шум (mean and standard deviation of grey levels); cone-beam artefact.
+- inputs/outputs: CT scans of a cylindrical test object → MTF, CDF, CDD as quality indicators for objects of similar attenuation scanned under the same conditions.
+- stated-limitations: review-type; no new measurement data on dimensional accuracy.
+- follow-up: no GOST R adoption of ISO 15708 found in this query (not established either way; Russian standards catalogues not checked).
+
+### industrial-ct-laboratory-accreditation-cnas_ni_2021
+- cite: Ni, P.; Zhang, W.; Guo, M.; Fu, K.; Pan, F. (2021). 工业CT检测的实验室能力认可 [Laboratory accreditation of industrial computed tomography testing competence]. 无损检测 (Nondestructive Testing) 43(9):58-63. doi:10.11973/wsjc202109013
+- title-orig: 工业CT检测的实验室能力认可
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-3.0 (dc.rights on the article page)
+- read-copy: https://wsjc.mat-test.com/cn/article/pdf/preview/10.11973/wsjc202109013.pdf (publisher version; text extracted with mutool)
+- found: 2026-11-09 WebSearch "GJB 工业CT 国家军用标准 ... GJB 5312 OR GJB 6219" (the seed-pass download of this item had stalled)
+- areas: P0-07, P0-06
+- summary: CNAS-funded study (authors from an ordnance research institute and the China National Accreditation Service) of accrediting industrial-CT testing laboratories under
+  CNAS-CL01:2018 (= ISO/IEC 17025:2017). Status around 2021: >400 organisations with >600 industrial CT systems in China; >40 CT-related standards (ISO 4, ASTM 8, GB 20, GJB 3, sector
+  standards HB/QJ/WJ 12); only 11 laboratories CNAS-accredited for CT, mostly to GJB 5312-2004 (9 labs) and GB/T 29070-2012 (3), some to ASTM E1570-19, GJB 5311-2004, HB 20118-2012;
+  CNAS-CL01-A006 (NDT application note) has no CT-specific rules and CNAS-AL06 has no CT sub-category.
+  Covers personnel qualification (ISO 9712 revision to add CT as a radiography sector; GJB 9712A-2008 CT certification; certificate counts), equipment verification (table comparing check
+  intervals in GJB 5312, GB/T 29070, ASTM E1570-19 and ISO 15708-4: e.g. spatial and density resolution yearly vs weekly; dimensional capability verified before testing in E1570 and 15708-4),
+  check methods per parameter (disk/MTF, line-pair gauges, density-difference, steel-equivalent thickness per GB/T 37158-2018, slice thickness, image scale with calibrated sphere
+  dumbbells, focal spot per GB/T 25758), process control, uncertainty evaluation, and assurance of validity.
+- concepts: 实验室认可 laboratory accreditation; CNAS-CL01; 技术能力 technical competence; 核查 intermediate check vs 校准 calibration; 空间分辨率, 密度分辨率, 缺陷检测能力, 尺寸测量精度;
+  最大可检测钢厚度 maximum detectable steel thickness; 哑铃球 sphere dumbbell (image-scale reference); 综合评定法 "black-box" combined uncertainty evaluation (repeat tests plus reference-piece
+  and scale terms); 能力验证 PT; 实验室间比对 ILC; 期间核查; 留样再测; 盲样测试.
+- reported-results (as stated): no ISO/IEC 17043-accredited PT provider for industrial CT existed in China or abroad; external QC is by bilateral/multilateral ILCs among systems of similar
+  energy and performance; recommends yearly calibration of resolution test gauges and dimensional reference pieces, and checks covering at least steel-equivalent thickness, best spatial
+  resolution, best density resolution, smallest detectable flaw and dimensional accuracy; authorised signatories to hold RT level III plus CT level II, or CT level III.
+- stated-limitations: national accreditation perspective; no uniform CT calibration specification existed.
+- follow-up: GJB 5312-2004 工业射线层析成像(CT)检测; GJB 5311-2004 工业CT系统性能测试方法; GB/T 37158-2018; HB 20118-2012; GB/T 36232-2018; CNAS-CL01-A006:2018; ISO 9712 revision;
+  郭智敏 et al. 2011 无损检测 33(11) and 2015 CT理论与应用研究 24(3) (comparison of spatial-resolution test methods).
+
+### gjb-industrial-ct-standards_gjb_2004
+- cite: GJB 5312-2004 工业射线层析成像(CT)检测 [Industrial radiographic computed tomography (CT) testing]; GJB 5311-2004 工业CT系统性能测试方法 [Performance test methods for industrial CT systems] (Chinese national military standards; current status not verified; a third CT-related GJB exists per the citing paper, number not given)
+- copyright: PW (military standards; not publicly available)
+- scope: from the citing paper: GJB 5312 is the testing standard most used for CNAS accreditation of CT laboratories (9 of 11 labs ~2021); it requires yearly spatial- and density-resolution
+  checks (and after installation, repair or part replacement), defect-detection verification before testing and CT personnel certification; GJB 5311 gives CT system performance test methods.
+- governs: NDT CT testing and system performance checks in the Chinese defence sector.
+- related: GB/T 29069-2012 and GB/T 29070-2012 (civil counterparts, this area); GJB 9712A-2008 (NDT personnel incl. CT).
+- source-of-info: industrial-ct-laboratory-accreditation-cnas_ni_2021.
+- purchase: not offered publicly.
+
+## European metrology projects feeding CT standards (snowball pass)
+
+### sensmonct2-publishable-summary_euramet_2026
+- cite: SensMonCT II consortium (2026). Publishable summary for 23NRM05 SensMonCT II — Advanced detail sensitivity monitoring by new concepts to improve the reliability of safety relevant products using industrial computed tomography. European Partnership on Metrology (EURAMET), issued January 2026. 6 pp.
+- type: report (project summary)
+- tier: T1
+- copyright: FR (EURAMET download marked "PU – Public, fully open"; no further terms)
+- read-copy: https://www.euramet.org/research-innovation/search-research-projects/details/project/advanced-detail-sensitivity-monitoring-by-new-concepts-to-improve-the-reliability-of-safety-relevant-products-using-industrial-computed-tomography (project page; publishable summary PDF 23NRM05_Publishable_Summary.pdf)
+- found: 2026-11-09 WebSearch "SensMonCT EURAMET project detail detection sensitivity industrial CT 15708-5 draft"
+- areas: P0-07, P0-04, P0-09
+- summary: Normative EURAMET project (coordinator FSB Croatia; NMIs/DIs CMI, DTU, LNE, METAS, MIKES, PTB, RISE; plus industry and universities) to replace operator-judged detail
+  sensitivity checks of industrial CT (representative quality indicators, RQIs per ASTM E1817, inspected before and after each shift) with traceable multi-scale gauges and automated
+  evaluation, and to prepare an NWIP for EN ISO 15708-5 "Radiation methods for CT — Performance evaluation and long-term stability" (need recorded in ISO/TC 135/SC 5 resolution 10/2023,
+  N508, with CEN/TC 138/WG 1 and the CEN/CENELEC STAIR consultation). Results already fed ASTM E3505-25; revisions of ASTM E1695 and E3375 are being worked on.
+- concepts: detail sensitivity / detail detection sensitivity; RQI (ASTM E1817); multi-scale gauges (structures 2–200 µm, outer diameters 1.44–50 mm, by subtractive and additive
+  manufacturing, laser ablation drilling and X-ray lithography); traceable gauge calibration (holes ≥ 63 µm by tactile CMM; smaller by optical, AFM, SEM under evaluation);
+  sine-wave vs square-wave MTF; existing line-pattern gauges (e.g. JIMA-RT CT-01, 3–7 µm) characterised only at the surface by SEM; evaluation combining spatial-frequency analysis of contrast
+  and MTF with detective quantum efficiency theory; virtual round robin on simulated data; free reference software and reference image data bank planned; links to EMPIR 17IND08 AdvanCT
+  (dimensional) and 18NRM07 NanoXSpot (focal spot).
+- reported-results: the automated evaluation software reliably determined the minimum detectable flaw size in a virtual round robin (as stated); physical round robin and uncertainty budgets pending.
+- stated-limitations: interim summary; standard draft not yet produced.
+- follow-up: ASTM E1817 (RQIs; designation only); JIMA-RT CT-01 resolution gauge (Japan); 18NRM07 NanoXSpot outputs; project website; Ewert et al. 2025 DIR paper (blocked, log).
+
+## Spatial-resolution verification objects (snowball pass)
+
+### xct-spatial-resolution-verification-objects_zwanenburg_2026
+- cite: Zwanenburg, E. A.; Navarro-Cía, M.; Williams, M. A.; Warnett, J. M. (2026). Micro-manufacturing for XCT spatial resolution verification objects. NDT & E International 160:103681. doi:10.1016/j.ndteint.2026.103681
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://wrap.warwick.ac.uk/id/eprint/197569/3/1-s2.0-S0963869526000526-main.pdf (Warwick repository; publisher CC BY version)
+- found: 2026-11-09 OpenAlex forward citations of doi:10.1007/s10921-025-01266-x
+- areas: P0-07, P0-09
+- summary: Notes that the common spatial-resolution check is the JIMA chart (JIMA-C006-R:2006, a plate with line-pair sets of 0.4–15 µm), a 2D radiographic method that does not translate
+  directly to the reconstructed 3D volume, and that the "three voxels" rule of thumb depends on scan quality. Makes 3D line-pair verification objects by micro-manufacturing:
+  intrusions etched by plasma FIB (internal, pore-like features) and extrusions (walls on a disk) by two-photon polymerisation (2PP) and an electrochemical printing method.
+- concepts: spatial resolution vs voxel size; line-pair verification object; JIMA chart; wire pairs (ISO 19232-1 duplex-wire type); image unsharpness formula from ISO 17636-2; intrusions vs extrusions;
+  aspect ratio limits; position dependence of resolution in the scan volume.
+- reported-results: stable metal and polymer walls down to 5 µm (50 µm high) were made; 2PP walls stable at aspect ratios up to about 1:5–1:10 (as stated); hole designs limited to about 50 µm and affected by beam hardening.
+- stated-limitations: manufacturing small features in a usable volume remains hard; metal printing at these scales immature.
+- follow-up: JIMA-C006-R:2006 (Japan Inspection Instruments Manufacturers' Association; designation only); ISO 19232-1; ISO 17636-2.

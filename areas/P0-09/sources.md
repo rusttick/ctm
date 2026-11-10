@@ -51,6 +51,46 @@
   10.1088/0957-0233/22/11/115502; 10.1088/0957-0233/20/8/084021; 10.1016/j.cirp.2017.04.067; 10.1016/j.csndt.2016.05.005;
   10.1016/S0141-6359(01)00098-8; CIA-CT and INTERAQCT comparison final reports (DTU).
 
+### metrological-traceability-performance-xct_dewulf_2022
+- cite: Dewulf, W.; Bosse, H.; Carmignato, S.; Leach, R. (2022). Advances in the metrological traceability and performance of X-ray computed tomography. CIRP Annals 71(2):693–716 (keynote). doi:10.1016/j.cirp.2022.05.001
+- lang: en
+- type: journal
+- tier: T1
+- copyright: FR
+- read-copy: https://lirias.kuleuven.be/retrieve/babd37d7-af9a-419e-b76e-1893ea9e50dd (author manuscript, KU Leuven repository; local library/metrological-traceability-performance-xct_dewulf_2022.txt)
+- found: 2026-11-09 OpenAlex forward cites of Kiekens 2011 (W1964340450) and Léonard 2014 (W2044541573), is_oa:true
+- areas: P0-09, P0-07, P0-06, P0-08, P1-03
+- summary: CIRP keynote reviewing error sources, qualification, calibration, performance verification and task-specific
+  uncertainty of XCT, with interlaboratory comparisons and application fields. Successor to the Kruth 2011 keynote (blocked).
+  For this area it catalogues the artefacts used per purpose: geometry calibration (hole-grid PCB and Invar foil reversal
+  radiographs, sub-millimetre sphere-pair artefact for small fields of view, multi-sphere artefacts at several sizes),
+  concurrent scale calibration (tubular artefact scanned with the workpiece; calibrated lengths embedded in the workpiece),
+  focal-spot qualification objects (bar patterns, JIMA mask, Siemens star, disk, rotating edge), drift references (stationary
+  spheres in the field of view), probing-error spheres with obstructive bodies (ISO/DIS 10360-11), length standards
+  (Fig. 28 lists 14 types), step cylinders with and without bore, MSR/ISR objects (local-curvature object, multi-wave,
+  hourglass), porosity and surface-texture (ISO 25178-70 material measures) artefacts.
+- concepts: obstructive body (uncalibrated piece of the same material class placed next to the sphere to adjust penetration
+  length); PForm.Sph.All, PForm.Sph.D95%, PSize.Sph.All, PForm.Sph.1x25; 85 % of longest length (CT draft) vs 66 % (other CMS);
+  test value uncertainty U per ISO 14253-5 with contributions from reference-object calibration, form deviations and CTE knowledge;
+  metrological structural resolution (MSR, "type A") vs interface structural resolution (ISR, "type B"); ball rail, star probe,
+  sphere disk, CT tree, sphere tetrahedron, calotte cube, pan flute, cactus, multi-material hole cube, miniature step gauge;
+  multi-material sphere (PTB); post-reconstruction voxel rescaling.
+- inputs/outputs: review; artefact types mapped to tests and error sources.
+- materials/conditions: as cited per study; step cylinders shown are NMIJ (50 mm max. diameter, central bore) and PTB (250 mm, no bore).
+- reported-results: Table 2 (after several cited studies) relates geometry errors to effects: Z-position error gives a uniform
+  scale error; X/Y position errors give local form errors with little effect on unidirectional lengths; detector angular errors
+  act mainly in planes away from the central slice. Multiple calibrated artefacts of different sizes may be needed to be
+  sensitive to stage errors at all magnifications. Rescaling from calibrated lengths after reconstruction can carry errors
+  from an uncorrected back-projection geometry. The authors state that no material-independent traceable method for pore
+  measurement had been shown, and that the machined hemispherical pores of one porosity artefact are not representative of AM pores
+  (quoted from Lifton and Liu). The ISO/DIS 10360-11 process had moved to a Technical Specification first.
+- stated-limitations: Review; synchrotron, linac and phase-contrast sources are referred elsewhere.
+- implementations-mentioned: Commercial artefacts named only as figure examples (sphere, ball rail, sphere disk); commercial porosity software named only as an example of undisclosed methods.
+- follow-up: [312] Zemek et al. small-FOV voxel calibration artefact; [156] Katić et al. embedded calibrated lengths;
+  [131] local-curvature reference object; [15],[16] multi-wave standards; [306] hourglass; [146] ISO 25178-70 artefact for XCT texture;
+  [117],[119] Hermanek & Carmignato porosity reference object (CS-NDTE 2016); [96] artefact sizes vs magnification; [216] stationary-sphere drift method;
+  [55] miniature step gauge; [177] sphere tetrahedron.
+
 ## Multi-material reference standards
 
 ### beam-hardening-multi-material-reference_reiter_2018
@@ -105,6 +145,79 @@
   mean CT-reference difference below 12 µm (1.2 voxels) without a systematic trend (as stated).
 - stated-limitations: Full uncertainty evaluation not yet possible; edge quality from laser cutting and partial volume effect
   named as contributions; a more targeted design is needed for instrument-response uncertainty.
+
+### fibre-length-measurement-xct-composites_zanini_2019
+- cite: Zanini, F.; Carmignato, S. (2019). Enhancing fiber length measurements performed by X-ray computed tomography for improving the production quality of composite materials. Procedia CIRP 86:151–155 (7th CIRP Global Web Conference). doi:10.1016/j.procir.2020.01.008
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://www.research.unipd.it/retrieve/07949a79-754c-4ba9-9a13-daef24ad1df4/1-s2.0-S2212827120300081-main.pdf (publisher version, Padova repository; local library/fibre-length-measurement-xct-composites_zanini_2019.txt)
+- found: 2026-11-09 OpenAlex "reference object fibre orientation computed tomography composite validation" (is_oa:true) — scope addition "artefacts for composites and fibres"
+- areas: P0-09, P0-06, P0-10
+- summary: Dismountable fibre-length reference object for the substitution method (VDI/VDE 2630-2.1) on glass-fibre-reinforced
+  polypropylene. Individual glass fibres (straight, curved, isolated, crossing, touching parallel) are laid between two thin
+  transparent polymer layers of matrix-like density so their lengths can be calibrated optically; these two sub-samples are
+  sandwiched between two layers cut from a real fibre-reinforced part, to meet the similarity conditions (attenuation,
+  transmission length, geometry, procedure). This is the stand-in found for the blocked iCT 2019 fibre-length paper (10.58286/23755).
+- concepts: fibre-length reference object; calibrated fibres; substitution method; similarity conditions; En number;
+  dismountable sandwich; matrix-equivalent transparent layers.
+- inputs/outputs: CT scan of assembled object -> fibre lengths -> systematic error and task-specific uncertainty.
+- materials/conditions: PP + 30 wt% glass fibre; 41 calibrated fibres, 0.076-1.5 mm (sub-sample A) and 0.68-4.2 mm (B);
+  calibration by imaging-probe CMM including form and mis-orientation in the uncertainty; CT at 120 kV, 57 µA, 1500 projections, 3 µm voxel.
+- reported-results: CT expanded uncertainty 8.7 µm; maximum deviation about 9 µm (2 of 41 fibres), most below 7 µm;
+  En < 1 for all fibres; percentage deviations below 2.5 %; U/L just below 12 % for the 76 µm fibre; average systematic
+  error up to 2.4 % of length; curved fibres comparable to straight.
+- stated-limitations: Manual CT evaluation (analyst influence, slow); automatic fibre-length tools not yet verified with the object.
+- implementations-mentioned: commercial CT system, imaging CMM and analysis software named as used (fact only).
+- follow-up: 10.58286/23755 (iCT 2019 companion, NDT.net BW); ISO 22314:2006 (glass-fibre length by destructive method).
+
+### am-alsi10mg-test-artifact-ct-cmm_krasniqi_2025
+- cite: Krasniqi, M.; Laquai, R.; Löffler, F. (2025). Evaluation of CT and CMM measurement uncertainty for an additively manufactured AlSi10Mg test artifact. International Journal of Advanced Manufacturing Technology (online 2025). doi:10.1007/s00170-025-17025-1
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://link.springer.com/content/pdf/10.1007/s00170-025-17025-1.pdf (publisher version; local library/am-alsi10mg-test-artifact-ct-cmm_krasniqi_2025.txt)
+- found: 2026-11-09 OpenAlex forward cites of Neuschaefer-Rube 2022 (W4281788278), is_oa:true
+- areas: P0-09, P0-06, P0-10
+- summary: PTB study of an AM (PBF-LB/M) AlSi10Mg test artefact with pins, holes, spheres, length specimens and inclined
+  surfaces, designed after the joint ISO/ASTM 52902 test-artefact standard (designation only here), measured by tactile CMM
+  and CT, with a calibrated PTB hole plate measured alongside to separate CT scale errors from AM-surface effects.
+  Gives a GUM-type uncertainty budget for uni- and bi-directional distances on rough AM surfaces.
+- concepts: AM test artefact; PTB reference hole plate as scale check; uni- vs bi-directional distance; roughness contribution;
+  tactile mechanical filtering (offset of about Rz/2 cited from earlier work); systematic error contribution.
+- inputs/outputs: CT and CMM measurements of AM artefact and hole plate -> deviations and uncertainty budget.
+- materials/conditions: AlSi10Mg, as-built rough surfaces; calibrated PTB hole plate.
+- reported-results: Unidirectional distances deviated up to 5 µm (mainly CT scale error); bidirectional distances showed a
+  consistent offset of about 40 µm; expanded uncertainty for bidirectional distances 41.0 µm with largest contributions from
+  surface roughness (u_w = 13.6 µm) and systematic errors (u_b = 15 µm). The hole-plate comparison confirmed consistent scaling
+  errors and surface-related effects between CMM and CT.
+- stated-limitations: Systematic contributions not yet corrected; tactile CMM limited on rough AM surfaces.
+- follow-up: Villarraga-Gómez et al. hole-plate uncertainty works [4-6]; Aloisi et al. roughness correction (10.1016/j.csndt.2016.05.005, blocked).
+
+### reference-standard-xct-macro-micro_albajez_2021
+- cite: Albajez, J. A.; Nuño, S.; Díaz, L. C.; Gallardo, D.; Yagüe, J. A.; Jiménez, R.; Torralba, M. (2021). Reference standard for the uncertainty estimation of X-ray computed tomography measurements of complex macro- and micro-geometries. IOP Conference Series: Materials Science and Engineering 1193:012065 (MESIC 2021). doi:10.1088/1757-899X/1193/1/012065
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-3.0
+- read-copy: https://zaguan.unizar.es/record/108412/files/texto_completo.pdf (publisher version in the Zaragoza repository; local library/reference-standard-xct-macro-micro_albajez_2021.txt)
+- found: 2026-11-09 WebSearch "reference artefact polymer foam porosity X-ray CT calibration phantom" (result led to the Zaragoza record)
+- areas: P0-09, P0-06
+- summary: Full-paper version of the Zaragoza AM multi-feature reference standard (supersedes the euspen short paper
+  reference-standard-xct-contact-noncontact_albajez_2021). Reviews CT reference standards, then describes the design: four
+  corner spheres as datum, stairs, leaning walls, hollow cylinders and sinusoidal/roughness profiles, some hidden under
+  detachable covers so CMM and focus-variation microscope can calibrate them before CT; design rules from reference
+  instruments and from CT penetration (polymer wall thickness guidance tied to tube voltage).
+- concepts: detachable covers; hidden vs visible features; macro and micro geometry in one artefact; AM-made reference standard;
+  En comparison of two reference instruments; uncertainty components u_cal, u_p, u_b, u_r, u_res.
+- inputs/outputs: CMM and FVM measurements -> reference values with U (k=2) for later CT comparison.
+- materials/conditions: polymer AM prototype; spheres Ø12 mm at 57 and 40 mm spacing; profile Ra about 10-30 µm (as stated).
+- reported-results: Example 2.00 mm nominal feature: CMM 1.915 mm with U = 49.81 µm (k=2; probing contribution 24.87 µm dominant),
+  FVM 1.897 mm with U = 9.91 µm; En = 0.354 < 1. Sphere-distance deviations from nominal of the order of 55-100 µm as printed.
+- stated-limitations: CT measurements on several systems and other polymers or material combinations left for further work.
+- follow-up: CT results of the same artefact (not yet found).
 
 ## NMI and EMPIR/EMRP project outputs
 
@@ -176,6 +289,31 @@
   10.1117/12.2518108; 10.1088/0957-0233/22/3/035105 (Kumar 2011); 10.6028/jres.124.015 and 10.6028/jres.126.029 (Parts II, III);
   ASME B89.4.23-2020 itself belongs to P0-07.
 
+### interim-check-xct-performance_sato_2015
+- cite: Sato, O.; Fujimoto, H.; Osawa, S.; Abe, M.; Takatsuji, T. (2015). Simple interim check of measuring performance for X-ray computed tomography used as coordinate measuring system. International Journal of Automation Technology 9(5):525–529. doi:10.20965/ijat.2015.p0525
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-ND-4.0
+- read-copy: https://www.fujipress.jp/ijat/au/ijate000900050525/ (publisher PDF via the page's public download button; local library/interim-check-xct-performance_sato_2015.txt)
+- found: 2026-11-09 Crossref IJAT listing "computed tomography dimensional" (following Kat et al. IJAT lead in advanct-final-publishable-report_euramet_2021)
+- areas: P0-09, P0-07, P1-03
+- summary: NMIJ interim-check concept for CT, transferred from CMM daily checks: a calibrated multi-sphere artefact is scanned,
+  and a single homogeneous transform between calibrated and measured sphere centres (least squares) gives three scale errors
+  and three orthogonality errors of the CT measurement volume; repeated over time it tracks stability of the CT "frame".
+  Notes that with CT the number of features does not change scan time, so redundant artefacts cost nothing extra.
+- concepts: interim check (中間点検); affine/linear transform of measurement volume; scale error x_Tx; squareness error x_Wy;
+  unit cylinder -> truncated oblique cone deformation model; redundancy artefact.
+- inputs/outputs: CT and CMM sphere-centre coordinates -> 3x3 matrix -> six error parameters per check.
+- materials/conditions: artefact φ104 mm x 45 mm of low-CTE ceramic (stated CTE 0.0e-6/K ± 0.5e-8/K) with 25 spheres of 5 mm;
+  reference coordinates from a high-precision CMM; CT at 160 kV, 50 µA, 121.2 µm voxel, 1200 views, 20 ± 1 °C, 1700 s per test.
+- reported-results: Seven checks in two weeks detected variations in all six errors; scale errors changed and their ratios
+  were not constant (voxel aspect changed); the X-Z orthogonality error changed most, attributed to pitch error of the X linear
+  stage; deformation was not axisymmetric although the architecture is.
+- stated-limitations: Linear transform covers only dominant errors; not a full performance verification.
+- implementations-mentioned: commercial CT, CMM and analysis software named as used (fact only).
+- follow-up: Kiekens et al. 2010 ISMQC test object; Furutani et al. 2013 CMM daily-check artefact comparison.
+
 ## Multi-sphere standards (sphere forests, ball plates, tetrahedra, ball bars)
 
 ### dimensional-xct-development_fujimoto_2015
@@ -227,6 +365,33 @@
 - stated-limitations: the workarounds apply to performance verification only, not to normal measurement conditions;
   optimal threshold selection remains open.
 - follow-up: Lifton et al. 2013 reference workpiece for voxel-size correction (10.1117/12.2020916); 10.1016/j.cirpj.2014.04.002 (substitution method).
+
+### xct-dimensional-cultural-heritage_vigorelli_2023
+- cite: Vigorelli, L. (2023). Dimensional measurements with X-ray computed tomography and application to cultural heritage. PhD thesis, Politecnico di Torino. hdl:11583/2981490
+- lang: en
+- type: thesis-phd
+- tier: T2
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://iris.polito.it/bitstream/11583/2981490/2/conv_phd_thesis_vigorelli_luisa_def.pdf (thesis repository; local library/xct-dimensional-cultural-heritage_vigorelli_2023.txt)
+- found: 2026-11-09 OpenAlex "ball bar computed tomography length measurement error carbon fibre" (is_oa:true); also a P0-08 seed lead
+- areas: P0-09, P0-07
+- summary: Ch. 3-4 build and use two low-cost calibration objects on a custom (non-commercial) laboratory CT: a carbon-fibre ball
+  bar with two alumina spheres and a CT ball plate after the DTU design (5 x 5 alumina spheres, 5 mm, 10 mm pitch, glued into
+  concave seats on a carbon-fibre plate, copper-wire marker at sphere A), calibrated by fringe-projection optical scanning.
+  The ball plate's 300 centre-to-centre distances give a scale correction factor (voxel size, source-object distance); tests
+  cover projections, orientation, focal spot, voltage, magnification and repeat scans over four months, and the correction is
+  then applied to objects with diameters and lengths (a toy brick, a flute), where it works less well than for sphere distances.
+- concepts: ball bar; CT ball plate; centre-to-centre (C-C) distances; scale-correction factor f_c; corrected voxel size and SOD;
+  En compatibility before/after correction; calibration before and after scan; threshold-independent vs threshold-dependent features.
+- inputs/outputs: calibrated C-C distances + CT data -> correction factors -> corrected measurements on samples.
+- materials/conditions: alumina spheres on CFRP; optical reference with stated σ = ±0.002 mm; ball-bar C-C 35.040 ± 0.002 mm;
+  voxel about 45 µm in the time-series test.
+- reported-results: Correction factor drifted from 1.0003 to 0.9982 (3 months) and 0.9931 (4 months) ± 0.0003, with corrected
+  voxel size 45.06 -> 44.97 -> 44.75 µm; after correction deviations centred on zero and almost all En < 1. On real objects,
+  deviations of diameters and lengths after correction had mixed signs, attributed to threshold dependence, analysis software
+  not built for metrology and different reference instruments.
+- stated-limitations: Optical (not tactile) calibration of the spheres; custom system; general-purpose analysis software.
+- implementations-mentioned: commercial analysis and optical scanning software named as used (fact only; internals not recorded).
 
 ## Geometry-calibration reference objects
 
@@ -311,6 +476,30 @@
   CMM force-vector normals deviated up to 25° from true normals in a cited study.
 - stated-limitations: matching CT and tactile data on rough surfaces needs further work (morphological filtering of probes).
 
+### detector-distortion-reference-xct_kajima_2014
+- cite: Kajima, M.; Fujimoto, H.; Watanabe, T.; Abe, M.; Takatsuji, T. (2014). 画像測定機によるX線CT装置用検出器画像ひずみ基準器の評価 [Evaluation of a reference for X-ray CT detector distortion using a CMM with an imaging probing system]. Proceedings of the JSPE Spring Meeting 2014, paper A46, pp. 59–60. doi:10.11522/pscjspe.2014S.0_59
+- title-orig: 画像測定機によるX線CT装置用検出器画像ひずみ基準器の評価
+- lang: ja
+- type: conference
+- tier: T3
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/pscjspe/2014S/0/2014S_59/_pdf (publisher version; local library/detector-distortion-reference-xct_kajima_2014.txt)
+- found: 2026-11-09 J-STAGE API "産業用X線CT 測定精度"
+- areas: P0-09, P1-03
+- summary: Calibration of a 2D hole-grid plate for evaluating flat-panel detector image distortion: 81 holes of about 1 mm
+  diameter at 5 mm pitch in a 50 x 50 x 4 mm plate of tungsten bonded to aluminium. Hole centres measured on an optical
+  (imaging-probe) CMM, spiral in-and-out path, six round trips, four-orientation (90° steps) multi-step method, scale
+  corrected against a laser-interferometer-calibrated line scale.
+- concepts: 画像ひずみ基準器 (image-distortion reference); multi-step (four-orientation) method; reversal; scale correction; edge detection on metal.
+- inputs/outputs: plate -> calibrated 2D hole-centre coordinates and uncertainty.
+- materials/conditions: tungsten/aluminium laminate; imaging CMM at 2.5x; no thermal correction (included in uncertainty).
+- reported-results: Largest deviation from nominal hole positions 13 µm; expanded uncertainty 5 µm (k=2); repeatability 1.38 µm
+  versus 0.09 µm stage repeatability on a glass sample; dominant contributors are re-setting reproducibility and edge detection
+  on the machined metal edges; scale-correction uncertainty about 0.04 µm at 40 mm.
+- stated-limitations: Edge quality of metal holes limits the calibration.
+- implementations-mentioned: commercial imaging CMM and its fitting software named as used (fact only).
+- follow-up: compare radiographic-scale-calibration-validation_neuschaeferrube_2022 (Invar hole foils).
+
 ## Hole plates, step gauges and plane-parallel artefacts
 
 ### magnification-dependent-mpe-ct_villarragagomez_2017
@@ -358,27 +547,127 @@
   length errors after scale correction larger at the detector border position than at the centre (plots, ±20 µm scale).
 - stated-limitations: first tests only; further use planned to quantify errors in the CT volume.
 
-### reference-standard-xct-contact-noncontact_albajez_2021
-- cite: Albajez, J. A.; Nuño, S.; Díaz-Pérez, L. C.; Jiménez, R.; Yagüe-Fabra, J. A. (2021). Design of a reference standard for X-ray CT and other contact and non-contact metrological instruments. Proceedings of euspen's 21st International Conference & Exhibition, Copenhagen, June 2021 (paper ICE21121).
+### xct-accuracy-evaluation-standardization_fujimoto_2016
+- cite: Fujimoto, H.; Sato, O.; Sato, M.; Kishi, T. (2016). X線CT装置の精度評価法標準化と高度化 [Development of X-ray CT system for dimensional metrology and standardization of accuracy evaluation method]. Journal of the Japan Society for Precision Engineering 82(6):502–505. doi:10.2493/jjspe.82.502
+- title-orig: X線CT装置の精度評価法標準化と高度化
+- lang: ja
+- type: journal
+- tier: T1
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe/82/6/82_502/_pdf (publisher version; local library/xct-accuracy-evaluation-standardization_fujimoto_2016.txt)
+- found: 2026-11-09 J-STAGE API "X線CT 寸法 ゲージ"
+- areas: P0-09, P0-07
+- summary: NMIJ/AIST feature article (two co-authors from a CT manufacturer) on the four test types then discussed in
+  ISO/TC 213/WG 10 (provisional names) and the gauge used for each: P test (probing) with a SiN reference sphere;
+  E test (material-independent length error) with a multi-ruby-sphere gauge pre-measured on a tactile CMM;
+  M test (material-influence length error) with an aluminium step cylinder (five outer diameters, one inner diameter)
+  comparing inner and outer diameter errors per step; EM test (length error including material) with an aluminium plate
+  with multiple cylindrical holes measured uni- and bi-directionally in several directions (noted as combining E and M).
+  Results on an NMIJ prototype dimensional CT are given before and after corrections; the correction methods are
+  described only in outline and are not recorded here (§ 4.3 caution).
+- concepts: P テスト / E テスト / M テスト / EM テスト (provisional WG 10 test names); 標準球 (reference sphere); 段付き円筒ゲージ
+  (step-cylinder gauge); 穴空き平板ゲージ (hole-plate gauge); 偽凹凸 (spurious form from focal-spot motion); dUni, dBi(OUT), dBi(IN).
+- inputs/outputs: CT scans of the four gauges -> form deviation, length errors vs length, inner/outer diameter errors per step.
+- materials/conditions: SiN sphere; ruby spheres; Al step cylinder; Al hole plate; prototype with temperature control.
+- reported-results: E-test repeatability ±1 µm over six repeats (spheres up to about 120 mm apart); before/after correction:
+  P-test maximum form 2.72 -> 0.84 µm, E test about ±7 -> ±2 µm, M test about ±40 -> ±20 µm with inner/outer split
+  attributed mainly to polychromatic spectrum, EM test about ±100 -> ±40 µm. Authors note that a non-dimensional CT can also
+  give accuracy-assured measurements using traceably calibrated gauges and a standard procedure.
+- stated-limitations: Test names and content provisional; standard expected to take several more years.
+- follow-up: Abe, Fujimoto, Takatsuji, Gonda, Osawa (2013) 非破壊検査 62(1) guideline review; JIS B 7442:2013 (CT terminology; P0-07).
+
+### gauges-industrial-xct-evaluation_osawa_2011
+- cite: Osawa, S.; Fujimoto, H.; Sato, O.; Takatsuji, T. (2011). 産業用X線CT装置の幾何形状計測精度検証のための基準器開発 [Development of gauges used for evaluation of dimension measurement capability of industrial X-ray CT systems]. Proceedings of the JSPE Spring Meeting 2011, paper K02, pp. 795–796. doi:10.11522/pscjspe.2011S.0.795.0
+- title-orig: 産業用X線CT装置の幾何形状計測精度検証のための基準器開発
+- lang: ja
+- type: conference
+- tier: T3
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/pscjspe/2011S/0/2011S_0_795/_pdf (publisher version, 2-page meeting paper; local library/gauges-industrial-xct-evaluation_osawa_2011.txt)
+- found: 2026-11-09 J-STAGE API "X線CT 寸法 ゲージ"
+- areas: P0-09
+- summary: Notes that the draft VDI/VDE 2630 tests (sphere probing, length standards, optional step cylinder) hardly test
+  internal-feature measurement, and proposes an internal-feature gauge: precisely machined beryllium cylinders embedded in
+  epoxy, so the low-attenuation beryllium appears as a void of known, pre-calibrated shape inside the body.
+  For high-energy CT, the same concept is proposed with beryllium inserts cast into a low-melting metal such as aluminium.
+- concepts: 内部評価用基準器 (gauge for internal measurement); 埋め込み (embedded insert as virtual void); ファントム (phantom);
+  フォレストゲージ (forest gauge); ボールバー; ステップシリンダ.
+- inputs/outputs: pre-measured insert geometry -> CT measurement of the apparent void.
+- materials/conditions: beryllium (Z = 4, hcp, CTE about 11.3e-6/K, melting point 1287 °C) in epoxy; aluminium-cast variant proposed.
+- reported-results: CT reconstruction showed the beryllium cylinders distinguishable inside the epoxy body; no dimensional results given.
+- stated-limitations: Short meeting paper; feasibility only.
+- follow-up: heavy-metal / high-energy artefact lead (aluminium-cast beryllium-insert concept).
+
+### material-dependent-xct-errors_matsuzaki_2015
+- cite: Matsuzaki, K.; Sato, O.; Fujimoto, H.; Abe, M.; Takatsuji, T. (2015). 幾何形状計測用X線CTにおける試料材質由来の寸法測定誤差に関する研究 [Detecting measurement error caused by object material for dimensional X-ray CT]. Proceedings of the JSPE Autumn Meeting 2015, paper B68, pp. 139–140. doi:10.11522/pscjspe.2015A.0_139
+- title-orig: 幾何形状計測用X線CTにおける試料材質由来の寸法測定誤差に関する研究
+- lang: ja
+- type: conference
+- tier: T3
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/pscjspe/2015A/0/2015A_139/_pdf (publisher version; local library/material-dependent-xct-errors_matsuzaki_2015.txt)
+- found: 2026-11-09 J-STAGE API "X線CT 寸法 ゲージ"
+- areas: P0-09, P0-07, P0-08
+- summary: Tests the two gauges proposed in WG 10 for material influence, an aluminium step cylinder (max. outer diameter
+  60 mm) and a 48 x 48 mm hole plate, both CMM-calibrated, with bi-directional lengths in seven directions (after the
+  ISO 10360-2 seven-direction scheme and a published hole-plate protocol). Uses a "representative point" (from ISO 10360-8)
+  to reduce surface noise in single-point probing on CT data. Cites a proposed error model E = a + b*l + c + d*L with
+  measured length l and penetration length L.
+- concepts: material influence; penetration length (透過長さ); representative point (代表点); bi-directional length; seven directions.
+- inputs/outputs: CT data of calibrated gauges -> bi-directional length errors per direction.
+- materials/conditions: aluminium gauges; laboratory CT system previously shown to have 5 µm sphere-distance error and 2 µm repeatability.
+- reported-results: Step cylinder: material influence detectable as a difference between inner- and outer-diameter errors.
+  Hole plate: not detectable in this set-up, because penetration length did not vary.
+- stated-limitations: Procedure and gauge (material, size, shape) need improvement to detect material influence.
+- follow-up: Bartscher, Sato, Härtig, Neuschaefer-Rube (2014) hole-plate protocol (MST 25:064013, closed); rotation-asymmetric-gauge-xct_matsuzaki_2016.
+
+### bidirectional-measurement-material-xct_matsuzaki_2017
+- cite: Matsuzaki, K.; Sato, O.; Fujimoto, H.; Abe, M.; Takatsuji, T. (2017). A study of mechanism of bi-directional measurement influenced by material on dimensional measurement using X-ray CT. International Journal of Automation Technology 11(5):707–714. doi:10.20965/ijat.2017.p0707
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-ND-4.0
+- read-copy: https://www.fujipress.jp/ijat/au/ijate001100050707/ (publisher PDF via the page's public download button; local library/bidirectional-measurement-material-xct_matsuzaki_2017.txt)
+- found: 2026-11-09 Crossref IJAT listing "computed tomography dimensional"
+- areas: P0-09, P0-08, P0-07
+- summary: Journal version of the NMIJ JSPE meeting work on material influence (supersedes rotation-asymmetric-gauge-xct_matsuzaki_2016).
+  Hypothesis: the gap between uni- and bi-directional length errors on a hole plate is caused mainly by local form errors of
+  the small features (holes), which are dominated by beam hardening and correlate with penetration length perpendicular to the
+  measurement direction. Tested with CT scans of a CMM-calibrated hole plate and with simulations (BAM aRTist, polychromatic
+  160 kV vs monochromatic 80 kV, with and without scatter), evaluated in the same analysis chain.
+- concepts: material influence; uni- vs bi-directional length; local form error of small features; penetration length;
+  rotationally asymmetric gauge; simulation-based attribution (beam hardening vs scatter).
+- inputs/outputs: real and simulated CT data of a hole plate -> form errors per hole vs location and pose.
+- materials/conditions: aluminium hole plate calibrated by tactile CMM; 160 kV.
+- reported-results: Uni/bi difference traced to local form errors of the holes; beam hardening dominant; scatter insignificant
+  by comparison; size features (inner cylinder diameters) correlate with penetration-length direction.
+  Concludes that material-induced length error is best evaluated through form errors of small features in a rotationally
+  asymmetric gauge whose penetration length varies with projection angle.
+- stated-limitations: Single gauge material and spectrum; simulation with point source.
+- implementations-mentioned: aRTist (BAM simulation software, named); commercial analysis software named as used (fact only).
+- follow-up: Matsuzaki et al. 2015 MATADOR "Comparison of accuracy verification method for X-ray CT"; Tan et al. beam-hardening correction (KU Leuven).
+
+### xct-performance-observations-holeplate_corcoran_2016
+- cite: Corcoran, H. C.; Brown, S. B.; Robson, S.; Speller, R. D.; McCarthy, M. B. (2016). Observations on the performance of X-ray computed tomography for dimensional metrology. International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences XLI-B5:25–31 (XXIII ISPRS Congress). doi:10.5194/isprsarchives-XLI-B5-25-2016
 - lang: en
 - type: conference
 - tier: T2
-- copyright: FR
-- read-copy: https://www.euspen.eu/knowledge-base/ICE21121.pdf (publisher, free download)
-- found: 2026-11-08 WebSearch "site:euspen.eu knowledge-base computed tomography reference artefact calibration sphere"
-- areas: P0-09
-- summary: University of Zaragoza design of an additively manufactured, multi-feature reference standard with detachable
-  covers so internal features can be calibrated by CMM and focus-variation microscope (FVM) and then measured by CT, for
-  substitution-method uncertainty of macro and micro features and roughness in visible and hidden regions.
-  Short state-of-the-art table of CT standards (Padova spheres on CFRP, Padova removable Al cylinders, Nottingham polymer
-  cube with spheres, Huddersfield Ti6Al4V roughness profiles).
-- concepts: detachable parts for calibration access; design for AM without overhangs (no supports); four corner spheres as
-  datum; stepped stairs (2 and 4 mm), leaning walls, sinusoidal profile for roughness; design constraints from reference
-  instruments (1 mm stylus radius access; 17.5 mm working distance at 10x); calibration before and after CT for stability.
-- materials/conditions: about 70 x 50 x 30 mm; spheres Ø12 mm at 57 and 40 mm spacing; hollow cylinders Øi 6/8 mm;
-  first prototype printed by material jetting (PolyJet; polymer).
-- reported-results: CMM and FVM results and uncertainties agreed on common features (no numbers given in the short paper).
-- stated-limitations: prototype stage; CT measurements not reported.
+- copyright: OL:CC-BY-3.0
+- read-copy: https://isprs-archives.copernicus.org/articles/XLI-B5/25/2016/isprs-archives-XLI-B5-25-2016.pdf (publisher version; local library/xct-performance-observations-holeplate_corcoran_2016.txt)
+- found: 2026-11-09 OpenAlex "ball bar computed tomography length measurement error carbon fibre" (is_oa:true)
+- areas: P0-09, P0-08
+- summary: UCL/NPL study using an NPL-made aluminium hole plate (48 x 48 x 8 mm, holes of 2 mm nominal radius, after the PTB
+  design) calibrated on a tactile CMM, scanned at 0°, 45° and 90° in a carbon-fibre frame on a plastic disk that also carried a
+  calibrated ball bar of about 85.5 mm for scale. Compares uni- and bi-directional lengths, cylinder radii, fit-point
+  deviations and cylindricity across orientations as a function of penetrated material.
+- concepts: hole plate orientation; penetration length; co-scanned ball bar for scale; systematic (scale) vs random errors;
+  uni- vs bi-directional spread.
+- inputs/outputs: CT scans in three orientations -> deviations from CMM calibration.
+- materials/conditions: aluminium hole plate; CMM with MPE (1.2 + L/400) µm used for calibration.
+- reported-results: Spread larger at 0° than at 45° or 90°; bi-directional standard deviations about an order of magnitude
+  larger than uni-directional; noise appears to depend on the amount of material traversed; scaling corrigible, radius variation not.
+- stated-limitations: Random errors not yet characterised; one artefact type.
+- follow-up: Bartscher et al. 2014 hole-plate design (MST 25:064013, closed).
 
 ## Calibration practice for classical CMM artefacts (NMI key comparisons)
 
@@ -453,6 +742,29 @@
 - follow-up: ccl-k5-step-gauge-ball-bar-comparison_jusko_2009 (CCL-K5 degrees-of-equivalence tables, downloaded: 1020 mm step
   gauge with 51 steps, steel and Super Invar ball bars 400/800 mm); EURAMET project 1547 (610 mm step gauges, 2022-2023).
 
+### dimensional-xct-accuracy-survey_matsuzaki_2017
+- cite: Matsuzaki, K. (2017). 計測用X線CTの高精度化に関する調査研究 [A survey on improving accuracy of dimensional X-ray computed tomography]. 計測と制御 (Journal of the Society of Instrument and Control Engineers) 56(9):709–714. doi:10.11499/sicejl.56.709
+- title-orig: 計測用X線CTの高精度化に関する調査研究
+- lang: ja
+- type: journal
+- tier: T2
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/sicejl/56/9/56_709/_pdf (publisher version; local library/dimensional-xct-accuracy-survey_matsuzaki_2017.txt)
+- found: 2026-11-09 J-STAGE API "X線CT 寸法 ゲージ"
+- areas: P0-09, P0-07, P0-08
+- summary: NMIJ survey (re-edited from an AIST metrology report, 2016) comparing tactile, optical and CT coordinate
+  measurement, CT error sources in eight groups, research at PTB, Fraunhofer (XXL-CT), NPL, NIST, SIMTech, KITECH, and
+  standardisation (ISO 10360-11 draft, JIS B 7442 terminology). For this area: describes the planned calibration-service model,
+  in which NMIJ assigns calibrated values (e.g. sphere distances) to gauges held by calibration laboratories, and notes that
+  internal features cannot be calibrated with tactile CMMs, so a dimensional CT at the NMI would be needed to supply them.
+  Also notes NMIJ work (2013-2015) with a manufacturer on a high-energy, high-resolution dimensional CT for large parts.
+- concepts: 標準供給 (dissemination of standards); 校正事業者 (calibration laboratory); traceability of internal features;
+  high-energy CT (MeV sources, focal-spot growth, detectors, shielding).
+- inputs/outputs: survey.
+- reported-results: None new; states that no country then disseminated CT dimensional standards.
+- stated-limitations: Survey as of 2016-2017.
+- follow-up: AIST 計量標準報告 9(3):311-321 (2016) original report.
+
 ## Structural-resolution and image-quality reference objects
 
 ### structural-resolution-frequency-response_flessner_2014
@@ -477,6 +789,65 @@
   magnification, focal spot and detector unsharpness shape the curve; frame averaging affects noise only (as stated).
 - stated-limitations: prototype lacks fine structures; a standard with much smaller features and a more uniform frequency
   spectrum is needed.
+
+### xct-coordinate-metrology-industrial_zanini_2017
+- cite: Zanini, F. (2017). X-ray computed tomography for coordinate metrology and industrial applications. PhD thesis, Università degli Studi di Padova (supervisor S. Carmignato). hdl:11577/3425370
+- lang: en
+- type: thesis-phd
+- tier: T2
+- copyright: FR
+- read-copy: https://www.research.unipd.it/retrieve/e14fb26f-b64a-3de1-e053-1705fe0ac030/zanini_filippo_tesi.pdf (thesis repository, "all rights reserved unless otherwise stated"; local library/xct-coordinate-metrology-industrial_zanini_2017.txt)
+- found: 2026-11-09 OpenAlex forward cites of Léonard 2014 (W2044541573), is_oa:true
+- areas: P0-09, P0-07, P0-08, P1-03
+- summary: Thesis on CT traceability with three artefact-related parts.
+  Ch. 3.4 reviews reference objects (sphere objects, calotte plate/cube, fibre gauge, cactus step gauge, pan flute gauge,
+  step cylinder, step wedge, freeform cylinder head, two-trajectory geometry object, internal-defect porosity cylinder).
+  Ch. 4 reports Padova's contribution to the ISO TC 213 WG 10 test survey on material influence for the future ISO 10360-11:
+  an uncalibrated PTB aluminium hole plate (48 x 48 x 8 mm) compared with the calibrated DTU CT ball plate of similar size.
+  Ch. 5 describes the "hourglass" structural-resolution standard (two touching equal spheres) with an extended evaluation
+  (multiple heights/diameters of the blurred contact zone), plus a focal-spot drift test and a focal-spot size method that
+  matches measured and simulated MTF of a tungsten edge, validated with a JIMA slit chart.
+- concepts: hourglass standard; metrological structural resolution (MSR) per VDI/VDE 2617-13 / 2630-1.3 sense; contact-zone
+  diameter d and height h; uni- vs bi-directional length; Feldkamp (cone-beam) effect; added-material block test;
+  focal-spot drift; MTF from edge spread function; JIMA RT RC-05 chart; tungsten cutting edge.
+- inputs/outputs: CT scans of hole plate (three poses), ball plate, hourglass pairs -> length deviations, MSR values, focal-spot size.
+- materials/conditions: hole plate Al, scanned at 199 kV with 0.5 mm Cu filter, 36 µm voxel; ball plate 140 kV, 36 µm voxel;
+  hourglass standards from 8 mm alumina, ruby and borosilicate spheres, sphere diameters and form calibrated on a tactile CMM
+  with stated calibration uncertainty 1.5 µm; tungsten edge 0.25 mm thick.
+- reported-results: Ball-plate sphere-distance errors were within the manufacturer's MPE for the system tested.
+  Hole plate: pose change (vertical vs 45° tilt) changed lengths significantly; adding a 10 mm aluminium block over half the
+  plate did not visibly change variability; bi-directional lengths varied more than uni-directional ones; cone-beam effect
+  strongest on vertical bi-directional lengths; the two beam-hardening presets visibly changed bi-directional results.
+  Hourglass: low-pass filtering improves probing errors on the two spheres while worsening MSR (shown with a median filter).
+- stated-limitations: Hole plate was uncalibrated, so only differences between configurations were assessed;
+  single CT system; no ISO test for MSR existed at the time.
+- implementations-mentioned: Commercial reconstruction and analysis software named as used (fact only); MTF evaluation in Matlab after Samei et al.
+- follow-up: [95] earlier hourglass paper; [52]-[53] PTB calotte plate/cube; [56] Cho et al. two-trajectory geometry object;
+  [57] Hermanek internal-defect porosity cylinder; ISO TC 213 WG 10 material-influence survey (Bartscher 2016, blocked).
+
+### interface-structural-resolution-simulation_busch_2023
+- cite: Busch, M.; Hausotte, T. (2023). Simulation-based investigation of the metrological interface structural resolution capability of X-ray computed tomography scanners. Journal of Sensors and Sensor Systems 12:1–8. doi:10.5194/jsss-12-1-2023
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://jsss.copernicus.org/articles/12/1/2023/jsss-12-1-2023.pdf (publisher version; local library/interface-structural-resolution-simulation_busch_2023.txt)
+- found: 2026-11-09 OpenAlex "reference artefact X-ray computed tomography calibration" (is_oa:true, from 2023)
+- areas: P0-09, P0-07
+- summary: FAU design and simulation study of a test specimen for interface structural resolution (ISR; detectability of two
+  facing surfaces after segmentation), for which the authors note no agreed specimen, measurand or method exists.
+  The aluminium specimen is a 15 mm diameter, 2.5 mm high cylinder (shape as recommended for CT specimens in ISO 15708-2) with
+  through-bores in pairs whose wall gap equals the bore diameter, sized after the duplex-wire image-quality indicator of
+  ISO 19232-5 and placed on circles of 6, 9.5 and 13 mm; repeated identical features stabilise the result over a larger volume.
+  Evaluation uses mean and extreme grey values along profiles between bores in simulated reconstructions.
+- concepts: interface structural resolution; borehole pair standard; duplex-wire analogy; grey-value profile between features;
+  ISO50 threshold; assured vs possible detectability; threshold interval.
+- inputs/outputs: simulated CT volumes of the specimen -> detectability per bore size and threshold.
+- materials/conditions: aluminium specimen (simulated).
+- reported-results: Geometrical detectability of surface and interface can be extended by choosing the segmentation threshold
+  within a defined interval; results separate assured from possible detectability, and the ISO50 threshold case.
+- stated-limitations: Simulation only; physical specimen and experiments to follow.
+- follow-up: ISO 19232-2/-5 and ISO 15708-2 (P0-07 standards); VDI/VDE 2617-13 sphere-based structural resolution.
 
 ## Porosity and defect reference objects (physical and virtual)
 
@@ -526,6 +897,51 @@
   476 defects, 0.37 % porosity (as stated).
 - stated-limitations: spherical pores only; digital twin needs more complex defect shapes.
 - implementations-mentioned: FreeCAD 0.17 Python API; aRTist 2.0 (BAM); commercial reconstruction and analysis software (facts only).
+
+### am-artifact-unfused-powder-ct_tawfik_2020
+- cite: Tawfik, A.; Bills, P.; Blunt, L.; Racasan, R. (2020). Development of an additive manufactured artifact to characterize unfused powder using computed tomography. International Journal of Automation Technology 14(3):439–446. doi:10.20965/ijat.2020.p0439
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-ND-4.0
+- read-copy: https://www.fujipress.jp/ijat/au/ijate001400030439/ (publisher PDF via the page's public download button; local library/am-artifact-unfused-powder-ct_tawfik_2020.txt)
+- found: 2026-11-09 Crossref IJAT listing "computed tomography dimensional"
+- areas: P0-09, P0-10
+- summary: EBM Ti6Al4V artefact (6 mm round bar) with designed internal features of 50-1400 µm, some empty and some holding
+  unfused powder, to test whether CT can tell voids from unfused powder at different voxel sizes. Feature diameters and depths
+  were characterised by focus-variation microscopy before closing (or on open features) and compared with CT.
+- concepts: unfused-powder artefact; designed internal defects; void vs entrapped powder; grey-value classes (solid, semi-fused, unfused).
+- inputs/outputs: CT scans at several voxel sizes -> defect sizes and grey values vs microscope reference.
+- materials/conditions: Ti6Al4V powder 45-100 µm; voxel sizes 7, 38, 75 µm (as stated).
+- reported-results: At 7 µm voxel, results within 2 % of the microscope; at 75 µm within 15 % for large defects and micro
+  defects not detectable; grey values of solid, semi-fused and unfused material distinct; authors propose scanning at about
+  38 µm to locate defects then confirming at high magnification.
+- stated-limitations: Large parts cannot reach 38 µm voxels without sectioning; single material and process.
+- implementations-mentioned: commercial CT and microscope named as used (fact only).
+
+### porosity-reference-object-xct_hermanek_2016
+- cite: Hermanek, P.; Carmignato, S. (2016). Reference object for evaluating the accuracy of porosity measurements by X-ray computed tomography. Case Studies in Nondestructive Testing and Evaluation 6:122–127. doi:10.1016/j.csndt.2016.05.003
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://www.research.unipd.it/retrieve/e14fb26e-7ac5-3de1-e053-1705fe0ac030/2016_CSNDT_Hermanek-Carmignato.pdf (publisher version, Padova repository, open access; local library/porosity-reference-object-xct_hermanek_2016.txt)
+- found: 2026-11-09 WebSearch "reference artefact polymer foam porosity X-ray CT calibration phantom" and dewulf 2022 refs [117]/[119]
+- areas: P0-09, P0-10, P0-06
+- summary: Primary paper of the dismountable aluminium porosity reference object summarised in hermanek 2017: a cylindrical
+  body with four cylindrical inserts (pins) whose faces carry micro-milled hemispherical calottes; assembled, the calottes
+  become closed internal "pores" whose diameters and depths were calibrated optically while the object was open.
+  CT diameter and depth errors were studied with a design of experiments over voltage and current.
+- concepts: artificial internal defects; dismountable configuration; hemispherical calottes; DoE on CT settings; diameter D and depth Z measurands.
+- inputs/outputs: calibrated calotte diameters/depths -> CT errors and repeatability vs voltage/current.
+- materials/conditions: aluminium; 72 defects of 100-500 µm (18 per pin); calibration by two optical systems with expanded
+  uncertainty 1.8-2.5 µm; CT 130-175 kV, 30-45 µA (focal spot kept ≤ 3 µm), 11 µm voxel, 0.25 mm Cu filter.
+- reported-results: With optimal voltage/current, errors below 5 µm for diameters and below 3 µm for depths; repeatability
+  standard deviation below 2.5 µm; defects of 100-200 µm harder, with error growing quickly for the smallest.
+- stated-limitations: Diameter/depth only apply to regular artificial shapes; volume measurands proposed for further work;
+  small-defect errors may stem from resolution or calibration uncertainty. (dewulf 2022 records a published criticism that such
+  calottes do not represent AM pore shapes.)
+- implementations-mentioned: commercial CT and analysis software named as used (fact only).
 
 ## Materials and long-term stability of artefacts
 
@@ -644,3 +1060,57 @@
   sphere affected about 0.6 % of the hemisphere area and is excluded by the D95% dispersion measure (as stated).
 - stated-limitations: slides; numbers shown graphically.
 
+### sphere-diameter-calibration-micro-cmm_kondo_2022
+- cite: Kondo, Y. (2022). µ-CMMを用いた球の直径校正 [Sphere diameter measurement using a micro-coordinate measuring machine]. Journal of the Japan Society for Precision Engineering 88(9):673–677. doi:10.2493/jjspe.88.673
+- title-orig: µ-CMMを用いた球の直径校正
+- lang: ja
+- type: journal
+- tier: T1
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe/88/9/88_673/_pdf (publisher version, J-STAGE; local library/sphere-diameter-calibration-micro-cmm_kondo_2022.txt)
+- found: 2026-11-09 OpenAlex search "sphere diameter calibration interferometer" (is_oa:true) — scope addition "calibration of the spheres themselves"
+- areas: P0-09, P0-12
+- summary: Short NMIJ/AIST feature article (in Japanese) surveying how NMIs calibrate sphere diameters and describing AIST's
+  two-point-diameter route with a micro-CMM. Methods surveyed: PTB and NMIJ sphere interferometers for the 94 mm Avogadro
+  silicon spheres (about 1 nm, not usable for small reference spheres); Abbe-type universal length machines (0.1-0.2 µm);
+  an industrial vacuum-interferometer diameter machine with 0.7 N gauging force and Hertz correction (74 nm, k=2);
+  NIST's low-force sphere-diameter interferometer (below 10 nm, k=2, bare spheres only); METAS µ-CMM with three-sphere
+  self-calibration (KCDB CMC 40-78 nm for 2-45 mm spheres, k=2). AIST route: calibrate the µ-CMM probe radius on a
+  low-expansion ceramic gauge block measured by a double-sided interferometer (no wringing) with an AFM roughness
+  correction between optical and mechanical surface, then measure the mean two-point diameter at the equator by cross scans.
+- concepts: 二点直径 (two-point diameter); 平均二点直径 (mean two-point diameter); 基準球 (reference sphere); 球直径干渉計 (sphere
+  diameter interferometer); 両面干渉計 (double-sided interferometer); 三球法 (three-sphere method); ヘルツの弾性変形 (Hertzian
+  deformation); optical vs mechanical length (surface-roughness correction); phase change on reflection; JCSS.
+- inputs/outputs: sphere with shaft or bare sphere -> calibrated mean two-point diameter with uncertainty.
+- materials/conditions: probe radius 0.5 mm, contact force 0.3 mN; reference gauge block 30 mm low-expansion ceramic; AFM
+  roughness corrections 10-30 nm on special blocks, 30-50 nm measured on a commercial grade-K zirconia block.
+- reported-results: Two-point diameter calibrated with 21 nm (k=2) in the example; probe radii from different blocks agree
+  within 10 nm; the largest contributor is the probe calibration, chiefly the gauge-block roughness correction.
+- stated-limitations: Sphere interferometers for Avogadro spheres cannot take 1-30 mm reference spheres; NIST interferometer
+  suited to bare spheres only; three-sphere method hard to apply to commercial µ-CMM probes.
+- implementations-mentioned: commercial µ-CMM named as the instrument used (fact only).
+- follow-up: ref 14 (AIST two-point diameter system paper); ref 12 (NIST sphere-diameter interferometer); ref 13 (METAS µ-CMM);
+  10.1088/1681-7575/ac579e (NMIJ two-point diameter, Metrologia 2022, iopscience BW).
+
+### temperature-induced-errors-xct_katic_2020
+- cite: Katić, M.; Ferdelji, N.; Šestan, D. (2020). Investigation of temperature-induced errors in XCT metrology. International Journal of Automation Technology 14(3):484–490. doi:10.20965/ijat.2020.p0484
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-ND-4.0
+- read-copy: https://www.fujipress.jp/ijat/au/ijate001400030484/ (publisher PDF via the page's public download button; local library/temperature-induced-errors-xct_katic_2020.txt)
+- found: 2026-11-09 OpenAlex forward cites of Fujimoto 2015 (W2572752361), is_oa:true
+- areas: P0-09, P0-07, P0-08
+- summary: Thermal behaviour of a water-cooled industrial CT cabinet, with artefacts used as thermal and drift references:
+  a short carbon-fibre ball bar (two spheres) with a thermistor in contact, scanned at 5 W and 45 W to see magnification
+  change from heating; and sequential 2D radiographs of a 100 µm precision sphere mounted near the source to track the focal
+  spot through warm-up and cool-down. Sphere-to-sphere distance is used instead of diameters to avoid power-dependent edge effects.
+- concepts: thermal drift; focal-spot displacement; CFRP ball bar as thermally inert length; sphere-centre tracking in radiographs;
+  cabinet temperature sensors (source, detector, fan, cabinet centre, object).
+- inputs/outputs: temperatures + radiographs / CT lengths -> focal-spot displacement and length change vs power and time.
+- materials/conditions: carbon-fibre ball bar (low effective CTE, assumed length-stable); 100 µm sphere; 40-45 W and 5 W source power.
+- reported-results: Focal-spot position moved about 35 µm during warm-up, mostly in one direction and strongly correlated
+  with source temperature (pixel displacements 3.5 px in x and 20 px in y in the reported set-up).
+- stated-limitations: One scanner; z displacement of the source assumed equal to y (tube at 45°).
+- implementations-mentioned: commercial CT named as used; MATLAB for sphere-centre detection.
+- follow-up: [22] preliminary measurements; 10.58286/23709 (Katić et al. voxel-size calibration strategies, P0-12).

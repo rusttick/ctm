@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-09)
 
-- Phase 0: in progress; B1, B2 and B3 done; B4 running (wave 1 of 3: P0-07 + P0-09).
+- Phase 0: in progress; B1, B2 and B3 done; B4 running (wave 1 done; wave 2 of 3: P0-04 + P0-08).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -17,7 +17,7 @@ Phase 0:
 - [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [x] B3 snowball: B1 areas, plus P0-12 seed
-- [>] B4 snowball: B2 areas (wave 1: P0-07 + P0-09)
+- [>] B4 snowball: B2 areas (wave 1 P0-07 + P0-09 done; wave 2: P0-04 + P0-08)
 - [ ] B5 language sweeps: B1 areas
 - [ ] B6 language sweeps: B2 areas and P0-12
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
@@ -47,6 +47,8 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B3    | P0-05 | +22 → 60 | 0       | no (QIF lineage near) |
 | B3    | P0-06 | +33 → 74 | 0       | no (15–20 %) |
 | B3    | P0-12 | 36 (seed) | 8      | no (≈7 % on last checks) |
+| B4    | P0-07 | +23 → 59 | 0       | no (≈35 % new; national sources and 2025–26 standards work) |
+| B4    | P0-09 | +19 → 42 (1 supplanted seed entry) | 4 | free sources near (15–20 %); literature no (walls) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -119,10 +121,19 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   under § 4.5; "Check terms first" review deferred. Session ended with B4 prepared, not launched.
 - P0-09 left `library/first-intercomparison-ct-dimensional_carmignato_2011` (CT Audit, euspen 2011) for P0-07; pick it up in B4.
 
+### 2026-11-09 — research session 4
+
+- Recovery check clean. B4 wave 1 (P0-07 + P0-09) launched; both stopped on the account spend limit, resumed after the reset and finished.
+- Wave 1 check: no duplicate entries (shared DOIs are follow-up references only), no patent mentions, no `.part` files,
+  P0-09's three ip-restricted copies deleted; library 893 MB, clones 163 MB.
+- Leads for later passes: P0-07 found an NPL euspen 2025 abstract (PRE25116) on a modular artefact framework for AM XCT, for P0-09;
+  P0-07 notes ISO 10360-11 project abandoned (2018–2020), EN ISO 15708-5 planned, ISO/ASTM PWI 52971, ASTM E3505-25.
+- Blocked items from wave 1 go into `PAYWALLED.md` / `MANUAL_DOWNLOADS.md` at the end of B4 (CIRP 2020 artefact keynote,
+  Rep. Prog. Phys. 2022 high-energy XCT review, Thompson 2021 MPE, Ferrucci & Ametova 2021, Ewert 2025, Villarraga-Gómez 2026, ...).
+
 ## Next steps
 
-1. Recovery check (§ 13.0.1), then launch B4: snowball pass for P0-04, P0-07, P0-08, P0-09, P0-10, P0-11,
-   in three waves of 2 agents: P0-07 + P0-09, then P0-04 + P0-08, then P0-10 + P0-11.
+1. B4: wave 1 (P0-07 + P0-09) done; wave 2 (P0-04 + P0-08) running; then wave 3 (P0-10 + P0-11).
    Before each wave, mark its areas `active` in `AREAS.md` and the B4 line `[>]` here; commit.
 2. After B4, run the end-of-batch steps (§ 13), then B5.
 

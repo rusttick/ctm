@@ -1,8 +1,9 @@
 # P0-07 — CT metrology standards and performance verification — digest
 
-pass-state: seed complete 2026-11-08
-progress: seed pass finished with 36 entries (several are series entries), 1 exclusion (ASTM store pages, use restriction), 0 supplanted;
-PW standards recorded from public previews; key comparison reports blocked (PW/BW). Next pass: snowball.
+pass-state: snowball complete 2026-11-09
+progress: snowball pass (sa-P0-07-snowball, interrupted once by a spend limit and resumed): 23 new entries (one series entry of four papers, one citation-only GJB entry, four ASTM designation-only entries), 0 excluded,
+0 supplanted; about 20 items blocked (14 log lines); 5 cross-area duplicates logged. Next pass: language sweep (zh, ja, de, ru, ko, fr) and gap fill.
+seed pass (complete 2026-11-08): 36 entries, 1 exclusion, 0 supplanted.
 
 ## L3 area overview
 
@@ -34,28 +35,59 @@ Topics and coverage after the seed pass:
   small-interlaboratory-comparisons_ea_2026, selection-use-interpretation-pt-schemes_brookman_2021];
   NMI key comparisons in dimensional metrology (KCRV, DoE, E_n and χ² test for many measurands) [ccl-key-comparison-guidelines-gd3_bipm_2024];
   Japan's JCSS accreditation guidance for CMM calibration, which lists JIS B 7440-11 [jcss-technical-guidance-cmm-jct20113_nite_2026].
-- CT interlaboratory comparisons: CT Audit (Carmignato 2012), CIA-CT (Angel & De Chiffre 2013/2014), InteraqCT assemblies, Townsend 2018 (AM texture and dimensions),
+- CT interlaboratory comparisons (snowball, free texts read): CT Audit preliminary results [first-intercomparison-ct-dimensional_carmignato_2011];
+  uniform VDI/VDE 2630-1.3 testing of four CT systems [performance-testing-dimensional-xct-systems_zwanenburg_2022]; Cofrend/LNE ILC with ISO 5725 and z′ analysis
+  [xct-comparison-campaign-aluminium_obaton_2023]; metal AM micro-CT round robin [lab-xct-metal-am-round-robin_duplessis_2019].
+- AM-specific: ASTM E3166 designation [astm-e3166-nde-metal-am-parts_astm_2020]; ISO/ASTM TR 52905 in P0-10.
+- Still blocked: CT Audit (Carmignato 2012), CIA-CT (Angel & De Chiffre 2013/2014), InteraqCT assemblies, Townsend 2018 (AM texture and dimensions),
   Villarraga-Gómez 2026 (performance metrics for CT ILCs): all blocked (PW or bot wall), recorded in log.md only.
   P0-09's Heřmánek 2017 thesis summarises CT Audit, CIA-CT and InteraqCT as reported.
 
-Gaps (for the snowball and gap-fill passes):
-- No free text of any CT interlaboratory comparison was obtained; MANUAL_DOWNLOADS candidates are listed in log.md (CIA-CT, InteraqCT, Townsend 2018, Villarraga-Gómez 2026).
-- ISO 10360-11: current status after the 2022 deletion (new project number, CD, or relaunch) not established; JIS B 7440-11 relation to the ISO DIS unknown.
-- ASTM scopes not recorded because of the ASTM AI-use notice; need literature that describes E1695/E1935 test methods, or human reading.
-- Not yet searched: ISO/ASTM 52900-series AM NDT documents (e.g. ISO/ASTM TS 52905), ASTM E1316 CT terminology section, ASTM E2737/E2698 (DDA), ISO 19232 / ISO 17636 (radiography IQIs),
-  DIN/DAkkS accreditation guidance for CT laboratories, DKD guidelines, UKAS / NPL good practice guides on dimensional CT, Korean KS, Russian GOST (e.g. GOST R ISO 15708 adoptions),
-  GJB military CT standards (China), EURAMET guide on comparisons and CIPM MRA-G-11 (CCL-GD-3 read instead), IUPAC harmonised PT protocol, IAJapan URP33.
-- Literature on standardisation itself: Bartscher et al. 2014 (MST, closed), Shakarji et al. 2020 (IMECE, closed), Takatsuji et al. 2014 (iCT, NDT.net bot wall), Lettenbauer 2007 (DIR).
-- Material-influence surveys for standards: Bartscher, Illemann, Neuschaefer-Rube 2016 ISO test survey (CC BY-NC-ND, ScienceDirect bot wall; P0-09 log).
+Added in the snowball pass (2026-11-09):
+- Standardisation status: ISO 10360-11 formal project (2018–2020) abandoned for lack of agreement, WG 10 work since ~2008 (as reported in
+  image-quality-ct-standardisation_obaton_2025); German draft E DIN EN ISO 10360-11:2021-04 cited [acceptance-reverification-ct-simulative-misalignments_wohlgemuth_2022];
+  planned EN ISO 15708-5 "Performance evaluation and long-term stability" (ISO/TC 135/SC 5 resolution 10/2023) [sensmonct2-publishable-summary_euramet_2026];
+  ISO/ASTM PWI 52971 (AM, dimensional measurements on XCT images); ASTM E3375-23 (cone beam), E3505-25 (detail detection sensitivity), drafts WK84977 (RQIs for CT dimensional
+  quality) and WK71550 (CT of AM parts) [astm-e3375-cone-beam-ct-examination_astm_2023, astm-e3505-ct-detail-detection-sensitivity_astm_2025]; 2012 and 2022 status reviews
+  [overview-industrial-xct-npl-eng32_sun_2012, xct-measurement-performance_matsuzaki_2022].
+- Applying acceptance tests: threshold choice flips VDI/VDE 2617-13 pass/fail [threshold-performance-verification-ct_moroni_2016]; uniform test of four systems, none met own SD_MPE
+  [performance-testing-dimensional-xct-systems_zwanenburg_2022]; 66 % vs 85 % test-length rule by simulation [acceptance-reverification-ct-simulative-misalignments_wohlgemuth_2022];
+  NIST sensitivity-chart addendum [xct-sensitivity-geometry-errors-nistir8393_muralikrishnan_2021].
+- NDT image quality and resolution verification: MTF/CDF/CDD/DDS and disk IQIs [image-quality-ct-standardisation_obaton_2025, sensmonct2-publishable-summary_euramet_2026];
+  3D line-pair objects vs JIMA chart [xct-spatial-resolution-verification-objects_zwanenburg_2026]; literature account of the E1695-type method (Russia) [xct-information-value-metallic-products_krupnina_2023].
+- CT interlaboratory comparisons (free texts): CT Audit preliminary [first-intercomparison-ct-dimensional_carmignato_2011]; Cofrend/LNE ILC with ISO 5725 and z′ [xct-comparison-campaign-aluminium_obaton_2023];
+  metal AM micro-CT round robin [lab-xct-metal-am-round-robin_duplessis_2019] and its coupon protocols [microct-am-qc-standard-methods-series_duplessis_2018].
+- Accreditation and PT: ILAC G27 (measurements inside inspection, 17020 vs 17025) [measurements-inspection-process-ilac-g27_ilac_2019]; IAJapan URP33 (PT/ILC participation,
+  4-year minimum, preference order a–d) [pt-ilc-participation-policy-urp33_iajapan_2026]; Eurachem leaflet on ILCs other than PT [ilcs-other-than-pt-leaflet_eurachem_2024];
+  China: CT laboratory accreditation under CNAS-CL01, no 17043-accredited CT PT provider (~2021) [industrial-ct-laboratory-accreditation-cnas_ni_2021]; GJB 5311/5312 [gjb-industrial-ct-standards_gjb_2004];
+  ISO/TS 15530-3 applied to an NDT CT system [industrial-ct-dimensional-uncertainty-evaluation_li_2021].
+- AM-specific: ASTM E3166 (designation) [astm-e3166-nde-metal-am-parts_astm_2020]; ISO/ASTM TR 52905 is in P0-10; other ISO/ASTM AM designations noted in sources.md.
+- Still blocked (log.md): CT Audit CIRP 2012; CIA-CT and InteraqCT reports; Stolfi & De Chiffre 2018; Townsend 2017/2018; Villarraga-Gómez 2026; Thompson 2021 (MPE);
+  Ferrucci & Ametova 2021 (traceability roadmap); Ewert et al. 2025 (SensMonCT, CC BY, NDT.net copy); Obaton et al. iCT 2020/2022; Wilbig et al. 2025; du Plessis 2018 and 2019 (image quality);
+  Watanabe et al. 2023 (NMIJ resin gauge); Pierobon 2012 thesis (RW); IUPAC 2006 harmonised protocol.
+
+
+Gaps (for the language-sweep and gap-fill passes):
+- Most primary CT ILC reports remain blocked (list above); only conference/precursor or later ILCs were read.
+- JIS B 7440-11 content (JSA preview due after 2026-11-11); relation to the abandoned ISO DIS.
+- ASTM scopes not recorded (AI-use notice); E1695/E3505 known only through literature (Obaton 2025, Krupnina 2023, SensMonCT II).
+- Chinese method papers not indexed in Crossref (郭智敏 2011/2015 spatial-resolution test methods; 付康 2018; 苏宇航 2016); GB/T 37158-2018; HB 20118; JJF for dimensional CT not found.
+- No public document found for: Global ACI-TECH-1-008 (successor of ILAC P9), DAkkS or DKD guidance specific to CT, UKAS/NPL CT good practice guide, Korean KS CT standards, GOST R CT standards.
+- ISO 10360-13:2021 (optical CMS) and ISO 19232/ISO 17636 (radiography IQIs) cited by included sources, not recorded here.
+- Literature on standardisation itself: Bartscher et al. 2014, Shakarji et al. 2020, Takatsuji et al. 2014, Lettenbauer 2007 (all closed or bot-walled).
 
 Open questions (documented, not resolved):
 - Which document a CT acceptance test should cite while no ISO part is published: VDI/VDE 2630-1.3, ASME B89.4.23 and JIS B 7440-11 coexist with different test layouts
   (e.g. B89.4.23: 112 lengths in four planes at two magnifications; ISO DIS: E_Vol, P_Form, P_Size per material class with obstructive bodies and L_p,max).
 - How "pre-knowledge" (CAD/PreK qualifiers in the ISO DIS) interacts with CAD-based surface determination in a measurement pipeline.
 - How ILC scoring (z, ζ, E_n) behaves for CT when participants' task-specific uncertainties are poorly known; EA-4/21 and Eurachem flag that ζ rises with under-stated uncertainty.
+- Whether an MPE linear in length remains valid up to 85 % of the volume diagonal (Wohlgemuth 2022 says 66 % suffices with form error; Zwanenburg 2022 suggests voxel-size-dependent MPEs).
+- How operator choices (threshold, fit method, filtering, protocol) are separated from system performance in acceptance tests and ILCs (Moroni 2016, Obaton 2023, du Plessis 2019).
 - Whether a CT laboratory without an available PT scheme can rely on small ILCs (≤ 7 participants) under EA-4/21 with an NMI or CMM reference value as assigned value.
 
-Saturation: not saturated (seed pass). Most queries in this pass still returned new relevant items (well over 10 % new);
+Saturation: not saturated. In the last ten snowball steps about four gave new relevant items (~35 % new), so the area is above the 10 % threshold;
+new items now come mainly from national sources (zh, ja, ru) and 2025–2026 standardisation work, while most of the core English CT ILC literature is known but blocked.
+Seed-pass note: Most queries in this pass still returned new relevant items (well over 10 % new);
 the national-standards side (JIS, GB/T, ASTM) and the ILC literature are only partly covered.
 
 Terminology (original-language terms included):
@@ -68,6 +100,10 @@ Terminology (original-language terms included):
   of radiographic simulation software (Durchstrahlungssimulation), digital replica (digitale Nachbildung).
 - NDT CT performance: spatial resolution (空间分辨力), contrast/density resolution (密度分辨力), MTF, contrast discrimination function CDF, contrast-detail diagram CDD,
   test phantom (测试卡), CT density calibration, qualification (Qualifizierung) of a CT system and of a test procedure.
+- Image quality: detail detection sensitivity DDS / DDS_limit, disk IQI, representative quality indicator RQI, physiological factor c, JIMA chart, line-pair object;
+  информативность РКТ (information value), ФПМ (MTF); 構造分解能 (structural resolution), コントラスト分解能/濃度分解能, 透過能力 (penetration ability); 最大可检测钢厚度, 哑铃球.
+- Accreditation: 实验室认可 (zh, CNAS-CL01), 核查 (intermediate check), 参加の正当性評価 (justification of participation), 代替アプローチ (alternative approach), 処置基準 (action criteria);
+  inspection body (ISO/IEC 17020), bridging clauses; method performance study, material certification study, split-sample ILC.
 - PT/ILC: interlaboratory comparison ILC (Ringvergleich, 試験所間比較, 实验室间比对); proficiency testing PT (Eignungsprüfung, 技能試験, 能力验证); EQA; assigned value; SDPA;
   z, z′, ζ (zeta), E_n scores; small ILC (≤ 7 participants); PT participation level and frequency; area of technical competence; EPTIS; JCSS / IAJapan; CMC (校正測定能力).
 

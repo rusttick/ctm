@@ -12,12 +12,12 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-01 | FAI processes across industries                                      | pass:snowball |
 | P0-02 | GD&T / GPS dialects and semantics                                    | pass:snowball |
 | P0-03 | Input representations: CAD, PMI, characteristic definition           | pass:snowball |
-| P0-04 | CT volume and projection data formats and metadata                   | pass:seed |
+| P0-04 | CT volume and projection data formats and metadata                   | active |
 | P0-05 | Output and report formats                                            | pass:snowball |
 | P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | pass:snowball |
-| P0-07 | CT metrology standards and performance verification                  | active |
-| P0-08 | X-ray physics and material limits                                    | pass:seed |
-| P0-09 | Reference objects and calibration artefacts                          | active |
+| P0-07 | CT metrology standards and performance verification                  | pass:snowball |
+| P0-08 | X-ray physics and material limits                                    | active |
+| P0-09 | Reference objects and calibration artefacts                          | pass:snowball |
 | P0-10 | Defect taxonomies by material and process                            | pass:seed |
 | P0-11 | Reproducibility and long-term archival concepts                      | pass:seed |
 | P0-12 | Digital quality infrastructure                                       | pass:seed |
