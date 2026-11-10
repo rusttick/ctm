@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-09)
 
-- Phase 0: in progress; B1, B2 and B3 done; B4 running (wave 1 done; wave 2 of 3: P0-04 + P0-08).
+- Phase 0: in progress; B1, B2 and B3 done; B4 running (waves 1–2 done; wave 3 of 3: P0-10 + P0-11).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -17,7 +17,7 @@ Phase 0:
 - [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [x] B3 snowball: B1 areas, plus P0-12 seed
-- [>] B4 snowball: B2 areas (wave 1 P0-07 + P0-09 done; wave 2: P0-04 + P0-08)
+- [>] B4 snowball: B2 areas (waves 1–2 done; wave 3: P0-10 + P0-11)
 - [ ] B5 language sweeps: B1 areas
 - [ ] B6 language sweeps: B2 areas and P0-12
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
@@ -49,6 +49,8 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B3    | P0-12 | 36 (seed) | 8      | no (≈7 % on last checks) |
 | B4    | P0-07 | +23 → 59 | 0       | no (≈35 % new; national sources and 2025–26 standards work) |
 | B4    | P0-09 | +19 → 42 (1 supplanted seed entry) | 4 | free sources near (15–20 %); literature no (walls) |
+| B4    | P0-04 | +25 → 60 | 4       | snowball directions near (<10 %); area no (language sweep, gap fill) |
+| B4    | P0-08 | +28 → 66 | 5       | no (30–40 %) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -132,10 +134,17 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   Rep. Prog. Phys. 2022 high-energy XCT review, Thompson 2021 MPE, Ferrucci & Ametova 2021, Ewert 2025, Villarraga-Gómez 2026, ...).
 - Wave 2 (P0-04 + P0-08) launched; both stopped on the account spend limit (resets 1:50 New York time). Both passes are
   `snowball in-progress`; resume each from its progress note and log tail (§ 13.0.1), then run wave 3 (P0-10 + P0-11).
+- Orchestrator deleted two `.part` files left by wave 2; both agents resumed after the reset and finished.
+- Wave 2 check: no duplicate entries, no `.part` files; one P0-08 log line and one digest note named an excluded document
+  class and were reworded (correction line appended). Lifton 2025 (P0-08) only cites a 1915 item of that class in its reference
+  list, with no restriction statement on the method studied; kept under § 4.2 (orchestrator judgement, flagged to the user).
+- For the user: EMVA 1288 excluded by P0-04 as use-restriction (rights, trademark and licence notice); human reading is a user decision.
+  JPEG 2000 texts (ITU-T T.800) logged grey: IP front matter not checked.
+- Wave 3 (P0-10 + P0-11) launched.
 
 ## Next steps
 
-1. B4: wave 1 (P0-07 + P0-09) done; wave 2 (P0-04 + P0-08) running; then wave 3 (P0-10 + P0-11).
+1. B4: waves 1–2 done; wave 3 (P0-10 + P0-11) running.
    Before each wave, mark its areas `active` in `AREAS.md` and the B4 line `[>]` here; commit.
 2. After B4, run the end-of-batch steps (§ 13), then B5.
 

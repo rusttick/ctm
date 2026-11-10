@@ -1154,3 +1154,120 @@
 - stated-limitations: Detector model approximate in simulation; object and detector contributions entangled in fitting; complex geometries challenge kernel methods.
 - follow-up: Bhatia et al. (2016) NDT&E Int 78:52 doi:10.1016/j.ndteint.2015.11.004 (HAL hal-01272912); Bhatia et al. (2016) JXST doi:10.3233/XST-160583 (HAL hal-01438209); Wils (2011) thesis tel-00708545 (French, acquisition-chain artefacts);
   thesis ref [26] (backscatter from behind the detector).
+
+### scatter-correction-high-energy-tomography_tisseur_2018
+- cite: Tisseur, D.; Bhatia, N.; Estre, N.; Berge, L.; Eck, D.; Payan, E. (2018). Evaluation of a scattering correction method for high energy tomography. EPJ Web of Conferences 170:06006 (ANIMMA 2017). doi:10.1051/epjconf/201817006006
+- lang: en
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-4.0 (EPJ conference PDF returned 403; HAL copy read)
+- read-copy: https://hal.science/hal-02417730/document (HAL copy of the publisher version; local: library/scatter-correction-high-energy-tomography_tisseur_2018.pdf and .txt)
+- found: 2026-11-10 OpenAlex forward citations of Bhatia et al. 2016 (doi:10.1016/j.ndteint.2015.11.004)
+- areas: P0-08, P1-04
+- summary: Applies thickness-adapted scatter-kernel superposition to 9 MeV linac cone-beam CT of a large object. States the MeV physics: forward-peaked Compton scattering raises the chance that scattered photons reach the detector;
+  above 1.022 MeV pair production adds 511 keV annihilation photons to the scatter; scatter arises in both object and detector. Kernels are simulated with MCNP6 (pencil beam through slabs, transmission-dependent Lorentzian-type fit).
+- concepts: SPR at MeV; forward Compton scatter; annihilation radiation from pair production as extra scatter; object and detector scatter; transmission-dependent kernels; iterative primary estimation; FDK with the open-source RTK toolkit.
+- materials/conditions: 9 MeV linac with 20 mm steel filter, SDD 3.5 m, SOD 2.85 m, Gd2O2S screen imaged by an sCMOS camera via 45° mirror (80 × 60 cm, 334 µm pixels), 1200 projections;
+  ~400 mm bitumen drum with steel bars plus Al, SiO2, Mg and water calibration materials; kernels from 45 cm bitumen slabs (as stated).
+- reported-results: Corrected reconstructions show reduced cupping and more uniform values for calibration materials (qualitative in the paper); method previously tested 100 keV–6 MeV (as stated).
+- stated-limitations: Single large-object case; quantitative accuracy not tabulated in this short paper.
+- implementations-mentioned: MCNP6 (kernels); RTK (reconstruction, open source).
+- follow-up: Sossin (2016) thesis HAL tel-01753898 (energy-resolved scatter in multi-energy imaging); Sun & Star-Lack (2010) adaptive SKS (P1-04).
+
+### anode-surface-morphology-xray-output_siller_2021
+- cite: Siller, M.; Minkkinen, M.; Bogust, P.; Jelinek, A.; Schatte, J.; Bostrom, N.; Greenland, K.; Knabl, W.; Clemens, H.; Pippan, R.; Maier-Kiener, V. (2021). Geometrical model for calculating the effect of surface morphology on total x-ray output of medical x-ray tubes. Medical Physics 48(4):1546–1556. doi:10.1002/mp.14649
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: NCBI efetch db=pmc id=8248437 (publisher version XML; local: library/anode-surface-morphology-xray-output_siller_2021.xml and .txt)
+- found: 2026-11-10 OpenAlex "anode surface roughness aging x-ray tube spectrum output" (is_oa) — scope addition: target wear
+- areas: P0-08
+- summary: Tube ageing through thermal cycling roughens the W–Re anode surface (crack networks, pitting, local melting); X-rays generated at the electron penetration depth then cross extra tungsten
+  in the surface features, which reduces output and hardens the beam. A geometric model on confocal-microscopy surface data predicts air-kerma loss from the surface shape.
+  Medical tubes, but the mechanism (self-filtration by a damaged reflection target) applies to any reflection-target tube.
+- concepts: anode (target) ageing; thermal cycling damage; surface roughness Ra; self-attenuation of X-rays in surface features; take-off angle; air-kerma (output) reduction; orientation of surface features; a few µm of extra W strongly attenuate low-energy emission.
+- materials/conditions: stationary W–Re anode samples cycled at high temperature in a test system; 100 kV, 10° take-off angle, 2 mm added Al (as stated); 12 samples incl. 3 with synthetic structuring.
+- reported-results: Model vs measured air-kerma reduction within <10 % average error over 12 samples; within comparable damage types Ra correlated linearly with output loss; orientated structuring raised surface area by 150 % with ≤5 % initial output loss (as stated).
+  Surface alteration from thermal cycling identified as the main contributor to tube ageing.
+- stated-limitations: Average electron penetration depth only; output computed in one direction; stationary rather than rotating anodes; further work on rotating anodes needed.
+- follow-up: Kákonyi, Erdélyi & Szabó (2010) Monte Carlo of anode roughness effects on spectra, Med Phys 37:5737 doi:10.1118/1.3495541; Nagel (1988) total filtration limits doi:10.1088/0031-9155/33/2/006; transmission-target damage noted in riveted-joints-xct-challenges_schromm_2024.
+
+### cmos-ndt-detector-dqe-mtf-nnps_linardatos_2021
+- cite: Linardatos, D.; Koukou, V.; Martini, N.; Konstantinidis, A.; Bakas, A.; Fountos, G.; Valais, I.; Michail, C. (2021). On the Response of a Micro Non-Destructive Testing X-ray Detector. Materials 14(4):888. doi:10.3390/ma14040888
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: NCBI efetch db=pmc id=7917680 (publisher version XML; local: library/cmos-ndt-detector-dqe-mtf-nnps_linardatos_2021.xml and .txt); MDPI PDF is BW
+- found: 2026-11-10 OpenAlex "scintillator thickness detection efficiency spatial resolution high energy x-ray flat panel non-destructive" (is_oa)
+- areas: P0-08, P0-07
+- summary: Measures the imaging performance of a 20 µm-pitch CMOS sensor with an 85 µm Gd2O2S:Tb screen intended for industrial inspection, following the IEC 62220-1-1 method:
+  signal transfer property (linearity, gain), MTF (edge method), normalised noise power spectrum (NNPS) and detective quantum efficiency (DQE). Gives a worked example of the detector-metric chain
+  (STP → MTF, NNPS → DQE with photon fluence per air kerma) usable for any flat-panel detector characterisation; a commercial sensor was measured as a black box (fact only).
+- concepts: STP (mean pixel value vs detector air kerma); gain factor; MTF; NNPS; DQE(f) = MTF²/(q·NNPS); photon fluence per air kerma for a beam quality; RQA beam qualities (HVL-defined); dynamic range and offset;
+  sandwich (dual-layer) detectors for dual energy.
+- materials/conditions: RQA-5 (70 kVp, HVL 6.8 mm Al with 21 mm added Al), W anode, 0.6 mm focal spot, SDD 156 cm; exposures up to ~55 µGy (as stated). Low-energy medical beam quality, not high-kV industrial conditions.
+- reported-results: R² = 0.9978 linearity; gain 6.829 DU/µGy; DQE peak 33 %, 10 % at 3 cycles/mm at 28.1 µGy; MTF by the 2015 IEC method lower at high frequency than by the 2003 method (as stated).
+- stated-limitations: Single beam quality; results specific to this sensor–screen pair.
+- follow-up: IEC 62220-1-1:2015 (standard, designation only); ASTM E2597 (already in corpus, designation only); Konstantinidis (2012) earlier sensor study (ref [32]).
+
+### penumbra-focal-spot-mixture-model_kueh_2016
+- cite: Kueh, A.; Warnett, J.M.; Gibbons, G.J.; Brettschneider, J.A.; Nichols, T.E.; Williams, M.A.; Kendall, W.S. (2016). Modelling the penumbra in Computed Tomography. Journal of X-Ray Science and Technology 24(4):583–597. doi:10.3233/XST-160576
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-4.0
+- read-copy: NCBI efetch db=pmc id=4969716 (publisher version XML; local: library/penumbra-focal-spot-mixture-model_kueh_2016.xml and .txt)
+- found: 2026-11-10 lead from OpenAlex "off-focal radiation extra-focal x-ray tube imaging" (2026-11-09), copy located via OpenAlex locations
+- areas: P0-08, P0-09
+- summary: Fits a Beer's-law penumbra model to radiographs of a cylinder/wire in an industrial micro-focus reflection-target system to infer the source intensity distribution.
+  A single Gaussian spot fails at edges; a mixture of a small Gaussian spot plus a larger uniform spot fits well. The uniform component's size does not follow power, and a thin copper pre-filter suppresses it,
+  so it is attributed to low-energy X-rays scattered inside the source housing and emitted through the window — an off-focal (extra-focal) radiation component in a reflection target, analogous to findings for transmission targets.
+- concepts: penumbra (geometric unsharpness) model; focal spot as Gaussian; off-focal / extra-focal radiation as diffuse uniform spot; spot size scaling with power (about 1 µm per W assumed: 14.6 W → 14.6 µm expected); pre-filtration suppresses soft off-focal X-rays;
+  residual-whiteness test of fit; monochromatic, scatter-free model assumptions; heel effect negligible at the distance used.
+- inputs/outputs: radiographs of a known cylinder/edge at several powers → spot-model parameters (Gaussian width, uniform-spot size and weight), attenuation coefficient.
+- materials/conditions: micro-focus reflection-target CT, powers around 14.6 W in the example (as stated); with and without thin Cu pre-filter.
+- reported-results: Mixture model gives white-noise-like residuals; uniform-spot parameters similar across powers; thin Cu filter reduces the effective penumbra (as stated).
+- stated-limitations: Monochromatic model (beam hardening inside the cylinder excluded from fit); detector blur and scatter ignored.
+- follow-up: Boone et al. (ref [4]) extra-focal radiation in transmission-target geometry; off-focal-radiation-dimensional-ct_flay_2020; xray-tube-factors-dimensional-ct_flay_2016.
+
+### focal-spot-shape-tungsten-sphere_leblanc_2026
+- cite: Leblanc, C.; Libertiaux, V.; Béchet, É. (2026). Focal spot shape estimation of computed X-ray radiography devices using multiple regions of interest on a single image of a tungsten sphere. NDT & E International 103688. doi:10.1016/j.ndteint.2026.103688
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-SA-4.0 (ORBi submitted version; publisher version not read)
+- read-copy: https://orbi.uliege.be/bitstream/2268/341871/1/NDT%26E.pdf (preprint submitted to the journal; local: library/focal-spot-shape-tungsten-sphere_leblanc_2026.pdf and .txt)
+- found: 2026-11-09 OpenAlex forward citations of focal-spot-circular-edge-traceable_bircher_2022 (lead), read 2026-11-10
+- areas: P0-08, P0-09, P1-03
+- summary: Estimates the 2D effective focal-spot shape of a micro-focus tube from one radiograph of a 1 mm tungsten sphere at high magnification: a simulated sharp image (open-source gVirtualXray)
+  of the sphere is compared with the measured blurred image and the spot is recovered by Richardson–Lucy deconvolution on small, automatically chosen edge regions; the sphere position is refined iteratively.
+  Estimated spots are then used to deblur radiographs (duplex IQI, PCB).
+- concepts: effective focal spot (size and shape, not only FWHM); sphere/edge methods (cf. EN 12543-5, ISO 32543); magnification needed so spot blur exceeds pixel blur (m_min from spot size, pixel pitch);
+  digitally reconstructed radiograph (DRR) as sharp reference; Richardson–Lucy deconvolution; duplex-wire dip percentage (ISO 19232-5) as resolution measure.
+- materials/conditions: 150 kV micro-focus tube with nominal 7, 10, 20, 50 µm spots, 50–315 µA; 200 µm-pitch flat panel, magnification about 70 (SOD about 11.8 mm) (as stated).
+- reported-results: Magnification recovered within about 1 % of the image-based estimate; small ROIs cut computation time while raising RRMSE by 1.6 %; after deblurring, duplex-wire dips rose by +4 to +23 percentage points (as stated).
+- stated-limitations: Needs high-gradient object and accurate geometry; complex objects add scatter and manufacturing deviations; spot assumed stationary over the image.
+- implementations-mentioned: gVirtualXray (open-source X-ray simulation, P2 lead).
+- follow-up: focal-spot-circular-edge-traceable_bircher_2022; iso-32543-focal-spot-series_iso_2026; refs on focal-spot measurement in digital detectors (Pereira & Alves).
+
+### mev-dual-energy-material-discrimination-crlb_gilbert_2025
+- cite: Gilbert, A.J.; Campbell, L.W.; Kasparek, D.M.; Rose, P.; Miller, E.A. (2025). Advanced Methods for High Energy Radiography: Multi-energy radiography for materials discrimination feasibility report. Pacific Northwest National Laboratory, PNNL-38868. doi:10.2172/17427689
+- lang: en
+- type: report
+- tier: T2
+- copyright: PD (US DOE laboratory report on OSTI; no restriction notice found)
+- read-copy: https://www.osti.gov/servlets/purl/17427689 (report; local: library/mev-dual-energy-material-discrimination-crlb_gilbert_2025.pdf and .txt)
+- found: 2026-11-10 OSTI title look-up during OpenAlex dual-energy query
+- areas: P0-08, P1-07
+- summary: Quantifies how much material information MeV dual-energy radiographs contain, using the Cramér–Rao lower bound (CRLB) on areal-density/material estimates under counting statistics, an inverse algorithm on simulated data,
+  and real betatron data (7.5 MeV and 4 MeV endpoints). Because Compton scattering dominates from about 0.5 to 4 MeV, attenuation curves of most elements have similar energy dependence,
+  so discrimination is fundamentally limited; only broad high-Z vs low-Z separation is feasible. Inaccurate scatter models bias discrimination strongly; known scatter restores it.
+- concepts: Cramér–Rao lower bound as information/uncertainty limit for transmission measurements; areal density; Compton-dominated regime (~0.5–4 MeV) and loss of Z contrast; high-Z beam filters; endpoint energy vs flux trade-off;
+  scatter as systematic error in quantitative inversion; single-shot dual energy with a coarse patterned filter grid (resolution cost).
+- inputs/outputs: spectra, detector response, object geometry/materials → CRLB on material/thickness estimates; dual-energy radiographs → material class estimates.
+- materials/conditions: betatron spectra 7.5 MeV (and 4 MeV) endpoint; example 3/4 inch (19 mm) steel slab; tungsten samples of known areal density (e.g. 12.2 g/cm²) (as stated).
+- reported-results: CRLB uncertainties tracked inverse-algorithm and measured results; high-Z beam filters found optimal; lower endpoint energy did not help when betatron flux is lower; scatter levels up to 50 % of signal studied (as stated).
+- stated-limitations: Radiography (not CT); scatter in real data limited accuracy; grid single-shot experiments preliminary.
+- follow-up: Roessl et al. (2009) CRLB for multi-energy X-ray imaging doi:10.1088/0031-9155/54/5/014; Ogorodnikov (2002) MeV dual-energy discrimination.

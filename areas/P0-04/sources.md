@@ -243,6 +243,9 @@
 - reported-results: authors report I/O gains (up to 57 % in one case) for reconstruction pipelines reading Data Exchange files instead of individual TIFF files at a synchrotron beamline; intermediate HDF5 chunk sizes performed best in their tests.
 - implementations-mentioned: reference definition and example readers/writers published by Argonne (2014); TomoPy (Gürsoy et al. 2014); HDFView, h5dump
 - follow-up: Data Exchange online reference (dxfile documentation); Schwarz et al. 2013; Maia 2012 (CXI)
+- snowball-addendum (2026-11-10): the online DXfile reference (https://dxfile.readthedocs.io/en/latest/source/xraytomo.html, DXfile 0.6; repository licence BSD-style, UChicago Argonne 2016; local: library/scientific-data-exchange-hdf5_decarlo_2014.dxfile-xraytomo.html) fixes the tomography layout:
+  exchange/data, data_dark and data_white as 3D arrays with axes theta:y:x and their own angle arrays (theta, theta_dark, theta_white, in deg) so dark and flat fields can be taken at any time; optional per-angle data_shift_x/y; root attribute "implements" lists the groups present.
+  Instrument groups cover many synchrotron optics; the detector group has pixel sizes, ROI, counts_per_joule and basis_vectors (detector orientation matrix); sample stage stacks carry an optional detector_distance and a geometry group; source-to-object and object-to-detector distances for cone beam are not required fields.
 
 ### hdf5-file-format-specification-4_hdfgroup_2026
 - cite: The HDF Group (2026). HDF5 File Format Specification Version 4.0 (for HDF5 library 2.0; earlier versions 1.0–3.0 cover library 1.x). https://support.hdfgroup.org/documentation/hdf5/latest/_f_m_t4.html
@@ -336,7 +339,7 @@
 - concepts: MetaImage, MetaIO, .mhd/.mha, ObjectType, NDims, DimSize, ElementType, ElementDataFile (LOCAL, LIST, pattern), HeaderSize, ElementByteOrderMSB / BinaryDataByteOrderMSB, ElementSpacing vs ElementSize, Offset/Origin/Position, Rotation/Orientation/TransformMatrix, CompressedData, brick-of-bytes
 - inputs/outputs: raw voxel files plus text header
 - stated-limitations: compressed foreign formats (JPEG, GIF, some PNG/TIFF) must first be converted to uncompressed data to be described by a header.
-- follow-up: ITK Software Guide image orientation (direction cosines) chapter; MetaIO repository (Phase 2)
+- follow-up: ITK Software Guide (excluded 2026-11-10, see excluded.md); MetaIO repository (Phase 2)
 
 ### vtk-file-formats_vtk_2026
 - cite: VTK Developers (2026). VTK File Formats: Simple Legacy Formats; XML File Formats; VTKHDF File Format specification. VTK documentation (latest). https://docs.vtk.org/en/latest/vtk_file_formats/index.html
@@ -703,7 +706,7 @@
 - inputs/outputs: per-projection parameters ↔ XML geometry file ↔ projection matrices
 - stated-limitations: no unit enforced for distances; only one geometry class; algorithms may assume a y rotation axis
 - implementations-mentioned: RTK (Apache-2.0), ITK remote module, Python wheels itk-rtk; rtkshowgeometry viewer
-- follow-up: IEC 61217 (radiotherapy equipment coordinates; medical, designation only if needed); ITK Software Guide § 4.1.1 image geometry; Rit et al. 2014 J. Phys. Conf. Ser. 489:012079 (RTK v1; iopscience bot wall)
+- follow-up: IEC 61217 (radiotherapy equipment coordinates; medical, designation only if needed); ITK Software Guide (excluded, see excluded.md); Rit et al. 2014 J. Phys. Conf. Ser. 489:012079 (RTK v1; iopscience bot wall)
 
 ### tomosipo-3d-tomography-python_hendriksen_2021
 - cite: Hendriksen, A. A.; Schut, D.; Palenstijn, W. J.; Viganò, N.; Kim, J.; Pelt, D. M.; van Leeuwen, T.; Batenburg, K. J. (2021). Tomosipo: fast, flexible, and convenient 3D tomography for complex scanning geometries in Python. Optics Express 29(24):40494–40513. doi:10.1364/OE.439909
@@ -1043,3 +1046,43 @@
 - concepts: preferred vs acceptable formats, sustainability factors, local/institutional factors, sidecar metadata, lossless compression, checksums and version specifiers as deposit metadata
 - related: format-sustainability-factors_loc_2026 (P0-11); loc-netcdf-4-format-description_loc_2012; bigtiff-format-description_loc_2024
 - follow-up: earlier RFS editions only if a change history is needed
+
+### cone-beam-autocalibration-vector-geometry_graetz_2021
+- cite: Graetz (Dittmann), J. (2021). Auto-calibration of cone beam geometries from arbitrary rotating markers using a vector geometry formulation of projection matrices. Physics in Medicine & Biology 66(7):075022. doi:10.1088/1361-6560/abe75f
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (published version per OpenAlex; read copy is the arXiv manuscript, no licence statement on it)
+- read-copy: https://arxiv.org/pdf/1808.03337 (v2, 2020-08-20, author manuscript; local: library/cone-beam-autocalibration-vector-geometry_graetz_2021.pdf, .txt)
+- found: 2026-11-10 Crossref query "cone-beam CT geometry file format projection matrices calibration" (saturation check)
+- areas: P0-04, P1
+- summary: Laboratory micro-CT (Würzburg university and an applied-research institute; journal is medical-physics but the systems are industrial/micro-CT) calibration paper that is recorded here for its explicit link between the two geometry descriptions used by data formats.
+  Gives the exact conversion between a per-projection 3×4 projection matrix P and the vector geometry used by ASTRA-type tools (source position s, detector origin d, detector row and column stride vectors H and V, so a pixel (h, v) sits at d + hH + vV): P = [H V d−s]⁻¹ · [I | −s] up to scale, and the inverse mapping from P back to real-space source and detector positions and orientations relative to the rotation axis.
+  States which quantities a projection matrix cannot fix without external knowledge: length unit, object scale and the related source–object distance, the φ = 0 orientation and the origin along the axis, and a proportional change of detector scale and distance (a reflection through the focal spot is also invisible); detector tilt towards the rotation axis is poorly determined; the paper states that resolving these needs prior knowledge of the sample or the detector.
+  The calibration method itself (rotating fiducials of unknown position, homography constraints) belongs to Phase 1.
+- concepts: projection matrix (3×4, homogeneous coordinates), vector geometry (s, d, H, V), conversion matrix ↔ vectors, projective ambiguity, object scale, detector tilt degeneracy, auto-calibration from rotating markers
+- inputs/outputs: marker projections → projection matrices → real-space source/detector vectors (unknown global scale)
+- materials/conditions: simulation study over randomly generated cone-beam configurations (cone angles about 12 ± 5° as stated)
+- stated-limitations: global scale and some orientations undetermined without prior knowledge (as stated); detector tilt weakly determined
+- implementations-mentioned: explicit algorithms in the appendix
+- follow-up: Phase 1 geometric calibration areas
+
+### micro-ct-natural-history-best-practice_keklikoglou_2019
+- cite: Keklikoglou, K.; Faulwetter, S.; Chatzinikolaou, E.; Wils, P.; Brecko, J.; Kvaček, J.; Metscher, B.; Arvanitidis, C. (2019). Micro-computed tomography for natural history specimens: a handbook of best practice protocols. European Journal of Taxonomy 522:1–55. doi:10.5852/ejt.2019.522
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://europeanjournaloftaxonomy.eu/index.php/ejt/article/download/693/1613 (publisher version; local: library/micro-ct-natural-history-best-practice_keklikoglou_2019.pdf, .txt)
+- found: 2026-11-10 OpenAlex query "CT reconstruction volume voxel size metadata HDF5 industrial" (saturation check)
+- areas: P0-04, P0-11
+- summary: Lab micro-CT protocol handbook for museum specimens (biological samples, out of scope; only the data-management chapter is recorded because it transfers).
+  Formats: reconstructed slices ideally kept uncompressed as 16-bit TIFF, which can also carry voxel size and scan parameters, but systems differ in what they write; 8-bit or lossy formats only for sharing, depending on later analyses.
+  Metadata: states that no metadata standard exists for this community; reviews DICOM (embeds metadata, adaptable, but hard to learn, needs dedicated software and is not written by many scanners), ISA-TAB (tabular protocol description) and HDF5 (flexible, needs expertise); many labs keep metadata in databases or text files that must be re-attached when data are passed on.
+  Minimum metadata list for in-house systems: unique dataset identifier, specimen description and identifier, purpose, persons per action, preparation (e.g. staining), scan date/time and all scan parameters, storage location, usage restrictions/licence, provenance and version, links to derived publications or data sets.
+  Storage and archival: which products a lab keeps (only projections vs also reconstructions and derivatives), consistent directory and file naming, storage media trade-offs (portable disks, RAID, NAS, tape, off-site/cloud), and compression as an option for limited storage.
+- concepts: 16-bit TIFF slices, lossless vs lossy derivative formats, minimum metadata set, ISA-TAB, DICOM, HDF5, raw vs reconstructed data retention, file naming, storage tiers
+- inputs/outputs: (practice guidance) scan → documented and archived data set
+- stated-limitations: community lacks a metadata standard (as stated)
+- implementations-mentioned: volume rendering and repository platforms (tables; named only)
+- follow-up: Mancini et al. 2018, compression of micro-CT data (doi:10.1088/1361-6501/aaa0fa)

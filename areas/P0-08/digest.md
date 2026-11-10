@@ -1,78 +1,84 @@
 # P0-08 — X-ray physics and material limits — digest
 
-pass-state: snowball in-progress since 2026-11-09 (p0-08-snowball-agent)
-progress: 22 new entries (adds Bhatia scatter thesis); 1 excluded. Remaining: HAL focal spot/detector, source stability, bound ~40.
+pass-state: snowball complete 2026-11-10
+progress: snowball pass added 28 entries (66 in sources.md; 4 of the new ones citation- or abstract-only), 5 exclusions this pass (10 in total), 0 supplanted.
 
 ## L3 area overview
 
-Scope covered in the seed pass: public attenuation and interaction data, tube spectrum models, the physics of beam hardening and metal streaks,
-multi-material transmission thresholds, penetration of thick steel with MeV sources, detector image-quality parameters and unsharpness,
-focal spot measurement, and the radiography standards that set tube voltage against thickness, focal spot and unsharpness rules.
-Correction algorithms were recorded only as concepts and leads for P1-04.
+Scope covered (seed + snowball): public attenuation and interaction data; tube spectrum models and spectrum estimation from transmission data and tube/filter metadata;
+beam hardening, metal and multi-material effects; scatter (object, detector, cabinet) from 100 kV to 9 MeV; photon starvation and counting statistics; detector physics (glare, cross-talk, DQE, photon counting);
+focal spot size, shape, drift, off-focal radiation and target ageing; penetration rules (kV versus thickness) and MeV CT; material discrimination limits.
+Correction algorithms are recorded only as concepts and leads for P1-04.
 
-Topics and coverage (slugs in sources.md):
-- Attenuation and interaction data, all public: XCOM (xcom-photon-cross-sections_berger_2010, PD), NIST μ/ρ and μen/ρ tables
-  (xray-mass-attenuation-coefficients_hubbell_2004, PD), FFAST form factors (xray-form-factor-attenuation-ffast_chantler_2026),
-  EPDL97 (epdl97-evaluated-photon-data-library_cullen_1997, PD), X-ray transition and edge energies (xray-transition-energies_deslattes_2005, PD).
-- Tube spectrum models: TASMIP (tasmip-tungsten-spectra-30-140kv_boone_1997, PW), TASMIP for micro-focus (tasmip-microfocus-spectra_sisniega_2014, BW),
-  TASMICS 20–640 kV (tasmics-tungsten-spectra-20-640kv_hernandez_2014, BW), SpekCalc (spekcalc-tungsten-spectra_poludniowski_2009, PW),
-  SpekPy v2, MIT-licensed (spekpy-v2-toolkit-spectra_poludniowski_2021, BW).
-- Beam hardening as nonlinearity of polychromatic data: theory of streak location and strength (beam-hardening-streaks-analysis_katsevich_2025,
-  beam-hardening-microlocal-cone-beam_webber_2026), analytic cupping of a cylinder (beam-hardening-cylinder-analytical_nakano_2018, BW),
-  accuracy needed for spectrum estimation from step wedges (beam-hardening-correction-accuracies_deshmukh_2025), and a review
-  (beam-hardening-correction-methods-review_ahmed_2018). P0-09 holds a multi-material beam-hardening reference object (beam-hardening-multi-material-reference_reiter_2018).
-- Metal and high-density effects: streak characterisation (metal-artifacts-characterization_park_2014); transmission threshold I/I0 ≈ 0.16 in metal–polymer assemblies
-  (metal-polymer-assembly-xct-intensity_gallardo_2025).
-- Penetration limits: tube voltage against penetrated thickness for metals is a figure in ISO 17636-2 (iso-17636-2-digital-radiography-welds_iso_2022, PW);
-  MeV linac CT of steel up to about 280 mm chord (high-energy-ct-heavy-section-blocks_house_1996, PD).
-- Detector physics and image quality: SRb, SNRN, efficiency, contrast sensitivity, compensation principles (digital-radiography-minimum-requirements_ewert_2014);
-  two-component (short- and long-range) detector unsharpness and housing scatter (detector-unsharpness-two-component_zscherpel_2003, abstract only);
-  ASTM E2597 DDA characterisation incl. lag and burn-in (astm-e2597-dda-characterization_astm_2022, PW); ISO 19232-5 duplex wire (PW).
-- Focal spot and geometric unsharpness: ISO 32543-1/-2/-3 (2024–2026) replacing EN 12543-2/-4/-5 (iso-32543-focal-spot-series_iso_2026, PW), EN 12543-1/-3 (PW),
-  ASTM E1165/E2903 (PW); NMI circular-edge method 0.1–200 µm (focal-spot-circular-edge-traceable_bircher_2022, BW);
-  tomographic focal-spot reconstruction below 5 µm (focal-spot-structured-targets_ewert_2021, German); off-focal radiation (off-focal-radiation-dimensional-ct_flay_2020, BW).
-- System characterisation for simulation (geometry, detector, source): ctsimu2-realistic-simulation_reuter_2023.
-- Dual- and multi-energy material discrimination (Zeff): multi-energy-radiography-theory_naydenov_2005.
-- Reviews and theses recorded by citation only: xray-computed-tomography-primer_withers_2021 (PW), noise-influence-xct-uncertainty-review_rodriguezsanchez_2020 (BW),
-  scatter-beam-hardening-ct-metrology_lifton_2015, introduction-computed-tomography_cantatore_2011, ct-measurement-deviations-spatial-resolution_trapp_2022 (all BW).
+Topics and coverage (slugs in sources.md; seed items listed in the seed digest lines below, snowball items added here):
+- Attenuation and interaction data, all public: xcom-photon-cross-sections_berger_2010 (PD), xray-mass-attenuation-coefficients_hubbell_2004 (PD), xray-form-factor-attenuation-ffast_chantler_2026,
+  epdl97-evaluated-photon-data-library_cullen_1997 (PD), xray-transition-energies_deslattes_2005 (PD).
+- Spectrum models: TASMIP, micro-focus TASMIP, TASMICS, SpekCalc, SpekPy v2 (seed, mostly blocked); readable additions: spekpy-web-spectrum-calculations_vorbau_2024 (open web/API, primary beam only, HVL within 1.1–3.5 % of BIPM qualities),
+  spektr3-tasmics-toolkit_punnoose_2016 (TASMICS default, tuning to a specific tube from measured output).
+- Spectrum estimation from data (scope addition "spectrum from tube and filter metadata"): xray-spectrum-qde-bezier-estimation_lifton_2021 (W(E) = spectrum × QDE, 8 parameters, ≤5 % prediction error on a held-out material),
+  spectrum-estimation-indirect-transmission_zhao_2015 (mixture of model spectra, <0.5 keV mean-energy error), xcal-model-based-spectral-calibration_li_2025 (separable source–filter–scintillator model, known kV/filter settings,
+  open Python code), beam-hardening-correction-accuracies_deshmukh_2025 (seed).
+- Beam hardening, metal and multi-material effects: seed theory papers plus metal-artifacts-attenuation-phase-microct_glinz_2022 (Ti in PA12; 0.5 mm Cu filter trades streaks for CNR),
+  metal-artifacts-transparency-adc-depth_osipov_2023 (abstract: starvation and ADC depth), metal-polymer-material-density-xct_gallardo_2024 and metal-polymer-assembly-xct-intensity_gallardo_2025 (metal amount/density vs polymer feature errors; I/I0 ≈ 0.16),
+  riveted-joints-xct-challenges_schromm_2024 (steel rivets in Al; spot-size–power coupling P ≈ 1 W/µm; penumbra condition F < P/(M−1)).
+- Scatter: anti-scatter-grid-industrial-xct_lifton_2025 (450 kV, CoCr and IN718; grid + glare model; CNR +14.5 % / +61.5 %), xray-scatter-defect-detection-pod_andriiashen_2024 (Monte Carlo SPR maps for PMMA/Al/Fe, 90–450 kV),
+  scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016 (object vs detector scatter; Compton-regime kernels scale with electron density; detector PSF depends on spectrum), scatter-correction-high-energy-tomography_tisseur_2018 (9 MeV),
+  mev-cbct-contrast-cupping-hardware_vondeschwanden_2021 (6 MeV; SPR grows with transmission length; detector-side filters), mev-cbct-image-degradation_stritt_2017 (citation only).
+- Photon starvation and noise statistics: transmission-densitometry-xray-gamma_lassahn_1979 (Poisson error; optimum μx = 2, transmission ≈ 13.5 %; dead time, pile-up), physical-effects-dimensional-deviations-simulation_yosifov_2026
+  (Poisson–Gaussian noise model σ² = σ_G² + I/K; per-effect dimensional deviations: gain correction 18 µm, focal-spot blur 16 µm, MTF 10 µm, noise 8 µm on an Al hole plate), metal-artifacts-transparency-adc-depth_osipov_2023.
+- Detector physics: flat-panel-crosstalk-spatial-resolution_karimi_2022 (cross-talk dominated MTF at 450 kV; spot 0.4→1 mm changed MTF only ~5 %), cmos-ndt-detector-dqe-mtf-nnps_linardatos_2021 (STP/MTF/NNPS/DQE chain per IEC 62220-1-1),
+  photon-counting-ct-element-discrimination-cdte_shibuya_2025 (CdTe thresholds separate Fe/Cu at 250 kV), glare in anti-scatter-grid-industrial-xct_lifton_2025, seed BAM/ASTM/ISO items.
+- Focal spot, drift, off-focal radiation, target ageing (scope addition "source stability"): penumbra-focal-spot-mixture-model_kueh_2016 (Gaussian spot + diffuse soft off-focal component, suppressed by thin Cu),
+  focal-spot-shape-tungsten-sphere_leblanc_2026 (2D spot shape from one sphere image), thermal-drift-geometric-errors-ct_deoliveira_2014 (abstract), xray-tube-factors-dimensional-ct_flay_2016 (citation only),
+  anode-surface-morphology-xray-output_siller_2021 (target roughening from thermal cycling cuts output, hardens beam), seed standards and Bircher/Ewert papers.
+  Cross-area: metrological-traceability-performance-xct_dewulf_2022 (P0-09) covers focal-spot drift after warm-up, heel effect and photon starvation ("extinction artefacts").
+- Penetration limits (gap "free kV-versus-thickness tables"): digital-industrial-radiology-training-guidelines_iaea_2015 (free copy of the ISO 17636 kV-vs-thickness chart for Cu/Ni, steel, Ti, Al, 1–1000 mm, up to 1000 kV);
+  ct-voltage-selection-material-density_ostrowska_2024 (minimum kV vs density at fixed thickness); cross-area: Dewulf 2022 (P0-09) Table 1 gives CT maximum penetrable thickness per kV for steel/ceramic, aluminium and plastic
+  (e.g. steel <8 mm at 150 kV, <40 mm at 225 kV, <70 mm at 450 kV; aluminium <50/<150/<250 mm), attributed there to Christoph & Neumann 2011; Al/steel conditions in Gallardo 2024/2025; MeV examples in von Deschwanden 2021 and House 1996.
+- Material discrimination limits: multi-energy-radiography-theory_naydenov_2005 (seed), mev-dual-energy-material-discrimination-crlb_gilbert_2025 (CRLB; Compton dominance 0.5–4 MeV limits Z discrimination), photon-counting entry above.
 
-Gaps (not covered or only by title):
-- Scatter physics in industrial CT: no readable source. Two theses were excluded as ip-restricted and the open ones are bot-walled (Lifton, Trapp, Flay).
-  Scatter-to-primary ratios by material and thickness are therefore not documented yet.
-- Photon starvation and noise statistics (Poisson and compound-Poisson statistics, electronic noise floor, minimum detectable transmission): only the I/I0 threshold
-  (Gallardo, after Villarraga-Gómez et al. 2020, doi:10.1016/j.precisioneng.2020.03.005, PW) and a review read by title.
-- Quantitative penetration tables by material (e.g. the ISO 17636-2 figure, ASTM E1441 / ISO 15708 guidance in P0-07) are PW; no free table of maximum thickness by material and kV was found.
-- Photon-counting and energy-resolving detectors (CdTe, Timepix-type) in industrial CT; scintillator physics, afterglow and lag beyond the ASTM scope note.
-- Phase-contrast edge enhancement in micro-focus lab CT and its effect on edges (not searched).
-- High-energy (linac) CT physics beyond one example: pair production regime, larger focal spots, detector efficiency at MeV.
-- Henke/CXRO low-energy data, xraylib (doi:10.1016/j.sab.2011.09.011, Elsevier) and Elam et al. data compilations: leads only.
-- Heel effect, target wear and focal-spot drift over time: mentioned in SpekPy and Bircher abstracts only.
+Gaps (after snowball):
+- Measured scatter-to-primary ratios by material, thickness and kV for industrial cone-beam CT remain scattered across single cases (Andriiashen simulations, von Deschwanden MeV); no tabulated SPR set found.
+  Key scatter sources blocked: Lifton 2015 thesis and Lifton & Carmignato 2017 (MST), Stritt 2017 thesis.
+- Detector noise models for industrial flat panels (electronic noise floor, lag/afterglow, burn-in at high kV) are covered only through medical-physics leads (Wiley BW) and the ASTM E2597 designation.
+- Free CT-specific kV-vs-thickness data beyond the Dewulf 2022 table and the radiographic chart; how the radiographic limits carry over to CT (varying chord length per angle) remains open.
+- Heel effect quantification for industrial reflection targets; target wear for transmission targets (only noted in Schromm 2024 and Dewulf 2022).
+- High-energy detector efficiency (QAE) data beyond von Deschwanden 2021 simulations; photon-counting detector limits at high flux (pile-up, charge sharing) not covered in readable industrial sources.
+- Language sweep not yet done: French CEA/INSA theses (Wils 2011, tel-04002374), German BAM/PTB items, Russian (Osipov group, Tomsk), Chinese focal-spot work.
 
 Open questions (recorded, not answered):
-- How far do the radiographic tube-voltage-versus-thickness rules (ISO 17636-2) carry over to CT, where every projection angle has a different chord length?
-- Is the I/I0 ≈ 0.16 transmission threshold material-independent? Gallardo et al. report that equal I/I0 gave more noise for steel than for aluminium.
-- Which uncertainty can be attached to attenuation data in the 20–600 keV range? EPDL97 states about 1–2 % for photoionisation at 5 keV–10 MeV and
-  FFAST states 2–3 % above 200 keV. Edge regions are less certain.
+- How far do radiographic tube-voltage-versus-thickness rules carry over to CT, where each projection angle has a different chord length?
+- Is the I/I0 ≈ 0.16 threshold material-independent? Gallardo et al. report more noise for steel than aluminium at equal I/I0; the classical counting-statistics optimum is μx = 2 (≈ 13.5 %) for a single path (Lassahn 1979).
+- How large is detector scatter/glare relative to object scatter at 200–450 kV for typical panels? Bhatia 2016 and Lifton 2025 both find it non-negligible; Karimi 2022 finds cross-talk dominating the MTF.
+- Which uncertainty can be attached to attenuation data in the 20–600 keV range (EPDL97 ~1–2 %, FFAST 2–3 % above 200 keV)?
 
-Saturation (§ 9.3): not saturated. Almost every query in this seed pass returned new relevant items, far above the 10 % threshold.
-The main limit was access (bot walls at Wiley, Elsevier, IOP, IOS, Nature, eScholarship, Southampton, Nottingham, Heidelberg, DTU Orbit), not a lack of sources.
+Saturation (§ 9.3): not saturated. In the snowball pass most queries still returned at least one new relevant item; across the last ten distinct queries or snowball steps about 4 gave new included sources (~30–40 %).
+Diminishing returns are visible for: arXiv (mostly medical/ML), OSTI full-text searches (mostly applications), and forward citations of metrology papers (mostly applications).
 
 Access notes for later passes:
-- Works without a wall: NIST PML pages, OSTI full text, arXiv, Springer open-access PDFs, BAM OPUS repository (opus4.kobv.de/opus4-bam), PTB EMPIR project pages,
-  Slovak standards portal (API, price pages, previews), INIS API (metadata).
-- OpenAlex anonymous search was rate-limited (HTTP 429) twice during the pass; Crossref worked as a fallback.
-- Scatter-correction theses often state their own methods are restricted; screen each before reading in full (§ 4.2).
-- LLNL "UCRL-JC" preprints on OSTI may carry a "not to be cited without permission" notice (excluded under § 4.4).
+- Work without a wall: NCBI efetch for PMC copies (Sensors, Materials, JACMP, Med Phys author manuscripts, J X-Ray Sci Technol), HAL theses and papers, OSTI full text, UNT Digital Library DOE reports,
+  imec and Empa (DORA) repository copies, Zaragoza Zaguan, ORBi (Liège), Springer and Nature open-access PDFs, IAEA publication PDFs.
+- Walls: MDPI PDFs and preprints.org (403), SAGE (403), IEEE (418), ETH Research Collection (429), Empa DORA for some items (403), Southampton eprints (401), scientific.net (403), EPJ conferences PDF (403),
+  Ghent biblio files behind a university sign-in (RW), everyspec (BW per § 5).
+- Screen theses and reports for IP-restriction statements before including (§ 4.2; two HAL theses excluded this pass).
+
+Proposed new areas (from this pass): none beyond P0-15 (material composition and density data) and P0-16 (phase-contrast edge effects) already proposed.
+Leads for them: P0-16 — Glinz 2022 (propagation-based edge enhancement in attenuation micro-CT; Talbot–Lau), Chabior et al. beam hardening in grating interferometry; P0-15 — density values used in Gallardo 2024 and Ostrowska 2024 (pycnometry).
 
 Terminology (original-language terms included):
-- μ/ρ mass attenuation coefficient; μen/ρ mass energy-absorption coefficient; Bragg additivity (mixture rule); absorption edge (K, L1–L3);
-  coherent (Rayleigh) vs incoherent (Compton) scattering; photoeffect; pair and triplet production; photonuclear absorption (giant dipole resonance, 5–40 MeV).
+- μ/ρ mass attenuation coefficient; μen/ρ mass energy-absorption coefficient; Bragg additivity (mixture rule); absorption edge (K, L1–L3); coherent (Rayleigh) vs incoherent (Compton) scattering; photoeffect;
+  pair and triplet production; annihilation (511 keV) photons; photonuclear absorption (giant dipole resonance, 5–40 MeV); electron density scaling in the Compton regime.
 - Atomic form factor f1, f2; anomalous dispersion f′, f″; XAFS (near-edge structure, not in the tables).
-- Bremsstrahlung; characteristic lines (Kα, Kβ, Lα); inherent filtration; heel effect; HVL; effective energy; kV ripple.
-- Beam hardening (Strahlaufhärtung; Malay: pengerasan alang); cupping; streaks; water precorrection / linearisation; Alvarez–Macovski basis decomposition; effective atomic number Zeff.
-- Metal streaks; photon starvation; transmission ratio I/I0.
-- Focal spot (Brennfleck); macro/mini/micro/nano focus; pinhole camera (Lochkamera); edge method (Kantenmethode); Siemens star (Siemensstern); line-group target (Strichgruppen-Prüfkörper); off-focal (extra-focal, secondary) radiation.
-- Geometric unsharpness Ug; total unsharpness U_T = 2·SRb; basic spatial resolution SRb (iSRb); SNRN; EPS; CNR; contrast sensitivity; DDA; CR (imaging plate); lag (afterglow); burn-in (ghosting); MTF; ERF; detector glare (long-range blur).
+- Bremsstrahlung; characteristic lines (Kα, Kβ, Lα); inherent filtration; heel effect; HVL; effective energy; kV ripple; effective spectrum W(E) = S(E)·η(E); quantum detection/absorption efficiency (QDE, QAE);
+  take-off angle; transmission vs reflection target; target (anode) ageing, surface roughening.
+- Beam hardening (Strahlaufhärtung; Malay: pengerasan alang); cupping; streaks; streak index; water precorrection / linearisation; Alvarez–Macovski basis decomposition; effective atomic number Zeff.
+- Metal streaks; photon starvation; extinction artefacts; radioscopic transparency (Russian-origin term in Osipov 2023); transmission ratio I/I0; optimum transmission (μx = 2); ADC bit depth / dynamic range.
+- Scatter-to-primary ratio (SPR); object, detector and cabinet (environmental) scatter; air gap; anti-scatter grid (focused, 1D/2D, grid ratio, septa); scatter kernel superposition (SKS); beam stop / beam-hole arrays;
+  build-up layer; detector-side filtration; diffusé (French: rayonnement diffusé).
+- Focal spot (Brennfleck); macro/mini/micro/nano focus; pinhole camera (Lochkamera); edge method (Kantenmethode); Siemens star (Siemensstern); line-group target (Strichgruppen-Prüfkörper);
+  off-focal (extra-focal, secondary) radiation; penumbra; focal-spot drift; image drift; warm-up.
+- Geometric unsharpness Ug; total unsharpness U_T = 2·SRb; basic spatial resolution SRb (iSRb); SNRN; EPS; CNR; contrast sensitivity; DDA; CR (imaging plate); lag (afterglow); burn-in (ghosting); MTF; ERF; NNPS; DQE;
+  detector glare (veiling glare, long-range blur); cross-talk; Poisson–Gaussian noise; compound Poisson; Swank factor; dead time; pile-up; photon-counting thresholds; charge sharing; Cramér–Rao lower bound.
 
 ## L2 topic digests
 
@@ -120,3 +126,16 @@ Terminology (original-language terms included):
   ct-measurement-deviations-spatial-resolution_trapp_2022.
 - Scatter attributed as the noise source for steel versus aluminium at equal transmission: metal-polymer-assembly-xct-intensity_gallardo_2025.
 - Detector-housing scatter: detector-unsharpness-two-component_zscherpel_2003.
+
+### Snowball additions (2026-11-10)
+- Scatter physics and measurement: anti-scatter-grid-industrial-xct_lifton_2025, xray-scatter-defect-detection-pod_andriiashen_2024, scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016,
+  scatter-correction-high-energy-tomography_tisseur_2018, mev-cbct-contrast-cupping-hardware_vondeschwanden_2021, mev-cbct-image-degradation_stritt_2017 (citation only).
+- Noise and starvation: transmission-densitometry-xray-gamma_lassahn_1979, physical-effects-dimensional-deviations-simulation_yosifov_2026, metal-artifacts-transparency-adc-depth_osipov_2023 (abstract).
+- Spectrum from metadata or data: spekpy-web-spectrum-calculations_vorbau_2024, spektr3-tasmics-toolkit_punnoose_2016, xray-spectrum-qde-bezier-estimation_lifton_2021, spectrum-estimation-indirect-transmission_zhao_2015,
+  xcal-model-based-spectral-calibration_li_2025.
+- Metal / multi-material: metal-artifacts-attenuation-phase-microct_glinz_2022, metal-polymer-material-density-xct_gallardo_2024, riveted-joints-xct-challenges_schromm_2024.
+- Detectors: flat-panel-crosstalk-spatial-resolution_karimi_2022, cmos-ndt-detector-dqe-mtf-nnps_linardatos_2021, photon-counting-ct-element-discrimination-cdte_shibuya_2025.
+- Source: penumbra-focal-spot-mixture-model_kueh_2016, focal-spot-shape-tungsten-sphere_leblanc_2026, thermal-drift-geometric-errors-ct_deoliveira_2014 (abstract), xray-tube-factors-dimensional-ct_flay_2016 (citation only),
+  anode-surface-morphology-xray-output_siller_2021.
+- Penetration and discrimination limits: digital-industrial-radiology-training-guidelines_iaea_2015, ct-voltage-selection-material-density_ostrowska_2024, mev-dual-energy-material-discrimination-crlb_gilbert_2025.
+- Implementations named (P2 leads): SpekPy / SpekPy Web, spektr 3.0, xpecgen, XCal (github.com/cabouman/xcal), gVirtualXray / gVXR, Geant4, GATE, MCNP6, RTK, ASTRA, aRTist (named only), SimCT (named only).
