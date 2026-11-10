@@ -153,9 +153,9 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 
 ## Next steps
 
-1. B4: waves 1–2 done; wave 3 (P0-10 + P0-11) running.
-   Before each wave, mark its areas `active` in `AREAS.md` and the B4 line `[>]` here; commit.
-2. After B4, run the end-of-batch steps (§ 13), then B5.
+1. B5 language sweeps for the B1 areas in waves of 2: wave 1 P0-01 + P0-02 (running), wave 2 P0-03 + P0-05, wave 3 P0-06.
+   Before each wave, mark its areas `active` in `AREAS.md` and the B5 line `[>]` here; commit.
+2. After B5, run the end-of-batch steps (§ 13), then B6 (language sweeps: B2 areas and P0-12).
 
 ## B5 launch notes
 
