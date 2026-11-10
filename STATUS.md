@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-10)
 
-- Phase 0: in progress; B1–B4 done; B5 is next.
+- Phase 0: in progress; B1–B4 done; B5 running (wave 1 of 3: P0-01 + P0-02).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -18,7 +18,7 @@ Phase 0:
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
-- [ ] B5 language sweeps: B1 areas
+- [>] B5 language sweeps: B1 areas (wave 1: P0-01 + P0-02)
 - [ ] B6 language sweeps: B2 areas and P0-12
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint

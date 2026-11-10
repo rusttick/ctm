@@ -9,8 +9,8 @@ Areas may be added, merged or split at any time; record the change in the change
 
 | id    | area                                                                 | status |
 |-------|----------------------------------------------------------------------|--------|
-| P0-01 | FAI processes across industries                                      | pass:snowball |
-| P0-02 | GD&T / GPS dialects and semantics                                    | pass:snowball |
+| P0-01 | FAI processes across industries                                      | active |
+| P0-02 | GD&T / GPS dialects and semantics                                    | active |
 | P0-03 | Input representations: CAD, PMI, characteristic definition           | pass:snowball |
 | P0-04 | CT volume and projection data formats and metadata                   | pass:snowball |
 | P0-05 | Output and report formats                                            | pass:snowball |
