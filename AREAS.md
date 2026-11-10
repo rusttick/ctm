@@ -18,8 +18,8 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-07 | CT metrology standards and performance verification                  | pass:snowball |
 | P0-08 | X-ray physics and material limits                                    | pass:snowball |
 | P0-09 | Reference objects and calibration artefacts                          | pass:snowball |
-| P0-10 | Defect taxonomies by material and process                            | active |
-| P0-11 | Reproducibility and long-term archival concepts                      | active |
+| P0-10 | Defect taxonomies by material and process                            | pass:snowball |
+| P0-11 | Reproducibility and long-term archival concepts                      | pass:snowball |
 | P0-12 | Digital quality infrastructure                                       | pass:seed |
 | P0-13 | Defect criticality and fitness-for-purpose acceptance                | proposed |
 | P0-14 | CT-native (volumetric) acceptance criteria versus 2D radiographic ones | proposed |
@@ -90,6 +90,18 @@ Scope additions from B1 (for the snowball and gap-fill passes):
   NDT report clauses for castings and welds, additive build reports).
 - P0-06: VDI/VDE 2617, DIN 1319, ISO 10012, ISO/TS 23165, ISO 14253-3/-4; task-specific and Bayesian uncertainty theses.
 - P0-07: accreditation and proficiency testing (ISO/IEC 17043, interlaboratory comparisons in general).
+
+Scope additions from B4:
+- P0-04: archival of CT projection and volume data (no Library of Congress assessment for DICOM, NIfTI, NRRD or Zarr found);
+  acceptable error bounds for lossy compression of CT measurement data (no metrology guidance found); with P0-11.
+- P0-07: national CT standards and accreditation documents (GB/T 37158, KS, GOST R, DAkkS/DKD, UKAS/NPL);
+  EN ISO 15708-5 and ISO/ASTM PWI 52971 as they appear; ISO 10360-11 history (project abandoned 2018–2020).
+- P0-09: NPL modular artefact framework for AM XCT (euspen 2025, PRE25116); still thin: heavy-metal and high-energy artefacts,
+  CFRP and adhesive stability, foams, glass, elastomers, fibre orientation, sphere form and homogeneity.
+- P0-10: still no readable source for mechanical-assembly defects (NASA-STD-5020 lead), foams, sheet forming,
+  aluminium extrusion, investment casting; thermal-spray coatings standards only; polymer PBF leads only.
+- P0-11: Research Object model, ProvONE, emulation-as-a-service, National Academies 2019 report (not served).
+- Phase 1 (for P1 refinement): reproducible arithmetic for iterative reconstruction (bitwise-reproducible CG on CPU and GPU, from P0-11).
 
 Scope additions from B3:
 - P0-01: GOST 15.309, GJB 908A (2024 edition?), DFARS 209.3 and the DoD FAI data item, API Q1/Q2, ASME NQA-1,
@@ -190,3 +202,4 @@ Scope notes:
 - 2026-11-08: after B1, added P0-12 (digital quality infrastructure) and scope additions for P0-01/02/03/05/06/07.
 - 2026-11-09: after B2, P0-04/07/08/09/10/11 at pass:seed; proposed P0-13 to P0-17; scope additions from B2.
 - 2026-11-09: after B3, P0-01/02/03/05/06 at pass:snowball, P0-12 at pass:seed; proposed P0-18 to P0-20; scope additions from B3.
+- 2026-11-10: after B4, P0-04/07/08/09/10/11 at pass:snowball (none saturated); scope additions from B4; no new areas proposed.

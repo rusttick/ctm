@@ -217,6 +217,12 @@ Found by agents in Phase 0 batch B3 (2026-11-09):
   BIPM SI Digital Framework and admin-shell-io repositories on GitHub.
 - OpenAlex anonymous search worked for some agents and was paused for others; keep Crossref as the fallback.
 
+Found by agents in Phase 0 batch B4 (2026-11-10):
+- Work without walls: PMC via NCBI efetch (good route to MDPI and other open-access papers), J-STAGE (scans may need OCR, jpn+eng),
+  HAL theses, OSTI reports, Library of Congress format-description pages, CCSDS documents, WRAP (Warwick) CC BY items.
+- OpenAlex anonymous use has a daily budget (HTTP 429 after many forward-citation steps); continue with Crossref.
+- WebSearch can fail on the account spend limit; agents continued with OpenAlex and Crossref.
+
 Known problems:
 - Bot walls (403 or challenge pages) seen in B1: iso.org, webstore.ansi.org, sciencedirect.com, mdpi.com,
   iopscience (serves some PDFs, then HTML), EDP Sciences, journals.pan.pl, journals.sagepub.com, europepmc.org PDFs,
@@ -228,7 +234,7 @@ Known problems:
   Southampton eprints, Nottingham worktribe, Heidelberg archive (Anubis), DTU Orbit files, CORE downloads, Hrčak,
   Cranfield DSpace, Huddersfield Pure, kclpure.kcl.ac.uk, peerj.com, mrforum.com, projekte.ffg.at, shop.ipc.org.
 - University of Padova repository files need a university login → `RW`.
-- More bot walls seen in B3 are listed in `PAYWALLED.md` § Services that block automated access.
+- More bot walls seen in B3 and B4 are listed in `PAYWALLED.md` § Services that block automated access.
   Look for author copies elsewhere; otherwise add to `MANUAL_DOWNLOADS.md`.
 - Unpaywall needs an email → not used.
 - Agents should try other services (national libraries, thesis portals, regional databases)

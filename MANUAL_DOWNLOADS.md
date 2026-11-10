@@ -8,7 +8,7 @@ primary or official documents with no free alternative first, then sources cited
 then individual papers.
 Items whose terms forbid electronic processing are not listed here; see `PAYWALLED.md` § Human-read only.
 
-Updated after Phase 0 batches B1, B2 and B3 (2026-11-09).
+Updated after Phase 0 batches B1–B4 (2026-11-10).
 
 | done | rank | slug | areas | why |
 |------|------|------|-------|-----|
@@ -188,3 +188,77 @@ URLs:
 | [ ] | iso-32000-2-pdf20_iso_2020 | P0-03 | reported free via the PDF Association; check its access terms | https://pdfa.org/announcing-no-cost-access-to-iso-32000-2-pdf-2-0/ |
 | [ ] | statistical-point-cloud-model_senin_2021 | P0-06 | Nottingham accepted manuscript; save only if it shows an open licence | https://nottingham-repository.worktribe.com/output/5268852 |
 | [ ] | xct-aerospace-engd_kourra_2016 | P0-05 | Warwick EngD; save only if no "personal research or study" notice and an open licence | WRAP 93226 |
+
+## Batch B4
+
+| done | rank | slug | areas | why |
+|------|------|------|-------|-----|
+| [ ] | 67 | surface-integrity-machined-structural-components_koster_1970 | P0-10 | PD (DTIC AD0870146); founding machining-alteration taxonomy; no free alternative |
+| [ ] | 68 | xray-tube-factors-dimensional-ct_flay_2016                 | P0-08 | PhD (Southampton); tube drift, off-focal radiation, spot shape in dimensional CT |
+| [ ] | 69 | empirical-mpe-determination_thompson_2021                 | P0-07 | CC BY; determining MPE in coordinate metrology |
+| [ ] | 70 | xct-traceability-roadmap_ferrucci_2021                    | P0-07, P0-09 | XCT traceability roadmap (MST); save only with an open licence (Manchester copy reserves TDM/AI) |
+| [ ] | 71 | detail-sensitivity-monitoring-sensmonct_ewert_2025        | P0-07 | CC BY; SensMonCT concept behind planned EN ISO 15708-5 |
+| [ ] | 72 | mev-cbct-image-degradation_stritt_2017                    | P0-08 | ETH PhD; MeV cone-beam scatter and detector efficiency |
+| [ ] | 73 | kv-dimensional-accuracy-xct_ziolkowski_2025               | P0-08 | CC BY; tube voltage versus dimensional error |
+| [ ] | 74 | penetration-length-xct_villarragagomez_2022               | P0-08 | free to read (Elsevier open archive); penetration length versus dimensional error |
+| [ ] | 75 | tigre-cbct-toolbox_biguri_2016                            | P0-04 | CC BY; geometry parameters of a widely used open toolbox |
+| [ ] | 76 | sphere-two-point-diameter-micro-cmm_nmij_2022             | P0-09 | open access (Metrologia); sphere-diameter calibration |
+| [ ] | 77 | spekpy-bremsstrahlung-model_omar_2020 (Parts I–II)        | P0-08 | CC BY; physics basis of SpekPy |
+| [ ] | 78 | oecd-glp-17-computerised-systems_oecd_2016                | P0-11 | OECD GLP No. 17, archiving of computerised-system records |
+| [ ] | 79 | acm-artifact-review-badging_acm                           | P0-11 | ACM definitions of repeatability, reproducibility, replicability |
+| [ ] | 80 | diconde-dent-digital-twins_jacob_2026                     | P0-04 | CC BY (ndt.net); DICONDE with point clouds and STEP |
+| [ ] | 81 | detector-crosstalk-450kv-ct_karimi_2023                   | P0-08 | IEEE OJIM (open access); cross-talk limits resolution at 450 kV |
+| [ ] | 82 | metal-artifacts-transparency-adc-depth_osipov_2023        | P0-08 | CC BY; photon starvation versus ADC depth |
+| [ ] | 83 | thermal-drift-geometric-errors-ct_deoliveira_2014         | P0-08 | CC BY; focal-spot thermal drift |
+| [ ] | 84 | scale-correction-submicron-ct_rwth_2025                   | P0-09 | CC BY-NC; scale errors with sub-mm field of view |
+| [ ] | 85 | xct-comparison-campaigns-ict_obaton_2022                  | P0-07 | iCT 2022 comparison campaign (the iCT 2020 paper is rank 33) |
+| [ ] | 86 | xct-porosity-comparison-am_wilbig_2025                    | P0-07 | open access (MDPI); porosity comparison |
+| [ ] | 87 | harmonized-protocol-proficiency-testing_thompson_2006     | P0-07 | IUPAC technical report; origin of fitness-for-purpose SD for PT |
+| [ ] | 88 | burrs-analysis-control-removal_aurich_2009                | P0-10 | eScholarship copy of CIRP keynote (488 citations); save only with an open licence |
+| [ ] | 89 | afp-defect-formation_belnoue_2017                         | P0-10 | CC BY; AFP defects |
+| [ ] | 90 | waviness-classification-composites_thor_2020              | P0-10 | CC BY; waviness classification |
+| [ ] | 91 | fff-defect-classification_erokhin_2023                    | P0-10 | ChemRxiv CC BY-NC-ND preprint |
+| [ ] | 92 | traceability-ct-dimensional-thesis_horvaticnovak_2018      | P0-09 | Croatian PhD (FSB Zagreb); host unreachable from here |
+| [ ] | 93 | trusting-trust_thompson_1984                              | P0-11 | Turing lecture, free on ACM DL; compiler-trust problem |
+| [ ] | 94 | premis-3-owl-ontology_loc                                 | P0-11 | PREMIS-to-PROV alignment |
+| [ ] | 95 | usaf-to-33b-1-1-nde_usaf (+ MIL-HDBK-728/5)               | P0-08 | PD; kV-versus-steel-thickness table; fetch from an official host only |
+| [ ] | 96 | steel-tube-ct-accuracy_matec_2019; compound-workpiece-ct-distances_iop_2018; am-benchmarking-artefact_addma_2019 | P0-09 | CC BY; low-medium importance |
+
+URLs:
+67. https://apps.dtic.mil/sti/citations/AD0870146
+68. https://eprints.soton.ac.uk/id/eprint/414010
+69. https://doi.org/10.1088/1361-6501/ac0c49
+70. https://doi.org/10.1088/1361-6501/abf058
+71. eprints.soton.ac.uk/503762 or the DIR2025 proceedings on ndt.net
+72. https://doi.org/10.3929/ethz-b-000202042
+73. https://doi.org/10.1016/j.measurement.2025.118439
+74. https://doi.org/10.1016/j.precisioneng.2022.10.001
+75. https://doi.org/10.1088/2057-1976/2/5/055010
+76. https://doi.org/10.1088/1681-7575/ac579e
+77. https://doi.org/10.1002/mp.14359; https://doi.org/10.1002/mp.14360
+78. https://one.oecd.org/document/ENV/JM/MONO(2016)13/en/pdf
+79. https://www.acm.org/publications/policies/artifact-review-and-badging-current
+80. https://doi.org/10.58286/33237
+81. https://doi.org/10.1109/OJIM.2023.3332342
+82. https://www.mdpi.com/2076-3417/13/4/2666/pdf
+83. https://www.scientific.net/KEM.613.327
+84. https://doi.org/10.1016/j.tmater.2025.100054 (RWTH record RWTH-2026-03786)
+85. see areas/P0-07/log.md (Obaton et al. 2022, iCT 2022, ndt.net)
+86. see areas/P0-07/log.md (Wilbig et al. 2025)
+87. https://doi.org/10.1351/pac200678010145
+88. https://escholarship.org/uc/item/0zz4s5qb
+89. https://doi.org/10.1016/j.compositesa.2017.08.008
+90. urn:nbn:de:bvb:384-opus4-800487
+91. https://doi.org/10.59761/rcr5103 (ChemRxiv preprint)
+92. http://repozitorij.fsb.hr/8688/
+93. https://doi.org/10.1145/358198.358210
+94. https://id.loc.gov/ontologies/premis-3-0-0.html
+95. official USAF / DLA ASSIST copies only (not everyspec reposts)
+96. https://doi.org/10.1051/matecconf/201929904009; https://doi.org/10.1088/1757-899x/426/1/012009; https://doi.org/10.1016/j.addma.2019.100964
+
+### Check terms first (B4)
+
+| done | slug | areas | why | URL |
+|------|------|-------|-----|-----|
+| [ ] | physical-virtual-assembly-ilc_stolfi_2018 | P0-07 | DTU Orbit; save only if it carries its own open licence | https://doi.org/10.1016/j.precisioneng.2017.08.018 |
+| [ ] | cfrp-time-dependent-deformation_arao_2009 | P0-09 | JAXA repository accepted manuscript (503 when tried); Springer AM terms apply unless it has its own licence | https://doi.org/10.1007/s11043-009-9081-1 |

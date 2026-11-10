@@ -608,3 +608,432 @@
 - materials/conditions: Ni-Mo-V and Ni-Cr-Mo-V rotor steels; heavy forgings and steel castings.
 - stated-limitations: the author describes the classification as his own and based on limited personal experience (as stated).
 
+
+## Snowball pass 2026-11-10 — thin processes (grouped by process)
+
+### Joining of thermoplastics (polymer welding)
+
+### en-16296-thermoplastic-weld-imperfections_cen_2021
+- cite: EN 16296:2021 Imperfections in thermoplastics welded joints — Quality levels (status: current; STN EN 16296:2021)
+- copyright: PW
+- scope: Quality levels B, C and D (B most stringent) for imperfections in thermoplastic welded joints cooled to ambient temperature, material thickness above 2.0 mm.
+  Covers heated-tool welding, electrofusion socket welding, hot-gas welding with filler rod, extrusion welding and solvent welding of pipes; materials listed in its Table 1.
+  The quality levels refer to production quality, not fitness for purpose; the level is to be fixed by the application standard or the parties before production (scope text of the national record).
+- governs: taxonomy plus acceptance layer for welded polymer joints (the polymer counterpart of ISO 5817).
+- related: same structure as iso-5817-weld-quality-levels_iso_2023 (quality levels B/C/D, production quality vs fitness for purpose); German DVS 2202-1 guideline on imperfections in thermoplastic welded joints (lead, not checked).
+- source-of-info: https://normy.normoff.gov.sk/norma/133088/ (API record; preview URL returned no PDF)
+- purchase: national standards bodies; price not shown; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "16296"
+- importance: only European acceptance standard found for welded polymer joints; no free alternative.
+
+### Rolling (hot-rolled steel products)
+
+### en-10163-hot-rolled-surface-discontinuities_cen_2004
+- cite: EN 10163-1/-2/-3:2004 Delivery requirements for surface condition of hot-rolled steel plates, wide flats and sections — Part 1: General requirements (with AC:2007); Part 2: Plate and wide flats; Part 3: Sections (status: current; STN EN 10163-1/-2/-3:2005)
+- copyright: PW
+- scope: Part 1 gives general requirements on the surface quality of hot-rolled plates, wide flats and sections: the kind, permitted depth and permitted size of the affected surface area for discontinuities (split into imperfections and defects) and for repair by grinding or welding (Slovak scope text, translated).
+  Part 2 applies to plate and wide flats 3 mm to 400 mm thick; Part 3 to sections.
+- governs: taxonomy (imperfection vs defect on rolled surfaces) and acceptance (depth and area limits; repair rules) for rolled steel product surfaces.
+- related: EN 10160 (ultrasonic testing of steel flat product ≥ 6 mm, internal laminations; STN EN 10160:2001, record https://normy.normoff.gov.sk/norma/84907/, lead not recorded separately).
+- source-of-info: https://normy.normoff.gov.sk/norma/97811/, /97812/, /97813/ (API records)
+- purchase: national standards bodies; price not shown; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "10163"
+- importance: the only rolling-defect acceptance standard found so far; distinguishes imperfection from defect by depth on rolled surfaces.
+
+### Glass (flat and laminated)
+
+### en-572-2-float-glass-defects_cen_2012
+- cite: EN 572-2:2012 Glass in building — Basic soda lime silicate glass products — Part 2: Float glass (status: current; STN EN 572-2:2013)
+- copyright: PW
+- scope: Dimensions and minimum quality of float glass for building, with respect to optical and visual faults, for jumbo, split and over-size plates; other sizes (supplied and final cut) are in EN 572-8 (Slovak scope text, translated).
+- governs: acceptance of optical and visual faults (glass-making defects) in float glass.
+- related: EN 572-1 (definitions); EN 572-8; iso-12543-6-laminated-glass-appearance_iso_2021; ISO 10110-7 (optical element surface imperfections; see below); fractography-ceramics-glasses_quinn_2026 (flaw types in glass).
+- source-of-info: https://normy.normoff.gov.sk/norma/116500/ (API record)
+- purchase: national standards bodies; price not shown; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "572-2"
+
+### iso-12543-6-laminated-glass-appearance_iso_2021
+- cite: ISO 12543-6:2021 Glass in building — Laminated glass and laminated safety glass — Part 6: Appearance (status: current; EN ISO 12543-6:2021; STN EN ISO 12543-6:2022)
+- copyright: PW
+- scope: Defects of finished sizes, and test methods, for the appearance of laminated glass when looking through it, with special attention to acceptability criteria in the vision area (scope text of the national record).
+- governs: taxonomy and acceptance of appearance defects in a multi-layer glass/interlayer product (a multi-material assembly).
+- related: en-572-2-float-glass-defects_cen_2012.
+- source-of-info: https://normy.normoff.gov.sk/norma/134552/ (API record; no preview PDF)
+- purchase: national standards bodies; price not shown; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "12543-6"
+
+### Powder metallurgy
+
+### iso-3252-pm-vocabulary_iso_2023
+- cite: ISO 3252:2023 Powder metallurgy — Vocabulary (status: current; EN ISO 3252:2023; STN EN ISO 3252:2023)
+- copyright: PW
+- scope: Terms of powder metallurgy, the manufacture of metal powders and of articles made from them (with or without non-metallic powders) by forming and sintering (scope text of the national record).
+- governs: PM vocabulary, the terminology layer for compacting, sintering and porosity terms (whether it defines defect terms such as lamination or green crack is not visible in the record).
+- related: ISO 2738:2026 (density, oil content and open porosity of permeable sintered metals; record https://normy.normoff.gov.sk/norma/142326/); MPIF Standard 35 (see mpif-standard-35-pm-materials_mpif_2024).
+- source-of-info: https://normy.normoff.gov.sk/norma/136875/ (API record)
+- purchase: national standards bodies; price not shown; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "3252"
+
+### Coatings and thermal spray
+
+### iso-14917-thermal-spray-terminology_iso_2017
+- cite: ISO 14917:2017 Thermal spraying — Terminology, classification (status: current; EN ISO 14917:2017; STN EN ISO 14917:2018)
+- copyright: PW
+- scope: Defines thermal spraying processes and general terms; classifies the processes by kind of spray material, kind of operation and energy carrier; sets abbreviations for processes, coatings and production steps (Slovak scope text, translated).
+- governs: process vocabulary for sprayed coatings (terminology layer).
+- related: iso-14923-thermal-spray-coating-characterization_iso_2003.
+- source-of-info: https://normy.normoff.gov.sk/norma/126873/ (API record)
+- purchase: national standards bodies; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "14917"
+
+### iso-14923-thermal-spray-coating-characterization_iso_2003
+- cite: ISO 14923:2003 Thermal spraying — Characterization and testing of thermally sprayed coatings (status: current; EN ISO 14923:2003; STN EN ISO 14923:2004)
+- copyright: PW
+- scope: Characterisation and testing of thermally sprayed coatings (title only; the national record has no scope text and no preview).
+- governs: coating characteristics such as porosity, oxide content, unmelted particles, cracks and adhesion are the usual subjects (not confirmed from the record; to verify).
+- related: iso-14917-thermal-spray-terminology_iso_2017; ASTM E2109 (area-percent porosity in thermal spray coatings; ASTM, designation only, not read).
+- source-of-info: https://normy.normoff.gov.sk/norma/92858/ (API record)
+- purchase: national standards bodies; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "14923"
+
+### iso-4628-coating-defect-designation_iso_2016
+- cite: ISO 4628 series, Paints and varnishes — Evaluation of degradation of coatings — Designation of quantity and size of defects, and of intensity of uniform changes in appearance: Part 1:2016 general introduction and designation system; Part 2:2016 blistering; Part 3:2024 rusting; further parts (cracking, flaking, chalking, filiform corrosion Part 10:2024 and others) (status: current; EN ISO 4628-x)
+- copyright: PW
+- scope: Part 1 defines a system for designating the quantity and size of coating defects and the intensity of uniform appearance changes, intended mainly for defects from ageing and weathering; other parts apply it to specific defect types, with pictorial reference scales (scope text of Part 10 record, which restates Part 1).
+- governs: quantity/size rating scale for coating defects (taxonomy plus graded severity, like the ASTM casting reference images); defects are service-induced rather than manufacturing defects.
+- related: the graded-reference-image approach of astm-casting-reference-radiograph-family_astm_2020.
+- source-of-info: https://normy.normoff.gov.sk/norma/123230/, /123228/, /140925/, /138670/ (API records)
+- purchase: national standards bodies; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "4628"
+
+### Additive manufacturing of polymers (material extrusion, powder bed fusion)
+
+### fdm-polymer-composite-defects-review_wickramasinghe_2020
+- cite: Wickramasinghe, S.; Do, T.; Tran, P. (2020). FDM-Based 3D Printing of Polymer and Associated Composite: A Review on Mechanical Properties, Defects and Treatments. Polymers 12(7):1529. doi:10.3390/polym12071529
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7407763 (PMC full text, publisher version)
+- found: 2026-11-10 OpenAlex "defects polymer additive manufacturing review" (OA filter)
+- areas: P0-10
+- summary: Review of material extrusion (FDM/FFF) printed polymers and fibre-reinforced composites with a section that groups the inherent defects of the process and their origins, followed by treatments (post-processing) to reduce them.
+  Defect groups named: shape distortion from residual stress due to non-uniform temperature gradients; voids in the matrix and in the filament; gaps between beads and between layers (inter-bead / inter-layer voids, leading to delamination); uneven fibre distribution; poor fibre–matrix bonding (fibre pull-out, poor impregnation of fibre bundles); surface roughness from the staircase effect.
+  Void origins are split into voids already present in the filament (small, hard to control by print parameters) and voids created during printing (air traps, bead/layer gaps, uneven matrix and filament diameter).
+- concepts: inter-layer void; inter-bead gap; intra-filament void; staircase effect; warping/shape distortion; fibre pull-out; fibre–matrix debonding; delamination between layers; porosity percentage.
+- materials/conditions: PLA, ABS, nylon and fibre-reinforced (short and continuous carbon/glass fibre) filaments; layer thickness typically 0.05–0.4 mm (as stated).
+- reported-results: intra-filament voids smaller than 16.4 µm observed in cited experiments and said to contribute strongly to porosity %; inter-layer voids scale with air gap and layer thickness (as stated, citing others).
+- stated-limitations: some void formation is described as inherent to the process and not removable by parameter choice alone.
+- follow-up: Papon et al. (void/fracture toughness in FFF composites, ref. 190); He et al. (voids near crack initiation, ref. 197); ISO/ASTM 52900 process categories (recorded).
+
+### Bulk forming (forging, extrusion, drawing)
+
+### central-bursting-drawing-extrusion_moritoki_1990
+- cite: Moritoki, H. (1990). Central bursting in drawing and extrusion under plane strain. Transactions of the Japan Society of Mechanical Engineers Series A 56(531):2333–2339. doi:10.1299/kikaia.56.2333
+- title-orig: 平面ひずみの引抜き，押出し加工における中心割れ発生について
+- lang: ja
+- type: journal
+- tier: T1
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/kikaia1979/56/531/56_531_2333/_pdf (publisher scan; OCR'd locally, jpn+eng)
+- found: 2026-11-10 OpenAlex title search "central burst extrusion drawing"
+- areas: P0-10
+- summary: Treats central bursting (internal chevron cracks on the axis of drawn or extruded products) as a loss of uniqueness of the plastic solution, with a static and a kinematic (localised necking) bifurcation that coincide in plane strain.
+  Gives a criterion linking tensile strain in the forming direction, the work-hardening exponent and the mean die pressure over shear strength, and examines the effect of die geometry and process conditions.
+  The introduction notes that internal cracks from cold working cannot be seen from outside, occur at very low frequency, and are linked to dispersed material defects (voids, inclusions); oxygen content in copper stock is cited as correlated with the cracking limit.
+- concepts: 中心割れ (central bursting / chevron crack); 内部割れ (internal crack); 引抜き (drawing); 押出し (extrusion); 平面ひずみ (plane strain); localised necking; bifurcation.
+- materials/conditions: analytical, plane strain; drawing and extrusion through wedge dies.
+- stated-limitations: plane-strain analysis only.
+- follow-up: Avitzur, B. (1968) Analysis of central bursting defects in extrusion and wire drawing, J. Eng. Ind. 90(1):79, doi:10.1115/1.3604608 (classic, PW, 135 citations); CIRP Annals 1993 doi:10.1016/s0007-8506(07)62441-x (numerical and ultrasonic evaluation; detection → P1-14).
+- importance-note: internal, invisible-from-outside defect of drawn and extruded bar/wire — a defect type only volumetric NDT would reveal.
+
+### al-forging-flow-line-defects-review_wang_2026
+- cite: Wang, H.; Quan, G.-Z.; Pan, C.; Dong, Y.; Zhou, J. (2026). Flow-Line Evolution, Defect Formation, and Structure–Property Relationships in Aluminum Alloy Forging: A Review. Materials 19(8):1665. doi:10.3390/ma19081665
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13117697 (PMC, publisher version)
+- found: 2026-11-10 OpenAlex title search "forging defects review"
+- areas: P0-10
+- summary: Review of how material flow in aluminium-alloy forging forms flow lines and how abnormal flow produces defects: folding/laps, flow-through discontinuities, vortex-like flow instability and exposed (cut) flow lines; links flow-line morphology to anisotropy, notch sensitivity, corrosion and fatigue.
+  Reports a classification of die-forging folds (after Gao et al.) by dominant flow mode: confluence-type (material converging into a cavity), bending-type (bending and closure of a thin wall) and local-loading-type (surface step from staged local deformation followed by closure).
+  Notes that the low-pressure core of a recirculating flow zone can entrain gas and oxide fragments, later seen as pores, blisters or bifilm-like discontinuities.
+- concepts: flow line (streamline, fibre); folding/lap; flow-through defect; vortex-like instability; exposed flow line; confluence-type, bending-type, local-loading-type fold; bifilm.
+- materials/conditions: wrought and cast-forged aluminium alloys; die forging, isothermal forging.
+- stated-limitations: authors separate established mechanisms from those resting on indirect evidence.
+- follow-up: Gao et al. (fold classification in die forging; refs. 48–49 of the review).
+
+### Electronics: printed circuit board fabrication
+
+### ecss-q-st-70-60c-pcb-qualification-procurement_ecss_2025
+- cite: ECSS-Q-ST-70-60C Rev.1 (30 April 2025). Space product assurance — Qualification and procurement of printed circuit boards. ESA Requirements and Standards Section for ECSS. (status: current; replaces ECSS-Q-ST-70-60C of 1 June 2018, which merged ECSS-Q-ST-70-10C and -70-11C)
+- type: standard
+- tier: T1
+- copyright: FR (© ESA for the members of ECSS; free download; no use restriction beyond the warranty disclaimer found)
+- read-copy: https://ecss.nl/wp-content/uploads/2025/05/ECSS-Q-ST-70-60C-Rev.1(30April2025).pdf (321 pages)
+- found: 2026-11-10 WebSearch "ECSS-Q-ST-70-60C Rev.1 ..." (follow-up of ecss-q-st-70-61c-high-reliability-assembly_ecss_2022)
+- areas: P0-10
+- scope: Requirements for PCB manufacturers, purchasers and qualification bodies for technology qualification and procurement of rigid, flex, rigid-flex, HDI and RF boards for space.
+- governs: the PCB-fabrication defect vocabulary (clause 3 definitions: blister, crazing, delamination, interconnect defect, measling, smear, wicking and others) and the acceptance layer (clause 10 tables, each giving a technological feature, acceptance criterion, inspection sample and measurement method).
+- summary: Clause 10 lists acceptance criteria per feature, verified mainly by microsectioning (≥ 200× bright field) and by visual inspection; it also defines FAI on PCB by microsectioning (clause 8.5).
+  Features with tables include plating voids and inclusions in copper, microvia plating voids, wedge voids, resin voids, delamination/blistering/crazing/measling, pad lift and associated laminate cracks, dielectric cracks, cracks and separation in copper, smear, hole-wall pull-away and resin recession, nail heading, wicking, adhesive voids in rigid-flex and coverlay, solder-mask voids, and conductor defects (mouse bites, dents, nicks).
+  Examples of stated criteria: resin voids — target none, incidental voids acceptable if ≤ 80 µm and the remaining insulation meets the PCB definition dossier; delamination, blistering, crazing, measling — not acceptable; pad lift — acceptable only after thermal stress with height ≤ 40 µm and cracks not touching the hole wall.
+- concepts: technological feature; target condition; microsection (coupon A/B, Bn); thermal stress / rework simulation; annular ring; wedge void; resin void; hole-wall pull-away (HWPA); resin recession; nail heading; wicking; measling; crazing; smear; interconnect defect (ICD).
+- materials/conditions: rigid (epoxy, polyimide), flex and rigid-flex laminates, HDI with microvias.
+- stated-limitations: the text contains no X-ray or CT inspection method; all internal features are evaluated destructively on coupons (no occurrence of "X-ray" or "radiograph" in the text).
+- related: ecss-q-st-70-61c-high-reliability-assembly_ecss_2022 (assembly); ECSS-Q-ST-70-12C (PCB design); IPC-6012 / IPC-A-600 (designation only, see ipc-electronics-acceptability-standards_ipc_2024).
+
+### Assembly workmanship (polymeric application, encapsulation, crimping, harnesses, fastener staking)
+
+### nasa-std-87391b-polymeric-application-electronics_nasa_2016
+- cite: NASA-STD-8739.1B Change 2 (approved 2016-06-30). Workmanship Standard for Polymeric Application on Electronic Assemblies. NASA, Washington DC. (status: current; baseline 1999)
+- type: standard
+- tier: T1
+- copyright: PD (US federal government work)
+- read-copy: https://standards.nasa.gov/sites/default/files/standards/NASA/B/2/nasa-std-87391B-Change-2.pdf (53 pages)
+- found: 2026-11-10 standards.nasa.gov, follow-up "NASA-STD-8739.x workmanship standards" of 3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012
+- areas: P0-10
+- scope: Workmanship requirements for staking, bonding, conformal coating and encapsulation (potting) of electronic assemblies.
+- governs: acceptance of bubbles, voids, pinholes, incomplete fill, delamination and coverage defects in polymer applied to assemblies.
+- summary: Gives numeric bubble and void limits for each application type, plus requirements that the manufacturing documentation define bond-line thickness and the method and acceptance for voiding of bonds.
+  Fastener staking: no separation or delamination from bolt, screw or washer/nut; no voids or air bubbles larger than 0.635 mm (0.025 in) in diameter.
+  Encapsulation: material must fill the required areas completely and adhere as intended; bubbles or pinholes under 0.635 mm diameter; no bubble or series of bubbles forming a continuous path between non-common conductors; for high-voltage applications no bubble or pinhole above 0.0254 mm (0.001 in), before and after cure.
+  Conformal coating: figures of acceptable and rejectable bubbles and coverage defects; coating or staking inside keep-out areas is a defect.
+- concepts: staking; bond line thickness; voiding; encapsulation / potting; underfill; conformal coating; bubble; pinhole; air entrapment; continuous path between non-common conductors; keep-out area.
+- materials/conditions: polymeric staking, bonding, coating and potting compounds on printed wiring assemblies.
+- stated-limitations: inspection is mostly visual with magnification; the bond-voiding evaluation method is left to the manufacturing documentation.
+- related: nasa-std-87394a-crimping-cables-harnesses_nasa_2016; NASA-STD-8739.6B (implementation requirements, invokes J-STD-001 and IPC-A-610 with NASA addenda; IPC parts designation-only); ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.
+
+### nasa-std-87394a-crimping-cables-harnesses_nasa_2016
+- cite: NASA-STD-8739.4A Change 4 (approved 2016-06-30). Workmanship Standard for Crimping, Interconnecting Cables, Harnesses, and Wiring. NASA, Washington DC. (status: current; baseline 1998)
+- type: standard
+- tier: T1
+- copyright: PD (US federal government work)
+- read-copy: https://standards.nasa.gov/sites/default/files/standards/NASA/A/4/nasa-std-87394a_w_change_4_0.pdf (113 pages)
+- found: 2026-11-10 standards.nasa.gov (same follow-up)
+- areas: P0-10
+- scope: Workmanship for crimped contacts and terminals, wire preparation, shields, cable and harness fabrication, connector assembly and testing.
+- governs: assembly-level defects of wiring: crimp joint condition, conductor insulation gap, strand damage, shield strand damage, protruding strands, birdcaging, routing and strain relief.
+- summary: Lists accept/reject conditions for crimped and soldered terminations and harnesses, e.g. nicked shield strands not above 10 % of strands and no severed shield strands; no protruding wire strands; conductor insulation gaps roughly equal and within the stated insulation-gap limits; crimp tensile requirements by conductor size.
+  It notes that latent defects can be excited by dielectric withstanding voltage tests, and that solder joints follow J-STD-001 defect criteria, with interim visual inspection or X-ray named as examples of measures where joints cannot be seen.
+- concepts: crimp barrel; insulation gap; birdcaging (radial expansion of strands); nicked/severed strand; shield termination; strain relief; dielectric withstanding voltage (DWV); latent defect.
+- stated-limitations: criteria are written for visual inspection and pull tests; X-ray is mentioned only as an example measure.
+- related: nasa-std-87391b-polymeric-application-electronics_nasa_2016.
+
+### Additive manufacturing (metal) — snowball additions
+
+### msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017
+- cite: MSFC-STD-3716 (Baseline, 2017-10-18). Standard for Additively Manufactured Spaceflight Hardware by Laser Powder Bed Fusion in Metals. NASA Marshall Space Flight Center. (status: listed on standards.nasa.gov; NASA-STD-6030 is the later agency-level standard for the same subject)
+- type: standard
+- tier: T1
+- copyright: PD (US federal government work)
+- read-copy: https://standards.nasa.gov/sites/default/files/standards/MSFC/Baseline/0/msfc-std-3716.pdf (93 pages)
+- found: 2026-11-10 standards.nasa.gov, follow-up of nasa-std-6030-am-requirements-spaceflight_nasa_2021 ("MSFC-STD-3716 Appendix B 6.2.14.2")
+- areas: P0-10
+- summary: Predecessor of NASA-STD-6030 for L-PBF metal parts; requirements (AMR-xx) with rationale.
+  Build anomalies to record on visual inspection before blasting: witness lines, unusual discoloration, laminar defects (cracks, tears), separation from supports, geometric distortion; recoater blade damage to be noted.
+  All parts need comprehensive NDE for surface and volumetric defects; for Class A parts, crack or crack-like indications are not accepted without fracture-mechanics treatment; internal dimensions may be confirmed by CT.
+  Appendix B 6.2.14 states that the layered process tends to prevent volumetric defects with large build-direction height; the concern is planar defects along the build plane (aligned or chained porosity, laminar cracks) with very low contained volume and limited Z-height, demanding for radiography and CT; weld and casting defect classes are said generally not to apply, and until an accepted L-PBF defect catalogue with detection limits exists, NDE techniques and acceptance criteria may stay part-specific.
+  Also discusses near-surface and surface-connected porosity versus wall thickness, and the doubt whether NASA-STD-5009 flaw sizes apply to L-PBF.
+- concepts: build anomaly; witness line; laminar defect; planar defect along build plane; chained/aligned porosity; contained volume; near-surface porosity; boundary artefacts; Class A/B/C parts; integrity vs workmanship proof test; CIFS demonstration part.
+- materials/conditions: L-PBF metals (Inconel 718/625, Ti-6Al-4V and others named in the standard).
+- stated-limitations: no accepted L-PBF defect catalogue at the time of writing (as stated).
+- related: nasa-std-6030-am-requirements-spaceflight_nasa_2021 (successor); nasa-std-5009c-nde-fracture-critical_nasa_2023; ASTM E3166 recorded in P0-07 by designation (cross-reference).
+
+### Adhesive bonding
+
+### adhesive-bonding-mechanisms-defects-review_dachev_2025
+- cite: Dachev, D.; Kazilas, M.; Alfano, G.; Omairey, S. (2025). Towards Reliable Adhesive Bonding: A Comprehensive Review of Mechanisms, Defects, and Design Considerations. Materials 18(12):2724. doi:10.3390/ma18122724
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12195023 (PMC, publisher version)
+- found: 2026-11-10 OpenAlex "adhesive bonded joints defects kissing bond review" (OA filter)
+- areas: P0-10
+- summary: Review of adhesion mechanisms, adhesive types and application, failure modes and a defect section that maps each defect to a failure zone of the joint cross-section (adhesive layer → cohesive failure, interface → adhesive failure, adherend → substrate failure).
+  Defects treated: kissing bond (contact without adhesion, mostly from surface contamination; loss of adhesion; no agreed framework for critical size or for reproducing it), porosity and voids (no decisive distinction in the literature; porosity = clusters of micro-voids from volatiles, entrapped air and cure reactions; voids = larger adhesive-free areas), poor cure and adhesive cracks (insufficient mixing, pot life exceeded, wrong cure environment), bond-line thickness (defect probability said to rise with adhesive volume), surface preparation and ageing.
+  Failure-mode classification after ASTM D5573 (designation only): adhesive, cohesive, substrate, fibre tear, light fibre tear, stock break, mixed mode.
+- concepts: kissing bond; weak bond; porosity vs void; poor cure; bond line thickness; adhesive / cohesive / substrate failure; fibre-tear failure; cohesive zone model.
+- materials/conditions: structural adhesives (epoxy, polyurethane, acrylic and others) on metals and CFRP; automotive and aerospace joints.
+- stated-limitations: no unified framework for defect interaction, stochastic variability or critical defect size; multi-defect interaction largely unexplored (as stated).
+- follow-up: Katnam et al. 2011 (porosity in bonded joints); ISO 10365 (failure patterns, noted in seed as lead); ASTM D5573 (designation only).
+
+### Sintering of powders (PIM, MIM, CIM) — snowball additions
+
+### pim-metal-ceramic-parts_gonzalez-gutierrez_2012
+- cite: González-Gutiérrez, J.; Beulke Stringari, G.; Emri, I. (2012). Powder Injection Molding of Metal and Ceramic Parts. In: Wang, J. (Ed.), Some Critical Issues for Injection Molding, InTech, Rijeka, ch. 3. doi:10.5772/38070
+- type: chapter
+- tier: T2
+- copyright: OL:CC-BY-3.0
+- read-copy: https://www.intechopen.com/citation-pdf-url/33645 (publisher version, 26 pages)
+- found: 2026-11-10 OpenAlex "metal injection moulding defects" (OA filter; listed under investment-casting query)
+- areas: P0-10
+- summary: Overview of the PIM process chain (powder, binder, mixing, moulding, debinding, sintering) with defects tied to each stage.
+  Feedstock: segregation of powder and binder leads to visual defects, excess porosity, warpage and cracks after sintering; powder–binder separation during moulding.
+  Debinding: named as one of the most critical steps; inadequate debinding gives bloating, blistering, surface cracking and large internal voids; too-fast heating raises vapour pressure in the core and causes cracks or shape deformation; solvent debinding defects (cracking, slumping, sagging) are linked to binder swelling; a table compares thermal, solvent and catalytic debinding including their defect risks.
+  Sintering: shrinkage is ideally isotropic; distortion from gravity or stress relaxation.
+- concepts: feedstock segregation; powder–binder separation; green part; brown part; bloating; blistering; slumping; sagging; transverse crack; isotropic shrinkage; thermal / solvent / catalytic debinding.
+- materials/conditions: metal and ceramic powders; wax/PE/PP, POM-based binders.
+- follow-up: Thomas-Vielma et al. 2007 (solvent debinding defects); Oliveira et al. 2005 (binder removal rate and defects); German 1990 Powder Injection Moulding (MPIF, book); metal-powder-injection-molding-advance_nishiyabu_2009 (seed).
+
+### Casting — die casting and investment casting (snowball additions)
+
+### pore-defects-die-casting-fractal_hangai_2006
+- cite: Hangai, Y.; Yoshida, S.; Kitahara, S.; Amada, S. (2006). Evaluation of Pore Defects in Die Casting Using Fractal Dimensions. Journal of the Japan Institute of Metals 70(7):568–571. doi:10.2320/jinstmet.70.568
+- title-orig: フラクタル次元によるダイカスト内空洞欠陥評価
+- lang: ja
+- type: journal
+- tier: T1
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/jinstmet/70/7/70_7_568/_pdf (publisher version)
+- found: 2026-11-10 OpenAlex "die casting porosity classification" (OA filter)
+- areas: P0-10
+- summary: States that internal die-casting cavity defects are broadly divided into blow holes (gas or vaporised lubricant/release agent entrained by high-speed injection; near-spherical with smooth walls) and shrinkage porosity (feeding cut off; irregular, rough walls, in thick sections), and that their systematic classification is not clearly established and relies on shop-floor experience.
+  Proposes the fractal dimension of the pore outline on cut sections as a quantitative indicator to separate the two types; also uses an outline-length criterion (below a 1 mm-diameter circle perimeter taken as blow hole, above 2 mm as shrinkage, in the sections studied).
+- concepts: ブローホール (blow hole); 引け巣 (shrinkage porosity / shrinkage cavity); 内部鋳造欠陥 (internal casting defect); 空洞欠陥 (cavity defect); fractal dimension of boundary; box counting.
+- materials/conditions: ADC12 aluminium die castings (car air-conditioner compressor parts); 2D sectional images.
+- reported-results: fractal dimension of the outline about 1.05–1.09 for blow holes and 1.15–1.17 for shrinkage porosity (as stated).
+- stated-limitations: 2D sections only; one alloy and part type.
+- follow-up: companion paper doi:10.2320/jinstmet.71.688 (porosity area distribution in die casting by fractal dimensions, 2007); P1-14 lead (shape-based pore-type classification; transfer to 3D CT not addressed in the paper).
+
+### Glass and optical elements — snowball additions
+
+### iso-10110-7-18-optical-imperfections_iso_2017
+- cite: ISO 10110-7:2017 Optics and photonics — Preparation of drawings for optical elements and systems — Part 7: Surface imperfections (3rd edition, approved 2017-08-16, 12 pages; replaces ISO 10110-7:2008; status: current) and ISO 10110-18:2018 Part 18: Stress birefringence, bubbles and inclusions, homogeneity, and striae (status: current; successor of ISO 10110-3:1996 bubbles and inclusions, withdrawn, and of the related striae/homogeneity parts)
+- copyright: PW
+- scope: Part 7 specifies how to indicate the acceptance level of surface imperfections within a test region on single optical elements and optical assemblies: localised imperfections (pits, digs), edge chips and long scratches, on transmitting and reflecting, coated or uncoated surfaces; acceptance considers functional (image formation, durability) and cosmetic effects; permissible imperfections are given either by affected area (dimensional method) or by visibility (visibility method).
+  Part 18 specifies tolerances for four categories of bulk imperfections in optical material — stress birefringence, bubbles and inclusions, homogeneity, striae — applicable to a finished part, a finished system or the raw material.
+  ISO 10110-3:1996 defined "other inclusions" as localised bulk defects of essentially circular cross-section, including striae knots, small stones, sand and crystals (secondary description, not read).
+- governs: drawing indication and acceptance of surface and bulk (volumetric) imperfections in glass optics; Part 18 is a volumetric acceptance scheme for bubbles and inclusions.
+- related: ISO 14997 (test methods for surface imperfections); ISO/TR 21477:2017 (relation between the dimensional and visibility methods); en-572-2-float-glass-defects_cen_2012; fractography-ceramics-glasses_quinn_2026.
+- source-of-info: https://www.sis.se/en/produkter/standardization/technical-drawings/mechanical-engineering-drawings/iso-10110-72017 (WebFetch summary); WebSearch snippets of BSI, Genorma and iTeh catalogue records for ISO 10110-3 and -18
+- purchase: SIS (article STD-922318) and other national bodies; price not recorded; checked 2026-11-10
+- found: 2026-11-10 WebSearch "ISO 10110-7:2017 ... scope", "ISO 10110-3:2019 material imperfections bubbles and inclusions scope" (digest lead from seed)
+
+### mpif-standard-35-pm-materials_mpif_2024
+- cite: MPIF Standard 35-SP (2024 edition). Materials Standards for PM Structural Parts. Metal Powder Industries Federation, Princeton NJ. (status: current; makes the 2020 edition and earlier obsolete; separate MPIF Standard 35 editions exist for self-lubricating bearings (SLB), powder-forged (PF) and metal injection moulded (MIM) materials)
+- copyright: PW
+- scope: Engineering property data (inch-pound and SI tables with explanatory notes) for conventional press-and-sinter PM structural materials, for material selection by designers; the 2020 edition added e.g. sinter-hardened FLC2-4208 and FC-0205-42 / FC-0208-53, the 2024 edition FL-5008 and SS-409L-25 (trade-press announcements).
+- governs: material designation codes and minimum/typical properties (including density classes) of PM materials; it is a material specification, not a defect taxonomy (no defect content found in the descriptions seen).
+- related: iso-3252-pm-vocabulary_iso_2023; ISO 2738 (density and open porosity of permeable sintered metals); ISO 5755 (sintered metal materials specifications; lead, not checked); German 1990 (MPIF, PIM book).
+- source-of-info: https://www.geartechnology.com/mpif-releases-new-materials-standard-for-pm-structural-parts and MPIF press-release snippets (WebSearch 2026-11-10); mpif.org pages require login for the publication store
+- purchase: MPIF publications store (login); price not checked
+- found: 2026-11-10 WebSearch "MPIF Standard 35 materials standards for PM structural parts 2020 edition contents" (scope addition from AREAS.md)
+
+### macro-porosity-formation-hpdc_blondheim_2021
+- cite: Blondheim, D.; Monroe, A. (2021). Macro Porosity Formation: A Study in High Pressure Die Casting. International Journal of Metalcasting (online 2021). doi:10.1007/s40962-021-00602-x
+- type: journal
+- tier: T1
+- copyright: PW
+- read-copy: abstract only, https://digitalcommons.mtu.edu/michigantech-p/14841 (repository record without file)
+- found: 2026-11-10 WebSearch "NADCA Product Specification Standards for Die Castings porosity classes ..." (snippet), then OpenAlex locations
+- areas: P0-10
+- summary: (from the abstract) Argues that the most useful definition of macro porosity in HPDC is the limit of visual detectability, and that macro porosity appears stochastically within a controlled process: its general region is predictable by simulation, but void size and distribution are random and should be treated statistically; the authors state this challenges accepted inspection and process-control practice.
+  A search snippet attributes to the paper the facts that the NADCA Die Casting Porosity Guidebook gives an example of four porosity levels on exposed machined surfaces (Level 1 maximum 0.4 mm), and that OEM porosity standards are treated as confidential, so typical thresholds are not published (not verified in the full text).
+- concepts: macro porosity vs micro porosity; visual detectability limit; stochastic porosity; porosity level on machined surfaces.
+- related: NADCA Product Specification Standards for Die Castings (quality assurance section on porosity, designation NADCA-Q5 in a 2009 cross-reference; trade-association publication, PW, not read) and NADCA Die Casting Porosity Guidebook (PW); bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010; astm-e505-e155-light-alloy-casting-radiographs_astm_2022.
+- importance: one of few sources on how die-casting porosity acceptance is defined in practice; full text paywalled.
+
+### Machining (burrs, edge defects)
+
+### burr-classification-face-milling_hashimura_1999
+- cite: Hashimura, M.; Dornfeld, D.A. (1999). Proposal of a Burr Classification Method Based on the Formation Mechanisms in Face Milling. Journal of the Japan Society for Precision Engineering 65(6):872–877. doi:10.2493/jjspe.65.872
+- title-orig: 正面フライス切削のばり生成機構とそれに基づく分類方法の提案
+- lang: ja
+- type: journal
+- tier: T1
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe1986/65/6/65_6_872/_pdf (publisher scan; OCR'd locally, jpn+eng)
+- found: 2026-11-10 OpenAlex "burr formation classification" (OA filter)
+- areas: P0-10
+- summary: Proposes a systematic burr classification for face milling based on formation mechanism, because burrs on production lines vary widely in shape and size and earlier schemes (Nakayama: by location relative to tool motion; Gillespie: by shape; Kishimoto: named feed-dependent burrs) were not systematic.
+  Burr locations defined with respect to tool motion: entrance burr, entrance-side burr, top burr, side burr, exit burr.
+  Exit burrs are classified by cross-sectional shape and by in-plane shape; the cross-section reflects four deformation/fracture micro-mechanisms — complete deformation, deformation with some fracture, fracture with some deformation, complete fracture — expressed as shapes (1) curved, (2) straight, (3) breakout with projection (deformed part), (4) complete breakout; in-plane shape is related to feed per tooth (periodic features with the tool pass period); appearance is the combination of the two.
+  Material ductility is said to favour deformation types and brittleness the fracture types.
+- concepts: ばり (burr); 出口ばり (exit burr); 入口ばり (entrance burr); roll-over burr; breakout (edge breakout / chipping); cross-sectional shape vs in-plane shape; burr expert system.
+- materials/conditions: face milling of metals; burr sizes in the order of 0.1–0.5 mm in the figures.
+- follow-up: Aurich, J.C.; Dornfeld, D.; Arrazola, P.J.; Franke, V.; Leitz, L.; Min, S. (2009) Burrs—Analysis, control and removal, CIRP Annals 58(2):519–542, doi:10.1016/j.cirp.2009.09.004 (CIRP keynote, 488 citations; eScholarship copy returned HTTP 202 with an empty body = bot wall); Gillespie burr types (Poisson, roll-over, tear, cut-off; lead); ISO 13715 edges of undefined shape (in P0-02).
+
+### surface-integrity-machined-structural-components_koster_1970
+- cite: Koster, W.P.; Field, M.; Fritz, L.J.; Gatto, L.R.; Kahles, J.F. (1970). Surface Integrity of Machined Structural Components. AFML-TR-70-11, Metcut Research Associates for the Air Force Materials Laboratory, Wright-Patterson AFB. DTIC AD0870146
+- type: report
+- tier: T2
+- copyright: PD (US Air Force contract report; DTIC public-release status to confirm) — access BW
+- read-copy: none (https://apps.dtic.mil/sti/pdfs/AD0870146.pdf returned HTTP 403 to curl)
+- found: 2026-11-10 WebSearch "Field Kahles surface integrity machining DTIC report ..."
+- areas: P0-10
+- summary: Not read. Known from search snippets as one of the founding reports of the "surface integrity" concept (Field and Kahles), which catalogues surface and subsurface alterations from conventional and non-traditional metal removal (typical categories in the later literature: laps, tears, cracks, plastic deformation, recast and heat-affected layers, residual stress — not verified in this report); the alteration table itself was not visible in the snippets.
+- follow-up: AFML-TR-71-258 Manufacturing Methods for Surface Integrity of Machined Structural Components (DTIC AD0893765); Field, M. (1973) Surface integrity — a new requirement for improving reliability of aerospace hardware, SAMPE (copy on a shot-peening trade-association library site, not used); DMIC Report 210 (1964).
+- importance: primary taxonomy of machining-induced subsurface alterations; PD but bot-walled → MANUAL_DOWNLOADS candidate.
+
+### Elastomer moulding — snowball additions
+
+### rubber-mould-forming-troubles_mizumoto_2009
+- cite: Mizumoto, K. (2009). Troubles and Measures in the Rubber Moulding. Journal of the Society of Rubber Science and Technology, Japan (日本ゴム協会誌) 82(7):323–328. doi:10.2324/gomu.82.323
+- title-orig: 金型成形におけるトラブルと対策
+- lang: ja
+- type: journal
+- tier: T1
+- copyright: FR
+- read-copy: https://www.jstage.jst.go.jp/article/gomu/82/7/82_7_323/_pdf (publisher version)
+- found: 2026-11-10 J-STAGE "ゴム 成形 不良 原因" (snowball from rubber-forming-troubles-mold-pollution_yamaguchi_2017, same journal)
+- areas: P0-10
+- summary: Review (by an industry author, of shop-floor defects, not of any product) of defects in compression moulding of rubber, attributed mainly to compound flow and scorch behaviour at processing temperature, plus platen parallelism and temperature distribution and mould staining.
+  Three tables group defects with suspected causes: appearance defects (Table 1), dimensional defects (Table 2) and bonding defects of rubber–substrate composites (Table 3).
+  Appearance: poor transfer of mould surface (rough skin, patterns; scorch, partial sticking to mould); "bare" (ベア, local surface depression; excess tack, local lack of pressure, gas left in the cavity, under-fill); fine surface pits and bumps or blisters (poorly dispersed meltable ingredients, foreign matter, moisture in fillers, air bubbles in the compound, mostly entrained during sheeting); flow marks (line- or crack-like marks; bleed substances, viscosity differences, dusting powder and release agent); knit-line (融合部) defects (cracks, tears; poor flow, mould fouling, scorch during flow); backrind (バックラインド, concave surface rupture at the flash line, from the cure-rate difference between surface and interior and the resulting internal thermal-expansion pressure).
+  Dimensional: thickness errors from over- or under-fill and flash thickness (scorch); XY errors.
+  Bonded composites (rubber-to-metal): interfacial separation from inadequate substrate surface treatment and other causes.
+- concepts: 練りゴム (compound); スコーチ (scorch); ベア (bare / non-fill depression); フローマーク (flow mark); ウェルドマーク / 融合部の不良 (weld/knit defect); バックラインド (backrind); ばり (flash); 気泡 (air bubble); 界面はく離 (interfacial separation); 寸法不良 (dimensional defect).
+- materials/conditions: compression-moulded rubber, multi-cavity moulds; also injection and transfer moulding mentioned.
+- related: rubber-forming-troubles-mold-pollution_yamaguchi_2017 (seed); doi:10.2324/gomu.90.415 (2017, troubles in processing and countermeasures; not read).
+
+### mex-frtp-multiscale-defects-detection_ashebir_2024
+- cite: Ashebir, D.A.; Hendlmeier, A.; Dunn, M.A.; Arablouei, R.; Lomov, S.V.; Di Pietro, A.; et al. (2024). Detecting Multi-Scale Defects in Material Extrusion Additive Manufacturing of Fiber-Reinforced Thermoplastic Composites: A Review of Challenges and Advanced Non-Destructive Testing Techniques. Polymers 16(21):2986. doi:10.3390/polym16212986
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11548215 (PMC, publisher version)
+- found: 2026-11-10 OpenAlex forward cites of voids-frp-composites-review_mehdikhani_2019 (filter title "defect"), and title search "extrusion defects"
+- areas: P0-10, P1-14 (detection part)
+- summary: Review that classifies FFF-induced defects in fibre-reinforced thermoplastic composites by morphology, location and size, and then surveys NDT and SHM (detection part → P1-14).
+  Uses the composite scheme of fibre-related (waviness, misalignment, breakage), matrix-related (incomplete cure, voids) and interface-related (debonding, delamination) defects, plus "design features" (unavoidable micro- to meso-scale structures from geometry, e.g. tow distortion at sharp bends and corners), with the question whether a flaw can be removed by process parameters as the test between defect and feature.
+  For FFF composites it distinguishes intra-bead voids (inside fibre bundles, incomplete impregnation) and inter-bead voids (between beads, poor flow from a cold interface and low pressure), voids from filament diameter variation and trapped air, inter-layer delamination; and macro-, meso- and micro-scale voids by visibility (naked eye, microscope, high magnification).
+- concepts: intra-bead void; inter-bead void; inter-layer void / delamination; fibre-, matrix-, interface-related defects; design feature vs defect; macro/meso/micro-scale void; void shape, size and location as descriptors.
+- materials/conditions: short and continuous carbon/glass/aramid fibre in PA, PEEK, PET, PLA matrices; FFF.
+- reported-results: micro-CT stated as able to detect voids smaller than 10 µm; ML said to improve detection by 25–30 % over conventional NDT (as stated, review-level claims).
+- follow-up: Erokhin, Naumov, Ananikov (2023) Analysis, classification and remediation of defects in material extrusion 3D printing, Russian Chemical Reviews 92(10):RCR5103, doi:10.59761/rcr5103 (ChemRxiv preprint CC BY-NC-ND returned 403 → blocked:BW).
+
+### Electronics assembly — snowball additions
+
+### iec-61191-6-bga-lga-void-criteria_iec_2010
+- cite: IEC 61191-6:2010 Printed board assemblies — Part 6: Evaluation criteria for voids in soldered joints of BGA and LGA and measurement method (ed. 1.0, published 2010-01-14; EN 61191-6:2010; STN EN 61191-6:2010; status: current, stability date 2025 per IEC store)
+- copyright: PW
+- scope: Evaluation criteria for voids in solder joints of BGA and LGA parts soldered to a board, expressed on the scale of thermal-cycle life, and a void measurement method using X-ray observation; also applicable to flip-chip and multi-chip module joints formed by melting and re-solidification.
+  Not applicable to the BGA package before assembly, to joints with underfill, or to joints inside the package; applies to macrovoids from 10 µm to several hundred micrometres, not to smaller planar microvoids; intended for research, off-line process control and reliability assessment.
+  The preview lists annex tables for fatigue-life reduction by voids (A.1, A.2) and void evaluation criteria for BGA and LGA joints (A.3, A.4); the limit values were not visible.
+- governs: acceptance of solder voids linked to a reliability scale (fatigue life), with an X-ray measurement method — a non-IPC alternative to IPC-7095 void classes.
+- related: IEC 61191-1:2018 (generic SMT soldered assembly requirements, aligned with IPC-A-610F acceptance criteria; STN EN IEC 61191-1:2019, record https://normy.normoff.gov.sk/norma/127980/); ipc-electronics-acceptability-standards_ipc_2024; ecss-q-st-70-61c-high-reliability-assembly_ecss_2022; 3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.
+- source-of-info: https://normy.normoff.gov.sk/norma/111473/ (API record, Slovak title only; no preview); WebSearch snippets of webstore.iec.ch/publication/4815 and the VDE preview listing (2026-11-10)
+- purchase: IEC webstore and national bodies; price not recorded; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "61191-6" (lead "IEC 61191 series" from ipc-electronics-acceptability-standards_ipc_2024)
+
+### Forgings and ceramics — standards from seed leads
+
+### en-10228-steel-forgings-ndt_cen_2016
+- cite: EN 10228-1:2016 Non-destructive testing of steel forgings — Part 1: Magnetic particle inspection; EN 10228-3:2016 Part 3: Ultrasonic testing of ferritic or martensitic steel forgings (status: current; STN EN 10228-1/-3:2016; Parts 2 (penetrant) and 4 (UT of austenitic and austenitic-ferritic forgings) exist)
+- copyright: PW
+- scope: NDT of steel forgings by magnetic particle (Part 1) and ultrasonic testing (Part 3); title-level information only (no scope text or preview in the national records). The parts are commonly described as defining quality classes with recording and acceptance levels for indications (not verified from the text).
+- governs: acceptance of indications (surface and internal discontinuities) in steel forgings by method; the closest European acceptance scheme for forgings found so far.
+- related: defects-cast-forged-steel-products_shimoda_1972; al-forging-flow-line-defects-review_wang_2026; iso-6157-fastener-surface-discontinuities_iso_1988.
+- source-of-info: https://normy.normoff.gov.sk/norma/123452/, /123450/ (API records)
+- purchase: national standards bodies; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "10228-1", "10228-3" (seed digest lead "EN 10228 series")
+
+### en-843-6-ceramics-fractography_cen_2009
+- cite: EN 843-6:2009 Advanced technical ceramics — Mechanical properties of monolithic ceramics at room temperature — Part 6: Guidance for fractographic investigation (status: current; STN EN 843-6:2009)
+- copyright: PW
+- scope: Guidance for fractographic investigation of monolithic advanced ceramics (title-level; no scope text in the national record); the counterpart of the fracture-origin flaw classification in fractography-ceramics-glasses_quinn_2026 and ASTM C1322 (designation only).
+- governs: naming and classification of fracture-origin flaws (volume- and surface-distributed) in ceramics.
+- related: fractography-ceramics-glasses_quinn_2026; ASTM C1322 (designation only).
+- source-of-info: https://normy.normoff.gov.sk/norma/109547/ (API record)
+- purchase: national standards bodies; checked 2026-11-10
+- found: 2026-11-10 ÚNMS SR API "843-6" (seed lead from quinn_2026 follow-up)

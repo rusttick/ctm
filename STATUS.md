@@ -1,8 +1,8 @@
 # STATUS
 
-## Current state (2026-11-09)
+## Current state (2026-11-10)
 
-- Phase 0: in progress; B1, B2 and B3 done; B4 running (waves 1–2 done; wave 3 of 3: P0-10 + P0-11).
+- Phase 0: in progress; B1–B4 done; B5 is next.
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -17,7 +17,7 @@ Phase 0:
 - [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [x] B3 snowball: B1 areas, plus P0-12 seed
-- [>] B4 snowball: B2 areas (waves 1–2 done; wave 3: P0-10 + P0-11)
+- [x] B4 snowball: B2 areas
 - [ ] B5 language sweeps: B1 areas
 - [ ] B6 language sweeps: B2 areas and P0-12
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
@@ -51,6 +51,8 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B4    | P0-09 | +19 → 42 (1 supplanted seed entry) | 4 | free sources near (15–20 %); literature no (walls) |
 | B4    | P0-04 | +25 → 60 | 4       | snowball directions near (<10 %); area no (language sweep, gap fill) |
 | B4    | P0-08 | +28 → 66 | 5       | no (30–40 %) |
+| B4    | P0-10 | +28 → 67 | 2       | no; diminishing (≈30 % of last 10 steps new) |
+| B4    | P0-11 | +38 → 79 | 8       | snowball directions near (≈5 %); area no |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -140,7 +142,14 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   list, with no restriction statement on the method studied; kept under § 4.2 (orchestrator judgement, flagged to the user).
 - For the user: EMVA 1288 excluded by P0-04 as use-restriction (rights, trademark and licence notice); human reading is a user decision.
   JPEG 2000 texts (ITU-T T.800) logged grey: IP front matter not checked.
-- Wave 3 (P0-10 + P0-11) launched.
+- Wave 3 (P0-10 + P0-11) launched and finished.
+- B4 end-of-batch check: no duplicate entries across areas (shared DOIs are follow-up references only), no restricted-term mentions,
+  no `.part` files, every PDF has a `.txt` (three `.ocr.pdf` derivatives have originals with text); library 1.1 GB, clones 280 MB.
+  `PAYWALLED.md` (B4 table, AI-use and human-read additions, new walls), `MANUAL_DOWNLOADS.md` (ranks 67–96, 2 check-terms items),
+  `AREAS.md` (statuses, B4 scope additions, no new areas), guidelines § 5.1 updated.
+- P0-11 excluded 7 Library of Congress codec pages as ip-restricted; two of them state no restriction themselves but depend on a method
+  whose specification P0-04 excluded (agent judgement, flagged to the user). JPEG XL kept (no stated restriction; reference code Apache-2.0).
+- P0-11 recorded two items under their own CC BY deposit licence although the PDFs also carry ACM's personal-use notice (§ 4.4).
 
 ## Next steps
 
@@ -148,17 +157,13 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
    Before each wave, mark its areas `active` in `AREAS.md` and the B4 line `[>]` here; commit.
 2. After B4, run the end-of-batch steps (§ 13), then B5.
 
-## B4 launch notes
+## B5 launch notes
 
-- Snowball areas: agents read their existing files first, follow `follow-up:` fields and digest leads, plus the B2 scope additions
-  in `AREAS.md`; log every snowball step (§ 9.2). Bound: the leads, about 40 new sources at most.
+- Language sweeps: each agent reads its area files first and uses the language-sweep leads in its digest (§ 11 translation rules).
 - Remind every agent of § 4.4 (ASTM/IPC and joint ISO/ASTM designation only; repository and accepted-manuscript terms;
-  PTB OAR rights field).
-- P0-07: pick up `library/first-intercomparison-ct-dimensional_carmignato_2011` (CT Audit, euspen 2011) left by P0-09;
-  retry the JIS B 7440-11 preview (JSA webdesk) if after 2026-11-11.
-- P0-07/P0-09: dimensional-artefact DCCs are in P0-12; cross-reference only.
-- P0-10: the thin processes listed in `AREAS.md`; OpenAlex snowball was impossible in B2.
-- Briefing: the § 13.1 template, pass "snowball", existing files listed, plus the notes above for that area.
+  PTB OAR rights field) and § 4.2 (never name excluded document classes).
+- P0-01: GOST 15.309, GJB 908A, and the B3 language-sweep leads in its digest.
+- WebSearch may fail on the spend limit; OpenAlex has an anonymous daily budget; Crossref is the fallback.
 - Helper scripts go in `<session scratchpad>/<AREA>/`.
 
 ## Open items
@@ -168,4 +173,6 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - `uv` shim is broken (not needed for research).
 - User: review the "Check terms first" items in `MANUAL_DOWNLOADS.md` (deferred by the user on 2026-11-09).
 - P0-05 gap fill or P2-08: the open-source IPC CFX SDK repository may now be read (user decision 2026-11-09).
-- JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07).
+- JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07; B6 language sweep).
+- User decisions pending from B4: EMVA 1288 human reading (P0-04/P0-08); confirm Lifton 2025 kept (P0-08, § 4.2);
+  confirm the two P0-11 codec exclusions that depend on an excluded specification.

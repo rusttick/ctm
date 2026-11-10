@@ -7,7 +7,7 @@ Cost inputs: price as shown on the date checked, registration burden.
 Prices are as recorded by agents on 2026-11-08 and may differ between national stores.
 Full per-item details (scope, related standards, sellers) are in the standard entries in `areas/*/sources.md`.
 
-Updated after Phase 0 batches B1, B2 and B3 (2026-11-09).
+Updated after Phase 0 batches B1–B4 (2026-11-10).
 
 ## Free registration (RW): low cost, high benefit
 
@@ -105,6 +105,23 @@ Ranked within this batch; cost is per item. Slovak portal = normy.normoff.gov.sk
 | 17 | Humienny 2021 CIRP JMST doi:10.1016/j.cirpj.2021.02.009; Zhao 2011 CSI doi:10.1016/j.csi.2011.02.009; Engel 2025 NDE 4.0 handbook doi:10.1007/978-3-030-48200-8_86-1 | publisher | P0-02, P0-05, P0-12 | reviews |
 | —  | Other recorded PW items (DIN 7167:1987, ISO 11607-2:2019, ISO 3452-1, CSA B78.2-M91 (store BW), Rudolf 2022, Terwiesch 2004, B3 language-sweep leads) | | | see area logs |
 
+## Standards and publications (PW), batch B4
+
+| rank | item | price seen | areas | why |
+|------|------|------------|-------|-----|
+| 1  | Carmignato et al. 2020, Dimensional artefacts to achieve metrological traceability in advanced manufacturing, CIRP Annals 69(2), doi:10.1016/j.cirp.2020.05.009 | publisher | P0-09, P0-07 | central artefact review (99 citations); Padova copy restricted, DTU copy BW |
+| 2  | Review of high-energy XCT for dimensional metrology of large metallic parts, Rep. Prog. Phys. 85:016102 (2022), doi:10.1088/1361-6633/ac43f6 | publisher | P0-09, P0-08 | key source for heavy-metal / high-energy scope |
+| 3  | Lifton & Carmignato 2017, MST 28:104001, doi:10.1088/1361-6501/aa80b2 | publisher | P0-08 | scatter versus beam hardening simulation for dimensional CT |
+| 4  | ISO 10110-18:2018 (bulk imperfections), IEC 61191-6 (BGA/LGA voids, X-ray method), EN 16296 (thermoplastic welds), EN 10163 (rolled surfaces) | see stores | P0-10 | volumetric or X-ray acceptance schemes; no free alternative |
+| 5  | ISO 14641:2018 electronic archiving (contents list read) | see ISO | P0-11 | no free alternative (CCSDS 652.1-M-3 covers ISO 16919) |
+| 6  | Mancini et al. 2018, compressing micro-CT data, MST 29:044002, doi:10.1088/1361-6501/aaa0fa | publisher | P0-04, P0-11 | only compression overview for micro-CT data |
+| 7  | du Plessis & le Roux 2018 AM round robin, doi:10.1016/j.addma.2018.09.014; Watanabe et al. 2023 NMIJ resin gauge, doi:10.1016/j.precisioneng.2023.06.009 | publisher | P0-07, P0-09 | — |
+| 8  | Simmhan 2005 doi:10.1145/1084805.1084812; Freire 2008 doi:10.1109/MCSE.2008.79; Bajaj 2024 doi:10.1007/s10664-023-10399-4 | publisher | P0-11 | classic provenance surveys; taxonomy of unreproducible builds |
+| 9  | Potter et al. 2008 Compos. A doi:10.1016/j.compositesa.2008.04.016 | publisher | P0-10 | composites defect taxonomy |
+| 10 | NADCA Product Specification Standards and Porosity Guidebook; Blondheim 2021 doi:10.1007/s40962-021-00602-x | see NADCA | P0-10 | die-casting porosity acceptance |
+| 11 | EN 572-2, ISO 12543-6, EN 10228 series, EN 843-6, ISO 4628 series, ISO 14917, ISO 14923, ISO 3252, MPIF 35 (store login) | see stores | P0-10 | process-specific defect terms and acceptance |
+| —  | Other recorded PW items (Avitzur 1968, Valberg 2002, Le Saux 2010, GJB 5311/5312-2004 (not public), Jacob et al. 2024 DLR elib 206798 (login), xraylib paper (UGent login)) | | | see area logs |
+
 ## AI-use prohibited (human-read only, even if bought)
 
 ASTM's store and IPC's 2024 AI statement prohibit using AI on their standards (IPC also forbids text and data mining of metadata).
@@ -115,6 +132,8 @@ Agents record these by designation, title and edition only. A purchased copy can
 - IPC-A-610, IPC-7095E, J-STD-001 (shop.ipc.org returns 403). P0-10.
 - B3: IPC-2591 (CFX), IPC-1782, IPC-2547, IPC-2581 (P0-05); ISO/ASTM 52901, 52904, 52920, 52951, 52915 (AMF), ASTM F3490 (P0-05, P0-03).
   Joint ISO/ASTM standards are treated like ASTM standards here (user decision 2026-11-09).
+- B4: ASTM E3166, E3375-23, E3505-25 (first CT detail-detection-sensitivity standard), ISO/ASTM 52902, 52908, TS 52930, 52941 (P0-07, P0-09);
+  ASTM E2807 (E57 point-cloud format; P0-11).
 
 ## Human-read only
 
@@ -128,7 +147,10 @@ Free to read, but the terms forbid electronic processing, so agents cannot use t
   and 127(4) 2017/2018 (P0-09, P0-12), DCC-Conference proceedings 2022–2026 and Hackel 2024 (P0-12). DKD documents on OAR are CC BY-NC-ND and usable.
 - DTU Orbit and Huddersfield Pure items without their own open licence: the repository terms reserve text and data mining and AI use.
   Affected so far: CIA-CT Final Report 01 and InteraqCT final report (DTU, P0-07), Müller 2013 DTU PhD (P0-09),
-  Cantatore & Müller 2011 DTU CT introduction (P0-08). They are listed in `MANUAL_DOWNLOADS.md` under "Check terms first".
+  Cantatore & Müller 2011 DTU CT introduction (P0-08), Stolfi & De Chiffre 2018 (P0-07, B4). They are listed in `MANUAL_DOWNLOADS.md` under "Check terms first".
+  The University of Manchester repository makes the same reservation (B4: Ferrucci & Ametova 2021, saved only if the item has its own licence).
+- EMVA 1288 (camera and sensor characterisation; P0-04, P0-08): excluded as use-restriction (rights, trademark and licence notice).
+  Whether a person reads it is a user decision (B4).
 
 ## Services that block automated access (BW)
 
@@ -141,4 +163,9 @@ projekte.ffg.at, shop.ipc.org.
 Added in B3: nrc.gov (403), navsea.navy.mil, transit.dot.gov, apps.dtic.mil, ssrn.com, cdn.sfsa.org, matec-conferences.org,
 metrology-journal.org (IJMQE), mmscience.eu, yadda/BazTech (captcha), Deep Blue, store.csastandards.org, pdfa.org,
 tandfonline (bot challenge), opus4-fau (script-only page), degruyterbrill.com (WAF), epj-conferences.org, EUR-Lex (JS challenge).
+Added in B4: research-information.bris.ac.uk (Cloudflare), scientific.net PDFs (403), db-thueringen.de (proof-of-work page),
+research.manchester.ac.uk files (403), one.oecd.org, dl.acm.org, id.loc.gov ontology pages, research-collection.ethz.ch and Empa DORA files,
+publications.rwth-aachen.de (JS challenge), academic.oup.com PDFs, ChemRxiv PDFs; elib.dlr.de full texts need a login (RW).
+Unreachable or transient: repozitorij.fsb.hr (timeout), opus.bibliothek.uni-augsburg.de (timeout), JAXA repository (503), iteh.es (DNS).
+OpenAlex anonymous use has a daily budget (HTTP 429 after many snowball steps).
 Their free-to-read items go to `MANUAL_DOWNLOADS.md`.
