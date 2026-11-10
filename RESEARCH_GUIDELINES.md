@@ -125,7 +125,9 @@ How we use each category:
   Items marked "personal/private use only" or "nur zum eigenen persönlichen Gebrauch" (most PTB-Mitteilungen, PTB-Berichte and
   DCC-Conference proceedings) are excluded (`use-restriction`); DKD documents there are CC BY-NC-ND and usable.
   Apply the same check to any repository that shows a per-item rights statement.
-- Joint ISO/ASTM standards are treated like ASTM standards (designation, title and edition only), pending user confirmation.
+- Joint ISO/ASTM standards are treated like ASTM standards (designation, title and edition only); user decision 2026-11-09.
+- Open-source code repositories that implement an IPC or ASTM data standard (e.g. an IPC-2591 CFX SDK) may be read under § 4.5,
+  following their own licence; the standard's text itself stays designation-only (user decision 2026-11-09).
 - VDI guidelines are subject to the licensing conditions in the VDI notices: read only VDI's public contents previews
   and documents VDI publishes free of charge.
 - Use only lawful copies.

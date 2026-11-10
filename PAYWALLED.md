@@ -114,7 +114,7 @@ Agents record these by designation, title and edition only. A purchased copy can
 - ASTM casting reference radiographs: E446, E186, E280, E192, E505 (EUR 68.50 at DIN Media), E155, digital E2422, E2868, E2973 (also DRM). P0-10.
 - IPC-A-610, IPC-7095E, J-STD-001 (shop.ipc.org returns 403). P0-10.
 - B3: IPC-2591 (CFX), IPC-1782, IPC-2547, IPC-2581 (P0-05); ISO/ASTM 52901, 52904, 52920, 52951, 52915 (AMF), ASTM F3490 (P0-05, P0-03).
-  Joint ISO/ASTM standards are treated like ASTM standards here (pending user confirmation).
+  Joint ISO/ASTM standards are treated like ASTM standards here (user decision 2026-11-09).
 
 ## Human-read only
 

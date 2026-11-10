@@ -115,11 +115,15 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - User decision (2026-11-09): spawn at most 2 subagents at a time. Resume B3 in three waves of 2 (e.g. P0-01 + P0-02, P0-03 + P0-05, P0-06 + P0-12).
 - B3 completed in three waves of 2 agents after the limit reset; end-of-batch steps done (access lists, AREAS with proposed
   P0-18 to P0-20 and B3 scope additions, guidelines § 4.4 PTB OAR rights check and § 5.1 services).
+- User decisions (2026-11-09): joint ISO/ASTM standards stay designation-only; open-source IPC/ASTM data-standard code may be read
+  under § 4.5; "Check terms first" review deferred. Session ended with B4 prepared, not launched.
 - P0-09 left `library/first-intercomparison-ct-dimensional_carmignato_2011` (CT Audit, euspen 2011) for P0-07; pick it up in B4.
 
 ## Next steps
 
-1. Launch B4: snowball pass for P0-04, P0-07, P0-08, P0-09, P0-10, P0-11, in three waves of 2 agents.
+1. Recovery check (§ 13.0.1), then launch B4: snowball pass for P0-04, P0-07, P0-08, P0-09, P0-10, P0-11,
+   in three waves of 2 agents: P0-07 + P0-09, then P0-04 + P0-08, then P0-10 + P0-11.
+   Before each wave, mark its areas `active` in `AREAS.md` and the B4 line `[>]` here; commit.
 2. After B4, run the end-of-batch steps (§ 13), then B5.
 
 ## B4 launch notes
@@ -132,6 +136,7 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   retry the JIS B 7440-11 preview (JSA webdesk) if after 2026-11-11.
 - P0-07/P0-09: dimensional-artefact DCCs are in P0-12; cross-reference only.
 - P0-10: the thin processes listed in `AREAS.md`; OpenAlex snowball was impossible in B2.
+- Briefing: the § 13.1 template, pass "snowball", existing files listed, plus the notes above for that area.
 - Helper scripts go in `<session scratchpad>/<AREA>/`.
 
 ## Open items
@@ -139,6 +144,6 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - Confirm whether the scanner data is a reconstructed volume or projections (user, later).
 - User: optionally fetch the items in `MANUAL_DOWNLOADS.md` and decide on `PAYWALLED.md` purchases or registrations.
 - `uv` shim is broken (not needed for research).
-- User decisions pending: joint ISO/ASTM standards treated as ASTM (designation only)?; may agents read an open-source IPC CFX SDK
-  repository given IPC's AI statement?; Warwick thesis and other "Check terms first" items in `MANUAL_DOWNLOADS.md`.
+- User: review the "Check terms first" items in `MANUAL_DOWNLOADS.md` (deferred by the user on 2026-11-09).
+- P0-05 gap fill or P2-08: the open-source IPC CFX SDK repository may now be read (user decision 2026-11-09).
 - JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07).
