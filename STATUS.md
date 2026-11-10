@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-09)
 
-- Phase 0: in progress; B1, B2 and B3 done; B4 is next.
+- Phase 0: in progress; B1, B2 and B3 done; B4 running (wave 1 of 3: P0-07 + P0-09).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -17,7 +17,7 @@ Phase 0:
 - [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [x] B3 snowball: B1 areas, plus P0-12 seed
-- [ ] B4 snowball: B2 areas
+- [>] B4 snowball: B2 areas (wave 1: P0-07 + P0-09)
 - [ ] B5 language sweeps: B1 areas
 - [ ] B6 language sweeps: B2 areas and P0-12
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
