@@ -163,6 +163,7 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - Remind every agent of § 4.4 (ASTM/IPC and joint ISO/ASTM designation only; repository and accepted-manuscript terms;
   PTB OAR rights field) and § 4.2 (never name excluded document classes).
 - P0-01: GOST 15.309, GJB 908A, and the B3 language-sweep leads in its digest.
+- B6: tell P0-04 to add an entry for RFC 1951 and P0-11 to add entries for the LoC GZIP and PNG pages (see log correction lines).
 - WebSearch may fail on the spend limit; OpenAlex has an anonymous daily budget; Crossref is the fallback.
 - Helper scripts go in `<session scratchpad>/<AREA>/`.
 
@@ -175,4 +176,5 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - P0-05 gap fill or P2-08: the open-source IPC CFX SDK repository may now be read (user decision 2026-11-09).
 - JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07; B6 language sweep).
 - User decisions 2026-11-10: EMVA 1288 is not read (noted only); Lifton 2025 stays in P0-08.
-- Pending: the P0-04 exclusion of RFC 1951 (DEFLATE) and the two P0-11 exclusions that depend on it (LoC GZIP and PNG pages).
+- User decision 2026-11-10: DEFLATE is included. RFC 1951 (P0-04) and the LoC GZIP and PNG pages (P0-11) are removed from the
+  exclusion logs (correction lines in both logs); § 4.2 clarified. Entries are to be added in the next pass for P0-04 and P0-11 (B6).

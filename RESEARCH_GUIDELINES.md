@@ -90,6 +90,8 @@ How we use each category:
   Do not describe, name or summarise the method anywhere.
 - Log the excluded source in the exclusion log (§ 9.4) by identifier only, with reason `ip-restricted`.
   Do not name the method or the patent.
+- A statement that a method is not restricted, or can be implemented and used freely, is not a restriction statement.
+  Widely implemented open formats and methods (e.g. DEFLATE, RFC 1951, and the formats built on it) are included (user decision 2026-11-10).
 - Later design phases work only from the research collected here.
 
 ### 4.3 Commercial-origin material
