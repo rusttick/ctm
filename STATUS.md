@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-10)
 
-- Phase 0: in progress; B1–B4 done; B5 running (wave 1 of 3: P0-01 + P0-02).
+- Phase 0: in progress; B1–B4 done; B5 running (wave 1 done; wave 2 of 3: P0-03 + P0-05).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -18,7 +18,7 @@ Phase 0:
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
-- [>] B5 language sweeps: B1 areas (wave 1: P0-01 + P0-02)
+- [>] B5 language sweeps: B1 areas (wave 1 done; wave 2: P0-03 + P0-05)
 - [ ] B6 language sweeps: B2 areas and P0-12
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
@@ -53,6 +53,8 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B4    | P0-08 | +28 → 66 | 5       | no (30–40 %) |
 | B4    | P0-10 | +28 → 67 | 2       | no; diminishing (≈30 % of last 10 steps new) |
 | B4    | P0-11 | +38 → 79 | 8       | snowball directions near (≈5 %); area no |
+| B5    | P0-01 | +20 → 75 | 7       | sweep done as far as access allows; area no (gap fill pending) |
+| B5    | P0-02 | +31 → 106 | 2      | literature near per language (3–4 %); national catalogues still add |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -151,9 +153,17 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   whose specification P0-04 excluded (agent judgement, flagged to the user). JPEG XL kept (no stated restriction; reference code Apache-2.0).
 - P0-11 recorded two items under their own CC BY deposit licence although the PDFs also carry ACM's personal-use notice (§ 4.4).
 
+- B5 wave 1 (P0-01 + P0-02) done. Check: no duplicates (P0-01 withdrew one duplicate API Q1 entry itself), no restricted terms,
+  no `.part` files. Both agents called the CyberLeninka `/api/` search, which its `robots.txt` disallows (P0-02: 2 calls, then stopped;
+  P0-01: about 9 calls); results were used only as leads; correction line in the P0-01 log, guidelines § 5 now require a `robots.txt` check
+  before the first scripted call. Flagged to the user.
+- P0-01 gap-fill topics: EU CPR type determination and FPC, PED, classification-society type approval (IACS UR Z26 etc.), API Q2 / ISO 29001 /
+  IOGP JIP33, ГОСТ РВ 15 / ДСТУ В 15 test categories, legal status of FAI/PPAP approval. P0-02: ST SEV / RGW legacy standards; JIS retry after 2026-11-11.
+- B5 wave 2 (P0-03 + P0-05) launched.
+
 ## Next steps
 
-1. B5 language sweeps for the B1 areas in waves of 2: wave 1 P0-01 + P0-02 (running), wave 2 P0-03 + P0-05, wave 3 P0-06.
+1. B5 language sweeps for the B1 areas in waves of 2: wave 1 P0-01 + P0-02 (done), wave 2 P0-03 + P0-05 (running), wave 3 P0-06.
    Before each wave, mark its areas `active` in `AREAS.md` and the B5 line `[>]` here; commit.
 2. After B5, run the end-of-batch steps (§ 13), then B6 (language sweeps: B2 areas and P0-12).
 

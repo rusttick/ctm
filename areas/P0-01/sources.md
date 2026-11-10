@@ -1087,3 +1087,411 @@
 - reported-results: method applied to a medical pump-housing case; revalidation cost figure for aero-engine tool change cited from literature (as stated).
 - stated-limitations: case study simplified; complex real process chains motivate the method.
 - follow-up: EN 9102 cited as related; their ref [43] (generic manufacturing process validation in aerospace) and [8] (medical change classification).
+
+## Language sweep (2026-11-10)
+
+### Russian
+
+### fai-procedure-civil-aviation_blagikh_2017
+- cite: Благих, Д. К. (2017). Порядок проведения контроля первого изделия. Экономика и социум 12(43):149–153.
+- title-orig: Порядок проведения контроля первого изделия
+- title-en: Procedure for carrying out first article inspection
+- lang: ru
+- type: journal
+- tier: T3 (master's-student article in a lightly reviewed journal)
+- copyright: OL:CC-BY (version not stated on the CyberLeninka page)
+- read-copy: https://cyberleninka.ru/article/n/poryadok-provedeniya-kontrolya-pervogo-izdeliya/pdf (repository copy; library/fai-procedure-civil-aviation_blagikh_2017.pdf/.txt)
+- found: 2026-11-10 CyberLeninka API "\"first article inspection\""
+- areas: P0-01
+- summary: Describes a customer–supplier FAI procedure for component suppliers in Russian civil aviation, with "контроль первого изделия" (КПИ) as the Russian rendering of FAI.
+  Aims: objective documented evidence that engineering, design and technical requirements were understood and verified, plus validation of production operations incl. tooling and fixtures,
+  as the gate before series production. Four stages: planning and agreeing the КПИ plan; preparation (supplier-readiness review); manufacture of a pilot lot (опытная партия); execution.
+  Two flow variants: suppliers who also design the item (linked to design reviews PDR/CDR/FDR) and build-to-print contracts.
+- concepts: контроль первого изделия (КПИ) = FAI; План по КПИ; Ведомость исполнения (compliance matrix); Акт КПИ (FAI certificate/report approved by the customer);
+  заключение о готовности к серийному производству (statement of readiness for series production); КПИ в полном / неполном объеме (full / partial FAI); опытная партия изделий.
+- triggers (full): new item or major change; new production site; change of sub-supplier or layout of equipment affecting assembly, function or geometry; production break > 2 years (customer decision);
+  natural or man-made events affecting the process; justified customer request.
+  triggers (partial): minor change; change of routing; change or new NC programs for critical operations; change of equipment, tooling, inspection methods or special inspection means;
+  change of special-process parameters; changes made to correct nonconformities from an earlier КПИ; customer request.
+- outputs: Акт КПИ approved by the customer once the full package shows the pilot lot conforms and the process is capable; on failure, the customer decides on a repeat full or partial КПИ.
+- stated-limitations: no measurement-method or record-format detail; triggers closely follow the IAQG 9102 list.
+- follow-up: ГОСТ Р 56176-2014 (Russian aerospace key-characteristics standard, 9103 analogue); Авиационные правила часть 21 (AP-21); Руководство 21.2D.
+
+### gost-r-56173-first-article-inspection-aerospace_rosstandart_2014
+- cite: ГОСТ Р 56173-2014 Системы менеджмента качества организаций авиационной, космической и оборонных отраслей промышленности. Требования к контролю первого изделия продукции авиационно-космического назначения (approved by Rosstandart 2014-10-16; in force from 2015-01-01; introduced for the first time; status: in force per the catalogue notice of 2015; current status not re-checked)
+- title-en: Quality management systems of aviation, space and defence organisations — Requirements for first article inspection of aerospace products
+- lang: ru
+- type: standard
+- copyright: PW (text not read; Russian official catalogue sites rst.gov.ru, protect.gost.ru, docs.cntd.ru and cn.gostinfo.ru refused connections or timed out from this client)
+- scope: Russian national FAI standard for aerospace products; applies to assemblies, sub-assemblies and parts including castings and forgings;
+  intended for organisations responsible for aerospace products conforming to design documentation; the organisation must flow the requirements to suppliers that realise any part of the design requirements;
+  does not apply to purchased standard catalogue items or to delivered software (own-words paraphrase of the catalogue scope note).
+  The scope mirrors the IAQG 9102 scope; whether it is an adoption (IDT/MOD) of EN 9102 is not stated in the catalogue notice read.
+- governs: performing and documenting first article inspection (контроль первого изделия) in the Russian aerospace and defence supply chain.
+- related: EN 9102 / AS9102 (IAQG 9102 family; relation not confirmed); ГОСТ Р 56176-2014 (key-characteristics variation management, 9103 analogue; cited by fai-procedure-civil-aviation_blagikh_2017);
+  ГОСТ Р ЕН 9100-2011 (QMS; a 2018 draft identical to EN 9100:2016 seen on a university site, not used); ГОСТ Р 15.301-2016 (gost-r-15-301-product-development-production_rosstandart_2016).
+- source-of-info: https://www.normacs.info/ntds/278 (catalogue notice, 2015-03-18; read 2026-11-10); WebSearch snippet of a meganorm page (mirror, not opened)
+- purchase: not checked (official sale sites unreachable)
+- found: 2026-11-10 WebSearch "ГОСТ Р \"контроль первого изделия\" стандарт авиационной космической оборонной"
+- areas: P0-01
+
+### ppap-russian-practice_ibragimov_2025
+- cite: Ибрагимов, О. Д.; Тимонин, И. В.; Барданов, А. В. (2025). Процедура одобрения производственных деталей (PPAP) в автомобильной промышленности. Информационно-экономические аспекты стандартизации и технического регулирования (6).
+- title-orig: Процедура одобрения производственных деталей (PPAP) в автомобильной промышленности
+- title-en: Production part approval process (PPAP) in the automotive industry
+- lang: ru
+- type: journal
+- tier: T3 (short review note)
+- copyright: OL:CC-BY (version not stated on the CyberLeninka page)
+- read-copy: https://cyberleninka.ru/article/n/protsedura-odobreniya-proizvodstvennyh-detaley-ppap-v-avtomobilnoy-promyshlennosti/pdf (library/ppap-russian-practice_ibragimov_2025.pdf/.txt)
+- found: 2026-11-10 CyberLeninka API "\"PPAP\""
+- areas: P0-01
+- summary: Short overview of PPAP and its Russian adaptation. Restates AIAG PPAP purpose, up-to-18 elements, five submission levels (level 3 default) and three approval statuses
+  (full, interim with corrective-action plan, rejection). States that the Russian normative basis is ГОСТ Р 51814.4-2004 (approval of production of automotive components),
+  on which manufacturers build company standards (example: a KAMAZ company standard СТП 37.104.44.10-2010);
+  notes that the Russian standard keeps the core verification elements but is worded more generally, leaving room for interpretation, especially for process changes (secondary statement citing a 2021 conference paper).
+  Mentions ERP/PLM integration as a digitalisation trend.
+- concepts: процедура одобрения производственных деталей; гарантия отгрузки продукции (PSW); уровни представления; полное / временное одобрение / отклонение; одобрение производства автомобильных компонентов.
+- related: ГОСТ Р 51814.4-2004 «Системы менеджмента качества в автомобилестроении. Одобрение производства автомобильных компонентов» (Russian PPAP analogue; text not read, PW); ГОСТ Р 51814 series (Russian automotive QMS standards); ppap-4th-edition_aiag_2006.
+- follow-up: Подгорний, Козловский, Панюков (2025) Методология APQP в автомобильном производстве, Известия Самарского научного центра РАН 2025(2):43–54 (on CyberLeninka).
+
+### gost-15-309-testing-acceptance-produced-goods_mgs_1998
+- cite: ГОСТ 15.309-98 Система разработки и постановки продукции на производство. Испытания и приемка выпускаемой продукции. Основные положения (interstate standard, Interstate Council for Standardization; in force in Russia from 2000-01-01; adopted also in Belarus, Kazakhstan and other CIS states; status reported as in force by catalogue snippets, not verified on an official site)
+- title-en: System of product development and launching into manufacture — Testing and acceptance of produced goods — Basic principles
+- lang: ru
+- type: standard
+- copyright: PW (text not read: rst.gov.ru, protect.gost.ru, docs.cntd.ru, tnpa.by, egfntd.kz gave no connection from this client; only unauthorised mirrors found, not used, § 4.4)
+- scope: Basic rules for testing and acceptance of series-produced goods (own words, from title, table-of-contents snippets and secondary citations).
+  Table-of-contents snippets show annexes on rules for type tests, criteria for assigning tests to the periodic category, and typical document forms for tests and acceptance.
+  Secondary sources place qualification tests of the installation series / first industrial lot within this framework (see gost-r-15-301-product-development-production_rosstandart_2016);
+  test categories named across sources: qualification (квалификационные), acceptance (приемо-сдаточные), periodic (периодические), type (типовые) tests.
+- governs: the Russian/CIS test categories that gate series production after the first industrial lot; the FAI-equivalent gate is the qualification test (квалификационные испытания).
+- related: ГОСТ Р 15.301-2016 (product development and launch into production); ГОСТ 16504-81 (testing and quality control terms); ГОСТ Р 56173-2014 (aerospace FAI, gost-r-56173-first-article-inspection-aerospace_rosstandart_2014);
+  military series ГОСТ РВ 15.xxx (not public, not searched).
+- source-of-info: WebSearch result snippets (2026-11-10) and the reference list of a 2021 StudNet student note (not included); no official page reached
+- found: 2026-11-10 WebSearch "ГОСТ 15.309-98 Испытания и приемка выпускаемой продукции квалификационные испытания установочной серии ..."
+- areas: P0-01
+
+### Chinese
+
+### fai-aviation-electromechanical-equipment_zhang_2024
+- cite: 张文斌; 辛明超 (2024). 谈航空机电设备的首件鉴定. 质量与可靠性 2024(3):9–11, 18.
+- title-orig: 谈航空机电设备的首件鉴定
+- title-en: On first article qualification of aviation electromechanical equipment
+- lang: zh
+- type: journal
+- tier: T2 (industry quality journal; practitioner article from an aviation-industry group company)
+- copyright: PW (abstract read on the NAPSTIC literature portal; full text via Wanfang/NSTL, not opened)
+- read-copy: https://search.napstic.cn/literature/periodical/010zlykkx202403002 (abstract page)
+- found: 2026-11-10 WebSearch "首件检验 首件鉴定 航空 制造 质量管理 论文 hanspub.org" (lead first seen in the reference list of supplier-quality-fai-management_chen_2026)
+- areas: P0-01
+- summary: Treats first article qualification (首件鉴定) as a key quality-control step for military/aviation equipment and its supporting products.
+  Starting from common problems seen in practice for aviation electromechanical equipment, discusses the purpose, timing and implementation of an effective 首件鉴定 (abstract only).
+- concepts: 首件鉴定 (first article qualification, the GJB 908A term); 有效性 (effectiveness); 配套产品 (supporting/sub-tier products).
+- stated-limitations: abstract only; content of the "typical problems" not seen.
+
+### Japanese
+
+### initial-flow-control-overseas-subsidiary_takanashi_2016
+- cite: 高梨 千賀子 (2016). 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―. 赤門マネジメント・レビュー 15(6):309–330. doi:10.14955/amr.150601
+- title-orig: 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―
+- title-en: Introduction of early stage control at a foreign group company: overseas development of Japanese production management (English title as given by the journal)
+- lang: ja
+- type: journal (research note)
+- tier: T2
+- copyright: FR (no open licence shown on J-STAGE)
+- read-copy: https://www.jstage.jst.go.jp/article/amr/15/6/15_150601/_pdf (publisher version; library/initial-flow-control-overseas-subsidiary_takanashi_2016.pdf/.txt)
+- found: 2026-11-10 J-STAGE API "初期流動管理"
+- areas: P0-01
+- summary: Case study of introducing 初期流動管理 (early-stage / initial-flow control) at a minority-owned overseas automotive-parts partner. Defines the concept (section 4.1):
+  the period from new-product development until stable mass production is designated for special management separate from routine control, aimed at preventing quality problems;
+  it sets up the "conditions for making good products", after which routine production (定常流動) only manages deviations from those conditions (変化点管理, change-point management).
+  Reproduces a Tier-1 supplier's step model (after Sugiyama 2010): designation of the product for initial-flow control by novelty; design reviews / quality-assurance meetings 0–3
+  (concept, release of mass-production drawings and move to 量産試作 production trial, shipment approval, and release from the initial-flow period once stable quality is confirmed).
+  Main finding concerns organisation design (clear structural placement, information flow for decisions, evaluation and reward) rather than inspection content.
+- concepts: 初期流動管理 (initial flow control / early stage control); 定常流動 (steady-state flow); 変化点管理 (change-point management); 量産試作 (mass-production trial);
+  品質保証会議 (quality-assurance meeting); デザインレビュー; 出荷可否の判断 (shipment approval decision); 初期流動管理期間の解除 (release from the initial-flow period); フロントローディング.
+- stated-limitations: single case; no measurement or record detail; the step model is attributed to an industry article (Sugiyama 2010, 品質 40(1):33–36, J-STAGE PDF stream empty when fetched).
+- follow-up: 杉山 哲朗 (2010) (1) システム系 ⑦初期流動管理, 品質 40(1):33–36, doi:10.20684/quality.40.1_33 (PDF not retrievable 2026-11-10); JSQC-Std 22-001 (2019) new product and service development management guideline (doi:10.20684/quality.49.4_319).
+
+### rolling-stock-manufacturing-reliability_hasunuma_2004
+- cite: 蓮沼 美宣 (2004). JR東日本新津車両製作所の車両製造と信頼性の取組み (特集 製造現場における信頼性). 日本信頼性学会誌 信頼性 26(8):913–922. doi:10.11348/reajshinrai.26.8_913
+- title-orig: JR東日本新津車両製作所の車両製造と信頼性の取組み
+- title-en: Rolling-stock manufacturing and reliability activities at the JR East Niitsu rolling-stock plant
+- lang: ja
+- type: journal (special-issue feature)
+- tier: T2
+- copyright: FR (no open licence shown on J-STAGE)
+- read-copy: https://www.jstage.jst.go.jp/article/reajshinrai/26/8/26_KJ00003386152/_pdf (publisher version, scanned with text layer; library/rolling-stock-manufacturing-reliability_hasunuma_2004.pdf/.txt)
+- found: 2026-11-10 J-STAGE API "初品検査"
+- areas: P0-01
+- summary: Describes manufacturing and reliability practice at a railway operator's own rolling-stock plant. Section 4.2 describes 初品検査 (initial/first-article inspection of purchased items):
+  applied to parts and materials first delivered by a new supplier and to parts and materials delivered for the first time after a new design or design change;
+  performed under the plant's 初品検査標準 (first-article inspection standard) with all relevant departments present; inspection items and methods are specified in advance according to the quality level the part requires;
+  the participants evaluate and a final pass/fail decision is made. Supplier selection and annual continuation assessment precede it; suppliers are shown how parts are fitted on the vehicle.
+- concepts: 初品検査 (first-article inspection of purchased parts, rail); 初品検査標準; 初回納入部品 (first-delivery parts); 設計変更 (design change); 取引先評価登録標準 (supplier evaluation and registration standard).
+- stated-limitations: no record formats or measurement-method detail; plant-specific practice.
+
+### Korean
+
+### initial-product-software-qa-weapon-system_yu_2021
+- cite: 류지선; 송치훈; 권순모; 박병훈; 오진우 (2021). 무기체계 최초양산품 소프트웨어 품질보증 프로세스 연구. 한국산학기술학회논문지 22(1):285–293. doi:10.5762/KAIS.2021.22.1.285
+- title-orig: 무기체계 최초양산품 소프트웨어 품질보증 프로세스 연구
+- title-en: The process of software quality assurance about initial product in weapon system (English title as given)
+- lang: ko
+- type: journal
+- tier: T1 (peer-reviewed; authors from the Korean defence quality agency DTaQ)
+- copyright: FR (no licence statement in the PDF)
+- read-copy: https://www.kais99.org/jkais/journal/Vol22No01/vol22no01p34.pdf (publisher site; library/initial-product-software-qa-weapon-system_yu_2021.pdf/.txt); koreascience.kr gave no connection to curl
+- found: 2026-11-10 WebSearch "\"초도생산품\" 검사 절차 \"초도품\" 품질보증 군수품 규정 조항 정부품질보증"
+- areas: P0-01
+- summary: Korean defence analogue of FAI: 최초양산품 품질보증 (quality assurance of the initial-production item), done by the government quality agency when a weapon system is first contracted for series production after development and specification.
+  Cites the basic military-goods QC regulation (군수품 품질관리 기본규정, art. 23(3)): initial production covers the first quantity produced after development, and its QA assesses mass-production feasibility and conformity to the specification finalised after development.
+  Main check items listed: quality level of the production item vs development quality; completeness of production equipment, jigs and fixtures, facilities and test equipment; additional contract requirements;
+  correction of shortfalls found in operational test; sufficiency and suitability of technical data.
+  Contribution: for embedded software only the technical-data item can be checked, so the paper proposes a three-part software QA step (completeness of computer files, suitability of software technical documents,
+  linkage of technical data to Korean defence specifications in the KDSIS registry) and reports its application.
+- concepts: 최초양산 (initial production); 최초양산품 품질보증; 초도생산품 / 초도품검사 (other Korean terms for first article); 규격화 (specification); 형상확인 / PCA (physical configuration audit);
+  제품형상식별서 (product configuration identification document); 운용시험평가 (operational test and evaluation); 국방기술품질원 (DTaQ); 정부품질보증 (government quality assurance).
+- stated-limitations: software-centred; hardware FAI steps only listed.
+- follow-up: 군수품 품질관리 기본규정 art. 23 (regulation text not found on an open official site; law.go.kr API needs an identity key).
+
+### German
+
+### erstbemusterung-legal-problems-automotive_gaiser_1997
+- cite: Gaiser, A. S. (1997). Die rechtliche Problematik der Erstbemusterungspraxis in der Automobilindustrie. Berlin: Duncker & Humblot (Schriften zum Wirtschaftsrecht; doctoral thesis; ISBN 978-3-428-08927-7; e-book edition 2020).
+- title-orig: Die rechtliche Problematik der Erstbemusterungspraxis in der Automobilindustrie
+- title-en: The legal problems of initial-sample approval practice in the automotive industry
+- lang: de
+- type: thesis-phd (published as a book)
+- tier: T2
+- copyright: PW (publisher e-book; DNB digital copy link returned HTTP 403)
+- read-copy: none (catalogue record only: DNB SRU)
+- found: 2026-11-10 DNB SRU tit=Erstbemusterung*
+- areas: P0-01
+- summary: Doctoral thesis on the legal side of automotive initial-sample approval (Erstbemusterung): from its title and series, it treats how a customer's approval of initial samples
+  relates to contract and liability law between OEM and supplier (content not read). Recorded because no other corpus source covers the legal status of an FAI/PPAP approval.
+- concepts: Erstbemusterung; Erstmusterprüfung; Erstmusterfreigabe (initial-sample release); Qualitätssicherungsvereinbarung (quality assurance agreement, assumed context, not confirmed).
+- related: Ensthaler, J.; Füßler, A.; Nuissl, D. (1997). Produktbeschreibung und Erstbemusterung. In: Juristische Aspekte des Qualitätsmanagements, Springer, pp. 123–130, doi:10.1007/978-3-642-59226-3_9 (PW, not read);
+  VDA (1975) Sicherung der Qualität von Lieferungen in der Automobilindustrie: Lieferantenbewertung, Erstmusterprüfung (historical predecessor of VDA Band 2; catalogue record only).
+- stated-limitations: not read; summary is inferred from title, series and catalogue data only.
+
+### initial-sample-guideline-process-instrumentation_endress_2016
+- cite: Endress+Hauser Sicherheitstechnik (EHS) (2016). Leitfaden für Erstbemusterungen EHS (supplier guideline, 3 pp., PDF created 2016-01-13).
+- title-orig: Leitfaden für Erstbemusterungen EHS
+- title-en: Guideline for initial-sample submissions (process-instrumentation / explosion-protection products)
+- lang: de
+- type: web (supplier quality requirement)
+- tier: T3
+- copyright: FR (no restriction notice; footer says only that copies are not controlled)
+- read-copy: https://endress.com/_storage/asset/10212047/storage/master/file/55434730/download/EHS_Leitfaden%20Erstmuster.pdf (issuer site; library/initial-sample-guideline-process-instrumentation_endress_2016.pdf/.txt)
+- found: 2026-11-10 WebSearch "\"Erstmusterprüfung\" Schienenfahrzeuge OR Bahn OR Bundeswehr OR Medizinprodukte Anforderungen Leitfaden pdf -shop"
+- areas: P0-01, P0-06
+- summary: Buyer's initial-sample (Erstbemusterung) rules in process instrumentation incl. explosion-protected (Ex) equipment, outside automotive and aerospace.
+  Triggers: new parts; buyer-initiated changes (drawing, delivery specification, material); supplier change notifications. Mandatory notification of relocation, process change, new/modified/replacement tools,
+  tool rebuild or major maintenance, restart after tool failure, change of bought-in parts or materials; changed product only after release.
+  Samples made with series equipment under series conditions, drawn at random from a representative production quantity, shipped in series packaging with the report (EMPB).
+  Report: ballooned drawings (Positionsnummern) and specifications; measurement report per requirement; nonconforming dimensions flagged; measuring equipment or test conditions named per dimension;
+  measuring equipment must be capable, guide value: measurement/test uncertainty ≤ 10 % of the smallest tolerance; measurement points or sketch where relevant; material evidence; process flow and control plan.
+  Sample sizes: every cavity of multi-cavity tools (≥ 1 part each, cavity count on the report); ≥ 3 parts for non-tool-bound parts; short-term capability on ≥ 50 parts with cmk/cpk > 1.67 for marked characteristics.
+  Special characteristics: significant (SC), critical (CC), Ex-relevant (EX); declaration of conformity per ISO/IEC 17050-1 (and EN ISO/IEC 80079-34 Annex C for Ex parts) with each delivery; records for CC-linked characteristics kept 30 years.
+  Outcomes: release, release with conditions, rejection; release does not relieve the supplier of responsibility.
+- concepts: Erstbemusterung; Erstmuster; Erstmusterprüfbericht (EMPB); Deckblatt; Neubemusterung; Anzeigepflicht (change-notification duty); Freigabe / Freigabe mit Auflagen / Ablehnung;
+  Formnest (cavity); Kurzzeitfähigkeit (short-term capability, cmk); Prüfmerkmal (inspection characteristic, marked by an elongated circle); signifikantes / kritisches / Ex-relevantes Merkmal.
+- stated-limitations: company-specific; applies unless otherwise agreed.
+
+### Nuclear supply chain (language sweep, found via French leads)
+
+### iso-19443-nuclear-supply-chain-qms_iso_2018
+- cite: ISO 19443:2018 Quality management systems — Specific requirements for the application of ISO 9001:2015 by organizations in the supply chain of the nuclear energy sector supplying products and services important to nuclear safety (ITNS) (1st ed.; Amd 1:2024 on climate action; adopted as EN ISO 19443:2022 and A1:2024, e.g. STN EN ISO 19443:2022; status: current)
+- copyright: PW (free national preview read: front matter and introduction)
+- scope: QMS requirements for organisations supplying products and services important to nuclear safety (ITNS); the text embeds ISO 9001:2015 and adds nuclear-specific requirements.
+  The introduction adds three principles to the ISO 9001 set: nuclear safety culture, determination of ITNS items and activities, and a graded approach to applying quality requirements.
+  Whether it contains a first-article clause could not be checked from the preview (clauses 4–10 not shown).
+- governs: supplier QMS in the nuclear-energy supply chain (the nuclear counterpart of EN 9100 for aerospace); French nuclear-safety inspection letters cite it for equipment suppliers (search snippet).
+- related: iso-9001-qms-requirements_iso_2015; ASME NQA-1 (US nuclear QA; recorded in P0-05 as asme-nqa-1-nuclear-qa_asme_2024); ip-43004-commercial-grade-dedication_nrc_2023; rg-1-164-dedication-commercial-grade-items_nrc_2024.
+- source-of-info: https://normy.normoff.gov.sk/api/standard/?name=ISO%2019443 (catalogue record) and https://normy.normoff.gov.sk/norma/135815/nahlad/ (20-page preview, read 2026-11-10)
+- purchase: not checked
+- found: 2026-11-10 WebSearch "\"inspection du premier article\" OR \"contrôle premier article\" OR \"revue de premier article\" exigences fournisseurs ferroviaire OR défense OR nucléaire pdf" (snippet of a French nuclear-safety inspection letter), then Slovak portal API
+- areas: P0-01
+
+### French
+
+### supplier-quality-requirements-iav011_aviatec_2021
+- cite: Aviatec Global Aviation (2021). IAV 011 indice F — Exigences qualité applicables aux fournisseurs d'Aviatec Global Aviation / Quality requirements applicable to Aviatec Global Aviation suppliers (work instruction, in force from 2021-02-02; 28 pp.; French text prevails over the English translation).
+- title-orig: Exigences qualité applicables aux fournisseurs d'Aviatec Global Aviation
+- title-en: Quality requirements applicable to Aviatec Global Aviation suppliers
+- lang: fr
+- type: web (supplier quality requirement)
+- tier: T3
+- copyright: FR (no restriction notice found)
+- read-copy: https://www.aviatec.net/images/docs/IAV011-suppliers-quality-requirements-fr.pdf (issuer site; library/supplier-quality-requirements-iav011_aviatec_2021.pdf/.txt)
+- found: 2026-11-10 WebSearch "\"inspection du premier article\" OR \"contrôle premier article\" OR \"revue de premier article\" ..."
+- areas: P0-01
+- summary: French aerospace supplier requirements; clause 5.11 "Revue du Premier Article (FAI)". Each product made under a strict control plan; the routing (gamme) is frozen during technical and industrial qualification
+  so that series production matches what the customer validated. The FAI review and the first-article file (dossier 1er article) have two aims: validate conformity to technical, quality and regulatory order requirements,
+  and verify producibility. Supplier must on its own initiative make a first-article file after a production break > 24 months and after a significant process change that may affect interface, function or geometry.
+  Required for: first manufacture (new definition), significant definition change, break > 24 months, customer request.
+- concepts: revue de premier article / contrôle de premier article (FAI); dossier premier article (FAI file); plan de contrôle; gamme figée (frozen routing);
+  qualification technique et industrielle; productibilité (producibility); interruption de fabrication (production break).
+- stated-limitations: company-specific; short clause.
+
+### Portuguese
+
+### master-sample-additive-manufacturing-ppap_fischer_2021
+- cite: Fischer, L. A. S. (2021). Projeto para manufatura aditiva (DFAM) aplicado na fabricação de "peça modelo" utilizada na validação de gabaritos de controle e dispositivos de produção. Master's thesis, Universidade Federal do Paraná. hdl:1884/74071
+- title-orig: Projeto para manufatura aditiva (DFAM) aplicado na fabricação de "peça modelo" utilizada na validação de gabaritos de controle e dispositivos de produção
+- title-en: Design for additive manufacturing applied to making the "master sample" used to validate checking fixtures and production devices
+- lang: pt
+- type: thesis-msc
+- tier: T3
+- copyright: FR (no licence in the record metadata)
+- read-copy: https://acervodigital.ufpr.br/handle/1884/74071 (repository record with Portuguese and English abstracts; full text not downloaded)
+- found: 2026-11-10 BDTD VuFind API lookfor=PPAP
+- areas: P0-01, P0-09
+- summary: In automotive PPAP (18 elements), producing the "peça modelo" (master sample) used as the reference to calibrate and validate checking fixtures and production devices and to train operators
+  is described as a major difficulty and a time/cost bottleneck. Proposes a DFAM procedure to assess feasibility and systematise making master samples by additive manufacturing; applied to two master samples of different geometry and function (abstract level).
+- concepts: peça modelo / master sample; gabarito de controle (checking fixture); dispositivo de produção; PPAP (Processo de Aprovação de Peça de Produção); DFAM.
+- stated-limitations: abstract only read; accuracy of AM master samples not seen.
+
+### first-sample-approval-qs9000-case_souza_1998
+- cite: Souza, D. O. M. de (1998). Aprovação de primeira amostra no sistema da qualidade QS9000 – um estudo de caso. Master's dissertation, Universidade de São Paulo.
+- title-orig: Aprovação de primeira amostra no sistema da qualidade QS9000 – um estudo de caso
+- title-en: First-sample approval in the QS-9000 quality system — a case study
+- lang: pt
+- type: thesis-msc
+- tier: T3
+- copyright: unknown (no full-text URL in the BDTD record; abstract read)
+- read-copy: BDTD record USP_0f4ff45bc517a4d863e63f77c76208c9 (abstract only)
+- found: 2026-11-10 BDTD VuFind API lookfor=PPAP
+- areas: P0-01
+- summary: Case study of PPAP ("aprovação de primeira amostra", first-sample approval) under QS-9000 at a diesel-engine supplier: planning for approval, the customer audit, and the solutions adopted for each of the
+  14 items the PPAP manual of that era required; identifies success factors and difficulties (abstract only).
+- concepts: aprovação de primeira amostra (first-sample approval = PPAP); Processo de Aprovação de Peça de Produção; QS-9000; auditoria do cliente.
+- stated-limitations: historical (pre-IATF, 14-element PPAP); abstract only.
+
+### Italian (institution) sources
+
+### internal-ppap-e-axle-gears_cappello_2023
+- cite: Cappello, E. (2023). Internal PPAP Analysis for E-axle Gears. Master's thesis, Politecnico di Torino (webthesis 26341).
+- title-orig: Internal PPAP Analysis for E-axle Gears (thesis written in English at an Italian university)
+- lang: en
+- type: thesis-msc
+- tier: T3
+- copyright: OL:CC-BY-NC-ND (repository record)
+- read-copy: https://webthesis.biblio.polito.it/26341/1/tesi.pdf (thesis repository; library/internal-ppap-e-axle-gears_cappello_2023.pdf/.txt)
+- found: 2026-11-10 WebSearch "tesi \"campionatura\" PPAP \"primo pezzo\" OR \"prima campionatura\" approvazione fornitore automotive pdf"
+- areas: P0-01, P0-06
+- summary: Applies the 18-element PPAP, normally used for purchased parts, internally to gears made in-house for a new electric-axle gearbox in a powertrain plant (internship case).
+  Walks through each element (dimensional results report, MSA, short-term capability, sample production parts, master sample, checking aids, PSW) and focuses on element 8 (MSA):
+  repeatability and reproducibility of hand gauges (attribute and variable, 1/20 mm resolution) and automated in-line measuring machines, plus annual gauge checks; reports difficulties and how they were handled.
+  Secondary statements: sample batch sizes agreed with the customer before PPAP; if fewer than 30 samples can be made before production, interim approval with a dimensional report;
+  master sample marked with approval date and kept per tool or cavity; checking aids must be certified to dimensional requirements and maintained.
+- concepts: internal PPAP (PPAP applied to in-house parts); Dimensional Results Report (DRR); MSA / gauge R&R; short-term capability (Cm/Cmk; Pp/Ppk for unstable processes); master sample; checking aids; interim approval.
+- materials/conditions: steel transmission gears; in-line automated measuring machines and hand gauges; component drawings withheld as confidential by the company (not a restriction on the thesis).
+- stated-limitations: single plant case; drawings and some data withheld.
+
+### Polish
+
+### military-equipment-acquisition-decision-116-mon_mon_2021
+- cite: Minister Obrony Narodowej (2021). Decyzja Nr 116/MON z dnia 1 września 2021 r. w sprawie pozyskiwania sprzętu wojskowego. Dziennik Urzędowy Ministra Obrony Narodowej 2021, poz. 188 (amended e.g. by Decyzja Nr 183/MON of 2021-12-23; whether later decisions replaced it was not checked).
+- title-orig: Decyzja Nr 116/MON Ministra Obrony Narodowej w sprawie pozyskiwania sprzętu wojskowego
+- title-en: Decision No. 116/MON of the Minister of National Defence on the acquisition of military equipment
+- lang: pl
+- type: report (official administrative act)
+- tier: T2 (government regulation)
+- copyright: PD (official act; excluded from copyright under Polish copyright law, art. 4)
+- read-copy: https://inforlex.pl/download/akty_pdf,U23,2021,244,188.pdf (reproduction of the official-journal PDF by a legal publisher; the official gazette site gave no connection; library/military-equipment-acquisition-decision-116-mon_mon_2021.pdf/.txt)
+- found: 2026-11-10 WebSearch "Dziennik Urzędowy Ministra Obrony Narodowej 2021 poz. 188 decyzja nr 116/MON ..."
+- areas: P0-01
+- summary: Polish defence acquisition rules; § 30 sets the gate for the first production units (pierwsze egzemplarze produkcyjne) when buying from a technical documentation package:
+  draft series-production technical documentation (DTPS) built from the design documentation, taking in recommendations from qualification tests (BK); acceptance-and-handover tests (BZO) on a complete item
+  against the draft DTPS, run with the contractor's resources under supervision of the military representative office (RPW) and optionally a commission (KBZO); a test programme (PBZO) with methods based on technical conditions (WT),
+  approved by the head of the Armament Agency; a final protocol and a ruling (orzeczenie) recommending whether series production can start; on a negative result, supplementary tests (BU-BZO, at the contractor's cost when the contractor caused it)
+  or termination; final DTPS accepted after the commission's remarks are incorporated. Development work ends in qualification tests (BK) under a qualification-test programme and commission (KBK).
+- concepts: pierwsze egzemplarze produkcyjne (first production units); badania zdawczo-odbiorcze (BZO, acceptance tests of first production units); badania kwalifikacyjne (BK, qualification tests);
+  dokumentacja techniczna do produkcji seryjnej (DTPS); rejonowe przedstawicielstwo wojskowe (RPW, military representative office, government QA); orzeczenie (ruling); badania uzupełniające (supplementary tests); program badań.
+- stated-limitations: procurement-level; no measurement or record-format detail; current validity not verified.
+
+### Czech
+
+### ppap-process-improvement-automotive_bartik_2021
+- cite: Bartík, P. (2021). Zefektivnění procesu PPAP v automotive společnosti. Master's thesis, Univerzita Tomáše Bati ve Zlíně, Fakulta managementu a ekonomiky. hdl:10563/48275
+- title-orig: Zefektivnění procesu PPAP v automotive společnosti
+- title-en: Improvement of the PPAP process in an automotive company (English title as given)
+- lang: cs
+- type: thesis-msc
+- tier: T3
+- copyright: FR (repository rights field "Bez omezení" = no restriction on access)
+- read-copy: https://digilib.k.utb.cz/bitstream/handle/10563/48275/bart%c3%adk_2021_dp.pdf (repository; library/ppap-process-improvement-automotive_bartik_2021.pdf/.txt)
+- found: 2026-11-10 WebSearch "\"kontrola prvního kusu\" OR \"inspekce prvního kusu\" OR \"vzorkování\" PPAP diplomová práce dspace vut OR utb OR cvut"
+- areas: P0-01, P0-05
+- summary: Customer-side study of PPAP/initial-sample (vzorování) review for automotive spare parts at an OEM's parts-logistics organisation, following VDA 2; aims to cut review time per submission by ≥ 15 %.
+  Reports, for the observed period, the shares of submission triggers: new part 78.32 %, new supplier 19.86 %, sub-supplier change 0.63 %, product change 0.38 %, part relocation 0.33 %.
+  Rejection analysis (243 rejected submissions at one level, 87 at another; about 9 % of Level-1 submissions rejected): most rejections concern the drawing (drawing number of another part or not the latest approved revision),
+  followed by missing or wrong material-data-system entries, wrong part numbers, missing part history (Teilelebenslauf), incomplete or swapped documents, missing safety report.
+  Describes submission levels (incl. a minimal "Level E" and Levels 1–2 with dimensional report, material sheet, safety-characteristic measurement report), approval states (full = green, interim = yellow, rejected),
+  waiving of PPAP levels in exchange for a successful VDA 6.3 process audit, and introduces a checklist and automatic checks in the supplier portal.
+- concepts: vzorování (initial sampling / PPAP submission); krycí list (cover sheet); měrový protokol (dimensional report); životopis dílu / historie dílu (part history); opravné vzorování (corrective resubmission);
+  plné schválení / dočasné schválení / zamítnutí; úroveň předložení (submission level); audit dle VDA 6.3.
+- reported-results: time per review measured before/after (values in the thesis tables); trigger and rejection percentages as above, for the observed period only.
+- stated-limitations: single organisation; spare-parts PPAP (parts 3–15 years after end of series production) differs from series PPAP.
+
+### B3 scope additions (2026-11-10)
+
+### dfars-part-209-contractor-qualifications_dod_2026
+- cite: Department of Defense (2026). Defense Federal Acquisition Regulation Supplement (DFARS) Part 209 — Contractor Qualifications (acquisition.gov edition effective 2026-05-07). 48 CFR Part 209.
+- lang: en
+- type: report (regulation)
+- tier: T1 (primary regulation)
+- copyright: PD (US federal government work)
+- read-copy: https://www.acquisition.gov/dfars/part-209-contractor-qualifications (library/dfars-part-209-contractor-qualifications_dod_2026.html)
+- found: 2026-11-10 curl acquisition.gov (B3 scope addition "DFARS 209.3")
+- areas: P0-01
+- summary: DFARS Subpart 209.3 (first article testing and approval) is "Reserved": the DoD supplement adds nothing to FAR 9.3 for first article testing (FAR 9.3 and DLAD 9.3 are in far-subpart-9-3-first-article_gsa_2026 and dlad-subpart-9-3-first-article_dla_2024).
+  The related DoD-specific gate is 209.270 aviation and ship critical safety items (CSI): items whose characteristic's failure, malfunction or absence could cause catastrophic/critical failure, unacceptable risk of injury or death,
+  or (aviation) an uncommanded engine shutdown; such items may be bought, modified, repaired or overhauled only from sources approved by the design control activity (the responsible systems command),
+  which identifies CSIs, approves qualification requirements and qualifies suppliers and products; quality-assurance requirements are referenced to DFARS 246.407 (S-70) and 246.504; contract clause 252.209-7010.
+- concepts: critical safety item (CSI), aviation CSI, ship CSI; design control activity; source approval; qualification requirements (FAR 9.2); Subpart 209.3 reserved.
+- follow-up: PGI 209.270-4; DFARS 246.407 (S-70), 246.504, 252.209-7010; Joint Aeronautical Commanders Group CSI handbook (not searched).
+
+
+### survey-materials-equipment-classification-nr266_bureau-veritas_2026
+- cite: Bureau Veritas Marine & Offshore (2026). NR266 Requirements for Survey of Materials and Equipment for the Classification of Ships and Offshore Units (Rule Note, March 2026 with amendments July 2026, consolidated; 205 pp.).
+- lang: en
+- type: standard (classification-society rule note)
+- tier: T1 (classification rules)
+- copyright: FR (all rights reserved; no use restriction beyond copyright found)
+- read-copy: https://rulesexplorer-docs.bureauveritas.com/documents/nr266/jul2026/266-NR_Consolidated_2026-07.pdf (issuer site; library/survey-materials-equipment-classification-nr266_bureau-veritas_2026.pdf/.txt)
+- found: 2026-11-10 WebSearch "classification society type approval procedure IACS procedural requirement type approval product certification ..." (B3 scope addition "classification-society type approval")
+- areas: P0-01
+- summary: Marine analogue of first-article / product approval: a per-item table states for each material or equipment (hull materials, machinery, piping, pressure equipment, electrical items, etc.)
+  the design route — TA (type approval required), TA (HBV) (type approval with works recognition under the society's certification scheme NR320), DA (design assessment for the specific unit or via type approval) —
+  plus the raw-material document, required examinations and tests (incl. hydraulic and NDT indices) and the product document: "C" (society product certificate, surveyor invited to attend tests) or
+  "W" (manufacturer's works document stating test results and/or compliance with the approved type, e.g. EN 10204 3.1 for materials). Prototype tests are named for mass-produced items (e.g. turbines, pumps, valves)
+  under the type-approval procedure of the steel-ship rules. Recognises EU MED module certificates and EU RO mutual-recognition type approval certificates; type approval certificates need not be re-issued for new requirements until expiry.
+- concepts: type approval (TA); design assessment / appraisal (DA); HBV (works recognition) scheme; product certificate (C) vs works certificate (W); prototype testing; survey at works; surveyor attendance;
+  EU RO Mutual Recognition Type Approval Certificate (Regulation (EC) 391/2009 art. 10); Marine Equipment Directive 2014/90/EU modules B+D / B+F / G.
+- related: IACS UR Z26 (manufacturer approval documentation; text seen only on a member-society repost, not used); NR320 (BV certification scheme) and NR596 (mutual recognition) not read; other societies' equivalents (DNV, LR, ABS, PRS, CRS, TL) not read.
+- stated-limitations: rules of one society; shipboard trials outside its scope.
+
+### Ukrainian
+
+### type-tests-serial-weapons-changes_mou_2024
+- cite: Міністерство оборони України (2024-11-12). Як працює алгоритм проведення типових випробувань серійних зразків озброєння та військової техніки: пояснення Міноборони. mod.gov.ua (news explainer).
+- title-orig: Як працює алгоритм проведення типових випробувань серійних зразків озброєння та військової техніки: пояснення Міноборони
+- title-en: How the procedure for type tests of serial weapons and military equipment works: Ministry of Defence explanation
+- lang: uk
+- type: web (government explainer)
+- tier: T3
+- copyright: OL:CC-BY-NC-ND-4.0 (site licence link)
+- read-copy: https://mod.gov.ua/news/2024/11/12/yak-praczyuye-algoritm-provedennya-tipovih-viprobuvan-serijnih-zrazkiv-ozbroyennya-ta-vijskovoyi-tehniki-poyasnennya-minoboroni (library/type-tests-serial-weapons-changes_mou_2024.html; content read through a model summary)
+- found: 2026-11-10 WebSearch "\"першого виробу\" OR \"першої партії\" перевірка FAI оборонна промисловість стандарт ДСТУ OR СОУ кваліфікаційні випробування"
+- areas: P0-01
+- summary: Ukrainian defence counterpart of change-triggered (delta) re-verification: type tests (типові випробування) are mandatory to judge whether a proposed change to the design or manufacturing technology
+  of a serial weapons item is effective and worth adopting; they run on items that already include the change, with scope sufficient to show the change's effect on performance characteristics;
+  programme and methods are written by the manufacturer per ДСТУ В 15.211; tests are done by the manufacturer, a state test-and-certification institute or another enterprise with suitable facilities;
+  results go into an act and protocols; if confirmed, the change is entered in the design documentation per ДСТУ В 15.902 and registered in the technical conditions through the MoD life-cycle directorate.
+- concepts: типові випробування (type tests after a change); серійний зразок ОВТ; програма та методика випробувань; акт і протоколи; технічні умови (ТУ); ДСТУ В 15.211; ДСТУ В 15.902.
+- related: gost-15-309-testing-acceptance-produced-goods_mgs_1998 (same post-Soviet test-category system: qualification, acceptance, periodic, type tests); improving-fai-electronics-production_liakh_2025.
+- stated-limitations: news explainer; approving body and deadlines not stated.

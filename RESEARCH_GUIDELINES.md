@@ -159,6 +159,8 @@ How we use each category:
   an author's accepted manuscript in an institutional repository, arXiv, HAL, Zenodo, or the author's university page.
   Cite the published version and note which copy was read (`read-copy:`).
 - Respect `robots.txt` and published rate limits.
+  Read a service's `robots.txt` before the first scripted call to it, and log the check.
+  Known disallowed paths: CyberLeninka `/api/`, `/search`, and article PDF paths (article HTML pages are allowed).
   Make requests one at a time, not in large parallel bursts.
 - GitHub is read-only.
   - Never write to GitHub in any way:
@@ -224,6 +226,14 @@ Found by agents in Phase 0 batch B4 (2026-11-10):
   HAL theses, OSTI reports, Library of Congress format-description pages, CCSDS documents, WRAP (Warwick) CC BY items.
 - OpenAlex anonymous use has a daily budget (HTTP 429 after many forward-citation steps); continue with Crossref.
 - WebSearch can fail on the account spend limit; agents continued with OpenAlex and Crossref.
+
+Found by agents in Phase 0 batch B5 (2026-11-10):
+- Work without walls: DNB SRU catalogue, Biblioteka Nauki OAI endpoint (returns the rights field), CTU DSpace REST API, NUSL record export,
+  BDTD VuFind API (Brazilian theses), search.napstic.cn (Chinese abstracts only), digilib.k.utb.cz, webthesis.biblio.polito.it,
+  kais99.org, Dialnet search pages, KSSN handbook pages, Bureau Veritas rule notes; koreascience.kr via WebFetch only (curl gets no answer).
+- Blocked or failing: JSA webdesk and JISC search (maintenance / 502 on 2026-11-10), theses.cz (proof-of-work), SciELO search (403), prs.pl (403),
+  rheinmetall.com (403), Zagreb FSB repository (418 robot check), CNKI/Wanfang full texts, Russian standards portals (no connection),
+  law.go.kr API (key needed); OpenAlex and late in the day Crossref returned 429.
 
 Known problems:
 - Bot walls (403 or challenge pages) seen in B1: iso.org, webstore.ansi.org, sciencedirect.com, mdpi.com,

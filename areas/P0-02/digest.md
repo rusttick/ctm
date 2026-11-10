@@ -1,10 +1,47 @@
 # P0-02 — GD&T / GPS dialects and semantics — digest
 
-pass-state: snowball complete 2026-11-09
-progress: snowball pass done: 35 new entries (10 read in full, 25 recorded from previews/catalogues/abstracts because PW/BW), 3 entry updates (humienny_2023 read in full; iso-1101 edition chain; asme-y14-5 R2024), 5 exclusions. Next: language sweep; gap fill on national dialects and product-standard dialects.
-previous: seed complete 2026-11-08 — 41 entries, 4 exclusions.
+pass-state: language-sweep complete 2026-11-10
+progress: language sweep done: 31 new entries (ja 8, zh 3, ru 4, de 3, fr 3, pl 4, cs 1, es 1, pt 1, it 1, ko 2), 1 entry update (gbt-1182 edition chain), 2 exclusions. Next: gap fill (national catalogue checks after JSA reopens; CMEA/ST SEV legacy; product-standard dialects → P0-18).
+previous: snowball complete 2026-11-09 — 35 entries, 5 exclusions; seed complete 2026-11-08 — 41 entries, 4 exclusions.
 
 ## L3 overview
+
+### Language sweep (2026-11-10): what was added (31 entries; 106 in total)
+
+- National dialects and their editions, by country (all ISO-derived today except where noted):
+  - Japan: legacy JIS of 1982–84 (envelope principle not yet in JIS; "datum setting" with simulated datum features; MMR renamed 最大実体公差方式) in yoshimoto_1984; JIS adoption history and culture (yamamoto_2007, takamasu_2010: old JIS limited form by the size tolerance, current JIS uses independency);
+    terminology disputes over サイズ / 寸法 in JIS B 0401-1:2016 and JIS B 0420-1:2016 (hirano_2019) and Japan-only JIS B 0001:2019 drawing rules (hirano_2020); national 3D-drawing dialect JIS B 0060 (kanada_2017); MMR teaching differences JP vs US (suzuki_2018); formal extension for multi-face features (inui_1994).
+  - China: edition chain GB 1182-1980 → GB/T 1182-1996 (形位公差) → 2008 (几何公差, ISO 1101:2004 structure) → 2018 (update in gbt-1182 entry); GB/T 4249-2018 (ISO 8015:2011 MOD; 2009 edition was a "tolerancing principles" standard); auxiliary frames in GB/T 1182-2018 (li_2026, abstract); ASME vs ISO local size (xu_2017, BW).
+  - Russia/USSR: GOST 24642-81 legacy (radial vs diametral expression, total form-and-location group, axis-intersection tolerance) → GOST R 53442-2015 (zimina_2023 compares it with ESKD GOST 2.308-2011); GOST R 2.308-2023 (ESKD, in force 2024-03-01: four groups, CZ, Ø/SØ); Omsk school's coordinate-system alternative semantics (glukhov_2023).
+  - Poland: PN-78/M-02137 → PN-EN ISO 1101:2006 with the same symbols but a changed toleranced feature (substitute vs real feature; humienny_2007); 2017-era Polish adoptions and modifiers (humienny_2020); adoption method of PKN KT 48 (pkn_2022).
+  - Czechoslovakia: ČSN/STN 01 4401 (1981) and 01 4405 (values) → STN EN ISO 1101 in 2006 (catalogue facts).
+  - Germany: no dialect-comparison literature found in German repositories; national catalogue (DNB SRU) gave the TU Dresden thesis on a unified tolerancing/verification rule set (schmidt_2009, PW), ISO/DIS 2768:2025 (successor of ISO 2768-1) and ISO/TS 17863 (moveable assemblies).
+  - France: legacy AFNOR NF E 04-552/-554/-557/-558, E 04-559/-561, NF E 10-105…-108 (pairel_1995 thesis) and a proposed new semantics (minimal-volume envelope; pairel_1995 paper); a complete alternative tolerancing language proposed as "EASY GPS" (anselmetti_2016).
+  - Spain: legacy UNE 1149:1990 (independency), UNE 1121-1/-2, UNE 1157, UNE 1128, UNE 1122 cited alongside ISO in teaching (fadon_2015).
+  - Italy: UNI 7226-1/-2 superseded by UNI EN ISO 1101 / 2692 (catalogue facts).
+  - Brazil: ABNT NBR 6409:1997, confirmed 2013/2017/2022, ISO edition counterpart not stated; no NBR ISO 1101 found.
+  - Korea: KS A ISO 1101 (2021) and the KS B ISO GPS set; national product-standard tolerance dialects (KS B 0250, 0413, 0426/0427, 0428, 0435); ASME practice in Korean industry (kim_2016).
+- A recurring legacy pattern across Eastern-bloc standards of the 1970s–80s: a definitions standard plus a separate numerical-values standard (GOST 24642/24643, PN-78/M-02137 + PN-80/M-02138, ČSN 01 4401 + 01 4405), and orientation/location tolerances applied to the associated (substitute) feature rather than the real feature (stated for PL; RU differences in zimina_2023).
+
+### Gaps after the language sweep
+
+- JIS standards themselves (B 0021, B 0022, B 0024, B 0420-1, B 0060) still unverified: JSA webdesk in emergency maintenance and JISC search HTTP 502 on 2026-11-10.
+- Content-level differences for the Czechoslovak, Italian, Spanish and Brazilian legacy standards were not found (titles and dates only).
+- CMEA (ST SEV / RGW) unified standards behind the Eastern-bloc national standards: not searched beyond one German query.
+- Chinese journal literature (CNKI, Wanfang) is mostly behind registration; only one Chinese ASME/ISO comparison found (BW).
+- No German-language academic comparison of ISO GPS and ASME found; Croatian thesis with an ISO 1101:2017 vs ASME Y14.5-2018 section is behind a bot wall.
+
+### Open questions recorded by sources in the language sweep (not answered here)
+
+- Which ISO 1101 edition ABNT NBR 6409:1997 and KS A ISO 1101:2021 correspond to (not stated in the catalogue data seen).
+- Whether the substitute-feature semantics stated for PN-78/M-02137 (orientation/location tolerances not limiting form) also held for GOST 24642-81 and ČSN 01 4401 (not stated in the sources read).
+- JIS B 0001:2019 contains Japan-only drawing rules with no ISO counterpart (hirano_2020); their mapping to ISO GPS is undocumented.
+- Proposed semantics (EASY GPS, minimal-volume envelope, informativeness-based coordinate systems) are not standardised; drawings using them are declared non-ISO by their authors (anselmetti_2016).
+
+### Saturation state (language sweep, 2026-11-10)
+
+Language sweep: not saturated by the § 9.3 rule for national-standard catalogue facts, approaching saturation for accessible academic literature per language.
+Evidence (last ten distinct steps, new entries / items screened): KS handbook 1/17; GB/T 1182 edition chain 0/9 (update only); J-STAGE older items 2/2 of ~60 screened earlier; zh ASME/ISO search 0/9; GOST 24642 1/14; J-STAGE サイズ公差 1/45; TGL/RGW 0/10; PKN 1/15; KoreaScience second item 0/1; UNI 1/20 — about 7 new over ~200 screened (≈3–4 %), but catalogue queries for each further national standard still add one item each.
 
 ### Topics and coverage after the snowball pass (76 entries: 41 seed + 35 snowball)
 
@@ -28,7 +65,7 @@ previous: seed complete 2026-11-08 — 41 entries, 4 exclusions.
 - AS 1100.201 (Australia), KS (Korea), ABNT (Brazil), IS (India), UNE, NF, UNI national editions not recorded; JIS still blocked (JSA maintenance until 2026-11-11).
 - ISO 8062-4 (not in STN catalogue), ISO 25178-3 (areal operators), ISO 16610 filters, ISO 18391 interplay with texture, ISO/TS 17863 (moveable assemblies), ISO 14405 statistical size vs ASME ST.
 - Other product standards with their own tolerancing dialects (EN 755-9 type): forgings (EN 10243), sheet metal, springs, gears (ISO 1328) — only extruded aluminium seen so far.
-- Language sweep not yet run for this pass (German, Chinese, Japanese, Russian, Polish, Czech sources are visible as leads).
+- Language sweep: done 2026-11-10 (see the language-sweep sections above).
 
 ### Open questions recorded by sources (not answered here)
 
@@ -53,6 +90,18 @@ Literature steps run well under 10 % new; standards-catalogue steps still yield 
 ### Terminology (original-language terms collected)
 
 - Seed terminology retained below; additions from this pass:
+- Language-sweep additions (2026-11-10):
+  - Japanese: 独立の原則 (independency), 包絡の条件 / 包絡の原理 (envelope), 最大実体公差方式 (MMR; formerly 最大実体原理), 幾何公差表示方式 (formerly 幾何学的公差表示方式), 動的公差線図 (dynamic tolerance diagram), サイズ公差 vs 寸法公差, サイズ形体 (feature of size), サイズ許容区間, 姿勢公差 (orientation), 振れ公差 (run-out), データム形体 / 実用データム形体 (datum feature / simulated datum feature), 理論的に正確な寸法 (TED), 3DAモデル, 表示要求事項 / 非表示要求事項, 要求事項配置面 (annotation plane), 3D単独図, DTPD.
+  - Chinese: 形位公差 (legacy, "form-and-position tolerance", GB/T 1182-1996) → 几何公差; 公差原则 (GB/T 4249-2009 title); 独立原则, 包容要求, 辅助要素框格, 方向要素, 方向平面, 相交平面, 局部尺寸, 两点尺寸, 替代标注.
+  - Russian: суммарный допуск формы и расположения (legacy total tolerance), допуск пересечения осей (legacy axis-intersection), радиусное / диаметральное выражение (R, T/2 vs T), допуск профиля продольного сечения, овальность / огранка / конусообразность / бочкообразность / седлообразность, полный / производный элемент, информативность (DOF count, Omsk school), комплект баз, размер максимума / минимума материала, ГОСТ 21495-76 базирование и базы.
+  - Polish: tolerancja kształtu / kierunku / położenia / bicia, element zastępczy (substitute feature), oznaczenie tolerancji (tolerance indicator; formerly ramka tolerancji), zasada powołania (invocation principle), niepewność specyfikacji, filtr zamykania kulą.
+  - Czech/Slovak: Základní ustanovení zaměnitelnosti — Tolerance tvaru a polohy (ČSN 01 4401 series title, reconstructed), Základné pravidlá zameniteľnosti (Slovak).
+  - French: tolérancement normalisé, cotation fonctionnelle, surface enveloppe, critère du volume minimal, calibre virtuel, système de références, référence commune, élément de situation, élément de contact, zone partielle, plan d'annotation, compteur nc.
+  - German: Einheitliches Regelwerk zur Tolerierung und Prüfung; Toleranzgrenzen für die allgemeine Spezifikation von linearen Größenmaßen und Winkelgrößenmaßen (ISO/DIS 2768); geometrische Tolerierung für bewegliche Baugruppen (ISO/TS 17863).
+  - Spanish: principio de independencia, requisito de máximo / mínimo material, condición de envolvente, reciprocidad, zona de tolerancia proyectada, estado libre, referencias parciales.
+  - Portuguese: tolerâncias de forma, orientação, posição e batimento; desvios compostos de forma e posição.
+  - Italian: tolleranze geometriche (UNI 7226 legacy).
+  - Korean: 기하 공차 (geometrical tolerance), 제품의 형상 명세 (GPS), 형상 / 자세 / 위치 / 흔들림 공차, 최대 실체 요구사항 (MMR), 윤곽공차 (profile), 복합윤곽공차 (composite profile), 복수단 윤곽공차 (multiple single-segment), 기하공차 기입 틀 (feature control frame), 좌표공차계 (± coordinate tolerancing).
 - English ISO/ASME: gauging zone, inflation factor (frizza_2024); geometrical verification specification (maltauro_2023); theoretical / derived supplemental surface (TSS / DSS, ASME Y14.46); PLTZF / FRTZF (composite position tiers); SEP REQT; A-A common datum (ISO) vs single letter (ASME); maximum-tolerance rule, 16 % rule, median rule (ISO 21920-1); set-up class Scn, nesting index Nic; DCTG / GCTG / RMAG (ISO 8062-3 grades); DCTG 15wt; ABF acceptance conditions, ΔLV (ISO 20457); DFT INCL, +DFT, −DFT, match draft, full feature modifier, parting line symbol (ASME Y14.8); ply table (ASME Y14.37).
 - German: Hüllbedingung ohne Zeichnungseintragung (DIN 7167), Allgemeintoleranzen; Längen- und Winkelmaße, Form und Lage; nicht für Neukonstruktionen (DIN 7168), Toleranzen für Form und Lage ohne einzelne Toleranzeintragung (DIN ISO 2768-2), Oberflächenbeschaffenheit: Profile (ISO 21920), Maß-, Form- und Lagetoleranzen für Formteile (ISO 8062).
 - French: État de surface: Méthode du profil (ISO 21920), Tolérances dimensionnelles et géométriques des pièces moulées (ISO 8062).
@@ -86,6 +135,10 @@ Seed terminology:
 - Snowball pass (2026-11-09): czasopisma.pan.pl serves Metrology and Measurement Systems PDFs to curl (journals.pan.pl does not); INRiM IRIS (iris.inrim.it), Politecnico di Milano (re.public.polimi.it), Chalmers (research.chalmers.se), sv-jme.eu, jmacheng.not.pl, tsapps.nist.gov, asme.org getmedia front-matter PDFs and din.de table-of-contents downloads all worked without identity.
   Blocked: ScienceDirect, MDPI, mmscience.eu (Cloudflare), apps.dtic.mil (403), CSA store (403), BazTech/yadda (captcha), Deep Blue (403). STN previews of withdrawn editions return 404.
   NIST-hosted publisher PDFs from the ASME digital collection carry an ASME terms-of-use stamp (treated as use-restriction); Huddersfield eprints item pages redirect to Huddersfield Pure (§ 4.4 footer).
+
+- Language sweep (2026-11-10): worked without identity — J-STAGE API and PDFs (JSME/JSPE/JSGS free items), DNB SRU (services.dnb.de/sru/dnb), HAL API, Biblioteka Nauki OAI-PMH (bibliotekanauki.pl/api/oai/articles; gives rights field), mechanik.media.pl PDFs, ÚNMS SR API, CTU DSpace REST (dspace.cvut.cz/server/api/pid/find), NUSL record export (invenio.nusl.cz/record/<id>/export/xm; search paths disallowed by robots), opaj.napstic.cn and search.napstic.cn abstract pages (search UI script-driven), CyberLeninka article HTML (robots disallow /api/ and PDF paths), KSSN handbook pages (kssn.net), OCW Cantabria, KoreaScience PDFs via WebFetch only (curl hangs).
+  Blocked: OpenAlex (429 daily budget), JSA webdesk (maintenance) and JISC (502), search.scielo.org (bunny-shield 403), txxb.com.cn (403), Zagreb FSB repository (Dabar robot check, 418), DNB online copy of a Shaker thesis (403).
+  Rights notes: CTU theses carry a "personal use only" rights field (excluded); TU Wien repositum items "In Copyright"; J-STAGE JSME pages show a member-access notice that concerns paid items only.
 
 ## L2 topic digests
 
@@ -158,6 +211,16 @@ Seed terminology:
 ### Representation of tolerance semantics (overlap P0-03, P1)
 - Reviews: qin_2017 (ten models), schleich_2020 (BW), lemu_2014.
 - Specific models: qin_2016 (OWL/SWRL, composite position), roy_1998 (parametric form zones, BW), ballu_2015 (GeoSpelling, seed).
+
+### Language-sweep topic map (2026-11-10)
+- Legacy national dialects (definitions/values pairs, substitute-feature semantics): gost-24642-form-location-tolerances-terms_gosstandart_1981, pn-78-m-02137-form-location-tolerances_pkn_1978, csn-01-4401-form-position-tolerances_unm_1981, uni-7226-geometrical-tolerances-legacy_uni_1986, abnt-nbr-6409-geometrical-tolerancing_abnt_1997, geometrical-tolerances-verification_yoshimoto_1984 (JIS 1982–84), virtual-gauge-functional-metrology_pairel_1995 (AFNOR NF E 04-55x), geometric-tolerances-course_fadon_2015 (UNE 1149, 1121, 1157, 1128).
+- Transition from legacy to ISO GPS, as described in national literature: geometrical-tolerances-measure-new-iso_humienny_2007 (PL), geometric-accuracy-harmonisation-gost_zimina_2023 (RU), gost-r-2-308-form-location-tolerances_rst_2023 (RU ESKD 2024), gps-international-standardisation-trends_takamasu_2010 and drawing-indication-standardisation-gps_yamamoto_2007 (JP), gbt-4249-gps-fundamentals_sac_2018 and gbt-1182 update (CN), ks-a-iso-1101-geometrical-tolerancing_kats_2021 (KR), pkn-kt48-business-plan_pkn_2022 (PL adoption method).
+- Terminology disputes in national adoptions: size-tolerance-teaching-errors_hirano_2019, revised-jis-b0001-2019-review_hirano_2020 (JP サイズ / 寸法, TED misuse).
+- Current-ISO teaching in national languages: gps-language-second-native-language_humienny_2020 (PL), mmr-explanation_suzuki_2018 (JP), tolerance-zone-direction-feature-gbt1182_li_2026 (CN).
+- ASME practice and ISO↔ASME comparison in national languages: composite-multiple-segment-profile_kim_2016 (KR, ASME composite vs multiple single-segment profile), local-size-functional-tolerancing-asme-iso_xu_2017 (CN, BW).
+- Alternative or proposed semantics from national schools: easy-gps-new-tolerancing-standard_anselmetti_2016 (FR), new-semantics-standardized-tolerancing_pairel_1995 (FR), unified-reference-system-size-features-part1_glukhov_2023 (RU), tolerancing-multi-face-features_inui_1994 (JP), unified-rules-tolerancing-verification_schmidt_2009 (DE, PW).
+- National model-based (3D annotation) dialects: dtpd-3d-drawing-standard_kanada_2017 (JIS B 0060), GB/T 24734 (in gbt-1182 entry).
+- Edition changes in ISO general tolerances and assemblies: iso-dis-2768-general-size-tolerance-limits_iso_2025, iso-ts-17863-moveable-assemblies_iso_2013.
 
 ### Open leads (for snowball / gap-fill passes)
 - Comparison of computational methods for establishing datum reference frames, Procedia CIRP 2026, doi:10.1016/j.procir.2026.08.002 (OA on ScienceDirect, BW for curl).

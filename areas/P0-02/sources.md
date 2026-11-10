@@ -349,6 +349,7 @@
 - related: ISO 1101:2017; GB/T 1958-2017 (verification)
 - source-of-info: https://openstd.samr.gov.cn/bzgk/std/std_list?p.p2=几何公差 (official list, cached in data/P0-02-stn-api/openstd-gbt-jihegongcha.html); https://www.chinesestandard.net/PDF.aspx/GBT1182-2018 (third-party catalogue, MOD statement)
 - purchase: national standard publishers / SAC; English translations sold by third parties; price not checked
+- update 2026-11-10 (language sweep): edition chain per third-party catalogues (codeofchina.com, chinesestandard.net): GB 1182-1980 and GB 1183-1980 (形状和位置公差 symbols and indication on drawings; definitions) → GB/T 1182-1996 形状和位置公差 通则、定义、符号和图样表示法 (in force 1997-07-01; short form 形位公差 "form-and-position tolerance") → GB/T 1182-2008 产品几何技术规范（GPS） 几何公差 形状、方向、位置和跳动公差标注 (issued 2008-03-05, in force 2008-08-01; Chinese term changed to 几何公差 "geometrical tolerance"; contents follow the ISO 1101:2004 structure incl. annex A former practices, normative annex B assessment of geometrical tolerances, annex C GPS matrix) → GB/T 1182-2018 (replaced 2008 edition 2019-04-01). The 1996→2008 change list itself was not visible.
 
 ### gbt-1958-geometrical-tolerance-verification_sac_2017
 - cite: GB/T 1958-2017 产品几何技术规范（GPS） 几何公差 检测与验证 / Geometrical product specifications (GPS) — Geometrical tolerances — Detection and verification (SAMR/SAC; published 2017-11-01, effective 2018-05-01; status: current; replaces GB/T 1958-2004 形状和位置公差 检测规定)
@@ -961,3 +962,508 @@
 - summary: Explains the 2017-era ISO GPS rules for tolerance zone patterns (zones constrained to each other, with or without a datum system that leaves degrees of freedom unlocked), simultaneous requirement and combined zone, all under the ISO 8015 independency principle, with worked component examples (per abstract).
 - concepts: tolerance zone pattern; CZ; SIM; independency principle; ISO 5458:2018
 - follow-up: iso-5458-pattern-combined-specification_iso_2018
+
+### gps-international-standardisation-trends_takamasu_2010
+- cite: 高増潔 Takamasu, K. (2010). 製品の幾何特性仕様（GPS）の国際標準化の動向. 日本機械学会誌 113(1103):777–780. doi:10.1299/jsmemag.113.1103_777
+- title-orig: 製品の幾何特性仕様（GPS）の国際標準化の動向
+- title-en: Activities of international standard development for Geometrical Product Specifications (GPS)
+- lang: ja
+- type: journal (society magazine, review article)
+- tier: T3
+- copyright: FR (J-STAGE free access item; © JSME)
+- read-copy: https://www.jstage.jst.go.jp/article/jsmemag/113/1103/113_KJ00006628168/_pdf/-char/ja (publisher version; scanned text layer, read through pdftotext)
+- found: 2026-11-10 J-STAGE API "幾何公差"
+- areas: P0-02, P0-06
+- summary: Japanese overview of ISO GPS for mechanical engineers by a Japanese TC 213 participant.
+  States that ISO/TC 213 was formed in 1996 by merging ISO/TC 3 (limits and fits), ISO/TC 10/SC 5 (drawing, geometrical tolerancing) and ISO/TC 57 (surface texture).
+  Contrasts the "old JIS" (and old ISO) practice, in which the size tolerance range also limited geometrical deviations, with the independency principle (独立の原則) of current GPS; says the old rule made large parts unmanufacturable or costly and could not be measured with one instrument.
+  Explains that size is by default a two-point measurement giving a set of values, while a geometrical tolerance is a zone; explains MMR with a dynamic tolerance diagram (動的公差線図) and conformity decisions that shrink the conformance zone by the expanded uncertainty (ISO 14253-1 style).
+  Remarks that GPS adoption in Japan was led by the automotive sector and that the US had spread similar ideas early through ASME standards.
+- concepts: 独立の原則 (independency principle); 最大実体公差方式 (MMR); 動的公差線図 (dynamic tolerance diagram); 2点測定 (two-point measurement); 適合の領域 (conformance zone); 測定の不確かさ
+- stated-limitations: magazine-level overview; GPS standards described as theory-led with practical problems remaining
+- follow-up: drawing-indication-standardisation-gps_yamamoto_2007; mmr-explanation_suzuki_2018; jis-b-0021-geometrical-tolerancing_jisc_1998
+
+### drawing-indication-standardisation-gps_yamamoto_2007
+- cite: 山本隆司 Yamamoto, T. (2007). 世界標準と今後の動向：図面指示法の標準化―GPS規格―. 日本機械学会誌 110(1063):420–421. doi:10.1299/jsmemag.110.1063_420
+- title-orig: 世界標準と今後の動向 〜図面指示法の標準化―GPS規格―〜
+- title-en: Global standards and future trends — standardisation of drawing indication methods: the GPS standards
+- lang: ja
+- type: journal (society magazine, essay in a special issue on national differences in standards)
+- tier: T3
+- copyright: FR (J-STAGE free access item; © JSME)
+- read-copy: https://www.jstage.jst.go.jp/article/jsmemag/110/1063/110_KJ00004597285/_pdf/-char/ja (publisher version; scanned text layer)
+- found: 2026-11-10 J-STAGE API "データム 幾何公差"
+- areas: P0-02
+- summary: Short essay on why the ISO GPS approach was slow to take hold in Japan.
+  States that the concept of geometrical tolerances entered JIS in 1982 and that understanding in industry and education was still limited in 2007.
+  Describes a JSME dissemination programme (2006, commissioned by the Ministry of Economy, Trade and Industry) with seminars and DVD teaching material on GPS.
+  Argues that GPS is a mathematically and theoretically framed system detached from national manufacturing traditions, in which Japanese practice relied on close designer–manufacturer communication rather than unambiguous drawings; notes reports of products being rejected in international trade for not being specified in GPS form.
+- concepts: 図面指示法 (drawing indication method); GPS 普及 (dissemination); JIS 幾何公差 1982 introduction; national manufacturing culture vs international standard
+- stated-limitations: opinion essay; no technical detail beyond a symbol chart
+- follow-up: gps-international-standardisation-trends_takamasu_2010
+
+### mmr-explanation_suzuki_2018
+- cite: 鈴木伸哉 Suzuki, S.; 小池忠男 Koike, T. (監修) (2018). 最大実体公差方式 解説（前編）―機械製図のⓂとは何か？―. 精密工学会誌 84(7):620–623. doi:10.2493/jjspe.84.620 ; 後編 84(8):706–. doi:10.2493/jjspe.84.706
+- title-orig: 最大実体公差方式 解説（前編・後編）―機械製図のⓂとは何か？―
+- title-en: An explanation of the maximum material requirement — what is the Ⓜ in mechanical drawing? (parts 1 and 2)
+- lang: ja
+- type: journal (tutorial article)
+- tier: T3
+- copyright: FR (J-STAGE free access item; © JSPE)
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe/84/7/84_620/_pdf/-char/ja (part 1, publisher version; part 2 not read)
+- found: 2026-11-10 J-STAGE API "幾何公差"
+- areas: P0-02
+- summary: Tutorial on MMR in the Japanese (JIS = ISO) dialect, written after a research stay with a US GD&T/metrology group.
+  States that Japanese drawings in industry and education are still mostly size-tolerance based and that Japanese drafting practice lags behind Europe and the US.
+  Notes the terminology shift from 寸法公差 (dimensional tolerance) to サイズ公差 (size tolerance, applied only to features of size), and that ± should not locate hole centres or virtual points; restates the independency principle as adopted by ISO/JIS.
+  Records a teaching-dialect difference: Japanese books explain MMR with the dynamic tolerance diagram, US books with a size-versus-bonus table.
+  Explains the nesting rule form ≤ orientation ≤ location and the three ways to apply Ⓜ (to the tolerance value, to the datum, or both), and that Ⓜ on a tolerance changes the controlled object from the derived axis to the surface (virtual condition view).
+- concepts: サイズ公差 / 寸法公差; サイズ形体 (feature of size); 形体 (feature); 最大実体状態 MMC; 最大実体実効状態 MMVC / MMVS; 独立の原則; 動的公差線図
+- stated-limitations: deliberately simplified explanation; refers to textbooks for completeness
+- follow-up: part 2 (doi:10.2493/jjspe.84.706)
+
+### size-tolerance-teaching-errors_hirano_2019
+- cite: 平野重雄 Hirano, S.; 喜瀬晋 Kise, S.; 関口相三 Sekiguchi, S.; 奥坂一也 Okusaka, K. (2019). 間違いが多数散見されるサイズ公差の教育方法を考える. 日本機械学会 技術と社会部門 講演会論文集 2019, G190314. doi:10.1299/jsmetsd.2019.G190314
+- title-orig: 間違いが多数散見されるサイズ公差の教育方法を考える
+- title-en: Thinking about the teaching method of size tolerance, where many mistakes are seen
+- lang: ja
+- type: conference
+- tier: T3
+- copyright: FR (J-STAGE free access; © JSME)
+- read-copy: https://www.jstage.jst.go.jp/article/jsmetsd/2019/0/2019_G190314/_pdf/-char/ja (publisher version)
+- found: 2026-11-10 J-STAGE API "データム 幾何公差"
+- areas: P0-02
+- summary: Critique, from a drafting-education viewpoint, of the Japanese adoptions of the ISO size standards: the revised JIS B 0401-1/-2 (ISO 286 based) and the new JIS B 0420-1 (ISO 14405-1 based).
+  Argues that the translation introduced hard-to-read Japanese, unexplained term changes and mistranslations, notably replacing 寸法 (dimension) by サイズ (size), which conflicts with the JIS Z 8114 drafting vocabulary where サイズ is a set of dimensions, and renaming 公差域 to サイズ許容区間 (size tolerance interval).
+  States that the ISO source text mixes up the independency principle, Taylor's principle (ISO/R 1938:1971) and the envelope requirement, and restates each: default two-point size not controlling form; Taylor's rule for go/no-go gauging; Ⓔ as equivalent to zero straightness of the axis at MMC.
+  Observes that industry absorbs the basic size standards into company standards, so terminology defects matter mostly in education, where teachers mechanically replace 寸法 with サイズ.
+- concepts: サイズ公差 vs 寸法公差; サイズ許容区間; 公差域; 独立の原則; テーラーの原理 (Taylor's principle); 包絡の条件 (envelope requirement, Ⓔ); JIS Z 8114 製図用語; JIS B 0401-1; JIS B 0420-1
+- stated-limitations: position paper by drafting educators; proposes a teaching approach rather than evidence
+- follow-up: jis-b-0021-geometrical-tolerancing_jisc_1998 (JIS B 0420-1 facts)
+
+### dtpd-3d-drawing-standard_kanada_2017
+- cite: 金田徹 Kanada, T. (2017). DTPD（3D製図）規格（その現状と今後）. 精密工学会誌 83(8):717–721. doi:10.2493/jjspe.83.717
+- title-orig: DTPD（3D製図）規格（その現状と今後）
+- title-en: Standard for digital technical product documentation (DTPD, 3D drawing) — its current situation and future
+- lang: ja
+- type: journal (review article in a special issue)
+- tier: T3
+- copyright: FR (J-STAGE free access; © JSPE)
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe/83/8/83_717/_pdf/-char/ja (publisher version)
+- found: 2026-11-10 J-STAGE API "データム 幾何公差"
+- areas: P0-02, P0-03
+- summary: Describes the Japanese national 3D-drawing (model-based) dialect: JIS B 0060 "digital technical product documentation" series, parts 1 (general) and 2 (vocabulary) published June 2015, developed from about 2013 with the automotive (JAMA/JAPIA) and electronics (JEITA) associations, whose own association standards for "3D-only drawings" (3D単独図) preceded it.
+  Base documents named: ASME Y14.41 (2003, 2012) and ISO 16792 (2006, 2015); says ISO 16792:2006 contained indications that 3D CAD could not reproduce, improved but not fully fixed in 2015.
+  Vocabulary: 3DA model (三次元製品情報付加モデル), displayed requirements / annotations (表示要求事項), non-displayed requirements / attributes (非表示要求事項), annotation plane (要求事項配置面); TEDs are intentionally not displayed but held in the model.
+  Planned later parts (as of 2017): design-model representation and saved views, dimensions and tolerances, geometrical tolerances (frames, leaders, datums, projected zones, definitions), welding, surface texture in 3DA models; also mentions an ISO/TC 184/SC 4 identity-verification (machine-readable) standard in preparation.
+- concepts: DTPD; 3D製図; 3DAモデル; 表示要求事項 / 非表示要求事項; 要求事項配置面; 3D単独図 (JAMA/JAPIA, JEITA guidelines); JIS B 0060-1/-2:2015; JIS Z 8310
+- stated-limitations: status report; later parts not yet published at the time
+- follow-up: JIS B 0060 parts 3–8 (later editions, catalogue check when JSA webdesk is back); JEITA/JAMA 3D drawing guidelines (association documents, access not checked)
+
+### gbt-4249-gps-fundamentals_sac_2018
+- cite: GB/T 4249-2018 产品几何技术规范（GPS） 基础 概念、原则和规则 / Geometrical product specifications (GPS) — Fundamentals — Concepts, principles and rules (SAMR/SAC; issued 2018-09-17, effective 2019-04-01; status: current; replaces GB/T 4249-2009 产品几何技术规范（GPS） 公差原则 "Tolerancing principle")
+- title-orig: 产品几何技术规范（GPS） 基础 概念、原则和规则
+- lang: zh
+- copyright: PW (adopted standard; official disclosure system withholds adopted texts)
+- scope: Chinese counterpart of ISO 8015:2011, adopted as MOD (re-drafted with technical deviations marked in the margin, per a third-party catalogue).
+  Change list against the 2009 edition (per the catalogue): the independency principle is moved into the fundamental principles (5.5); the former "tolerances" clause, its related-requirements clause and the clause on designating the tolerancing principle are deleted; fundamental assumptions for reading drawings, fundamental principles, default and special specification operator rules and the rule for statements in parentheses are added.
+  The 2009 edition was titled "tolerancing principle" (公差原则) and, as the Chinese teaching literature uses the term, grouped independency, envelope requirement (包容要求) and MMR/LMR in one standard; current editions split MMR/LMR/RPR into GB/T 16671-2018.
+- governs: default interpretation rules (invocation, independency, defaults) for Chinese drawings
+- related: ISO 8015:2011; GB/T 4249-2009; GB/T 16671-2018; GB/T 1182-2018; iso-8015-gps-fundamentals_iso_2011
+- source-of-info: https://codeofchina.com/standard/GBT4249-2018.html (third-party catalogue with change list; WebFetch summary); search summaries 2026-11-10
+- purchase: Standards Press of China; English translations sold by third parties; price not checked
+
+### tolerance-zone-direction-feature-gbt1182_li_2026
+- cite: 李瑜 Li, Y.; 卞平艳 Bian, P.; 赵明利 Zhao, M.; 张昌娟 Zhang, C.; 魏绍亮 Wei, S. (2026). 从GB/T 1182-2018辅助要素框格探究几何公差带的方向特征. 中国标准化 (China Standardization) 2026(1):155–159. doi:10.3969/j.issn.1002-5944.2026.01.022
+- title-orig: 从GB/T 1182-2018辅助要素框格探究几何公差带的方向特征
+- title-en: Exploring the directional characteristics of geometric tolerance zones from the auxiliary feature frames in GB/T 1182-2018
+- lang: zh
+- type: journal
+- tier: T2
+- copyright: unknown (abstract page free on the National Sci-Tech Journal Platform; full-text download not attempted, platform offers registration)
+- read-copy: https://opaj.napstic.cn/periodicalArticle/0120260300309916 (abstract page only)
+- found: 2026-11-10 WebSearch "GB/T 1182-2018 与 GB/T 1182-2008 新旧标准 对比 几何公差"
+- areas: P0-02
+- summary: Per the abstract: separates two notions that Chinese practitioners confuse because of similar wording, the directional characteristic of a tolerance zone (公差带的方向特征) and the orientation tolerance zone (方向公差带).
+  Uses the orientation-plane and direction-feature auxiliary frames (方向平面框格, 方向要素框格) introduced with the ISO 1101:2017 based GB/T 1182-2018 to show how zone direction is fixed, with two conical-seal examples.
+- concepts: 辅助要素框格 (auxiliary feature indicators); 方向要素 (direction feature); 方向平面 (orientation plane); 相交平面 (intersection plane); 几何公差带 方向特征
+- stated-limitations: not read in full
+- follow-up: gbt-1182-geometrical-tolerancing_sac_2018
+
+### local-size-functional-tolerancing-asme-iso_xu_2017
+- cite: 徐旭松 Xu, X.; 吴德辉 Wu, D.; 范真 Fan, Z. (2017). 局部尺寸在功能公差设计中的应用和替代标注研究. 图学学报 (Journal of Graphics) 38(6). doi: unknown
+- title-orig: 局部尺寸在功能公差设计中的应用和替代标注研究
+- title-en: Application of local size in functional tolerance design and research on alternative indications
+- lang: zh
+- type: journal
+- tier: T2
+- copyright: BW (journal site txxb.com.cn returned HTTP 403 to curl; sciengine PDF link returned an error record)
+- read-copy: not read; summary from search-engine abstract summaries
+- found: 2026-11-10 WebSearch "site:search.napstic.cn 几何公差 ASME ISO 对比" (side hit) and "图学学报 2017 ASME Y14.5 ISO GPS 局部尺寸"
+- areas: P0-02
+- summary: Compares the concept of local size in ASME Y14.5 and ISO GPS on an automatic feeding mechanism; states that the two systems differ in how local size is defined, which tolerancing principle applies, and which additional symbols achieve geometric function.
+  Notes ambiguity of the ISO two-point local size on some features and, for a motor shaft with sector-shaped cylindrical surfaces where two-point measurement is not possible, replaces size callouts with geometrical tolerances (per abstract summaries).
+- concepts: 局部尺寸 (local size); 两点尺寸 (two-point size); 公差原则; 替代标注 (alternative indication); ASME actual local size vs ISO LP
+- stated-limitations: not read; details unverified
+
+### geometric-accuracy-harmonisation-gost_zimina_2023
+- cite: Зимина Е.В. Zimina, E.V.; Кутяйкин В.Г. Kutyaykin, V.G. (2023). Гармонизация требований к геометрической точности. Компетентность / Competency (Russia) 2023(7):28–33. doi:10.24412/1993-8780-2023-7-28-33
+- title-orig: Гармонизация требований к геометрической точности
+- title-en: Harmonization of geometric accuracy requirements
+- lang: ru
+- type: journal
+- tier: T2
+- copyright: OL:CC-BY (licence label on the CyberLeninka record)
+- read-copy: https://cyberleninka.ru/article/n/garmonizatsiya-trebovaniy-k-geometricheskoy-tochnosti (HTML full text on CyberLeninka)
+- found: 2026-11-10 CyberLeninka search "геометрические допуски ГОСТ ISO 1101"
+- areas: P0-02
+- summary: Compares the Russian GPS-derived standard GOST R 53442-2015 (MOD of ISO 1101:2012, replacing the Soviet GOST 24642-81 terms) with the ESKD drawing standard GOST 2.308-2011, aimed at designers used to ESKD.
+  Differences listed: the old group "location tolerances" (допуск расположения) is split into orientation and location; the old group of "total form and location tolerances" (суммарные допуски) is gone, run-out becomes its own group, and profile-of-line/surface without datum moves into form; the axis-intersection tolerance (допуск пересечения осей) is not in GOST R 53442; the "longitudinal section profile" tolerance and named partial form deviations (ovality, faceting, taper, barrel, saddle shape) are no longer used; GOST 24642-81 allowed coaxiality, symmetry, position and profile tolerances in radial (R, T/2) or diametral (T) expression with a 2:1 ratio, GOST R 53442 allows only the diametral (ISO) expression.
+  Introduces the GOST 31254 (ISO 14660) feature vocabulary (integral/derived, nominal/real/extracted) and a table of which characteristics may apply to which toleranced and datum features (section line, face, median line/axis, median plane, surface).
+  Says the many new modifiers and indications are unfamiliar to ESKD users and cause manufacturing and measurement ambiguity.
+- concepts: допуск ориентации / месторасположения / биения; суммарный допуск формы и расположения (legacy); допуск пересечения осей (legacy); радиусное vs диаметральное выражение (R, T/2 vs T); допуск профиля продольного сечения; овальность, огранка, конусообразность, бочкообразность, седлообразность; полный / производный элемент; теоретически точный размер (TED); ГОСТ 24642-81, ГОСТ 24643-81, ГОСТ 31254-2004
+- stated-limitations: practical recommendations only; based on the 2015 standard and 2011 ESKD edition (before GOST R 2.308-2023)
+- follow-up: gost-r-2-308-explanatory-note_tk482_2022; gost-r-53442-geometrical-tolerances_rst_2015
+
+### unified-reference-system-size-features-part1_glukhov_2023
+- cite: Глухов В.И. Glukhov, V.I.; Варепо Л.Г. Varepo, L.G. (2023). Единая система отсчета геометрических характеристик размерных элементов деталей. Часть I. Теория двух размеров максимума и минимума материала. Омский научный вестник 2023(3(187)):116–124. doi:10.25206/1813-8225-2023-187-116-124 ; Часть II (2024), same journal (not read)
+- title-orig: Единая система отсчета геометрических характеристик размерных элементов деталей. Часть I. Теория двух размеров максимума и минимума материала
+- title-en: A unified reference system for the geometrical characteristics of size features of parts. Part I. Theory of the two sizes, maximum and minimum material
+- lang: ru
+- type: journal
+- tier: T2
+- copyright: OL:CC-BY (licence label on the CyberLeninka record)
+- read-copy: https://cyberleninka.ru/article/n/edinaya-sistema-otscheta-geometricheskih-harakteristik-razmernyh-elementov-detaley-chast-i-teoriya-dvuh-razmerov-maksimuma-i (HTML full text)
+- found: 2026-11-10 CyberLeninka search "геометрические допуски ГОСТ ISO 1101"
+- areas: P0-02
+- summary: Presents the Omsk "accuracy of geometrical quantities" school's alternative to ISO/TC 213 semantics: every geometrical characteristic should be stated in a part coordinate system materialised by datums, following the Russian datum standard on "locating and datums in mechanical engineering" (ГОСТ 21495-76, cited as the national basis).
+  Criticises ISO GPS (and the VIM) for working without coordinate systems and notes that ASME Y14.5 admits coordinate systems; introduces "informativeness" (информативность) of a feature = number of linear and angular degrees of freedom it constrains (joint classes 0–VI), giving coordinate axes informativeness 4, 2 or 0 and design planes 3, 2 or 1.
+  Following Taylor's gauging principles, defines two sizes for every feature: the maximum-material size (the mating ideal feature outside the material) and the minimum-material size (extreme two-point distance), argues form deviations take 20–60 % of the size tolerance, and proposes that coordinating dimensions carry symmetric linear and angular tolerances.
+- concepts: информативность (informativeness, constrained DOF count); комплект баз (datum set); конструкторская / вспомогательная база; исполнительный элемент (working feature); размер максимума / минимума материала; принципы Тейлора; координирующие размеры (coordinating dimensions); ГОСТ 21495-76 базирование и базы
+- stated-limitations: proposes an alternative framework, not a standard; part II covers geometrical characteristics
+- follow-up: part II (Омский научный вестник 2024); the school's publications in Вестник машиностроения and Измерительная техника (translated as Measurement Techniques)
+
+### gost-r-2-308-form-location-tolerances_rst_2023
+- cite: ГОСТ Р 2.308-2023 Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Unified system for design documentation. Tolerances of form and location of surfaces. Rules of indication (Rosstandart order of 2023-11-10 No. 1373-ст; in force 2024-03-01; status: current; first national edition; in Russia replaces interstate GOST 2.308-2011, which had replaced GOST 2.308-79)
+- title-orig: ГОСТ Р 2.308-2023 ЕСКД. Допуски формы и расположения поверхностей. Правила выполнения
+- lang: ru
+- copyright: PW
+- scope: ESKD drawing-indication rules for geometrical tolerances, consolidating the ESKD track with the GPS-derived GOST R 53442 (see gost-r-2-308-explanatory-note_tk482_2022 for the drafting rationale).
+  Changes against GOST 2.308-2011 reported by a 2025 conference paper: tolerance groups change from three (form; location; total form-and-location) to four (form, orientation, location, run-out); the longitudinal-section profile tolerance and the axis-intersection tolerance are removed; run-out and total run-out are kept without the former sub-kinds (radial, axial, in a given direction); CZ is introduced after the tolerance value for a zone common to several features; Ø precedes the value for circular/cylindrical zones and SØ for spherical zones.
+  An expert answer on a standards-information site says axis-intersection requirements are now expressed through linear dimensions (not verified in the text).
+- governs: GD&T indication on Russian drawings (ESKD track), from 2024
+- related: GOST 2.308-2011 (interstate; still the edition in other CIS states, not verified); GOST 2.308-79; GOST R 53442-2015; ISO 1101
+- source-of-info: Arapova, M.E.; Vasilyeva, V.A.; Kutenkova, E.Yu. (2025). Анализ изменений в стандартах ЕСКД (Analysis of changes in ESKD standards). Интерэкспо ГЕО-Сибирь 7(3):96–100, https://geosib.sgugit.ru/upload/geosibir/sborniki/2025/tom-7-3/096-100.pdf (read; library/eskd-standards-changes_arapova_2025.pdf); WebSearch summaries of the Rosstandart order (pravo.ppt.ru) and of normacs.info
+- purchase: Rosstandart / Russian standards publishers; price not checked
+
+### unified-rules-tolerancing-verification_schmidt_2009
+- cite: Schmidt, K. (2009). Einheitliches Regelwerk zur Tolerierung und Prüfung von Maß-, Form- und Lageabweichungen. Dissertation, Technische Universität Dresden. Aachen: Shaker. ISBN 978-3-8322-8356-8. urn:nbn:de:101:1-20180520998
+- title-orig: Einheitliches Regelwerk zur Tolerierung und Prüfung von Maß-, Form- und Lageabweichungen
+- title-en: A unified set of rules for tolerancing and verifying size, form and location deviations
+- lang: de
+- type: thesis-phd
+- tier: T2
+- copyright: PW (Shaker book; the DNB online copy returned HTTP 403, deposit copies are reading-room only)
+- read-copy: not read; DNB catalogue record only
+- found: 2026-11-10 DNB SRU "tit=Tolerierung and hss=Dissertation"
+- areas: P0-02
+- summary: German doctoral thesis whose title states a unified rule set covering both the specification (tolerancing) and the verification of size, form and location deviations; content not seen.
+  Recorded because it is the only German dissertation found in the national catalogue on a rule system for GD&T semantics and verification together.
+- concepts: Tolerierung; Prüfung; Maß-, Form- und Lageabweichungen; Regelwerk
+- stated-limitations: not read
+
+### iso-dis-2768-general-size-tolerance-limits_iso_2025
+- cite: ISO/DIS 2768:2025 Geometrical product specifications (GPS) — Dimensional tolerancing — Tolerance limits for general specification of linear and angular sizes (draft; German draft E DIN EN ISO 2768:2025, DIN Media; status: draft as of the DNB record)
+- title-orig: DIN EN ISO 2768 (Entwurf) Geometrische Produktspezifikation (GPS) — Dimensionelle Tolerierung — Toleranzgrenzen für die allgemeine Spezifikation von linearen Größenmaßen und Winkelgrößenmaßen
+- lang: en/de
+- copyright: PW
+- scope: Draft single-part successor to ISO 2768-1:1989 (general tolerances for linear and angular dimensions), re-titled in ISO 14405/ISO 22081 vocabulary as "tolerance limits for the general specification of linear and angular sizes"; title-level information only (German draft: 16 + 9 pages).
+  Together with ISO 22081:2021 (which replaced ISO 2768-2) it moves the last part of the legacy ISO 2768 general-tolerance dialect into the GPS general-specification framework; content and table values not seen.
+- governs: general (default) size tolerances on drawings that invoke ISO 2768 or its successor
+- related: ISO 2768-1:1989; ISO 2768-2:1989 → ISO 22081:2021; din-2769-general-tolerances_din_2023; din-iso-2768-2-general-geometrical-tolerances_din_1991; iso-22081-general-geometrical-size-specifications_iso_2021
+- source-of-info: DNB SRU record IDN 1374542326 (https://d-nb.info/1374542326)
+- purchase: DIN Media (German draft); ISO; price not checked
+
+### iso-ts-17863-moveable-assemblies_iso_2013
+- cite: ISO/TS 17863:2013 Geometrical product specification (GPS) — Geometrical tolerancing of moveable assemblies (status: current per the 2025 German adoption); German adoption DIN ISO/TS 17863:2025 (DIN Media, 27 pages)
+- title-orig: DIN ISO/TS 17863 Geometrische Produktspezifikation (GPS) — Geometrische Tolerierung für bewegliche Baugruppen
+- lang: en/de
+- copyright: PW
+- scope: Technical specification for geometrical tolerancing of assemblies with moving parts (specifying assemblies in more than one position/configuration); title-level information only.
+  Named in the digest gaps list; also cited as a GD&T standard in pei_2022's table.
+- governs: specifications on assemblies in defined positions (beyond single-part GPS)
+- related: ISO 1101; ISO 5459; gdt-am-pbf-lattices-review_pei_2022
+- source-of-info: DNB SRU record IDN 136270752X (https://d-nb.info/136270752X)
+- purchase: DIN Media; ISO; price not checked
+
+### easy-gps-new-tolerancing-standard_anselmetti_2016
+- cite: Anselmetti, B. (2016). EASY GPS : nouvelle génération de norme de cotation adaptée à l'ère numérique. Working document, Université Paris-Sud (version of 2016-02-11). HAL hal-01245498v3
+- title-orig: EASY GPS : nouvelle génération de norme de cotation adaptée à l'ère numérique
+- title-en: EASY GPS: a new generation of functional tolerancing standard for the digital environment
+- lang: fr
+- type: report (working document, ~120 pages of rules + ~150 pages of annexed examples; 285 pages)
+- tier: T3
+- copyright: FR (HAL deposit, "hal-authorisation-v1" distribution licence, no open licence)
+- read-copy: https://hal.science/hal-01245498/file/EASY%20GPS%20ANSELMETTI%2011%20f%C3%A9v%202016.pdf (author deposit; preamble, symbol tables and part 1 contents read)
+- found: 2026-11-10 HAL API title_t:(cotation AND (fonctionnelle OR ISO OR GPS)), language fr
+- areas: P0-02, P0-03
+- summary: A complete proposed tolerancing language by a French GPS author, written as a single self-contained "standard" that keeps almost all ISO graphical language but redefines and extends it for model-based use; the author warns that drawings using its new functions are not ISO-conformant.
+  Core idea: every geometric element of a specification (nominal part, datums, partial zones, tolerance zone, annotation plane, measurement points, offset direction) is defined in the nominal CAD model, which is associated to the real part through the specification's datum system; every specification must be readable independently of others (strict independency principle).
+  Marks definitions that differ from ISO without changing function (yellow) and new concepts beyond 2015 ISO standards (blue/"New"); listed significant differences: identical construction rules for datum systems and zones of collections with or without MMR/LMR; a count indicator nc for compound surfaces replacing UF over the frame and most CZ uses (with ordered collection types nr, kx, pc); an inclination specification for complex lines/surfaces replacing the double UF/CZ symbols; MMR/LMR on complex surfaces left pending.
+  Adds symbol families: association criteria ([G] least squares, [CE] minimax outside material, [GA] least squares with variable angle), situation features ([PL], [SL], [RV], [GL], [PT]) named after kinematic joints, contact features ([CF], synchronous [CF1]) with mobility indicators, variable-distance datums [DV], partial-zone indicators and annotation-plane orientation indicators. Annex D gives metrology approaches for each concept.
+- concepts: cotation fonctionnelle; modèle nominal; système de références; zone partielle; plan d'annotation; principe d'indépendance; élément de situation; élément de contact; compteur nc; [DV] distance variable; critères d'association [G]/[CE]/[GA]; exigence au maximum / minimum de matière
+- stated-limitations: proposal; not conformant to ISO; author recommends using only standardised symbols until normalised; MMR/LMR on complex surfaces not settled
+- follow-up: Anselmetti & Pierre 2016 Procedia CIRP 43:220–225 (already a lead in pei_2022 entry); Anselmetti CLIC method papers (HAL hal-03362459, ISO chains of dimensions)
+
+### virtual-gauge-functional-metrology_pairel_1995
+- cite: Pairel, É. (1995). Métrologie fonctionnelle par calibre virtuel sur machine à mesurer tridimensionnelle. Thèse de doctorat, Université de Savoie (LMecA, Annecy). HAL tel-00778258
+- title-orig: Métrologie fonctionnelle par calibre virtuel sur machine à mesurer tridimensionnelle
+- title-en: Functional metrology by virtual gauge on a coordinate measuring machine
+- lang: fr
+- type: thesis-phd
+- tier: T2
+- copyright: FR (HAL deposit, distribution authorisation only)
+- read-copy: https://theses.hal.science/tel-00778258/file/metroparcalibvirtuel.pdf (author deposit; chapters on standardised tolerancing and references read)
+- found: 2026-11-10 HAL API text_fulltext:"NF E 04-552"
+- areas: P0-02, P1
+- summary: Structured study of the geometrical tolerancing defined by the French (AFNOR) and ISO standards in force in the early 1990s, followed by a CMM "virtual gauge" verification approach (the latter belongs to Phase 1).
+  Documents the French legacy dialect of that period and its ISO correspondences: NF E 04-552 (Nov 1983, general geometrical tolerancing, corresponds to ISO 1101:1983), NF E 04-554 (Dec 1988, datums and datum systems, a French standard preceding ISO 5459 equivalents), E 04-555 (ISO 2692 published by AFNOR, 1992), NF E 04-557 (cones, = ISO 3040:1990; tolerances only a form deviation, not the angle), NF E 04-558 (projected tolerance zone, 1983), E 04-559 (experimental, location tolerancing, 1991), E 04-561 (experimental, full reproduction of ISO 8015:1985), plus verification standards NF E 02-200 (1974) and NF E 10-105…E 10-108 (dimensional measurement methods: establishing specified datums, location deviations).
+  Points out gaps in those texts: no precise criterion to associate a datum plane in the current NF E 04-554 (the previous edition had one), inconsistent symbolism for common datums, local size undefined by the standards; argues that composite theoretical surfaces (datum systems, MMR) are central and that CMM software of the time could not build datum systems conformant to the standard nor reproduce gauge checks.
+- concepts: tolérancement normalisé; surface théorique composée; système de références; référence commune; exigence de l'enveloppe; exigence du maximum / minimum de matière; calibre virtuel; contrôle au marbre; NF E 04-552/-554/-557/-558, E 04-559, E 04-561, NF E 10-105…-108
+- stated-limitations: standards as of 1995
+- follow-up: new-semantics-standardized-tolerancing_pairel_1995; simpler-formal-tolerancing-model_leonard_2013 (later work of the same group)
+
+### new-semantics-standardized-tolerancing_pairel_1995
+- cite: Pairel, É. (1995). Proposition d'une nouvelle sémantique pour le tolérancement normalisé — principe de son contrôle sur machine à mesurer tridimensionnelle / Proposition of a new semantics for standardized tolerancing — principle of its verification on coordinate measuring machine. 7e Congrès International de Métrologie, Nîmes, Oct. 1995, pp. 76–81. HAL hal-00778262
+- title-orig: Proposition d'une nouvelle sémantique pour le tolérancement normalisé — principe de son contrôle sur machine à mesurer tridimensionnelle
+- lang: fr
+- type: conference
+- tier: T2
+- copyright: FR (HAL deposit, distribution authorisation only)
+- read-copy: https://hal.science/hal-00778262/file/Pairel_metro95_NouvelleSemantique_fr.pdf (French version, author deposit)
+- found: 2026-11-10 HAL API text_fulltext:"NF E 04-552"
+- areas: P0-02, P1
+- summary: Argues that standardised tolerancing semantics derive from traditional gauging tools (calliper two-point size, surface plate, gauges), so that local size is ambiguous, undefined in the standards, possibly unmeasurable (shaft with a flat), infinite in number and incompatible with CMMs; and that French verification standards check position via a fitted pin (envelope) rather than the "real axis" of ISO.
+  Proposes replacing these semantics with one association criterion for every feature: the envelope surface, outside the material and tangent to the real surface, minimising the enclosed volume ("minimal volume criterion"), and compares it numerically with least squares and minimax (Chebyshev).
+- concepts: sémantique du tolérancement; dimension locale; surface enveloppe; critère du volume minimal; moindres carrés; minimax / Tschebyscheff; axe réel vs pige
+- reported-results: numerical comparison with least-squares and minimax fits (as stated; values not extracted)
+- follow-up: virtual-gauge-functional-metrology_pairel_1995
+
+### geometrical-tolerances-measure-new-iso_humienny_2007
+- cite: Humienny, Z. (2007). Tolerancje geometryczne – jak mierzyć zgodnie z nowymi normami ISO. Pomiary Automatyka Kontrola (PAK) 53(9 bis):497–498
+- title-orig: Tolerancje geometryczne – jak mierzyć zgodnie z nowymi normami ISO
+- title-en: Geometrical tolerances — how to measure according to the latest ISO standards
+- lang: pl
+- type: journal (short paper)
+- tier: T2
+- copyright: OL:CC-BY-3.0 (rights field of the Biblioteka Nauki OAI record)
+- read-copy: https://bibliotekanauki.pl/articles/155937.pdf (Biblioteka Nauki repository copy)
+- found: 2026-11-10 WebSearch "tolerancje geometryczne ISO GPS ASME różnice artykuł pdf Mechanik Humienny"
+- areas: P0-02, P0-06
+- summary: Short paper by the deputy chair of the Polish committee PKN/KT 48 and ISO/TC 213 expert on what changes for Polish users when national standards are replaced by ISO GPS.
+  Key legacy-dialect difference: PN-EN ISO 1101:2006 replaced the Polish standard PN-78/M-02137 with the same set of symbols, but under PN-78/M-02137 the toleranced feature for parallelism, perpendicularity, angularity, coaxiality, position and symmetry was always the substitute (ideal-form associated) feature, so these tolerances did not limit form; under PN-EN ISO 1101 orientation tolerances limit orientation and form, and location tolerances limit location, orientation and form of the real feature.
+  Notes that ASME Y14.5M-1994 uses identical symbols with different interpretations for several of them; that classical gauge-based metrology and point-based computational metrology usually give different values for the same part; and presents the ISO/TS 17450-2 uncertainty breakdown (correlation, specification, method, implementation, measurement uncertainty) and the need to account for specification uncertainty in conformity decisions.
+- concepts: element zastępczy (substitute / associated feature); tolerancja kierunku / położenia / kształtu / bicia; niepewność specyfikacji; niepewność korelacji; operator specyfikacji; PN-78/M-02137; PN-EN ISO 1101:2006
+- follow-up: Humienny, Specyfikacje geometrii wyrobów (GPS) — podręcznik europejski, WNT 2004 (textbook, Polish edition of the European GPS handbook); Mechanik 2007 nr 3–4 articles on new Polish standards
+
+### gps-language-second-native-language_humienny_2020
+- cite: Humienny, Z. (2020). Język specyfikacji geometrii wyrobów – tajemniczy i nieznany czy drugi język ojczysty każdego inżyniera? Mechanik 93(7):18–23. doi:10.17814/mechanik.2020.7.14
+- title-orig: Język specyfikacji geometrii wyrobów – tajemniczy i nieznany czy drugi język ojczysty każdego inżyniera?
+- title-en: Language of geometrical product specifications — mysterious and unknown, or the second native language of every engineer?
+- lang: pl
+- type: journal
+- tier: T2
+- copyright: FR (publisher PDF free on mechanik.media.pl; no licence statement found in the text)
+- read-copy: https://www.mechanik.media.pl/pliki/do_pobrania/artykuly/22/2020_07_s0018.pdf (publisher version)
+- found: 2026-11-10 WebSearch "tolerancje geometryczne ISO GPS ASME różnice artykuł pdf Mechanik Humienny"
+- areas: P0-02
+- summary: Worked example (disc with cylindrical and rectangular holes) of the 2017-era ISO GPS graphical language in its Polish adoptions (PN-EN ISO 1101:2017, 1660:2017, 2692:2014, 5458:2018, 5459:2011, 8015:2012), by the chair of PKN/KT 48.
+  States that the first step in reading a drawing is to decide whether it follows ISO GPS or ASME Y14.5-2018, since many identical indications are interpreted differently; under the ISO 8015 invocation principle, citing any ISO GPS standard invokes the whole system unless a regional, national or company standard is named.
+  Points out that ± tolerancing is unambiguous only for internal/external linear and angular sizes; that datum indication implies no form or orientation requirement on the datum feature (ISO 5459:2011), so flatness is added; that ISO 1101:2017 lists 17 filter symbols but defines no default filter, so a callout without a filter is incomplete; five associated-toleranced-feature modifiers (Ⓒ, Ⓖ, Ⓣ, Ⓧ, Ⓝ); that CZ in ISO 5458:2018 removed the conflict between ISO 5458:2000 (pattern implicitly equally spaced) and ISO 8015:2012 (each zone constrained only to datums), and SZ or CZ must be given when a degree of freedom is not locked by the datums; CZR and SIM; UF with all-around; terminology change "tolerance frame" → "tolerance indicator" in the 2017 edition.
+- concepts: język specyfikacji geometrii; oznaczenie tolerancji (tolerance indicator; formerly ramka tolerancji); zasada powołania (invocation principle); filtr zamykania kulą CB; modyfikatory Ⓒ Ⓖ Ⓣ Ⓧ Ⓝ; CZ, SZ, CZR, SIM, UF; PKN/KT 48
+- stated-limitations: single worked example
+- follow-up: iso-gps-asme-definitions-measurands_humienny_2023; iso-5458-pattern-combined-specification_iso_2018
+
+### pn-78-m-02137-form-location-tolerances_pkn_1978
+- cite: PN-78/M-02137 Tolerancje kształtu i położenia. Nazwy i określenia / Tolerances of form and location — names and definitions (Polish standard, 1978; status: withdrawn, replaced by PN-EN ISO 1101:2006); companion PN-80/M-02138 Tolerancje kształtu i położenia. Wartości liczbowe (numerical values); predecessor PN-68/M-02137 Odchyłki kształtu i położenia. Nazwy i określenia
+- title-orig: PN-78/M-02137 Tolerancje kształtu i położenia. Nazwy i określenia
+- lang: pl
+- copyright: PW (withdrawn standard; no free text seen)
+- scope: Legacy Polish geometrical-tolerancing dialect (titles per industry documents that cite it; exact title wording of the 1978 edition from secondary citations).
+  Interpretation difference recorded by geometrical-tolerances-measure-new-iso_humienny_2007: same symbols as ISO 1101, but for parallelism, perpendicularity, angularity, coaxiality, position and symmetry the toleranced feature was the substitute (ideal-form) feature, so these tolerances did not limit form deviations; a drawing re-read under PN-EN ISO 1101 therefore becomes more restrictive.
+  Numerical values were in the separate standard PN-80/M-02138 (cited by a 1970s–80s Polish industry standard BN-70/1601-01).
+- governs: form and location tolerances on legacy Polish drawings
+- related: PN-EN ISO 1101:2006, PN-EN ISO 1101:2017; GOST 24642-81 (Soviet counterpart of the same era); geometrical-tolerances-measure-new-iso_humienny_2007
+- source-of-info: geometrical-tolerances-measure-new-iso_humienny_2007; WebSearch summary of citations in Polish industry standards (bc.pollub.pl BN-70 1601-01-03, not opened)
+- purchase: PKN (withdrawn editions on request); not checked
+
+### csn-01-4401-form-position-tolerances_unm_1981
+- cite: ČSN 01 4401 Základní ustanovení zaměnitelnosti. Tolerance tvaru a polohy. Základní pojmy a definice / Basic principles of exchangeability. Tolerances of form and position. Basic terms and definitions (Czechoslovak standard, approved 1981-03-17, effective 1981-06-01, 115 pages, Czech; in Slovakia as STN 01 4401, withdrawn 2006-08-01 and replaced by STN EN ISO 1101:2006); companion ČSN/STN 01 4405 … Tolerance tvaru a polohy. Číselné hodnoty / Numerical values (approved 1979-12-11, effective 1981-06-01, amendment a 03/1990; still listed as valid in the Slovak catalogue)
+- title-orig: ČSN 01 4401 Základní ustanovení zaměnitelnosti. Tolerance tvaru a polohy. Základní pojmy a definice (Czech title reconstructed from the Slovak catalogue's Slovak/English titles; Czech wording not verified)
+- lang: cs
+- copyright: PW (withdrawn; catalogue data only)
+- scope: Legacy Czechoslovak geometrical-tolerancing dialect: a 115-page terms-and-definitions standard in the "basic principles of exchangeability" series (the same series name as the Soviet/Russian "basic norms of interchangeability", ОНВ), with numerical tolerance values in a separate standard 01 4405, mirroring the Soviet GOST 24642-81 / 24643-81 and Polish PN-78/M-02137 / PN-80/M-02138 split into definitions and values.
+  Related legacy drawing standard ČSN/STN 01 3136 (1982, prescribing limit deviations of dimensions on drawings) was replaced by STN ISO 406 in 1995.
+  The Slovak catalogue shows the classification number 01 4401 carried over to STN EN ISO 1101.
+  Content-level differences from ISO 1101 not seen in any source in this pass.
+- governs: form and position tolerances on legacy Czechoslovak drawings
+- related: STN/ČSN EN ISO 1101 (2006 →); STN 01 4405 (values, still valid in SK); GOST 24642-81; PN-78/M-02137 (pn-78-m-02137-form-location-tolerances_pkn_1978)
+- source-of-info: ÚNMS SR API https://normy.normoff.gov.sk/api/standard/?name=STN%2001%204401 and ...4405, ...3136 (records 50513, 50516, 50517, 76425)
+- purchase: ÚNMS SR (canBuyOnline=1 for 01 4401/4405); ČSN Online (Czech) not checked
+
+### geometric-tolerances-course_fadon_2015
+- cite: Fadón Salazar, F. (2015). Tema 2.4: Tolerancias geométricas (course "Expresión Gráfica / Dibujo Industrial", OpenCourseWare). Universidad de Cantabria. https://ocw.unican.es/pluginfile.php/2182/course/section/2028/tema_2.4.pdf
+- title-orig: Tolerancias geométricas (Tema 2.4)
+- title-en: Geometrical tolerances (lecture unit 2.4)
+- lang: es
+- type: course
+- tier: T3
+- copyright: OL:CC-BY-NC-SA-4.0 (OCW Unican course licence shown on the course page)
+- read-copy: https://ocw.unican.es/pluginfile.php/2182/course/section/2028/tema_2.4.pdf (41 pages; symbol tables, principles and datum sections read)
+- found: 2026-11-10 WebSearch "\"UNE 1-121\" tolerancias geométricas dibujos técnicos norma anterior UNE-EN ISO 1101"
+- areas: P0-02
+- summary: Spanish university lecture on geometrical tolerancing that cites, alongside the ISO/UNE-EN ISO standards, the legacy Spanish UNE series in which several GPS concepts were first published in Spain: UNE 1149:1990 (principle of independence and envelope Ⓔ; Spanish counterpart of ISO 8015:1985), UNE 1121-1:1991 (geometrical tolerances) and UNE 1121-2:1995 (maximum material requirement), UNE 1157:1995 (projected tolerance zone), UNE 1128:1995 (datums, datum targets: 3/2/1 targets for primary/secondary/tertiary), UNE 1122:1996 (cones; with EN ISO 3040:2012), UNE-EN 22768-2:1994 (ISO 2768-2:1989), UNE-CR-ISO 14638:2005 (GPS matrix).
+  Its modifier table lists, per symbol, the standard defining it (e.g. Ⓟ UNE 1157, Ⓜ UNE 1121-2, Ⓛ UNE-EN ISO 2692, Ⓕ ISO 10579, Ⓔ UNE 1149, UZ, CZ, NC, ACS in ISO 1101), i.e. a 2015 Spanish teaching view that mixes legacy UNE and current ISO references.
+- concepts: principio de independencia; requisito de máximo / mínimo material; condición de envolvente; reciprocidad; zona de tolerancia proyectada; estado libre; referencias parciales (datum targets); zona común CZ; UNE 1149, UNE 1121-1/-2, UNE 1157, UNE 1128, UNE 1122
+- stated-limitations: teaching material; standard editions as cited in 2015, not verified against the AENOR catalogue
+- follow-up: AENOR catalogue status of UNE 1121-1:1991 and UNE 1149:1990 (not checked)
+
+### abnt-nbr-6409-geometrical-tolerancing_abnt_1997
+- cite: ABNT NBR 6409:1997 Tolerâncias geométricas — Tolerâncias de forma, orientação, posição e batimento — Generalidades, símbolos, definições e indicações em desenho / Geometrical tolerancing — Tolerances of form, orientation, location and run-out — Generalities, symbols, definitions and indications on drawings (ABNT, committee CB-004; 19 pages; editions 1976, 12/1980, 05/1997; confirmed 08/2013, 10/2017, 05/2022; status: shown as "in force" on the catalogue page, which also carries a notice that the 05/1997 edition was cancelled — conflicting)
+- title-orig: ABNT NBR 6409 Tolerâncias geométricas — Tolerâncias de forma, orientação, posição e batimento — Generalidades, símbolos, definições e indicações em desenho
+- lang: pt
+- copyright: PW
+- scope: Brazilian national geometrical-tolerancing standard: general principles for indicating form, orientation, location and run-out tolerances, with their geometric definitions.
+  No ABNT NBR ISO 1101 adoption was found in this pass; the 1997 edition was confirmed rather than revised in 2013, 2017 and 2022; the catalogue page states no ISO equivalence, so which ISO 1101 edition it corresponds to is open.
+  Brazilian teaching material quoting it still groups form, position and "composite form-and-position" deviations (desvios compostos de forma e posição), mirroring the older ISO/Soviet grouping.
+- governs: GD&T meaning on Brazilian drawings that cite ABNT
+- related: ISO 1101 (edition counterpart not verified); ASME Y14.5 (used by Brazilian automotive/aerospace suppliers, per search summaries — not verified)
+- source-of-info: https://normas.com.br/visualizar/abnt-nbr-nm/5373/... (ABNT catalogue partner page; WebFetch summary); WebSearch summaries of USP and COBENGE teaching documents (not opened)
+- purchase: ABNT Coleção / normas.com.br, R$ 145,80 (shown 2026-11-10)
+
+### uni-7226-geometrical-tolerances-legacy_uni_1986
+- cite: UNI 7226-1:1986 (part 1, geometrical tolerancing: symbols, indications and definitions) and UNI 7226-2 (maximum material principle) — legacy Italian national standards (UNI; status: withdrawn/superseded; exact titles not verified)
+- title-orig: UNI 7226-1 / UNI 7226-2 (Italian titles not retrieved)
+- lang: it
+- copyright: PW (withdrawn; catalogue facts only)
+- scope: Italian national geometrical-tolerancing dialect before ISO adoption: retailer records of the Italian adoption UNI EN ISO 1101 (2013 edition record) state that it supersedes UNI 7226-1, and the UNI EN ISO 2692:2007 record states that it supersedes UNI 7226-2; current edition is UNI EN ISO 1101:2017 (published 2017-03-23).
+  Italian university lecture notes still cite UNI 7226-1:1986 for geometrical-tolerance symbols alongside ISO 1101:2004 (search summary; not opened).
+  Content-level differences from ISO 1101 not found in this pass.
+- governs: geometrical tolerances on legacy Italian drawings
+- related: UNI EN ISO 1101:2017; UNI EN ISO 2692:2007; UNI EN ISO 1660:1997; tech-product-documentation-iso-gps-asme_tornincasa_2019
+- source-of-info: shop.standards.ie records for UNI EN ISO 1101:2013, UNI EN ISO 1101:2017 and UNI EN ISO 2692:2007 (WebSearch summaries, 2026-11-10)
+- purchase: UNI store; not checked
+
+### composite-multiple-segment-profile_kim_2016
+- cite: 김준호 Kim, J.-H.; 장성호 Chang, S.-H.; 라두완 Ra, D.-W. (2016). Profile의 Composite와 Multiple Single-Segment Control의 비교 연구. 한국산업경영시스템학회지 (J. Soc. Korea Ind. Syst. Eng.) 39(4):1–6. doi:10.11627/jkise.2016.39.4.001
+- title-orig: Profile의 Composite와 Multiple Single-Segment Control의 비교 연구
+- title-en: A comparison study between composite and multiple single-segment profile control
+- lang: ko
+- type: journal
+- tier: T2
+- copyright: FR (free PDF on KoreaScience (KISTI); no licence statement found in the text)
+- read-copy: https://koreascience.kr/article/JAKO201610235349601.pdf (publisher PDF via KoreaScience; fetched with WebFetch because curl did not get a response)
+- found: 2026-11-10 WebSearch "기하공차 KS B 0608 KS B ISO 1101 ASME Y14.5 비교 논문"
+- areas: P0-02
+- summary: Korean study of two ASME profile-callout forms, composite profile (one symbol, two tolerance rows: upper row controls location and orientation to datums, lower row refines form/size, inter-feature relation and orientation without location) and multiple single-segment profile (separate single-segment frames each with its own datum references), on three drawing cases, comparing tolerance zones, datum use and order, and tolerance minimisation.
+  States that ASME Y14.5M-1994 (its reference edition) names the multiple single-segment indication but does not explain its use, so the paper proposes usage rules; reports that many Korean firms use GD&T symbols weakly or incorrectly, and contrasts profile tolerancing with coordinate (± "좌표공차계") tolerancing, which accumulates tolerances and leaves zones undefined.
+- concepts: 윤곽공차 (profile tolerance); 복합윤곽공차 (composite profile); 복수단 윤곽공차 (multiple single-segment profile); 기하공차 기입 틀 (feature control frame); 데이텀 순서 (datum precedence); 좌표공차계 (coordinate ± tolerancing); 이론적으로 정확한 치수 (basic dimension)
+- stated-limitations: surface-profile cases with two-segment frames only; other 14 symbols left to future work
+- follow-up: Kumoh National Institute of Technology dissertations on GD&T (ref. list); KS B 0608 / KS B ISO 1101 records (not found in this pass)
+
+### ks-a-iso-1101-geometrical-tolerancing_kats_2021
+- cite: KS A ISO 1101 제품의 형상 명세(GPS) — 기하 공차 — 형상, 자세, 위치 및 흔들림 공차 / Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, location and run-out (Korean Standard; revision notified 2021-12-15; previous revision 2016-11-30; status: current; adoption degree not shown)
+- title-orig: KS A ISO 1101 제품의 형상 명세(GPS) — 기하 공차 — 형상, 자세, 위치 및 흔들림 공차
+- lang: ko
+- copyright: PW
+- scope: Korean adoption of ISO 1101 (ISO edition counterpart not shown on the list).
+  The KS handbook for machine elements (2023) lists the Korean GPS set with notification dates and status: KS B ISO 2692 (MMR/LMR/RPR, 최대 실체 요구사항 / 최소 실체 요구사항 / 상호 요구사항, revised 2020-12-31), KS B ISO 10579 (non-rigid parts, 2019-12-31), KS B ISO 3040 (cones, 2019-12-31), KS B ISO 2768-1 (general tolerances, 2019-12-31), KS B ISO 286-1/-2 (2021/2020), KS B ISO 129-1 (indication of dimensions and tolerances, 2020), and for texture the older KS B ISO 1302 (confirmed 2021-08-31) and KS B ISO 4287 (confirmed 2019-12-24), i.e. not yet the ISO 21920 generation at that date.
+  The same list carries national product-standard tolerance dialects (P0-18 leads): KS B 0250 castings dimensional tolerances and machining allowances; KS B 0426 / 0427 hot die forgings (hammer/press; upset); KS B 0413 general dimensional tolerances for sheet-metal press work; KS B 0416 shearing; KS B 0428 general tolerances for gas-cut steel plate; KS B 0435 free forgings.
+  An older national standard KS B 0608 (geometrical tolerance indication) was named in a search query only; its status was not found.
+- governs: GD&T meaning on Korean drawings citing KS
+- related: ISO 1101; JIS B 0021 (jis-b-0021-geometrical-tolerancing_jisc_1998); composite-multiple-segment-profile_kim_2016 (Korean ASME practice)
+- source-of-info: https://www.kssn.net/handbook/ksdetail.do?itemNo=K001070000261 (2023 KS handbook — machine elements, contents list with notification dates; curl, no identity)
+- purchase: KSA (kssn.net); price not checked
+
+### geometrical-tolerances-verification_yoshimoto_1984
+- cite: 吉本勇 Yoshimoto, I. (1984). 幾何公差とその検証. 精密機械 (J. Japan Soc. Precision Eng.) 50(2):430–434. doi:10.2493/jjspe1933.50.430
+- title-orig: 幾何公差とその検証
+- title-en: Geometrical tolerances and their verification
+- lang: ja
+- type: journal (explanatory article)
+- tier: T3
+- copyright: FR (J-STAGE free access; © JSPE)
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe1933/50/2/50_2_430/_pdf/-char/ja (scanned publisher version, text layer)
+- found: 2026-11-10 J-STAGE API "幾何公差"
+- areas: P0-02
+- summary: Third of a series by a member of the JIS drafting committee, written as the main JIS geometrical-tolerancing standards were being issued (1982 enactments and a 1984 revision, per its table 1, whose list is an image not read).
+  Records terminology changes of that time: 最大実体原理 (maximum material principle) renamed 最大実体公差方式, and 幾何学的公差表示方式 renamed 幾何公差表示方式; geometrical tolerances defined as permissible values of 14 kinds of geometrical deviation, grouped into form, orientation (姿勢), location and run-out tolerances.
+  Dialect facts as of 1984: the envelope principle (包絡の原理, Ⓔ after the size tolerance) is explained but stated as not yet introduced into JIS; size is normally judged by two-point measurement; JIS has a clause on "datum setting" with the terms datum feature (データム形体) and simulated/practical datum feature (実用データム形体, e.g. a mandrel fitted to the bore); JIS had no standard on verification, and an ISO technical report on verification principles and methods for geometrical tolerances was in preparation.
+  Explains position tolerance with datum precedence, MMR with the dynamic tolerance diagram, and run-out verification on a surface plate.
+- concepts: 幾何偏差 14種; 形状公差 / 姿勢公差 / 位置公差 / 振れ公差; 包絡の原理; 最大実体公差方式 (formerly 最大実体原理); データム形体 / 実用データム形体; データムの設定; 動的公差線図; 2点測定
+- stated-limitations: explanatory; based on the JIS texts of 1982–1984
+- follow-up: jis-b-0021-geometrical-tolerancing_jisc_1998 (later revision); ISO/TR 5460 (verification principles, named by title only)
+
+### tolerancing-multi-face-features_inui_1994
+- cite: 乾正知 Inui, M.; 松木則夫 Matsuki, N.; 木村文彦 Kimura, F. (1994). 複数の面分からなる形体へ適用可能な幾何公差方式の提案. 精密工学会誌 60(6):837–841. doi:10.2493/jjspe.60.837
+- title-orig: 複数の面分からなる形体へ適用可能な幾何公差方式の提案
+- title-en: A geometric tolerancing method applicable to a feature with multiple faces
+- lang: ja
+- type: journal
+- tier: T2
+- copyright: FR (J-STAGE free access; © JSPE)
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe1986/60/6/60_6_837/_pdf/-char/ja (publisher version; abstract and introduction read)
+- found: 2026-11-10 J-STAGE API "幾何公差"
+- areas: P0-02, P1
+- summary: Notes that JIS geometrical tolerancing defines tolerances only for geometric primitives (plane, cylinder, slot centre plane, etc.), which makes features of complex shape made of several faces hard to tolerance.
+  Proposes an extension: a composite feature is represented by a parameterised form feature whose correct geometry varies with its size; position and orientation tolerances are defined as a spatial zone in which a correct-form instance of the feature must fit, measured relative to the datum, so that the method keeps the principle of independency and stays compatible with JIS; aimed at tolerance models inside CAD systems.
+- concepts: 形体 (feature); 複合形体 (composite feature of several faces); パラメータ化された形状特徴; 独立の原則; 公差域; 公差モデル (tolerance model for CAD)
+- stated-limitations: proposal; formalised for position and orientation of composite features
+- follow-up: theory-geometric-tolerancing_requicha_1983 (contemporary formal models)
+
+### gost-24642-form-location-tolerances-terms_gosstandart_1981
+- cite: ГОСТ 24642-81 Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms of interchangeability. Tolerances of form and location of surfaces. Basic terms and definitions (USSR state standard, 1981; interstate GOST; status: cancelled in the Russian Federation per two catalogues, replaced there by GOST R 53442 per zimina_2023; status in other CIS states not verified); companion ГОСТ 24643-81 … Числовые значения (numerical values; status not found)
+- title-orig: ГОСТ 24642-81 Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения
+- lang: ru
+- copyright: PW
+- scope: Soviet terms-and-definitions standard for form and location tolerances, used together with the ESKD drawing standard GOST 2.308-79/2011 and the values standard GOST 24643-81; the basis of the legacy Russian dialect.
+  Features recorded by geometric-accuracy-harmonisation-gost_zimina_2023: three groups — form, location (расположение, incl. orientation and run-out), and total form-and-location (суммарные) tolerances; an axis-intersection tolerance; a longitudinal-section profile tolerance and named partial form deviations (ovality, faceting, taper, barrel, saddle); coaxiality, symmetry, position and profile tolerances expressible in radial (R, T/2) or diametral (T) terms with a 2:1 relation; an informative appendix explaining orientation vs location deviations.
+  The same split into a definitions standard and a numerical-values standard appears in the Polish (PN-78/M-02137, PN-80/M-02138) and Czechoslovak (ČSN 01 4401, 01 4405) standards of the same period.
+- governs: form and location tolerances on legacy Soviet/Russian drawings (still met on legacy drawings)
+- related: GOST 24643-81; GOST 2.308-79, GOST 2.308-2011, GOST R 2.308-2023; GOST R 53442-2015; pn-78-m-02137-form-location-tolerances_pkn_1978; csn-01-4401-form-position-tolerances_unm_1981
+- source-of-info: geometric-accuracy-harmonisation-gost_zimina_2023; WebSearch summaries of meganorm.ru and files.stroyinf.ru catalogue entries (status "cancelled in RF")
+- purchase: Russian standards distributors; not checked
+
+### revised-jis-b0001-2019-review_hirano_2020
+- cite: 平野重雄 Hirano, S.; 喜瀬晋 Kise, S.; 関口相三 Sekiguchi, S.; 奥坂一也 Okusaka, K.; 荒木勉 Araki, T. (2020). 設計・製図教育に及ぼす改正JIS B 0001:2019を俯瞰する. 図学研究 (Journal of Graphic Science of Japan) 54(2):39–45. doi:10.5989/jsgs.54.2_39
+- title-orig: 設計・製図教育に及ぼす改正JIS B 0001:2019を俯瞰する
+- title-en: Review of revised JIS B 0001:2019 that affects design and drawing education
+- lang: ja
+- type: journal (educational material)
+- tier: T3
+- copyright: FR (J-STAGE free access; © Japan Society for Graphic Science)
+- read-copy: https://www.jstage.jst.go.jp/article/jsgs/54/2/54_39/_pdf/-char/ja (publisher version)
+- found: 2026-11-10 J-STAGE API "サイズ公差"
+- areas: P0-02
+- summary: Review of JIS B 0001:2019 "technical drawings for mechanical engineering" (revised 2019-05-20), a Japan-specific umbrella standard with no ISO counterpart that compiles the JIS drawing rules for part and assembly drawings under JIS Z 8310.
+  Argues that it still contains terminology errors, misused drawing rules and B 0001-specific interpretations; on tolerancing: carries over サイズ ("size") in the sense of 寸法 ("dimension") from JIS B 0401:2016 (least-squares size, size tolerance), and shows TEDs used alone (e.g. for tool sizes) although a TED is meaningful only with a geometrical tolerance (position, profile, angularity).
+  Lists four ways to locate a hole centre: general tolerance, ± on the location dimension, ± plus position (a double specification the authors call contradictory), and TED plus position (zone from position only).
+- concepts: JIS B 0001 機械製図 (national-only standard); JIS Z 8310 製図総則; 理論的に正確な寸法 (TED); 位置度公差; 普通公差; サイズ vs 寸法
+- stated-limitations: educational viewpoint; same author group as size-tolerance-teaching-errors_hirano_2019
+- follow-up: Hirano et al. 2022 図学研究 56(1):25 doi:10.5989/jsgs.56.1_25 (effect of JIS B 0401/0420-1:2016 size terminology on individual product standards; read, not entered: same argument); Hirano et al. 2019 図学研究 53(2-3):15 doi:10.5989/jsgs.53.2-3_15 (trends in JIS mechanical drawing standards; skimmed)
+
+### pkn-kt48-business-plan_pkn_2022
+- cite: Polski Komitet Normalizacyjny, KT 48 ds. Podstaw Budowy Maszyn (2022). Plan działania KT 48 (wersja 3, 2022-02-16). https://www.pkn.pl/sites/default/files/plan_dzialania_kt_48.pdf
+- title-orig: Plan działania KT 48
+- title-en: Business plan of technical committee KT 48 (fundamentals of machine design), Polish Committee for Standardization
+- lang: pl
+- type: report (standards-committee business plan)
+- tier: T3
+- copyright: FR (public PKN document; no licence stated)
+- read-copy: https://www.pkn.pl/sites/default/files/plan_dzialania_kt_48.pdf (8 pages; PDF has a damaged xref, text extracted)
+- found: 2026-11-10 WebSearch "\"PN-78/M-02137\" tolerancje kształtu i położenia" (side hit)
+- areas: P0-02
+- summary: Describes how the Polish national dialect is maintained: KT 48 mirrors ISO/TC 213, ISO/TC 1, ISO/TC 5/SC 5 and CEN/TC 290 (Vienna Agreement, ISO leads GPS work), votes on drafts and asks for international standards to receive PN status as soon as possible after publication, with only standards of particular importance for the machine industry prepared in a Polish-language version (others adopted in the original language).
+  Background as stated: national GPS practices of the late 1980s (Germany, France, UK, Japan, USA) created trade barriers, leading to ISO/TC 213 in 1996; over 150 TC 213 documents in about 20 years and more than 20 in preparation; ISO 1101 revised three times since its 1983 roots; 26 participating and 27 observer members; Polish automotive suppliers receive customer drawings and must read ISO GPS; cites the ISO/TC 213 business plan (2008) estimate of 10–20 % cost reduction from complete specifications.
+- concepts: PKN/KT 48; nadanie statusu PN (granting PN status to an international standard) vs polska wersja językowa (Polish-language version); CEN/TC 290; Vienna Agreement; Specyfikacje Geometrii Wyrobów (GPS) vs GDT (US term)
+- stated-limitations: planning document; figures are the committee's own estimates
