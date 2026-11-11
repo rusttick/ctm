@@ -166,7 +166,7 @@ How we use each category:
   Checked 2026-11-11: NCBI E-utilities (`eutils.ncbi.nlm.nih.gov`) disallows everything (`User-agent: * Disallow: /`); do not use efetch or esearch.
   PMC article HTML pages (`pmc.ncbi.nlm.nih.gov/articles/`) are allowed. koreascience.kr disallows `*.pdf`; sciencejournals.ru PDFs redirect to a disallowed `/cgi/` path;
   JSA webdesk disallows `/pdf/preview/` (`/preview/pre_jis_*.pdf` is allowed). AI agents named in `robots.txt` (do not fetch): open.fau.de, repositorio-aberto.up.pt,
-  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua. A block aimed only at other named crawlers (crawl delay or load) is not a reservation.
+  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua. A block aimed only at other named crawlers, or a crawl delay, is not a reservation (e.g. ndls.org.cn blocks only Bytespider and YisouSpider: allowed; user decision 2026-11-11).
   Send the `robots.txt` request on its own and read it before any other request to that host; after a redirect to a new host, check that host too.
   Make requests one at a time, not in large parallel bursts.
 - GitHub is read-only.

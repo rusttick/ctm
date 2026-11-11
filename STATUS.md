@@ -20,7 +20,8 @@ Phase 0:
 - [x] B4 snowball: B2 areas
 - [x] B5 language sweeps: B1 areas
 - [x] B6 language sweeps: B2 areas and P0-12 (waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
-- [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
+- [ ] B7 gap fill: all twelve P0 areas, plus the B1–B6 scope additions in `AREAS.md` (draft plan below, for user review)
+- [ ] B8 seed: accepted `proposed` areas (P0-13 to P0-21), after merge decisions
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
 Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.md` are refined first).
@@ -234,13 +235,32 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   no `.part` files, every PDF has a `.txt`; library 1.7 GB, clones 280 MB. `PAYWALLED.md` (B6 table, human-read additions, new walls and AI-disallow hosts),
   `MANUAL_DOWNLOADS.md` (ranks 108–120), `AREAS.md` (statuses, B6 scope additions, no new areas), guidelines § 5 / § 5.1 (efetch withdrawn, new disallowed hosts,
   robots.txt request on its own first, B6 services).
+- User decisions (2026-11-11): efetch-derived entries kept (correction line in P0-03/04/07/08/09/10/11 logs; route withdrawn);
+  Zaguan-derived entries kept (correction lines in P0-08 and P0-09 logs; no further fetches); ndls.org.cn allowed (guidelines § 5).
+  B7 to be planned only, not launched; plan drafted below for review. Session ended with B7 planned.
 
 ## Next steps
 
-1. User decisions pending from B6 (see the session log): NCBI efetch-derived entries; Zaguan-derived entries; ndls.org.cn reading.
-2. B7 gap fill: areas not yet saturated, the scope additions in `AREAS.md` (B1–B6), and the `proposed` areas (P0-13 to P0-21); in waves of 2.
-   P0-12 also needs a general English snowball (it has had seed and language passes only). Plan the B7 waves before launch.
-3. Then the P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint.
+1. User review of the B7 plan in the run plan (drafted 2026-11-11, not launched).
+2. Recovery check (§ 13.0.1), then launch B7 wave 1. Before each wave, mark its areas `active` in `AREAS.md` and the B7 line `[>]`; commit.
+3. Then B8 (seed of the proposed areas, if accepted) and the P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint.
+
+## B7 plan (draft, for user review)
+
+Gap fill (§ 9.3 pass 4) for all twelve Phase 0 areas; none is saturated. Each agent works from its digest gaps and the scope additions
+for its area in `AREAS.md` (B1–B6), and its blocked-item retries. Pass bound about 30 sources per area.
+Waves of 2, pairing areas with little overlap so the two agents do not chase the same leads:
+- wave 1: P0-01 FAI + P0-02 GD&T/GPS (P0-02 includes the P0-18 product-standard tolerancing topics as gap fill)
+- wave 2: P0-03 inputs + P0-05 outputs (JIS B 0060 preview; IPC CFX SDK code under § 4.5; GB/T 39591-2020)
+- wave 3: P0-06 metrology fundamentals + P0-12 digital quality infrastructure (P0-12 also runs its first general English snowball;
+  machine-readable conformity statements are split: decision-rule semantics in P0-06, encoding in P0-12)
+- wave 4: P0-04 data formats + P0-11 archival (archiving CT volume and projection data; lossy-compression error bounds; DIN/TS 25498)
+- wave 5: P0-07 CT standards + P0-09 artefacts (GB/T 48559-2026, JIS Z 3110; heavy-metal and high-energy artefacts; NMIJ monograph retry)
+- wave 6: P0-08 X-ray physics + P0-10 defects (P0-10 adds battery electrode and cell manufacture if accepted; mechanical assembly, foams)
+
+Proposed areas P0-13 to P0-21 move to a separate batch B8 (seed passes, waves of 2), so B7 stays bounded:
+- suggested merges to decide first: P0-17 into P0-09 (or P1-01); P0-18 into P0-02 (covered in B7 wave 1); P0-16 seeded with the P0-08 leads.
+- remaining B8 seeds: P0-13 + P0-14, P0-15 + P0-16, P0-19 + P0-20, P0-21.
 
 ## Open items
 
