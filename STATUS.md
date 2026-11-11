@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 launched 2026-11-11 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 is next.
 
 ## Run plan
 
@@ -17,7 +17,7 @@ Phase 0 (frozen):
 - [-] B7 gap fill and B8 seed of proposed areas: cancelled 2026-11-11; topics folded into the tracks
 
 Tracks (one at a time, in this order):
-- [>] T00 Phase 0 wrap-up, `overviews/P0.md` (sonnet)
+- [x] T00 Phase 0 wrap-up, `overviews/P0.md` (sonnet)
 - [ ] T01 data quality, uncertainty, calibration workflows — stages P, Q, R (sonnet)
 - [ ] T02 interpolation and edge/surface determination — H, I (sonnet)
 - [ ] T03 volume artefact correction, noise, resolution, denoising, deconvolution — E, F (sonnet)
@@ -72,6 +72,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | B6    | P0-08 | +18 → 84 | 7 (6 lines) | no (≈50 % of last 10 queries, one item each; walls) |
 | B6    | P0-10 | +26 → 93 | 0       | no (≈50 %; national catalogues keep adding process standards) |
 | B6    | P0-12 | +20 → 56 | 1       | no (≈30 % and falling; English snowball not yet done) |
+| T00   | —     | `overviews/P0.md`, 663 lines (from digests; no new entries) | — | — |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -247,12 +248,19 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - User decision (2026-11-11): restructure. Phase 0 frozen; B7/B8 cancelled; research reorganised around data levels D0–D5 (scanner output not yet known)
   and stage map A–S, as tracks T00–T12, one subagent at a time, model per task (haiku / sonnet / opus). Outputs and materials of interest added to `PROJECT.md`.
   Session ended with T00 ready to launch.
+- T00 (sonnet, 2026-11-11): `overviews/P0.md` written from the twelve digests: per-area blocks, ten cross-area threads, Phase 0 → track map
+  (with P0-13 to P0-21 disposition and a stage × cluster table), gaps carried into each track, terminology index with 19 cross-area term clashes,
+  and a § 7 of digest inconsistencies. Orchestrator check: no ranking or recommending language, no private details, sections complete.
+  Digest inconsistencies recorded, not fixed (Phase 0 frozen): P0-08 and P0-11 access notes still call efetch and Zaguan usable
+  (superseded by guidelines § 5 and the user decisions above); ISO 10360-11 history worded three ways (P0-07, P0-09, AREAS.md);
+  P0-12 header says "Next pass: snowball (English)" though the area is frozen.
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Launch T00 (sonnet), then T01, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
-   Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the Phase 0 digests to read first,
+2. Launch T01 (sonnet), then T02, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+   Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
+   (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.
 3. After each track: check (§ 13), set the track status, add a batch-results row, commit.
 
