@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-11)
 
-- Phase 0: in progress; B1–B5 done; B6 running (waves 1–2 done; wave 3 of 4: P0-08 + P0-10).
+- Phase 0: in progress; B1–B5 done; B6 running (waves 1–3 done; wave 4 of 4: P0-12).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -19,7 +19,7 @@ Phase 0:
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
 - [x] B5 language sweeps: B1 areas
-- [>] B6 language sweeps: B2 areas and P0-12 (waves 1–2 done; wave 3 running; waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
+- [>] B6 language sweeps: B2 areas and P0-12 (waves 1–3 done; wave 4 running; waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
@@ -62,6 +62,8 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B6    | P0-09 | +19 → 61 | 5 (+1 dup removed) | no (de DGZfP and zh still yield; ko, cs, fr, pl, pt, ja near) |
 | B6    | P0-04 | +13 → 73 | 2       | language sweep near (5–10 %); area no (gap fill) |
 | B6    | P0-11 | +20 → 99 (8 preview/catalogue only) | 1 | language sweep ≈30 % (national standards and archives still add); area no |
+| B6    | P0-08 | +18 → 84 | 7 (6 lines) | no (≈50 % of last 10 queries, one item each; walls) |
+| B6    | P0-10 | +26 → 93 | 0       | no (≈50 %; national catalogues keep adding process standards) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -210,7 +212,17 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   Manual-download candidates: Furukawa 2020 J. JWS 89(4):258 (J-STAGE PDF disallowed); Czech national library LTP book 2023 (server returns HTML).
 - P0-11 excluded the AgID file-formats annex (ip-restricted, whole source); NAK 37 (Korea) tagged FR (no for-profit copying of the text).
 - Cross-area leads from P0-04: GB/T 48559-2026 and JIS Z 3110:2017 → P0-07; GB/T 39591-2020 → P0-05.
-- B6 wave 3 (P0-08 + P0-10) launched.
+- B6 wave 3 (P0-08 + P0-10) launched and finished.
+- Wave 3 check: no duplicate entries, no `.part` files, every PDF has a `.txt`; two P0-08 log lines named an excluded document class (reworded, correction line).
+- Zaguan (zaguan.unizar.es) robots.txt now disallows ClaudeBot, anthropic-ai and Claude-User by name (orchestrator confirmed 2026-11-11). Entries read from Zaguan copies:
+  P0-08 gallardo_2024 and P0-09 albajez_2021 (fetched 2026-11-09; block date unknown), P0-09 holgado_2025 (fetched 2026-11-11, CC BY, no robots check logged).
+  Pending user decision; orchestrator recommends the J-STAGE handling (keep with correction lines).
+- P0-08: robots.txt and a page request were sent in one command twice (journals.rcsi.science PDF body discarded unread; Zaguan record metadata seen); logged.
+  New AI-reservation hosts: journals.rcsi.science (ClaudeBot), pure.unileoben.ac.at footer (TDM and AI training reserved).
+- Human-read candidate: Wenzl 2008 (Leoben; transmissible thickness of Al and grey iron step wedges). Bot walls now: czasopisma.pan.pl (load check, open in B3), mrforum (Cloudflare),
+  katalog.lib.cas.cz (Anubis), cttacn.org.cn, yznkxjs.xml-journal.net (captcha). gostinfo.ru record pages load dynamically (empty static HTML).
+- P0-10 suggests adding battery electrode and cell manufacture to the P0-10 scope (Günther 2023, TUM). Leads for P0-16 from P0-08: VUT 2016, KIT 2016 (Talbot–Lau).
+- B6 wave 4 (P0-12) launched.
 
 ## Next steps
 

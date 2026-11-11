@@ -16,11 +16,11 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-05 | Output and report formats                                            | pass:lang |
 | P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | pass:lang |
 | P0-07 | CT metrology standards and performance verification                  | pass:lang |
-| P0-08 | X-ray physics and material limits                                    | active |
+| P0-08 | X-ray physics and material limits                                    | pass:lang |
 | P0-09 | Reference objects and calibration artefacts                          | pass:lang |
-| P0-10 | Defect taxonomies by material and process                            | active |
+| P0-10 | Defect taxonomies by material and process                            | pass:lang |
 | P0-11 | Reproducibility and long-term archival concepts                      | pass:lang |
-| P0-12 | Digital quality infrastructure                                       | pass:seed |
+| P0-12 | Digital quality infrastructure                                       | active |
 | P0-13 | Defect criticality and fitness-for-purpose acceptance                | proposed |
 | P0-14 | CT-native (volumetric) acceptance criteria versus 2D radiographic ones | proposed |
 | P0-15 | Engineering-material composition and density data                    | proposed |

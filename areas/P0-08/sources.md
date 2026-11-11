@@ -1271,3 +1271,384 @@
 - reported-results: CRLB uncertainties tracked inverse-algorithm and measured results; high-Z beam filters found optimal; lower endpoint energy did not help when betatron flux is lower; scatter levels up to 50 % of signal studied (as stated).
 - stated-limitations: Radiography (not CT); scatter in real data limited accuracy; grid single-shot experiments preliminary.
 - follow-up: Roessl et al. (2009) CRLB for multi-energy X-ray imaging doi:10.1088/0031-9155/54/5/014; Ogorodnikov (2002) MeV dual-energy discrimination.
+
+## Language sweep additions (2026-11-11)
+
+### high-energy-high-resolution-imaging-system_maulin_2022
+- cite: Maulin, M. (2022). Développement d'un système d'imagerie haute énergie et haute résolution. PhD thesis, Université Grenoble Alpes (CEA Cadarache). HAL tel-04002374. doi:10.70675/b1560a9cz0ae1z446ez99cfz95c51d49ce5a
+- title-orig: Développement d'un système d'imagerie haute énergie et haute résolution
+- title-en: Development of a high-energy, high-resolution imaging system
+- lang: fr
+- type: thesis-phd
+- tier: T2
+- copyright: FR (HAL thesis deposit; no restriction statement found on screening)
+- read-copy: https://theses.hal.science/tel-04002374/document (thesis repository; local: library/high-energy-high-resolution-imaging-system_maulin_2022.pdf and .txt)
+- found: 2026-11-09 HAL lead from the snowball pass (high energy AND tomography); read 2026-11-11
+- areas: P0-08, P1-04
+- summary: Upgrades a linac CT system (9–21 MeV electron linac, scintillator viewed by a low-noise camera through a 45° mirror) towards about 100 µm resolution for 50–200 mm steel-equivalent objects.
+  Surveys eight high-energy CT systems (600 kV to 21 MeV) and intercompares several with one steel phantom; decomposes total blur into source (focal spot), scintillator, optics and camera MTFs;
+  compares a commercial high-energy flat panel with an optimised scintillator–camera detector; then tests deconvolution and a CNN deblurring step (algorithm content → P1 lead).
+- concepts: blur budget of a high-energy CT chain (MTF_total = MTF_source × MTF_scintillator × MTF_optics × MTF_sensor); linac focal spot measured by a scanning 10 µm tungsten slit + ionisation chamber (LSF, double-Gaussian fit);
+  scintillator thickness vs light yield vs blur at MeV energies (GOS screens on tantalum build-up plate); internal scatter background ("fond de diffusion", veil/"voile") in flat panels at MeV reducing contrast for thick steel;
+  spatial resolution RS(10 %) from MTF; Compton and pair production as dominant interactions at MeV; optical demagnification G_opt of lens-coupled detectors.
+- inputs/outputs: tomograms of steel phantoms (50 mm inserts, 200 mm phantom with drilled holes and slots) → RS(10 %), CNR, SNR per detector.
+- materials/conditions: steel phantoms 50 and 200 mm diameter; 9 MeV irradiations; linac spot FWHM ≈ 390 ± 20 µm (adjustable; commercial linacs ~1.5 mm according to the author); magnification 1.48 in the original set-up (as stated).
+- reported-results: Surveyed systems have a global resolution around 500 µm; best intercompared system (6 MeV linac + flat panel) ≈ 350 µm. Original CEA detector > 800 µm (detector-limited).
+  After upgrade: ≈ 350 µm (lens-coupled scintillator) and ≈ 310 µm (flat panel) on 50 mm steel; flat panel images strongly veiled for 200 mm steel (internal panel scatter), lens-coupled detector resolves a 0.3 mm slot and 2 mm hole at 200 mm steel.
+  Simulated scintillator resolution (60–63 µm) far from measured (260–410 µm), attributed to simplified scintillator modelling. Deblurring reached 150–250 µm on 50 mm steel (as stated).
+- stated-limitations: Flat panel radiation hardness at MeV a concern; deconvolution amplifies noise and creates artefacts; CNN trained on simulated data.
+- follow-up: system references [28]–[45] in chapter 2 (Empa, LLNL CoLOSSIS, Fraunhofer XXL-CT); Wils 2011 (scatter/high energy, CEA).
+
+### xray-ct-acquisition-chain-artefact-correction_wils_2011
+- cite: Wils, P. (2011). Tomographie par rayons X : correction des artefacts liés à la chaîne d'acquisition. PhD thesis, INSA de Lyon (CNDRI / CREATIS). HAL tel-00708545; INSA 2011ISAL0120.
+- title-orig: Tomographie par rayons X : correction des artefacts liés à la chaîne d'acquisition
+- title-en: X-ray tomography: correction of artefacts caused by the acquisition chain
+- lang: fr (one appended article draft in English)
+- type: thesis-phd
+- tier: T2
+- copyright: FR ("tous droits réservés", INSA de Lyon; no restriction statement beyond standard copyright)
+- read-copy: https://theses.hal.science/tel-00708545/document (thesis repository; broken font encoding, OCR'd locally: library/xray-ct-acquisition-chain-artefact-correction_wils_2011.pdf, .ocr.pdf, .txt)
+- found: 2026-11-09 HAL lead from the snowball pass (scatter AND tomography); read 2026-11-11
+- areas: P0-08, P1-04
+- summary: Characterises scatter (object and detector "secondary radiation") and beam hardening in industrial micro-CBCT of multi-material manufactured parts and builds a correction.
+  A hybrid Monte Carlo simulator (built on Geant4 9.2, NIST cross-sections) of source, object and a layered flat-panel model (carbon cover, 0.6 mm CsI, lead back plate; layer data approximated from a commercial panel and withheld by the author) is validated against a real bench.
+  Detector-generated secondary signal is studied by energy; a 2D (convolution) detector model is found adequate. Correction: segment a first reconstruction into a density/material voxel model, simulate its scatter, and correct iteratively (algorithm → P1-04 lead).
+- concepts: rayonnement secondaire (secondary radiation) from object vs from detector; SPR (scatter-to-primary ratio); detector point response vs energy; K-fluorescence in CsI and in the back plate; low-frequency back-plate contribution;
+  cupping from scatter + beam hardening; hybrid (forced-detection/point-target) Monte Carlo for scatter maps; spectra from TASMIP (30–140 kV); optical light spread in the scintillator.
+- inputs/outputs: source spectrum, geometry, voxelised object (density + material), detector layer model → primary and secondary images per angle, SPR profiles.
+- materials/conditions: water cube with iron and aluminium inserts; aluminium cube; monoenergetic 90 and 400 keV pencil beams on the detector model; polychromatic 100–160 kV spectra (e.g. 160 kV, 0.5 mm Cu) (as stated).
+- reported-results: Detector-internal SPR at the hit pixel ≈ 10 % at 90 keV (mostly photoelectric/fluorescence in the scintillator, local), ≈ 3 % at 400 keV but spread wider into neighbouring pixels (edge blur); lead back-plate contribution is low-frequency and small.
+  Object scatter behind Al was of the order of the primary and much larger behind Fe in the simulated water/Fe/Al cube; detector scatter also exceeded primary behind Fe. Cites SPR > 100 % for a 2 cm iron plate 1 cm from the detector at 200 keV (as stated).
+- stated-limitations: Monte Carlo run time; needs material knowledge of the object for the voxel model; detector internal composition approximate.
+- implementations-mentioned: Geant4 (open source); TASMIP spectra.
+- follow-up: Bhatia 2016 thesis (same lab line, scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016); reference [2] (SPR of iron plate at 200 keV).
+
+### xray-ct-optimisation-composite-defects_uhry_2016
+- cite: Uhry, C. (2016). Optimisation du procédé de tomographie X appliqué à la détection des défauts dans les matériaux composites. PhD thesis, Université de Lyon (INSA Lyon). HAL tel-01469390; INSA 2016LYSEI083.
+- title-orig: Optimisation du procédé de tomographie X appliqué à la détection des défauts dans les matériaux composites
+- title-en: Optimisation of the X-ray tomography process applied to defect detection in composite materials
+- lang: fr
+- type: thesis-phd
+- tier: T2
+- copyright: FR ("tous droits réservés", INSA Lyon; no restriction statement beyond standard copyright)
+- read-copy: https://theses.hal.science/tel-01469390/document (thesis repository; local: library/xray-ct-optimisation-composite-defects_uhry_2016.pdf and .txt)
+- found: 2026-11-09 HAL lead from the snowball pass; read 2026-11-11
+- areas: P0-08, P0-10, P1-04
+- summary: Studies the physics limiting carbon/epoxy contrast in lab CT of CFRP parts (filament-wound pressure vessels, wound fabric cylinders) by matching experiments with the deterministic simulator VXI (INSA Lyon lab code) on a purpose-built phantom.
+  Finds an unmodelled backscatter signal generated inside the detector (rétrodiffusion), measures it with a lead-blocked strip and adds it to simulations; measures projection noise (shown to be quantum/Poisson) and adds it to simulations;
+  then evaluates CNR against tube voltage (60–200 kV), filter material and thickness, and object scatter.
+- concepts: low intrinsic contrast between carbon fibre and epoxy (similar composition, close μ); CNR carbon/resin and carbon/porosity; tube-voltage choice vs acquisition time; pre-filtration (Cu, Sm; high-pass vs band-pass filters);
+  object scatter (rayonnement diffusé objet) and detector backscatter (rétrodiffusion dans le détecteur) as CNR-reducing effects; Rayleigh vs Compton scatter maps; quantum noise model; cupping reduction by filtration.
+- inputs/outputs: CAD model of phantom/part, tube spectra (Birch & Marshall catalogue), measured noise and backscatter → simulated projections and CNR maps vs kV and filter.
+- materials/conditions: carbon/epoxy composites, about 1 cm wall in the vessel; 60, 70, 90, 120, 160, 200 kV; 100 µm Cu standard filter (as stated).
+- reported-results: Simulated CNR best at 60 kV, with small changes above 90 kV; in thick regions CNR lower at low kV because of strong attenuation. Object scatter reduced CNR more than the variation of CNR with kV.
+  Filtration lowered CNR by about 10 % at 60 kV in one zone and filter material (high-pass vs band-pass) made little difference; filtration reduced cupping to about 10 %. Experimental CNR in high-attenuation zones much lower than simulated (unexplained gap);
+  on real parts, changing kV did not improve defect distinction (as stated).
+- stated-limitations: Backscatter correction assumes cylindrical objects (measured on one vertical strip); residual contrast gap in strongly attenuating zones unexplained; simulation noise added empirically.
+- implementations-mentioned: VXI (Virtual X-ray Imaging, Duvauchelle et al. 2000; INSA Lyon); other simulators named only (EDF, CEA, BAM codes).
+- follow-up: Duvauchelle et al. (2000) NIM B 170:245 (VXI); Freud et al. (2004) deterministic first-order scatter simulation; Birch & Marshall (1979) spectra catalogue.
+
+### focal-spot-characterisation-micro-nano-en12543_costin_2022
+- cite: Costin, M.; Touron, A. (2022). Méthodes de caractérisation de la tache focale des générateurs RX de type micro et nano foyer : contribution à l'évolution de la norme EN 12543. Semaine scientifique COFREND 2022, Paris, May 2022 (slides). HAL cea-04410146.
+- title-orig: Méthodes de caractérisation de la tache focale des générateurs RX de type micro et nano foyer : contribution à l'évolution de la norme EN 12543
+- title-en: Methods for characterising the focal spot of micro- and nano-focus X-ray generators: contribution to the revision of EN 12543
+- lang: fr
+- type: conference
+- tier: T3 (slides)
+- copyright: FR (HAL deposit; no restriction statement)
+- read-copy: https://cea.hal.science/cea-04410146/document (slides; local: library/focal-spot-characterisation-micro-nano-en12543_costin_2022.pdf and .txt)
+- found: 2026-11-11 OpenAlex "tache focale tube rayons X" (language:fr)
+- areas: P0-08, P0-09, P1-03
+- summary: CEA work package of EMPIR 18NRM07 NanoXSpot (with BAM, PTB and others). Existing focal-spot standards (EN 12543-x, ASTM E1165) are limited to spots above about 5 µm; the project defines a new test target (gold structures on a thin Si substrate: line groups 3–12 µm in 8 orientations, star-like patterns, holes 10 µm–1 mm),
+  checks by simulation how target manufacturing imperfections bias the spot result, and implements five evaluation methods in an analysis tool, validated on simulated images; proposals feed EN 12543 parts 2, 6 and 7.
+- concepts: geometric blur from a non-point source; separating source blur from detector unsharpness (iSRb_detector, measured separately); line-group profile fit with a pseudo-Voigt LSF; modulation (dip) interpolation between images below/above 20 % dip;
+  focal-spot reconstruction by back-projection of pseudo-sinograms from hole and star targets (after Di Domenico et al. 2016) with 2D fit; "double sharp edge" ERV50; magnification M from a known target length; spot size s = M/(M−1)·sqrt(blur² − (2/M·iSRb)²) type corrections.
+- inputs/outputs: radiographs of the target at high magnification + detector iSRb → spot size (FWHM/ERF based) and 2D intensity distribution.
+- materials/conditions: simulated systems: a NMI micro-focus CT with 100 µm-pitch panel, an industrial micro-focus CT with 150 µm pitch, a nano-focus metrology set-up; source diameters 0.1–30 µm; magnifications 200–5600; CNR 10–60 (as stated).
+- reported-results: Target imperfections (line bending, waviness, corner radius, roundness, thickness ±2 µm) changed results by < 5 % except extreme cases and 0.5 µm sources when pixel size/magnification were outside recommendations; methods met < 5 % relative error in validation where recommendations were respected; uncertainty calculation and experimental validation on 7+ systems were in progress (as stated).
+- stated-limitations: Slides only; uncertainties not yet given; validation simulated.
+- implementations-mentioned: NxS Tool (CEA, analysis software with 5 methods; licence not stated → P2 lead); simulators named only (CEA, BAM and a tube maker's in-house code).
+- follow-up: Di Domenico et al. (2016) Med. Phys. 43(1) (focal-spot reconstruction from hole images); NanoXSpot publishable summary; prEN 12543-6/-7 (later ISO 32543 series, iso-32543-focal-spot-series_iso_2026).
+
+### detector-glare-correction-ct-projections_lange_2011
+- cite: Lange, A.; Müller, B.R.; Hentschel, M.P.; Kupsch, A. (2011). Korrektur des Hinterleuchtens an CT-Synchrotrondaten. DGZfP-Jahrestagung 2011, Bremen, Poster 6. BAM OPUS (opus4-bam files/25003/p6.pdf).
+- title-orig: Korrektur des Hinterleuchtens an CT-Synchrotrondaten
+- title-en: Correction of detector back-illumination (glare) in synchrotron CT data
+- lang: de
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-ND-3.0-DE (licence printed on the paper)
+- read-copy: https://opus4.kobv.de/opus4-bam/files/25003/p6.pdf (publisher/proceedings copy on BAM repository; local: library/detector-glare-correction-ct-projections_lange_2011.pdf and .txt)
+- found: 2026-11-11 WebSearch "DGZfP Jahrestagung Computertomographie Streustrahlung Strahlaufhärtung pdf Portals"
+- areas: P0-08, P1-04
+- scope-note: data are monochromatic synchrotron CT (out of scope as a source type), but the effect studied is a detector property (diffuse light spread in a scintillator screen viewed by a lens-coupled camera) that equally affects lab detectors; recorded for the detector physics only.
+- summary: Shows that a time-constant diffuse background in scintillator-screen + camera detectors ("Hinterleuchten", distinct from afterglow/phosphorescence) violates the Beer–Lambert law: the integral projected mass of a ZrO2 bar is not conserved over projection angle.
+  Because beam hardening is excluded (monochromatic beam), the deviation is attributed to the detector. A homogeneous model (a fixed fraction of local intensity redistributed evenly over the screen, applied to sample and flat-field images) reduces the errors.
+- concepts: Hinterleuchten (back-illumination / detector glare, veiling glare) vs Nachleuchten (afterglow); mass conservation of projections (sum over a sinogram row constant) as a consistency check; dependence on shadowed detector fraction (field-of-view coverage) and object dynamic range;
+  field-of-view aperture behind the screen and beam collimation to the object cross-section as mitigations.
+- inputs/outputs: projections + flat fields → glare fraction parameter → corrected projections.
+- materials/conditions: ZrO2 bar about 1.18 × 0.38 mm², 60 keV monochromatic, 7 µm YAG:Ce screen, 3.72 µm effective pixels (as stated).
+- reported-results: Integral projected mass deviated up to 14 % with projection angle; attenuation-coefficient errors of several tens of percent; a glare fraction of 10.5 % corrected errors of up to 20 %; effect grows with smaller field-of-view coverage and stronger object attenuation (as stated).
+- stated-limitations: Homogeneous (spatially uniform) glare assumed; no local variation modelled.
+- follow-up: lifton glare model in anti-scatter-grid-industrial-xct_lifton_2025; detector-unsharpness-two-component_zscherpel_2003.
+
+### monte-carlo-xray-interactions-sample-detector-ct_chyba_2009
+- cite: Chyba, B. (2009). Monte-Carlo Methoden zur Beschreibung der physikalischen Wechselwirkungen von Röntgenstrahlung mit Probe und Detektor in der Computertomographie. Dissertation, Technische Universität Wien. urn:nbn:at:at-ubtuw:1-25866; hdl:20.500.12708/12961
+- title-orig: Monte-Carlo Methoden zur Beschreibung der physikalischen Wechselwirkungen von Röntgenstrahlung mit Probe und Detektor in der Computertomographie
+- title-en: Monte Carlo methods for describing the physical interactions of X-rays with sample and detector in computed tomography (English title given by the repository)
+- lang: de (English abstract)
+- type: thesis-phd
+- tier: T2
+- copyright: FR (repository rights field: rightsstatements.org InC 1.0, standard copyright; no further restriction found)
+- read-copy: https://repositum.tuwien.at/handle/20.500.12708/12961 (thesis repository PDF; local: library/monte-carlo-xray-interactions-sample-detector-ct_chyba_2009.pdf and .txt)
+- found: 2026-11-11 OpenAlex "Strahlaufhärtung Computertomographie" (language:de) and WebSearch (DGZfP query)
+- areas: P0-08, P1-04
+- summary: Builds an in-house Monte Carlo code (photo-absorption, fluorescence, coherent and incoherent scatter, secondary photoelectron processes; energy-channel tallies; scatter history to second order) and cross-checks with MCNP, to explain where simulated cone-beam projections of simple Al/Fe test bodies depart from measurements on an industrial micro-CT.
+  Covers angle-dependent tube spectra (Ebel analytical model), object scatter, air scatter, detector efficiency and detector-internal scatter (PSF) in a layered scintillator-panel model.
+- concepts: Röntgenröhrenspektren (tube spectra, Ebel model, angular dependence / heel); kohärente vs inkohärente Streuung (coherent vs incoherent scatter); Luftstreuung (air scatter); Detektoreffizienz (detector efficiency vs energy, Gd-based scintillator, K-edge);
+  detektorinhärente Streuung / Punktverbreiterung (detector-inherent scatter, point spread); scintillator protective cover material affects efficiency; library least-squares MC idea to infer detector efficiency from shadow profiles.
+- inputs/outputs: tube spectrum, geometry, elemental test bodies, detector layer stack → energy-resolved primary/scatter projections, detector efficiency curve, pencil-beam PSF.
+- materials/conditions: Al cylinder with Fe rod (test body TK01) at near- and far-detector positions; 200 kV tube voltage; cone opening about 15°; 1 mm Al plate in front of the detector (as stated).
+- reported-results: Object scatter (primary + secondary) at most about 1 % of the intensity behind the sample at 200 kV, below 0.5 % at the far-from-detector position; coherent scatter contributed more than incoherent at the small angles involved, despite a ten-times smaller cross-section.
+  Initial simulations ignoring detector physics deviated 50–150 % from measurements; detector efficiency (suppressing <~40 keV) and a detector-internal PSF explained most of the residual; the Ebel spectrum model is secured only up to about 50 kV and deviated at 200 kV; the 1 mm Al plate had no significant effect (as stated).
+  Cites Miceli et al. (2007) with up to 5 % scatter at higher kV and wider cone.
+- stated-limitations: Detector internal composition and efficiency not known exactly (inferred by comparison); integrated detector scatter simulation too noisy, so a PSF convolution was used; fundamental-parameter uncertainty.
+- implementations-mentioned: own Monte Carlo code (no release stated); MCNP; MCXRF (named).
+- follow-up: Ebel (2006) tube-spectrum model; Miceli et al. (2007) scatter in industrial cone-beam CT; Reiter (2007) detector efficiency measurement at HASYLAB.
+
+### focal-spot-standard-drafts-nanoxspot_ewert_2022
+- cite: Ewert, U.; Jaenisch, G.-R.; Schumacher, D.; Bircher, B.; Meli, F.; Deresch, A. (2022). EMPIR-Projekt NanoXSpot: Neue Normentwürfe für die Brennfleckmessung an Röntgenröhren im Makro-, Mikro- und Nanometerbereich für Hersteller und Anwender. DGZfP-Jahrestagung 2022, Kassel, Mi.2.B.2 (abstract + slides).
+- title-orig: EMPIR-Projekt NanoXSpot: Neue Normentwürfe für die Brennfleckmessung an Röntgenröhren im Makro-, Mikro- und Nanometerbereich für Hersteller und Anwender
+- title-en: EMPIR project NanoXSpot: new draft standards for focal-spot measurement of X-ray tubes in the macro, micro and nanometre range for manufacturers and users
+- lang: de
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-ND-4.0 (licence printed on the paper)
+- read-copy: https://opus4.kobv.de/opus4-bam/files/56102/mi.2.b.2.pdf (BAM repository; local: library/focal-spot-standard-drafts-nanoxspot_ewert_2022.pdf and .txt)
+- found: 2026-11-11 WebSearch "jt dgzfp.de Portals pdf Brennfleckgröße Messung Mikrofokus Computertomographie"
+- areas: P0-08, P0-07, P0-09
+- summary: Describes the draft standards produced by NanoXSpot for focal spots from 100 nm to 10 mm, submitted in 2022 to ISO TC 135/SC 5 and CEN TC 138/WG 1 (and presented at ASTM): EN 12543-4 rewritten for 1 µm–10 mm using hole or disc images; new prEN 12543-6 (line-group method, 0.1–100 µm);
+  new prEN 12543-7 (focal-spot reconstruction from hole-edge profiles by filtered back-projection, 0.3–100 µm) as an alternative to pinhole cameras. Explains why spot size matters: user standards (ISO 17636-2, EN 12681-2, ASTM/ASME) limit total image unsharpness measured with duplex-wire IQIs.
+- concepts: user method (interpolated unsharpness at 20 % dip from line groups) vs manufacturer method (pseudo-Voigt fit of the line profile, s = 1.24·FWHM); s = M/(M−1)·sqrt(iU² − (2·iSRb_detector/M)²) style correction for detector unsharpness;
+  focal-spot classes (nominal sizes 20 µm down to 2 µm mapped to classes FS 24–FS 34; the larger of X and Y values is reported); hole-diameter rule 5·a_fs < HD < 15·a_fs; hole-edge sinogram (first derivative of radial profiles over 360°) → FBP → 2D spot; "integrated line profile" (ILP) evaluation equivalent to the pinhole method.
+  Terms: Brennfleck (focal spot), Doppeldraht-Bildgüteprüfkörper (duplex-wire IQI), Liniengruppen-/Strichgruppen-Testkörper (line-group gauge), Lochkantenmethode (hole-edge method), Brennfleckrekonstruktion (focal-spot reconstruction), Basisortsauflösung (basic spatial resolution).
+- inputs/outputs: radiographs of line-group, hole or disc gauges at known magnification + detector iSRb → effective spot size (X, Y), class, 2D shape.
+- materials/conditions: gauges: JIMA line groups, a tube maker's high-contrast line-group gauge, the NxS gauge (gold structures on Si, holes 5–1000 µm), ASTM hole gauges for 0.1–10 mm (as stated).
+- reported-results: Example of the ILP method on a 128 µm minifocus spot; evaluation software for the line-group fit stated to be available as an open public version from the project (CEA) besides commercial software (as stated).
+- stated-limitations: Different gauges needed per size range; both draft methods need numerical evaluation software.
+- implementations-mentioned: project evaluation tool (NxS Tool, CEA; "open public version" stated, licence not checked → P2 lead).
+- follow-up: focal-spot-round-robin-nanoxspot_schumacher_2022; focal-spot-characterisation-micro-nano-en12543_costin_2022; iso-32543-focal-spot-series_iso_2026; ASTM E2903, E1165 (designation only).
+
+### focal-spot-round-robin-nanoxspot_schumacher_2022
+- cite: Schumacher, D.; Jaenisch, G.-R.; Ewert, U.; Bircher, B.; Meli, F.; Sofiienko, A.; Steffen, J.P.; Deresch, A. (2022). EMPIR-Projekt NanoXSpot: Ringversuch zur Untersuchung der neu entwickelten Methoden für die Brennfleckmessung an Röntgenröhren im Mikro- und Nanometerbereich. DGZfP-Jahrestagung 2022, Kassel, Poster 10.
+- title-orig: EMPIR-Projekt NanoXSpot: Ringversuch zur Untersuchung der neu entwickelten Methoden für die Brennfleckmessung an Röntgenröhren im Mikro- und Nanometerbereich
+- title-en: EMPIR project NanoXSpot: round robin on the newly developed methods for focal-spot measurement of micro- and nano-focus X-ray tubes
+- lang: de
+- type: conference
+- tier: T3 (abstract + poster)
+- copyright: OL:CC-BY-4.0 (licence printed on the paper)
+- read-copy: https://opus4.kobv.de/opus4-bam/files/56103/p10.pdf (BAM repository; local: library/focal-spot-round-robin-nanoxspot_schumacher_2022.pdf and .txt)
+- found: 2026-11-11 same WebSearch as focal-spot-standard-drafts-nanoxspot_ewert_2022
+- areas: P0-08, P0-07
+- summary: First round robin (5 partners: BAM, METAS and tube makers) testing the focal-spot CT (hole-edge reconstruction) and the pseudo-Voigt fit for line groups with the new NxS gauge, covering both the overlap with EN 12543-5 / ASTM E2903 (> 5 µm) and spots < 5 µm; focus on stability and repeatability.
+- concepts: pseudo-Voigt LSF (Gauss + Lorentz mix, η Lorentz fraction, α HWHM) and its analytic ERF; 1D vs 2D spot information; boundary conditions for reconstruction.
+- reported-results: Both methods gave reproducible results; radiographic systems were operated at their resolution limit; uncertainty evaluation deferred to a larger round robin ending 06/2022 (as stated).
+- stated-limitations: Fit method gives only 1D spot information per measurement and relies on restricted geometric assumptions; reconstruction needs its boundary conditions to be met.
+- follow-up: larger NanoXSpot round robin results (not found yet); focal-spot-standard-drafts-nanoxspot_ewert_2022.
+
+### tube-current-voltage-ct-comparison_illerhaus_2014
+- cite: Illerhaus, B.; Onel, Y. (2014). Mehr Strom oder mehr Spannung, ein Vergleich dreier Röntgenröhren in der CT. DGZfP-Jahrestagung 2014, Potsdam, Di.1.A.1.
+- title-orig: Mehr Strom oder mehr Spannung, ein Vergleich dreier Röntgenröhren in der CT
+- title-en: More current or more voltage: a comparison of three X-ray tubes in CT
+- lang: de
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-ND-3.0-DE (licence printed on the paper)
+- read-copy: https://opus4.kobv.de/opus4-bam/files/30762/di1a1.pdf (BAM repository; local: library/tube-current-voltage-ct-comparison_illerhaus_2014.pdf and .txt)
+- found: 2026-11-11 same WebSearch as focal-spot-standard-drafts-nanoxspot_ewert_2022
+- areas: P0-08
+- summary: BAM laboratory comparison of several 225–320 kV micro-focus tubes on three µCT systems: dose rate at 1 m against tube current at 200 kV, focal-spot size against kV and current read from a line-pattern resolution gauge, and SNR in CT of a 70 mm concrete core. Records the physics rules of thumb and pitfalls rather than tube-specific results here (§ 4.3).
+- concepts: higher kV at equal power gives disproportionately more photons, but flat panels become increasingly transparent above about 200 kV (efficiency loss; line detectors later); rule of thumb spot size [µm] ≈ power [W]; spot size depends on both kV and current, measured separately in H and V;
+  line-pattern resolution ≈ half the spot size (grating/duplex reading converts about 1.9:1); thin (1 µm W) line gauges become transparent at higher energies so the true spot is smaller than read; aliasing/interference can fake resolved line patterns (count the lines); horizontal spot size matters most for CT with a vertical axis; window/inherent filtration (e.g. 3.5 mm Al) worsened read-out resolution.
+- materials/conditions: 225–320 kV micro-focus tubes (reflection and rotating targets, one bipolar), 190–290 kV, 0.5–1 mm Cu or 3.5 mm Al pre-filter; JIMA RT RC-02 gauge (0.4–15 µm); concrete core 70 mm; soil samples 30 mm at 190 kV, 70 µA, 1 mm Al (as stated).
+- reported-results: Two groups of tubes differed in dose output per stated current; one rotating-target tube gave the same JIMA value over all currents at 190 kV; CT SNR values for the concrete core ranged roughly 28–42 across settings in the table (as stated).
+- stated-limitations: Different flat panels on each system confound the comparison; conversion for inherent filtration only estimated; integration time limited, finer gratings might resolve with longer exposure.
+- follow-up: JIMA RT RC-02 gauge documentation (Japan); Ewert et al. focal-spot gauges (focal-spot-structured-targets_ewert_2021).
+
+### ct-fuel-element-inspection-autoabstract_trinh_2019
+- cite: Чинь Ван Бак [Trinh, V.B.] (2019). Разработка системы комплексного контроля параметров тепловыделяющих элементов для ядерных реакторов методом компьютерной томографии. Автореферат диссертации на соискание ученой степени кандидата технических наук (05.11.13), Национальный исследовательский Томский политехнический университет. hdl:11683/55960
+- title-orig: Разработка системы комплексного контроля параметров тепловыделяющих элементов для ядерных реакторов методом компьютерной томографии
+- title-en: Development of a system for comprehensive inspection of nuclear-reactor fuel-element parameters by computed tomography (author's abstract of a candidate-of-sciences thesis)
+- lang: ru
+- type: thesis-phd (author's abstract, 21 pp.; full thesis 123 pp. not read)
+- tier: T3
+- copyright: FR (TPU eArchive; "На правах рукописи" is the standard heading of Russian thesis abstracts, read as "manuscript rights", not as a use restriction)
+- read-copy: https://earchive.tpu.ru/jspui/bitstream/11683/55960/1/thesis_tpu-2019-15.pdf (repository; local: library/ct-fuel-element-inspection-autoabstract_trinh_2019.pdf and .txt)
+- found: 2026-11-11 WebSearch (Russian) "Осипов Томский политехнический рентгеновская компьютерная томография артефакты …"
+- areas: P0-08, P1-07
+- summary: Tomsk (Osipov/Chakhlov group) work on CT of research-reactor fuel elements (three-layer elongated parts with a strongly attenuating uranium-bearing middle layer). Gives a signal model for an energy-integrating detector including spectrum, mass attenuation, detector absorbed energy, efficiency, noise and ADC bit depth k (quantisation interval);
+  a scheme for choosing scan geometries for long symmetric objects; and a simplified "pseudo-monochromatic" dual-energy method where two copper pre-filter thicknesses replace two tube voltages, with filter thicknesses chosen from user-set maximum systematic errors in density and Zeff.
+- concepts: ужесточение спектра / пучка (beam hardening); эффективный атомный номер (effective atomic number Zeff); метод дуальных энергий (dual-energy method); псевдомонохроматическое излучение (pseudo-monochromatic beam by heavy pre-filtration); разрядность АЦП (ADC bit depth) and квантование (quantisation) in the signal chain;
+  массовая толщина (mass thickness, g/cm²); filter-thickness selection criterion |ρ − ρ_true| ≤ Δρ and |Z − Z_true| ≤ ΔZ over the set of expected mass thicknesses and Zeff; трудоёмкость (throughput) cost of filtration.
+- inputs/outputs: spectrum, detector parameters, filter material/thickness, object mass thickness and Zeff range → predicted radial density and Zeff error profiles; CT slices of fuel-element simulants → wall thickness, inclusion detection.
+- materials/conditions: simulated C, Al, steel, Cu cylinders; Cu pre-filters 1/5 mm and 4/10 mm; fuel simulant with Al-alloy tubes (16 mm and 10 mm, 1 mm walls) and lead shot 0.1–2 mm as heavy-metal particles; betatron tomograph mentioned in publications (as stated).
+- reported-results: Pre-filtration reduced throughput about 2.8× but strongly reduced beam-hardening bias, allowing radial ρ and Zeff estimates close to monoenergetic gamma results; lead particles below 100 µm visible; tube wall thickness 1 mm measured with 0.28–0.4 % relative error; artefacts from lead vs matrix attenuation did not hinder particle separation (as stated).
+- stated-limitations: Summary only; details in the full thesis and the papers listed.
+- follow-up: Osipov, Chakhlov, Trinh et al. (2018) NDT&E Int 98:63–69 doi:10.1016/j.ndteint.2018.04.010 (closed); Osipov et al. (2018) IEEE TNS 65:2732 (parameters of digital radiography); Zhong, Chakhlov, Trinh (2016) IOP MSE 189:012022 (betatron tomograph magnification); Osipov et al. IOP MSE 168:012042 (2017, image model of scanning digital radiography, open).
+
+### micro-ct-parameters-characteristics-autoabstract_batranin_2016
+- cite: Батранин А.В. [Batranin, A.V.] (2016). Методы и средства контроля основных параметров и характеристик рентгеновских томографов высокого разрешения. Автореферат диссертации на соискание ученой степени кандидата технических наук (05.11.13), Томский политехнический университет. hdl:11683/35231
+- title-orig: Методы и средства контроля основных параметров и характеристик рентгеновских томографов высокого разрешения
+- title-en: Methods and means for checking the main parameters and characteristics of high-resolution X-ray tomographs (author's abstract of a candidate-of-sciences thesis)
+- lang: ru
+- type: thesis-phd (author's abstract, 19 pp.; full thesis 148 pp. not read)
+- tier: T3
+- copyright: FR (TPU eArchive; standard "На правах рукописи" heading)
+- read-copy: https://earchive.tpu.ru/jspui/bitstream/11683/35231/1/thesis_tpu-2016-49.pdf (repository; local: library/micro-ct-parameters-characteristics-autoabstract_batranin_2016.pdf and .txt)
+- found: 2026-11-11 WebSearch (Russian) "cyberleninka рентгеновский контроль предельная толщина просвечивания стали …"
+- areas: P0-08, P0-07
+- summary: Builds and characterises a portable 150 kV micro-CT (transmission W target, spot up to 50 µm; CMOS/CsI panel, 96 µm pixels) and proposes a procedure to choose scan parameters and to assess the factors limiting image quality: focal-spot size, shape and drift, detector resolution and MTF, detector linearity, reconstruction filtering.
+  Gives a four-class classification of error sources (radiation, mechanical, detection, software).
+- concepts: фокальное пятно (focal spot) size/shape/drift and its dependence on target current and voltage; нерезкость (unsharpness) from spot + detector; базовое пространственное разрешение (basic spatial resolution at 20 % modulation); ФПМ (MTF) of the CT from the edge response of a polycarbonate cylinder (per ASTM E1695/E1441/E1570 methods);
+  диапазон линейности детектора (detector linearity range); ОСШ (SNR) vs kV; error-source classes: radiation (spot, spectrum/filters/target/air absorption, beam hardening, scatter), mechanical (thermal expansion, positioning, vibration, axis wobble), detection (scintillator collimation and conversion, sampling, ADC quantisation), software (reconstruction, filtering, ring/BH/misalignment corrections, CT window).
+- materials/conditions: 50–150 kV, 70–100 µA; magnification 2.8; polycarbonate cylinder 25.4 mm; carbon–carbon composite with SiC coating; coal, wood samples (out-of-scope natural objects not recorded) (as stated).
+- reported-results: Detector linear up to about 2000 counts; maximum detector SNR fell from 180 at 50 kV to 134 at 150 kV for the integration times used; detector basic resolution 99/103 µm (H/V); minimum projection unsharpness 78 µm at M = 2.8; CT resolution at 10 % MTF: 53 µm ideal, 63 µm unfiltered, 68 µm with ring filter, 111–143 µm with smoothing;
+  SiC coating thickness 50–500 µm measured with about ±5 µm using Al foils of known thickness as reference (as stated).
+- stated-limitations: Summary only; comparisons with a commercial system qualitative.
+- follow-up: Batranin et al. (2013) Applied Mechanics and Materials 379:3–10 (scanner design); Batranin et al. (2015) Adv. Mater. Res. 1084:694 (performance evaluation of micro-CT scanners).
+
+### linac-focal-spot-slit-scan-high-energy-ct_song_2023
+- cite: 宋文龙; 李奉笑; 安康; 周日峰 [Song, W.; Li, F.; An, K.; Zhou, R.] (2023). 高能工业CT电子直线加速器焦点测量方法与装置研制. 光学学报 (Acta Optica Sinica) 43(23):2334001. doi:10.3788/AOS231257
+- title-orig: 高能工业CT电子直线加速器焦点测量方法与装置研制
+- title-en: Focal-spot measurement method and device for electron linear accelerators in high-energy industrial CT
+- lang: zh (English abstract)
+- type: journal
+- tier: T1
+- copyright: FR (publisher site free PDF; no licence or restriction statement found)
+- read-copy: https://www.researching.cn/ArticlePdf/m00006/2023/43/23/2334001.pdf (publisher version; local: library/linac-focal-spot-slit-scan-high-energy-ct_song_2023.pdf and .txt)
+- found: 2026-11-11 WebSearch "微焦点 X射线源 焦点尺寸 测量方法 工业CT 论文 pdf …"
+- areas: P0-08, P0-09
+- summary: Chongqing University ICT centre. The standard method for linac focal spots in NDT (the "sandwich" stack of thin metal and plastic sheets imaged on film, IEC 62976:2021 and GB/T 20129-2015, 叠片法) is tedious and operator-dependent; Monte Carlo simulation shows the sheet thicknesses alone can change the result by more than ±12.5 %.
+  The authors build a slit-translation scanning device (0.1 mm slit, scanned in 0.2 mm steps over ±4 mm with a detector) and verify the result against CT spatial resolution of a 9 MeV system.
+- concepts: 焦点尺寸 (focal-spot size) of 电子直线加速器 (electron linac); "三明治"法/叠片法 (sandwich / laminated-sheet method) and stripe counting at 50 % of central-stripe density; 狭缝平移扫描法 (slit translation scanning); effective beam width (W_BW) linking spot, detector aperture and magnification to CT resolution; MTF 10 % as nominal CT resolution; Monte Carlo simulation of the test module.
+- inputs/outputs: slit-scan intensity profile → spot FWHM; CT line-pair images → MTF → back-calculated spot size.
+- materials/conditions: 9 MeV standing-wave linac; flat panel (high-energy type), magnification 1.042; sandwich module Cu 0.1 mm / plastic 0.23 mm; module distances 300–800 mm from target (as stated).
+- reported-results: Sandwich method gave 1.32–1.65 mm (stripe count 4–5), repeat measurements differed by more than 30 %; slit scan mean 2.10 mm with max deviation ±0.95 %; CT resolution about 3.33–4.82 lp/mm implied a spot of 2.02 mm, consistent with the slit scan (as stated).
+- stated-limitations: Single linac type; slit alignment and dose-rate stability required.
+- follow-up: IEC 62976:2021 (linac characteristics for NDT) and GB/T 20129-2015 (standards leads for P0-07/P0-08); Gao et al. (numerical response of the sandwich method); Yeboah, Su et al. (FWHM variant).
+
+### electron-beam-transmission-target-microfocus_niu_2019
+- cite: 牛耕; 刘俊标; 赵伟霞; 韩立; 马玉田 [Niu, G.; Liu, J.; Zhao, W.; Han, L.; Ma, Y.] (2019). 聚焦电子束对透射式微焦点X射线源的影响. 光学学报 (Acta Optica Sinica) 39(6):0634001. doi:10.3788/AOS201939.0634001
+- title-orig: 聚焦电子束对透射式微焦点X射线源的影响
+- title-en: Effect of the focused bombarding electron beam on transmission-type micro-focus X-ray sources
+- lang: zh (English abstract)
+- type: journal
+- tier: T1
+- copyright: FR (publisher site free PDF; no licence statement found)
+- read-copy: https://www.researching.cn/ArticlePdf/m00006/2019/39/6/0634001.pdf (publisher version; local: library/electron-beam-transmission-target-microfocus_niu_2019.pdf and .txt; text layer partly garbled, abstract used)
+- found: 2026-11-11 same WebSearch as linac-focal-spot-slit-scan-high-energy-ct_song_2023
+- areas: P0-08
+- summary: Monte Carlo study (Institute of Electrical Engineering, CAS) of how lateral electron diffusion in a transmission tungsten target sets the X-ray focal-spot size and intensity once the electron spot is a few micrometres. A Gaussian electron beam yields a Gaussian X-ray spot whose standard deviation can serve as the spot size;
+  X-ray output peaks at the target thickness where about 60 % of the electron energy is deposited; thicker targets enlarge the spot; higher accelerating voltage can reduce the spot somewhat.
+- concepts: 透射靶 (transmission target); 横向扩散 (lateral electron diffusion) in the target; 电子穿透深度 (electron penetration depth in W, a few µm at 90–150 keV); target-thickness optimum for yield vs spot size; 散焦 (defocusing) in the target.
+- materials/conditions: tungsten (and other) target materials; 90, 120, 150 kV electrons; electron spot radius about 0.5 µm in examples (as stated).
+- reported-results: Optimum yield at about 60 % deposited energy; spot grows with target thickness (as stated; exact values in the garbled text not transcribed).
+- stated-limitations: Simulation only.
+- follow-up: target-wear and spot-growth sources (anode-surface-morphology-xray-output_siller_2021).
+
+### xray-ct-castings-resolution-contrast-review_toda_2021
+- cite: 戸田 裕之; 清水 一行; 平山 恭介 [Toda, H.; Shimizu, K.; Hirayama, K.] (2021). X線CT : どういう技術で, 鋳物の何が見え何が見えないのか? 鋳造工学 (Journal of Japan Foundry Engineering Society) 93(10):594–603. doi:10.11279/jfes.93.594
+- title-orig: X線CT : どういう技術で, 鋳物の何が見え何が見えないのか?
+- title-en: X-ray CT: what can and cannot be seen in castings, and with what technique? (English title given by the journal)
+- lang: ja (English abstract)
+- type: journal (review)
+- tier: T1
+- copyright: FR (J-STAGE; full text not read — PDF paths disallowed by J-STAGE robots.txt; abstract only)
+- read-copy: https://www.jstage.jst.go.jp/article/jfes/93/10/93_594/_article/-char/ja/ (landing page, abstract only)
+- found: 2026-11-11 J-STAGE API "産業用X線CT 寸法計測"
+- areas: P0-08, P0-10
+- summary: Review for foundry engineers explaining the two quantities that decide whether a casting feature is visible in X-ray CT — spatial resolution and contrast — with examples of casting defects in aluminium and cast-iron castings, and an outlook on in-line inspection and CT coordinate measuring machines. Abstract only; details not read.
+- concepts: 空間分解能 (spatial resolution); コントラスト (contrast); 鋳造欠陥 (casting defects); アルミニウム鋳物 / 鋳鉄 (aluminium and cast-iron castings); インライン検査 (in-line inspection).
+- stated-limitations: Not available from the abstract.
+- follow-up: same special issue of 鋳造工学 93(10) (2021) on CT evaluation of cast iron and die castings; doi:10.11279/jfes.93.618 is excluded by P0-09 (do not read).
+
+### cdwo4-scintillator-thickness-high-energy-detector_lim_2020
+- cite: 임창휘; 박종원; 이정희 [Lim, C.H.; Park, J.-W.; Lee, J.] (2020). 고에너지 X-선 영상검출을 위한 CdWO4 섬광체 두께와 반사체의 반사율 변화에 따른 광 수집량의 변화. 한국정보통신학회논문지 (J. Korea Inst. Inf. Commun. Eng.) 24(12):1704–1710. doi:10.6109/jkiice.2020.24.12.1704
+- title-orig: 고에너지 X-선 영상검출을 위한 CdWO4 섬광체 두께와 반사체의 반사율 변화에 따른 광 수집량의 변화
+- title-en: The change of collected light according to changing of reflectance and thickness of CdWO4 scintillator for high-energy X-ray imaging detection (English title given by the journal)
+- lang: ko (English abstract)
+- type: journal
+- tier: T1
+- copyright: FR (KoreaScience record; KISTI terms: authors hold copyright, commercial reproduction of the text needs permission — a reproduction rule, not a use restriction on ideas; abstract only, PDF path disallowed by koreascience robots.txt)
+- read-copy: https://koreascience.kr/article/JAKO202005653790634.page (landing page via WebFetch summary; abstract only)
+- found: 2026-11-11 WebSearch (Korean) "koreascience 비파괴검사학회지 고에너지 X선 선형가속기 CT 검출기 섬광체 두께 공간분해능" and title search
+- areas: P0-08
+- summary: Design study (one author from a company, two from KRISO) for a high-energy detector element for container inspection with X-rays up to 9 MeV: thick CdWO4 crystals coupled to a small optical sensor. X-ray interaction simulated with MCNP6 and light transport with DETECT2000 for several crystal thicknesses and surface reflectances.
+  Recorded as one of few readable data points on scintillator thickness for MeV X-ray detection (gap: high-energy detector efficiency).
+- concepts: 섬광체 두께 (scintillator thickness) vs absorption and light collection at MeV energies; 반사체 반사율 (reflector reflectance); optical light transport (DETECT2000); MCNP6 photon transport; 컨테이너 검색 시스템 (cargo/container inspection).
+- materials/conditions: CdWO4, X-ray spectra up to 9 MeV (as stated in abstract).
+- reported-results: About 15–20 mm thickness suited low surface reflectance; 25–30 mm suited high reflectance (as stated).
+- stated-limitations: Simulation only; abstract-level information (full text not read).
+- follow-up: mev-cbct-contrast-cupping-hardware_vondeschwanden_2021 (detector efficiency at MeV); Korean GAGG thickness study (koreascience JAKO201810263411851, not read).
+
+### image-noise-dimensional-ct-simulation_reuter_2021
+- cite: Reuter, T.; Plotzki, D.; Borges de Oliveira, F.; Hausotte, T. (2021). Simulative Untersuchung des Einflusses von Bildrauschen auf dimensionelle Messungen mit industriellen Computertomografen. DGZfP-Jahrestagung 2021 (online). BAM OPUS files/52714.
+- title-orig: Simulative Untersuchung des Einflusses von Bildrauschen auf dimensionelle Messungen mit industriellen Computertomografen
+- title-en: Simulation study of the influence of image noise on dimensional measurements with industrial computed tomography
+- lang: de
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-ND-4.0 (licence printed on the paper)
+- read-copy: https://opus4.kobv.de/opus4-bam/files/52714/Reuter_Simulative_Untersuchung_des_Bildrauschens.pdf (BAM repository; local: library/image-noise-dimensional-ct-simulation_reuter_2021.pdf and .txt)
+- found: 2026-11-11 WebSearch "oar.ptb.de Computertomographie Röntgen Spektrum Strahlaufhärtung Messunsicherheit Dissertation"
+- areas: P0-08, P0-06, P0-07
+- summary: CTSimU project (FAU, BAM, PTB). Isolates projection noise as the only influence in a simulated CT of a prismatic test body with 30 geometry elements and 52 measurands (form, orientation, location, sizes, distances, torus radii) in titanium and aluminium; 20 repeat simulations per noise level to obtain the spread of each measurand.
+  Gives a physical rationale for the noise model: Poisson shot noise from the source and interactions, plus electronic/thermal noise, approximated by a normal distribution; SNR set at free beam (SNR_max) and scaled with the square root of local intensity; no intensity-independent noise term.
+- concepts: Bildrauschen (image noise); Schrotrauschen (shot noise, Poisson); SNR = µ/σ per pixel, CNR = (µ_object − µ_background)/(σ_object + σ_background); SNR ∝ √intensity; repeat-simulation (Wiederholsimulation) to separate one influence quantity; CT measurement uncertainty per VDI/VDE 2630-2.1 needs ≥ 20 repeat measurements.
+- inputs/outputs: simulated projections with controlled SNR → measurand mean deviations and standard deviations.
+- materials/conditions: Ti (4.5 g/cm³) and Al (2.7 g/cm³) test body 22.2 × 21.8 × 15.0 mm; monochromatic 150 keV point source; SDD 1000 mm, SOD 100 mm (M = 10); 1000 × 1000 pixels of 0.4 mm; 40 µm voxels; 1500 projections over 360°; ideal energy-integrating detector; no scatter (as stated).
+- reported-results: Eight noise levels from SNR_max ≈ 1413 down to ≈ 177 (CNR 174 → 22 for Ti; Al scenarios lower CNR, e.g. 53 vs 85 and 16 vs 25 at equal SNR); form deviations (cylindricity, flatness, roundness, sphericity) increased in mean with falling SNR, while sizes and distances mainly increased in spread; Ti gave better CNR than Al at the same SNR because of higher contrast (as stated).
+- stated-limitations: Idealised simulation (monochromatic, no scatter, no blur, no constant noise term); single influence only; interactions between influences not studied.
+- implementations-mentioned: aRTist 2.10 (BAM simulation software; named only).
+- follow-up: Hiller et al. and Matern et al. (noise vs sphere form error); noise-influence-xct-uncertainty-review_rodriguezsanchez_2020; physical-effects-dimensional-deviations-simulation_yosifov_2026; ctsimu2-realistic-simulation_reuter_2023.
+
+### multienergy-ct-medipix-detectors-thesis_kozhevnikov_2019
+- cite: Кожевников Д.А. [Kozhevnikov, D.A.] (2019). Развитие метода мультиэнергетической рентгеновской томографии с применением детекторов на основе микросхем семейства Medipix. Диссертация на соискание учёной степени кандидата физико-математических наук (01.04.01), Объединённый институт ядерных исследований (JINR), Дубна.
+- title-orig: Развитие метода мультиэнергетической рентгеновской томографии с применением детекторов на основе микросхем семейства Medipix
+- title-en: Development of multi-energy X-ray tomography using detectors based on Medipix-family chips
+- lang: ru
+- type: thesis-phd
+- tier: T2
+- copyright: FR (thesis PDF on the defence-council host inp.nsk.su; standard "На правах рукописи" heading; no other restriction found)
+- read-copy: https://inp.nsk.su/images/diss/Kozhevnikov_disser.pdf (thesis as submitted; local: library/multienergy-ct-medipix-detectors-thesis_kozhevnikov_2019.pdf and .txt)
+- found: 2026-11-11 WebSearch (Russian) "cyberleninka.ru статья рентгеновская вычислительная томография рассеянное излучение детектор моделирование промышленная"
+- areas: P0-08, P1-07
+- scope-note: samples are largely biomedical contrast phantoms (out of scope as applications); recorded for the photon-counting detector physics (charge sharing, energy calibration, sensor-material/thickness choice), which transfers to industrial spectral CT.
+- summary: Hybrid pixel photon-counting detectors (Medipix/Timepix with Si, GaAs, CdTe sensors) for multi-energy CT: Monte Carlo model of the pixel response validated on a GaAs Timepix; energy-threshold equalisation using the endpoint (edge) of the X-ray tube spectrum instead of preamplifier noise; a three-layer Si/GaAs/CdTe stacked detector for more energy bins;
+  material decomposition by fitting energy-dependent attenuation to basis materials; mechanical alignment and geometric calibration of a spectral micro-CT.
+- concepts: гибридный полупроводниковый детектор (hybrid semiconductor pixel detector); счёт фотонов (photon counting); энергетические пороги (energy thresholds) and their equalisation; эффект разделения заряда (charge sharing) — shown to be driven mainly by charge diffusion during drift; наложение событий (pile-up); край спектра рентгеновской трубки (tube-spectrum endpoint as an energy reference);
+  sensor materials Si, GaAs, CdTe/CZT and thickness vs absorption; basis-material decomposition (базовые вещества).
+- materials/conditions: 90–160 keV range for the stacked detector; GaAs 500–1000 µm at −500 to −900 V bias; up to 8 energy measurements per scan (as stated).
+- reported-results: Optimal layer thicknesses for 90–160 keV: Si 300 µm, GaAs 500 µm, CdTe 2000 µm; tube-edge threshold equalisation improved energy resolution about 2.5× (20–55 keV, 1000 µm GaAs, −600 V) and about 11 % on the In Kα line (500 µm GaAs, −900 V); simulated pixel response agreed with measurement; geometric calibration gave about 80 µm resolution (as stated).
+- stated-limitations: Low-flux laboratory conditions; contrast-agent phantoms rather than engineering materials.
+- follow-up: photon-counting-ct-element-discrimination-cdte_shibuya_2025; Medipix/Timepix collaboration papers on charge sharing (P1-07 leads).
+
+### prefilter-tube-voltage-optimisation-simulation_mueller_2021
+- cite: Müller, J.; Herold, F.; Schneider, T. (2021). Methode zur Optimierung der Bildqualität mittels Simulation geeigneter Röntgenparameter. DGZfP-Jahrestagung 2021, Poster 14.
+- title-orig: Methode zur Optimierung der Bildqualität mittels Simulation geeigneter Röntgenparameter
+- title-en: Method for optimising image quality by simulating suitable X-ray parameters
+- lang: de
+- type: conference
+- tier: T3 (abstract + poster)
+- copyright: OL:CC-BY-ND-4.0 (licence printed on the paper)
+- read-copy: https://jt2021.dgzfp.de/portals/jt2021/bb176/inhalt/p14.pdf (proceedings host; local: library/prefilter-tube-voltage-optimisation-simulation_mueller_2021.pdf and .txt)
+- found: 2026-11-11 WebSearch "maximale durchstrahlbare Wandstärke Stahl Aluminium Röhrenspannung Computertomographie Tabelle Dissertation pdf"
+- areas: P0-08, P1-04
+- summary: Authors employed by an X-ray system maker (allowed under § 4.3; only the method and physics are recorded). Chooses pre-filter material/thickness (in 0.5 mm steps, combinations of 2–3 materials) and tube voltage by simulation (BAM aRTist), using a quality function built from two criteria:
+  the beam-hardening "absorption ratio" (effective attenuation coefficient at the full penetrated length d divided by that at 1 % of d — 1 for no hardening) and the signal loss caused by the filter; the detector must stay in its linear range at a minimum signal level. Checked on an aluminium step wedge in simulation and experiment.
+- concepts: Vorfilter (pre-filter) and Röhrenspannung (tube voltage) selection; effective µ(z) along penetrated length as a beam-hardening measure (µ(d)/µ(0.01·d)); Signalverlust (signal loss, longer exposure) as cost; Durchstrahlung (penetrated thickness); scatter as cause of simulation–measurement differences.
+- materials/conditions: 200 µm-pitch flat panel; 20 mm Al with an optimal 0.5 mm steel filter in the example (as stated).
+- reported-results: Example filter/voltage options (as stated, examples not general limits): Inconel 718, 25 mm: Sn 4 mm + Mo 0.5 mm at 450 kV; steel, 30 mm: Pb 2 mm + Sn 2 mm at 450 kV; titanium, 40 mm: Sn 2.5 mm at 340 kV; aluminium, 60 mm: Mo 0.5 mm + Al 0.5 mm at 210 kV.
+- stated-limitations: Poster-level detail; simulated and real absorption ratios differ through scatter.
+- implementations-mentioned: aRTist (BAM; named only).
+- follow-up: digital-industrial-radiology-training-guidelines_iaea_2015 (radiographic kV–thickness chart); Dewulf 2022 penetration table (P0-08 digest).

@@ -1,7 +1,8 @@
 # P0-10 — Defect taxonomies by material and process — digest
 
-pass-state: snowball complete 2026-11-10
-progress: snowball pass finished with 28 new entries (67 in sources.md), 2 exclusions, about 15 access-blocked leads logged.
+pass-state: language-sweep complete 2026-11-11
+language-sweep: 26 new entries (93 in sources.md); 0 exclusions; ~10 access-blocked leads (see log). Languages: zh, ru, de, ja, pl, ko, cs/sk, it; pt, es, fr searched with no includable result.
+previous-pass: snowball complete 2026-11-10; snowball pass finished with 28 new entries (67 in sources.md), 2 exclusions, about 15 access-blocked leads logged.
 Services used in the snowball: OpenAlex (worked until its anonymous daily budget ran out, then HTTP 429), Crossref, ÚNMS SR API, NCBI efetch (PMC),
 J-STAGE, standards.nasa.gov, ecss.nl, IntechOpen, HAL, WebSearch/WebFetch.
 Seed pass: complete 2026-11-08 (39 entries).
@@ -46,9 +47,25 @@ Coverage by process after seed + snowball (slugs in sources.md):
   remain without any source; NASA-STD-5020 (threaded fastening) is the only lead.
 - Cross-process: NASA-STD-5009C, EN 1330-2, ASTM E1316 (seed).
 
-Thin processes, in rough order of thinness after this pass:
-mechanical assembly (none); foams (none); sheet forming and aluminium extrusion (none readable); thermal-spray coatings (standards only);
-investment casting (none); polymer powder bed fusion (leads only); machining subsurface damage (one blocked report); adhesive bonding acceptance (none).
+Language-sweep additions 2026-11-11 (slugs in sources.md, sections "Language sweep 2026-11-11"):
+- Casting: ISO/TR 16078:2013 (ISO cast-iron imperfection classification, newly found) and its Chinese MOD adoption GB/T 41972-2022; GB/T 45164-2024 investment-casting defect classification (first source for investment casting);
+  GB/T 29092-2012 Mg die-casting defect terms; GB/T 11346 / 46654 RT defect grading (Al, Ti castings); ISO 11971 / ISO 19959 visual testing via GB/T adoptions; MSS SP-55-2011 (12 surface types, graded photographs; via triolo 2022);
+  GOST 19200-80 (five groups, D/E/F equivalents); STN/ČSN 42 1240 (7 groups, 37 kinds, valid since 1965) and the Czech three-digit classes 100–700 (jakubec 2015, with group counts for British, CIATF, Soviet, Polish, Bulgarian schemes);
+  HPDC defect lists with cause matrices and casting duty groups 1Г–3Г (chechukha 2023, 2024, CC BY); fractured chill layer and double-layer defects in die castings (takemura 2011); MMC castings (gawdzinska 2018).
+- Welding: Chinese (GB/T 6417.1-2026 etc.), Japanese (JIS Z 3001-4:2013, definitions instead of ISO numbers) and German (meissner 2011, DVS 0703) renderings of ISO 6520-1/5817; DVS 2960 resistance-spot-weld imperfections (new joining process); GB/T 33214 / ISO 12932 laser-arc hybrid welds.
+- AM: VDI 3405 Blatt 2.8:2022 PBF-LB/M defect catalogue (structural, geometry, process-event classes; preview only); GB/T 44524-2024 AM porosity by CT; GB/T 42401-2023 laser-cladding quality levels; ГОСТ Р 58418-2019 AM feedstock defect classes, ГОСТ Р 58598-2019 NDT vs AM defects.
+- Rolling and extrusion of aluminium: GB/T 26492.1–.5-2011 (ingot, cast-rolled strip, sheet/strip, foil, tubes/bars/profiles/wire); ГОСТ 21014-2022 surface defects of steel products.
+- Sheet forming: GB/T 33217-2016 stamping burr height; six springback/shape-defect modes of a stamped S-rail (jung 2013, ko).
+- Polymer moulding: VDI 3822 Blatt 2.1.2:2024 injection-moulding processing defects (visual vs morphological), ГОСТ 24105-80 plastics-product defect terms; moulded seals visual imperfections (ISO 6194-5, ISO 16589-5 via GB/T).
+- Sintered and pressed powder products: ferrite and magnetic-powder core surface-irregularity limits (IEC 63093-1, IEC 63182-1 via GB/T); fine-ceramic macro-heterogeneity (ISO 18550 via GB/T 46779).
+- Foams: only cell-structure test standards (GB/T 12811-2025 mean cell size, GB/T 10799-2008 open/closed cells); no foam defect taxonomy found in zh, ru, pt, de.
+- Battery electrode manufacture (new process family): calendering defects in three classes, geometric / structural / mechanical (guenther 2023).
+- Electronics: GB/T 33772.1 (IEC 61193-1 defect registration on PCB assemblies).
+
+Thin processes, in rough order of thinness after the language sweep:
+mechanical assembly (still none; J-STAGE assembly-reliability papers unreadable, a German assembly-error thesis gave contents only); foams (cell-structure standards only);
+machining subsurface damage (none new); thermal-spray coatings (GB/Z 45463 porosity guidance title only); polymer powder bed fusion (leads only); adhesive bonding acceptance (none);
+investment casting and aluminium extrusion now have catalogue-level standards (GB/T 45164, GB/T 26492.5) but no readable text; sheet forming has one readable abstract-level source.
 
 Cross-cutting observations (documented, not judged):
 - Two layers recur in every process: a taxonomy layer and an acceptance layer. The B/C/D quality-level pattern of ISO 5817 recurs in ISO 10042, 13919, 18279
@@ -65,7 +82,9 @@ Cross-cutting observations (documented, not judged):
 - Some die-casting OEM porosity standards are said to be confidential (blondheim 2021 snippet), so published thresholds are rare.
 
 Open questions (documented, not answered):
-- Crosswalk between ISO 6520-1 numbering, ASTM casting categories, CIATF atlas groups and PN-85/H-83105 (no source yet).
+- Crosswalk between ISO 6520-1 numbering, ASTM casting categories, CIATF atlas groups and PN-85/H-83105: partly answered by group/defect counts in jakubec 2015 (CIATF 7 classes / 17 groups / 41 subgroups / 109 defects; ČSN 42 1240 7 groups / 37 kinds; Polish 5 groups / 64; Soviet 9 / 36; Bulgarian 8 groups), not a term-by-term map.
+- Whether ISO/TR 16078:2013 reuses the CIATF grouping (not confirmed by any read source).
+- National divergence: number-based classification (ISO 6520-1, GB/T 6417) vs definitions-only (JIS Z 3001-4).
 - Whether ISO 10110-18 grades map to any CT-measurable volumetric quantity; whether IEC 61191-6 criteria use void area % or diameter.
 - How EN 10228 quality classes and EN 10163 depth limits relate to volumetric indications.
 - What mechanical-assembly defect classes FAI programmes use (none found in literature or standards searched).
@@ -76,11 +95,11 @@ Leads noted for other areas (not searched here):
 - Proposed P0-13 (fracture-mechanics acceptance): MSFC-STD-3716 Class A crack-like defect treatment; Talreja chapter on effects of composite defects.
 - Proposed P0-14 (volumetric vs 2D acceptance): ISO 10110-18 (volumetric), IEC 61191-6 (X-ray, life-based), ECSS-Q-ST-70-60C (microsection-only).
 
-Saturation estimate: not saturated overall, but this snowball pass reached diminishing returns.
-Of the last ten distinct queries or snowball steps, about seven returned nothing new and relevant (OpenAlex forward cites of kato, hamano, quinn, ohashi;
-investment-casting, thermal-spray, foam, sheet-forming, glass-container and assembly queries; Crossref references of mehdikhani), i.e. under ~30 % new.
-Remaining gains are expected from the language sweeps (German VDG/DVS/VDI, Chinese GB/T, Russian GOST 19200, Polish PN, Japanese JIS) and gap fill
-on assembly, foams, sheet forming, extrusion and investment casting, and from human-fetched blocked items.
+Saturation estimate (after language sweep 2026-11-11): not saturated.
+Of the last ten distinct queries in the sweep, about five returned something new and relevant (VDI/DVS, ČSN, Czech thesis, Günther, polito), so above the 10 % threshold.
+The national standards catalogues (std.samr.gov.cn, Slovak portal) still give new process-specific standards; readable full texts remain rare outside open journals and thesis repositories.
+Expected further gains: gap fill on assembly, foams, machining and AFP (Falcó 2014 and TU Delft tow-gap thesis), human-fetched blocked items, and contents previews of DVS documents (dvs-media.eu).
+Previous estimate (snowball, 2026-11-10): diminishing returns, under ~30 % new in the last ten steps.
 
 ## Terminology (original-language terms collected)
 
@@ -101,6 +120,20 @@ on assembly, foams, sheet forming, extrusion and investment casting, and from hu
   flow-through defect, build anomaly, witness line, laminar defect, contained volume, resin void, wedge void, measling, crazing, smear, wicking, nail heading,
   hole-wall pull-away, pad lift, birdcaging, insulation gap, pinhole, bloating, slumping, sagging, macro porosity, dig, edge chip, striae, stones.
 - Slovak (portal scope texts): necelistvosti (discontinuities), nedokonalosti a chyby (imperfections and defects), optické a vizuálne chyby (optical and visual faults).
+- Chinese (language sweep): 缺陷 (defect), 缺欠 (imperfection, ISO sense), 分类及命名 (classification and designation), 质量分级 (quality levels), 缺陷分级 (defect grading), 熔模铸件 (investment casting),
+  压铸 (die casting), 铸铁件 (iron casting), 射线照相检测 (radiographic testing), 目视检测 (visual testing), 变形铝 (wrought aluminium), 铸锭 (ingot), 型材 (profile), 激光熔覆 (laser cladding), 孔隙率 (porosity),
+  冲压件毛刺 (stamping burr), 表面缺陷极限 (surface-irregularity limits), 外观缺陷 (appearance defect), 泡孔尺寸 (cell size), 开孔/闭孔 (open/closed cell), 低倍组织缺陷 (macrostructural defect).
+- Russian: дефект, несплошность (discontinuity), газовая пористость / раковина, усадочная раковина / пористость, рыхлота, горячая / холодная трещина, спай (cold shut), утяжина, облой (flash), недолив (misrun),
+  смещение полуформ (mismatch), коробление (warpage), критический / значительный / малозначительный дефект, явный / скрытый, исправимый / неисправимый, Ндп (deprecated synonym mark in GOST terminology).
+- German (language sweep): Fehler (VDI 3405-2.8 and ISO 6520-1 sense: unacceptable imperfection), Fehlerbild (defect pattern), Fehlerkatalog, Gefügefehler (structural defect), Einzelpore, Porennest, Randporosität, Bindefehler,
+  Treppenstufeneffekt, Schichtversatz, Konturüberhöhung, Prozessereignis; Ungänze; Schadensanalyse; augenscheinliche / morphologische Phänomene; Hauptgruppe; Einbrandkerbe, Wurzelrückfall, Durchbrand;
+  Elektrodenwelligkeit, Bandsäbel, Schichtablösung, Folienriss.
+- Japanese (language sweep): 溶接不完全部 (weld imperfection), 割れ, 空洞, 介在物, 融合不良・溶込不良, 形状不良; 破断チル層 (fractured chill layer), 二重乗り欠陥 (double-layer defect), 粒間腐食, めっき膨れ; 組立不良 (assembly defect), 組立信頼性 (assembly reliability).
+- Korean: 스프링백, 형상불량, 벽휨 (side-wall curl), 상부처짐 (ridge curl), 단면비틀림 / 축비틀림 (section / axial twist), 파단 (split), 주름 (wrinkle).
+- Polish (language sweep): odlew kompozytowy, nieciągłość, porowatość, rzadzizna (microshrinkage), wtrącenia niemetaliczne, W-kody (W-1xx shape, W-2xx surface) in PN-85/H-83105.
+- Czech / Slovak: vada odlitku, třída / skupina / druh vady, porušení (přerušení) souvislosti, dutiny, bubliny, bodliny, staženiny, struskovitost, zálupy, zjevná / skrytá, přípustná / nepřípustná / opravitelná / odstranitelná vada;
+  chyby odliatkov, názvoslovie a triedenie chýb (STN 42 1240).
+- Italian: getto di fusione, irregolarità superficiale, strappi a caldo, ritiro, inclusioni di sabbia, porosità da gas, venatura, coda di topo, riprese a freddo, croste, cappelletti.
 
 ## L2 topic digests
 
@@ -171,3 +204,17 @@ on assembly, foams, sheet forming, extrusion and investment casting, and from hu
   Potter 2008 and Belnoue 2017 (Bristol Pure behind Cloudflare), Thor 2020 waviness classification (OPUS Augsburg timeout, MDPI 403), Avitzur 1968 (PW),
   Valberg 2002 extrusion welds (PW), Le Saux 2010 elastomer defect population (PW), NADCA Product Specification Standards and Porosity Guidebook (PW).
 
+
+### Language sweep additions 2026-11-11 (grouped by layer)
+- Taxonomy documents: iso-tr-16078-cast-iron-casting-imperfections_iso_2013; gbt-casting-defect-classification-standards_sac; gost-19200-iron-steel-casting-defect-terms_gost_1980; stn-csn-42-1240-casting-defect-classification_unms_1965;
+  gbt-26492-wrought-aluminium-product-defects_sac; gost-defect-terminology-series_gost; vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022; vdi-3822-2-1-2-thermoplastic-processing-damage_vdi_2024; jis-z-3001-4-welding-imperfections_jsa_2013;
+  gbt-weld-imperfection-standards_sac; calendering-li-ion-electrode-defects_guenther_2023; s-rail-springback-mode-classification_jung_2013.
+- Acceptance documents: gbt-casting-radiographic-visual-defect-levels_sac; mss-sp-55-steel-castings-visual-surface-irregularities_mss_2011 (graded photographs); gbt-42401-laser-cladding-imperfection-quality-levels_sac; dvs-weld-imperfection-guidance_dvs (DVS 0703 limits);
+  gbt-other-process-defect-standards_sac (surface-irregularity limits for cores, stamping burr height).
+- Cause-linked lists and industrial practice: hpdc-defects-gas-prevention_chechukha_2023 and hpdc-casting-defects-prevention_chechukha_2024 (cause matrices, duty groups); die-casting-defect-cases_takemura_2011;
+  casting-defects-classification-pumps_triolo_2022 (sub-classes under SP-55 with causes); steel-casting-defects-classification_jakubec_2015 (history and crosswalk counts); sichtpruefung-schweissverbindungen-bewertung_meissner_2011.
+- CT-related: gbt-44524-am-metal-porosity-ct_sac (CT porosity method for AM metal parts); mmc-casting-quality-material-factors_gawdzinska_2018 (CT porosity map of MMC casting).
+- Quantities without a defect vocabulary: gbt-rigid-foam-cell-structure-standards_sac (cell size, open/closed cells).
+- Recurring patterns seen in the sweep (documented, not judged): defect classes split by visibility (explicit/hidden in ru, cs; visual/morphological in VDI 3822; surface-only scope in SP-55);
+  acceptability kept out of the taxonomy (VDI 3405-2.8 explicitly; JIS Z 3001-4 as a definitions standard) versus combined taxonomy-plus-acceptance documents (SP-55, GB/T defect-grading standards);
+  several sources state that acceptance thresholds are company know-how or not published (guenther 2023 for electrodes; chechukha 2023 links them to drawing-specified tests per duty group).

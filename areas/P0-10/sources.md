@@ -1037,3 +1037,507 @@
 - source-of-info: https://normy.normoff.gov.sk/norma/109547/ (API record)
 - purchase: national standards bodies; checked 2026-11-10
 - found: 2026-11-10 ÚNMS SR API "843-6" (seed lead from quinn_2026 follow-up)
+
+## Language sweep 2026-11-11 — Chinese national standards (GB/T)
+
+Catalogue facts below come from the official platform std.samr.gov.cn (search and detail pages; English titles and adoption statements as shown there).
+No GB/T text was read; all are PW. Chinese terms: 缺陷 (defect), 缺欠 (imperfection, used in the welding standards that adopt ISO), 分类及命名 (classification and designation),
+质量分级 (quality levels), 缺陷分级 (defect grading), 射线照相检测 (radiographic testing), 目视检测 (visual testing), 术语 (terminology).
+
+### iso-tr-16078-cast-iron-casting-imperfections_iso_2013
+- cite: ISO/TR 16078:2013 Cast irons — Classification and designation of casting imperfections (edition 1, 82 pages, ISO/TC 25, ICS 77.080.10; status: current, confirmed 2018)
+- copyright: PW
+- scope: Technical report that names and defines casting imperfection types, with explanations and illustrations, so that foundries and customers use one vocabulary.
+  Written mainly for iron castings made in sand moulds, but stated to be usable for other cast materials and other casting techniques.
+  The grouping scheme itself was not visible in the public snippets (the CIATF atlas, rowley 1974, is the likely predecessor; this link is not confirmed by a source).
+- governs: casting defect taxonomy (names, designations, definitions); no acceptance levels stated.
+- related: GB/T 41972-2022 铸铁件 铸造缺陷分类及命名 (Cast irons — Classification and designation of casting imperfections) is a modified adoption (MOD) of this TR
+  (TC54, published 2022-10-12); BS ISO/TR 16078 identical; international-atlas-casting-defects_rowley_1974; open-atlas-defects-cast-iron_sika_2020.
+- source-of-info: https://std.samr.gov.cn/gb/search/gbDetailed?id=EB58F4DA918EB2A2E05397BE0A0A7D33 (adoption statement); WebSearch snippets of iso.org/standard/55633 and BSI Knowledge (2026-11-11)
+- purchase: ISO and national stores (price not checked)
+- found: 2026-11-11 std.samr.gov.cn adoption statement of GB/T 41972-2022
+- areas: P0-10
+- importance: the only international (ISO) casting-defect classification found so far; not previously in the corpus.
+
+### gbt-casting-defect-classification-standards_sac
+- cite: Standardization Administration of China (SAC). Series entry: GB/T 5611-2017 铸造术语 (Foundry terminology); GB/T 41972-2022 铸铁件 铸造缺陷分类及命名
+  (Cast irons — Classification and designation of casting imperfections; MOD ISO/TR 16078:2013); GB/T 45164-2024 熔模铸件缺陷分类及命名
+  (Classification and designation of defects in investment castings; published 2024-12-31, in force 2025-07-01; national, no adoption stated; plan 20230693-T-469);
+  GB/T 29092-2012 镁及镁合金压铸缺陷术语 (Magnesium and magnesium alloy — terms and definitions of die-casting defects; TC243 non-ferrous metals; in force 2013-10-01). All current.
+- title-orig: 铸造术语; 铸铁件 铸造缺陷分类及命名; 熔模铸件缺陷分类及命名; 镁及镁合金压铸缺陷术语
+- lang: zh
+- copyright: PW
+- scope: national foundry vocabulary plus three defect classification/terminology standards, one each for iron castings (sand moulds, from the ISO TR),
+  investment castings (written by the investment-casting subcommittee TC54/SC5 with aerospace and automotive foundries and universities) and magnesium die castings.
+  Contents (classes, definitions) not visible on the platform.
+- governs: casting defect vocabulary by casting process (sand, investment, high-pressure die casting).
+- related: GB/T 45167-2024 (investment castings, visual testing) is listed by the platform as a related standard of GB/T 45164; iso-tr-16078-cast-iron-casting-imperfections_iso_2013.
+- source-of-info: https://std.samr.gov.cn/gb/search/gbDetailed?id=2AD02706395C091BE06397BE0A0A2D62 (GB/T 45164); id=EB58F4DA918EB2A2E05397BE0A0A7D33 (41972); id=71F772D7E6E9D3A7E05397BE0A0AB82A (29092); id=71F772D8285FD3A7E05397BE0A0AB82A (5611)
+- found: 2026-11-11 std.samr.gov.cn gbQueryPage "缺陷", "铸造术语"
+- areas: P0-10
+- importance: GB/T 45164-2024 is the first investment-casting defect classification found by this area (investment casting was a listed gap);
+  GB/T 29092-2012 is a die-casting defect vocabulary.
+
+### gbt-casting-radiographic-visual-defect-levels_sac
+- cite: SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分级 (Radiographic testing for aluminium alloy castings — Defect levels; in force 2018-08-01);
+  GB/T 46654-2025 钛合金铸件射线照相检测 缺陷分级 (Radiographic testing for titanium alloy castings — Defect levels; published 2025-10-31, in force 2026-05-01);
+  GB/T 39428-2020 砂型铸钢件 表面质量目视检测方法 (Steel castings by sand casting — Visual examination of surface quality; MOD ISO 11971:2020);
+  GB/T 45167-2024 熔模铸钢件、镍合金铸件和钴合金铸件 表面质量目视检测方法 (Steel, nickel-alloy and cobalt-alloy investment castings — Visual testing of surface quality; MOD ISO 19959:2020). All TC54, current.
+- title-orig: as above
+- lang: zh
+- copyright: PW
+- scope: acceptance-layer standards for castings: defect grading (缺陷分级) on radiographs for Al and Ti alloy castings, and visual surface-quality testing for sand and investment castings
+  (the ISO originals ISO 11971 and ISO 19959 are not otherwise in the corpus). Grade definitions not visible.
+- governs: severity grading of internal casting defects in 2D radiographs; surface acceptance of castings.
+- related: astm-e505-e155-light-alloy-casting-radiographs_astm_2022 (ASTM reference radiographs for light alloys, designation-only); en-12681-founding-radiographic-testing_cen_2017;
+  ISO 11971:2020 and ISO 19959:2020 (visual testing of castings; not checked further).
+- source-of-info: std.samr.gov.cn gbDetailed ids 71F772D82EC9D3A7E05397BE0A0AB82A, 42BA7D06A247E936E06397BE0A0ACDC9, B4C25880C3941CB3E05397BE0A0A92D0, 2AD027063975091BE06397BE0A0A2D62
+- found: 2026-11-11 std.samr.gov.cn gbQueryPage "铸件 缺陷", "铸钢件"
+- areas: P0-10, P0-14
+
+### gbt-weld-imperfection-standards_sac
+- cite: SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊
+  (Welding and allied processes — Classification of geometric imperfections in metallic materials — Part 1: Fusion welding; MOD ISO 6520-1:2007; published 2026-10-30, in force 2027-05-01);
+  GB/T 6417.2-2005 (pressure welding, IDT ISO 6520-2:2001); GB/T 19418-2003 (arc-welded steel quality levels, IDT ISO 5817:1992);
+  GB/T 22087-2008 and GB/T 22087-2026 (arc-welded aluminium quality levels; the 2026 edition IDT ISO 10042:2018, in force 2027-04-01);
+  GB/T 22085.1/.2-2008 (electron and laser beam welds, steel and aluminium; part 1 IDT ISO 13919-1:1996);
+  GB/T 33214-2016 (laser-arc hybrid welds of steel, nickel and nickel alloys — quality levels; MOD ISO 12932:2013); GB/T 33219-2016 硬钎焊接头缺欠 (Imperfections in brazed joints; MOD ISO 18279:2003).
+- lang: zh
+- copyright: PW
+- scope: Chinese adoptions of the ISO weld-imperfection classification and quality-level chain; the term 缺欠 (imperfection) is used for the ISO "imperfection", distinct from 缺陷 (defect).
+  The 1986 predecessor GB/T 6417-1986 金属熔化焊焊缝缺陷分类及说明 (withdrawn) used 缺陷.
+- governs: weld imperfection taxonomy and B/C/D quality levels (Chinese equivalents).
+- related: iso-6520-1-fusion-weld-imperfections_iso_2007, iso-5817-weld-quality-levels_iso_2023, iso-10042-aluminium-weld-quality-levels_iso_2018, iso-13919-beam-weld-quality-levels_iso_2019,
+  iso-18279-brazed-joint-imperfections_iso_2023; ISO 12932:2013 (laser-arc hybrid welds; not otherwise in the corpus).
+- source-of-info: std.samr.gov.cn gbDetailed ids 5F6AFB193DA87748E06397BE0A0A0B47, 71F772D78573D3A7E05397BE0A0AB82A, 71F772D771E8D3A7E05397BE0A0AB82A, 5CB12E0EFAD22034E06397BE0A0A34FB,
+  71F772D77B3ED3A7E05397BE0A0AB82A, 71F772D816B7D3A7E05397BE0A0AB82A, 71F772D8179AD3A7E05397BE0A0AB82A
+- found: 2026-11-11 std.samr.gov.cn gbQueryPage "缺欠"
+- areas: P0-10
+
+### gbt-26492-wrought-aluminium-product-defects_sac
+- cite: SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all published 2011-05-12, in force 2012-02-01, current:
+  Part 1 铸锭缺陷 (ingots); Part 2 铸轧带材缺陷 (roll-cast strip); Part 3 板、带缺陷 (plates, sheets and strips); Part 4 铝箔缺陷 (foils);
+  Part 5 管材、棒材、型材、线材缺陷 (tubes, rods/bars, profiles, wires).
+- title-orig: 变形铝及铝合金铸锭及加工产品缺陷
+- lang: zh
+- copyright: PW
+- scope: national defect vocabulary for the whole wrought-aluminium chain, from DC-cast ingot through rolling (sheet, strip, foil) to extrusion and drawing (tubes, bars, profiles, wire).
+  No international adoption is stated. Defect lists not visible on the platform.
+- governs: defect names and definitions for rolled and extruded aluminium products.
+- related: en-10163-hot-rolled-surface-discontinuities_cen_2004 (steel); GB/T 26296-2010 (defects of anodic oxide and organic polymer coatings on aluminium, see gbt-other-process-defect-standards_sac).
+- source-of-info: std.samr.gov.cn gbDetailed ids 71F772D7DE33D3A7E05397BE0A0AB82A, 71F772D80400D3A7E05397BE0A0AB82A, 71F772D7DE34D3A7E05397BE0A0AB82A, 71F772D7DE35D3A7E05397BE0A0AB82A, 71F772D7DE84D3A7E05397BE0A0AB82A
+- found: 2026-11-11 std.samr.gov.cn gbQueryPage "缺陷"
+- areas: P0-10
+- importance: first standard found that classifies defects of aluminium extrusions (profiles, tubes) and of rolled sheet; both were listed gaps.
+
+### gbt-42401-laser-cladding-imperfection-quality-levels_sac
+- cite: SAC. GB/T 42401-2023 激光熔覆修复 缺陷质量分级 (Laser cladding repairing — Quality levels for imperfections), published and in force 2023-03-17, CCS J39, current.
+- title-orig: 激光熔覆修复 缺陷质量分级
+- lang: zh
+- copyright: PW
+- scope: quality levels for imperfections in laser-cladding repairs (a directed-energy-deposition-like process); national, no adoption stated. Contents not visible.
+- governs: acceptance levels for laser-cladded (DED-type) deposits.
+- related: GB/T 43615-2023 增材制造 定向能量沉积金属成形件超声检测方法 (AM — ultrasonic testing of DED metal parts), seen in the same catalogue search.
+- source-of-info: https://std.samr.gov.cn/gb/search/gbDetailed?id=F7892066109DB223E05397BE0A0AE533
+- found: 2026-11-11 std.samr.gov.cn gbQueryPage "缺陷"
+- areas: P0-10
+
+### gbt-44524-am-metal-porosity-ct_sac
+- cite: SAC. GB/T 44524-2024 增材制造 金属制件孔隙率 工业计算机层析成像（CT）检测方法 (Additive manufacturing — Porosity of metal parts — Industrial computed tomography (CT) testing method),
+  published and in force 2024-09-29, CCS H26, current.
+- title-orig: 增材制造 金属制件孔隙率 工业计算机层析成像（CT）检测方法
+- lang: zh
+- copyright: PW
+- scope: national CT test method for porosity of metal AM parts; no adoption stated. Contents not visible.
+- governs: CT measurement of porosity in metal AM parts (the defect quantity named by nasa-std-6030 examples).
+- related: GB/T 48559-2026 (CT dimensional measurement of PBF metal parts; held in P0-04); GB/Z 45463-2025 热喷涂涂层孔隙率的测定 (Determination of porosity of thermal-sprayed coatings, guidance document, seen in the same search);
+  GB/T 43101-2023 (metallic and other inorganic coatings — definitions and conventions concerning porosity).
+- source-of-info: https://std.samr.gov.cn/gb/search/gbDetailed?id=234D7936AC06E194E06397BE0A0AA0A9
+- found: 2026-11-11 std.samr.gov.cn gbQueryPage "孔隙率"
+- areas: P0-10, P0-07
+
+### gbt-other-process-defect-standards_sac
+- cite: SAC. Series entry of defect standards for thin processes (all current; catalogue facts only):
+  GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national);
+  GB/T 44069.1-2026 铁氧体磁心 尺寸和表面缺陷极限导则 第1部分：总规范 (Ferrite cores — dimensions and limits of surface irregularities — general specification; MOD IEC 63093-1:2020; with many core-shape parts, older series GB/T 9634);
+  GB/T 48071.1-2026 磁粉心 尺寸和表面缺陷极限导则 (Magnetic powder cores — limits of surface irregularities; IDT IEC 63182-1:2020);
+  GB/T 13871.5-2015 (rotary shaft lip seals with elastomeric elements — identification of visual imperfections; IDT ISO 6194-5:2008);
+  GB/T 21283.5-2008 (lip seals with thermoplastic elements — visual imperfections; IDT ISO 16589-5:2001);
+  GB/T 3303-2018 日用陶瓷器缺陷术语 (Terminology of defects for domestic ceramics; national); GB/T 46779-2025 精细陶瓷 微观结构中的低倍组织缺陷测试方法 (Fine ceramics — macro-heterogeneity in microstructure; MOD ISO 18550:2016);
+  GB/T 35599-2017 仪器用玻璃及其制品的外观缺陷术语 (Laboratory glass and glassware — appearance defect terms);
+  GB/T 26296-2010 铝及铝合金阳极氧化膜和有机聚合物涂层缺陷 (Defects for anodic oxide and organic polymer coatings on aluminium);
+  GB/T 1979-2025 结构钢低倍组织缺陷评定 酸浸法和超声检测法 (Evaluation of macrostructural defects in structural steels — acid etching and ultrasonic methods);
+  GB/T 33772.1-2017 (Registration and analysis of defects on printed board assemblies; MOD IEC 61193-1:2001);
+  GB/T 15757-2002 (GPS surface imperfections; equivalent to ISO 8785:1998); GB/T 5779.1/.2/.3-2000 (fastener surface discontinuities; IDT ISO 6157-1 etc.).
+- lang: zh
+- copyright: PW
+- scope: defect vocabularies or limits for sheet-metal stamping (burr height), sintered ferrite and pressed powder cores (surface irregularity limits: a sintered-powder product family), moulded elastomer and thermoplastic seals
+  (visual imperfections), ceramics (domestic ware defect terms; macro-heterogeneity of fine ceramics), glassware, anodised and organic coatings, steel macrostructure, and PCB assemblies (defect registration).
+  Contents not visible.
+- governs: per-product-family defect names and limits; many are adoptions of ISO or IEC standards not otherwise in the corpus (IEC 63093-1, IEC 63182-1, ISO 6194-5, ISO 16589-5, ISO 18550, IEC 61193-1).
+- related: iso-8785-surface-imperfections_iso_1998; iso-6157-fastener-surface-discontinuities_iso_1988; burr-classification-face-milling_hashimura_1999.
+- source-of-info: std.samr.gov.cn gbDetailed ids 71F772D8177FD3A7E05397BE0A0AB82A, 5CB12E0EFBD82034E06397BE0A0A34FB, 5A13050B02E2303FE06397BE0A0ADA7D, 71F772D80FCFD3A7E05397BE0A0AB82A, 71F772D76D28D3A7E05397BE0A0AB82A,
+  71F772D8273DD3A7E05397BE0A0AB82A, 4507EFE13D60CB6AE06397BE0A0A601F, 71F772D8236DD3A7E05397BE0A0AB82A, 71F772D7D9DFD3A7E05397BE0A0AB82A, 3DBA2132868B0D16E06397BE0A0A8119,
+  71F772D81EA3D3A7E05397BE0A0AB82A, 71F772D79A57D3A7E05397BE0A0AB82A, 71F772D7825DD3A7E05397BE0A0AB82A
+- found: 2026-11-11 std.samr.gov.cn gbQueryPage "缺陷", "冲压件", "印制板"
+- areas: P0-10
+- importance: first sources for stamping burrs, sintered magnetic cores and moulded seals (elastomer and thermoplastic) as defect-limit documents.
+
+## Language sweep 2026-11-11 — Russian-language sources (Belarus, Russia)
+
+### hpdc-defects-gas-prevention_chechukha_2023
+- cite: Chechukha, V.I.; Sadokha, M.A. (2023). Defects in high-pressure die casting and measures to prevent gas defects. Foundry Production and Metallurgy (Lit'e i metallurgiya) 2023(4):16–24. doi:10.21122/1683-6065-2023-4-16-24
+- title-orig: Дефекты при литье под высоким давлением и меры предупреждения газовых дефектов
+- lang: ru
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://lim.bntu.by/jour/article/download/3621/3519 (publisher version)
+- found: 2026-11-11 WebSearch "Литье и металлургия классификация дефектов отливок ГОСТ 19200 пять групп"
+- areas: P0-10, P0-13
+- summary: Industrial (Belarusian optics-plant foundry) account of defects in aluminium high-pressure die castings.
+  Defines a defect as any single nonconformity to the normative documentation and classifies defects three ways: by consequence (critical, major, minor),
+  by visibility (explicit vs hidden; hidden ones need special means), and by correctability (correctable vs not); also internal vs external scrap by where they are found.
+  Gives a three-group casting classification by duty (1Г non-critical, 2Г critical under static load, 3Г especially critical under cyclic load) from the Belarusian standard STB 1256-2001,
+  with the inspection set per group (visual, chemistry, dimensions, mechanical properties, and drawing-specified special tests such as macrostructure, leak tightness, radiography).
+  Lists HPDC defects in three groups (discontinuities in the casting body; surface defects; geometric nonconformities) and reports a defect-frequency breakdown from plant data.
+- concepts: дефект (defect); критический / значительный / малозначительный (critical / major / minor); явный / скрытый (explicit / hidden); исправимый / неисправимый (correctable / not);
+  несплошность в теле отливки (discontinuity in the casting body); газовая пористость, газовые раковины (gas porosity, gas cavities); неметаллические включения (non-metallic inclusions);
+  шлаковая раковина (slag cavity); усадочные раковины, усадочная пористость (shrinkage cavities, shrinkage porosity); рыхлота (looseness, dispersed shrinkage); горячая / холодная трещина (hot / cold crack);
+  спай потоков металла (cold shut, flow-front weld); утяжина (sink, draw); облой (flash); расслоение стенки (wall lamination); пятнистая / узорчатая поверхность (spotted / patterned surface);
+  волосовидные наплывы (hairline fins); наплыв от эрозионного повреждения формы (die-erosion build-up); задиры (scoring/drag marks); недолив (misrun); смещение полуформ (mismatch of die halves);
+  разностенность (wall-thickness variation); непролитие отверстий (unfilled holes, broken cores); коробление (warpage); несоответствие размеров (dimensional nonconformity).
+- materials/conditions: aluminium alloy HPDC castings for leak-tight housings (brake-system and gas-meter parts).
+- reported-results: gas porosity and gas cavities stated as 66 % of detected scrap, cold shuts 24 % (the main cause of leak-test failures); normative unavoidable losses for defects found in machining stated as 1.2–3.6 %, in leak testing 0.3–0.5 %.
+- stated-limitations: single-plant data; many defects are said to be found only in machining or by destructive testing.
+- follow-up: STB 1256-2001 (Belarus, aluminium alloy castings, general specifications; casting groups 1Г–3Г); Volochko & Sadokha 2011 monograph (aluminium casting).
+- importance-note: one of the few sources linking defect classes to the inspection set required by casting duty group; states that many HPDC defects are hidden until machining.
+
+### hpdc-casting-defects-prevention_chechukha_2024
+- cite: Chechukha, V.I.; Sadokha, M.A. (2024). Defects in castings during high-pressure casting and measures to prevent their formation. Foundry Production and Metallurgy 2024(1):26–31. doi:10.21122/1683-6065-2024-1-26-31
+- title-orig: Дефекты в отливках при литье под высоким давлением и меры по предотвращению их образования
+- lang: ru
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://lim.bntu.by/jour/article/download/3652/3546 (publisher version)
+- found: 2026-11-11 WebSearch (same query as hpdc-defects-gas-prevention_chechukha_2023)
+- areas: P0-10
+- summary: Companion paper: a numbered list of 23 characteristic HPDC defects of aluminium alloys in the same three groups (1 discontinuities, 2 surface, 3 geometry),
+  cross-tabulated against causes in four families (machine settings such as specific pressure and plunger speeds; die condition and temperature; release-agent application; melt preparation and temperature).
+  Notes that one defect type can arise from several causes and one cause can produce several defects (e.g. low specific pressure linked to six discontinuity types, high melt temperature to seven).
+- concepts: same defect terms as the 2023 paper; удельное давление прессования (specific casting pressure); скорость холостого хода (slow-shot/first-phase speed); разделительная смазка (die release agent); пресс-форма (die).
+- materials/conditions: aluminium alloy HPDC.
+- follow-up: STB 1256-2001.
+
+### gost-19200-iron-steel-casting-defect-terms_gost_1980
+- cite: ГОСТ 19200-80 Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); interstate standard, in force since 1981-07-01, reissued 2004;
+  status "current" in Russian catalogue snippets; a draft Ukrainian national standard (DSTU) was prepared around 2019 to replace it in Ukraine.
+- title-orig: Отливки из чугуна и стали. Термины и определения дефектов
+- lang: ru
+- copyright: PW (official text not reachable: Russian standards portals gave no connection or dynamic empty pages; full-text copies on aggregator sites not used)
+- scope: Terminology standard for defects of iron and steel castings: one standardised term per concept with deprecated synonyms (Ндп) listed, and foreign equivalents in German, English and French.
+  According to secondary sources (a BNTU article and a Kharkiv teaching manual, seen as search snippets only), the defects are arranged in five groups —
+  geometric defects (несоответствие по геометрии), surface defects (дефекты поверхности), discontinuities in the casting body (несплошности в теле отливки),
+  inclusions (включения) and defects of the metal structure (дефекты структуры) — with about 50 defect kinds; one other snippet says four groups (not resolved).
+- governs: casting defect taxonomy in the Russian/CIS tradition; the same three main groups recur in the Belarusian HPDC list (hpdc-defects-gas-prevention_chechukha_2023).
+- related: PN-85/H-83105 (Polish), ISO/TR 16078:2013 (iso-tr-16078-cast-iron-casting-imperfections_iso_2013), CIATF atlas (international-atlas-casting-defects_rowley_1974).
+- source-of-info: WebSearch snippets 2026-11-11 (stroyinf.ru catalogue, rep.bntu.by, web.kpi.kharkov.ua manual, ptima.nas.gov.ua draft DSTU); none of the full texts read
+- found: 2026-11-11 WebSearch "ГОСТ 19200-80 Отливки из чугуна и стали. Термины и определения дефектов"
+- areas: P0-10
+- importance: base casting-defect vocabulary for the CIS region with multilingual equivalents; candidate for MANUAL_DOWNLOADS via an official seller.
+
+### gost-defect-terminology-series_gost
+- cite: Series entry of Russian/interstate defect standards (from search snippets; texts not read):
+  ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхности. Термины и определения (Steel and alloy metal products — Surface defects — Terms and definitions; in force 2022-09-01; replaces ГОСТ 21014-88 Прокат черных металлов. Термины и определения дефектов поверхности, which also covered hot-rolled and forged bars);
+  ГОСТ 24105-80 Изделия из пластмасс. Термины и определения дефектов (Plastics products — Terms and definitions of defects; in force 1980-07-01; defects visible to the naked eye in moulded/formed plastics products; not for sheets under 1 mm);
+  ГОСТ Р 58418-2019 Аддитивные технологии. Металлические порошки и проволоки. Виды дефектов. Классификация, термины и определения (AM — Metal powders and wires — Types of defects — Classification, terms and definitions; in force 2019-10-01);
+  ГОСТ Р 58598-2019 Аддитивные технологии. Виды и методы неразрушающего контроля изделий (AM — Types and methods of NDT of products; contains a table of NDT methods and defects per material; terms from ГОСТ Р 56542);
+  ГОСТ Р 57558-2017 (identical to ISO/ASTM 52900:2015, AM terminology).
+- lang: ru
+- copyright: PW
+- scope: national defect vocabularies for rolled and forged steel products (surface), moulded plastics products, and AM feedstock (powder and wire defects), plus a mapping of NDT methods to AM defects.
+- governs: defect names and definitions per process family (rolling/forging, plastics moulding, AM feedstock); NDT method selection for AM parts.
+- related: en-10163-hot-rolled-surface-discontinuities_cen_2004; gbt-26492-wrought-aluminium-product-defects_sac; iso-astm-52900-am-vocabulary_iso_2021; injection-molding-defects-introduction_kato_2024.
+- source-of-info: WebSearch snippets 2026-11-11 (gostinfo.ru catalogue titles, stroyinf.ru, pravo.ppt.ru order text, normacs.info); gostinfo.ru record pages load their data dynamically (empty fields in static HTML)
+- found: 2026-11-11 WebSearch "ГОСТ Термины и определения дефектов изделия из пластмасс ГОСТ 24105 прокат ГОСТ 21014 поковки"; "ГОСТ Р аддитивные технологии дефекты изделий классификация термины"
+- areas: P0-10
+- importance: ГОСТ 24105-80 is the only standard found so far that is a dedicated defect vocabulary for moulded plastics products; ГОСТ Р 58418-2019 is the only feedstock-defect classification found for AM.
+
+## Language sweep 2026-11-11 — German guidance (VDI, VDG/BDG, DVS)
+
+### vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022
+- cite: VDI 3405 Blatt 2.8:2022-12 Additive Fertigungsverfahren — Pulverbettbasiertes Schmelzen von Metall mittels Laserstrahl (PBF-LB/M) — Fehlerkatalog — Fehlerbilder beim Laser-Strahlschmelzen
+  (Additive manufacturing processes — Powder bed fusion of metal with laser beam (PBF-LB/M) — Defect catalogue — Defect images during laser beam melting); German/English, 64 pages, ICS 25.030;
+  VDI-Fachausschuss FA 105.2 AM – Metalle (VDI-GPL); former edition 2021-05 draft (German only); status: current.
+- title-orig: Fehlerkatalog — Fehlerbilder beim Laser-Strahlschmelzen
+- lang: de (bilingual de/en)
+- copyright: PW (all rights reserved; the preview states that reproduction, even for internal use, is not permitted; read only the free contents preview and the free VDI press release, per § 4.4)
+- scope: catalogue of defects and process events in PBF-LB/M, each described, illustrated with example images, categorised, and given causes and reduction measures where known;
+  names a preferred term per defect type plus other common German and English terms. Explicitly does not evaluate acceptability, departing from DIN EN ISO 6520-1 where "Fehler" (defect)
+  means an unacceptable imperfection ("unzulässige Unregelmäßigkeit"); does not claim completeness; data errors are excluded.
+  Structure from the contents preview: 5 overview; 6 structural defects (Gefügefehler: single pore, clustered porosity, surface/edge porosity, lack of fusion, delamination, crack,
+  ceramic inclusion, particle inclusion, other inclusion, segregation); 7 geometry defects (distortion, stair-step effect, deviating wall thickness, rough surface, discolouration, layer shift);
+  8 process events (balling, non-uniform coating/recoating, contour superelevation, traces of the part contour on the laser window, unstable melt pool/process glow);
+  9 other process irregularities and possible consequences (process interruptions, protective gas flow, oxygen content).
+- governs: PBF-LB/M defect vocabulary (taxonomy layer only, no acceptance).
+- related: iso-astm-tr-52905-am-defect-detection_iso_2023; msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017; nasa-std-6030-am-requirements-spaceflight_nasa_2021; iso-6520-1-fusion-weld-imperfections_iso_2007 (definition contrast).
+- source-of-info: https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdi-3405-blatt-28-additive-manufacturing-processes-powder-bed-fusion-of-metal-with-laser-beam-pbf-lbm-defect-catalogue-defect-images-during-laser-beam-melting (Kurzreferat);
+  contents preview https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/richtlinien/inhaltsverzeichnisse/3365472.pdf (page 1 OCR'd, deu+eng); VDI press release May 2021 https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/ueber_uns/fachgesellschaften/GPL/dateien/Fehlerbilder-beim-Laser-Strahlschmelzen.pdf
+- purchase: DIN Media / VDI, 158.10 EUR incl. VAT (VDI page, 2026-11-11); draft was 108.40 EUR (2021 press release)
+- found: 2026-11-11 WebSearch "VDI 3405 Blatt 2.8 Fehlerkatalog Fehlerbilder Laser-Strahlschmelzen"
+- areas: P0-10
+- importance: the most granular published PBF-LB/M defect taxonomy found so far (21 named defect/event types in three classes plus process irregularities); bilingual terms.
+
+### vdi-3822-2-1-2-thermoplastic-processing-damage_vdi_2024
+- cite: VDI 3822 Blatt 2.1.2:2024-06 Schadensanalyse — Schäden an thermoplastischen Kunststoffprodukten durch fehlerhafte Verarbeitung
+  (Failure analysis — Defects of thermoplastic products made of plastics caused by faulty processing); German/English; ICS 03.100.40, 83.080.20; VDI-GME; former edition 2012-01; status: current.
+- title-orig: Schadensanalyse — Schäden an thermoplastischen Kunststoffprodukten durch fehlerhafte Verarbeitung
+- lang: de (bilingual de/en)
+- copyright: PW (preview states reproduction, even for internal use, is not permitted; only the free contents preview was read, § 4.4)
+- scope: failure-analysis guideline limited to defects originating in injection moulding (Spritzgießen), including processing defects that lead to failure only under critical service conditions;
+  describes the processing quality of components and the defects and their triggers, as a guide for failure analysts, who must judge each processing defect's relevance to the failure.
+  The defects are split into visually observable phenomena (augenscheinliche Phänomene) and morphological phenomena (morphologische Phänomene), followed by a figure section.
+  The series structure is itself a cause-based taxonomy: before use — faulty design (2.1.1), faulty processing (2.1.2), unfavourable material choice and material defects (2.1.3);
+  during use — mechanical (2.1.4), thermal (2.1.5), tribological (2.1.6), chemical/media (2.1.7), weathering (2.1.8) and microbial (2.1.9) stress; analysis methods (2.1.10); all valid only with the umbrella VDI 3822.
+  The introduction states that very similar damage patterns can come from different causes, so a matching phenomenon does not identify the cause.
+- governs: vocabulary and description of injection-moulding processing defects in thermoplastic parts (failure-analysis view, no acceptance levels).
+- related: injection-molding-defects-introduction_kato_2024; void-generation-injection-molded-pom_hamano_2023; gost-defect-terminology-series_gost (ГОСТ 24105-80); VDI 3822 Blatt 2.1.3:2024-06 (material choice and material defects; contents preview 3510888.pdf).
+- source-of-info: contents preview https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/richtlinien/inhaltsverzeichnisse/3510887.pdf (2 pages; page 1 OCR'd); DIN Media record https://dinmedia.de/en/technical-rule/vdi-3822-blatt-2-1-3/375473806 (2.1.3, seen in search)
+- found: 2026-11-11 WebSearch "VDI 3822 Blatt 2.1.3 Schäden an thermoplastischen Kunststoffprodukten durch fehlerhafte Verarbeitung"
+- areas: P0-10
+- importance: German guideline that treats injection-moulding defects of thermoplastic parts as a class distinct from material and design causes; visual vs morphological split.
+
+### sichtpruefung-schweissverbindungen-bewertung_meissner_2011
+- cite: Meißner, J. (2011). Sichtprüfung von Schweißverbindungen und deren fachgerechte Bewertung (Visual testing of welded joints and their proper assessment). 2. Fachseminar Optische Prüf- und Messverfahren, DGZfP, lecture V09, 16 pp.
+- title-orig: Sichtprüfung von Schweißverbindungen und deren fachgerechte Bewertung
+- lang: de
+- type: conference
+- tier: T3
+- copyright: OL:CC-BY-3.0-DE
+- read-copy: https://seminare.dgzfp.de/Portals/opm2011/BB/v09.pdf (DGZfP seminar proceedings)
+- found: 2026-11-11 WebSearch "DVS Merkblatt Unregelmäßigkeiten Bewertungsgruppen ..."
+- areas: P0-10
+- summary: Training lecture (SLV Duisburg) on visual testing of welds before, during and after welding (DIN EN ISO 17637), on the DIN EN ISO 6520-1 classification and on assessment against DIN EN ISO 5817 quality levels.
+  Lists the six ISO 6520-1 main groups in German with selected reference numbers per crack location, and gives typical causes per group, pointing to DVS-Merkblatt 0703 for causes and remedies.
+  Illustrates defective joint preparation and assembly as a defect class in its own right (before welding).
+- concepts: Unregelmäßigkeit (imperfection); Hauptgruppe (main group) 1 Risse (cracks), 2 Hohlräume (cavities), 3 feste Einschlüsse (solid inclusions), 4 Bindefehler und ungenügende Durchschweißung (lack of fusion and incomplete penetration),
+  5 Form- und Maßabweichungen (shape and dimensional imperfections), 6 sonstige Unregelmäßigkeiten (miscellaneous); Längsriss / Querriss / sternförmige Risse / Endkraterriss / Rissanhäufung (longitudinal / transverse / radiating / crater / crack cluster);
+  WEZ (HAZ); Einbrandkerbe (undercut); Wurzelrückfall (root concavity); Durchbrand (burn-through); Lunker (shrinkage cavity); Ansatzstelle (restart); Lichtbogenzündstelle (stray arc); Schweißspritzer (spatter); Nahtüberhöhung (excess weld metal);
+  Bewertungsgruppe (quality level); Nahtvorbereitung (joint preparation).
+- materials/conditions: fusion welds in steel and aluminium (visual testing).
+- follow-up: DVS 0703 (see dvs-weld-imperfection-guidance_dvs).
+
+### dvs-weld-imperfection-guidance_dvs
+- cite: DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only):
+  DVS 0703:2025-03 Grenzwerte für Unregelmäßigkeiten von Schmelzschweißverbindungen nach DIN EN ISO 5817 (Limits for imperfections of fusion-welded joints according to DIN EN ISO 5817; replaces 2023-08; 2008-07 withdrawn);
+  DVS 2960:2015-08 Unregelmäßigkeiten bei Widerstandspunktschweißverbindungen an Stahlwerkstoffen (Imperfections in resistance spot-welded joints of steel; current, 74.15 EUR);
+  DVS-EFB 3460:2007-07 Nacharbeit und Reparatur von unlösbar mechanisch gefügten Verbindungen (Rework and repair of permanent mechanically joined connections; 7 pp.).
+- lang: de
+- copyright: PW
+- scope: DVS 0703 is said (DIN Media description) to help welding supervisors and inspection bodies assess welds and compute permissible imperfection sizes from the ISO 5817 formulas, and (per meissner 2011) names causes and remedies per imperfection;
+  DVS 2960 is a dedicated imperfection document for resistance spot welds in steel (a sheet-assembly joining process otherwise absent from the corpus);
+  DVS-EFB 3460 concerns permanent mechanical joints (clinching/self-pierce riveting family; process names not visible in the snippet).
+- governs: weld imperfection limits and causes; spot-weld imperfection vocabulary; rework of mechanical joints.
+- related: iso-5817-weld-quality-levels_iso_2023; iso-6520-2-pressure-weld-imperfections_iso_2013 (pressure welds incl. resistance welding); DVS 2202-1 (thermoplastic welds, already cited under en-16296).
+- source-of-info: WebSearch snippets of dinmedia.de records 388877160, 370194516, 109661543 (DVS 0703), the DVS collection listing (DVS 2960), https://www.dinmedia.de/de/technische-regel/dvs-efb-3460/100363732 (2026-11-11; pages not fetched)
+- purchase: DIN Media / DVS Media
+- found: 2026-11-11 WebSearch (two queries, see log)
+- areas: P0-10
+- importance: DVS 2960 is the first document found on resistance-spot-weld imperfections (body-in-white and sheet assemblies).
+
+## Language sweep 2026-11-11 — Japanese standards (JIS previews)
+
+### jis-z-3001-4-welding-imperfections_jsa_2013
+- cite: JIS Z 3001-4:2013 溶接用語－第4部：溶接不完全部 (Welding and allied processes — Vocabulary — Part 4: Imperfections in welding); drafted by JWES; revised 2013-07-22 (first edition 2008-03-20 as fusion-welding imperfections); MOD ISO 6520-1:1998; status: current (per preview).
+- title-orig: 溶接用語－第4部：溶接不完全部
+- lang: ja
+- copyright: PW (standard); free 5-page preview read (FR; generic copyright notice forbidding unauthorised reproduction)
+- scope: Japanese welding-imperfection vocabulary based on ISO 6520-1:1998, with added Japanese terms not in ISO and with resistance-welding imperfections added in 2013 (hence the title change from 融接不完全部 to 溶接不完全部).
+  The foreword states that the ISO document aims at classification by reference number, whereas Japanese practice does not identify imperfections by number, so JIS Z 3001-4 is a definitions standard:
+  ISO numbers are kept for reference only and ISO terms whose explanation merely repeats the heading were dropped. Classification: basics of welding; imperfections in general; cracks (割れ); cavities (空洞);
+  inclusions (介在物); lack of fusion and incomplete penetration (融合不良・溶込不良); shape imperfections (形状不良); other imperfections (その他の不完全部); Annex JA lists deviations from ISO.
+  Part of the JIS Z 3001 series (1 general, 2 welding processes, 3 brazing/soldering, 4 imperfections, 5 laser welding, 6 resistance welding).
+- governs: weld imperfection terminology (Japanese).
+- related: iso-6520-1-fusion-weld-imperfections_iso_2007; gbt-weld-imperfection-standards_sac (Chinese adoption keeps the numbers); sichtpruefung-schweissverbindungen-bewertung_meissner_2011 (German group names).
+- source-of-info: https://webdesk.jsa.or.jp/preview/pre_jis_z_03001_004_000_2013_j_ed10_ch.pdf (5-page preview: committee, contents, foreword, scope)
+- found: 2026-11-11 JSA webdesk preview URL pattern (from P0-07 log)
+- areas: P0-10
+- importance: documents a national divergence: number-based classification (ISO, China) vs term-definition practice (Japan).
+
+### die-casting-defect-cases_takemura_2011
+- cite: Takemura, M.; Matsumuro, M. (2011). ダイカストの不良事例 (Defect cases in die castings). Osaka Research Institute of Industrial Science and Technology (ORIST) Technical Sheet No. 10020, 2 pp., issued 2011-08-22.
+- title-orig: ダイカストの不良事例
+- lang: ja
+- type: report
+- tier: T3
+- copyright: FR
+- read-copy: https://orist.jp/technicalsheet/10020.pdf (publisher; public research institute)
+- found: 2026-11-11 WebSearch "webdesk.jsa.or.jp preview pre_jis 欠陥 用語 鋳造 OR ..."
+- areas: P0-10
+- summary: Public-institute consultation sheet on typical defects of aluminium and zinc die castings and basic countermeasures.
+  Describes the fractured chill layer (pre-solidified flakes from the shot sleeve entrained into the casting, with straight interfaces often accompanied by oxide films and gas defects, acting as stress raisers),
+  off-specification chemistry (excess Fe forming plate-like Fe-rich intermetallics that embrittle Al die castings), intergranular corrosion of Zn die castings from Pb, Sn, Cd impurities (often found years after manufacture),
+  and surface-treatment failures (plating blisters) caused by near-surface casting defects such as the double-layer (lap) defect that leaves a gap where liquid penetrates.
+- concepts: 破断チル層 (fractured chill layer / cold flake); 鋳造欠陥 (casting defect); Fe系化合物 (Fe-rich intermetallic); 粒間腐食 (intergranular corrosion); 二重乗り欠陥 (double-layer / overlap defect); めっき膨れ (plating blister); 表面処理不良 (surface-finish defect).
+- materials/conditions: Al alloy and Zn alloy HPDC parts; metallographic sections.
+- reported-results: states that the tensile strength of Al die castings is known to fall as the area fraction of fractured chill layer increases (attributed to a cited reference); the JIS limit for Fe in Al die castings is given as 1.3 % max.
+- importance-note: names defect types (cold flakes, laps, intermetallic plates) that are internal, small-contrast features relevant to CT of die castings.
+
+## Language sweep 2026-11-11 — Polish sources
+
+### mmc-casting-quality-material-factors_gawdzinska_2018
+- cite: Gawdzińska, K.; Bielawski, P.; Bryll, K.; Kostecka, E. (2018). Material factors affecting quality of castings made of metal-ceramic composites. Badania Nieniszczące i Diagnostyka (Nondestructive Testing and Diagnostics) 2018(4):65–68 (Proc. 47th KKBN, Kołobrzeg). doi:10.26357/BNiD.2018.046
+- title-orig: Czynniki materiałowe oddziaływujące na jakość odlewów z kompozytów metalowo-ceramicznych
+- lang: pl
+- type: conference
+- tier: T2
+- copyright: FR (OAI rights field: all rights reserved, use limited to statutory permitted use)
+- read-copy: https://bibliotekanauki.pl/articles/107764.pdf (publisher version via Biblioteka Nauki)
+- found: 2026-11-11 WebSearch "site:bibliotekanauki.pl klasyfikacja wad odlewów OR ..."
+- areas: P0-10
+- summary: Short review of how feedstock (matrix alloy, reinforcement, auxiliary foundry materials) drives defects in cast metal-matrix composites (Al-Si matrices with SiC particles, aluminosilicate or carbon fibres).
+  Defect examples: non-uniform reinforcement size and shape, foreign bodies in the reinforcement, porosity, microshrinkage (rzadzizny), non-metallic inclusions from melt contamination, and poor matrix–reinforcement bonding.
+  Lists detection routes (optical and SEM microscopy, radiography, ultrasonic testing, acoustic emission, mercury porosimetry, CT) and shows a CT map of the spatial distribution of porosity in a carbon-fibre/AlSi11 casting
+  and ultrasonic velocity and attenuation versus composite density as a homogeneity check.
+- concepts: odlew kompozytowy (composite casting); nieciągłość (discontinuity); porowatość (porosity); rzadzizna (microshrinkage, dispersed shrinkage); wtrącenia niemetaliczne (non-metallic inclusions); ciało obce (foreign body);
+  zanieczyszczenia ciekłego metalu (melt impurities); połączenie osnowa–zbrojenie (matrix–reinforcement bond); defektoskopia radiologiczna (radiographic flaw detection); tomografia komputerowa (CT).
+- materials/conditions: cast AlSi9/SiC particle composites; AlSi11 with aluminosilicate or carbon fibres (infiltrated/saturated reinforcement).
+- follow-up: Gawdzińska, Nagolska, Szweycer (2012) Classification of structure defects of metal matrix castings with saturated reinforcement, Archives of Foundry Engineering 12(3):29–36, doi:10.2478/v10266-012-0077-y
+  (adapts PN-85/H-83105's four-group, two-level scheme to MMC castings; blocked: yadda captcha, czasopisma.pan.pl load-check page).
+
+## Language sweep 2026-11-11 — Korean sources
+
+### s-rail-springback-mode-classification_jung_2013
+- cite: Jung, D.G.; Kim, S.H.; Kim, M.S.; Lee, T.G.; Kim, H.K. (2013). Investigation of shape accuracy in the forming of a thin-walled S-rail with classification of springback modes. Transactions of Materials Processing 22(8):477–485. doi:10.5228/KSTP.2013.22.8.477
+- title-orig: 스프링백 모드분류를 통한 박판 S-rail 성형공정의 형상정밀도 고찰
+- lang: ko
+- type: journal
+- tier: T1
+- copyright: FR (KoreaScience/KISTI terms: copyright with authors, commercial reproduction needs permission, quotation for research allowed)
+- read-copy: https://koreascience.kr/article/JAKO201301369228187.page (landing page and abstract via WebFetch; PDF not fetched, koreascience robots.txt disallows *.pdf)
+- found: 2026-11-11 WebSearch "koreascience 프레스 성형 불량 유형 분류 주름 파단 스프링백 OR 사출성형 불량 유형 분류"
+- areas: P0-10
+- summary: Defines six geometric springback (shape-defect) modes for a sheet-metal S-rail benchmark, each with its own measurement quantity, and measures them for 1 mm steels of 340–780 MPa tensile strength with no, rectangular and circular draw beads.
+  Modes: angle change at the punch shoulder (θ1), angle change at the die shoulder/flange (θ2), wall curl (ρ), ridge curl (δ), section twist (θs), axial twist (θa).
+  Reports that all modes except the two twists rise roughly linearly with tensile strength, that the twists depend mainly on part geometry, and that circular beads gave the least springback.
+  A companion KSPE paper (search snippet) groups the common shape defects of stamped sheet into five: springback (section opening), side-wall curl, ridge curl, section (yz-plane) twist and axial (xy-plane) twist.
+- concepts: 스프링백 (springback); 형상불량 / 형상정밀도 (shape defect / shape accuracy); 펀치부 각변화 (punch-shoulder angle change); 플랜지부 각변화 (flange angle change); 벽휨 (side-wall curl);
+  상부처짐 (ridge curl); 단면비틀림 (section twist); 축비틀림 (axial twist); 파단 (fracture/split); 주름 (wrinkling); 드로우비드 (draw bead).
+- materials/conditions: cold-rolled steel sheets 340, 440, 590, 780 MPa, 1 mm, S-rail draw die.
+- reported-results: qualitative trends as above (attributed to the authors).
+- importance-note: a measurable, mode-wise vocabulary for sheet-forming shape defects (a listed gap); each mode is a geometric deviation a CT/CAD comparison could quantify.
+
+## Language sweep 2026-11-11 — Czech and Slovak sources
+
+### steel-casting-defects-classification_jakubec_2015
+- cite: Jakubec, P. (2015). Vady ocelových odlitků (Defects in steel castings). Bachelor's thesis, Brno University of Technology (VUT), Faculty of Mechanical Engineering, 40 pp. hdl:11012/40297
+- title-orig: Vady ocelových odlitků
+- lang: cs
+- type: thesis-msc
+- tier: T3
+- copyright: FR (repository rights: standard licence agreement, full text accessible without restriction)
+- read-copy: https://dspace.vut.cz/server/api/core/bitstreams/f7e8177d-6f64-412f-9ad7-e9476c3e8635/content (thesis repository, final-thesis.pdf)
+- found: 2026-11-11 WebSearch "ČSN 42 1240 vady odlitků klasifikace skupiny vad diplomová práce"
+- areas: P0-10
+- summary: Literature review of steel-casting defects, causes and remedies, with a chapter on the history of casting-defect classifications that serves as a crosswalk of national schemes (citing Elbel et al. 1992).
+  Reports: first defect atlas by the British foundry institute (1946; 2nd ed. 1961 with 54 defects alphabetically); ČSN 42 1240 issued 1955, revised 1965, 37 defect kinds in 7 groups with two-digit codes, valid for all alloys and processes;
+  CIATF atlas (1952/1955) with 200 defects in 9 groups and four-digit codes, revised c. 1965 into 7 classes, 17 groups, 41 subgroups, 109 defects; a contemporary USSR handbook with 36 defects in 9 groups;
+  a Polish standard with 64 defects in 5 groups; a Bulgarian standard (1980) with 8 groups. A Czech foundry-society proposal (1987) and the Elbel monograph (1992) re-coded ČSN 42 1240 with three-digit codes:
+  7 classes 100–700, 38 groups (20 are themselves defects, 18 split into 70 defects; 108 possibilities in all), keeping the CIATF arrangement and the ČSN terms; a 1990 alternative (Čech & Kristoň) has 7 classes, 36 groups, 64 defects.
+  Defines a casting defect as any deviation of dimensions, mass, appearance, structure, soundness, chemistry or properties from the applicable documents; divides defects into apparent vs hidden, and permissible, impermissible, repairable and removable (by agreement).
+- concepts: vada odlitku (casting defect); třída / skupina / druh vady (class / group / kind); classes: 100 vady tvaru, rozměrů a hmotnosti (shape, dimension, mass) [inferred from numbering, not stated in the read pages],
+  200 vady povrchu (surface), 300 porušení souvislosti (discontinuities; ČSN: přerušení souvislosti), 400 dutiny (cavities), 500 makroskopické vměstky a vady makrostruktury (macro-inclusions and macrostructure),
+  600 vady mikrostruktury (microstructure), 700 vady chemického složení a vlastností (chemistry and properties); bubliny (gas holes), bodliny (pinholes), staženiny (shrinkage cavities), struskovitost (slag), zálupy (laps/scabs),
+  zjevná / skrytá vada (apparent / hidden); přípustná / nepřípustná / opravitelná / odstranitelná vada (permissible / impermissible / repairable / removable); neshodný výrobek (nonconforming product).
+- materials/conditions: steel castings (review).
+- follow-up: Elbel, T. et al. (1992) Vady odlitků ze slitin železa (klasifikace, příčiny a prevence), Brno (book; the three-digit Czech classification); Otáhal, V. Atlas vad železných i neželezných slitin; ČSN/STN 42 1240.
+- importance-note: gives group and defect counts for seven national and international schemes (British, CIATF, Czechoslovak, Soviet, Polish, Bulgarian) — partial answer to the crosswalk question in the L3 overview.
+
+### stn-csn-42-1240-casting-defect-classification_unms_1965
+- cite: STN 42 1240 (Czechoslovak ČSN 42 1240) Chyby odliatkov. Názvoslovie a triedenie chýb (Casting defects — Terminology and classification of defects); in force 1965-04-01 (first issued 1955); listed as valid in the Slovak catalogue (2026-11-11).
+- title-orig: Chyby odliatkov. Názvoslovie a triedenie chýb (Slovak); Vady odlitků. Názvosloví a třídění vad (Czech)
+- lang: sk, cs
+- copyright: PW
+- scope: national terminology and classification of casting defects for all foundry alloys and processes: 37 defect kinds in 7 groups with two-digit codes (per jakubec 2015);
+  groups include shape/mass/dimension defects, surface defects, discontinuities (přerušení souvislosti), cavities, inclusions, structure defects, and chemistry/physical/mechanical-property defects.
+- governs: casting defect taxonomy (Czech/Slovak).
+- related: steel-casting-defects-classification_jakubec_2015 (history and Elbel three-digit extension); gost-19200-iron-steel-casting-defect-terms_gost_1980; PN-85/H-83105; iso-tr-16078-cast-iron-casting-imperfections_iso_2013.
+- source-of-info: https://normy.normoff.gov.sk/api/standard/?name=42%201240 (catalogue no. 62161; no preview served, /norma/62161/nahlad redirected)
+- found: 2026-11-11 Slovak standards portal API (seed digest lead "STN 42 1240")
+- areas: P0-10
+
+### gbt-rigid-foam-cell-structure-standards_sac
+- cite: SAC. GB/T 12811-2025 硬质泡沫塑料平均泡孔尺寸试验方法 (Test method for average cell size of rigid cellular plastics; published 2025-10-31, in force 2026-05-01);
+  GB/T 10799-2008 硬质泡沫塑料 开孔和闭孔体积百分率的测定 (Rigid cellular plastics — Determination of the volume percentage of open cells and of closed cells; in force 2008-09-01). Both current; no adoption statement shown.
+- title-orig: as above
+- lang: zh
+- copyright: PW
+- scope: the only foam-related national standards found by a catalogue search for 泡沫 (foam, 147 hits): they define cell-structure quantities (average cell size; open vs closed cell volume fraction) rather than a defect vocabulary.
+  No GB/T defect classification for polymer or metal foams was found; product standards (e.g. GB/T 41532-2022 PVC structural foam board) were not checked for defect clauses.
+- governs: cell-structure characterisation of rigid foams (quantities a foam inspection would report).
+- related: none in the corpus (foams remain a gap; no defect taxonomy found in zh, ru, pt or de searches this pass).
+- source-of-info: std.samr.gov.cn gbDetailed ids 42BA7D06A3D4E936E06397BE0A0ACDC9, 71F772D7FB2ED3A7E05397BE0A0AB82A
+- found: 2026-11-11 std.samr.gov.cn gbQueryPage "泡沫" (3 pages)
+- areas: P0-10
+
+## Language sweep 2026-11-11 — battery electrode manufacture (new process family, German source)
+
+### calendering-li-ion-electrode-defects_guenther_2023
+- cite: Günther, T. (2023). Untersuchungen zu Fehlern beim Kalandrieren von Lithium-Ionen-Elektroden (Investigations into defects occurring during the calendering of lithium-ion electrodes). Dissertation, Technical University of Munich (iwb), 262 pp.
+  urn:nbn:de:bvb:91-diss-20230725-1692541-1-5; also published as Forschungsberichte iwb vol. 407 (Utz).
+- title-orig: Untersuchungen zu Fehlern beim Kalandrieren von Lithium-Ionen-Elektroden
+- lang: de
+- type: thesis-phd
+- tier: T2
+- copyright: FR (mediaTUM; no restrictive notice on the record or in the PDF)
+- read-copy: https://mediatum.ub.tum.de/doc/1692541/document.pdf (university repository)
+- found: 2026-11-11 WebSearch (lead from "Montagefehler Klassifikation ..." query)
+- areas: P0-10
+- summary: Identifies and classifies calendering-induced defects of Li-ion electrodes (coated metal foils), develops measurement methods for them and finds causes from calender experiments.
+  Defines a "Fehlerbild" (defect pattern) against required quality characteristics, noting that quantitative acceptance values are not available in the literature or standards and remain cell makers' know-how;
+  IEEE 1725:2011 is cited only for requiring measures against wrinkling, cracking and deformation. Description format follows Smith (2007) "Roll and web defect terminology": appearance, cause, avoidance, with a sketch of the affected region.
+  Three classes (published in Günther et al. 2020): geometric (electrode waviness, edge waves at the coating border, wrinkles at the uncoated current-collector tab, camber/strip sabre, transverse bow),
+  structural (local thickness and density variation, sealed surface pores, coating delamination, kinks and dents) and mechanical (coating cracks, foil tears, electrode embrittlement).
+  Classification criteria are the cause and the observer's perception: residual-stress deformations are classed by their resulting shape deviation, not by the underlying mechanics.
+- concepts: Fehlerbild (defect pattern); Ungänze (NDT discontinuity); Kalandrieren (calendering); Verdichtungsrate (compaction rate); Elektrodenwelligkeit (waviness, Verwerfungen); Wellen am Beschichtungsrand (edge waves);
+  Falten am Ableiter (tab wrinkles); Bandsäbel (camber); Querbogen (cross bow); lokale Dicke- und Dichteschwankung (local thickness/density variation); versiegelte Oberflächenporen (sealed surface pores);
+  Schichtablösung (delamination); Knicke und Beulen (kinks and dents); Riss in der Beschichtung (coating crack); Folienriss (foil tear); Elektrodenversprödung (embrittlement); roll and web defect terminology.
+- inputs/outputs: electrode samples → defect class, measured descriptors (e.g. wave height f and wavelength λ for waviness).
+- materials/conditions: graphite anodes and NMC-type cathodes on Cu/Al foils, calendered at varied compaction (details in thesis).
+- stated-limitations: acceptance thresholds unknown; defects irrelevant for further processing are not described.
+- follow-up: Günther et al. 2020 (journal version of the classification); Smith 2007 Roll and web defect terminology (TAPPI); Huber 2017 (separator discontinuity classification); IEEE 1725:2011.
+- importance-note: first source for defects of battery electrode manufacture, a process family absent from AREAS.md; density variation and delamination are CT-relevant internal features.
+
+## Language sweep 2026-11-11 — Italian sources
+
+### casting-defects-classification-pumps_triolo_2022
+- cite: Triolo, E.C. (2022). Studio e classificazione dei difetti nei getti di fusione di un'azienda produttrice di pompe per il settore navale ed industriale (Study and classification of defects in castings of a company producing pumps for the naval and industrial sector). Master's thesis, Politecnico di Torino, 80 pp.
+- title-orig: Studio e classificazione dei difetti nei getti di fusione di un'azienda produttrice di pompe per il settore navale ed industriale
+- lang: it
+- type: thesis-msc
+- tier: T3
+- copyright: OL:CC-BY-NC-ND-3.0
+- read-copy: https://webthesis.biblio.polito.it/24245/1/tesi.pdf (thesis repository)
+- found: 2026-11-11 WebSearch "webthesis polito classificazione dei difetti tesi stampaggio lamiera OR assemblaggio OR fusione in pressione OR schiume"
+- areas: P0-10
+- summary: Industrial case study of incoming visual inspection of sand-cast pump components using ANSI/MSS SP-55-2011.
+  Describes the standard's twelve surface-irregularity types, each with five reference photographs (two acceptable, three not) for any 100 mm × 125 mm area, and notes it covers surface irregularities only; internal defects need NDT, described as costly in equipment, staff and time.
+  The company added sub-classes under each SP-55 type, linked to probable root causes in the foundry or pattern shop and to remedies, and analysed historical nonconformity data.
+- concepts: getto di fusione (casting); irregolarità superficiale (surface irregularity); SP-55 types: I strappi / crepe a caldo (hot tears, cracks), II ritiro (shrinkage), III inclusioni di sabbia (sand inclusions), IV porosità da gas (gas porosity),
+  V venatura (veining), VI coda di topo (rat tail), VII rughe, lacune, pieghe e riprese a freddo (wrinkles, laps, folds, cold shuts), VIII segni di taglio (cutting marks), IX croste (scabs), X cappelletti (chaplets), XI aree di riparazione delle saldature (weld repair areas), XII rugosità superficiale (surface roughness);
+  sotto-classificazione (sub-classification); non conformità (nonconformity).
+- materials/conditions: steel and other castings for marine and industrial pumps; visual inspection.
+- follow-up: mss-sp-55-steel-castings-visual-surface-irregularities_mss_2011.
+
+### mss-sp-55-steel-castings-visual-surface-irregularities_mss_2011
+- cite: MSS SP-55-2011 Quality Standard for Steel Castings for Valves, Flanges, Fittings, and Other Piping Components — Visual Method for Evaluation of Surface Irregularities (Manufacturers Standardization Society of the Valve and Fittings Industry; first adopted 1961, reformatted 1996, revised 2006 and 2011; ANSI-approved per the thesis)
+- copyright: PW
+- scope: graded-photograph acceptance standard for surface irregularities of steel castings for piping components: twelve irregularity types (I hot tears and cracks to XII surface roughness), five reference photographs per type (60 in all),
+  two acceptable and three rejectable, applied per 100 mm × 125 mm area; surface only (no internal defects). Details as reported by triolo 2022; the standard text was not read.
+- governs: visual acceptance of cast steel surfaces (taxonomy and acceptance in one document).
+- related: astm-casting-reference-radiograph-family_astm_2020 (graded images, internal); ISO 11971 / GB/T 39428-2020 (visual testing of sand steel castings, see gbt-casting-radiographic-visual-defect-levels_sac); ISO 19959 (investment castings).
+- source-of-info: casting-defects-classification-pumps_triolo_2022 (chapter 5)
+- purchase: MSS (not checked)
+- found: 2026-11-11 via triolo 2022
+- areas: P0-10
