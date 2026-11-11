@@ -341,6 +341,12 @@
 - related: ilac-p15-iso17020-application_ilac_2020; ISO/IEC 17025:2017; ILAC P8 (accreditation symbols).
 - source-of-info: https://cdn.standards.iteh.ai/samples/52994/81e9873c7a1a4363add93733694c6b6c/ISO-IEC-17020-2012.pdf ; https://sadcas.org/sites/default/files/pdf-documents/SADCAS%20F%2061f-%20Vertical%20Assessment-%20Inspection%20ISO-IEC%2017020-2012%20[Issue%204].pdf
 - purchase: ISO and national bodies; price not checked on 2026-11-08.
+- update 2026-11-10 (language sweep, es): ISO/IEC 17020:2026 was published on 2026-04-01 and replaces the 2012 edition (3-year transition per GLOBAL ACI).
+  Per the Spanish accreditation body ENAC (press release 2026-04-16, es; https://www.enac.es/documents/7020/0/np-nueva-iso-iec-17020/c7809e84-b431-46b1-9268-cbd63d801101):
+  independence types reduced to Type A and non-A; terminology aligned with ISO/IEC 17000 ("item", "client" defined); risk-based thinking; reorganised technical
+  requirements; strengthened data and information control with a new clause on digital systems, artificial intelligence, augmented reality and remote inspection;
+  wider validation concept including software used in inspection; nonconforming-inspection handling with impact analysis on result validity.
+  Report-clause numbering of the 2026 edition not seen. ENAC also publishes G-ENAC-24 (data integrity guide) with an Annex III for ISO/IEC 17020 (not read).
 
 ### ilac-p15-iso17020-application_ilac_2020
 - cite: ILAC (2020). ILAC-P15:05/2020 Application of ISO/IEC 17020:2012 for the Accreditation of Inspection Bodies. 17 pp.
@@ -1086,3 +1092,497 @@
 - concepts: analysis and reporting of quality data, SPC report, traceability data, attribute data, data types 1-4, DML, AP219, DMIS output, OAGIS/UBL for business systems.
 - stated-limitations: work in progress; actions, readiness levels, timeframes and costs not completed; many issues described as controversial.
 - follow-up: Zhao et al. (2011) Computer Standards & Interfaces doi:10.1016/j.csi.2011.02.009 (repository hdl:2292/6927, page JS-rendered, not read).
+
+## Language sweep 2026-11-10 (national report forms and conventions)
+
+### Russian
+
+### gost-r-58973-test-report-rules_rosstandart_2020
+- cite: ГОСТ Р 58973-2020 Оценка соответствия. Правила к оформлению протоколов испытаний (English: Conformity assessment. Rules for drawing up test reports). Rosstandart order 563-st of 2020-08-27; in force 2021-07-01 per secondary sources (status: current, not verified on an official page).
+- title-orig: Оценка соответствия. Правила к оформлению протоколов испытаний
+- lang: ru
+- copyright: PW (official text not reached: protect.gost.ru and docs.cntd.ru refuse this client; full-text copies on mirror sites not used, § 4.4)
+- scope: From the draft notice (TC 079 "Оценка соответствия", developer RSTCISMOS, OKS 03.120.20, public comment 2019-12-11 to 2020-02-07):
+  procedures for testing laboratories and centres drawing up test reports (протоколы испытаний) for products tested for conformity confirmation;
+  the information a test report must contain; rules for preparing reports, including with information technology;
+  mandatory elements (реквизиты) of the report form; applies to paper and electronic documents.
+  Secondary sources state that clause 4.1 points to GOST ISO/IEC 17025 (report content per 7.8) and that this standard details form, attributes and electronic form.
+- governs: form and mandatory attributes of test reports in the Russian conformity-assessment system (paper and electronic).
+- related: iso-iec-17025_iso_2017 (GOST ISO/IEC 17025-2019 is the Russian adoption); gost-15-309-testing-acceptance-produced-goods_mgs_1998 (P0-01).
+- source-of-info: https://www.normacs.info/projects/7827 (draft notice, catalogue page)
+- purchase: Russian standards distribution (Rosstandart/RST); price not checked.
+- found: 2026-11-10 WebSearch "ГОСТ Р 58973-2020 правила к оформлению протоколов испытаний содержание протокола"
+- areas: P0-05
+
+### gost-3-1502-technical-control-documents_gosstandart_1985
+- cite: ГОСТ 3.1502-85 Единая система технологической документации. Формы и правила оформления документов на технический контроль (English: Unified system for technological documentation (ESTD). Forms and rules of making documents on technical control). In force since 1987-01-01, replaces ГОСТ 3.1502-74 (status: current per catalogue listings; not verified on an official page).
+- title-orig: ЕСТД. Формы и правила оформления документов на технический контроль
+- lang: ru
+- copyright: PW (no official free copy reached; mirror copies not used, § 4.4)
+- scope: Forms and filling rules for documents describing technical-control (inspection) processes and operations in manufacture or repair:
+  operations list (ВОП) and the operation card of technical control (КТК, forms 2 and 2a), used together with an operation sketch card (ГОСТ 3.1105-84 form 7a).
+  Per the ZNTU 2017 course guide (Ukrainian; read-copy below), the inspection operation sketch shows the dimensions to be checked, optionally each
+  with a sequence number; the КТК rows then list each controlled parameter (e.g. "Ø47+0,03") as its own transition, the code and name of the
+  inspection means (with its standard designation), the inspection volume (pieces or %) and frequency, base/auxiliary times, operation name,
+  part mass from the design documentation, equipment and safety-instruction references.
+- governs: planning-side inspection document format in the ESTD system (what is inspected, with which means, how often); not the results record.
+- related: ГОСТ 3.1105-84 (sketch cards), ГОСТ 3.1104-81 and ГОСТ 3.1118-82 (general form rules); gost-r-58973-test-report-rules_rosstandart_2020.
+- source-of-info: https://eir.zp.edu.ua/bitstreams/f4f88e61-3746-4d79-a31b-d988bbcf22b7/download (Логомінов В.О. (2017). Методичні вказівки з оформлення технологічної документації в курсових проектах та магістерських роботах. ЗНТУ, 70 pp.; uk; T3 course material; FR, no licence or restriction notice seen; local library/technological-documentation-guide_logominov_2017.pdf/.txt, section 7, table 7.1)
+- concepts: операционная карта технического контроля (КТК); карта эскизов; контролируемые параметры; средства технического оснащения (ТО); объём и периодичность контроля; порядковый номер размера на эскизе (numbered dimensions, cf. ballooning).
+- found: 2026-11-10 WebSearch "ГОСТ 3.1502 ЕСТД формы и правила оформления документов на технический контроль карта контроля"
+- areas: P0-05, P0-01
+
+### Chinese
+
+### electronic-test-report-basic-information_cas_2020
+- cite: 中国标准化协会 (CAS) (2020). T/CAS XXXX—2020 电子检验检测报告基础信息规范 (征求意见稿) (English: Specification of basic information for electronic inspection and testing reports, public-comment draft). Group standard draft; final designation and status not found.
+- title-orig: 电子检验检测报告基础信息规范
+- lang: zh
+- copyright: unknown (group-standard drafts on ttbz.org.cn are public downloads; the host did not answer this client, so the text and any notice are unseen)
+- scope: Per search-engine extracts of the draft and its explanatory note (编制说明): terms, descriptive attributes, description method, information model,
+  information summary, extension method, business process and test methods for electronic test reports.
+  The information summary is organised as basic common information, commissioning party (委托单位), testing body (检验机构), sample (样品),
+  test items (检验项目), security information (安全信息), attachments (附件) and platform information (平台信息); legal basis cited is the Product Quality Law.
+  The note says an electronic seal (电子签章) is embedded when the report is generated, to prevent tampering.
+- governs: machine-readable information model for test/inspection reports issued by Chinese testing bodies.
+- related: T/CABC 10—2024 检验检测报告编码与符号表示 (coding and barcode representation of test reports, for identification, sharing and information exchange; same host, not read);
+  RB/T 214—2017 检验检测机构资质认定能力评价 检验检测机构通用要求 (CMA accreditation general requirements, report clauses; PW); iso-iec-17025_iso_2017.
+- source-of-info: https://www.ttbz.org.cn/upload/file/20200710/6372996976743583732127464.pdf and .../6372996976740883573884127.pdf (draft and note; no connection, curl status 000 and WebFetch 504 on 2026-11-10); content from search-result extracts only.
+- found: 2026-11-10 WebSearch "检验检测报告 编制 要求 标准 RB/T 报告内容 格式 检验检测机构"; "\"电子版检验检测报告\" 基础信息规范 团体标准 T/CAS 信息模型"
+- areas: P0-05, P0-12
+
+### inspection-process-control-procedure_nuaa_2018
+- cite: Nanjing University of Aeronautics and Astronautics (2018). 检验过程控制程序 (English: Inspection process control procedure). Q/NUAA(CX2.8.1)-2018, institutional procedure under the GJB 9001C-2017 military QMS; cites GJB 1442A 检验工作要求. 11 pp.
+- title-orig: 检验过程控制程序
+- lang: zh
+- type: report (institutional quality procedure)
+- tier: T3
+- copyright: FR (public download, no licence or restriction notice seen)
+- read-copy: https://aero.nuaa.edu.cn/_upload/article/files/ff/9c/982d8e9441afa3318ba8934d858b/31842db0-f04a-44eb-b042-bda4e73dfc02.pdf (local library/inspection-process-control-procedure_nuaa_2018.pdf/.txt)
+- found: 2026-11-10 WebSearch "航天 产品数据包 GJB 实测数据 记录 表格 标准 \"数据包\" 检验记录 要求"
+- areas: P0-05, P0-01
+- summary: Sibling of P0-01's first-article-qualification-procedure_nuaa_2018 (same procedure set). Defines the document classes of inspection in the Chinese
+  military-QMS convention: inspection specification (检验规程: data-collection items, procedure, methods, acceptance criteria, key/important characteristics,
+  gauges, sampling plan, recording requirements), inspection record (检验记录: the documented measured data, objective, complete, signed, retained per customer
+  and legal retention periods, confidentiality rules), inspection report (检验报告: summary, analysis and judgement of conformity against the specification
+  and product specification: product, method, quantity, quality problems), and product conformity proof (产品合格证明: product logbook 产品履历本 plus
+  certificate of conformity 产品合格证 issued by the inspector after final inspection). Lists retained records incl. critical-process measured-data records
+  (关键过程实测记录), nonconformance review sheets, material-substitution approvals, exception-release approvals and military-representative inspection records.
+  Includes an inspector-stamp application form (inspection stamps as signature means).
+- concepts: 检验规程; 检验记录; 检验报告; 产品合格证明; 产品履历本; 产品合格证; 质量跟踪卡; 测试表; 关键过程实测记录; 不合格品审理单; 例外放行; 军检; 检验印章.
+- inputs/outputs: Defines which inspection outputs exist and what each must contain (record vs report vs certificate).
+- stated-limitations: Institutional procedure for a university's military-QMS projects; record format left to the inspection department ("根据实际需要规定").
+- follow-up: GJB 1442A 检验工作要求 (PW, not seen); GJB 9001C-2017.
+
+### German
+
+### digital-test-report-additive-parts-dcc_laquai_2026
+- cite: Laquai, R.; Krasniqi, M. (2026). Entwicklung eines digitalen Prüfberichts für additiv gefertigte Bauteile. tm - Technisches Messen 93(5-6):221–229. doi:10.1515/teme-2026-0008
+- title-orig: Entwicklung eines digitalen Prüfberichts für additiv gefertigte Bauteile
+- title-en: Development of a digital test report for additively manufactured components
+- lang: de
+- type: journal
+- tier: T1
+- copyright: PW (no licence in Crossref; De Gruyter page answers 202 to curl, not read; ZLB deposit copy is reading-room only, rights reserved)
+- read-copy: none; abstract from the Digitale Landesbibliothek Berlin record https://digital.zlb.de/viewer/resolver?urn=urn:nbn:de:101:1-2605281531268.648083776219
+- found: 2026-11-10 DNB SRU tit=Prüfbericht* (949 hits, newest first)
+- areas: P0-05, P0-12
+- summary: (from the abstract) PTB project QI-Digital built a machine-readable and machine-interpretable test report for AM parts, based on the
+  qualification requirements of ISO/ASTM 52908 and ISO/ASTM 52902. A test platform (CAD model) holding the part plus specimens for mechanical and
+  geometric tests is built repeatedly with different process parameters; the test results to be documented define the report structure.
+  The DCC XML schema was chosen as the container for the test report because it offers a general, independent structure for documenting results.
+- concepts: digitaler Prüfbericht; maschinenlesbar und -interpretierbar; Prüfplattform; Prüfkörper; Qualifizierung AF-Bauteile; DCC als Prüfberichtsformat; QI-Digital.
+- inputs/outputs: AM qualification test results (mechanical, geometric) -> DCC-schema XML test report.
+- stated-limitations: not read beyond the abstract.
+- follow-up: dcc-xsd_ptb_2024; ISO/ASTM 52908, 52902 (designation only, § 4.4); Krasniqi PTB dissertation 2025 on AM dimensional accuracy (oar.ptb.de, check rights field).
+
+### din-55350-18-quality-inspection-certificates_din_1987
+- cite: DIN 55350-18:1987-07 Begriffe der Qualitätssicherung und Statistik; Begriffe zu Bescheinigungen über die Ergebnisse von Qualitätsprüfungen; Qualitätsprüf-Zertifikate (English: Concepts in quality and statistics; concepts relating to certificates on results of quality inspections; quality inspection certificates). Withdrawn (draft 1986-03 also listed). Committee NA 147-00-01 AA (NQSZ).
+- title-orig: Begriffe zu Bescheinigungen über die Ergebnisse von Qualitätsprüfungen; Qualitätsprüf-Zertifikate
+- lang: de
+- copyright: PW (DIN Media, from 52.20 EUR)
+- scope: Legacy German terminology standard defining the kinds of certificates that document quality-inspection results (Qualitätsprüf-Zertifikate);
+  the DIN page shows no abstract. The material-product counterpart in force is EN 10204 (en-10204_cen_2004) with types 2.1/2.2/3.1/3.2.
+- governs: names and distinctions of inspection-result certificates (German legacy vocabulary).
+- related: en-10204_cen_2004; iso-16228-fastener-inspection-documents_iso_2017; DIN 55350 series (quality vocabulary, largely replaced by DIN EN ISO 9000).
+- source-of-info: https://din.de/en/getting-involved/standards-committees/nqsz/publications/wdc-beuth:din21:1352671
+- purchase: DIN Media, from 52.20 EUR (checked 2026-11-10).
+- found: 2026-11-10 WebSearch "DIN 55350-18 Begriffe zu Bescheinigungen über die Ergebnisse von Qualitätsprüfungen ..."
+- areas: P0-05
+
+### iso-16228-fastener-inspection-documents_iso_2017
+- cite: ISO 16228:2017 Fasteners — Types of inspection documents (EN ISO 16228:2018; STN EN ISO 16228:2018-08). Current.
+- copyright: PW
+- scope: Specifies the types of fastener inspection documents issued by the manufacturer or distributor and/or an external authorised representative,
+  on the purchaser's request at order time (38 pp. in the Slovak edition). Fastener-sector analogue of EN 10204 for products with dimensional and
+  mechanical characteristics. Clause content not seen (the Slovak preview link returned HTML, not a PDF).
+- governs: classes of inspection documents (certificates/reports) for fasteners, incl. who issues and signs them.
+- related: en-10204_cen_2004; din-55350-18-quality-inspection-certificates_din_1987.
+- source-of-info: https://normy.normoff.gov.sk/api/standard/?name=16228 (record 126987, standardSubject field)
+- purchase: national standards bodies; not checked.
+- found: 2026-11-10 lead from DIN search result list (related to DIN EN 10204); Slovak portal API
+- areas: P0-05
+
+### vda1-documented-information-retention_vda_2026
+- cite: VDA QMC (2026). VDA Band 1 — Dokumentierte Information und Aufbewahrung / Volume 1 — Documented Information and Retention. 5th revised edition, August 2026 (4th edition August 2018; series since 1973). Current.
+- title-orig: Dokumentierte Information und Aufbewahrung
+- lang: de (also en)
+- copyright: PW (VDA QMC webshop, 35.00 EUR excl. VAT for the English 2026 edition)
+- scope: German automotive guideline on control and retention of documented information over the product lifecycle, in particular its classification.
+  Earlier editions addressed mandatory documentation, proof and archiving for critical characteristics; the 2018 edition widened the scope to all documented
+  information; the 2026 edition updates the legal framework (data protection, product liability, software aspects) without changing the approach;
+  archiving is limited to what legal requirements demand; special characteristics are handled by reference to the VDA product-development volume.
+  A contract clause seen in search results cites a 15-year retention duty for proof documents referring to VDA 1 (not verified).
+- governs: classification and retention periods of inspection and test records (incl. first-sample and PPF records) in the German automotive supply chain.
+- related: vda2-ppf_vda_2026 (VDA 2 has its own chapter on retention periods, not read); ppap-4th-edition_aiag_2006 (P0-01); cfr21-part11-electronic-records_fda_2026.
+- source-of-info: https://webshop.vda.de/QMC/en/volume-01-docinfo-and-retention_2026 ; https://webshop.vda.de/QMC/en/volume-1-docinfo-and-retention (2018)
+- purchase: VDA QMC webshop, 35.00 EUR excl. VAT (checked 2026-11-10).
+- found: 2026-11-10 WebSearch "VDA Band 1 \"Dokumentierte Information und Aufbewahrung\" 4. Auflage Aufbewahrungsfristen ..."
+- areas: P0-05, P0-11
+
+### Japanese
+
+### jec-4003-hydro-turbine-dimensional-inspection_ieej_2025
+- cite: 電気学会 電気規格調査会 (2025). JEC-4003:2025 水車及びポンプ水車の寸法検査標準 (English: Standard for dimensional inspection of hydraulic turbines and pump-turbines), revised edition; first issued 1983 as JEC-215. Current.
+- title-orig: 水車及びポンプ水車の寸法検査標準
+- lang: ja
+- copyright: PW (JEC standards are sold by IEEJ; announcement article is FR)
+- scope: Japanese electrotechnical-committee standard that is the basic standard for dimensional inspection of hydro turbines and pump-turbines:
+  inspection points (検査箇所) and tolerances, plus items that govern transactions between manufacturer and user (i.e., agreed inspection scope
+  and acceptance). A sector example of a national standard that fixes which dimensions are inspected and reported at acceptance for large machined
+  and fabricated parts. Revision points of 2025 not seen (announcement PDF not fetched: J-STAGE robots.txt disallows *_pdf paths).
+- governs: dimensional acceptance inspection content for a large-component sector (power generation).
+- related: none in corpus.
+- source-of-info: https://www.jstage.jst.go.jp/article/ieejjournal/145/12/145_738/_article/-char/ja/ (IEEJ Journal 145(12):738, 2025, doi:10.1541/ieejjournal.145.738; free-access announcement, landing page only)
+- purchase: IEEJ / Ohmsha; not checked.
+- found: 2026-11-10 J-STAGE API text="検査成績書" (174 hits)
+- areas: P0-05, P0-01
+
+### jis-g-0415-steel-inspection-documents_jsa_2024
+- cite: JIS G 0415:2024 鋼及び鋼製品—検査文書 (English: Steel and steel products — Inspection documents). Editions 1999, 2014 (2014-05-20), 2024 (2024-06-20) per a catalogue listing; 2024 assumed current (not verified on JISC, which was in maintenance).
+- title-orig: 鋼及び鋼製品—検査文書
+- lang: ja
+- copyright: PW (JSA)
+- scope: Japanese standard for the types of inspection documents (検査文書) supplied with steel products — the Japanese counterpart of EN 10204 and
+  the withdrawn ISO 10474 (types such as inspection certificate 3.1/3.2; colloquially ミルシート, mill sheet). Clause text not seen.
+- governs: kinds of material inspection documents and who validates them, Japanese supply chain.
+- related: en-10204_cen_2004; en-10168_cen_2004; iso-16228-fastener-inspection-documents_iso_2017; idta-02032-inspection-documents-steel_idta_2025.
+- source-of-info: https://www.kssn.net/for/detail.do?itemNo=F017010011500 (title only); search-result extract of a Korean KSSN foreign-standard listing (edition list); JSA English handbook indexes (webdesk.jsa.or.jp, listing only)
+- purchase: JSA webdesk (in maintenance 2026-11-10); national resellers.
+- found: 2026-11-10 WebSearch "JIS G 0415 鋼及び鋼製品 検査文書 2014 改正 検査証明書 3.1 3.2 ミルシート"
+- areas: P0-05
+
+### Korean
+
+### test-report-anti-forgery-architecture-defence_lee_2016
+- cite: Lee, D.; Jeon, S.; Bae, M. (2016). 군수품 시험성적서 위·변조 방지 시스템 아키텍처에 대한 연구 (A study on test report information service architecture for preventing forgery and alteration in defense industry). Journal of the Korea Academia-Industrial cooperation Society 17(4):43–51. doi:10.5762/KAIS.2016.17.4.43
+- title-orig: 군수품 시험성적서 위·변조 방지 시스템 아키텍처에 대한 연구
+- lang: ko
+- type: journal
+- tier: T1
+- copyright: FR (free on KoreaScience; no article licence stated; KISTI site notice "All rights reserved" — standard copyright)
+- read-copy: https://koreascience.kr/article/JAKO201616553237672.page (abstract page via WebFetch; full PDF not read)
+- found: 2026-11-10 WebSearch "시험성적서 위조 진위 확인 전자 성적서 블록체인 국방 부품 논문"
+- areas: P0-05, P0-11
+- summary: Authors from the Korean Defense Agency for Technology and Quality (DTaQ) address forged or altered test reports (시험성적서) for military supplies.
+  From a survey of testing bodies, public-sector electronic-document systems, the defence QA workflow and laws, they propose a single system in which
+  testing bodies and suppliers handle everything from test request to report issue: receipt time-stamping applied through electronic signatures so that
+  reports carry legal force as official/private documents, a server synchronised with the testing body, and exchange between the defence network and the internet.
+  Reports are linked to contract numbers for process tracking; the agency can verify authenticity and collect statistics.
+- concepts: 시험성적서 (test report); 위·변조 방지 (anti-forgery/alteration); 타임스탬프; 전자서명; 진위 확인 (authenticity verification); 국방기술품질원.
+- inputs/outputs: test request -> issued signed and time-stamped test report, verifiable by the customer agency.
+- stated-limitations: abstract only seen; no field-level data model in the abstract.
+- follow-up: companion 2016 KAIS paper on statistical detection of forged test data (doi via JAKO201613360957133); MOTIE 2025 digital test-report distribution agreement (KTNET).
+
+### digital-test-report-distribution-utradehub_motie_2025
+- cite: 산업통상자원부 (Ministry of Trade, Industry and Energy, Korea) (2025-01-14). 시험인증서도 디지털 유통 개시한다 — 디지털시험성적서 유통 업무협약식 개최 (English: Digital distribution of test certificates begins — MOU on distribution of digital test reports). Press release, 3 pp.
+- title-orig: 시험인증서도 디지털 유통 개시한다
+- lang: ko
+- type: report (government press release)
+- tier: T3
+- copyright: FR (government press release; no licence mark in the PDF)
+- read-copy: https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/4627077709b2bba9fbde2acd63f50e20 (local library/digital-test-report-distribution-utradehub_motie_2025.pdf/.txt; robots.txt allows /attach/down)
+- found: 2026-11-10 WebSearch "시험성적서 위조 진위 확인 전자 성적서 블록체인 국방 부품 논문"
+- areas: P0-05, P0-12
+- summary: Korea moved test reports (시험성적서) issued by seven accredited testing and certification bodies (KCL, KTC, FITI, KOTITI, KATRI, KTL, KTR)
+  from paper to electronic-document files distributed through the national e-trade platform uTradeHub (operated by KTNET) to receiving bodies
+  (KEPCO, five generation companies, Korea Energy Agency). The release contrasts paper reports (postal delivery, manual scan storage, after-the-fact checks)
+  with digital reports (registered to and withdrawn from an electronic document wallet, real-time authenticity checks, automatic storage),
+  states security by encryption, blockchain and electronic signatures, and states that report data can be extracted electronically.
+  Stated volume: about 2 million reports a year from the seven bodies.
+- concepts: 디지털시험성적서 (digital test report); 전자문서지갑 (electronic document wallet); 발급기관/운영기관/수취기관 (issuer/operator/receiver); 위변조 방지; uTradeHub.
+- inputs/outputs: issued test report -> encrypted electronic document -> receiver system verification.
+- stated-limitations: press release; no data format or schema named.
+
+### French
+
+### nf-x07-011-verification-report-measuring-means_afnor_1994
+- cite: NF X07-011:1994-12 Métrologie — Essais — Métrologie dans l'entreprise — Constat de vérification des moyens de mesure (English: Metrology — Tests — Company metrology — Verification report of measuring means). Current; replaces the 1990-10 edition.
+- title-orig: Métrologie — Essais — Métrologie dans l'entreprise — Constat de vérification des moyens de mesure
+- lang: fr
+- copyright: PW (AFNOR)
+- scope: Supplements NF X07-010 (the metrology function in the company) on the context in which a verification is applied and on the content of a
+  verification report (constat de vérification), i.e. the document stating whether a measuring instrument conforms to its maximum permissible errors,
+  as distinct from the calibration certificate (FD X07-012). Cited together with FD X07-012 in a 2008 French ministerial decision on bodies approved
+  for initial verification. Field list not seen.
+- governs: French convention for in-company verification records of measuring equipment (conformity statement vs calibration results).
+- related: fd-x07-012-calibration-certificate-measuring-means_afnor_1995; NF X07-010; iso-10012_iso_2026 (NF EN 30012-1 was its predecessor in France).
+- source-of-info: https://www.boutique.afnor.org/en-gb/standard/x07011/metrology-tests-company-metrology-checking-report-of-means-of-measurement/fa039281/336 ;
+  https://metrologie.entreprises.gouv.fr/files_metrologie/files/reglemen/textes/deci-08001100071.pdf (decision citing both; not read)
+- purchase: AFNOR boutique; price not shown.
+- found: 2026-11-10 WebSearch "NF X07-011 constat de vérification des moyens de mesure contenu certificat d'étalonnage FD X07-012 norme"
+- areas: P0-05, P0-06
+
+### fd-x07-012-calibration-certificate-measuring-means_afnor_1995
+- cite: FD X07-012:1995-11 Métrologie — Métrologie dans l'entreprise — Certificat d'étalonnage des moyens de mesure (English: Metrology — Company metrology — Calibration certificate of measuring means). Documentation booklet (fascicule de documentation), 21 pp.; current.
+- title-orig: Métrologie dans l'entreprise — Certificat d'étalonnage des moyens de mesure
+- lang: fr
+- copyright: PW (AFNOR)
+- scope: French guidance on the content and issue of calibration certificates for measuring equipment in company metrology (generalities of
+  calibration and its modalities per the visible contents heading). Paired with NF X07-011 (verification report). ICS 17.020.
+- governs: French convention for calibration certificate content (pre-dating ISO/IEC 17025 7.8 and DCC).
+- related: nf-x07-011-verification-report-measuring-means_afnor_1994; iso-iec-17025_iso_2017; dcc-xsd_ptb_2024.
+- source-of-info: https://www.boutique.afnor.org/standard/fd-x07-012/metrology-company-metrology-calibration-certificate-of-the-measuring-means/article/622329/fa041611
+- purchase: AFNOR boutique; price not shown.
+- found: 2026-11-10 same query as above
+- areas: P0-05, P0-06
+
+### rg-aero-00016-dossier-de-controle_bnae_1977
+- cite: BNAE (1977). RG.Aéro 000 16 — Dossier de contrôle (English: Quality control record / inspection file). Recommandation générale, 1977-01-01; listed as current by a reseller.
+- title-orig: Dossier de contrôle
+- lang: fr
+- copyright: PW (BNAE; reseller shows "not available in your region")
+- scope: French aerospace general recommendation on how the inspection file (Dossier de Contrôle) for a supplied item is built and organised and which documents
+  make it up: general definitions, composition (general documents and supply-specific documents, non-conformity handling instructions, supply follow-up
+  documents), changes to the file, distribution, application procedures. Base documents come from the definition file (RG.Aéro 000 05, Dossier de Définition).
+  Whether a first-article record is part of it is not stated in the abstract.
+- governs: composition of the per-item inspection record set in French aerospace practice (pre-EN 9100/9102 lineage).
+- related: RG.Aéro 000 05 (dossier de définition); RG.Aéro 000 17 (industrial record evolution); as9102-forms_iaqg_2020; en-9102 (P0-01).
+- source-of-info: https://shop.standards.ie/en-ie/standards/rg-aero-00016-1977-191585_saig_bnae_bnae_458417
+- purchase: BNAE / AFNOR; not checked.
+- found: 2026-11-10 WebSearch "BNAE \"RG.Aéro\" recommandation générale rapport de contrôle premier article dossier qualité procès-verbal"
+- areas: P0-05, P0-01
+
+### Italian
+
+### test-report-requirements-findings_accredia_2024
+- cite: Scognamiglio, M. (2024). Rapporto di prova: requisiti e criticità (English: Test report: requirements and critical points). ACCREDIA (Italian national accreditation body), Testing Laboratories Department, seminar slides, November 2024.
+- title-orig: Rapporto di prova: requisiti e criticità
+- lang: it
+- type: course (accreditation-body seminar slides)
+- tier: T3
+- copyright: FR (public download from accredia.it; no licence or restriction notice seen)
+- read-copy: https://accredia.it/wp-content/uploads/2024/11/Rapporti-di-prova-requisiti-e-criticita-Maria-Scognamiglio.pdf (local library/test-report-requirements-findings_accredia_2024.pdf/.txt)
+- found: 2026-11-10 WebSearch "ACCREDIA regolamento tecnico rapporti di prova contenuto marchio \"rapporto di prova\" requisiti emissione RT documento pdf"
+- areas: P0-05, P0-06
+- summary: Accreditation-body reading of ISO/IEC 17025 clause 7.8 (reporting of results) with anonymised assessment findings (rilievi).
+  Reporting findings were 2,235 in January–August 2024, about 14 % of all findings, mostly under 7.8.2 (common report requirements) and 7.8.3 (test-report specifics).
+  Points made: results are reviewed and approved before issue, all issued reports are kept as technical records; simplified presentation allowed by agreement
+  if the approver is identified and omitted information stays available; ACCREDIA harmonises the title "Rapporto di prova" to distinguish it from certification;
+  location categories 0–III for tests at permanent, temporary, mobile or customer sites must be identifiable; the end of the report may be shown by
+  page numbering "n of N" or a digital signature of the whole document; method, deviations, uncertainty in the measurand's unit, decision rule for conformity
+  statements, subcontracted results; a matrix of when the accreditation mark may appear and when non-accredited tests are flagged with an asterisk (RG-09).
+- concepts: rapporto di prova (RdP); rapporto di taratura (RdT); presentazione semplificata; rilievo; regola decisionale; dichiarazione di conformità; marchio ACCREDIA; RT-08; RG-09; firma digitale; fine del rapporto.
+- inputs/outputs: rules for test-report content and marking under accreditation.
+- reported-results: finding counts per 17025 sub-clause (Jan–Aug 2024), as stated.
+- follow-up: ACCREDIA RT-08 (accreditation prescriptions for testing labs), RG-09 rev.12 (use of the mark), both free on accredia.it.
+
+### Czech
+
+### aqap-2131-final-inspection-test-cos-051673_uos_2021
+- cite: Úřad pro obrannou standardizaci, katalogizaci a státní ověřování jakosti (2021). ČOS 051673, 1. vydání, Změna 1: Požadavky NATO na ověřování kvality při výstupní kontrole a zkoušení (implements NATO AQAP-2131(C) NATO Quality Assurance Requirements for Final Inspection and Test). Praha, 16 pp., bilingual Czech/English.
+- title-orig: Požadavky NATO na ověřování kvality při výstupní kontrole a zkoušení
+- lang: cs (with parallel English text)
+- type: standard
+- tier: T1
+- copyright: FR (Czech defence standard distributed free, marked "NEPRODEJNÉ" (not for sale); no use restriction beyond copyright)
+- read-copy: https://oos-data.army.cz/cos/cos/051673.pdf (local library/aqap-2131-final-inspection-test-cos-051673_uos_2021.pdf/.txt; host has no robots.txt (404))
+- found: 2026-11-10 WebSearch "ČOS český obranný standard protokol o zkoušce náležitosti obsah vojenský materiál kvalifikační zkoušky pdf"
+- areas: P0-05, P0-01
+- summary: NATO contractual QA requirements for suppliers whose products need only final inspection and test (companion to AQAP-2110 in P0-01).
+  Record-relevant clauses: retain documented information of inspection and test sufficient to demonstrate conformity; documented inspection procedures
+  with acceptance criteria; recognisable inspection/test status at every stage; metrologically confirmed inspection devices, with notification of the
+  Government QA Representative (GQAR) and details of affected (incl. delivered) product when equipment fails recalibration; documented competence of
+  inspection personnel; records of verification of purchased product; traceability through production, inspection and delivery; Certificate of Conformity
+  at release (OEM or authorised-manufacturer CoC if the supplier is not the maker); 10 working days' notice for witnessed final inspection;
+  records of rework/repair/use-as-is dispositions. National note: in the Czech Republic the CoC is termed "Osvědčení o jakosti a kompletnosti" (Act 309/2000 Coll.).
+- concepts: výstupní kontrola a zkoušení (final inspection and test); dokumentované informace; GQAR; Certificate of Conformity / Osvědčení o jakosti a kompletnosti; metrologická konfirmace; stav zkoušky.
+- inputs/outputs: requirements on inspection records, CoC and notifications accompanying delivered product.
+- follow-up: aqap-2110-quality-design-development-production_nato_2016 (P0-01); ISO 10012 (iso-10012_iso_2026).
+
+### aectp-100-environmental-guidelines-cos-999937_uos_2021
+- cite: Úřad pro obrannou standardizaci, katalogizaci a státní ověřování jakosti (2021). ČOS 999937, 1. vydání: Směrnice ke vlivu prostředí na vojenský materiál (implements NATO AECTP-100 Ed. E Environmental Guidelines for Defence Materiel; based also on STANAG 4370). Praha, 112 pp.
+- title-orig: Směrnice ke vlivu prostředí na vojenský materiál
+- lang: cs
+- type: standard
+- tier: T1
+- copyright: FR (free Czech defence standard)
+- read-copy: https://oos-data.army.cz/cos/cos/999937.pdf (local library/aectp-100-environmental-guidelines-cos-999937_uos_2021.pdf/.txt), section 9.7 read
+- found: 2026-11-10 same query as above
+- areas: P0-05
+- summary: Section 9.7 defines the Environmental Test Report (ETR, protokol o zkoušce vlivu prostředí): an objective record of all environmental testing
+  relevant to quality, reliability and safety; states pass/fail against specified performance requirements; includes a detailed record of each test,
+  the list of equipment used, description of the test facility and of the instrumentation system, the procedure used, anomalies and deviations from the
+  test plan; technically reviewed while keeping objectivity; checked for coverage of all requirements and plans defined in the environmental management plan (GEMP);
+  often drafted progressively during multi-year programmes and closed at completion so that details are not lost when staff leave.
+- concepts: ETR; GEMP; zkušební protokol; anomálie; odchylky od plánu zkoušek.
+- inputs/outputs: test programme results -> environmental test report supporting production and in-service decisions.
+- stated-limitations: environmental testing, not dimensional inspection; included as a defence test-report content example.
+
+### construction-unified-record-forms-ningbo_nbjs_2022
+- cite: 宁波市住房和城乡建设局 (Ningbo Municipal Housing and Urban-Rural Development Bureau) (2022). 宁波市工程建设项目统一用表 通用分册 (English: Unified forms for construction projects in Ningbo — general volume). April 2022, 141 pp. Compiled per GB 50300-2013, GB/T 50328-2014 (2019 ed.), GB/T 50319-2013 and Zhejiang DB33/T 1192-2020.
+- title-orig: 宁波市工程建设项目统一用表（通用分册）
+- lang: zh
+- type: report (government form set)
+- tier: T3
+- copyright: FR (government publication on a Zhejiang provincial government file host; no licence or restriction notice seen)
+- read-copy: https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3516/site/attach/0/3743824c99284102bdce92083c238a0e.pdf (local library/construction-unified-record-forms-ningbo_nbjs_2022.pdf/.txt)
+- found: 2026-11-10 WebSearch "GB 50300-2013 建筑工程施工质量验收统一标准 检验批质量验收记录 附录 表格 主控项目 一般项目 实测"
+- areas: P0-05
+- summary: Construction-sector example of nationally anchored, numbered inspection-record forms (B3 scope addition: construction inspection report forms).
+  The Chinese acceptance scheme of GB 50300-2013 (建筑工程施工质量验收统一标准; mandatory clauses 5.0.8 and 6.0.6; replaces GB 50300-2001) organises
+  acceptance as inspection lot (检验批) -> sub-item -> sub-part -> unit project. The form set implements it with numbered forms (甬统表-C1-nn) per party
+  (owner A, supervisor B, contractor C1...). The inspection-lot acceptance record (检验批质量验收记录) has header fields (project, sub-part, sub-item, lot location,
+  lot capacity 检验批容量, contractor/subcontractor and quality staff, construction basis and acceptance basis) and a table split into main control items
+  (主控项目) and general items (一般项目), each with design/code requirement, minimum/actual sample size (最小/实际抽样数量), inspection record and result,
+  followed by contractor and supervising-engineer conclusions and signatures. The process quality check form (工序质量检查表) lists items with standard
+  allowable deviation (mm) and up to 10 measured points (实测数据). Other forms: original on-site acceptance record, hidden-work acceptance with photo sheet,
+  parallel-inspection records by the supervisor, witness sampling records, archive transfer forms, lifelong quality-responsibility commitments.
+- concepts: 检验批; 主控项目; 一般项目; 允许偏差; 实测数据; 最小/实际抽样数量; 隐蔽工程验收记录; 平行检验; 见证取样; 统一用表; 工程资料归档 (GB/T 50328).
+- inputs/outputs: inspection plan and measured deviations -> signed acceptance records forming the project archive.
+- stated-limitations: municipal implementation; national appendix forms of GB 50300 not read (standard text only seen as unofficial copies, not used).
+- follow-up: GB 50300-2013 (national standard, MOHURD); GB/T 50328-2014 archiving; DB33/T 1192-2020.
+
+### Spanish
+
+### data-integrity-guide-g-enac-24_enac_2022
+- cite: ENAC (Entidad Nacional de Acreditación) (2022). G-ENAC-24 Guía para el aseguramiento de la integridad de datos, Rev. 4, marzo 2022, Serie 0 (English: Guide to assuring data integrity). 23 pp.; annexes for UNE-EN ISO/IEC 17025 (I), UNE-EN ISO 15189 (II, clinical, out of scope) and UNE-EN ISO/IEC 17020 (III, added in Rev. 4).
+- title-orig: Guía para el aseguramiento de la integridad de datos
+- lang: es
+- type: report (accreditation-body guidance)
+- tier: T2
+- copyright: FR (free download from enac.es; no licence or restriction notice seen; robots.txt allows /documents/)
+- read-copy: https://www.enac.es/documents/7020/c53724a1-ddd7-45cb-b542-4c01ece63ad3 (local library/data-integrity-guide-g-enac-24_enac_2022.pdf/.txt)
+- found: 2026-11-10 WebSearch "G-ENAC-24 guía integridad de datos laboratorios entidades de inspección anexo" (lead from the ENAC 17020 search)
+- areas: P0-05, P0-11
+- summary: Guidance for accredited bodies on showing that data are attributable, traceable, accurate and retrievable over their life cycle (ALCOA/ALCOA+ named),
+  with general and computer-system recommendations, then per-standard annexes. Annex III (inspection bodies, ISO/IEC 17020:2012 clauses) asks for: an inventory of
+  computer systems and data-generating equipment; validation or verification records for automated systems and revalidation after relevant hardware or
+  software changes; integrity of data from equipment the body does not own; controlled item identification; inspection records whose "dynamic data"
+  (data that let the result be reproduced from the primary data) are also kept; automatic user and date-time trace of electronic records; modifications
+  traceable to originals (audit trail); report integrity checked against originals or, for system-generated reports, validation of consistency between report
+  and original electronic data; risk-proportionate security for electronic transmission; approval by legally valid electronic signature; traced reissues
+  and corrections; general-purpose non-customised commercial software considered validated, customised software validated.
+- concepts: integridad de datos; ALCOA/ALCOA+; datos primarios; datos dinámicos; metadatos; audit trail; firma electrónica; validación de software; registros de inspección; informes y certificados de inspección.
+- inputs/outputs: requirements on records, raw and reproduction data, and report generation/signature in inspection and testing bodies.
+- follow-up: iso-iec-17020_iso_2012 (2026 edition note); cfr21-part11-electronic-records_fda_2026.
+
+### Portuguese
+
+### nit-dicla-021-uncertainty-expression-calibration_cgcre
+- cite: Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertainty by calibration laboratories). Brazilian accreditation rule; rev. 02 cited in a PUC-Rio dissertation; current revision not verified.
+- title-orig: Expressão da incerteza de medição por laboratórios de calibração
+- lang: pt
+- copyright: FR (Cgcre documents are free on gov.br; the current text was not located)
+- scope: Brazilian accreditation body's rule for presenting measurement uncertainty on calibration certificates, complementing ABNT NBR ISO/IEC 17025 clause 7.8
+  (per DOQ-CGCRE-057 as summarised in search results). Clause 6.3 as quoted in Inmetro technical-committee CT-11 minutes (April 2012): the expanded
+  uncertainty is stated with at most two significant digits; the result in final form is rounded to the last significant digit of the expanded uncertainty,
+  using the usual rounding rules per GUM section 7 (note pointing to ISO 80000-1:2009). The committee raised, for clarification, whether a result may be stated
+  with more decimals than the instrument resolution (example 50,1 °C ± 0,05 °C versus 50,10 °C ± 0,05 °C). Use of the accreditation symbol on certificates is
+  governed separately by NIE-Cgcre-009.
+- governs: numeric presentation of result and uncertainty on accredited Brazilian certificates.
+- related: rounding-results-uncertainties-dkd-l-13-3_dkd_2021 (P0-06, German DKD rule on rounding); policy-uncertainty-calibration_ilac_2020 (P0-06); iso-iec-17025_iso_2017.
+- source-of-info: https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/ata-reuniao-ct11-abr2012.pdf (local library/inmetro-ct11-minutes-nit-dicla-021_inmetro_2012.pdf/.txt; gov.br robots.txt allows the path)
+- purchase: free (Inmetro); not checked.
+- found: 2026-11-10 WebSearch "NIT-DICLA-021 expressão da incerteza de medição por laboratórios de calibração pdf gov.br inmetro revisão"
+- areas: P0-05, P0-06
+
+### Russian (continued)
+
+### verification-procedure-certificate-content-order-2510_minpromtorg_2020
+- cite: Минпромторг России (2020). Приказ от 31.07.2020 № 2510 «Об утверждении порядка проведения поверки средств измерений, требований к знаку поверки и содержанию свидетельства о поверке» (English: Order No. 2510 approving the procedure for verification of measuring instruments, requirements for the verification mark and the content of the verification certificate). Registered by the Ministry of Justice 2020-11-20 No. 61033; in force 2021-01-01 to 2027-01-01 (successor not checked); replaced Order No. 1815 of 2015.
+- title-orig: Об утверждении порядка проведения поверки средств измерений, требований к знаку поверки и содержанию свидетельства о поверке
+- lang: ru
+- type: report (legal act)
+- tier: T1
+- copyright: PD (official legal act; Russian Civil Code art. 1259(6) excludes official documents from copyright)
+- read-copy: https://legalacts.ru/doc/prikaz-minpromtorga-rossii-ot-31072020-n-2510-ob-utverzhdenii/ (legal-text portal; WebFetch summary)
+- found: 2026-11-10 WebSearch "приказ Минпромторга 2510 порядок поверки свидетельство о поверке сведения о результатах поверки ФГИС Аршин ..."
+- areas: P0-05, P0-06, P0-12
+- summary: In the Russian legal-metrology system the primary record of a verification result is an entry in the Federal Information Fund for ensuring
+  the uniformity of measurements (FGIS "Arshin"); a mark, a certificate on the owner's request and/or a passport entry may be added; a negative result gives
+  a notice of unfitness; verification protocols are issued where the method requires. Results go to the Fund within 20 working days (reference standards)
+  or 40 working days (other instruments). Annex 3 fixes certificate content: number; validity date or "indefinite"; accredited body and its accreditation
+  number; instrument type name and designation, modification, type-registry number, composition, serial number; quantities and sub-ranges verified or
+  excluded; verification method document; reference standards with registry and serial numbers; influence quantities and values; conformity conclusion and
+  fitness for use; verification mark; Fund record number; signatory, verifier, date. Electronic certificates, notices and standalone protocols are signed with an
+  enhanced qualified electronic signature.
+- concepts: поверка (verification); свидетельство о поверке; извещение о непригодности; протокол поверки; ФГИС «Аршин»; Федеральный информационный фонд по обеспечению единства измерений; усиленная квалифицированная электронная подпись; влияющие факторы.
+- inputs/outputs: verification results -> registry record (primary) + optional certificate; field list as above.
+- stated-limitations: legal-metrology verification (pass/fail against metrological requirements), not calibration or product inspection; data fields of the Fund record are set by a separate procedure under Federal Law 102-FZ (not read).
+
+### Japanese (continued)
+
+### blockchain-quality-records-asphalt-plant_yokoyama_2024
+- cite: Yokoyama, T.; Sato, M.; Ozawa, K. (2024). アスファルト混合所の品質管理のためのブロックチェーン技術を活用した情報システムのプロトタイプ開発と実証 (English: Prototype development and demonstration of an information system using blockchain technology for quality control at asphalt mixing plants). 土木学会論文集 (Journal of JSCE) 80(12), article 24-00071. doi:10.2208/jscejj.24-00071
+- title-orig: アスファルト混合所の品質管理のためのブロックチェーン技術を活用した情報システムのプロトタイプ開発と実証
+- lang: ja
+- type: journal
+- tier: T1
+- copyright: FR (free access on J-STAGE, © 2024 JSCE, no CC licence stated)
+- read-copy: https://www.jstage.jst.go.jp/article/jscejj/80/12/80_24-00071/_article/-char/ja/ (abstract page; PDF not fetched, J-STAGE robots.txt disallows *_pdf)
+- found: 2026-11-10 J-STAGE API text="検査データ 改ざん" (102 hits)
+- areas: P0-05, P0-11
+- summary: Construction-materials quality-control records (Marshall stability test data at asphalt mixing plants) are written to a blockchain-based
+  information system to raise the reliability (tamper evidence) of test data and to rationalise testing work; a linked smartphone app reduces data entry and
+  organisation effort; the abstract states the effect was confirmed in a demonstration. Authors from a road contractor's research institute and the University of Tokyo.
+- concepts: 品質管理; 試験データの信頼性; ブロックチェーン; マーシャル安定度試験; 改ざん防止 (tamper prevention); 情報システム.
+- inputs/outputs: material test results at the plant -> tamper-evident shared QC record.
+- stated-limitations: abstract only; blockchain design not described in the abstract.
+
+### Chinese (continued)
+
+### medical-device-self-test-report-framework_nmpa_2021
+- cite: 国家药品监督管理局 (NMPA) (2021). 医疗器械注册自检管理规定 (English: Provisions on self-testing for medical device registration), Announcement 2021 No. 126 of 2021-10-21; read copy: public-comment draft 医疗器械注册自检工作规定（征求意见稿）, June 2021, with Annex 1 自检报告内容框架要求 (content framework of the self-test report), Annex 2 (test equipment table) and Annex 3 (test personnel table).
+- title-orig: 医疗器械注册自检管理规定
+- lang: zh
+- type: report (regulatory provision)
+- tier: T1
+- copyright: PD (government regulatory document; Chinese Copyright Law art. 5 excludes official documents)
+- read-copy: https://www.nmpa.gov.cn/directory/web/nmpa/images/1622594203429067071.doc (draft; local library/medical-device-self-test-report-framework_nmpa_2021.doc/.txt; nmpa.gov.cn robots.txt returns 404 = none)
+- found: 2026-11-10 WebSearch "医疗器械注册自检管理规定 2021年第126号 附件1 检验报告模板 nmpa.gov.cn"
+- areas: P0-05
+- summary: Medical-device sector national form (B3 scope addition). A manufacturer's own full-item test report against the product technical requirements may
+  support registration. The report must be accurate, clear, without alterations, and cover the other models of the registration unit with a typicality and
+  difference analysis. Annex 1 framework: cover (applicant, report number, sample name, test category "self-test", manufacturer and address); first page
+  (sample name, model, batch/serial number, manufacturer, production date, sample quantity, sampling date/base/location if applicable, test items, test basis,
+  test dates, conclusion, main tester, reviewer and approver each with date, remarks naming subcontracted labs and items); body pages each with report number
+  and page number, a table of item number, clause of the technical requirement, test item, requirement text, measured result (实测结果), single-item verdict
+  (单项判定结论), test set-up drawing, sample photos (packaging, label, item, internal structure), remarks; full version of software in test equipment and of
+  test software; sample description; subcontracted reports attached; non-applicable entries explained. Annex 2 equipment table: name, ID/lot, model, range,
+  expanded uncertainty with k, MPE, accuracy class, traceability route. Applicants also submit a declaration of capability and a declaration of authenticity.
+- concepts: 自检报告; 产品技术要求; 全项检验; 实测结果; 单项判定结论; 主检/审核/批准; 分包; 典型性/型号覆盖; 检验用软件版本; 扩展不确定度; 溯源方式; 真实性自我保证声明.
+- inputs/outputs: technical-requirement clauses + measurements -> structured self-test report with per-clause verdicts.
+- stated-limitations: draft text read; final Announcement 126 annex not compared.
+
+### Other (lead from German catalogue: standardised test-report formats)
+
+### oiml-r49-3-water-meter-test-report-format_oiml_2024
+- cite: OIML (2024). OIML R 49-3:2024 (E) Water meters for cold potable water and hot water — Part 3: Test report format. 133 pp. Equivalent to ISO 4064-3:2024 (EN ISO 4064-3:2025; DIN EN ISO 4064-3; STN EN ISO 4064-3:2025-04, 80 pp.). Supersedes R 49-3:2013.
+- lang: en (OIML publishes in English and French; found via the German DIN catalogue record "Format des Prüfberichtes")
+- type: standard
+- tier: T1
+- copyright: FR (free download from OIML, as for other OIML entries in P0-06; no licence or restriction notice seen; robots.txt allows all)
+- read-copy: https://www.oiml.org/en/files/pdf_r/r049-3-e24.pdf (local library/oiml-r49-3-water-meter-test-report-format_oiml_2024.pdf/.txt)
+- found: 2026-11-10 DNB SRU tit=Prüfbericht* (DIN EN ISO 4064-3 record) -> Slovak portal -> WebSearch "OIML R 49-3 2024 test report format water meters pdf oiml.org publications"
+- areas: P0-05, P0-06
+- summary: Example of a normative, test-by-test report format attached to a measuring-instrument recommendation (each OIML instrument Recommendation follows the
+  pattern part 1 requirements, part 2 test procedures, part 3 test report format). The report records the results of every type-evaluation test and examination;
+  forms derive one-to-one from the test procedures in R 49-2. Mandatory in the OIML Certification System (OIML-CS); recommended in English and/or French for
+  cross-border acceptance. Structure: explanatory notes (pass "+", fail "−", n/a; unit names stated in each form; P/F ticks in a summary of type evaluation
+  and a checklist), clause 4 type-evaluation report (model submitted, test-equipment information with name, type and reference number for traceability, test
+  forms for all meters and for electronic meters), clause 5 initial-verification report, mandatory Annex A list of type documents.
+- concepts: test report format; type evaluation report; initial verification report; summary of type evaluation; checklist; EUT; MPE; OIML-CS.
+- inputs/outputs: test results per procedure clause -> fixed-layout report forms with pass/fail per test.
+- stated-limitations: legal-metrology instrument testing, not product dimensional inspection; included as the pattern of a standardised report format.
+- follow-up: other OIML "-3" test report formats (e.g. R 76-2 for weighing instruments); OIML-CS rules.

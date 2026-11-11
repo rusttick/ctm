@@ -1,11 +1,12 @@
 # P0-05 — Output and report formats — digest
 
-pass-state: snowball complete 2026-11-09
-progress: snowball pass finished: 22 new entries (12 read, 10 blocked stubs), 1 update (ISO 15708-3), 1 supplanted (NIST AMS 500-1), 0 excluded.
+pass-state: language sweep complete 2026-11-10
+progress: language sweep finished: 25 new entries (12 read in full or in the relevant clause, 13 catalogue/abstract stubs), 1 update (ISO/IEC 17020:2026), 0 excluded, 0 supplanted; 1 robots correction logged (HAL API /search/).
 
 ## L3 area overview
 
-Passes: seed complete 2026-11-08 (38 entries); snowball complete 2026-11-09 (22 new entries, 1 update, 1 supplanted; 60 entries in total).
+Passes: seed complete 2026-11-08 (38 entries); snowball complete 2026-11-09 (22 new entries, 1 update, 1 supplanted; 60 entries in total);
+language sweep complete 2026-11-10 (25 new entries, 1 update; 85 entries in total).
 Scope covered: human-readable FAI/approval report forms, sector report and record clauses (space, rail, nuclear, oil and gas, NDT, additive),
 machine-readable inspection-results and statistics formats and their lineage, calibration/test/inspection report content rules,
 record and e-signature rules, adjacent-industry results formats.
@@ -44,6 +45,29 @@ Topics and coverage (slugs in sources.md unless another area is named):
 - Material certificates: en-10204_cen_2004, en-10168_cen_2004 (PW).
 - SPC exchange: AQDEF excluded (vendor spec); QIF Statistics is the open alternative; ISO 22514 not found in the Slovak portal (P0-06 to cover).
 
+- Language sweep 2026-11-10 (national report forms and conventions; section "Language sweep" in sources.md):
+  - Test/inspection report content rules: ru gost-r-58973-test-report-rules_rosstandart_2020 (PW; form and attributes, paper and electronic);
+    it test-report-requirements-findings_accredia_2024 (17025 7.8 reading with finding statistics, end-of-report by page numbering or digital signature, mark matrix);
+    pt nit-dicla-021-uncertainty-expression-calibration_cgcre (two significant digits, rounding of result to uncertainty);
+    fr nf-x07-011-verification-report-measuring-means_afnor_1994 and fd-x07-012-calibration-certificate-measuring-means_afnor_1995 (verification report vs calibration certificate, PW);
+    ru verification-procedure-certificate-content-order-2510_minpromtorg_2020 (PD; registry record first, certificate field list, qualified e-signature);
+    ISO/IEC 17020:2026 published (update appended to iso-iec-17020_iso_2012; new data/information-control clause incl. digital systems, AI, remote inspection).
+  - Record vs report vs certificate document classes: zh inspection-process-control-procedure_nuaa_2018 (检验规程/检验记录/检验报告/产品合格证明);
+    fr rg-aero-00016-dossier-de-controle_bnae_1977 (PW); ru gost-3-1502-technical-control-documents_gosstandart_1985 (inspection operation card with numbered dimensions, PW);
+    cs aqap-2131-final-inspection-test-cos-051673_uos_2021 (NATO final-inspection records and CoC, free bilingual).
+  - Material/product inspection documents: de din-55350-18-quality-inspection-certificates_din_1987 (withdrawn); iso-16228-fastener-inspection-documents_iso_2017;
+    ja jis-g-0415-steel-inspection-documents_jsa_2024 (all PW).
+  - Record retention and data integrity: de vda1-documented-information-retention_vda_2026 (PW); es data-integrity-guide-g-enac-24_enac_2022 (dynamic data, audit trail,
+    report-vs-original validation, e-signature for inspection bodies).
+  - Digital and tamper-evident reports: de digital-test-report-additive-parts-dcc_laquai_2026 (DCC schema as AM test report, PW abstract);
+    zh electronic-test-report-basic-information_cas_2020 (information model draft, host unreachable); ko test-report-anti-forgery-architecture-defence_lee_2016,
+    digital-test-report-distribution-utradehub_motie_2025; ja blockchain-quality-records-asphalt-plant_yokoyama_2024.
+  - Standardised test-report formats: oiml-r49-3-water-meter-test-report-format_oiml_2024 (OIML part-3 pattern, mandatory in OIML-CS; = ISO 4064-3).
+  - Sector forms (B1/B3 additions): construction zh construction-unified-record-forms-ningbo_nbjs_2022 (GB 50300 inspection-lot records: main control/general items,
+    sample sizes, allowable deviation and measured points); medical devices zh medical-device-self-test-report-framework_nmpa_2021 (per-clause measured result and verdict,
+    software versions, equipment uncertainty table); power generation ja jec-4003-hydro-turbine-dimensional-inspection_ieej_2025 (PW);
+    defence test report cs aectp-100-environmental-guidelines-cos-999937_uos_2021 (ETR content).
+
 Gaps (not yet covered or only as PW/RW stubs):
 - Free text of any FAI-specific report clause outside aerospace (EN 15085-5 4.8.3, IRIS Guideline 2) — all PW or unofficial copies only.
 - PPAP dimensional-results/PSW field list and VDA 2 forms from a free official source.
@@ -51,7 +75,10 @@ Gaps (not yet covered or only as PW/RW stubs):
 - Text of CT report clauses (ISO 15708-3 5.4, VDI/VDE 2630, ASTM E1570 by designation only).
 - ECSS-Q-ST-10-09 NCR DRD and ECSS-E-ST-10-03 test DRDs not yet read; EN ISO 3834-5 welding documents.
 - Construction-sector and medical-device inspection report forms not searched.
-- Language sweeps not started (de, zh, ja, fr, it, ru, ko, pl, cs, es, pt beyond one MSc thesis).
+- Language sweep done; still open: Polish report conventions (all searches no-new), Spanish and Portuguese CMM/inspection-report practice (only accreditation-body items),
+  Korean KOLAS-R report rules (knab.go.kr not fetched), Chinese T/CAS e-report model and T/CABC 10-2024 (ttbz.org.cn unreachable), RB/T 214 and GJB 1442A (PW),
+  JIS texts (JSA/JISC maintenance), final NMPA Announcement 126 annex, Russian FIF record fields under 102-FZ, ČOS 235002 Annex C.
+- CMM report practice in national languages: hits describe named commercial software outputs (not usable, § 4.3) — no neutral national-language source found.
 
 Open questions (documented, not answered):
 - QIF combinedUncertainty: rios 2020 confirms it is optional and carries no coverage factor in the type; D-SI and STEP qualified measures are explicit — how to map (analysis).
@@ -62,16 +89,30 @@ Leads handed to P0-12 (digital certificates; not entered here): 10.3390/app13106
 dcc-end-to-end-quality-infrastructure_hackel_2023 and pdfa3-dcc_boschung_2021 (both BW, seed entries); Mustapää thesis; GEMIMEG-II; CIRCABC D-CoC specification;
 IDTA DQD later parts; XAdES/PDF-A-3 embedding of certificates.
 
-Saturation: not saturated. Last ten distinct steps: Čop forward/backward (no-new), Kwon full forward set (no-new), CT/NDE/FAI OpenAlex searches (no-new),
+Saturation (after language sweep): not saturated, approaching for national report forms at current access. Last twelve sweep steps: Polish 3 queries no-new, BDTD no-new,
+KOLAS no-new, Czech CT theses no-new (leads to P0-07), Russian e-protocol no-new (leads to P0-12); new: NMPA, OIML R 49-3, J-STAGE fraud query (1), Order 2510, NIT-DICLA-021 —
+about 5 of 12 steps new, one item each; most remaining items are behind walls or unreachable hosts. Estimate: roughly 70 % of the area covered.
+Earlier (snowball) saturation note: last ten distinct steps: Čop forward/backward (no-new), Kwon full forward set (no-new), CT/NDE/FAI OpenAlex searches (no-new),
 ISO 22514 portal (no-new), ECSS 10-09 lookup (not found), Y14.45/GD&T searches (1 BW stub), QIF title search (1 new), interoperability-review search (1 new),
 QIF 4.0 search (1 new), ISO 3452-1 portal (1 new): about 4 of 10 returned something new, each a single item.
 The QIF/results-format lineage is close to saturation (forward sets of the four QIF seed papers now return only handled items);
 sector report clauses are not (each new sector search still yielded 1–3 items). Estimate: roughly 55 % of the area covered.
 
 Terminology (original-language terms collected):
-- de: Produktionsprozess- und Produktfreigabe (PPF), Erstmusterprüfbericht, Deckblatt, Messprotokoll, Prüfbericht, Prüfprozesseignung.
-- zh: 首件鉴定, 首件检验, 首件鉴定检验报告, 首件鉴定目录, 首件生产过程原始记录, 审查报告.
-- pt: processo metrológico; análise e relatórios de informação metrológica; relatório de inspeção.
+- de: Produktionsprozess- und Produktfreigabe (PPF), Erstmusterprüfbericht, Deckblatt, Messprotokoll, Prüfbericht, Prüfprozesseignung, digitaler Prüfbericht,
+  Qualitätsprüf-Zertifikat, Prüfbescheinigung, Werksbescheinigung, Werkszeugnis, Abnahmeprüfzeugnis, Dokumentierte Information und Aufbewahrung, Format des Prüfberichtes.
+- zh: 首件鉴定, 首件检验, 首件鉴定检验报告, 首件鉴定目录, 首件生产过程原始记录, 审查报告, 检验规程, 检验记录, 检验报告, 产品合格证明, 产品履历本, 关键过程实测记录,
+  电子检验检测报告, 电子签章, 检验批质量验收记录, 主控项目, 一般项目, 允许偏差, 实测数据, 抽样数量, 自检报告, 单项判定结论, 产品技术要求.
+- ru: протокол испытаний, реквизиты, ГОСТ Р 58973, операционная карта технического контроля (КТК), контролируемые параметры, поверка, свидетельство о поверке,
+  извещение о непригодности, ФГИС «Аршин», усиленная квалифицированная электронная подпись.
+- ja: 検査成績書, 試験成績書, ミルシート, 検査文書 (JIS G 0415), 寸法検査, 検査データ改ざん, 品質不正.
+- ko: 시험성적서, 성적서 위·변조 방지, 디지털시험성적서, 전자문서지갑, 초도품검사, KOLAS 공인성적서.
+- fr: constat de vérification, certificat d'étalonnage, dossier de contrôle, dossier de définition, revue premier article.
+- it: rapporto di prova (RdP), rapporto di taratura, presentazione semplificata, regola decisionale, marchio ACCREDIA.
+- es: informe de ensayo, informe de inspección, integridad de datos, datos dinámicos, audit trail.
+- cs: protokol o zkoušce, výstupní kontrola a zkoušení, Osvědčení o jakosti a kompletnosti.
+- pl: protokół z badań, sprawozdanie z badań, świadectwo wzorcowania (searched, no usable sources).
+- pt: processo metrológico; análise e relatórios de informação metrológica; relatório de inspeção; certificado de calibração; expressão da incerteza (NIT-DICLA-021).
 - sk: Protokol o skúške (test report clause title in STN previews); Vzor skúšobného protokolu (example test report).
 - en: FAIR, PSW, ballooned drawing, DPD, CMC, DCC, D-SI, DRMD, D-CoC, AAS, DML, AP219, AP235, DID, CDRL, statement of conformity, guarded acceptance,
   DRD, VCD, EIDP, HPR, AMVR, PVR, NCR, RFD/RFW, registration level, hold point, QA records, ITP, MRB, IRS/QRS, AM-CDD/AM-CDM, TIC, TID 1500.

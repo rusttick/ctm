@@ -160,7 +160,8 @@ How we use each category:
   Cite the published version and note which copy was read (`read-copy:`).
 - Respect `robots.txt` and published rate limits.
   Read a service's `robots.txt` before the first scripted call to it, and log the check.
-  Known disallowed paths: CyberLeninka `/api/`, `/search`, and article PDF paths (article HTML pages are allowed).
+  Known disallowed paths (checked 2026-11-10): CyberLeninka `/api/`, `/search`, and article PDF paths (article HTML pages are allowed);
+  J-STAGE `/*_pdf` (article landing pages are allowed; PDFs are not fetched by script); HAL API `/search/`, `/*/search/`, `/ref/`, `/oai/`.
   Make requests one at a time, not in large parallel bursts.
 - GitHub is read-only.
   - Never write to GitHub in any way:
@@ -191,7 +192,7 @@ How we use each category:
 - arXiv API (`export.arxiv.org/api/query`).
 - Zenodo (`zenodo.org/api/records`), HAL (`api.archives-ouvertes.fr`), DOAJ (`doaj.org/api`).
 - OSTI.gov (`www.osti.gov/api/v1/records`) — US DOE reports, `PD`.
-- J-STAGE (`api.jstage.jst.go.jp/searchapi/do`) — Japanese journals.
+- J-STAGE (`api.jstage.jst.go.jp/searchapi/do`) — Japanese journals; landing pages only, its `robots.txt` disallows `/*_pdf`.
 - PyPI JSON API, conda-forge (`api.anaconda.org`).
 - GitHub anonymous REST API and web pages; `gh repo clone`.
 - WebSearch and WebFetch tools (general discovery; WebFetch returns a model summary, not raw text).
@@ -222,7 +223,7 @@ Found by agents in Phase 0 batch B3 (2026-11-09):
 - OpenAlex anonymous search worked for some agents and was paused for others; keep Crossref as the fallback.
 
 Found by agents in Phase 0 batch B4 (2026-11-10):
-- Work without walls: PMC via NCBI efetch (good route to MDPI and other open-access papers), J-STAGE (scans may need OCR, jpn+eng),
+- Work without walls: PMC via NCBI efetch (good route to MDPI and other open-access papers), J-STAGE landing pages (PDF paths are disallowed by `robots.txt`),
   HAL theses, OSTI reports, Library of Congress format-description pages, CCSDS documents, WRAP (Warwick) CC BY items.
 - OpenAlex anonymous use has a daily budget (HTTP 429 after many forward-citation steps); continue with Crossref.
 - WebSearch can fail on the account spend limit; agents continued with OpenAlex and Crossref.

@@ -1076,3 +1076,357 @@
 - areas: P0-03, P0-02, P1-21
 - summary: Not read. Per the British Library catalogue summary: an automatic method to map PMI/GD&T from STEP models onto STL (tessellated) models of the same part, including a feature-recognition method for tessellated surface models — directly on the B1 question of how tolerances attach to tessellated nominals.
 - follow-up: manual purchase/download candidate; forward citations
+
+### pmi-product-data-quality-3da-verification_kono_2025
+- cite: Kono, A.; Tanaka, F.; Onosato, M. (2025–2026). 3DAモデルにおける国際標準に基づいた製品製造情報に関する製品データ品質の検証（第1報–第3報）. Proc. JSPE Semestrial Meeting 2025S:723–724 (doi:10.11522/pscjspe.2025S.0_723); 2025A:412–413 (doi:10.11522/pscjspe.2025A.0_412); 2026S:784–785 (doi:10.11522/pscjspe.2026S.0_784)
+- title-orig: 3DAモデルにおける国際標準に基づいた製品製造情報に関する製品データ品質の検証（第1報 幾何公差のセマンティック表現に関する検証; 第2報 データムを含む幾何公差のセマンティック表現に関する検証; 第3報 修飾記号をもつ幾何公差のセマンティック表現に関する検証）
+- title-en: Verification of product data quality for PMI in 3D annotated models based on international standards (1st report: semantic representation of geometric tolerances; 2nd: geometric tolerances with datums; 3rd: geometric tolerances with modifiers)
+- lang: ja
+- type: conference
+- tier: T3 (two-page meeting abstracts)
+- copyright: FR (© JSPE; J-STAGE free access)
+- read-copy: J-STAGE article abstract pages (https://www.jstage.jst.go.jp/article/pscjspe/2025S/0/2025S_723/_article/-char/ja/ and the 2025A_412, 2026S_784 pages); PDFs not fetched (J-STAGE robots.txt disallows /*_pdf for generic agents)
+- found: 2026-11-10 J-STAGE API "製品製造情報"
+- areas: P0-03, P0-02
+- summary: A three-report series from a university group on checking the product data quality (PDQ) of semantic PMI in exchanged STEP files of 3D annotated (3DA) models.
+  The stated problem is that exchanged STEP data may lack the semantic information even when the PMI looks present, so quality is not assured; the group builds a system that verifies the data and displays the defective locations.
+  Report 1 covers semantic representation of geometric tolerances, report 2 tolerances referring to datums, report 3 tolerances with modifiers.
+- concepts: 3DAモデル (3D annotated model), 製品製造情報 PMI, セマンティック表現 (semantic representation), 製品データ品質 PDQ (product data quality), データム (datum), 修飾記号 (modifier symbols), STEP
+- inputs/outputs: STEP file of a 3DA model → verification results with defect locations shown on the model
+- stated-limitations: abstracts only; checks listed per report scope (tolerances, datums, modifiers)
+- follow-up: tanaka_2019 (isciesci.63.5_182, same group, standards for smart machining); graphic-to-semantic-pmi-generation_murakami_2026
+
+### graphic-to-semantic-pmi-generation_murakami_2026
+- cite: Murakami, K.; Tanaka, F.; Onosato, M. (2026). モデルベース定義のためのグラフィックPMI国際標準データからセマンティックPMI情報の生成. Proc. JSPE Spring Meeting 2026S:788–789. doi:10.11522/pscjspe.2026S.0_788
+- title-orig: モデルベース定義のためのグラフィックPMI国際標準データからセマンティックPMI情報の生成
+- title-en: Generating semantic PMI information from graphic PMI international-standard data for model-based definition
+- lang: ja
+- type: conference
+- tier: T3
+- copyright: FR (© JSPE)
+- read-copy: https://www.jstage.jst.go.jp/article/pscjspe/2026S/0/2026S_788/_article/-char/ja/ (abstract page)
+- found: 2026-11-10 J-STAGE API "製品製造情報"
+- areas: P0-03, P1-20
+- summary: Notes that semantic PMI is easily lost during data exchange, leaving only graphic (presentation) PMI.
+  Builds a system that recognises standard-conformant graphic PMI in exchanged data and generates semantic PMI from it; the talk presents the recognition step that extracts the information needed for the generation.
+- concepts: グラフィックPMI (graphic / presentation PMI), セマンティックPMI (semantic PMI), モデルベース定義 (MBD), PMI recognition, presentation-to-semantic recovery
+- inputs/outputs: standard data with polyline/graphic PMI → recognised annotation content → semantic PMI
+- stated-limitations: abstract only; method details not given
+- follow-up: pmi-product-data-quality-3da-verification_kono_2025
+
+### mbd-3d-model-deformation-validation_fujitani_2010
+- cite: Fujitani, T.; Gordon, J.; Uchida, T. (2010). 三次元図面(MBD)による設計情報の伝達・管理における3Dモデルデータ変形問題と変形・無変形の検証技術. Proc. JSME Annual Meeting 2010(7):333–334, J1201-2-4. doi:10.1299/jsmemecjo.2010.7.0_333
+- title-orig: 三次元図面(MBD)による設計情報の伝達・管理における3Dモデルデータ変形問題と変形・無変形の検証技術
+- title-en: The deforming problem of 3D model data in an MBD world and validation technology for deformation / non-deformation
+- lang: ja (English abstract)
+- type: conference
+- tier: T3
+- copyright: FR (© JSME)
+- read-copy: https://www.jstage.jst.go.jp/article/jsmemecjo/2010.7/0/2010.7_333/_article/-char/ja/ (abstract page only)
+- found: 2026-11-10 J-STAGE API "3D図面"
+- areas: P0-03, P0-11
+- summary: States that when the 3D model is the authority (MBD) in PDM/PLM workflows, the geometry can deform during translation, archiving and CAD-system upgrades,
+  and that the US aviation regulator asks industry to define a check process against this. Reports examples from the USA and Japan and an analysis of causes.
+  The authors' own validation tool is not described here (§ 4.3: tool internals not recorded).
+- concepts: 三次元図面 (3D drawing), MBD, authority data, model deformation (モデル変形), translation / archive / CAD upgrade, validation (検証)
+- inputs/outputs: authority 3D model before and after a translation/archive/upgrade → deformation / no-deformation finding
+- stated-limitations: two-page abstract
+- follow-up: rp-geometric-validation-properties_caxif_2024; en-9300-lotar_asd_2024
+
+### cad-requirements-guideline-v4_jama_2026
+- cite: JAMA/JAPIA (2026). JAMA/JAPIA CAD機能要求ガイドライン for 3D Annotated Model, JAMAEIC061 V4.0 (January 2026; V1.0 2009, V2.0 2021, V3.0 2024). Japan Automobile Manufacturers Association / Japan Auto Parts Industries Association, DE subcommittee, DE data-distribution reform task. 146 pp.
+- title-orig: JAMA/JAPIA CAD機能要求ガイドライン for 3D Annotated Model
+- title-en: JAMA/JAPIA CAD function requirements guideline for the 3D annotated model
+- lang: ja
+- type: report (industry-association guideline)
+- tier: T2
+- copyright: FR (© JAMA; standard trademark sentence only, no use restriction)
+- read-copy: https://www.jama.or.jp/operation/it/dg_egr/docs/02_3d_drawing/CAD_Requirements_Guideline_V4.pdf (library/cad-requirements-guideline-v4_jama_2026.pdf/.txt)
+- found: 2026-11-10 WebSearch "JAMA 3D図面標準化 ガイドライン DTPD 日本自動車工業会 3DA モデル"
+- areas: P0-03, P0-02
+- summary: Japanese automotive (OEM and supplier) requirements on what CAD systems must support so that a 3D annotated (3DA) model can be the product definition; each requirement cites the JIS B 0060 clause it serves, with requirement text, notes and a use case.
+  Lineage stated: JAMA/JAPIA 3D drawing guidelines 2004 and 2007, SASIG 3D Annotated Model Standard 2008, this guideline 2009; revised after JIS B 0060 parts 1–10 (DTPD) were issued.
+  Chapters: model management information and product characteristics; views; design-model representation; annotations; dimensions and tolerances; geometric tolerances; assemblies; design change and drawing check; data use.
+  Input-relevant requirements include: listing all size and geometric tolerances; linking dimensions to feature control frames; general dimensional-tolerance class setting; indirect (attribute) vs direct indication of tolerances; datum targets, datums on cylinders/cones, composite position, projected tolerance;
+  "virtual elements" (intersection line of two planes, intersection point of three planes) used as annotation targets, whose links to the source geometry must be readable by external systems such as measurement software; marking design-change locations; representations of moved, deformed and unfolded part states.
+- concepts: 3DAモデル (3D annotated model), モデル管理情報 (model management information: part number, change history, parts list, title block, plus whole-product characteristics such as material and general geometrical tolerance), 製品特性 (product characteristics), 表示要求事項 / 非表示要求事項 (displayed requirements = annotation / non-displayed requirements = attributes), 要求事項配置面 (annotation plane), 補足幾何形状 (supplementary geometry), 要素間連携 (element-to-element association, cross-highlighting), 仮想要素 (virtual elements), 普通寸法公差 (general dimensional tolerance), R/L図・多品一葉 (left/right and multi-variant parts in one model)
+- inputs/outputs: requirements on CAD authoring and on exchanged 3DA content (what a receiving system may expect to find)
+- stated-limitations: aimed at design-stage CAD functions; downstream (manufacturing, quality) requirements named as future work; figures are examples and do not identify software.
+- implementations-mentioned: none (vendor observers listed as participants only)
+- follow-up: JAMA/JAPIA 3DAモデルガイドライン (2021/2022); JAMA 組立3DAモデルCAD/PDM機能ガイドライン; JIS B 0060-1…-10 (jis-b-0060-dtpd_jsa_2015 lead); SASIG 3DAMS V1 (2008); reference-data-manual-instrument-panel_jama_2026
+
+### reference-data-manual-instrument-panel_jama_2026
+- cite: JAMA (2026). お手本データの解説 — インストルメントパネル (Reference Data Manual, Instrument Panel), 31 March 2026. JAMA ICT committee, DE subcommittee, DE data-distribution reform task, 3D drawing issues team. 118 pp. (slide format)
+- title-orig: お手本データの解説
+- title-en: Explanation of the model (exemplar) 3D-drawing data — instrument panel
+- lang: ja
+- type: report (industry-association guide accompanying public sample data)
+- tier: T2
+- copyright: FR (© JAMA; terms forbid republishing or distributing the data and document unchanged or with trivial changes; no use or AI restriction; disclaimer)
+- read-copy: https://www.jama.or.jp/operation/it/dg_egr/docs/02_3d_drawing/Reference_Data_Manual_Instrument_Panel.pdf (library/reference-data-manual-instrument-panel_jama_2026.pdf/.txt)
+- found: 2026-11-10 WebSearch (same query as cad-requirements-guideline-v4_jama_2026)
+- areas: P0-03, P0-02, P0-15
+- summary: Describes publicly offered "exemplar" 3D-drawing (3DA) datasets made by Japanese OEMs and suppliers: seven parts published July 2024, then a large moulded instrument panel; stated use is as a reference for authoring and as test data for translation and exchange verification, including outside the automotive industry and outside Japan.
+  Records the team's authoring policy: dimensions without tolerances are not annotated because the CAD geometry itself is the theoretically exact definition (TED) and can be measured; section views and saved views were dropped for this model; design instructions moved into the model tree and properties to avoid the "hedgehog" problem (annotation overload).
+  Also covers model management information (an attached spreadsheet), GD&T and datum setting on a flexible plastic part, and open issues.
+- concepts: お手本データ (exemplar / reference data), ハリネズミ問題 (hedgehog problem: annotation clutter), CAD as TED, 構成ツリー・プロパティ (model tree / properties as carriers of requirements), ±公差指示 simplification (ISO 129, JIS Z 8317-1), 樹脂部品のたわみ (compliance of plastic parts)
+- inputs/outputs: native/neutral 3DA models (dataset) + this explanation
+- materials/conditions: automotive moulded plastic instrument panel; earlier seven-part set
+- stated-limitations: open issues listed in chapter 6; authoring effort higher than 2D drawings
+- implementations-mentioned: dataset obtained from the JAMA "3D drawing standardisation" page after an anonymous questionnaire (not downloaded in this pass)
+- follow-up: https://www.jama.or.jp/operation/it/dg_egr/3d_drawing.html (dataset page; questionnaire gate)
+
+### jis-b0060-dtpd-development_jama_2020
+- cite: Sarakai, S. (JAMA 3D-drawing JIS task) (2020). JIS DTPDに準じたJAMA 組立3DAモデル CAD/PDM機能ガイドラインの紹介. JAMA Electronic Information Forum 2020, 13 Feb 2020 (slides, 25 pp.)
+- title-orig: JIS DTPDに準じたJAMA 組立3DAモデル CAD/PDM機能ガイドラインの紹介
+- title-en: Introduction of the JAMA assembly-3DA-model CAD/PDM function guideline in line with JIS DTPD
+- lang: ja
+- type: report (slides)
+- tier: T3
+- copyright: FR (© JAMA, copyright line only)
+- read-copy: https://www.jama.or.jp/operation/it/event/jdf2020/report/pdf/jdf2020_pm_B_08.pdf (library/jis-b0060-dtpd-development_jama_2020.pdf/.txt)
+- found: 2026-11-10 WebSearch (same query as cad-requirements-guideline-v4_jama_2026)
+- areas: P0-03, P0-02
+- summary: History and status of Japanese 3D-drawing standardisation: JAMA started in 2003; combined 3D+2D drawing guideline 2004; 3DA model guideline 2008 (with SASIG); JIS B 0060 (DTPD) parts 1–2 issued 2015, 3–4 in 2017, 5–7 planned FY2019, 8–10 FY2020.
+  Gives the part list: 1 general, 2 vocabulary, 3 design-model representation, 4 dimensions and tolerances, 5 geometric tolerances, 6 welding, 7 surface texture, 8 non-displayed requirements (attributes), 9 general matters and management information, 10 assembly 3DA models; and which parts were being fed into the ISO 16792 revision (2, 3, 6, 7) or proposed to ISO TC 10 WG19 / TC 213.
+  Examples of 3D-specific practice: non-displayed (attribute) tables of hole coordinates, size and position tolerance instead of TED annotations; explicit radius-origin coordinates; title block, parts list and notes managed as separate data items in assembly models.
+- concepts: DTPD (デジタル製品技術文書情報), 3DAモデル, 組立3DAモデル, 非表示要求事項 (attribute-based requirements), TED記入不要 (no TED annotation needed), 同一性検証ツール (identity-verification tools for translated data, JAMA task)
+- inputs/outputs: standards landscape (no data)
+- stated-limitations: status as of January 2020
+- follow-up: JIS B 0060 parts 1–10 (catalogue check); ISO 16792:2021 (iso-16792_iso_2021); JAMA assembly 3DA model CAD/PDM function guideline
+
+### jis-b0060-dtpd-series_jsa_2015
+- cite: JIS B 0060-1…-10 デジタル製品技術文書情報 (Digital technical product documentation, DTPD), Japanese Standards Association / JISC. Parts 1–2 established October 2015; parts 3–4 2017 (per JAMA slides); part 8 (indication of attributes for 3D annotated models) March 2021; part 9 (general matters for DTPD and 3DA models) 22 March 2021; part 10 (assembly 3DA models) planned FY2020, status not confirmed (status: current per catalogue listings; JSA webdesk in maintenance)
+- title-orig: デジタル製品技術文書情報 — 第1部：総則; 第2部：用語; 第3部：3DAモデルにおける設計モデルの表し方; 第4部：3DAモデルにおける表示要求事項の指示方法—寸法及び公差; 第5部：3DAモデルにおける幾何公差の指示方法; 第6部：溶接; 第7部：表面性状; 第8部：3DAモデルにおける非表示要求事項の指示方法; 第9部：DTPD及び3DAモデルにおける一般事項; 第10部：組立3DAモデルの表し方
+- copyright: PW
+- scope: Japanese national standard series for 3D annotated models as product definition: how the design model, displayed requirements (dimensions, tolerances, GD&T, welding, surface texture) and non-displayed requirements (attributes) are indicated and associated with geometry, management information, and assembly models; developed from JAMA/JAPIA guidelines and used as input to the ISO 16792 revision.
+- governs: Japanese-dialect MBD authoring (counterpart of ISO 16792, ASME Y14.41, GB/T 24734, VDA 4953).
+- related: iso-16792_iso_2021; P0-02 dtpd-3d-drawing-standard_kanada_2017; cad-requirements-guideline-v4_jama_2026; jis-b0060-dtpd-development_jama_2020
+- source-of-info: jis-b0060-dtpd-development_jama_2020 (part list and dates); cad-requirements-guideline-v4_jama_2026 (cited part titles); https://www.boutique.afnor.org/en-gb/standard/jis-b-00608/digital-technical-product-documentation-part-8-indication-of-attributes-for/as027664/294082 (part 8 listing); webdesk.jsa.or.jp preview URL for part 9 (2021) returned the maintenance page on 2026-11-10
+- purchase: JSA webdesk / AFNOR boutique; prices not captured, 2026-11-10
+
+### gbt-46849-mbd-requirements_sac_2025
+- cite: GB/T 46849.1~.9-2025 技术产品文件 基于模型的定义要求 (Technical product documentation — Requirements for model based definition), Parts 1–9. SAMR / SAC, issued 2025-12-31, implemented 2026-04-01 (status: current per reseller catalogue; Chinese part titles not confirmed on the official platform)
+- title-orig: 技术产品文件 基于模型的定义要求 (series title as rendered by catalogues; to verify)
+- copyright: PW (official free online reading may exist at openstd.samr.gov.cn; detail pages return an empty body to scripts)
+- scope: Per reseller previews: a nine-part Chinese national MBD series — 1 general provisions, 2 3D annotation, 3 design data, 4 process data, 5 inspection (检测) data, 6 service data, 7 data organisation, 8 data check, 9 data release.
+  Part 3 specifies classification and composition of model-based design data and its definition and management; it normatively references GB/T 24734.1 and .8-2009 and GB/T 26099.4-2010, so the 2009 DPD series stays in force alongside.
+  Part 5 covers classification and composition of model-based inspection data, requirements for associating inspection data with the geometric model, definition and management of inspection data, and release of test-result data (informative annexes on a definition structure and a definition method); it references GB/T 20308-2020 (GPS matrix).
+  Part 8 covers checking of model-based data at design, process, manufacturing, test and service stages: general requirements, check methods, check items, check process, results and their use; it references GB/T 24734.6/.7/.9 (modelling features, annotation, datums) and machining-process annotation standards JB/T 12392–12394.
+- governs: Chinese-dialect MBD authoring, inspection-data association to the model, and quality checking of a supplied model-based dataset.
+- related: gbt-24734_sac_2009; GB/T 46848.x-2025 (companion series on product design data management: check-and-issue, change control); JB/T 12394 (3D annotation of machining process information); iso-16792_iso_2021
+- source-of-info: https://www.chinesestandard.net/PDF/English.amp.aspx/GBT46849.3-2025 ; …/GBT46849.5-2025 ; …/GBT46849.8-2025 (reseller draft-translation previews, via WebFetch 2026-11-10)
+- purchase: reseller English translations; prices not captured, 2026-11-10
+
+### mbd-model-information-completeness-check_liu_2025
+- cite: Liu, Q.; Fang, X.; Cheng, D.; Zhang, S.; Luo, L.; Kong, J. (2025). 基于模型定义的三维模型信息完备性检查技术研究. 中国机械工程 (China Mechanical Engineering) 36(5):1035–1043
+- title-orig: 基于模型定义的三维模型信息完备性检查技术研究
+- title-en: Research on completeness-check technology for 3D model information based on model-based definition
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: RW for the full text (login required on the publisher site); abstract page free
+- read-copy: https://cjournal.hep.com.cn/1004-132X/CN/1160171628983411377 (abstract page; robots.txt allows)
+- found: 2026-11-10 WebSearch "三维MBD模型 尺寸标注 完备性 检查 尺寸链 张胜文 图学学报 2020"
+- areas: P0-03, P1-20
+- summary: Addresses non-standard 3D annotation, hard-to-diagnose structural differences, redundant or missing dimensions and slow manual checking of MBD models.
+  Three checks: (1) checking and correcting model information through the API of a commercial CAD system (fact only); (2) automatic capture of the principal-direction views of the model and comparison with views of models in a database by structural similarity (SSIM, OpenCV), with image subtraction to highlight structural differences;
+  (3) classification of the model's dimensions by rules and a depth-first search over the dimension graph with redundancy/missing rules to check dimensional completeness. Demonstrated on a van-body (cabin) vehicle product.
+- concepts: 完备性检查 (completeness check), 尺寸冗余/缺失 (redundant / missing dimension), 结构差异 (structural difference), 结构相似性 SSIM, 深度优先搜索 DFS, 二次开发 (CAD customisation)
+- inputs/outputs: MBD model with dimensions → list of redundant/missing dimensions, highlighted structural differences, corrected annotation
+- stated-limitations: abstract only; results not quantified in the abstract
+- follow-up: Zhang, S.; You, Y.; Li, B.; Cheng, D. (2020). 数字化设计与制造三维MBD模型尺寸完备性检查及分析技术研究. 图学学报 41(4) (matrix representation of spatial dimensions to detect redundancy/missing, dimension-chain extraction; connecting rod of a marine diesel engine) — host sciengine.com disallows AI agents in robots.txt, txxb.com.cn 403 → not read
+
+### dimension-completeness-mapping-matrix_luo_2018
+- cite: Luo, L.; Liu, Y.; Zheng, G. (2018). 三维零件模型工程尺寸完备性检查算法. 计算机辅助设计与图形学学报 (J. Computer-Aided Design & Computer Graphics) 30(9):1748–1754. doi:10.3724/SP.J.1089.2018.16851
+- title-orig: 三维零件模型工程尺寸完备性检查算法
+- title-en: Algorithm for inspection of engineering dimensioning completeness on 3D part models
+- lang: zh (English abstract)
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-3.0 (dc.rights on the article page)
+- read-copy: https://www.jcad.cn/article/doi/10.3724/SP.J.1089.2018.16851 (abstract page; library/dimension-completeness-mapping-matrix_luo_2018.html/.txt)
+- found: 2026-11-10 WebSearch (Chinese completeness-check query, see log)
+- areas: P0-03, P1-20
+- summary: Automatic check of whether the engineering dimensions annotated on a 3D part model are complete (neither missing nor redundant).
+  Builds a mapping between the set of engineering dimensions and the set of parametric modelling parameters, solves the mapping matrix by Newton iteration, reduces it by elementary row operations, and derives completeness criteria from the reduced matrix.
+  Tested on representative parts in a Chinese CAD system (CAITA V5; fact only).
+- concepts: 尺寸完备性 (dimensioning completeness), 映射矩阵 (mapping matrix), 尺寸约束 (dimensional constraint), 三维标注 (3D annotation), parametric modelling parameters
+- inputs/outputs: parametric 3D part model + annotated engineering dimensions → completeness verdict (under-/over-dimensioned)
+- stated-limitations: relies on access to the parametric modelling parameters (abstract)
+- follow-up: dimension-completeness-rigid-body_cheng_2015; mbd-model-information-completeness-check_liu_2025
+
+### dimension-completeness-rigid-body_cheng_2015
+- cite: Cheng, Y.; Liu, X.; Liu, J.; Ni, Z. (2015). 利用刚性体识别的三维尺寸标注完备性检查. 计算机辅助设计与图形学学报 27(2):351–361
+- title-orig: 利用刚性体识别的三维尺寸标注完备性检查
+- title-en: Completeness testing of three-dimensional dimensions using rigid solid recognition
+- lang: zh (English abstract)
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-3.0 (dc.rights on the article page)
+- read-copy: https://jcad.cn/article/id/77243e78-76ae-405f-9e05-42b2ebdade7b (abstract page; library/dimension-completeness-rigid-body_cheng_2015.html/.txt)
+- found: 2026-11-10 WebSearch (same query)
+- areas: P0-03, P1-20
+- summary: Checks completeness of 3D dimensioning including cyclic constraints by turning cycle detection into recognition of rigid solids.
+  Introduces located primitives and selects groups of them by intersecting degrees of invariance; recognises rigid solids by locus intersection; merges rigid solids by adding virtual dimensions inside them; classifies dimensions into four completeness states from the merge state and the usage of each dimension. Demonstrated on a model with cyclic constraints and redundant dimensions.
+- concepts: 循环约束 (cyclic constraint), 定位元 (located primitive), 刚性体识别 (rigid solid recognition), 虚尺寸 (virtual dimension), 恒定度 (degree of invariance), 4 completeness states
+- inputs/outputs: B-rep geometry + 3D dimensions → per-dimension completeness state (missing, redundant, …)
+- stated-limitations: abstract only
+- follow-up: dimension-completeness-mapping-matrix_luo_2018
+
+### pmi-analysis-step-information-flow_qiao_2023
+- cite: Qiao, H.; Hu, S.-B.; Zhang, L.; Li, J.-H.; You, L. (2023). An Innovative Approach to PMI Analysis and Enhancing Information Flow Efficiency. IEEE Access 11. doi:10.1109/ACCESS.2023.3291461
+- lang: en (Chinese authors, Xi'an Technological University)
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0 (IEEE Access open access; licence per DOAJ listing of the journal)
+- read-copy: https://doaj.org/api/articles/29d7cdabbc1d4316a11fe84ce6a380cc (DOAJ abstract record); full text on ieeexplore not fetched
+- found: 2026-11-10 WebSearch "3차원 주석 모델 MBD 기하공차 STEP 변환 PMI 논문 한국CDE학회" (DOAJ hit)
+- areas: P0-03
+- summary: Starts from the observation that PMI in neutral formats is distorted or lost when moved between CAD systems.
+  Proposes unifying PMI structures by parsing STEP files: GD&T annotations and several generic geometric element types are decomposed into basic dimensional elements and positional information, explicit model–PMI relationships are built, and the elements needed for exchange are stored in a STEP parser to rebuild PMI in another system.
+  The authors report high accuracy in exchanges among three CAD systems (abstract; figures not given there).
+- concepts: PMI structure unification, STEP parser, model–PMI relationship, decomposition into basic dimensional elements, cross-system PMI exchange
+- inputs/outputs: STEP file with PMI → parsed, unified PMI structure → PMI rebuilt in a receiving system
+- stated-limitations: abstract only
+- follow-up: rp-pmi-representation-presentation-ap242_caxif_2024; semantic-gdt-step-ap242-robotic_mohammed_2023
+
+### gost-2-052-electronic-product-model_rst_2021
+- cite: ГОСТ 2.052-2021 Единая система конструкторской документации. Электронная модель изделия. Общие положения (interstate standard; in force 2021-08-01, replacing ГОСТ 2.052-2015, which replaced ГОСТ 2.052-2006; amendment of 2021-08-23). Application in the Russian Federation ends 2026-01-01 on the introduction of ГОСТ Р 2.052-2024 ЕСКД. Электронная геометрическая модель изделия. Основные положения (national standard, approved by Rosstandart 2024-11-20, in force 2026-01-01, early application allowed). (status: 2.052-2021 current outside Russia per catalogues; ГОСТ Р 2.052-2024 current in Russia)
+- title-orig: Электронная модель изделия. Общие положения; Электронная геометрическая модель изделия. Основные положения
+- title-en: Unified system for design documentation (ESKD). Electronic model of a product. General principles; Electronic geometric model of a product. Basic provisions
+- copyright: PW (no authorised free copy found; texts on reposting sites not used)
+- scope: Per catalogue and search summaries: the ESKD standard that makes the electronic (geometric) model of a product a design document — general requirements for model content and presentation; the 2006 edition has an informative annex on the schematic composition of a model; part-specific rules are in ГОСТ 2.056 (electronic model of a part; 2014 and 2021 editions) and the electronic model document (ЭМД) as a design document in ГОСТ Р 2.057 with ГОСТ Р 2.051 (electronic design documents); ГОСТ 2.053 covers the electronic product structure.
+- governs: Russian/CIS-dialect model-based definition (counterpart of ISO 16792, ASME Y14.41, JIS B 0060, GB/T 24734/46849).
+- related: ГОСТ 2.056-2014 / -2021 (electronic model of a part); ГОСТ Р 2.057 (ЭМД); ГОСТ Р 2.051 (electronic design documents); ГОСТ 2.053 (electronic product structure); ГОСТ Р 57412-2017 (computer models in development, production and operation); ГОСТ Р 58676-2019 (cited with 2.052 by a 2024 BMSTU article; title not checked); P0-02 gost-r-2-308-form-location-tolerances_rst_2023; iso-16792_iso_2021
+- source-of-info: https://pravo.ppt.ru/prikaz/rosstandart/n-230-st-250500 and https://pravo.ppt.ru/prikaz/rosstandart/n-1708-st-306513 (Rosstandart orders, via WebSearch summary); https://www.normacs.info/documents/13356 (ГОСТ Р 2.052-2024 record: approved 2024-11-20, "введён впервые"); https://cn.gostinfo.ru/catalog/Details/?id=4151492 (2.052-2006 record), 2026-11-10
+- purchase: Russian standards stores; prices not captured, 2026-11-10
+
+### 3d-model-primary-source-quality_koltsova_2023
+- cite: Koltsova, I. A.; Kadolich, Zh. V. (2023). 3D-модель первоисточник качества изделий и синергии современных цифровых технологий. In: Автотракторостроение и автомобильный транспорт: сборник научных трудов, vol. ?, pp. 94–102. Minsk: BNTU
+- title-orig: 3D-модель первоисточник качества изделий и синергии современных цифровых технологий
+- title-en: The 3D model as the primary source of product quality and the synergy of modern digital technologies
+- lang: ru (Belarus)
+- type: conference
+- tier: T3
+- copyright: FR (BNTU repository; no rights statement on the item)
+- read-copy: https://rep.bntu.by/handle/data/139582 (bitstream 94-102.pdf via DSpace REST; library/3d-model-primary-source-quality_koltsova_2023.pdf/.txt)
+- found: 2026-11-10 WebSearch "cyberleninka.ru статья электронная модель детали 3D-аннотации PMI контроль КИМ безбумажная технология MBD"
+- areas: P0-03
+- summary: Practice report from an agricultural-machinery design centre (Belarus) on moving to "drawingless" ESKD design documentation: the electronic geometric model consists of 3D geometry, attributes (parameters) and 3D annotations, and must be both human-readable and machine-readable.
+  Lists what the model is expected to carry as annotations or attributes under ESKD practice: mass, density, material, units; technical requirements; blank/production-method requirements; dimensions with limit deviations; form and location tolerances and datum surfaces; fits; thread and surface-roughness designations; text notes and tables; weld/braze/adhesive joint designations; coating zones; inspection requirements; test conditions; marking.
+  Names downstream uses including automatic generation of inspection characteristics for quality-control plans and automatic CMM programming and model-vs-part comparison. Model-quality checks named include attribute checks against company rules, associativity rules, dimension-chain analysis, sufficiency of annotations for a complete definition, geometric-integrity criteria and manufacturability checks (the named CAD tools are recorded as fact only).
+- concepts: безчертежная технология (drawingless technology), электронная геометрическая модель (electronic geometric model), атрибуты (attributes), 3D-аннотации, ассоциативность (associativity), нормоконтроль (standards compliance check, ГОСТ 2.111), достаточность аннотаций (annotation sufficiency), ЭСИ (electronic product structure)
+- inputs/outputs: description of practice (no data)
+- stated-limitations: company-level practice; no quantitative results
+- follow-up: ГОСТ 2.056-2021 (electronic model of a part); ГОСТ 2.111 (нормоконтроль); ГОСТ 2.503 (changes); gost-2-052-electronic-product-model_rst_2021
+
+### adaptive-binarisation-technical-drawings_molchanova_2015
+- cite: Molchanova, V. S. (2015). Адаптивный пороговый метод бинаризации растровых изображений технических чертежей. Радіоелектроніка, інформатика, управління (Radio Electronics, Computer Science, Control) 2(33). doi:10.15588/1607-3274-2015-2-8
+- title-orig: Адаптивный пороговый метод бинаризации растровых изображений технических чертежей
+- title-en: Adaptive threshold method for binarising raster images of technical drawings
+- lang: ru (Ukraine; abstracts also in uk, en)
+- type: journal
+- tier: T1
+- copyright: FR (© author; no licence shown on the CyberLeninka page)
+- read-copy: https://cyberleninka.ru/article/n/adaptivnyy-porogovyy-metod-binarizatsii-rastrovyh-izobrazheniy-tehnicheskih-chertezhey (article HTML; library/adaptive-binarisation-technical-drawings_molchanova_2015.html/.txt)
+- found: 2026-11-10 WebSearch (cyberleninka.ru) "распознавание чертежей размеры допуски векторизация сканированных чертежей статья"
+- areas: P0-03, P1-20
+- summary: Preprocessing step for scanned (raster) technical drawings: converts grey or colour scans to black-and-white before recognition, vectorisation and skeletonisation.
+  Analyses drawing-specific properties (dominant straight lines of many lengths, thin lines, line intersections, background noise, wide brightness range, hand lettering, repeated copies, blueprints) and artefacts produced by general-purpose binarisation; proposes an adaptive local threshold built on the "C-shape" idea (small fragments of a drawing resemble a letter C or degenerate into a straight line) plus automatic correction of the global brightness threshold so white paper and blueprint ("синька") originals are both handled.
+  Recommends scanning drawings in colour or greyscale rather than black-and-white.
+- concepts: бинаризация (binarisation), метод с-форм (C-shape method), локальный / глобальный порог (local / global threshold), синька (blueprint), полнота (recall), F-мера, скелетизация, векторизация
+- inputs/outputs: greyscale/colour raster drawing → binary image for vectorisation and recognition
+- materials/conditions: 20 test fragments of drawings (about 100–320 px per side)
+- reported-results: per the author, the proposed method gives the best recall and F-measure among the logical threshold, C-shape and global methods on the 20 fragments, at higher run time in fragments with "special situations"
+- stated-limitations: vectorisation and full recognition left to future work
+- follow-up: digitisation-complex-engineering-drawings_morenogarcia_2019; raster-drawing-digitisation-legacy-parts_maupou_2024
+
+### vda-4955-cad-data-quality_vda_2002
+- cite: VDA 4955 Umfang und Qualität von CAD/CAM-Daten (Scope and quality of CAD/CAM data), Verband der Automobilindustrie, AG Datenqualität; parts 4955/1 and 4955/2 (edition years not confirmed in free sources; 4955/2 described as the newer edition in 2002) (status: unknown)
+- title-orig: Umfang und Qualität von CAD/CAM-Daten
+- copyright: PW
+- scope: Per trade press (2002) and secondary descriptions: German automotive recommendation defining check criteria for the geometric quality of exchanged CAD models, used to align "geometry checker" programs; typical defects targeted are gaps and overlaps between faces, kink angles, inverted normals, duplicate elements, tiny curves or segments and violated minimum radii; OEM-specific criteria are kept as selectable profiles, and suppliers generally have to check with their customers' criteria. International counterpart: the SASIG product data quality guidelines (ISO/PAS 26183:2006).
+- governs: Product data quality (PDQ) of a supplied CAD definition before downstream use (geometry quality, not PMI semantics).
+- related: ISO/PAS 26183:2006 (SASIG PDQ); JAMA PDQ guideline (lead); MIL-STD-31000A App. C criteria (via lipman_2020); rp-geometric-validation-properties_caxif_2024; vda-4953_vda_2014
+- source-of-info: https://www.computerwoche.de/article/2666232/luecken-und-knicken-auf-der-spur.html (trade article, 2002-09-11, via WebFetch summary); vendor pages in the same search not used (§ 4.3)
+- purchase: VDA webshop; not checked, 2026-11-10
+
+### transposition-annotations-maquette-aeronautique_venne_2009
+- cite: Venne, F. (2009). Capture des annotations au sein de la maquette numérique en développement de produits aéronautiques. Mémoire de maîtrise (M.Ing.), École de technologie supérieure, Montréal. 137 pp.
+- title-orig: Capture des annotations au sein de la maquette numérique en développement de produits aéronautiques
+- title-en: Capturing annotations in the 3D digital mock-up in aeronautical product development
+- lang: fr (Canada; English abstract)
+- type: thesis-msc
+- tier: T3
+- copyright: FR (© author; repository copy, no licence or use restriction stated)
+- read-copy: https://espace.etsmtl.ca/id/eprint/88/1/VENNE_Fr%C3%A9d%C3%A9rick.pdf (library/transposition-annotations-maquette-aeronautique_venne_2009.pdf/.txt)
+- found: 2026-11-10 WebSearch "BNAE RG.Aero définition numérique maquette annotée cotation 3D guide MBD aéronautique"
+- areas: P0-03, P0-02
+- summary: Part of the CRIAQ 4.7 project (towards eliminating engineering drawings in aerospace, with two engine/avionics industrial partners; companion of quintana_2011 and kheddouci_2010).
+  Reviews the evolution of the engineering drawing (graphic expression, language, tools), then evaluates the feasibility of moving notes, dimensions and tolerances from 2D drawings into the 3D model in three tests:
+  (1) re-creating the unit cases of ASME Y14.5M-1994 as 3D annotations following ASME Y14.41-2003 in one commercial CAD release (fact only); (2) checking how far industrial drawing samples conform to the standards; (3) transposing the industrial samples into annotated 3D models.
+- concepts: maquette numérique 3D (3D digital mock-up), dessin d'ingénierie (DI), annotations, notes, cotes et tolérances, cas unitaires (unit test cases from the standard), adéquation normes / pratiques industrielles
+- inputs/outputs: ASME Y14.5 unit cases and industrial 2D drawings → annotated 3D models; feasibility rates
+- materials/conditions: aerospace part drawings from industrial partners; CAD release named in the thesis
+- reported-results: per the author: 97 % of standard unit cases transposable; 81 % agreement between standards and industrial practice on the samples; 99.7 % of the industrial sample content transposable
+- stated-limitations: technological feasibility only; archiving, visualisation and process management left open
+- follow-up: elimination-dessins-modification-ingenierie_quintana_2011; mbd-replace-drawings_quintana_2010; archivage-maquette-annotee-pdf3d_kheddouci_2010
+
+### archivage-maquette-annotee-pdf3d_kheddouci_2010
+- cite: Kheddouci, F. (2010). L'archivage à long terme de la maquette numérique 3D annotée. Mémoire de maîtrise (M.Ing.), École de technologie supérieure, Montréal. 133 pp. (title from the title page)
+- title-orig: L'archivage à long terme de la maquette numérique 3D annotée
+- title-en: Long-term archiving of the annotated 3D digital mock-up
+- lang: fr (Canada)
+- type: thesis-msc
+- tier: T3
+- copyright: FR (© Tous droits réservés, author)
+- read-copy: https://espace.etsmtl.ca/id/eprint/648/1/KHEDDOUCI_Fawzi.pdf (library/archivage-maquette-annotee-pdf3d_kheddouci_2010.pdf/.txt)
+- found: 2026-11-10 WebSearch (same query as venne_2009)
+- areas: P0-03, P0-11
+- summary: Third CRIAQ 4.7 thesis: long-term archiving of the annotated 3D model (geometry, geometric and dimensional tolerances, notes) under aerospace regulatory and legal requirements (product lives beyond 70 years).
+  Collects the archiving requirements, lists format alternatives and criteria for an archive format (open, self-describing, system-independent, widely used), and evaluates 3D PDF with PRC on 185 native CAD models (parts and assemblies) from industrial partners against criteria: exact-geometry transfer, 3D annotations, views/captures, and part positioning in assemblies.
+- concepts: archivage à long terme (long-term archiving), maquette numérique 3D annotée, PDF 3D PRC, intégrité, pérennité, exigences réglementaires, format d'archivage
+- inputs/outputs: native annotated CAD models → 3D PDF (PRC) archives; criteria-based evaluation
+- materials/conditions: 185 aerospace part and assembly models
+- reported-results: per the author: exact geometry preserved in direct conversion to PDF 3D PRC; 3D annotation display degraded in direct conversion, resolved by converting native → STEP → PDF 3D PRC; assemblies not satisfactory, so 2D drawings kept for assemblies in the short term
+- stated-limitations: tool landscape of 2010
+- follow-up: iso-14739-1_iso_2014 (PRC); en-9300-lotar_asd_2024; preserving-cad_ball_2013
+
+### drawingless-documentation-engineering_rondos_2023
+- cite: Ronďoš, R. (2023). Bezvýkresová dokumentace ve strojírenství. Bakalářská práce, Vysoké učení technické v Brně, Fakulta strojního inženýrství (supervisor P. Svoboda). 51 pp. hdl:11012/211831
+- title-orig: Bezvýkresová dokumentace ve strojírenství
+- title-en: Drawingless documentation in mechanical engineering
+- lang: cs
+- type: thesis-msc (bachelor's thesis)
+- tier: T3
+- copyright: FR (VUT standard licence agreement, full text accessible without restriction)
+- read-copy: https://dspace.vut.cz/items/08ea9fd8-21a1-4bc5-a8ee-ef88ee5bf398 (bitstream final-thesis.pdf via DSpace REST; library/drawingless-documentation-engineering_rondos_2023.pdf/.txt)
+- found: 2026-11-10 WebSearch "diplomová práce model based definition PMI 3D anotace bezvýkresová dokumentace STEP AP242 kontrola"
+- areas: P0-03, P0-05
+- summary: Czech review of MBD (semantic vs graphic PMI, formats STEP AP242, 3D PDF, JT, QIF) plus a small test of PMI portability: a bearing-bracket model with ISO GPS annotations was exported to STEP AP242, imported into one commercial optical-inspection program (fact only) and compared with a scan of a 3D-printed part.
+  Outcome per PMI class as reported: geometric tolerances (parallelism, flatness, perpendicularity, cylindricity) transferred with values; symmetry tolerances transferred but could not be evaluated because the receiving program did not construct the median planes; sizes toleranced by ISO tolerance classes (H16, JS13, H12) arrived as nominal value only; two of four limit-deviation sizes arrived as a two-point distance instead of a face-to-face size; the offset (shifted) tolerance zone of a position tolerance was lost; notes and roughness arrived only as untyped placeholders without text.
+- concepts: bezvýkresová dokumentace (drawingless documentation), PMI data (sémantická / grafická), přenositelnost PMI (PMI portability), toleranční třída (ISO tolerance class), posunuté toleranční pole (offset tolerance zone, UZ), STEP AP242
+- inputs/outputs: CAD model with semantic PMI → STEP AP242 → inspection program; per-annotation transfer outcome
+- materials/conditions: one FDM-printed bearing bracket; optical scan
+- reported-results: of the PMI created (excluding notes and roughness), 47 % transferred and evaluated, 13 % transferred but not evaluable, 40 % transferred only partly
+- stated-limitations: one part, one CAD system and one receiving program; bachelor-level work
+- follow-up: pmi-ctc-validation-report2_cheney_2015; testing-gdt-implementations-cad_lipman_2020; Rantanen (Tampere University thesis on MBD formats, trepo.tuni.fi 10024/148231, Finnish lead)
+
+### cad-model-quality-testing-survey_gonzalezlluch_2017
+- cite: González-Lluch, C.; Company, P.; Contero, M.; Camba, J. D.; Plumed, R. (2017). A survey on 3D CAD model quality assurance and testing tools. Computer-Aided Design 83:64–79. doi:10.1016/j.cad.2016.10.003
+- lang: en (Spanish research group, Universitat Jaume I / Universitat Politècnica de València)
+- type: journal
+- tier: T1
+- copyright: FR (accepted manuscript in UJI repository, rights "© 2016 Elsevier Ltd. All rights reserved", InC; no repository TDM/AI reservation seen)
+- read-copy: https://repositori.uji.es/server/api/core/bitstreams/29d6f9bd-b892-40ef-95a7-e944edfc45f3/content (AAM, handle 10234/166515; library/cad-model-quality-testing-survey_gonzalezlluch_2017.pdf/.txt)
+- found: 2026-11-10 WebSearch "calidad de modelos CAD anotaciones 3D semánticas González-Lluch Company Contero ..." (follow-up named in pmi-semantic-representation-errors-ontology_chen_2024)
+- areas: P0-03
+- summary: Defines a taxonomy of CAD model quality as a frame of two dimensions: representation type (explicit — B-rep and mesh — vs procedural/feature-based) × three levels after Contero et al.: morphologic (geometric and topological correctness; maps to simplification), syntactic (proper use of modelling conventions; maps to interoperability) and semantic/pragmatic (ability to modify and reuse while keeping design intent; maps to reuse).
+  Lists representative errors per cell from the literature: e.g. punctures/open shells, inconsistent facet orientation and internal non-manifold elements in meshes; geometric vs topological errors in B-reps; aliasing at sharp edges in tessellated or digitised meshes; lost design intent and undetected reference systems or datums in explicit models.
+  Conclusion as stated: available testing tools address mostly low-semantic-level errors (homogenising documents for large OEMs); higher semantic quality such as design intent is largely uncovered; STEP AP203/AP214 solve interoperability reasonably for explicit models and AP242 is expected to help procedural exchange.
+  Section 4 (survey of commercial checking products and prices) not used (§ 4.3).
+- concepts: model quality testing (MQT), product data quality (PDQ, SASIG), morphologic / syntactic / semantic quality levels, explicit vs procedural models, simplification / interoperability / reuse, refeaturing, beautification, design intent
+- inputs/outputs: taxonomy (no data)
+- stated-limitations: conclusions to be validated by quantitative studies; 2D drawing checkers out of scope
+- follow-up: Contero et al. 2002 (three quality levels; IEEE CG&A); Plumed et al. 2020 doi:10.1093/jcde/qwaa092 (CC BY-NC-ND, voice-based 3D annotation; project CAL-MBE on CAD quality in MBE); vda-4955-cad-data-quality_vda_2002; pmi-semantic-representation-errors-ontology_chen_2024

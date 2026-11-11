@@ -1,6 +1,6 @@
-pass-state: snowball complete 2026-11-09
-progress: snowball pass finished: 36 new entries (23 read, 13 recorded from public metadata as blocked), 6 exclusions, 0 supplanted; area total 73 entries.
-previous: seed complete 2026-11-08 with 37 entries (22 read, 15 blocked records).
+pass-state: language-sweep in-progress since 2026-11-10 (P0-03-lang-agent)
+progress: 18 new entries (ja 7, zh 5, ru 3, de 1, fr 2), 1 exclusion (Bijnens thesis). ko: none found. HAL API robots disallows /search/ (flagged). Remaining: fr (theses.fr), it, pl, cs, es, pt; resumed after spend-limit reset.
+previous: snowball complete 2026-11-09 — 36 new entries (23 read, 13 blocked records), 6 exclusions; seed complete 2026-11-08 — 37 entries (22 read, 15 blocked records).
 
 # P0-03 digest — Input representations: CAD, PMI, characteristic definition
 
