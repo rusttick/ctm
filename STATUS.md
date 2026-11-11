@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-11)
 
-- Phase 0: in progress; B1–B5 done; B6 prepared (launch in the next session).
+- Phase 0: in progress; B1–B5 done; B6 running (wave 1 of 4: P0-07 + P0-09).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -19,7 +19,7 @@ Phase 0:
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
 - [x] B5 language sweeps: B1 areas
-- [ ] B6 language sweeps: B2 areas and P0-12 (waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
+- [>] B6 language sweeps: B2 areas and P0-12 (wave 1 running; waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
@@ -179,6 +179,11 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - User decisions (2026-11-11): the J-STAGE-derived entries are kept, with a correction line in each affected log
   (P0-01, P0-02, P0-03, P0-07, P0-09, P0-10); the JAMA exemplar 3DA dataset goes to `MANUAL_DOWNLOADS.md` (rank 107).
   Proposed P0-21 accepted as `proposed`. Session ended with B6 prepared, not launched.
+
+### 2026-11-11 — research session 5
+
+- Recovery check clean (no `in-progress` digests, no `.part` files, every PDF has a `.txt`).
+- B6 wave 1 (P0-07 + P0-09) launched.
 
 ## Next steps
 

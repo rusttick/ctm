@@ -15,9 +15,9 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-04 | CT volume and projection data formats and metadata                   | pass:snowball |
 | P0-05 | Output and report formats                                            | pass:lang |
 | P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | pass:lang |
-| P0-07 | CT metrology standards and performance verification                  | pass:snowball |
+| P0-07 | CT metrology standards and performance verification                  | active |
 | P0-08 | X-ray physics and material limits                                    | pass:snowball |
-| P0-09 | Reference objects and calibration artefacts                          | pass:snowball |
+| P0-09 | Reference objects and calibration artefacts                          | active |
 | P0-10 | Defect taxonomies by material and process                            | pass:snowball |
 | P0-11 | Reproducibility and long-term archival concepts                      | pass:snowball |
 | P0-12 | Digital quality infrastructure                                       | pass:seed |
