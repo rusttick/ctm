@@ -140,6 +140,22 @@ Ranked within this batch; cost is per item. Slovak portal = normy.normoff.gov.sk
 | 12 | API Spec Q1 10th ed. (already B3 row 14); GJB 1442A, RB/T 214-2017 | see stores | P0-05 | — |
 | —  | Other recorded PW items (Gaiser 1997, Schmidt 2009 TU Dresden thesis, Zhang & Xin 2024 (Wanfang), Hinrichs 2009 (DNB reading room, RW)) | | | see area logs |
 
+## Standards and publications (PW), batch B6 (language sweeps of P0-04, P0-07 to P0-12)
+
+| rank | item | price seen | areas | why |
+|------|------|------------|-------|-----|
+| 1  | JIS B 7440-11:2024 (CT CMS acceptance and reverification; preview read) | see JSA | P0-07 | independent Japanese CT verification standard based on the withdrawn ISO/DIS 10360-11; no free alternative |
+| 2  | Abe, Fujimoto, Takatsuji et al. 2013, 非破壊検査 62(4):170-176 | publisher | P0-07 | Japanese CT dimensional-accuracy guideline behind JIS B 7440-11 |
+| 3  | DIN 31644, DIN 31645 (trustworthy digital archives; transfer into archives); NF Z42-013:2020; ISO/TR 18492:2005 | see stores | P0-11 | national archival standards; no free alternative |
+| 4  | GB/T 18894-2016, GB/T 17678-2025 (CAD records), GB/T 23283-2026; JIS Z 6017:2013; UNI 11386:2020 (SInCRO) | see SAC, JSA, UNI | P0-11 | — |
+| 5  | GB/T 30821-2014 (Chinese DICONDE base), GB/T 43613-2023; DIN/TS 25498 (draft) | see SAC, DIN | P0-04 | national DICONDE counterparts |
+| 6  | GOST 19200-80; ISO/TR 16078:2013 (cast-iron imperfections); VDI 3405 Blatt 2.8:2022 (PBF-LB defect catalogue); VDI 3822 Blatt 2.1.2:2024; DVS 2960 | see stores | P0-10 | defect classifications; previews only |
+| 7  | GB/T 45164-2024 (investment-casting defects), GB/T 44524-2024 (AM porosity by CT), GB/T 26492.1–.5, GB/T 11346, GB/T 46654, GB/T 42401 | see SAC | P0-10 | — |
+| 8  | GB/T 26593-2011 (industrial CT performance test), GB/T 41123.1–.3-2021, GB/T 48559-2026 (CT dimensional measurement of PBF parts) | see SAC | P0-07 | — |
+| 9  | Schumacher et al. 2018, MST 29:075101 (photon-counting scatter and beam-hardening reduction) | publisher | P0-08 | — |
+| 10 | Takatsuji et al. 2019, Precision Engineering (blockchain traceability) | publisher | P0-12 | — |
+| —  | Other recorded PW items: JIS Z 3001-4, JIS B 9442, ČSN/STN 42 1240, MSS SP-55-2011, ГОСТ Р 54989-2012, ГОСТ Р 54471-2011 | | | see area logs |
+
 ## AI-use prohibited (human-read only, even if bought)
 
 ASTM's store and IPC's 2024 AI statement prohibit using AI on their standards (IPC also forbids text and data mining of metadata).
@@ -169,6 +185,12 @@ Free to read, but the terms forbid electronic processing, so agents cannot use t
   The University of Manchester repository makes the same reservation (B4: Ferrucci & Ametova 2021, saved only if the item has its own licence).
 - EMVA 1288 (camera and sensor characterisation; P0-04, P0-08): excluded as use-restriction (rights, trademark and licence notice).
   User decision 2026-11-10: not to be read; noted only.
+- B6: DGZfP Merkblatt ZfP 4.0-01 "DICONDE in der ZfP" (2023; English 01E sold in the DGZfP shop): copy-protected, electronic processing reserved (P0-04).
+- B6: hosts whose `robots.txt` names AI agents: open.fau.de (Wohlgemuth 2022 dissertation with an ISO 10360-11 acceptance-test case study, P0-07; three FAU dissertations, P0-08),
+  repositorio-aberto.up.pt (Porto MSc, P0-07), journals.rcsi.science (P0-08), zaguan.unizar.es (TFM 170583, P0-08), journals.library.ualberta.ca (P0-04), science.lpnu.ua (P0-12).
+- B6: Wenzl 2008, Montanuniversität Leoben, "Bestimmung der Aufnahmegrenzen bei Computertomographieuntersuchungen" (P0-08): repository footer reserves TDM and AI training;
+  best free match for the kV-versus-thickness gap.
+- B6: CTU theses whose rights field says personal use only (3, P0-07); Ryniewicz 2025 (Polish "Dozwolony użytek", P0-09).
 
 ## Services that block automated access (BW)
 
@@ -189,5 +211,9 @@ OpenAlex anonymous use has a daily budget (HTTP 429 after many snowball steps).
 Added in B5: theses.cz (proof-of-work), SciELO search (403), prs.pl (403), rheinmetall.com (403), repositorio.cetys.mx (403),
 repositorio.ufsc.br (Turnstile), UPCT repository (browser check), cims-journal.cn and txxb.com.cn (403), JSA webdesk / JISC (maintenance, 502).
 AI agents disallowed by name in robots.txt (treated as an AI-use reservation): sciengine.com, Kraków University of Technology library.
-No connection: ttbz.org.cn, camet.org.cn, ndls.org.cn, jjg.spc.org.cn, Russian standards portals, knab.go.kr. CNKI/Wanfang full texts need access.
+Added in B6: wsjc.mat-test.com (timeouts), cttacn.org.cn, researching.cn and yznkxjs.xml-journal.net (JS or captcha), czasopisma.pan.pl (load check),
+katalog.lib.cas.cz (Anubis), vufind.lib.tpu.ru and francearchives.gouv.fr (challenge pages), mrforum.com (Cloudflare), UFSC (Turnstile).
+AI agents disallowed by name (B6): open.fau.de, repositorio-aberto.up.pt, journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua;
+NCBI E-utilities disallows all agents. Host that looks compromised: td-j.ru (not fetched).
+No connection: unit.aist.go.jp, vm.vniiftri.ru, zldm.ru, ptima.nas.gov.ua (B6); ttbz.org.cn, camet.org.cn, ndls.org.cn, jjg.spc.org.cn, Russian standards portals, knab.go.kr. CNKI/Wanfang full texts need access.
 Their free-to-read items go to `MANUAL_DOWNLOADS.md`.

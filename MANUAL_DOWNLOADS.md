@@ -300,3 +300,43 @@ URLs:
 |------|-------|-----|
 | coordinate-measurement-accuracy-monograph_sladek | P0-06 | Kraków University of Technology library; its robots.txt blocks ClaudeBot by name (treated as an AI-use reservation) |
 | Rheinmetall FAI supplier guidelines (Lieferantenleitfaden Erstmusterprüfung, RMMV WN 100) | P0-01 | rheinmetall.com 403; check for proprietary notices before use |
+
+## Batch B6
+
+Language sweeps of P0-04, P0-07, P0-08, P0-09, P0-10, P0-11, P0-12.
+
+| done | rank | slug | areas | why |
+|------|------|------|-------|-----|
+| [ ] | 108 | sicejl-62-7-dcc-special-issue (Takatsuji DX article; Krah & Schönhals on DCCs; 2 more) | P0-12 | 計測と制御 62(7) 2023; free, J-STAGE PDFs kept from scripts |
+| [ ] | 109 | ct-dimensional-standardisation_takatsuji_2015            | P0-07 | 計測と制御 54(10):738-742; JIS B 7440-11 background; J-STAGE PDF |
+| [ ] | 110 | wsjc-ct-papers (incl. wsjc201602007 gauge-block CT uncertainty) | P0-09, P0-07 | 无损检测 (CC BY 3.0); host timed out all session |
+| [ ] | 111 | Measurement: Sensors open-access papers: Xiong 2021, Xiong 2024 (NIM), Paredes 2024 (INM Colombia) | P0-12 | ScienceDirect bot wall |
+| [ ] | 112 | nmij-2d-gauge-calibration-monograph_aist                  | P0-09 | AIST NMIJ monograph no. 8 (ball/hole plates); unit.aist.go.jp refused connections |
+| [ ] | 113 | diconde-welding-overview_furukawa_2020                   | P0-04 | J. JWS 89(4):258, doi:10.2207/jjws.89.258; J-STAGE PDF |
+| [ ] | 114 | gawdzinska-mmc-casting-defect-classification_2012         | P0-10 | doi:10.2478/v10266-012-0077-y; yadda captcha, czasopisma.pan.pl load check |
+| [ ] | 115 | afp-fibre-steered-defects_falco_2014                      | P0-10 | Girona PhD; HTTP 502 (retry) |
+| [ ] | 116 | scatter-correction-review_zhang_2009                      | P0-08 | CT理论与应用研究 18(4):34–43; bot-wall page |
+| [ ] | 117 | czech-ltp-book_nkp_2023 (+ national LTP concept)          | P0-11 | Czech national library; server returns HTML instead of PDFs |
+| [ ] | 118 | defektoskopiya-osipov-2019-2021 (three papers)            | P0-08 | sciencejournals.ru PDFs redirect to a disallowed path |
+| [ ] | 119 | mrforum-10.21741-9781644901038-9                          | P0-10 | open-access PDF behind Cloudflare |
+| [ ] | 120 | kowaluk-2013-ct-gauges (BazTech)                           | P0-07 | BazTech captcha |
+
+URLs:
+108. https://doi.org/10.11499/sicejl.62 (issue 7, 2023; see areas/P0-12/log.md for the four DOIs)
+109. https://doi.org/10.11499/sicejl.54.738
+110. https://wsjc.mat-test.com (see areas/P0-09/log.md)
+111. https://doi.org/10.1016/j.measen.2021.100122; https://doi.org/10.1016/j.measen.2024.101487; https://doi.org/10.1016/j.measen.2024.101464
+112. see areas/P0-09/log.md (unit.aist.go.jp)
+113. https://doi.org/10.2207/jjws.89.258
+114. https://doi.org/10.2478/v10266-012-0077-y
+115. see areas/P0-10/log.md (Girona repository)
+116. see areas/P0-08/log.md (cttacn.org.cn)
+117. see areas/P0-11/log.md (nkp.cz)
+118. see areas/P0-08/log.md (Defektoskopiya 2019 no. 5, 2021 no. 3 and no. 7)
+119. https://doi.org/10.21741/9781644901038-9
+120. see areas/P0-07/log.md (yadda.icm.edu.pl)
+
+### Human-read only (B6)
+
+See `PAYWALLED.md` § Human-read only (B6 lines): DGZfP Merkblatt ZfP 4.0-01, Wenzl 2008 (Leoben), FAU dissertations (Wohlgemuth 2022 and three for P0-08),
+Porto MSc dissertation, CTU personal-use theses.

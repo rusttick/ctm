@@ -1,6 +1,5 @@
-pass-state: seed complete 2026-11-09
-progress: seed pass finished (resumed once after an API-limit pause). 36 entries in sources.md (3 of them not-read because blocked), 8 items excluded (use-restriction), 0 supplanted.
-Next pass (snowball) leads are listed under "Gaps and open questions".
+pass-state: language-sweep complete 2026-11-11 (sa-P0-12-lang)
+progress: language sweep finished: 20 new entries (56 in sources.md; 4 Japanese entries are landing-page-only), 1 excluded (ip-restricted), several blocked (see log). Languages covered: ja, zh, de, es, pt, it, cs, tr (paper in English), ru/ko/fr/pl/uk searched with no new sources. Earlier: seed complete 2026-11-09. Next pass: snowball (English), gap fill.
 
 # P0-12 Digital quality infrastructure
 
@@ -28,6 +27,14 @@ Entries held by other areas are cross-referenced, not repeated (see the header o
 7. Persistent identifiers: IEC 61406-1 identification link (scope only), PIDINST for instrument instances, AAS globalAssetId and specificAssetId, EN 18219 granularity (model / batch / item),
    M-Layer aspect PIDs, SIRP unit URIs, DIDs; STEP/QIF UUID practice is in P0-03.
 8. Machine-readable standards: SMART / IDiS utility model levels 0–5, extracting requirements from standard text, and the QI-wide maturity view (Eichstädt 2022).
+9. Added by the language sweep (2026-11-11):
+   - DKD good-practice DCCs beyond gauge blocks (resistors, temperature/humidity, pressure/vacuum) and the live refType vocabulary; the pressure report and the vocabulary show
+     machine-readable conformity statements (decision rule, tolerance vs acceptance limits, per-point pass/fail, probability of false accept/reject, TUR).
+   - Accreditation in the trust chain: the DAkkS digital accreditation symbol (eIDAS seal with an OID and an accreditation-number pattern; TSPS five-step check); Italian "eAttestation = DCC + digital mark";
+     revision/recall checking via a laboratory-hosted database because signatures cannot mark a certificate as superseded (DCC2Ind).
+   - National DCC programmes: China NIM (three-layer SI-core / service / application architecture; DTR, DVC, DRMC types; DCC on RFID tags; OMT ontology), Japan AIST (2023 special issue; not read),
+     Brazil Inmetro (XAdES under ICP-Brasil, quantity ontology), Colombia INM (R/Shiny MIMS, DCRM), Czech ÚNMZ pilot (DCR/DCA ordering, MPE/MPL catalogues, instrument identifier with ISO/IEC 7064 check),
+     Mexico (signed-PDF report workflow), Türkiye (blockchain sharing concept).
 
 ### Terminology (with original-language terms)
 
@@ -39,6 +46,20 @@ Entries held by other areas are cross-referenced, not repeated (see the header o
   TSA = time-stamping authority; digital accreditation symbol (de: digitales Akkreditierungssymbol).
 - AAS = Asset Administration Shell (de: Verwaltungsschale); SMT = submodel template; globalAssetId; IL = Identification Link (IEC 61406); DPP = digital product passport (de: digitaler Produktpass).
 - SMART standards = Standards Machine Applicable, Readable and Transferable; IDiS = Initiative Digitale Standards; NISO-STS.
+- Language-sweep terms (2026-11-11):
+  de: Expertenbericht DKD-E; Messgröße / Measurand-basiertes Strukturkonzept; Taxonomie-Pfad; "lokal vor global"; Konformitätsaussage; Entscheidungsregel; Toleranzgrenze / Akzeptanzgrenze;
+      digitales Akkreditierungssymbol; elektronisches Siegel; eAttestation; Revisionsvalidierung; Rückführungskette; Skala vs Einheit (ITS-90, T90).
+  ja: デジタル校正証明書 (digital calibration certificate); 遠隔校正 (remote calibration); 国際単位系のデジタル表現 (digital SI); 量・単位・尺度; 独立可用性 (independence availability);
+      計測データのパスポート (measurement-data passport); データ認証 (data certification).
+  zh: 数字国际单位制 (D-SI); 数字校准证书 (DCC); 元数据模型; 奖牌系统 (medal system); 测量不确定度; 非SI单位量（混合量）; 计量数字证书 (metrological digital certificate, used in searches).
+  ru: цифровой сертификат калибровки; машиночитаемый; регулируемые административные данные; расширенная неопределенность; коэффициент охвата.
+  es: certificado de calibración digital; informe digital; firma digital; validación de certificados; cadena de emisión; informes apócrifos.
+  pt: certificado digital de calibração; legível / interpretável por máquina; assinatura digital ICP-Brasil; ontologia.
+  it: certificato di taratura digitale; marchio di accreditamento digitale; cartaceo / elettronico / digitale.
+  cs: digitální kalibrační list; DCR / DCA; digitální zkušební protokol (DTR); číselník měřidel; identifikátor měřidla; pravidlo prohlášení o shodě.
+  ko: 디지털 교정성적서; 시험성적서. tr: dijital kalibrasyon sertifikası. pl: cyfrowe świadectwo wzorcowania. fr: certificat d'étalonnage numérique.
+- New acronyms: DTR (digital test report), DVC (digital verification certificate), DRMC / DCRM (digital reference-material certificate), DCR / DCA (digital calibration request / answer),
+  OMT (Ontology for Measurement Terminology), MIMS (metrological information management system), TSPS (trust service practice statement), FAIR+T.
 
 ### Gaps and open questions (for later passes)
 
@@ -50,14 +71,23 @@ Entries held by other areas are cross-referenced, not repeated (see the header o
 - Not yet searched: GS1 Digital Link (skipped because its IP-policy terms need checking before reading), ISO/IEC 15459, IEC 61406-2, IDTA 02004 Handover Documentation, AASX package (IDTA-01005),
   DCC ontology repository, DKD refType vocabulary, DAkkS digital accreditation symbol specification, ILAC position on digital certificates, OIML-CS digital certificates,
   NIST digital calibration reports (TC6-2022-039, TC8-2023-02), QI-Digital outputs.
+- After the language sweep (2026-11-11):
+  - DKD-E 0-3 (general DCC conventions, cited by all 2026 DKD-E reports) was not found on OAR, OpenAlex or the PTB list; probably unpublished.
+  - The DKD length refType namespace covers gauge blocks only; no refTypes or GP DCC for form, position, coordinate or CT measurands were found in any language.
+  - The DAkkS TSPS is read; equivalent specifications from other accreditation bodies (ACCREDIA mark, EA, ILAC) were not found.
+  - Blocked: J-STAGE PDFs of the 2023 計測と制御 special issue (robots), NIM and INM Colombia Measurement: Sensors papers (ScienceDirect), Takatsuji 2019 (PW), Inmetro NIT-DMTIC-009/010 (404),
+    Russian VNIIFTRI journal site (unreachable), a Lviv Polytechnic paper (AI reservation in robots.txt).
+  - Several projects report that commercial instrument-management databases cannot yet hold DCC data (ÚNMZ pilot) and that accredited certificates differ in content (points, parameters), which limits machine use.
 - Open question: which certificate type, if any, would carry an FAI or inspection report (DCC = calibration; D-CoC = product certification; IDTA 02049 / QIF = results).
   This is recorded as a question, not a conclusion.
-- Not yet covered: language sweep in German (DKD reports, tm – Technisches Messen, PTB-Mitteilungen; note that most PTB-Mitteilungen and DCC-conference items carry personal-use terms),
-  Chinese (NIM SI digital framework poster) and Spanish (INM Colombia SI digital framework use case).
+- Language sweep done 2026-11-11 (see topic 9 and the log); tm – Technisches Messen papers stay blocked (De Gruyter WAF); teme-2026-0008 digital test report for AM parts is in P0-05.
 
 ### Saturation
 
-Not saturated (seed pass only).
+Not saturated (seed and language-sweep passes done; English snowball not started).
+Language sweep evidence (2026-11-11): of the last ten distinct queries (ko x2, fr, OpenAlex multi-language, pl, EA, uk, it, cs, tr follow-up) three gave one new source each and seven gave none (~30 % yield, falling);
+German DKD material and Chinese NIM material are the richest non-English strands; ru, ko, fr, pl, uk gave nothing new.
+Earlier seed evidence:
 Evidence: the last saturation-check queries (3 queries, 45 hits) gave about 3 new relevant items (~7 %), but snowballing has not started and several primary documents are blocked.
 Estimate: DCC and digital SI sub-topics are near saturation for seed-level sources; signing, PIDs and DPP are covered only at specification level.
 
@@ -82,4 +112,15 @@ Estimate: DCC and digital SI sub-topics are near saturation for seed-level sourc
   dpp-standards-landscape_walshe_2023; P0-05 idta-02049, idta-02032, idta-02065; P0-04 diconde-asset-administration-shell_leinenbach_2026.
 - Persistent identifiers: iec-61406-1-identification-link_iec_2022; persistent-identification-instruments_stocker_2020; AAS identifiers (aas-metamodel); EN 18219; SIRP URIs; M-Layer aspect PIDs;
   P0-03 rp-cross-domain-exchange-downstream_caxif_2026 (STEP/QIF UUIDs); P0-11 swhid / FAIR entries.
+- Language-sweep additions (2026-11-11):
+  GP DCC reports and vocabulary: dcc-standard-resistors-dkd-e-1-1_schuur_2026 (measurand taxonomy); dcc-temperature-humidity-dkd-e-5-3_bunger_2026 (scales, ordering, time stamps);
+  dcc-pressure-vacuum-dkd-e-6-1_bernien_2026 (UUID, self-contained results, conformity block); dkd-reftype-vocabulary-tematres_dkd_2026.
+  Accreditation and trust: digital-accreditation-symbol_dakks_2026 -> dakks-trust-service-practice-statement_dakks_2026; certificato-taratura-digitale_manta_2024 (it);
+  dcc-traceability-chain-industry-dcc2ind_schoenhals_2026 (revision database); digitalizacion-certificados-calibracion_medrano_2022 (signed PDF reports, es).
+  National programmes: metrological-digital-certificate-architecture_xiong_2025, dcc-rfid-tag-storage_kan_2024, dcc-measurement-terminology-ontology_wang_2024 (zh/NIM);
+  metrology-dx-thinking_takatsuji_2023, digital-si-representation-quantities-units_hosaka_2023, dcc-in-metrology-sice_krah_2023, measurement-data-independence-availability_fujimoto_2023 (ja, not read);
+  dcc-ontologies-ai-agents-inmetro_saboia_2025 (pt); metrological-information-management-system-r-shiny_paredes_2025 (es/Colombia);
+  digitalni-kalibracni-list-prm-vii-9-25_unmz_2025 (cs; DCR/DCA, MPE/MPL, instrument IDs); dcc-dtr-sharing-metrology-network_danaci_2024 (tr; blockchain).
+  Semantics: dcc-measurement-terminology-ontology_wang_2024 and semantic-si-ontology_jordan_2025 address the same gap from the measurement-result and the unit side.
+  Persistent identifiers: UUID as DCC identifier (DKD-E 6-1); instrument identifier proposal with ISO/IEC 7064 check (ÚNMZ); accreditation-number pattern in seal certificates (DAkkS TSPS).
 - Machine-readable standards: digitizing-standardization-scenarios-idis_din-dke_2021; requirements-extraction-industrial-standards_deribaupierre_2021; quality-infrastructure-digital-age_eichstaedt_2022.

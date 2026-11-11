@@ -163,6 +163,11 @@ How we use each category:
   Known disallowed paths (checked 2026-11-10): CyberLeninka `/api/`, `/search`, and article PDF paths (article HTML pages are allowed);
   J-STAGE `/*_pdf` (article landing pages are allowed; PDFs are not fetched by script); HAL API `/search/`, `/*/search/`, `/ref/`, `/oai/`.
   NUSL `/*export*`, `/*files*`. A `robots.txt` that disallows AI agents by name (e.g. sciengine.com) is treated as an AI-use reservation: do not fetch.
+  Checked 2026-11-11: NCBI E-utilities (`eutils.ncbi.nlm.nih.gov`) disallows everything (`User-agent: * Disallow: /`); do not use efetch or esearch.
+  PMC article HTML pages (`pmc.ncbi.nlm.nih.gov/articles/`) are allowed. koreascience.kr disallows `*.pdf`; sciencejournals.ru PDFs redirect to a disallowed `/cgi/` path;
+  JSA webdesk disallows `/pdf/preview/` (`/preview/pre_jis_*.pdf` is allowed). AI agents named in `robots.txt` (do not fetch): open.fau.de, repositorio-aberto.up.pt,
+  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua. A block aimed only at other named crawlers (crawl delay or load) is not a reservation.
+  Send the `robots.txt` request on its own and read it before any other request to that host; after a redirect to a new host, check that host too.
   Make requests one at a time, not in large parallel bursts.
 - GitHub is read-only.
   - Never write to GitHub in any way:
@@ -201,7 +206,7 @@ How we use each category:
 Found by agents in Phase 0 batch B1 (2026-11-08):
 - Slovak government standards portal API (`normy.normoff.gov.sk/api/standard/?name=...`; `robots.txt` allows it):
   scope text, edition, adoption and replaced editions for EN/ISO standards; free preview PDFs at `/norma/<id>/nahlad`.
-- NCBI efetch (`eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=...`), no key: NIST author manuscripts in PMC.
+- NCBI efetch: withdrawn 2026-11-11; its `robots.txt` disallows all paths (see § 5). Use PMC article HTML pages instead.
 - UNT End-of-Term web archive: raw archived files through `id_` URLs.
 - eCFR API: needs an `Accept-Encoding` compression header.
 - PTB GitLab: `gitlab1.ptb.de` redirects to a login page; the `gitlab.com/ptb` mirror is open.
@@ -224,7 +229,7 @@ Found by agents in Phase 0 batch B3 (2026-11-09):
 - OpenAlex anonymous search worked for some agents and was paused for others; keep Crossref as the fallback.
 
 Found by agents in Phase 0 batch B4 (2026-11-10):
-- Work without walls: PMC via NCBI efetch (good route to MDPI and other open-access papers), J-STAGE landing pages (PDF paths are disallowed by `robots.txt`),
+- Work without walls: PMC (efetch withdrawn 2026-11-11, see § 5; use PMC article HTML pages), J-STAGE landing pages (PDF paths are disallowed by `robots.txt`),
   HAL theses, OSTI reports, Library of Congress format-description pages, CCSDS documents, WRAP (Warwick) CC BY items.
 - OpenAlex anonymous use has a daily budget (HTTP 429 after many forward-citation steps); continue with Crossref.
 - WebSearch can fail on the account spend limit; agents continued with OpenAlex and Crossref.
@@ -236,6 +241,17 @@ Found by agents in Phase 0 batch B5 (2026-11-10):
 - Blocked or failing: JSA webdesk and JISC search (maintenance / 502 on 2026-11-10), theses.cz (proof-of-work), SciELO search (403), prs.pl (403),
   rheinmetall.com (403), Zagreb FSB repository (418 robot check), CNKI/Wanfang full texts, Russian standards portals (no connection),
   law.go.kr API (key needed); OpenAlex and late in the day Crossref returned 429.
+
+Found by agents in Phase 0 batch B6 (2026-11-11):
+- Work without walls: std.samr.gov.cn (GB/T search, detail pages and catalogue JSON; better than openstd), JSA webdesk `/preview/pre_jis_*.pdf`,
+  kssn.net search list, DGZfP annual-meeting and seminar hosts (`jt20xx.dgzfp.de/Portals/`, `seminare.dgzfp.de`; CC BY-ND papers that NDT.net blocks),
+  theses.hal.science and cea.hal.science record pages, repositum.tuwien.at, earchive.tpu.ru bitstreams, mediatum.ub.tum.de, dspace.vut.cz REST API,
+  lim.bntu.by, oa.tib.eu, dakks.de, gov.br (`/@@download/file`), BOE, archives.go.kr, bsi.bund.de, cines.fr, AFNOR product pages, digilab.ptb.de TemaTres API,
+  dergipark.org.tr, mechanik.media.pl, iris.inrim.it.
+- Blocked or failing: wsjc.mat-test.com (timeouts), unit.aist.go.jp and vm.vniiftri.ru (no connection), cttacn.org.cn, researching.cn and yznkxjs.xml-journal.net (JS or captcha),
+  czasopisma.pan.pl (load check), katalog.lib.cas.cz (Anubis), vufind.lib.tpu.ru and francearchives.gouv.fr (challenge pages), files.dnb.de (no DNS from the shell),
+  gostinfo.ru (dynamic pages), td-j.ru (robots.txt shows defacement text; host looks compromised, do not fetch).
+- Repository footer reserving TDM and AI training: pure.unileoben.ac.at.
 
 Known problems:
 - Bot walls (403 or challenge pages) seen in B1: iso.org, webstore.ansi.org, sciencedirect.com, mdpi.com,

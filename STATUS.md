@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-11)
 
-- Phase 0: in progress; B1–B5 done; B6 running (waves 1–3 done; wave 4 of 4: P0-12).
+- Phase 0: in progress; B1–B6 done; B7 (gap fill) is next.
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -19,7 +19,7 @@ Phase 0:
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
 - [x] B5 language sweeps: B1 areas
-- [>] B6 language sweeps: B2 areas and P0-12 (waves 1–3 done; wave 4 running; waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
+- [x] B6 language sweeps: B2 areas and P0-12 (waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
@@ -64,6 +64,7 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B6    | P0-11 | +20 → 99 (8 preview/catalogue only) | 1 | language sweep ≈30 % (national standards and archives still add); area no |
 | B6    | P0-08 | +18 → 84 | 7 (6 lines) | no (≈50 % of last 10 queries, one item each; walls) |
 | B6    | P0-10 | +26 → 93 | 0       | no (≈50 %; national catalogues keep adding process standards) |
+| B6    | P0-12 | +20 → 56 | 1       | no (≈30 % and falling; English snowball not yet done) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -222,26 +223,24 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - Human-read candidate: Wenzl 2008 (Leoben; transmissible thickness of Al and grey iron step wedges). Bot walls now: czasopisma.pan.pl (load check, open in B3), mrforum (Cloudflare),
   katalog.lib.cas.cz (Anubis), cttacn.org.cn, yznkxjs.xml-journal.net (captcha). gostinfo.ru record pages load dynamically (empty static HTML).
 - P0-10 suggests adding battery electrode and cell manufacture to the P0-10 scope (Günther 2023, TUM). Leads for P0-16 from P0-08: VUT 2016, KIT 2016 (Talbot–Lau).
-- B6 wave 4 (P0-12) launched.
+- B6 wave 4 (P0-12) launched and finished.
+- NCBI E-utilities `robots.txt` is `User-agent: * Disallow: /` (orchestrator confirmed 2026-11-11), although § 5.1 listed efetch as working since B1.
+  P0-12 sent its robots.txt request together with two efetch downloads and deleted both files unread (logged). About 31 entries in P0-03/04/07/08/09/10/11
+  name efetch in their `read-copy` or log. Guidelines § 5 and § 5.1 corrected (PMC article HTML pages under `/articles/` are allowed).
+  Pending user decision; orchestrator recommends the J-STAGE handling (keep with a correction line in each affected log).
+- P0-12 excluded sicejl.62.411 as ip-restricted (its reference list cites the first author's own item of an excluded document class) and did not pursue a related
+  M4Dconf 2022 paper; agent judgement, flagged to the user. science.lpnu.ua names AI agents (not fetched).
+- B6 end-of-batch check: no duplicate entries across areas (repeated `###` headings are language sections), no restricted-term mentions after the orchestrator rewordings,
+  no `.part` files, every PDF has a `.txt`; library 1.7 GB, clones 280 MB. `PAYWALLED.md` (B6 table, human-read additions, new walls and AI-disallow hosts),
+  `MANUAL_DOWNLOADS.md` (ranks 108–120), `AREAS.md` (statuses, B6 scope additions, no new areas), guidelines § 5 / § 5.1 (efetch withdrawn, new disallowed hosts,
+  robots.txt request on its own first, B6 services).
 
 ## Next steps
 
-1. Recovery check (§ 13.0.1), then launch B6 language sweeps: P0-04, P0-07, P0-08, P0-09, P0-10, P0-11, P0-12, in waves of 2 (e.g. P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12).
-   Before each wave, mark its areas `active` in `AREAS.md` and the B6 line `[>]` here; commit.
-2. After B6, run the end-of-batch steps (§ 13), then B7 gap fill.
-
-## B6 launch notes
-
-- Language sweeps: each agent reads its area files first and uses the language leads in its digest (§ 11 translation rules).
-- Access rules: robots.txt check before the first scripted call to each service (§ 5); known disallowed paths are listed in § 5.
-- Remind every agent of § 4.4 (ASTM/IPC and joint ISO/ASTM designation only; repository and AM terms; PTB OAR rights field) and § 4.2.
-- P0-04: add an entry for RFC 1951 (DEFLATE); P0-11: add entries for the LoC GZIP (fdd000599) and PNG (fdd000153) pages (user decision 2026-11-10).
-- P0-07: retry the JIS B 7440-11 preview (JSA webdesk; due now, landing pages only per robots.txt); Czech CT-metrology theses lead.
-- P0-02 JIS B 0021/0022/0024/0420-1 and P0-03 JIS B 0060 checks also wait on JSA; not part of B6 (gap fill).
-- P0-09: language sweep leads in its digest (zh, ko, de, fr, it, cs, hr).
-- P0-10: German VDG/DVS, Chinese GB/T, GOST 19200, PN-85/H-83105, JIS.
-- P0-11: NF Z42-013, DIN 31644/31645 and nestor, GB/T electronic-records standards, GOST R electronic-archive standards.
-- Helper scripts go in `<session scratchpad>/<AREA>/`.
+1. User decisions pending from B6 (see the session log): NCBI efetch-derived entries; Zaguan-derived entries; ndls.org.cn reading.
+2. B7 gap fill: areas not yet saturated, the scope additions in `AREAS.md` (B1–B6), and the `proposed` areas (P0-13 to P0-21); in waves of 2.
+   P0-12 also needs a general English snowball (it has had seed and language passes only). Plan the B7 waves before launch.
+3. Then the P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint.
 
 ## Open items
 
@@ -250,7 +249,7 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - `uv` shim is broken (not needed for research).
 - User: review the "Check terms first" items in `MANUAL_DOWNLOADS.md` (deferred by the user on 2026-11-09).
 - P0-05 gap fill or P2-08: the open-source IPC CFX SDK repository may now be read (user decision 2026-11-09).
-- JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07; B6 language sweep).
+- JSA webdesk is back (2026-11-11; JIS B 7440-11 preview read in B6). B7 gap fill: P0-02 JIS B 0021/0022/0024/0420-1 and P0-03 JIS B 0060 previews.
 - User decisions 2026-11-10: EMVA 1288 is not read (noted only); Lifton 2025 stays in P0-08.
 - User decision 2026-11-10: DEFLATE is included. RFC 1951 (P0-04) and the LoC GZIP and PNG pages (P0-11) are removed from the
   exclusion logs (correction lines in both logs); § 4.2 clarified. Entries are to be added in the next pass for P0-04 and P0-11 (B6).

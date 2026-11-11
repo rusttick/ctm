@@ -20,7 +20,7 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-09 | Reference objects and calibration artefacts                          | pass:lang |
 | P0-10 | Defect taxonomies by material and process                            | pass:lang |
 | P0-11 | Reproducibility and long-term archival concepts                      | pass:lang |
-| P0-12 | Digital quality infrastructure                                       | active |
+| P0-12 | Digital quality infrastructure                                       | pass:lang |
 | P0-13 | Defect criticality and fitness-for-purpose acceptance                | proposed |
 | P0-14 | CT-native (volumetric) acceptance criteria versus 2D radiographic ones | proposed |
 | P0-15 | Engineering-material composition and density data                    | proposed |
@@ -93,6 +93,18 @@ Scope additions from B1 (for the snowball and gap-fill passes):
   NDT report clauses for castings and welds, additive build reports).
 - P0-06: VDI/VDE 2617, DIN 1319, ISO 10012, ISO/TS 23165, ISO 14253-3/-4; task-specific and Bayesian uncertainty theses.
 - P0-07: accreditation and proficiency testing (ISO/IEC 17043, interlaboratory comparisons in general).
+
+Scope additions from B6:
+- P0-10: battery electrode and cell manufacture (calendering and coating defects; Günther 2023, TUM), proposed by P0-10; resistance spot welding, investment casting,
+  aluminium extrusions and sheet-forming springback now have first sources; still thin: mechanical assembly, foams, machining subsurface damage,
+  adhesive-bonding acceptance, polymer powder-bed fusion; crosswalk between national casting-defect schemes (partly answered by Jakubec 2015).
+- P0-12: machine-readable conformity statements (decision rule, acceptance limits, per-point pass/fail, false accept/reject; DKD-E 6-1, refType), with P0-06;
+  instrument and artefact identifiers (check characters, UUIDs as DCC identifiers, IEC 61406). General English snowball still to do (seed and language passes only).
+- P0-07: GB/T 48559-2026 and JIS Z 3110:2017 (leads from P0-04); no Chinese JJF for dimensional CT found; national ILCs not found outside existing ones.
+- P0-09: DGZfP channel still yields (linac and high-energy IQIs and test bodies); NMIJ monograph no. 8 (blocked).
+- P0-04 / P0-11: no source in any language on archiving CT volume or projection data or on lossy-compression error bounds for measurement data (gap fill).
+- P0-11: evidential-value material (BSI TR-ESOR, re-time-stamping) feeds proposed P0-21.
+- P0-16: leads VUT 2016 (phase contrast in CT), KIT 2016 (Talbot–Lau), from P0-08.
 
 Scope additions from B5:
 - P0-01: EU CPR type determination and FPC, PED; classification-society type approval (IACS UR Z26, DNV, LR, ABS, PRS); API Q2, ISO 29001,
@@ -217,3 +229,4 @@ Scope notes:
 - 2026-11-09: after B3, P0-01/02/03/05/06 at pass:snowball, P0-12 at pass:seed; proposed P0-18 to P0-20; scope additions from B3.
 - 2026-11-10: after B4, P0-04/07/08/09/10/11 at pass:snowball (none saturated); scope additions from B4; no new areas proposed.
 - 2026-11-10: after B5, P0-01/02/03/05/06 at pass:lang; proposed P0-21; scope additions from B5.
+- 2026-11-11: after B6, P0-04/07/08/09/10/11/12 at pass:lang (none saturated; P0-07 and P0-04 language sweeps near); scope additions from B6; no new areas proposed.

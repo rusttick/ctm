@@ -720,3 +720,424 @@ P0-04 diconde-asset-administration-shell_leinenbach_2026; P0-03 rp-cross-domain-
 - implementations-mentioned: Python with the xmlschema module (open source); code on Zenodo (licence not checked).
 - follow-up: Melzer 2026 harmonisation paper (blocked:BW); DAkkS digital accreditation symbol specification (not searched); statements-conformity-laboratories_cop_2023 (P0-05, decision rules).
 
+
+## Language sweep 2026-11-11 (non-English sources and their citation links)
+
+### metrology-dx-thinking_takatsuji_2023
+- cite: Takatsuji, T. (2023). 計測のDXについて考える [Thinking about the digital transformation of metrology]. 計測と制御 (Journal of the Society of Instrument and Control Engineers) 62(7):373–377. doi:10.11499/sicejl.62.373
+- title-orig: 計測のDXについて考える
+- lang: ja
+- type: journal (invited article in a special issue on DX and measurement)
+- tier: T1 (AIST/NMIJ author)
+- copyright: FR (free access on J-STAGE)
+- read-copy: landing page metadata only (https://www.jstage.jst.go.jp/article/sicejl/62/7/62_373/_article/-char/ja/); PDF not fetched (J-STAGE robots.txt disallows /*_pdf) → MANUAL_DOWNLOADS candidate
+- found: 2026-11-11 J-STAGE API "デジタル校正証明書"
+- areas: P0-12
+- summary: not read. From the metadata: an AIST overview of digital transformation in metrology; keywords digital calibration certificate, blockchain, remote calibration and digital twin.
+  The reference list cites METI's DX Report 2, GUM Supplement 1 (Monte Carlo), the PTB DCC description, Boschung 2021 PDF/A-3 DCC (P0-05), and Takatsuji et al. 2019 on blockchain for metrological traceability.
+- concepts: デジタル校正証明書 (digital calibration certificate); 遠隔校正 (remote calibration); ブロックチェーン (blockchain); デジタルツイン (digital twin); デジタルトランスフォーメーション (DX).
+- follow-up: Takatsuji et al. 2019, Precision Engineering 58:1–6, doi:10.1016/j.precisioneng.2019.04.016 (blockchain traceability); PDF via a human reader.
+
+### digital-si-representation-quantities-units_hosaka_2023
+- cite: Hosaka, K. (2023). 国際単位系に基づく量・単位のデジタル表現に向けて [Towards digital representations of the core metrological terms based on the SI]. 計測と制御 62(7):394–397. doi:10.11499/sicejl.62.394
+- title-orig: 国際単位系に基づく量・単位のデジタル表現に向けて
+- lang: ja
+- type: journal (special-issue article)
+- tier: T1 (AIST NMIJ author)
+- copyright: FR (free access on J-STAGE)
+- read-copy: landing page metadata only; PDF robots-disallowed → MANUAL_DOWNLOADS candidate
+- found: 2026-11-11 J-STAGE API "計測のDX"
+- areas: P0-12, P0-11
+- summary: not read. From the metadata: a Japanese account of the CIPM digital-SI work (keywords Digital SI, CIPM, unit, quantity, scale).
+  The reference list places it among existing unit vocabularies and ontologies (UCUM, QUDT, SWEET, NERC Vocabulary Server, UO, OM ontology), FAIR principles, the SI Brochure 9th edition,
+  Hall and Kuster 2022 (Representing quantities and units in digital systems, Measurement: Sensors 23:100387), the CCT-WG4 note on T − T90 and the VIM4 committee draft — i.e. it covers scales (such as ITS-90) as well as units.
+- concepts: 国際単位系のデジタル表現 (digital representation of the SI); 量 (quantity); 単位 (unit); 尺度 (scale); 国際度量衡委員会 (CIPM).
+- follow-up: Hall, B. D.; Kuster, M. J. (2022) doi:10.1016/j.measen.2022.100387 (check other areas); PDF via a human reader.
+
+### dcc-in-metrology-sice_krah_2023
+- cite: Krah, T.; Schönhals, S. (2023). Digital Calibration Certificates in Metrology. 計測と制御 (Journal of the Society of Instrument and Control Engineers) 62(7):398–405. doi:10.11499/sicejl.62.398
+- lang: en (in a Japanese journal)
+- type: journal (special-issue article)
+- tier: T1 (PTB authors)
+- copyright: FR (free access on J-STAGE)
+- read-copy: landing page (English abstract and reference list); PDF robots-disallowed → MANUAL_DOWNLOADS candidate
+- found: 2026-11-11 J-STAGE API "計測のDX"
+- areas: P0-12, P0-05
+- summary: the abstract says the article explains what DCCs offer, their technical aspects and an easy-to-use program for writing and reading DCCs.
+  The references point to the DCC architecture paper (Hackel 2021, Measurement: Sensors 18:100354), DCC schema version 3 (Schönhals 2022, IMEKO TC6), a human-readable form of the DCC (Demir 2022),
+  the D-SI guide (P0-05), and the GEMIMEG tool released under the EUPL 1.2 on gitlab.com/ptb/dcc (web, desktop and development versions).
+- concepts: DCC; good practice; software tools; human-readable rendering of a DCC.
+- implementations-mentioned: GEMIMEG tool (gitlab.com/ptb/dcc/gemimeg-tool-desktop; ptb.gitlab.io/dcc/gemimeg-tool), stated licence EUPL-1.2 — a Phase 2 lead.
+- follow-up: Hackel 2021 doi:10.1016/j.measen.2021.100354; Demir 2022 human-readable DCC; Heeren 2021 SmartCom key findings.
+
+### measurement-data-independence-availability_fujimoto_2023
+- cite: Fujimoto, T.; Shirono, K.; Ichimura, S. (2023). 計測データの効率的な活用を実現する独立可用性 [Independence availability of measurement data for effective use of measurement results]. 計測と制御 62(7):415–418. doi:10.11499/sicejl.62.415
+- title-orig: 計測データの効率的な活用を実現する独立可用性
+- lang: ja
+- type: journal (special-issue article)
+- tier: T1 (AIST authors)
+- copyright: FR (free access on J-STAGE)
+- read-copy: landing page metadata only; PDF robots-disallowed → MANUAL_DOWNLOADS candidate
+- found: 2026-11-11 J-STAGE API "計測のDX"
+- areas: P0-12, P0-11
+- summary: not read. From the metadata: proposes "independence availability" of measurement data, i.e. that a data set carries enough about itself (a "passport for measurement data")
+  to be reused outside its origin, including the range over which the data validly applies; framed for materials informatics.
+  References: JIS X 25012 (ISO/IEC 25012 data-quality model), FAIR principles, a Japanese medical-information security guideline, and the JIS project on a common output format for measurement and analysis instruments (応用物理 92(3):142–146, 2023).
+- concepts: 独立可用性 (independence availability); 計測データのパスポート (measurement-data passport); 計測データの適用可能範囲 (valid scope of measurement data); データの特性 (data characteristics).
+- follow-up: Japanese JIS common data format for analytical instruments (応用物理 2023); JIS X 25012.
+
+### metrological-digital-certificate-architecture_xiong_2025
+- cite: Xiong, X.; Liu, Z.; Kan, K. (2025). The architecture of the metrological digital certificate system based on the SI Digital Framework. Poster, 150th anniversary of the Metre Convention, Versailles. BIPM. doi:10.59161/mqvi5815
+- lang: en (Chinese NMI)
+- type: conference (poster)
+- tier: T3 (poster; NMI authors: NIM, National Metrology Data Center, SAMR Key Laboratory of Metrology Digitalization and Digital Metrology, South China National Centre of Metrology)
+- copyright: FR (no licence stated on the poster page)
+- read-copy: https://thebipm150.org/poster-page/10euhc5 and the poster PDF linked there (library/metrological-digital-certificate-architecture_xiong_2025.pdf, 1 p. A0)
+- found: 2026-11-11 OpenAlex "\"digital framework\" SI metrology" (the NIM SI-digital-framework poster lead in the digest)
+- areas: P0-12
+- summary: China's NIM describes a three-layer architecture for "metrological digital certificates": an SI core (SI Reference Points, D-SI), a service layer and an application layer, plus a security service.
+  The service layer holds terminology services (digital VIM and GUM ontologies), metrological data services (digital KCDB and CMCs, digital UTC, JCTLM data) and certificate services,
+  each certificate type having its own XSD and meta-model: DCC, DTR (digital test report), DVC (digital verification certificate) and DRMC (digital reference-material certificate); "digital conformance" is also shown.
+  Security combines DOIs, digital signatures with a CA and registration authority, a key-management service and an RFC 3161 time-stamp interface; design principles include FAIR+T (T = traceability)
+  and the rule that every term, quantity and unit must trace to the SI core.
+  The DCC service is built as microservices (access, application, interface, main-service and resource layers; template management, generation and verification services, DCC-XSD and D-SI-XSD management,
+  a calibration calculation tool, PID management) with RESTful APIs for machines and a web wizard for people.
+  A full-process remote digital calibration for time and frequency over NTP is reported working (terminal uploads logs, server computes results and returns a signed DCC); vibration, gears and EV charging piles are in progress.
+- concepts: metrological digital certificate (计量数字证书, Chinese term not on the poster); DTR; DVC; DRMC; FAIR+T; D-VIM; D-GUM; digital KCDB; full-process digital calibration; RFC 3161 time-stamp; PID management; microservice architecture.
+- inputs/outputs: calibration data and logs from remote terminals -> signed, time-stamped DCC (XML) with DOI.
+- stated-limitations: continuous change of technology, meta-model versions changing with management rules and new certificate types, multi-party coordination.
+- implementations-mentioned: NIM DCC Base API (dcc.nmdc.ac.cn, Swagger), NIM DCC wiki (nim.ac.cn/dcc); Spring Cloud, Java and Python (no licence stated).
+- follow-up: Xiong et al. 2021, A digital framework for metrological information, Measurement: Sensors 18:100122, doi:10.1016/j.measen.2021.100122;
+  Xiong et al. 2024, DCC web service system on microservices, Measurement: Sensors 101487, doi:10.1016/j.measen.2024.101487; Kan et al. 2024, DCC on RFID tags, Sensors 24:6626.
+
+### dcc-rfid-tag-storage_kan_2024
+- cite: Kan, K.; Wang, S.; Liu, Z.; Xiong, X. (2024). Design and Implementation of Digital Calibration Certificate for RFID Tag Storage. Sensors 24(20):6626. doi:10.3390/s24206626
+- lang: en (Chinese NMI authors: NIM / National Metrology Data Center, South China National Centre of Metrology)
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://pmc.ncbi.nlm.nih.gov/articles/PMC11511384/ (publisher version as PMC HTML; library/dcc-rfid-tag-storage_kan_2024.html and .txt; the PMC PDF link returned a JavaScript "preparing to download" page)
+- found: 2026-11-11 snowball from metrological-digital-certificate-architecture_xiong_2025 (ref. 7)
+- areas: P0-12
+- summary: How to carry a DCC physically on an instrument when no network is available: a reduced profile "DCC-Lite" keeps administrativeData and measurementResults
+  and drops the optional comment, document and ds:Signature elements, so the file still validates against the DCC schema (3.2.1).
+  The XML is compressed with zlib (DEFLATE) and split across a group of 13.56 MHz RFID tags, each segment prefixed with a sequence marker (*1, *2, …); the reader re-orders, joins and decompresses.
+  Shown on a wireless temperature-logger system: DCC-Lite read from the tags on an isolated LAN and its calibration points used for piecewise-linear correction of live readings.
+  DCCs are generated by NIM's microservice DCC system (web wizard and REST/JSON API).
+- concepts: DCC-Lite (reduced DCC meta-model); storage carrier; tag group; compression of DCC XML; M2M use of calibration data; human-readable part (dcc:document) vs machine-readable part.
+- inputs/outputs: full DCC -> DCC-Lite XML -> compressed segments on n tags, n = ceil(v_d / (v_r − v_c)) -> reassembled DCC-Lite -> correction model.
+- materials/conditions: GP example DCCs (temperature, humidity); loggers MPE ±0.5 °C (DS18B20) vs reference PT100 loggers MPE ±0.1 °C.
+- reported-results: zlib reduced the PTB GP example DCCs by about 77–83 % (15–35 kB to 3.5–6.6 kB); a GP humidity DCC with an embedded PDF stayed about 1.5 MB after compression (25 % reduction);
+  calibration points of one logger had expanded uncertainty 0.1 °C; using the DCC data reduced the logger errors against the reference (as stated).
+- stated-limitations: no security mechanism: integrity, authenticity and tamper resistance of the tag-borne DCC are not addressed (the signature element is removed), left for later work; tag capacity limits.
+- implementations-mentioned: zlib; PyDCC (Siemens, stated MIT licence) with a compression module; NIM DCC generation wizard and API.
+- follow-up: Xiong 2024 Meas. Sens. 101487 (NIM DCC microservice system); PyDCC repository (Phase 2).
+
+### dcc-measurement-terminology-ontology_wang_2024
+- cite: Wang, S.; Du, M.; Luo, Y.; Liu, Z.; Xiong, X. (2024). Design and Implementation of an Ontology for Measurement Terminology in Digital Calibration Certificates. Sensors 24(12):3989. doi:10.3390/s24123989
+- lang: en (Chinese authors: China Jiliang University and NIM)
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://pmc.ncbi.nlm.nih.gov/articles/PMC11207306/ (publisher version as PMC HTML; library/dcc-measurement-terminology-ontology_wang_2024.html and .txt)
+- found: 2026-11-11 OpenAlex "\"digital framework\" SI metrology" (NIM author lead)
+- areas: P0-12, P0-06
+- summary: Argues that XML DCCs are machine-readable but not machine-understandable, and that unit ontologies (QUDT, QUDV, OM, vim ontology, SI Reference Point) do not cover results, uncertainty, conditions or instruments.
+  Proposes OMT (Ontology for Measurement Terminology), an OWL domain ontology built with the Stanford seven-step method from VIM, GUM, the Chinese terminology specification JJF 1001-2011 and the SI Brochure,
+  reusing SKOS, DCMI terms and SI Reference Point PIDs. Top classes include Measuring Instrument (material measure, indicating, displaying), Measurement Parameter (uncertainty kinds,
+  precision kinds, error kinds), Measured Object, Measurement Method, Operating Condition. A cylinder-volume example traces combined uncertainty back to its components with SPARQL (Protégé);
+  a Python (Owlready2) pipeline reads a DCC and outputs a semantically enriched DCC.
+- concepts: machine-readable vs machine-understandable DCC; OMT; domain ontology; SKOS; SPARQL; uncertainty-component tracing; JJF 1001-2011 (通用计量术语及定义).
+- inputs/outputs: DCC XML (D-SI si:real with expanded uncertainty, coverage factor, probability, distribution) -> OWL individuals -> SPARQL answers.
+- reported-results: concept coverage on DCCs from ten fields 90.6–95.6 % (length 95.6 %, 549 of 574 concepts); the missed concepts are mainly administrative data (as stated).
+- stated-limitations: administrative-data concepts not covered; no public SPARQL endpoint or GUI yet; suggests adding SI Reference Point PIDs to the D-SI model.
+- implementations-mentioned: OMT v1.0.0 and code at github.com/QilinCoding/OMT (licence not checked; Phase 2 lead); Protégé 5.5.0; Owlready2.
+- follow-up: PTB DCC ontology (XML-mapped, shown at the 4th DCC Conference; proceedings excluded in excluded.md); MetaData4Ing; semantic-si-ontology_jordan_2025 (same gap from the SI side).
+
+### metrological-information-management-system-r-shiny_paredes_2025
+- cite: Paredes, C.; Pulido, J.; Escobar-Soto, J.; et al. (2025). A proof of concept for a Metrological Information Management System (MIMS) based on Open-Source R-Shiny. Poster, 150th anniversary of the Metre Convention, Versailles. BIPM. doi:10.59161/nsxm7796
+- lang: en (Colombian NMI, INM(CO))
+- type: conference (poster)
+- tier: T3
+- copyright: FR (no licence stated)
+- read-copy: https://thebipm150.org/poster-page/10eug9e and poster PDF (library/metrological-information-management-system-r-shiny_paredes_2025.pdf, 1 p.)
+- found: 2026-11-11 OpenAlex "\"digital framework\" SI metrology" (INM Colombia lead)
+- areas: P0-12
+- summary: INM Colombia describes a "metrological information management system" (MIMS), a LIMS variant centred on traceability, uncertainty and digital representation of measurement information,
+  built as R/Shiny web apps that should each emit structured, machine-readable files for the other apps.
+  Components listed: method-validation statistics (quantitative and qualitative), XML output during CRM characterisation by gravimetric titration (the Measurement: Sensors 2024 use case),
+  weighing and balance-calibration data with uncertainty per EURAMET Guide No. 18 (masscor), microbiological CRM data, inventory, dPCR data, regression analysis.
+  The stated aim is to move from spreadsheets fed by hand from paper certificates to producing DCCs and digital certificates of reference materials (DCRM), and to link outputs to SI Reference Point PIDs
+  for units and for the CMCs behind each service; most parts are still in development.
+- concepts: MIMS; LIMS; DCRM (digital certificate of reference material); SI Reference Point PIDs for units and CMCs; FAIR; R/Shiny.
+- stated-limitations: tools at different maturity; FAIRness "must be significantly improved"; SI Reference Point linking not yet done; national QI bodies (standards, accreditation) not yet involved.
+- implementations-mentioned: R, Shiny, metRology R package; masscor (R); validar.inm.gov.co web apps (licences not checked; Phase 2 leads).
+- follow-up: paredes 2024 Measurement: Sensors 101464 (blocked:BW, see log); Eichstädt, Keidel, Tesch 2021, Metrology for the digital age, Meas. Sens. 18:100232.
+
+### digitalizacion-certificados-calibracion_medrano_2022
+- cite: Medrano Montoya, A.; González de la Cruz, J. (2022). Digitalización de certificados de calibración en los laboratorios de metrología ante la norma NMX-EC-17025-IMNC-2018. Memorias del Congreso Internacional de Investigación Academia Journals Fresnillo 2022, 14(1):555–560. ISSN 1946-5351
+- title-orig: Digitalización de certificados de calibración en los laboratorios de metrología ante la norma NMX-EC-17025-IMNC-2018
+- title-en: Digitalisation of calibration certificates in metrology laboratories under NMX-EC-17025-IMNC-2018 (Mexican adoption of ISO/IEC 17025)
+- lang: es
+- type: conference
+- tier: T3 (non-indexed congress proceedings; laboratory practice report from CIATEQ, Mexico)
+- copyright: OL:CC-BY-NC-SA (repository licence field "Atribución-NoComercial-CompartirIgual")
+- read-copy: https://ciateq.repositorioinstitucional.mx/jspui/handle/1020/587 (publisher version; library/digitalizacion-certificados-calibracion_medrano_2022.pdf, 6 pp.)
+- found: 2026-11-11 WebSearch "\"certificado de calibración digital\" DCC XML metrología CENAM OR INTI OR CEM OR INACAL"
+- areas: P0-12, P0-05
+- summary: A Mexican calibration laboratory's prototype for issuing about 6000 accredited calibration reports per year as digitally signed electronic documents (not a machine-readable data format):
+  quotation, catalogue, certificate and validation modules; remote multi-site signing, review and approval; a viewer showing the signature chain, revocation status, time and place of signing and change history;
+  and an online validator that checks the issuing laboratory against a list of signatories and that the signing certificate is valid.
+  Maps the ISO/IEC 17025 clauses on reports and data control (7.8, 7.11) to system functions; names forgery, duplication and apocryphal reports as the risk addressed.
+  Mentions that CENAM was migrating to digital reports (2022).
+- concepts: informe digital (digital report); firma digital (digital signature); validación de certificados (certificate validation); cadena de emisión (issuance chain); informes apócrifos (forged reports); trazabilidad administrativa.
+- stated-limitations: prototype; only "indications" of improvement; integration with machines (Industry 4.0) left for later.
+- follow-up: CENAM digital-report programme; SIM 2021 webinar "Metrology for digital transformation".
+
+### dcc-standard-resistors-dkd-e-1-1_schuur_2026
+- cite: Schüür, J.; Ohlrogge, M.; Melzer, M.; Judaschke, R. (2026). Anleitung zur Nutzung des DCC-Schemas für die Erstellung eines digitalen Kalibrierscheins für Normalwiderstände. Expertenbericht DKD-E 1-1, Ausgabe 07/2026, Revision 0. PTB / DKD Fachausschuss Gleichstrom und Niederfrequenz. doi:10.7795/550.20260724
+- title-orig: Anleitung zur Nutzung des DCC-Schemas für die Erstellung eines digitalen Kalibrierscheins für Normalwiderstände
+- title-en: Instructions for using the DCC schema to create a digital calibration certificate for standard resistors
+- lang: de
+- type: report
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-3.0 (PTB OAR DC.rights; the report adds that commercial use of its content in laboratories is expressly allowed)
+- read-copy: https://oar.ptb.de/files/download/6a671dfc1ec38389ae0d2338 (publisher version; library/dcc-standard-resistors-dkd-e-1-1_schuur_2026.pdf, 13 pp.)
+- found: 2026-11-11 OpenAlex "digitaler Kalibrierschein"
+- areas: P0-12
+- summary: Good-practice DCC for a 100 Ω standard resistor (comparator, 10 mA) on DCC schema 3.4.0-rc.2; mandatory administrative content is deferred to DKD-E 0-3.
+  Restates the id / refId (internal links only, no harmonised naming) and refType (shared semantics) roles, allows several space-separated refTypes on one element,
+  and sets the reading rule "local before global": a statement attached to one result overrides a certificate-wide statement.
+  refType namespaces (basic, math, domain-specific) are declared in dcc:refTypeDefinitions with links into the PTB TemaTres refType vocabulary.
+  New in schema 3.4.0: dcc:measurands, which name the measured quantity by a dot-separated taxonomy path (e.g. Electromagnetic.Impedance.DC.Resistance) instead of nested XML,
+  so multifunction instruments can be mapped by function, mode and range; even a single value is wrapped in a dcc:list as an "anchor" for measurands and influence conditions.
+- concepts: Measurand-basiertes Strukturkonzept (measurand-based structure); Taxonomie-Pfad (taxonomy path); "lokal vor global"; refTypeDefinitions; TemaTres vocabulary; dcc:usedMethods; dcc:influenceConditions.
+- stated-limitations: reflects the discussion at publication; measurands still being agreed across DKD committees; more examples (with and without optional elements) planned.
+- follow-up: DKD-E 0-3 (general conventions, incl. conformity statements); DKD refType vocabulary (digilab.ptb.de/dkd/refType/vocab).
+
+### dcc-temperature-humidity-dkd-e-5-3_bunger_2026
+- cite: Bünger, L.; Deschermeier, R.; Melzer, M.; Schüür, J.; Wroblowski, O. (2026). Anleitung zur Nutzung des DCC-Schemas für die Erstellung eines digitalen Kalibrierscheins für Temperatur- und Feuchtemessgrößen. Expertenbericht DKD-E 5-3, Ausgabe 06/2026, Revision 1. PTB / DKD Fachausschuss Temperatur und Feuchte. doi:10.7795/550.20260623 (Revision 0: doi:10.7795/550.20260206)
+- title-orig: Anleitung zur Nutzung des DCC-Schemas für die Erstellung eines digitalen Kalibrierscheins für Temperatur- und Feuchtemessgrößen
+- title-en: Instructions for using the DCC schema to create a digital calibration certificate for temperature and humidity quantities
+- lang: de
+- type: report
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-3.0 (PTB OAR DC.rights)
+- read-copy: https://oar.ptb.de/files/download/6a3cdcb05455f130190e1bc2 (publisher version; library/dcc-temperature-humidity-dkd-e-5-3_bunger_2026.pdf, 50 pp.)
+- found: 2026-11-11 OpenAlex "digitaler Kalibrierschein"
+- areas: P0-12, P0-06
+- summary: Good-practice DCCs for resistance thermometers (DKD-R 5-1), thermocouples (DKD-R 5-3, new in Rev. 1) and relative-humidity instruments (DKD-R 5-8), with notes for block calibrators, climatic chambers and others.
+  Points of general interest: the unit alone does not identify the quantity when several scales share it, so a refType must name the scale (temperature_ITS-90, temperature_PLTS-2000, temperature_temperatureThermodynamic)
+  to keep values machine-interpretable over the long term (e.g. after a future ITS); likewise the humidity definition must be named.
+  D-SI allows a machine-readable time stamp per value (dcc:dateTimeXMLList), optional in GP DCCs; Rev. 1 adds a way to state the order of measurements without time stamps.
+  Begin and end performance dates in dcc:coreData are mandatory. Conformity statements go in dcc:metaData (details in DKD-E 0-3; a temperature example is planned).
+  Machine-interpretable representation of interpolation functions and their coefficients is still under discussion and deferred.
+- concepts: Skala (scale) vs Einheit (unit); T90; Messwertreihenfolge (order of measured values); Zeitstempel (time stamp); Einflussgrößen (influence quantities); Konformitätsaussage (conformity statement); Interpolationsfunktion.
+- stated-limitations: interpolation functions, fixed points and several instrument types not yet covered; conformity example pending.
+- follow-up: DKD-E 0-3; D-SI 2.2.1 (zenodo 12200678).
+
+### dcc-pressure-vacuum-dkd-e-6-1_bernien_2026
+- cite: Bernien, M.; Brzoska, S.; Bundschuh, M.; Denzel, M.; Sabuga, W.; Scheppner, S.; Schiering, N.; Straka, M. (2026). Anleitung zur Nutzung des DCC Schemas für die Erstellung eines digitalen Kalibrierscheins für Druck- und Vakuummessgeräte. Expertenbericht DKD-E 6-1, Ausgabe 06/2026, Revision 0. PTB / DKD. doi:10.7795/550.20260604
+- title-orig: Anleitung zur Nutzung des DCC Schemas für die Erstellung eines digitalen Kalibrierscheins für Druck- und Vakuummessgeräte
+- title-en: Instructions for using the DCC schema to create a digital calibration certificate for pressure and vacuum gauges
+- lang: de
+- type: report
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-3.0-DE (PTB OAR DC.rights)
+- read-copy: https://oar.ptb.de/files/download/6a269d204f143c73380e02a2 (publisher version; library/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.pdf, 40 pp.)
+- found: 2026-11-11 OpenAlex "digitaler Kalibrierschein"
+- areas: P0-12, P0-05, P0-06
+- summary: Good-practice DCC for pressure and vacuum gauges, walking through administrativeData (coreData, items, statements) and measurementResults (results, influence conditions,
+  calibration medium, used methods, measurement metadata, conformity).
+  Recommends a random UUID (8-4-4-4-12) as dcc:uniqueIdentifier because a laboratory certificate number is not globally unique, plus refType-tagged identifications
+  (basic_certificateIdentifier, basic_certificateNumber per ISO/IEC 17025 7.8.2.1, basic_orderNumber).
+  Departs from the general "store metadata as high as possible" rule for results: each measurementResult should carry its own methods, software and equipment so it is self-contained when re-read,
+  accepting duplication.
+  Conformity can be stated simply or in detail; the detailed form is a dcc:metaData tagged basic_conformity and basic_decisionRule with a text description of the decision rule, a declaration,
+  a per-point dcc:conformityXMLList (pass/…), and four D-SI value lists: tolerance limits (basic_toleranceLimitLower/Upper) and acceptance limits (basic_acceptanceLimitLower/Upper),
+  i.e. specification limits and guard-banded decision limits are carried separately; a further metaData marks results as accredited.
+- concepts: UUID as certificate identifier; Identifications; self-contained measurementResult; Konformitätsaussage (conformity statement); Entscheidungsregel (decision rule);
+  Toleranzgrenze vs Akzeptanzgrenze (tolerance limit vs acceptance limit); conformityXMLList; accredited flag.
+- inputs/outputs: pressure/vacuum calibration points with uncertainties and specification limits -> GP DCC XML with machine-readable pass/fail per point.
+- stated-limitations: schema files and definitions may still change.
+- follow-up: DKD-E 0-3 general conventions (reference [7] in places); ILAC G8 / JCGM 106 decision rules (P0-06).
+
+### dkd-reftype-vocabulary-tematres_dkd_2026
+- cite: Deutscher Kalibrierdienst (DKD) (2023–2026). Metrology Database — DKD refType vocabulary (TemaTres 3.6). Contributors: Krah, T.; Hutzschenreuter, D.; Gloger, B.; Demir, M.-A.; Jordan, M. https://digilab.ptb.de/dkd/refType/vocab/ (created 2023-06-19; last modified 2026-11-11; 459 terms)
+- lang: en (labels; interface multilingual)
+- type: web (controlled vocabulary with web service, SPARQL endpoint and RSS)
+- tier: T1 (DKD/PTB-maintained reference vocabulary)
+- copyright: FR (rights field empty)
+- read-copy: TemaTres web service https://digilab.ptb.de/dkd/refType/vocab/services.php (tasks fetchVocabularyData, fetchTopTerms, fetchDown; JSON), read 2026-11-11; digilab.ptb.de has no robots.txt (404)
+- found: 2026-11-11 reference [2]/[3] in dcc-temperature-humidity-dkd-e-5-3_bunger_2026 and dcc-standard-resistors-dkd-e-1-1_schuur_2026
+- areas: P0-12, P0-06
+- summary: The shared vocabulary behind DCC refType attributes. Three top terms: refType (namespaces), Quantity/Measurand (taxonomy, so far Electromagnetic and a template),
+  and refTypeDCCUsageRule (36 rules stating where a refType may be used, e.g. ruleMeasurementResult, ruleStatementQuantityDecisionRule, ruleMeasuringEquipment, ruleInfluenceCondition).
+  refType namespaces as of 2026-11-11: basic, math, electromagnetic, electronicConductivity, flow, force, humidity, labMed, length, mass, NAWI, pH, photovoltaics, POVA, pressure, temperature, torque, refTypeTemplate.
+  The basic namespace (52 terms) includes conformity and decision-making terms — conformity, decisionRule, toleranceLimitLower/Upper, acceptanceLimitLower/Upper, probabilityFalseAccept, probabilityFalseReject,
+  testUncertaintyRatio — plus traceability and scope flags (metrologicallyTraceableToSI, isInCMC, externallyProvided, opinionOrInterpretation, simplifiedReport, contentOutsideDCC) and identifiers (certificateNumber, serialNumber, orderNumber).
+  The length namespace (19 terms) covers gauge blocks only (centralLength, deviationFromNominalLength, upperDeviationFo / lowerDeviationFu, accuracyClass, wringability, linearThermalExpansionCoefficient,
+  itemTemperature, dimensionalResults, visualInspection, inspectionMethod); no terms yet for form, position, coordinate or CT measurands.
+- concepts: refType; refType namespace; usage rule; measurand taxonomy; probability of false accept / false reject; test uncertainty ratio; acceptance limit vs tolerance limit.
+- stated-limitations: vocabulary is live and changes (last modification on the day read); not versioned in the service output.
+- follow-up: dcc-gauge-blocks-dkd-e-4-3_bartl_2024 (length refTypes); dcc-pressure-vacuum-dkd-e-6-1_bernien_2026 (conformity block).
+
+### dcc-traceability-chain-industry-dcc2ind_schoenhals_2026
+- cite: Schönhals, S.; Deschermeier, R.; Heeren, W.; Schüür, J. (2026). DCC Use Case: Vollständig digitale Rückführungskette vom nationalen Metrologieinstitut über Kalibrierlabor in die Industrie (DCC2Ind). DATIpilot Modul 1 Innovationssprints: Sachbericht zum Verwendungsnachweis (public final report, grants 03DPS1213A/B, project 2024-09 to 2026-02). Hannover: TIB. doi:10.34657/41406
+- title-orig: DCC Use Case: Vollständig digitale Rückführungskette vom nationalen Metrologieinstitut über Kalibrierlabor in die Industrie
+- title-en: DCC use case: a fully digital traceability chain from the national metrology institute through a calibration laboratory into industry
+- lang: de
+- type: report
+- tier: T2 (government-funded project report; PTB and a calibration-laboratory company)
+- copyright: OL:CC-BY-ND-3.0-DE
+- read-copy: https://oa.tib.eu/renate/handle/123456789/42339 (publisher version; library/dcc-traceability-chain-industry-dcc2ind_schoenhals_2026.pdf, 17 pp.); oa.tib.eu robots.txt allows item and bitstream paths
+- found: 2026-11-11 OpenAlex "digitaler Kalibrierschein"
+- areas: P0-12, P0-21
+- summary: Final report of a project that ran one DCC through the whole chain: PTB calibrated a humidity sensor and issued a DCC from a harmonised template (the basis of DKD-E 5-3);
+  the accredited laboratory read it with prototype software (well-formedness check, schema validation, signature verification including the digital accreditation symbol), took over the deviation data,
+  calibrated customer devices against it and issued its own sealed DCCs.
+  The DAkkS (German accreditation body) has offered a digital accreditation symbol since April 2024 for sealing certificates as evidence of integrity and issuer; a QI-Digital pilot tested it on generic DCCs.
+  Because a signature can only be revoked as a whole and only for the future, it cannot mark one certificate as superseded; the project added a laboratory-hosted revision database storing,
+  for each issued DCC, its unique identifier, certificate number, issue date and a hash of the customer order number, so a recipient can check that a certificate is current
+  (a revised DCC is entered as valid and the old entry marked invalid); data stay with the laboratory (no cloud; GDPR stated as the reason).
+  Prototype software (sealing with a "digital Seal ID", e-mail dispatch, reading and verification) is stated to be available as source code on the project website.
+- concepts: digitales Akkreditierungssymbol (digital accreditation symbol); Siegeln (sealing); Revisionsvalidierung (revision validation); Rückruf von Vorversionen (recall of superseded versions);
+  Hash der Auftragsnummer; vollständig digitale Rückführungskette (fully digital traceability chain).
+- reported-results: harmonisation through the DKD committees took longer than planned; the PTB DCC was issued about three months late; integration into laboratory IT only started.
+- stated-limitations: demonstrators, not production systems; implementations still need verification before productive use.
+- implementations-mentioned: project website ptb.de/dcc2ind (web tools, prototype source code; licence not checked — Phase 2 lead).
+- follow-up: Melzer et al. 2026, The DCC for temperature and humidity quantities: good practice for enhanced interoperability, Measurement 263, doi:10.1016/j.measurement.2025.120109;
+  Heeren et al. 2026 (DCC-Conference proceedings, excluded on OAR rights); DAkkS digital accreditation symbol specification.
+
+### digital-accreditation-symbol_dakks_2026
+- cite: Deutsche Akkreditierungsstelle (DAkkS) (2024–2026). The digital accreditation symbol — Machine-readable and technically verifiable; and FAQ on the digital accreditation symbol. Web pages, https://www.dakks.de/en/the-digital-accreditation-symbol.html and https://www.dakks.de/en/digital-accreditation-symbol-faq.html (read 2026-11-11; German originals: "Das digitale Akkreditierungssymbol")
+- lang: en (German originals)
+- type: web
+- tier: T2 (national accreditation body; regulatory practice)
+- copyright: FR
+- read-copy: the two pages above (library/digital-accreditation-symbol_dakks_2026.html/.txt and library/digital-accreditation-symbol-faq_dakks_2026.html/.txt); dakks.de robots.txt disallows only /contao/
+- found: 2026-11-11 WebSearch "DAkkS \"digitales Akkreditierungssymbol\" …" (lead from dcc-traceability-chain-industry-dcc2ind_schoenhals_2026 and AREAS.md P0-12 scope addition)
+- areas: P0-12, P0-21, P0-05
+- summary: The German accreditation body's machine-verifiable counterpart of its graphic accreditation mark, in use since 2024: an eIDAS electronic seal (Art. 3(30) of Regulation (EU) No 910/2014)
+  issued per accredited body and per accreditation by a qualified trust service provider after DAkkS authorises it.
+  The seal certificate carries the accreditation number in a fixed machine-readable pattern (AAAAAAA-CC-XX-YYYYY-ZZ-NN, e.g. DAkkS00-DE-PL-12345-01-00), a statement that the holder is an accredited
+  conformity assessment body, the ISO/IEC 17000:2020 definition of attestation, a restriction of the seal to such attestations, and an OID that marks the seal as the digital accreditation symbol
+  (given as 1.3.6.1.4.1.59749.1; one FAQ answer prints it as 3.6.1.4.1.59749.1).
+  Any accredited body (testing, calibration, inspection, certification) may seal "eAttestations" — reports, calibration certificates, inspection reports, certificates — in any format, PDF or XML (DCC);
+  the only stated technical requirement is the matching signature standard (e.g. XAdES for XML). Flexible-scope lists can be sealed too.
+  Automated recipient-side validation checks that the seal is valid, that the OID is present and that the signature covers the whole document (details in the DAkkS Trust Service Practice Statement, section 8);
+  a valid seal at signing time implies valid accreditation at that time. The accreditation scope is not in the seal (TSPS 10.2); restriction of scope does not affect the seal; withdrawal of accreditation,
+  misuse or request leads to revocation, and documents sealed before revocation keep their valid verification result.
+  DAkkS states it does not object to machine-readable reports but requires standardised semantic structures (e.g. from professional associations) that DAkkS has assessed; that process is pending.
+  A sealed eAttestation can replace a paper original; a grace period for non-critical findings ran to the end of 2025. A sealed demonstration DCC exists (BAM QI-Digital page).
+- concepts: digitales Akkreditierungssymbol; eAttestation; elektronisches Siegel (electronic seal) vs qualifizierte Signatur (person); seal certificate; OID; accreditation-number pattern; TSPS; EU Trusted List (EUTL);
+  flexible scope (Flex-Liste); revocation vs restriction.
+- stated-limitations: scope of accreditation not machine-verifiable through the seal; browsers cannot verify the seal; trusted-list updates may be needed in readers.
+- follow-up: DAkkS Trust Service Practice Statement (DAKKS_TSPS) section 8 and 10.2; BAM QI-Digital DCC eAttestation example and guideline; Information sheet M-17011 Annex 3 (German).
+
+### dakks-trust-service-practice-statement_dakks_2026
+- cite: Kuch, S.; Kirmes, R.; Deuber, D. (2026). Trust Service Practice Statement (TSPS) of DAkkS — Policy for attribute confirmations in seal certificates entailing the digital accreditation symbol. Version 1.5 (Issue 1, Revision 5), 04 March 2026. Berlin: Deutsche Akkreditierungsstelle. OID 1.3.6.1.4.1.59749.2.1
+- lang: en (German version also published)
+- type: standard (policy document of the national accreditation body)
+- tier: T1 (normative document of a national accreditation body)
+- copyright: FR (© DAkkS; no licence stated)
+- read-copy: https://www.dakks.de/files/content/downloads/EN/media/material/dakks-tsps-en.pdf (publisher version; library/dakks-trust-service-practice-statement_dakks_2026.pdf, 28 pp.)
+- found: 2026-11-11 link "Relevant documents" on the DAkkS digital-accreditation-symbol page
+- areas: P0-12, P0-21
+- summary: The policy for the advanced seals with qualified X.509 certificates that carry the digital accreditation symbol, structured after RFC 3647; it defines application, NAB authorisation, identification,
+  revocation and, in section 8, a five-step validity check: (1) cryptographic signature check per BSI TR-02103 / RFC 5280, (2) certificate validity period, (3) revocation status at the reference time via OCSP
+  (address in AuthorityInfoAccess) or CRL, (4) certification path to the named root CA as trust anchor, (5) presence, in the Admission extension (OID 1.3.36.8.3.3, Common PKI profile),
+  of DAkkS as admission authority and the profession OID 1.3.6.1.4.1.59749.1 with the text "DAkkS accredited conformity assessment body".
+  For sealed eAttestations the reference time is the moment of sealing; the issuing CA is also listed in the machine-readable EU Trusted List (eu-lotl.xml).
+  Section 10 shows how the Subject SerialNumber (X.520) encodes the accreditation registration number, AAAAAAA-CC-XX-YYYYY-ZZ-NN: body short name, WTO country code, activity code
+  (K0 calibration laboratory, PL testing laboratory, IS inspection body, RM reference-material producer, ZE product certification, VS validation/verification, EP PT provider, ML, BB, ZM, ZP),
+  customer number, procedure number and NAB-specific digits; the scope itself is looked up in the public database of accredited bodies, not carried in the seal.
+- concepts: TSPS; advanced seal with qualified certificate; Admission extension (Common PKI); profession OID; OCSP/CRL; trust anchor; EU Trusted List; reference time = time of sealing; accreditation registration number pattern.
+- inputs/outputs: sealed eAttestation (PDF/PAdES or XML/XAdES) -> pass/fail of the five checks -> accreditation status of the issuer at sealing time.
+- stated-limitations: accreditation scope not verifiable from the seal; procedure depends on the trust service provider's own PKI documents.
+- follow-up: Common PKI specification table 29b; BSI TR-02103; automated-traceability-process-monitoring-dcc_brunner_2026 (uses the same OID check); signature-validation-procedures-en-319-102-1_etsi_2024.
+
+### dcc-ontologies-ai-agents-inmetro_saboia_2025
+- cite: Saboia L. Souza, R. (2025). DCC, Ontologias e Agentes de IA. Presentation slides, Inmetro (Dimci, Metrologia para Transformação Digital), August 2025. https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/eventos/3DCCOntologiaseAgentesdeIARodolfoSaboiaIAInmetro.pdf
+- title-orig: DCC, Ontologias e Agentes de IA
+- title-en: DCC, ontologies and AI agents
+- lang: pt
+- type: web (slides)
+- tier: T3
+- copyright: FR
+- read-copy: URL above (library/dcc-ontologies-ai-agents-inmetro_saboia_2025.pdf, 11 slides); gov.br robots.txt allows /inmetro/
+- found: 2026-11-11 WebSearch "\"certificado de calibração digital\" Inmetro XML DCC metrologia digital"
+- areas: P0-12
+- summary: Status report from Brazil's NMI: Inmetro moved calibration certificates from paper to signed PDF during the pandemic and is now producing XML DCCs (schema 3.3.0) signed with XAdES
+  under the Brazilian public-key infrastructure (ICP-Brasil, using government-provided signing software); two DCC types were ready for internal customers.
+  An ontology of the quantities used in its DCCs is to be published on the Inmetro site under permanent links (the SI Reference Point is cited as the model), separating "machine readable" from "machine interpretable".
+  A proof-of-concept LLM agent with tools (database access, web lookup, actions) is meant to query DCC XML together with the ontology.
+- concepts: certificado digital de calibração; legível por máquina / interpretável por máquina; ontologia; links permanentes; assinatura digital ICP-Brasil; XAdES; agente de IA.
+- stated-limitations: early stage (two DCC types; agent is a proof of concept).
+- follow-up: Inmetro OM-BR certificate and NIT-DMTIC-009/010 (signing of metrological objects).
+
+### certificato-taratura-digitale_manta_2024
+- cite: Manta, F. (2024). Il Certificato di Taratura Digitale. Slides, ACCREDIA event "Verso l'automazione: la sfida della Transizione Tecnologica nell'accreditamento delle prove e tarature", Vicenza, 6 November 2024 (also Torino, 24 October 2024). ACCREDIA, Dipartimento Laboratori di Taratura. https://accredia.it/wp-content/uploads/2024/11/2-Il-Certificato-di-Taratura-Digitale-Fabrizio-Manta.pdf
+- title-orig: Il Certificato di Taratura Digitale
+- title-en: The digital calibration certificate
+- lang: it
+- type: web (slides)
+- tier: T3 (national accreditation body presentation)
+- copyright: FR
+- read-copy: URL above (library/certificato-taratura-digitale_manta_2024.pdf, 13 slides); accredia.it has no robots.txt (redirects to a 404 page). The June 2024 ACCREDIA article by Manta and Pedone and the February 2024 slides (Manta/Pedone; Iacomini, INRiM) found by search now redirect to the 404 page.
+- found: 2026-11-11 WebSearch "\"certificato di taratura digitale\" OR \"certificati di taratura digitali\" INRiM Accredia XML DCC"
+- areas: P0-12
+- summary: The Italian accreditation body's view of DCCs: certificates come as paper, "electronic" (a digitised paper document) or "digital" (born digital, no paper counterpart);
+  order-of-magnitude yearly volumes in Italy shown as about 2 thousand from the NMI, about 200 thousand from accredited laboratories and possibly over a million in total.
+  Problems named: manual transcription of results ("media breaks"), format, long-term storage, falsification. Repeats the PTB digitalisation levels 0–5
+  (paper, digital, machine-readable, readable and executable — validated against a schema, readable and interpretable, machine-controllable).
+  States that an "eAttestation" = DCC + digital accreditation mark, dated 30 March 2024, i.e. a digitally signed DCC carrying the accreditation body's digital mark.
+- concepts: certificato di taratura digitale; cartaceo / elettronico / digitale; marchio di accreditamento digitale (digital accreditation mark); eAttestation; firma digitale; livelli di digitalizzazione.
+- stated-limitations: overview slides only; no technical detail of the Italian digital mark.
+- follow-up: ACCREDIA digital accreditation mark specification (not found); EA position on digital accreditation symbols.
+
+### digitalni-kalibracni-list-prm-vii-9-25_unmz_2025
+- cite: Korčák, P. (2025). Závěrečná zpráva k úkolu Programu rozvoje metrologie 2025: VII/9/25 Tvorba číselníků měřidel s jejich specifikacemi MPE a MPL pro DCC a jejich zpracování na straně uživatelů měřidel. Česká společnost pro jakost, for ÚNMZ (Czech Office for Standards, Metrology and Testing), 25/27 November 2025, 50 pp. https://unmz.gov.cz/wp-content/uploads/prm-vii-9-25-zprava-web.pdf
+- title-orig: Tvorba číselníků měřidel s jejich specifikacemi MPE a MPL pro DCC a jejich zpracování na straně uživatelů měřidel
+- title-en: Creating catalogues of measuring instruments with their MPE and MPL specifications for DCCs, and processing them on the instrument users' side (final report of a Metrology Development Programme task)
+- lang: cs
+- type: report
+- tier: T2 (government-commissioned project report; Czech Society for Quality)
+- copyright: FR
+- read-copy: URL above (library/digitalni-kalibracni-list-prm-vii-9-25_unmz_2025.pdf); unmz.gov.cz robots.txt allows /wp-content/
+- found: 2026-11-11 WebSearch "\"digitální kalibrační list\" OR \"digitální kalibrační certifikát\" ČMI DCC XML metrologie"
+- areas: P0-12, P0-05, P0-06
+- summary: Czech pilot of DCCs from the instrument owner's side, with three accredited calibration laboratories and three instrument types (non-automatic balance, micrometer, pressure gauge).
+  On the NMI's advice DCCs were kept compatible with PTB's GEMIMEG tool and its data structure, including the calibration request (DCR) and answer (DCA) messages.
+  Instead of pre-filled DCC templates, the XML part was attached to the laboratories' existing spreadsheet templates and exported as a separate file, leaving the accredited human-readable certificate unchanged.
+  Two signing routes with time stamps were tried (PDF-tool functions; a scripted office-platform workflow). Simple MPE/MPL functions (relative to value or range, constant) are kept uncontrolled;
+  complex ones are shared as separately versioned code so limits can follow standards and manufacturer documents.
+  Findings: commercial instrument-management databases could not store DCC data or issue DCC-compatible orders, so the digital test report (DTR) step could not be verified;
+  accredited certificates disagree in number and distribution of points and evaluated parameters; laboratories avoid conformity statements and no decision rule is offered at ordering, nor does the GEMIMEG order format allow choosing one.
+  The annex proposes an open national (globally extensible) identifier for measuring instruments, assigned to existing instruments rather than by manufacturers:
+  G (gauge; R reserved for certified reference materials) + ISO 3166-1 alpha-2 country + marking version letter + 8 hexadecimal digits + ISO/IEC 7064 MOD 37,36 check character
+  (e.g. GCZA123456783), carried in a GS1/ECC 200 DataMatrix, with a central registration authority, request process and access control.
+- concepts: digitální kalibrační list (DCC); DCR / DCA (digital calibration request / answer); DTR (digitální zkušební protokol); číselník měřidel (instrument catalogue); MPE / MPL; pravidlo prohlášení o shodě (decision rule);
+  identifikátor měřidla; ISO/IEC 7064 MOD 37,36; DataMatrix ECC 200; centrální evidenční autorita; digital twin; DPP (EU 2024/1781).
+- reported-results: solution validated with 3 accredited laboratories and one preparing for accreditation; first mass template to go live in two laboratories in December 2025.
+- stated-limitations: inconsistent certificate content across accredited laboratories threatens data compatibility; ordering step not achievable with current commercial databases; consensus with ČMI and ČIA needed.
+- implementations-mentioned: GEMIMEG tool; templates and code published in a "templates" folder on a Git platform (location not given); python-stdnum ISO 7064 example.
+- follow-up: GEMIMEG DCR/DCA specification; ISO/IEC 7064; IEC 61406-1 (identification link) for comparison; P0-21 (data integrity).
+
+### dcc-dtr-sharing-metrology-network_danaci_2024
+- cite: Danacı, E.; Aydemir, B. (2024). Investigation of Digital Calibration Certificate - Digital Test Report Sharing in Metrology Network. Sakarya University Journal of Computer and Information Sciences 7(2):314–324. doi:10.35377/saucis...1443368
+- lang: en (Turkish authors: TÜBİTAK UME RF & Microwave Laboratory; Düzce University)
+- type: journal
+- tier: T1 (peer-reviewed; national journal)
+- copyright: OL:CC-BY-NC-4.0
+- read-copy: https://dergipark.org.tr/en/download/article-file/3755962 (publisher version via DergiPark; library/dcc-dtr-sharing-metrology-network_danaci_2024.pdf, 11 pp.); the journal host saucis.sakarya.edu.tr did not answer
+- found: 2026-11-11 OpenAlex "\"digital framework\" SI metrology" (TÜBİTAK UME lead)
+- areas: P0-12, P0-21
+- summary: Proposes sharing DCCs and digital test reports (DTR) through a consortium blockchain run nationally (by an accreditation body) or regionally/globally (under BIPM or EURAMET):
+  the issuer joins through a smart contract, uploads each DCC/DTR, copies spread over the ledger, access is controlled by e-signature, revisions are added as new entries,
+  and each new calibration certificate of an instrument is chained to the hash of the previous one so the instrument's calibration history can be followed; a per-certificate fee is foreseen for sustainability.
+  Lists the ISO/IEC 17025 report contents a DCC/DTR must carry, and notes that a machine-readable DTR format is not yet internationally agreed; product identity of instruments is often already given by barcode or Data Matrix.
+  TÜBİTAK UME was developing software that writes PTB-schema DCC XML; blockchain testing had not started.
+- concepts: DCC/DTR sharing platform; consortium / permissioned / private blockchain; smart contract; DLT; local vs wide metrology network; certificate hash chaining; dijital kalibrasyon sertifikası.
+- stated-limitations: concept only; no implementation or test on a blockchain; storage fees.
+- follow-up: secure-exchange-metrological-data-crane_mustapaa_2022 (ledger); Takatsuji 2019 blockchain traceability (blocked:PW); P0-05 blockchain-quality-records-asphalt-plant_yokoyama_2024.
