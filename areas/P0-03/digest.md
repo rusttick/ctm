@@ -1,5 +1,5 @@
-pass-state: language-sweep in-progress since 2026-11-10 (P0-03-lang-agent)
-progress: 18 new entries (ja 7, zh 5, ru 3, de 1, fr 2), 1 exclusion (Bijnens thesis). ko: none found. HAL API robots disallows /search/ (flagged). Remaining: fr (theses.fr), it, pl, cs, es, pt; resumed after spend-limit reset.
+pass-state: language-sweep complete 2026-11-10
+progress: language sweep finished: 26 new entries (ja 12, zh 5, ru 3, fr 2, de 1, cs 1, es-group 1, ISO 10303-59 1), 4 exclusions, 0 supplanted; area total 99 entries. Next: gap fill (see leads).
 previous: snowball complete 2026-11-09 — 36 new entries (23 read, 13 blocked records), 6 exclusions; seed complete 2026-11-08 — 37 entries (22 read, 15 blocked records).
 
 # P0-03 digest — Input representations: CAD, PMI, characteristic definition
@@ -31,7 +31,39 @@ Topics added in the snowball pass:
 - Characteristic lists and quality of the definition: QIF Bill of Characteristics, semantic representation errors in MBD, GD&T conformance-test strategy.
 - Public MBD test data: NIST three-part assembly TDP with QIF FAI results.
 
-Coverage:
+### Language sweep (2026-11-10): what was added (26 entries; 99 in total)
+
+- National MBD practice standards and guidelines, by country:
+  - Japan: JIS B 0060-1…-10 DTPD series (jis-b0060-dtpd-series_jsa_2015; PW) and its history and part list (jis-b0060-dtpd-development_jama_2020);
+    JAMA/JAPIA CAD function requirements for 3DA models V4.0 (cad-requirements-guideline-v4_jama_2026) and public exemplar 3DA data with authoring policy "CAD geometry is the TED; untoleranced dimensions not annotated" (reference-data-manual-instrument-panel_jama_2026).
+  - China: GB/T 46849.1~.9-2025 MBD requirements, with parts on inspection (检测) data associated with the model and on data checking (gbt-46849-mbd-requirements_sac_2025; PW); GB/T 24734-2009 stays referenced.
+  - Russia/CIS: ГОСТ 2.052 edition chain 2006 → 2015 → 2021 → ГОСТ Р 2.052-2024 "electronic geometric model" in force 2026-01-01 (gost-2-052-electronic-product-model_rst_2021; PW); Belarus practice list of annotation/attribute content (3d-model-primary-source-quality_koltsova_2023).
+  - Germany: VDA 4955 CAD data quality criteria (vda-4955-cad-data-quality_vda_2002; PW). No German-language research on PMI semantics found (DNB SRU).
+  - France/Québec: CRIAQ 4.7 master's theses on transposing drawing annotations to 3D (venne_2009: 97 % of ASME unit cases, 99.7 % of industrial sample content as stated) and archiving annotated models in 3D PDF/PRC (kheddouci_2010). No BNAE/AFNOR MBD guide found.
+  - Korea: no Korean-language MBD/PMI literature or KS adoption record found (KoreaScience search, Crossref CDE prefix, WebSearch).
+- Quality checks on a supplied definition (B3), now with a non-English strand:
+  - STEP PDQ: ISO 10303-59 (iso-10303-59_iso_2021; PW) and its Japanese development (hiraoka_2006); STEP-based PDQ criteria series (tanaka_2004); PMI-semantic PDQ verification of 3DA STEP files (kono_2025 series); recovering semantic PMI from graphic PMI (murakami_2026); model deformation through translation/archive/upgrade (fujitani_2010).
+  - Dimension completeness of 3D models (Chinese): mapping-matrix method (luo_2018), rigid-body recognition with cyclic constraints (cheng_2015), SSIM structural-difference + DFS dimension checks (liu_2025); STEP PMI parsing for cross-system exchange (qiao_2023).
+  - Taxonomy of CAD model quality (morphologic / syntactic / semantic × explicit / procedural; gonzalezlluch_2017).
+  - Measured PMI loss into a receiving inspection program via AP242 (rondos_2023: 47 % transferred and evaluable; tolerance classes, offset zones and notes lost).
+- 2D drawings: dimension checking of CAD drawings (li_1991), blackboard recognition of scanned drawings (ota_1994), binarisation of scanned drawings and blueprints (molchanova_2015), numeral reading from scanned drawings with text detection + LMM (fukui_2025).
+
+Saturation after the language sweep: per language, last queries mostly no-new — de (8 DNB queries, 1 entry), ko (5 query routes, 0), pl (2, 0), it (1 + 3 record checks, 0 kept), pt (5 BDTD queries, 1 blocked lead), es (2, 1). ja and zh still yield (J-STAGE API: 6 queries, ~12 entries; Chinese journal sites: 4 entries).
+Overall estimate: not saturated; non-English material about 60 % covered (Japanese JSPE/JSME proceedings and Chinese journals behind walls are the main remainder). Last ten steps: 4 with a new entry (ISO 10303-59, J-STAGE PDQ/drawing queries, VUT thesis, UJI survey), 6 no-new → about 40 % new.
+
+Access notes from this pass (for the orchestrator):
+- J-STAGE robots.txt disallows /*_pdf for generic agents → only abstract pages used; many Japanese items have no abstract (JAMA 2010/2017, JEITA 2017, Tanaka 2019, Yano 2006) → PDFs are manual-read candidates.
+- HAL API robots.txt disallows /search/ (one call made before reading it; logged); NUSL robots disallows /*export*; sciengine.com robots disallows AI agents by name; cims-journal.cn and txxb.com.cn 403; UTFPR repository and theses.fr no connection; JSA webdesk still in maintenance; OpenAlex 429.
+
+Terminology added (original-language terms):
+- Japanese: 3DAモデル (3D annotated model), DTPD デジタル製品技術文書情報, 表示要求事項 / 非表示要求事項 (annotation / attribute), 要求事項配置面 (annotation plane), 補足幾何形状 (supplementary geometry), モデル管理情報 (model management information), 製品特性 (product characteristics), 要素間連携 (associativity/cross-highlighting), 仮想要素 (virtual element), お手本データ (exemplar data), ハリネズミ問題 (annotation clutter), 製品データ品質 PDQ, 形状データ品質 (shape data quality), 検図 (drawing check), 機械図面自動認識, スキャン図面, グラフィックPMI / セマンティックPMI.
+- Chinese: 基于模型的定义 (MBD), 技术产品文件 基于模型的定义要求 (GB/T 46849), 检测数据 (inspection data), 数据检查 (data check), 三维标注, 完备性检查 (completeness check), 尺寸冗余/缺失, 映射矩阵, 刚性体识别, 虚尺寸, 定位元.
+- Russian: электронная (геометрическая) модель изделия, ЭМД, ЕСКД, безчертежная технология, 3D-аннотации, атрибуты модели, ассоциативность, нормоконтроль, бинаризация технических чертежей, синька (blueprint).
+- German: Umfang und Qualität von CAD/CAM-Daten (VDA 4955), Geometriechecker, Zeichnungserkennung.
+- French: maquette numérique 3D annotée, capture des annotations, archivage à long terme, PDF 3D PRC.
+- Czech: bezvýkresová dokumentace, přenositelnost PMI, posunuté toleranční pole.
+
+Coverage (after seed and snowball):
 - Good: the NIST MBE/PMI line of work (test cases, CAD testing, digital-thread experiments), CAx-IF PMI practice, QIF schema structure.
 - Good (after snowball): CAx-IF practices (PMI, tessellation, validation properties, supplemental geometry, alternative shapes, Unicode strings),
   tessellated-format specifications (3MF free text; STL and DXF via LoC), 3D PDF component specs (U3D free; PDF 2.0 and PDF/E by catalogue).
@@ -174,6 +206,9 @@ Terminology (with original-language terms):
 - Public test data: design-manufacturing-inspection-data-assembly_hedberg_2019 (MBD + QIF FAI results).
 
 ## Leads for the next passes
+- From the language sweep: ISO/DIS 16792 revision status; ISO/TS 10303-442 (AP242 modules incl. quality criteria/inspection results); JAMA/JAPIA 3DA model guideline (2021/22) and assembly CAD/PDM guideline (JAMA site, check terms); JAMA exemplar dataset (anonymous questionnaire gate → user decision);
+  J-STAGE PDFs without abstracts (sosei.51.83, jjspe.83.727, jjspe.83.722, isciesci.63.5_182, jjspe72.1217) → manual reading; Zhang et al. 2020 图学学报 41(4) and CIMS abstract4484 (MBD → CMM measurement information) → blocked;
+  Bijnens, Kellens, Cheshire 2018 doi:10.1016/j.procir.2018.09.048 (Procedia CIRP OA; UHasselt copy down); UTFPR Sato 2018 (PMI quality guidelines, pt); FKM 'Automatische Zeichnungserkennung' 1994/96; GOST 2.056-2021 and ГОСТ Р 2.057; GB/T 46848-2025 (design data management).
 - Manual downloads (free to read, bot-walled): tolerancing-from-stl-data_leirmo_2020 (NTNU/NVA), drawing-ambiguities-reverse-engineering_company_2024 (T&F, RiuNet),
   doi:10.1016/j.measen.2024.101495 (GD&T transfer CAD to metrology software, OA), goher_2021 (seed).
 - Gap fill: ISO 10303-28 / -3001 (AP242 XML), AP203/AP214 status, DIN SPEC 91383 (JT IAP), ASME Y14.41.1, ISO 16792 revision, Y14.36 / ISO 21920 indications;

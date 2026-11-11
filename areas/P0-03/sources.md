@@ -1430,3 +1430,100 @@
 - inputs/outputs: taxonomy (no data)
 - stated-limitations: conclusions to be validated by quantitative studies; 2D drawing checkers out of scope
 - follow-up: Contero et al. 2002 (three quality levels; IEEE CG&A); Plumed et al. 2020 doi:10.1093/jcde/qwaa092 (CC BY-NC-ND, voice-based 3D annotation; project CAL-MBE on CAD quality in MBE); vda-4955-cad-data-quality_vda_2002; pmi-semantic-representation-errors-ontology_chen_2024
+
+### iso-10303-59-shape-data-quality-development_hiraoka_2006
+- cite: Hiraoka, H.; Tanaka, F.; Kobayashi, K.; Soma, A. (2006). 形状データ品質の国際規格ISO 10303-59の開発. Proc. JSME Design & Systems Conference 2006(16):291–292, paper 3117
+- title-orig: 形状データ品質の国際規格ISO 10303-59の開発
+- title-en: Development of ISO 10303-59, the international standard for product shape data quality
+- lang: ja (English abstract)
+- type: conference
+- tier: T3
+- copyright: FR (© JSME)
+- read-copy: https://www.jstage.jst.go.jp/article/jsmedsd/2006.16/0/2006.16_291/_article/-char/ja/ (abstract page)
+- found: 2026-11-10 J-STAGE API "PDQ 製品データ品質"
+- areas: P0-03
+- summary: Reports the Japanese-led development of ISO 10303-59 (STEP integrated generic resource for quality of product shape data), motivated by the economic loss from poor shape-data quality and building on the automotive makers' joint PDQ guideline.
+  The standard is meant to capture shape-data quality correctly and let quality information travel with the data; the paper describes its scope, usage scenarios, management of shape-data quality and its representation, and development status in 2006.
+- concepts: 形状データ品質 (shape data quality), PDQ, ISO 10303-59 (STEP Part 59, quality of product shape data), quality criteria and inspection results carried in STEP
+- inputs/outputs: shape data + quality criteria → quality inspection results representable in STEP
+- stated-limitations: two-page abstract; status as of 2006 (ISO 10303-59 later published; edition not checked here)
+- follow-up: stepbased-pdq-assurance_tanaka_2004; vda-4955-cad-data-quality_vda_2002; ISO/PAS 26183; ISO/TS 10303-442 (AP242 modules incl. quality criteria and inspection results, gap-fill lead)
+
+### stepbased-pdq-assurance_tanaka_2004
+- cite: Tanaka, F.; Iwata, T.; Kishinami, T.; Akama, K.; Onosato, M. (2003–2005). STEPに基づく製品データ品質保証に関する研究 (第1報–第5報) / STEP製品データ交換のためのデータ品質管理に関する研究 (第4–5報). Proc. JSPE Semestrial Meetings 2003S:51, 2003A:7, 2004S:141–142, 2004A:49, 2005S:128 (e.g. doi:10.11522/pscjspe.2004S.0.141.0, doi:10.11522/pscjspe.2005S.0.128.0)
+- title-orig: STEPに基づく製品データ品質保証に関する研究
+- title-en: A study on product data quality assurance based on STEP technology (reports 1–5)
+- lang: ja
+- type: conference
+- tier: T3
+- copyright: FR (© JSPE)
+- read-copy: J-STAGE abstract pages of 2004S_0_141 and 2005S_0_128 (others listed by the J-STAGE API only)
+- found: 2026-11-10 J-STAGE API "PDQ 製品データ品質"
+- areas: P0-03
+- summary: University series (same group as pmi-product-data-quality-3da-verification_kono_2025, two decades earlier) on product data quality of exchanged models: because CAD systems differ in data representation and tolerance values, data created in one system is not read correctly in another, so PDQ criteria must be stated without ambiguity in terms of model description, topology and geometry; the series proposes expressing quality criteria with STEP.
+  Report 5 classifies PDQ check items by measurement method, because existing PDQ guidelines lacked a systematic treatment of how each item is measured, and implements check algorithms in an equivalent-transformation programming language.
+- concepts: 製品データ品質保証 (product data quality assurance), 品質基準表現 (representation of quality criteria), PDQ検証項目 (PDQ check items), 測定方法に基づく体系化 (classification by measurement method), 許容値 (system tolerance values)
+- inputs/outputs: exchanged STEP model + criteria → PDQ check results
+- stated-limitations: meeting abstracts only
+- follow-up: iso-10303-59-shape-data-quality-development_hiraoka_2006
+
+### drawing-dimension-check-cad-drawings_li_1991
+- cite: Li, ?.; Ono, T.; Tsujio, S. (1991). CAD作図された機械図面に対するコンピュータ支援寸法検図システム (第1報) 一面図の局所寸法検図について. 精密工学会誌 (J. JSPE) 57(4):705–710. doi:10.2493/jjspe.57.705 (first author's given name garbled in the metadata)
+- title-orig: CAD作図された機械図面に対するコンピュータ支援寸法検図システム (第1報) 一面図の局所寸法検図について
+- title-en: A computer-aided drawing check system for mechanical drawings drawn with CAD (1st report): local dimension check of a single view
+- lang: ja (English abstract)
+- type: journal
+- tier: T1
+- copyright: FR (© JSPE)
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe1986/57/4/57_4_705/_article/-char/ja/ (abstract page)
+- found: 2026-11-10 J-STAGE API "図面 認識 寸法"
+- areas: P0-03, P1-20
+- summary: Early automatic checking of dimensioning errors in 2D CAD drawings (the quality-check counterpart for drawing inputs): drawing elements split into local (chamfers, rounds, fillets, holes, arcs) and global ones; this report checks the local elements for missing dimensions and for input errors in dimension values and symbols, then simplifies them for a later global dimension check.
+- concepts: 検図 (drawing check), 寸法不足 (missing dimension), 寸法数値・記号の入力誤り, 局所要素 / 全体要素 (local / global elements)
+- inputs/outputs: vector CAD drawing → list of local dimensioning errors; simplified drawing for global check
+- stated-limitations: abstract only; single-view drawings
+- follow-up: later reports of the series (J-STAGE); dimension-completeness-rigid-body_cheng_2015 (3D counterpart)
+
+### mechanical-drawing-recognition-blackboard_ota_1994
+- cite: Ota, J.; Koezuka, T.; Arita, H.; Nakamura, T.; Tomiyama, K. (1994). 機械図面自動認識システム. 精密工学会誌 60(4):524–529. doi:10.2493/jjspe.60.524
+- title-orig: 機械図面自動認識システム
+- title-en: Automatic conversion of mechanical engineering drawings to CAD data
+- lang: ja (English abstract)
+- type: journal
+- tier: T1
+- copyright: FR (© JSPE)
+- read-copy: https://www.jstage.jst.go.jp/article/jjspe1986/60/4/60_4_524/_article/-char/ja/ (abstract page)
+- found: 2026-11-10 J-STAGE API "図面 認識 寸法"
+- areas: P0-03, P1-20
+- summary: Paper-to-CAD conversion of scanned mechanical drawings combining an enhanced bottom-up component recognition with a top-down check of valid component structures; recognisers are separate experts integrated on a blackboard, intended to be robust to noise and to variations in drawing format and to run in parallel.
+  The authors report that it works on drawings in which character strings touch dimension lines.
+- concepts: 機械図面自動認識 (automatic recognition of mechanical drawings), blackboard architecture, bottom-up / top-down recognition, dimension lines, character strings
+- inputs/outputs: raster mechanical drawing → CAD data (components, dimensions, text)
+- stated-limitations: abstract only
+- follow-up: Recognition of Mechanical Drawings reports 2–4 (jjspe.58.169, 58.1721, 59.1884); raster-drawing-digitisation-legacy-parts_maupou_2024
+
+### scanned-drawing-digit-recognition-lmm_fukui_2025
+- cite: Fukui, C.; Wang, C.; Lan, Z.; Li, G.; Tamura, A.; Hanada, T.; Maeda, K.; Takahashi, S. (2025). 文字領域検出および LMM によるスキャン図面の数値識別. AI・データサイエンス論文集 (JSCE) 6(2):173–178. doi:10.11532/jsceiii.6.2_173
+- title-orig: 文字領域検出および LMM によるスキャン図面の数値識別
+- title-en: Text-region detection and LMM-based digit recognition in scanned drawings
+- lang: ja
+- type: journal
+- tier: T1
+- copyright: FR (© JSCE)
+- read-copy: https://www.jstage.jst.go.jp/article/jsceiii/6/2/6_173/_article/-char/ja/ (abstract page)
+- found: 2026-11-10 J-STAGE API "図面 認識 寸法"
+- areas: P0-03, P1-20
+- summary: Civil-infrastructure scanned drawings (not mechanical parts; recorded because the method transfers to scanned drawing inputs) are converted towards CAD data by first locating numerals with a text-detection model (FCENet) and then reading each cropped detection with a large multimodal model; per the authors, giving the LMM individual crops, with background and stray lines suppressed, gives more stable numeral recognition than letting the LMM find positions itself, and newer LMM versions improved accuracy.
+- concepts: スキャン図面 (scanned drawing), 文字領域検出 (text-region detection), FCENet, LMM (large multimodal model), 数値識別 (numeral recognition)
+- inputs/outputs: scanned drawing → detected text regions → recognised numerical values
+- training-data: pretrained detector and a general-purpose LMM (details not in abstract)
+- stated-limitations: abstract only; infrastructure drawings
+
+### iso-10303-59_iso_2021
+- cite: ISO 10303-59 Industrial automation systems and integration — Product data representation and exchange — Part 59: Integrated generic resource: Quality of product shape data (edition 1 2008-10; edition 2 2014; current edition published 2021-09 per a catalogue listing; status: current per that listing, ISO page not read)
+- copyright: PW
+- scope: Per catalogue summaries: structured STEP representation of product-data-quality criteria together with their measurement requirements, and of quality inspection results for product shape data; intended for quality declaration, quality assurance and recording inspection results so that exchanged data carries guaranteed quality; the 2021 edition extends scope to shape-related data. Developed under Japanese leadership from the automotive PDQ guidelines (hiraoka_2006).
+- governs: Machine-readable quality criteria and quality-check results attached to a supplied STEP definition.
+- related: iso-10303-59-shape-data-quality-development_hiraoka_2006; stepbased-pdq-assurance_tanaka_2004; ISO/PAS 26183 (SASIG PDQ); vda-4955-cad-data-quality_vda_2002; iso-10303-242_iso_2025 (uses Part 59 resources for quality criteria and inspection results, per ISO/TS 10303-442 summaries)
+- source-of-info: https://committee.iso.org/standard/43054.html (2008 edition record, via WebSearch summary); https://standards.globalspec.com/std/14465997/10303-59 (2021 edition listing); https://sis.se/en/produkter/manufacturing-engineering/industrial-automation-systems/industrial-process-measurement-and-control/ssiso10303592011 (supersession), 2026-11-10
+- purchase: ISO / national stores; not captured, 2026-11-10

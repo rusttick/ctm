@@ -162,6 +162,7 @@ How we use each category:
   Read a service's `robots.txt` before the first scripted call to it, and log the check.
   Known disallowed paths (checked 2026-11-10): CyberLeninka `/api/`, `/search`, and article PDF paths (article HTML pages are allowed);
   J-STAGE `/*_pdf` (article landing pages are allowed; PDFs are not fetched by script); HAL API `/search/`, `/*/search/`, `/ref/`, `/oai/`.
+  NUSL `/*export*`, `/*files*`. A `robots.txt` that disallows AI agents by name (e.g. sciengine.com) is treated as an AI-use reservation: do not fetch.
   Make requests one at a time, not in large parallel bursts.
 - GitHub is read-only.
   - Never write to GitHub in any way:
@@ -229,7 +230,7 @@ Found by agents in Phase 0 batch B4 (2026-11-10):
 - WebSearch can fail on the account spend limit; agents continued with OpenAlex and Crossref.
 
 Found by agents in Phase 0 batch B5 (2026-11-10):
-- Work without walls: DNB SRU catalogue, Biblioteka Nauki OAI endpoint (returns the rights field), CTU DSpace REST API, NUSL record export,
+- Work without walls: DNB SRU catalogue, Biblioteka Nauki OAI endpoint (returns the rights field), CTU DSpace REST API, NUSL record pages (not `/*export*` or `/*files*`, disallowed by `robots.txt`),
   BDTD VuFind API (Brazilian theses), search.napstic.cn (Chinese abstracts only), digilib.k.utb.cz, webthesis.biblio.polito.it,
   kais99.org, Dialnet search pages, KSSN handbook pages, Bureau Veritas rule notes; koreascience.kr via WebFetch only (curl gets no answer).
 - Blocked or failing: JSA webdesk and JISC search (maintenance / 502 on 2026-11-10), theses.cz (proof-of-work), SciELO search (403), prs.pl (403),

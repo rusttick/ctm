@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-10)
 
-- Phase 0: in progress; B1–B4 done; B5 running (wave 1 done; wave 2 of 3: P0-03 + P0-05).
+- Phase 0: in progress; B1–B4 done; B5 running (waves 1–2 done; wave 3: P0-06).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -18,7 +18,7 @@ Phase 0:
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
-- [>] B5 language sweeps: B1 areas (wave 1 done; wave 2: P0-03 + P0-05)
+- [>] B5 language sweeps: B1 areas (waves 1–2 done; wave 3: P0-06)
 - [ ] B6 language sweeps: B2 areas and P0-12
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
@@ -55,6 +55,8 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B4    | P0-11 | +38 → 79 | 8       | snowball directions near (≈5 %); area no |
 | B5    | P0-01 | +20 → 75 | 7       | sweep done as far as access allows; area no (gap fill pending) |
 | B5    | P0-02 | +31 → 106 | 2      | literature near per language (3–4 %); national catalogues still add |
+| B5    | P0-03 | +26 → 99 | 4       | no (≈60 % of non-English; ja and zh still yield) |
+| B5    | P0-05 | +25 → 85 | 0       | near for national forms at current access (≈70 %) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -159,11 +161,19 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   before the first scripted call. Flagged to the user.
 - P0-01 gap-fill topics: EU CPR type determination and FPC, PED, classification-society type approval (IACS UR Z26 etc.), API Q2 / ISO 29001 /
   IOGP JIP33, ГОСТ РВ 15 / ДСТУ В 15 test categories, legal status of FAI/PPAP approval. P0-02: ST SEV / RGW legacy standards; JIS retry after 2026-11-11.
-- B5 wave 2 (P0-03 + P0-05) launched.
+- B5 wave 2 (P0-03 + P0-05) launched; both stopped on the spend limit, resumed after the reset and finished.
+- robots.txt findings: J-STAGE disallows `/*_pdf`, the HAL API disallows `/search/`, NUSL disallows `/*export*`; sciengine.com disallows AI agents
+  by name. Agents in B1–B5 fetched about 30 J-STAGE PDFs by script (P0-01/02/03/05/09/10) and used HAL `/search/` in several areas (leads only).
+  Guidelines § 5 and § 5.1 corrected. Handling of the existing J-STAGE-derived entries is a pending user decision (orchestrator
+  recommends keeping them with a correction line in each affected log).
+- P0-05 proposes an area: integrity and tamper-evidence of inspection and test records (spans P0-05, P0-11, P0-12).
+  P0-03 notes a possible split: product data quality and definition-quality checking.
+- P0-03: the JAMA exemplar 3D annotated dataset sits behind an anonymous questionnaire (user decision).
+- B5 wave 3 (P0-06) launched.
 
 ## Next steps
 
-1. B5 language sweeps for the B1 areas in waves of 2: wave 1 P0-01 + P0-02 (done), wave 2 P0-03 + P0-05 (running), wave 3 P0-06.
+1. B5 language sweeps for the B1 areas in waves of 2: wave 1 P0-01 + P0-02 (done), wave 2 P0-03 + P0-05 (done), wave 3 P0-06 (running).
    Before each wave, mark its areas `active` in `AREAS.md` and the B5 line `[>]` here; commit.
 2. After B5, run the end-of-batch steps (§ 13), then B6 (language sweeps: B2 areas and P0-12).
 
@@ -186,5 +196,6 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - P0-05 gap fill or P2-08: the open-source IPC CFX SDK repository may now be read (user decision 2026-11-09).
 - JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07; B6 language sweep).
 - User decisions 2026-11-10: EMVA 1288 is not read (noted only); Lifton 2025 stays in P0-08.
+- Pending (user): J-STAGE-derived entries (see session log); JAMA exemplar dataset behind a questionnaire.
 - User decision 2026-11-10: DEFLATE is included. RFC 1951 (P0-04) and the LoC GZIP and PNG pages (P0-11) are removed from the
   exclusion logs (correction lines in both logs); § 4.2 clarified. Entries are to be added in the next pass for P0-04 and P0-11 (B6).
