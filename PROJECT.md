@@ -52,6 +52,10 @@ Part details are confidential and must never be written here.
 ## Inputs
 
 - Process inputs: a CAD STEP file, plus CT voxel data with a calibrated voxel size.
+- Which data forms the scanner can export is not yet known (raw projections, corrected projections, raw or post-processed volumes, surfaces).
+  The research must support a plan for each possible data level (D0–D4 in `AREAS.md`) and for each post-processing step that would then have to be added.
+- Primary outputs (user, 2026-11-11): dimensions with traceable uncertainty; comparison to the CAD model;
+  void, fill and defect characterisation with uncertainty or confidence. Materials of main interest: plastics, metals, composites.
 - So far no standard has been used to specify GD&T characteristics.
   The project must recommend an optimised way to input them.
 - The project must precisely specify every input a fully automated analysis needs.
@@ -85,10 +89,10 @@ Part details are confidential and must never be written here.
 ## Phases
 
 1. Research guidelines (`RESEARCH_GUIDELINES.md`) — written before research starts.
-2. Phase 0 — domain, standards and physics research.
-3. Phase 1 — theoretical algorithm research, including algorithms that have never been implemented.
-4. Phase 2 — search for open-source apps and libraries.
-5. Later: analysis, then design (out of scope for now).
+2. Phase 0 — domain, standards and physics research (done through batch B6; frozen 2026-11-11).
+3. Focused tracks T00–T12 (`AREAS.md`), replacing the broad Phase 1 (algorithms) and Phase 2 (open-source tools) lists:
+   algorithms and tools organised by processing stage (A–S) and by the data level they need (D0–D4).
+4. Later: analysis, then design (out of scope for now).
 
 The current work is research only.
 No code is written.

@@ -30,6 +30,12 @@ That process might start from an algorithm pipeline and only later pick librarie
 Each phase runs in stages (passes) so the user can budget tokens between them.
 A session works on one phase, or on a stated subset of areas.
 
+Restructure (user decision 2026-11-11): Phase 0 is frozen after batch B6.
+Phase 1 and Phase 2 are replaced by focused tracks T00–T12 in `AREAS.md`, organised around a data-level ladder (D0–D5:
+what a CT system may output) and a stage map (A–S: every processing stage between that data and the results).
+A track mixes algorithm research and, in T10–T11, open-source tool survey; each track is a single bounded pass.
+Track folders use the same layout as area folders: `areas/<TRACK>/` (e.g. `areas/T01/`).
+
 ## 3. Scope
 
 In scope:
@@ -363,6 +369,8 @@ Leave a field out if it does not apply; write `unknown` if it applies but is not
 - read-copy: <URL actually read> (<publisher version | AAM | preprint | thesis repository>)
 - found: <YYYY-MM-DD> <service> "<query or snowball step>"
 - areas: <AREA>, <AREA>
+- stages: <stage ids from AREAS.md, e.g. I, Q>  (track entries)
+- data-levels: <D0–D4 levels the method needs or applies to, e.g. D2–D3>  (track entries)
 - summary: <2–5 lines, own words: the problem addressed and the contribution>
 - concepts: <terms, algorithm names, model names; include original-language terms>
 - inputs/outputs: <what the method or concept consumes and produces>
@@ -499,7 +507,7 @@ so parallel agents do not overwrite each other's scripts.
 
 ## 13. Orchestration
 
-- Subagents run on the same model as the orchestrating session.
+- Subagents run on the model chosen per task in § 13.0.2 (user decision 2026-11-11), not by default on the session model.
 - The orchestrating session reads `STATUS.md` and `AREAS.md`, picks areas for the pass, and launches subagents.
 - One subagent per area per pass; areas can run in parallel.
 - Subagents write only to their own `areas/<AREA>/` folder and to `library/`, `data/` and `clones/`.
@@ -516,8 +524,9 @@ so parallel agents do not overwrite each other's scripts.
 
 Research continues until the session's token budget runs out, then resumes in a later session.
 Work is arranged so an interruption at any moment loses very little:
-- Batches are serial. At most 2 subagents run at a time (user decision, 2026-11-09); a batch with more areas runs them
-  in waves of 2, and the next batch starts only after the previous one finishes.
+- Strictly serial: one subagent at a time (user decision 2026-11-11, replacing the limit of 2 from 2026-11-09).
+  Parallel agents used the token budget up fast and then stopped mid-pass, losing context; they did not save time.
+  Start the next track only after the previous one has finished and been checked.
 - Each pass is bounded: a subagent finishes its pass and reports, rather than running open-ended.
   Thoroughness comes from many passes, not from long ones.
 - Before launching a batch, the orchestrator marks its areas `active` in `AREAS.md`
@@ -540,6 +549,16 @@ Work is arranged so an interruption at any moment loses very little:
 4. Check `library/` for half-written downloads (`*.part`) and PDFs without a `.txt`; delete or finish them.
 5. Update `STATUS.md`, then continue the run plan.
 
+### 13.0.2 Model per task (user decision 2026-11-11)
+
+Use the cheapest model that can do the task well; the orchestrator keeps judgement calls and synthesis.
+- `haiku`: mechanical work with clear rules: rule and duplicate greps, checking for `.part` files and missing `.txt`,
+  extracting blocked items from logs into draft access-list rows, metadata lookups by DOI, licence-file reading in clones.
+- `sonnet`: research tracks T01–T11 (search, read, write entries, apply § 4 rules), and T00 (Phase 0 wrap-up from digests).
+- `opus`: synthesis that weighs many sources at once (T12), and any § 4 judgement the orchestrator wants a second view on.
+- The orchestrating session itself does short checks with its own tools (grep, git) instead of spawning an agent for them.
+Pass `model` explicitly on every Agent call. Track briefings stay the same whatever the model.
+
 ### 13.1 Subagent briefing template
 
 Paste this into the subagent prompt and fill in the angle brackets:
@@ -549,8 +568,9 @@ You are a research subagent for the project in the current working directory (th
 Read PROJECT.md and RESEARCH_GUIDELINES.md in full before doing anything; they are binding.
 Write about the subject matter only: no names, accounts or local paths of the people running this project
 in notes or search queries (authors' names in citations and literature queries are fine).
-Your area: <AREA> — <area title>. Scope note: <scope line from AREAS.md>.
-Pass: <seed | snowball | language sweep: <languages> | gap fill>.
+Your area: <AREA or TRACK> — <title>. Scope note: <scope line from AREAS.md; for a track: its stages and their algorithm families from the stage map>.
+Pass: <seed | snowball | language sweep: <languages> | gap fill | track (one pass: seed plus targeted snowball, English first)>.
+For a track: first read the Phase 0 digests named in the track row; record `stages:` and `data-levels:` in every entry (§ 8.1).
 Your folder: areas/<AREA>/ (sources.md, digest.md, log.md, excluded.md).
 Existing files for this area: <list or "none">. Read them first and do not duplicate entries.
 <If resuming: "This pass was interrupted. Resume from the progress note and the tail of areas/<AREA>/log.md.">

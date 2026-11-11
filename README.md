@@ -2,11 +2,11 @@
 
 - `PROJECT.md` — requirements
 - `RESEARCH_GUIDELINES.md` — research rules, templates, subagent briefing
-- `AREAS.md` — research areas and their status
+- `AREAS.md` — data levels, stage map, tracks, areas and their status
 - `STATUS.md` — current state, run plan, next steps
 - `PAYWALLED.md` — paywalled, registration- and bot-walled resources, ranked
 - `MANUAL_DOWNLOADS.md` — free items to fetch by hand, ranked
-- `areas/<AREA>/` — per-area research: `sources.md`, `digest.md`, `log.md`, `excluded.md`
+- `areas/<AREA>/` — per-area and per-track research (P0-xx, Txx): `sources.md`, `digest.md`, `log.md`, `excluded.md`
 - `overviews/` — phase overviews (none yet)
 - `library/`, `data/`, `clones/` — temporary downloads, datasets, repositories (git-ignored)
 - `.claude/settings.json` — research-phase Claude Code permissions (git-ignored)

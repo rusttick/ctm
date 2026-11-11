@@ -1,11 +1,78 @@
 # AREAS
 
 The living list of research areas.
-Status values: `todo`, `active`, `pass:<seed|snowball|lang|gap>`, `saturated`, `proposed`, `merged-into:<id>`, `dropped:<why>`.
+Status values: `todo`, `active`, `pass:<seed|snowball|lang|gap>`, `saturated`, `proposed`, `merged-into:<id>`, `dropped:<why>`, `frozen`.
 Saturation is defined in `RESEARCH_GUIDELINES.md` § 9.3.
 Areas may be added, merged or split at any time; record the change in the changelog at the bottom.
 
-## Phase 0 — domain, standards, physics
+Restructured 2026-11-11 (user decision): Phase 0 is frozen after B6, and the broad Phase 1 and Phase 2 lists are replaced by
+focused research tracks (T01–T12) organised around a stage map and a data-level ladder (below).
+The old Phase 1 and Phase 2 lists stay at the bottom of this file for reference only.
+
+## Data levels (what a CT system may output; which ones are available is not yet known)
+
+| level | content | lost compared with the level above |
+|-------|---------|------------------------------------|
+| D0 | raw projections at each angle, dark and flat fields, scan parameters (kV, current, filter, distances, angles, detector) | — |
+| D1 | corrected projections (flat-field, bad pixels, perhaps beam-hardening linearisation) | raw noise statistics; choice of corrections |
+| D2 | reconstructed volume, unfiltered grey values (float or 16-bit), voxel size | projection-domain physics fixes (geometry recalibration, scatter, polychromatic correction) |
+| D3 | reconstructed volume after post-processing (filters, artefact reduction, maybe 8-bit, cropped or rescaled) | original noise behaviour (filtering correlates noise) |
+| D4 | surface mesh (e.g. STL) or point cloud from a surface determination | grey values; no interior or defect analysis possible |
+| D5 | measurement or defect results computed by the system's own software | usable only as a comparison during validation |
+
+Side data at any level: calibration scans of reference artefacts; scan settings and logs.
+
+## Stage map (A–S)
+
+| id | stage | data levels |
+|----|-------|-------------|
+| A | Scan planning: penetration analysis from CAD, kV/filter/orientation selection, simulation-based planning | any |
+| B | Projection correction: dark/flat, bad pixels, lag, rings, log transform, beam-hardening linearisation, scatter estimation, drift, noise models | D0 |
+| C | Geometry calibration: phantom-based, self-calibration, focal-spot and detector-tilt estimation | D0 |
+| D | Reconstruction: FDK/FBP, iterative, statistical/model-based, polychromatic, sparse-view, spectral, learned | D0–D1 |
+| E | Volume-domain artefact correction: beam hardening via reprojection, rings, metal artefacts, cone-beam artefacts | D2–D3 |
+| F | Noise and resolution: denoising, MTF/ESF and noise-power measurement, PSF estimation, deconvolution | D2–D3 |
+| G | Scale correction: voxel-size correction from artefact scans, temperature compensation | D2–D4 |
+| H | Interpolation and sampling: classical kernels, probabilistic (Gaussian process / kriging) with variance, partial-volume models | D2–D3 |
+| I | Edge and surface determination: global and local thresholds, gradient maxima, PSF-model fitting, level sets, multi-material interfaces, per-point uncertainty | D2–D3 |
+| J | Segmentation (material/phase): thresholds, mixture models, watershed, graph cuts, random walker, Markov random fields, learned | D2–D3 |
+| K | Surface representation: sub-voxel marching cubes, dual contouring, smoothing, decimation, repair, outlier removal | D2→D4 |
+| L | Registration: scan-to-CAD (ICP variants, robust/global, datum/RPS), scan-to-scan, volume-to-volume | D2–D4 |
+| M | Multi-scan fusion: Bayesian/Kalman fusion with covariance, Gaussian-process fusion, quality-weighted averaging, joint reconstruction; orientations, energies, resolutions, CT with tactile/optical data | D0, D2, D4 |
+| N | Dimensional evaluation: signed deviation to CAD, point-to-face assignment, fitting (LS, minimum zone, inscribed/circumscribed), GD&T/GPS evaluation, ISO 16610 filters, wall thickness, warpage, sampling | D2–D4 |
+| O | Defects, voids, fill: detection, measurement, classification, fibre orientation, porosity and fill fraction, probability of detection, size uncertainty | D2–D3 |
+| P | Data quality and limits: local CNR, edge sharpness, artefact indicators, detectability limits, flagging unreliable regions | D0–D3 |
+| Q | Uncertainty: experimental (ISO 15530-3, VDI/VDE 2630-2.1), simulation-based, analytical propagation, Bayesian, bootstrap; propagation through the pipeline; one uncertainty representation end to end | all |
+| R | Calibration and verification workflows: artefact calibration, acceptance and reverification tests, reference-part substitution | all |
+| S | Results data model: value, uncertainty, conformity decision, provenance | all |
+
+"Filtering" occurs in four distinct senses: the reconstruction filter (D), volume denoising (F), point-cloud outlier removal (K), ISO 16610 profile and surface filters (N).
+
+## Focused research tracks (run one at a time, in this order)
+
+Each track is one bounded pass (about 30 sources): seed plus targeted snowball, English first; other languages only where leads point there.
+Each track reads the relevant Phase 0 digests first. Every entry records `stages:` and `data-levels:` (§ 8.1).
+Model per track: see `RESEARCH_GUIDELINES.md` § 13.0.2.
+
+| id  | stages | track | status |
+|-----|--------|-------|--------|
+| T00 | —      | Phase 0 wrap-up: `overviews/P0.md` from the twelve P0 digests | todo |
+| T01 | P, Q, R | Data quality, uncertainty, calibration workflows (builds on P0-06, P0-07, P0-09; absorbs proposed P0-17, P0-19, P0-20) | todo |
+| T02 | H, I   | Interpolation (incl. probabilistic) and edge/surface determination, multi-material interfaces (absorbs proposed P0-16) | todo |
+| T03 | E, F   | Volume-domain artefact correction; noise, resolution, denoising, deconvolution (absorbs proposed P0-15 for material data needs) | todo |
+| T04 | L, M   | Registration and multi-scan fusion (Bayesian, orientation, energy, resolution, multi-sensor) | todo |
+| T05 | N      | Dimensional evaluation and GD&T/GPS algorithms, ISO 16610 filters, wall thickness (absorbs proposed P0-18 where algorithmic) | todo |
+| T06 | O      | Defects, voids, fill, fibres; probability of detection; volumetric acceptance measures (absorbs proposed P0-13, P0-14) | todo |
+| T07 | J, K   | Segmentation and surface representation | todo |
+| T08 | B, C, D | Projection correction, geometry calibration, reconstruction (relevant only if D0/D1 data is available) | todo |
+| T09 | A, G, S | Scan planning, scale correction, results data model (absorbs proposed P0-21 where it concerns result records) | todo |
+| T10 | B–K, O | Open-source tool survey, imaging side (reconstruction, volume processing, segmentation, defect analysis) | todo |
+| T11 | L, N, Q, S | Open-source tool survey, geometry side (mesh/point, CAD/STEP, registration, fitting/GD&T, uncertainty, reporting) | todo |
+| T12 | all    | Synthesis: stage × data-level matrix; one candidate pipeline outline per entry level D0–D4 with options and gaps (descriptive) | todo |
+
+Proposed Phase 0 areas P0-13 to P0-21 are not run as separate areas; their topics are folded into the tracks above.
+
+## Phase 0 — domain, standards, physics (frozen after B6)
 
 | id    | area                                                                 | status |
 |-------|----------------------------------------------------------------------|--------|
@@ -21,15 +88,15 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-10 | Defect taxonomies by material and process                            | pass:lang |
 | P0-11 | Reproducibility and long-term archival concepts                      | pass:lang |
 | P0-12 | Digital quality infrastructure                                       | pass:lang |
-| P0-13 | Defect criticality and fitness-for-purpose acceptance                | proposed |
-| P0-14 | CT-native (volumetric) acceptance criteria versus 2D radiographic ones | proposed |
-| P0-15 | Engineering-material composition and density data                    | proposed |
-| P0-16 | Phase-contrast edge effects in lab micro-CT                          | proposed |
-| P0-17 | Virtual and digital reference objects and their validation           | proposed |
-| P0-18 | Product-standard tolerancing dialects                                | proposed |
-| P0-19 | Conformity decisions across many characteristics                     | proposed |
-| P0-20 | Uncertainty and traceability of machine-learning measurement stages  | proposed |
-| P0-21 | Integrity and tamper-evidence of inspection and test records         | proposed |
+| P0-13 | Defect criticality and fitness-for-purpose acceptance                | merged-into:tracks |
+| P0-14 | CT-native (volumetric) acceptance criteria versus 2D radiographic ones | merged-into:tracks |
+| P0-15 | Engineering-material composition and density data                    | merged-into:tracks |
+| P0-16 | Phase-contrast edge effects in lab micro-CT                          | merged-into:tracks |
+| P0-17 | Virtual and digital reference objects and their validation           | merged-into:tracks |
+| P0-18 | Product-standard tolerancing dialects                                | merged-into:tracks |
+| P0-19 | Conformity decisions across many characteristics                     | merged-into:tracks |
+| P0-20 | Uncertainty and traceability of machine-learning measurement stages  | merged-into:tracks |
+| P0-21 | Integrity and tamper-evidence of inspection and test records         | merged-into:tracks |
 
 Scope notes:
 - P0-01: aerospace (AS9102, IAQG), automotive (PPAP/AIAG, VDA), medical device, defence, energy, rail,
@@ -152,7 +219,7 @@ Scope additions from B2:
 - P0-11: emulation and virtualisation as preservation strategies; archival formats for volumetric and point data (with P0-03/04/05);
   non-determinism of GPU and machine-learning components; IP status of compression codecs used inside data formats (with P0-04).
 
-## Phase 1 — theoretical algorithms (draft; refine before Phase 1 starts)
+## Phase 1 — theoretical algorithms (superseded 2026-11-11 by the tracks above; reference only)
 
 | id    | area                                                                     | status |
 |-------|--------------------------------------------------------------------------|--------|
@@ -197,7 +264,7 @@ Scope notes:
 - P1-20: semantic PMI processing, automatic feature recognition from B-rep, recognition of GD&T in 2D drawings (vector and scanned).
 - P1-21: scan parameter selection, part orientation, automated inspection planning.
 
-## Phase 2 — open-source apps and libraries (draft; refine before Phase 2 starts)
+## Phase 2 — open-source apps and libraries (superseded 2026-11-11 by T10–T11; reference only)
 
 | id    | area                                                            | status |
 |-------|-----------------------------------------------------------------|--------|
@@ -230,3 +297,5 @@ Scope notes:
 - 2026-11-10: after B4, P0-04/07/08/09/10/11 at pass:snowball (none saturated); scope additions from B4; no new areas proposed.
 - 2026-11-10: after B5, P0-01/02/03/05/06 at pass:lang; proposed P0-21; scope additions from B5.
 - 2026-11-11: after B6, P0-04/07/08/09/10/11/12 at pass:lang (none saturated; P0-07 and P0-04 language sweeps near); scope additions from B6; no new areas proposed.
+- 2026-11-11: restructure (user decision): Phase 0 frozen after B6 (B7 and B8 cancelled); proposed P0-13 to P0-21 folded into tracks;
+  Phase 1 and Phase 2 lists superseded by the data-level ladder, the stage map A–S and tracks T00–T12, run one at a time.

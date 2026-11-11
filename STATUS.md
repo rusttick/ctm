@@ -2,29 +2,35 @@
 
 ## Current state (2026-11-11)
 
-- Phase 0: in progress; B1–B6 done; B7 (gap fill) is next.
-- Phase 1: not started.
-- Phase 2: not started.
+- Phase 0: frozen after B6 (2026-11-11).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): not started; T00 is next.
 
 ## Run plan
 
-Serial batches; at most 2 subagents run at a time (`RESEARCH_GUIDELINES.md` § 13.0); larger batches run in waves of 2.
+Restructured 2026-11-11 (user decision): Phase 0 frozen after B6; B7 and B8 cancelled; the broad Phase 1 and Phase 2 plans are replaced
+by tracks T00–T12 in `AREAS.md` (data levels D0–D5, stage map A–S).
+Strictly serial: one subagent at a time (guidelines § 13.0); model per task (§ 13.0.2).
 Each line is marked `[ ]` todo, `[>]` launched, `[x]` done.
-Research continues until tokens run out; a new session resumes from here (§ 13.0.1).
-Pass bound: about 40 sources per area per pass (seed); later passes are bounded by their leads.
 
-Phase 0:
-- [x] B1 seed: P0-01 FAI, P0-02 GD&T/GPS, P0-03 inputs, P0-05 outputs, P0-06 metrology fundamentals
-- [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
-- [x] B3 snowball: B1 areas, plus P0-12 seed
-- [x] B4 snowball: B2 areas
-- [x] B5 language sweeps: B1 areas
-- [x] B6 language sweeps: B2 areas and P0-12 (waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
-- [ ] B7 gap fill: all twelve P0 areas, plus the B1–B6 scope additions in `AREAS.md` (draft plan below, for user review)
-- [ ] B8 seed: accepted `proposed` areas (P0-13 to P0-21), after merge decisions
-- [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
+Phase 0 (frozen):
+- [x] B1–B6: seed, snowball and language sweeps for P0-01 to P0-12 (see batch results)
+- [-] B7 gap fill and B8 seed of proposed areas: cancelled 2026-11-11; topics folded into the tracks
 
-Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.md` are refined first).
+Tracks (one at a time, in this order):
+- [ ] T00 Phase 0 wrap-up, `overviews/P0.md` (sonnet)
+- [ ] T01 data quality, uncertainty, calibration workflows — stages P, Q, R (sonnet)
+- [ ] T02 interpolation and edge/surface determination — H, I (sonnet)
+- [ ] T03 volume artefact correction, noise, resolution, denoising, deconvolution — E, F (sonnet)
+- [ ] T04 registration and multi-scan fusion — L, M (sonnet)
+- [ ] T05 dimensional evaluation, GD&T/GPS, ISO 16610 filters — N (sonnet)
+- [ ] T06 defects, voids, fill, fibres, probability of detection — O (sonnet)
+- [ ] T07 segmentation and surface representation — J, K (sonnet)
+- [ ] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
+- [ ] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
+- [ ] T10 open-source tool survey, imaging side (sonnet)
+- [ ] T11 open-source tool survey, geometry side (sonnet)
+- [ ] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
+After each track: orchestrator checks (own greps; a `haiku` agent only if the check is long), commits; access lists are compiled after T06 and after T11.
 
 ## Batch results
 
@@ -237,30 +243,18 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   robots.txt request on its own first, B6 services).
 - User decisions (2026-11-11): efetch-derived entries kept (correction line in P0-03/04/07/08/09/10/11 logs; route withdrawn);
   Zaguan-derived entries kept (correction lines in P0-08 and P0-09 logs; no further fetches); ndls.org.cn allowed (guidelines § 5).
-  B7 to be planned only, not launched; plan drafted below for review. Session ended with B7 planned.
+  B7 to be planned only, not launched.
+- User decision (2026-11-11): restructure. Phase 0 frozen; B7/B8 cancelled; research reorganised around data levels D0–D5 (scanner output not yet known)
+  and stage map A–S, as tracks T00–T12, one subagent at a time, model per task (haiku / sonnet / opus). Outputs and materials of interest added to `PROJECT.md`.
+  Session ended with T00 ready to launch.
 
 ## Next steps
 
-1. User review of the B7 plan in the run plan (drafted 2026-11-11, not launched).
-2. Recovery check (§ 13.0.1), then launch B7 wave 1. Before each wave, mark its areas `active` in `AREAS.md` and the B7 line `[>]`; commit.
-3. Then B8 (seed of the proposed areas, if accepted) and the P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint.
-
-## B7 plan (draft, for user review)
-
-Gap fill (§ 9.3 pass 4) for all twelve Phase 0 areas; none is saturated. Each agent works from its digest gaps and the scope additions
-for its area in `AREAS.md` (B1–B6), and its blocked-item retries. Pass bound about 30 sources per area.
-Waves of 2, pairing areas with little overlap so the two agents do not chase the same leads:
-- wave 1: P0-01 FAI + P0-02 GD&T/GPS (P0-02 includes the P0-18 product-standard tolerancing topics as gap fill)
-- wave 2: P0-03 inputs + P0-05 outputs (JIS B 0060 preview; IPC CFX SDK code under § 4.5; GB/T 39591-2020)
-- wave 3: P0-06 metrology fundamentals + P0-12 digital quality infrastructure (P0-12 also runs its first general English snowball;
-  machine-readable conformity statements are split: decision-rule semantics in P0-06, encoding in P0-12)
-- wave 4: P0-04 data formats + P0-11 archival (archiving CT volume and projection data; lossy-compression error bounds; DIN/TS 25498)
-- wave 5: P0-07 CT standards + P0-09 artefacts (GB/T 48559-2026, JIS Z 3110; heavy-metal and high-energy artefacts; NMIJ monograph retry)
-- wave 6: P0-08 X-ray physics + P0-10 defects (P0-10 adds battery electrode and cell manufacture if accepted; mechanical assembly, foams)
-
-Proposed areas P0-13 to P0-21 move to a separate batch B8 (seed passes, waves of 2), so B7 stays bounded:
-- suggested merges to decide first: P0-17 into P0-09 (or P1-01); P0-18 into P0-02 (covered in B7 wave 1); P0-16 seeded with the P0-08 leads.
-- remaining B8 seeds: P0-13 + P0-14, P0-15 + P0-16, P0-19 + P0-20, P0-21.
+1. Recovery check (§ 13.0.1).
+2. Launch T00 (sonnet), then T01, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+   Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the Phase 0 digests to read first,
+   the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.
+3. After each track: check (§ 13), set the track status, add a batch-results row, commit.
 
 ## Open items
 
