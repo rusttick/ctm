@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): not started; T00 is next.
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 launched 2026-11-11 (sonnet).
 
 ## Run plan
 
@@ -17,7 +17,7 @@ Phase 0 (frozen):
 - [-] B7 gap fill and B8 seed of proposed areas: cancelled 2026-11-11; topics folded into the tracks
 
 Tracks (one at a time, in this order):
-- [ ] T00 Phase 0 wrap-up, `overviews/P0.md` (sonnet)
+- [>] T00 Phase 0 wrap-up, `overviews/P0.md` (sonnet)
 - [ ] T01 data quality, uncertainty, calibration workflows — stages P, Q, R (sonnet)
 - [ ] T02 interpolation and edge/surface determination — H, I (sonnet)
 - [ ] T03 volume artefact correction, noise, resolution, denoising, deconvolution — E, F (sonnet)
