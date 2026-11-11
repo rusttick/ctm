@@ -1,7 +1,8 @@
 # P0-09 — Reference objects and calibration artefacts — digest
 
-pass-state: snowball complete 2026-11-09
-progress: snowball pass finished: 20 included (1 of them later supplanted; 19 live new entries), 4 excluded, 10 blocked items (+1 service block), 2 supplanted (1 seed entry, 1 snowball entry).
+pass-state: language-sweep complete 2026-11-11
+progress: language sweep finished: 19 included (zh 8, de 6, it 1, hr 1, es 1, en side hits 2), 1 dup removed (Kowaluk 2015, in P0-07), 5 excluded (3 ip-restricted, 1 use-restriction, 1 already excluded by P0-07), about 8 blocked items/hosts, 0 supplanted.
+previous pass (snowball complete 2026-11-09): snowball pass finished: 20 included (1 of them later supplanted; 19 live new entries), 4 excluded, 10 blocked items (+1 service block), 2 supplanted (1 seed entry, 1 snowball entry).
 Seed pass: 26 entries (2 later excluded by the orchestrator, 1 supplanted in this pass).
 
 ## L3 area overview
@@ -68,6 +69,31 @@ Added in the snowball pass (2026-11-09):
 - Structural resolution: simulated aluminium borehole-pair ISR specimen (interface-structural-resolution-simulation_busch_2023).
 - Stability/drift: CFRP ball bar and 100 µm sphere as thermal and focal-spot drift references (temperature-induced-errors-xct_katic_2020).
 
+Added in the language sweep (2026-11-11; zh, ko, de, fr, it, cs, hr, pl, es, pt, ja beyond J-STAGE):
+- Chinese (mostly abstract-only via the national sci-tech abstract service; the open NDT journal host was unreachable):
+  same-material Ti-6Al-4V hole-plate assembly after VDI/VDE 2630-1.3 for AM lattices (lattice-dimension-traceable-holeplate_su_2019);
+  NIM-linked step ball plate optimised by simulation and response surfaces, calibrated on a micro-CMM, GUM and MCM (step-ball-plate-xray-3d-measuring-machine_tan_2025);
+  lithographic spatial-resolution standard with traceable value assignment (ct-spatial-resolution-standard-traceability_wang_2024);
+  6 MeV line-pair test card (ct-spatial-resolution-test-card-6mev_xiao_2024); material/density influence on CT errors (material-influence-ct-accuracy-experiment_guo_2024);
+  AM defect test blocks: assembled micro-defect block (am-microdefect-ct-sensitivity-test-block_meng_2024), artificial defects vs metallography
+  (am-small-defects-microct-metallography_tu_2024), representativeness of SLM reference blocks (aviation-slm-reference-test-blocks-ct_cong_2024).
+- German (DGZfP annual-meeting papers on the dgzfp.de event hosts, CC BY-ND; a route around the NDT.net wall for the same papers):
+  PTB/BAM PMMA cylinder with 0.5 mm ZrO2 spheres and CFRP dumbbell scale for photogrammetric geometry calibration (ct-geometry-test-body-photogrammetry_neukamm_2010);
+  dismountable three-material (POM/Al/brass) step-cylinder body for internal features (internal-features-multimaterial-step-cylinder_uhlmann_2015);
+  EN 16016-3 line-pair cylinders in brass on a 12 MeV linac vs edge MTF (spatial-resolution-mtf-line-pairs-ct_staude_2011);
+  3-steel-sphere calibration body for a 450 kV modular/helical set-up (mesofocus-450kv-ct-geometric-calibration_zscherpel_2022);
+  tungsten duplex-plate IQI for >1 MeV and IEC 62976 linac focal-spot body (duplex-plate-iqi-high-energy-radiography_ewert_2022);
+  aluminium hole-disc detectability phantoms and round robin (detail-detectability-ct-hole-phantoms_ewert_2023).
+- Italian: ISO/TC 213 WG 10 meeting report: ISO/DIS 10360-11 abandoned over artefact choice; Pugh-matrix review of artefact types;
+  one-type vs design-criteria question (iso-tc213-wg10-ct-artefact-debate_balsamo_2023).
+- Croatian: PhD thesis with a survey of CT reference objects by purpose and a proposed 13-sphere Al/ruby/zirconia object on CFRP rods
+  plus design rules (ct-traceability-dimensional-metrology-thesis_horvaticnovak_2018).
+- Spanish: polymer precision spheres (PTFE, POM, PP, PA) on an AM resin plate, stability by CMM and CT (polymer-spheres-dimensional-stability-ct-standard_gallardo_2022);
+  and, followed from a Spanish congress abstract, a modular AlSi10Mg artefact with real PBF-LB porosity for the substitution method (porosity-evaluation-classification-am-xct_holgado_2025).
+- English side hit: certified two-ruby-sphere CFRP rod used for voxel-scale correction on micro-CTs (two-ball-phantom-ct-measurement-accuracy_scherberich_2025).
+- Korean, Czech, French, Polish, Portuguese and Japanese beyond J-STAGE gave no new includable artefact sources in this pass
+  (leads logged; one Polish CT-gauge paper was already in P0-07).
+
 Cross-references to other areas:
 - P0-07: ISO 10360-11, VDI/VDE 2630-1.3/2.1, ASME B89.4.23, CT Audit and other interlaboratory comparisons; P0-07 holds NIST
   JRes Parts I-II on sphere-based performance evaluation (xct-performance-detector-geometry-errors_muralikrishnan_2019,
@@ -98,8 +124,11 @@ Gaps (not covered or only as blocked stubs):
   (hourglass) and borosilicate tubes (pan flute); fibre orientation artefacts still missing (fibre length now covered).
 - Assemblies/electronics artefacts, wall-thickness standards: unchanged.
 - Virtual / digital reference objects: unchanged (one source; proposed area P0-17).
-- Language sweep: Japanese partially covered through J-STAGE in this pass (NMIJ items); Chinese, Korean, French, Italian, Czech,
-  Croatian (Horvatić Novak 2018 thesis, host unreachable) still open.
+- Language sweep (done 2026-11-11): Chinese full texts mostly unread (open NDT journal host unreachable; CNKI/Wanfang walled; CT theory journal behind CAPTCHA);
+  Korean gave nothing on artefacts; French CT-artefact thesis (INSA Lyon/LNE/Cetim, mono-material multi-measurand reference parts) not yet found as full text;
+  Polish CT-gauge papers on BazTech behind CAPTCHA; AIST NMIJ monograph no. 8 (2D gauge calibration) host unreachable.
+- Heavy metals and high-energy CT now have test bodies for resolution, IQI and geometry (staude 2011, ewert 2022, zscherpel 2022, xiao 2024),
+  still no dimensional length artefact calibrated for steel/Ni parts at MeV energies.
 - Commercial artefacts are known only through mentions in papers (§ 4.3: catalogues not used).
 
 Open questions (documented, not answered):
@@ -117,7 +146,8 @@ Open questions (documented, not answered):
   (matsuzaki 2017 survey) are the routes stated.
 - How spectrum-dependent detector penetration depth limits radiographic scale calibration on dense parts (stated as open in 2022).
 
-Saturation estimate: approaching saturation for freely readable sources; not saturated for the literature as a whole.
+Saturation estimate after the language sweep (2026-11-11): German/DGZfP and Chinese channels still yield new items (in the last ten steps about 6 of 10 queries gave at least one new relevant source, many abstract-only); Korean, Czech, French, Polish, Portuguese and Japanese beyond J-STAGE look saturated for freely readable material. Not saturated overall.
+Earlier estimate (snowball pass): approaching saturation for freely readable sources; not saturated for the literature as a whole.
 In the last ten distinct snowball steps or queries of this pass (CFRP stability, high-energy CT, multi-material, texture
 artefacts, sphere material, OSTI, forward cites of muralikrishnan 2021 / fujimoto 2015 / neuschaefer-rube 2022, three OpenAlex
 artefact searches, recent-artefact search) four returned one or two new readable sources each; overall new-item rate about
@@ -138,9 +168,25 @@ Terminology (with original-language terms):
   (step cylinder), ホールプレート / 穴空き平板ゲージ (hole plate), 回転非対称ゲージ (rotationally asymmetric gauge), 内部評価用基準器,
   画像ひずみ基準器 (detector-distortion reference), 中間点検 (interim check), 標準供給 (dissemination), 二点直径 (two-point diameter),
   標準球 / 基準球 (reference sphere), 試料材質の影響 (material influence), 透過長さ (penetration length), 計測用X線CT (dimensional CT).
+- Chinese: 孔板标准器 (hole-plate standard), 孔板校准器 (hole-plate calibrator assembly), 台阶球板标准器 (step ball-plate standard), 空间分辨率标准器 /
+  空间分辨力测试卡 (spatial-resolution standard / test card), 定值溯源 (value assignment and traceability), 量值传递 (dissemination), 对比试块 (reference test block),
+  参考标样 (reference specimen), 人工缺陷 (artificial defect), 组装式试块 (assembled test block), 示值误差 (indication error), 最大允许误差 MPE.
+- German (added): Kalibrierkörper, Kugelhantel / Maßstab (sphere dumbbell scale), Bündelblockausgleichung (bundle adjustment), innenliegende Merkmale,
+  dreiteiliger Prüfkörper, Linienpaarstrukturen, Kontrastfaktor, Doppelplatten-Bildgütetestkörper (duplex-plate IQI), Basisortsauflösung SRb,
+  Detail-Erkennbarkeit, Lochtestscheiben (hole test discs), Ringversuch.
+- Italian: campione di riferimento, foresta di sfere, piatto con sfere, cilindro con sfere, matrice di Pugh, specifica tecnica.
+- Croatian: referentni predmet (reference object), sljedivost (traceability), korekcija veličine voksela, granična vrijednost sive skale, mjerna nesigurnost.
+- Spanish: patrón de referencia, pieza patrón, esferas calibradas poliméricas, estabilidad dimensional, objeto de referencia.
+- Polish: wzorzec (gauge/standard), wzorzec z elementami kulistymi, stopniowy stożek cylindryczny, parametry wymiarowo-materiałowe GS/GF/GG.
+- Czech: etalon, kalibrační vzorek, referenční těleso. Korean: 기준물, 기준 게이지, 볼 플레이트, 측정 불확도. French: étalon, pièce de référence, pièce étalon.
 - Measurands and tests: probing error form/size (PF, PS), length measurement error E (uni-/bi-directional), sphere
   centre-to-centre distance, structural resolution, En number, KCRV, attenuation-coefficient ratio classes,
   mono-/inter-/in-material measurement, secular change (ppm/yr), coefficient of moisture expansion.
+
+Open questions added in the language sweep (documented, not answered):
+- Whether a CT performance standard should prescribe one artefact type or design criteria (balsamo 2023 reports WG 10 undecided).
+- Same-material artefacts (su 2019 Ti plate, holgado 2025 AlSi10Mg) versus material-neutral ones (sphere forests) for traceability of real parts.
+- Stability of low-cost polymer artefacts over longer periods and humidity (gallardo 2022 gives a short series only).
 
 ## L2 topic digests
 
@@ -192,3 +238,15 @@ Terminology (with original-language terms):
   MSR vs ISR, type A vs type B [dewulf 2022].
 - Geometry/detector: W/Al hole-grid plate calibrated by imaging CMM with four-orientation multi-step [kajima 2014].
 - AM defects: hemispherical calottes [hermanek 2016]; voids vs unfused powder [tawfik 2020].
+
+### Language-sweep additions to the L2 topics (2026-11-11)
+- Scale/length: same-material hole-plate assembly [su 2019]; step ball plate with optimised layout, GUM+MCM [tan 2025]; two-sphere rod for voxel scale [scherberich 2025];
+  13-sphere three-material design proposal [horvaticnovak 2018].
+- Geometry calibration: PMMA/ZrO2 test body with bundle adjustment [neukamm 2010]; 3 steel spheres for a 450 kV unaligned set-up [zscherpel 2022].
+- Resolution/detectability: line-pair cylinders vs edge MTF incl. 12 MeV [staude 2011]; 6 MeV line-pair card [xiao 2024]; lithographic standard [wang 2024];
+  hole discs and CDD/MTF detectability [ewert 2023]; W duplex-plate IQI and IEC 62976 edge body for linacs [ewert 2022].
+- Material influence and internal features: dismountable POM/Al/brass step cylinders [uhlmann 2015]; density-dependent errors [guo 2024].
+- Defect/porosity artefacts: modular AlSi10Mg real-porosity material measure with substitution [holgado 2025]; Chinese AM defect blocks [meng 2024, tu 2024, cong 2024].
+- Materials and stability: polymer spheres PTFE/POM/PP/PA [gallardo 2022]; material property table Al/ruby/ZrO2/CFRP [horvaticnovak 2018].
+- Standardisation status: ISO/DIS 10360-11 abandoned, artefact-type debate, new ISO TS [balsamo 2023].
+

@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-11)
 
-- Phase 0: in progress; B1–B5 done; B6 running (wave 1 of 4: P0-07 + P0-09).
+- Phase 0: in progress; B1–B5 done; B6 running (wave 1 done; wave 2 of 4: P0-04 + P0-11).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -19,7 +19,7 @@ Phase 0:
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
 - [x] B5 language sweeps: B1 areas
-- [>] B6 language sweeps: B2 areas and P0-12 (wave 1 running; waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
+- [>] B6 language sweeps: B2 areas and P0-12 (wave 1 done; wave 2 running; waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
@@ -58,6 +58,8 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B5    | P0-03 | +26 → 99 | 4       | no (≈60 % of non-English; ja and zh still yield) |
 | B5    | P0-05 | +25 → 85 | 0       | near for national forms at current access (≈70 %) |
 | B5    | P0-06 | +31 → 105 | 4      | national guidance near (≈3 %); area no (gap-fill topics) |
+| B6    | P0-07 | +7 → 66 (2 JIS entries rewritten) | 7 | national-language near (≈10 %); remaining gaps blocked |
+| B6    | P0-09 | +19 → 61 | 5 (+1 dup removed) | no (de DGZfP and zh still yield; ko, cs, fr, pl, pt, ja near) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -183,7 +185,18 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 ### 2026-11-11 — research session 5
 
 - Recovery check clean (no `in-progress` digests, no `.part` files, every PDF has a `.txt`).
-- B6 wave 1 (P0-07 + P0-09) launched.
+- B6 wave 1 (P0-07 + P0-09) launched and finished. JSA webdesk is back: JIS B 7440-11:2024 and JIS B 7442 previews read (`/preview/pre_jis_*.pdf` allowed).
+- Wave 1 check: no duplicate entries (P0-09 removed its own Kowaluk 2015 duplicate), no `.part` files, every PDF has a `.txt`.
+  Orchestrator corrections: three P0-07 log lines named an excluded document class (reworded); P0-07 log/digest, one P0-09 log line and
+  `PAYWALLED.md` rank 7 named items of an artefact family P0-09 had excluded as ip-restricted (names removed, correction lines; scratchpad copy deleted).
+- New robots.txt findings: open.fau.de and repositorio-aberto.up.pt name AI crawlers (treated as AI-use reservations; P0-07 downloaded one
+  open.fau.de PDF via a redirect before seeing this and deleted it unread); CUNI and CTU DSpace name AI crawlers only for crawl delay or load (not treated as reservations);
+  sciencejournals.ru PDFs redirect to a disallowed `/cgi/` path; koreascience.kr disallows `*.pdf`. DGZfP annual-meeting hosts (`jt20xx.dgzfp.de/Portals/`) serve CC BY-ND papers.
+- Judgement calls for the user: P0-09 read the Horvatić Novak thesis from the faculty's public-defence copy (the repository returns a 418 robot check);
+  P0-09 treated "Dozwolony użytek" (Polish statutory permitted use) as personal-use only (excluded); Balsamo 2023 newsletter "members only" read as distribution, CC licence governs.
+- Manual-download candidates: Takatsuji et al. 2015 (計測と制御 54(10), J-STAGE PDF disallowed), Wohlgemuth 2022 FAU dissertation (human-read only),
+  wsjc.mat-test.com CC BY papers (timed out), AIST NMIJ monograph no. 8 (connection refused).
+- B6 wave 2 (P0-04 + P0-11) launched.
 
 ## Next steps
 

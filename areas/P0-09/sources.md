@@ -1114,3 +1114,431 @@
 - stated-limitations: One scanner; z displacement of the source assumed equal to y (tube at 45°).
 - implementations-mentioned: commercial CT named as used; MATLAB for sphere-centre detection.
 - follow-up: [22] preliminary measurements; 10.58286/23709 (Katić et al. voxel-size calibration strategies, P0-12).
+
+## Language sweep 2026-11-11 (sa-P0-09-lang)
+
+### lattice-dimension-traceable-holeplate_su_2019
+- cite: Su, S.; Dai, N.; Cheng, X.; Yu, C.; Lei, P. (2019). 基于轮廓特征的点阵尺寸可溯源测量 [Traceable dimensional measurement of lattice structures based on contour features]. 光学学报 (Acta Optica Sinica) 39(12):1212006. doi:10.3788/AOS201939.1212006
+- title-orig: 基于轮廓特征的点阵尺寸可溯源测量
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: FR
+- read-copy: https://www.researching.cn/ArticlePdf/m00006/2019/39/12/1212006.pdf (publisher version; local library/lattice-dimension-traceable-holeplate_su_2019.txt)
+- found: 2026-11-11 WebSearch "工业CT 尺寸测量 标准器 球板 校准 计量"
+- areas: P0-09, P0-07
+- summary: Nanjing University of Aeronautics and Astronautics group builds a simplified hole-plate standard (孔板标准器) after VDI/VDE 2630-1.3
+  guidance, made of the same Ti alloy (TC4, Ti-6Al-4V) as the AM lattice parts to be measured, so that material influence of
+  artefact and part match. Each plate has 10 cylindrical holes in 7 spatial directions; three identical plates are arranged
+  in an equilateral triangle as a "hole-plate calibrator" to cover the rotating measurement volume.
+  Plates are calibrated hole by hole on a tactile CMM; the CT then scans the assembly and hole-centre distances give the
+  length-measurement error; the result is used as the traceability link for lattice period measurements.
+- concepts: 孔板标准器 (hole-plate standard), 孔板校准器 (hole-plate calibrator assembly), 最大允许误差 MPE, 可溯源 (traceable), 点阵结构 (lattice),
+  same-material artefact (材料相同) to remove material influence.
+- inputs/outputs: calibrated hole-centre distances (CMM) and CT-measured distances -> E errors and an MPE statement.
+- materials/conditions: TC4 titanium alloy plates; 450 kV source, 0.4 mm focal spot, 200 µm voxel, 1800 projections, 2048 x 2048 detector.
+- reported-results: CMM uncertainty stated as (0.6 + L/850) µm; CT MPE stated as ±(50 + L/400) µm for this system and set-up.
+- stated-limitations: notes that commercial artefacts (ruby/Al2O3 spheres) differ in material from real parts; single plate cannot represent the whole volume.
+- implementations-mentioned: commercial CMM and CT analysis software named as used (fact only).
+- follow-up: VDI/VDE 2630-1.3 (P0-07); Villarraga-Gómez PTB/NMIJ hole plate (magnification-dependent-mpe-ct_villarragagomez_2017).
+
+### ct-spatial-resolution-standard-traceability_wang_2024
+- cite: Wang, Z.; Wang, Y.; Fang, D. (2024). 一种新型工业CT空间分辨率标准器定值溯源及应用研究 [Metrological traceability and application of a new kind of industrial CT spatial resolution standard device]. 计量与测试技术 (Metrology & Measurement Technique) 51(2):12–14. doi:10.15988/j.cnki.1004-6941.2024.2.004
+- title-orig: 一种新型工业CT空间分辨率标准器定值溯源及应用研究
+- lang: zh
+- type: journal
+- tier: T2
+- copyright: PW (full text only via Chinese database services; abstract read)
+- read-copy: https://search.napstic.cn/literature/periodical/010jlycsjs202402004 (abstract page only)
+- found: 2026-11-11 WebSearch "工业CT 尺寸测量 标准器 球板 校准 计量"
+- areas: P0-09, P0-07
+- summary: A municipal metrology institute (Suzhou) describes a spatial-resolution standard for industrial CT made with lithography,
+  assigns its reference values traceably by several morphology measurement methods, and uses it to calibrate CT spatial resolution.
+  Abstract only; design dimensions and uncertainties not seen.
+- concepts: 空间分辨率标准器 (spatial-resolution standard), 定值溯源 (value assignment and traceability), 光刻 (lithography).
+- stated-limitations: not seen (abstract only).
+- follow-up: compare xct-flaw-phantom-photolithography_kim_2025 (lithographic phantoms); full text candidate for manual access.
+
+### step-ball-plate-xray-3d-measuring-machine_tan_2025
+- cite: Tan, H.; Hu, J.; Shi, Y.; Pi, L.; Song, J.; Du, D. (2025). X射线三维尺寸测量机台阶球板标准器的研制及应用 [Development and application of a step ball-plate standard for X-ray three-dimensional size measuring machines]. 计量学报 (Acta Metrologica Sinica) 46(6):813–822. doi:10.3969/j.issn.1000-1158.2025.06.05
+- title-orig: X射线三维尺寸测量机台阶球板标准器的研制及应用
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: PW (DOI resolves to a Chinese commercial database; journal site not reachable; abstract read)
+- read-copy: https://opaj.napstic.cn/periodicalArticle/0120250702520569 (English abstract page only)
+- found: 2026-11-11 WebSearch "计量学报 2025 X射线三维尺寸测量机 台阶球板标准器 研制"
+- areas: P0-09, P0-07
+- summary: China Jiliang University with the National Institute of Metrology (NIM, China) and an aerospace metrology institute
+  develop a "step ball plate" for dimensional CT. The sphere layout was designed by simulation plus response-surface optimisation,
+  and a clustering algorithm with a GUI was used to build the spatial distribution of spheres.
+  The standard was calibrated on a tactile micro/nano CMM and then used to calibrate the length indication of a commercial
+  metrology CT; uncertainty evaluated by both GUM and Monte Carlo, with an En consistency check.
+- concepts: 台阶球板标准器 (step ball-plate standard), 量值传递 (dissemination), 溯源 (traceability), 响应面优化 (response-surface optimisation),
+  聚类算法 (clustering), 示值误差 (indication error), GUM vs MCM, En (一致性指标).
+- inputs/outputs: CMM-calibrated sphere-centre distances -> CT length indication error and its uncertainty.
+- reported-results: Artefact calibration uncertainty better than 1.5 µm at 100 mm; CT length uncertainty stated as U = (0.83 + 0.03L) µm, k = 2
+  (units as given in the abstract); En < 1.
+- stated-limitations: not seen (abstract only); sphere count, materials and dimensions not given in the abstract.
+- implementations-mentioned: a commercial micro-CMM and a commercial metrology CT named as used (fact only).
+- follow-up: full text candidate for manual access; funding programme 2022YFF0706400 (Chinese national key R&D on CT metrology) may have more outputs.
+
+### material-influence-ct-accuracy-experiment_guo_2024
+- cite: Guo, X.; Ding, J.; Wang, Q.; Yuan, Y. (2024). 材料对工业CT测量精度影响的实验研究 [Experimental research on the influence of materials on the measurement accuracy of industrial CT]. 计量与测试技术 (Metrology & Measurement Technique) 51(6):8–10. doi:10.15988/j.cnki.1004-6941.2024.6.003
+- title-orig: 材料对工业CT测量精度影响的实验研究
+- lang: zh
+- type: journal
+- tier: T2
+- copyright: PW (full text only via Chinese database services; abstract read)
+- read-copy: https://search.napstic.cn/literature/periodical/010jlycsjs202406003 (abstract page only)
+- found: 2026-11-11 WebSearch "工业CT 尺寸测量 标准件 多球 参考物 研制 不确定度 论文 pdf"
+- areas: P0-09, P0-08
+- summary: A municipal metrology institute (Nanjing) scans test samples of several typical metallic and non-metallic materials,
+  takes reference dimensions from an optical image measuring instrument, and quantifies CT dimensional errors per material.
+  The abstract states that the error grows with material density.
+- concepts: 材料密度 (material density), 影像仪 (optical image measuring instrument, used as reference), 测量精度 (measurement accuracy); material influence.
+- reported-results: qualitative only in the abstract (error increases with density); no numbers seen.
+- stated-limitations: not seen (abstract only).
+- follow-up: compare material-dependent-xct-errors_matsuzaki_2015 and the ISO WG 10 material-influence work (zanini 2017).
+
+### two-ball-phantom-ct-measurement-accuracy_scherberich_2025
+- cite: Scherberich, J.; Windfelder, A. G.; Steinbart, J.; Krombach, G. A. (2025). Measurement accuracy of CT systems: The importance of calibration phantoms. PLOS ONE 20(9):e0332263. doi:10.1371/journal.pone.0332263
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: NCBI efetch PMC12463237 (publisher version, JATS XML)
+- found: 2026-11-11 WebSearch (Chinese query "CT 尺寸测量 标准球 陶瓷球 碳纤维 球杆 参考标准器 设计 计量院", side hit)
+- areas: P0-09
+- summary: A radiology research group (Giessen) checks length accuracy of two lab micro-CTs and a clinical CT with a purchased
+  two-sphere artefact (two 2 mm ruby spheres on a CFRP rod, accredited-lab certified centre distance) and shows that a
+  phantom-based voxel-size correction improves all systems. Medical-department origin; recorded because the artefact and
+  the voxel-scale check are purely metrological and the two micro-CTs are general laboratory instruments (transfers to industrial use).
+- concepts: two-ball (two-sphere) phantom, sphere-centre distance, voxel-size (scale) calibration, factory calibration vs user calibration, positional dependence (near/middle/far, central/peripheral).
+- inputs/outputs: CT volumes of the artefact -> centre distance error -> scale correction factor.
+- materials/conditions: ruby spheres 2 mm on CFRP rod; certified centre distance 19.89221 mm with stated uncertainty 0.0008 mm at 20 °C;
+  micro-CT voxel sizes about 6–23 µm, clinical CT about 98–400 µm; 7 repeats per combination, 98 scans; ambient about 20 °C;
+  artefact held with parafilm and polystyrene foam.
+- reported-results: errors up to about 2 % (about 0.3 mm short) on one micro-CT, systematic and largest at the smallest voxel size;
+  correction with the phantom reduced errors on all devices (as stated).
+- stated-limitations: single artefact length; scale only (no form or probing tests).
+- implementations-mentioned: commercial artefact, CT systems and reconstruction software named as used (fact only).
+
+### internal-features-multimaterial-step-cylinder_uhlmann_2015
+- cite: Uhlmann, E.; Oberschmidt, D.; Sawczyn, N. (2015). Einflüsse bei der messtechnischen Erfassung innenliegender Merkmale mittels Computertomographie [Influences on the measurement of internal features by computed tomography]. DACH-Jahrestagung 2015 (DGZfP/ÖGfZP/SGZP), Salzburg, Poster 50.
+- title-orig: Einflüsse bei der messtechnischen Erfassung innenliegender Merkmale mittels Computertomographie
+- lang: de
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-ND-3.0-DE
+- read-copy: https://jt2015.dgzfp.de/Portals/jt2015/BB/p50.pdf (publisher version; local library/internal-features-multimaterial-step-cylinder_uhlmann_2015.txt)
+- found: 2026-11-11 WebSearch "Dissertation Computertomographie Koordinatenmesstechnik Prüfkörper Kalibrierung Kugelabstand Materialeinfluss pdf"
+- areas: P0-09, P0-08
+- summary: TU Berlin IWF / Fraunhofer IPK build a three-part dismountable test body (two step cylinders and one cylinder) whose
+  outer groove diameters and lengths are tactilely measurable; assembled, the parts form defined internal features.
+  Parts are made in aluminium (AlMgSi1), POM and brass (CuZn39Pb3), so the material mix around an internal feature can be
+  varied and its effect on CT dimensional results studied together with acquisition parameters.
+- concepts: dreiteiliger Prüfkörper (three-part test body), Stufenzylinder (step cylinder), innenliegende Merkmale (internal features),
+  Materialzusammensetzung / Materialmix (material composition), Messobjektausrichtung (tilt), Nutdurchmesser (groove diameter);
+  dismountable design for reference values of internal features.
+- inputs/outputs: tactile reference values of outer features -> CT values of the same features when internal -> deviations per material mix and parameter.
+- materials/conditions: POM 1.4 g/cm3, AlMgSi1 2.7 g/cm3, brass 8.5 g/cm3 (as stated); voxel 20 µm; 90–130 kV, Al/Cu prefilters, 1400 projections; tilt 0° and 15°.
+- reported-results: tilt changes results by about 1 µm on homogeneous POM; with denser neighbouring parts a constant negative
+  deviation growing roughly linearly with absorption; groove diameter decreases about 0.02 µm/kV over 90–130 kV;
+  mean offset POM vs Al configuration 1.3 µm and POM vs Al/brass 1.8 µm (as stated, one CT system).
+- stated-limitations: no uncertainty statement yet possible for multi-material internal features; one system, voxel size fixed.
+- implementations-mentioned: commercial CT and analysis software named as used (fact only).
+- follow-up: compare porosity-reference-object-xct_hermanek_2016 and fibre-length-measurement-xct-composites_zanini_2019 (dismountable internal-feature references).
+
+### ct-geometry-test-body-photogrammetry_neukamm_2010
+- cite: Neukamm, M.; Schulze, M.; Staude, A. (2010). Untersuchung der geometrischen Eigenschaften industrieller CT mit Hilfe eines neuartigen Prüfkörpers und den Methoden der Photogrammetrie [Investigation of the geometric properties of industrial CT with a novel test body and photogrammetric methods]. DGZfP-Jahrestagung 2010, Erfurt, paper Di.2.A.2.
+- title-orig: Untersuchung der geometrischen Eigenschaften industrieller CT mit Hilfe eines neuartigen Prüfkörpers und den Methoden der Photogrammetrie
+- lang: de
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-ND-3.0-DE
+- read-copy: https://jt2010.dgzfp.de/Portals/jt2010/BB/di2a2.pdf (publisher version; local library/ct-geometry-test-body-photogrammetry_neukamm_2010.txt)
+- found: 2026-11-11 WebSearch "dgzfp.de Jahrestagung Prüfkörper dimensionelle Computertomographie Kalibrierung Referenzobjekt pdf"
+- areas: P0-09, P1-03
+- summary: PTB and BAM present a cylindrical PMMA test body carrying 0.5 mm ZrO2 spheres (grade 3, form deviation below 0.08 µm as
+  specified) sunk into drilled holes at 90° steps and growing distance from the central plane, arranged so that no two spheres
+  overlap in any projection. A removable "dumbbell" scale (two ZrO2 spheres on the ends of a CFRP tube, length calibrated at PTB)
+  sits in a central bore and fixes the scale. Sphere centres are found in each radiograph with an adapted star ellipse operator
+  and the CT geometry (inner and outer orientation) is estimated by photogrammetric bundle adjustment per projection.
+- concepts: Prüfkörper (test body), Kugelhantel / Maßstab (sphere dumbbell scale), überlagerungsfreie Abbildung (overlap-free sphere layout),
+  Ellipsenoperator / Sternoperator (ellipse/star operator), Linear Phase Operator, Bündelblockausgleichung (bundle adjustment),
+  innere/äußere Orientierung (inner/outer orientation), Drehtisch (rotary table) errors.
+- inputs/outputs: radiographs of the test body -> sphere-centre image coordinates -> geometry parameters per projection.
+- materials/conditions: PMMA carrier, ZrO2 spheres 0.5 mm, CFRP-tube scale bar; µCT, voxel 12.5 µm assumed in the evaluation.
+- reported-results: sphere-centre detection better than 1/100 pixel; reprojection differences at most 0.075 pixel, about 0.85 µm in object space (about 1/15 voxel), as stated.
+- stated-limitations: source motion could not be separated (test body small relative to source–detector distance); inner orientation not yet solvable per projection; larger test body planned.
+- follow-up: compare geometrical-calibration-xct-review_ferrucci_2015 (point-marker phantoms) and radiographic-scale-calibration-validation_neuschaeferrube_2022.
+
+### mesofocus-450kv-ct-geometric-calibration_zscherpel_2022
+- cite: Zscherpel, U.; Barroso, D.; Odermatt, M.; Riedo, A. (2022). Neue Möglichkeiten für die CT durch Mesofocus-Röhren mit 450 kV [New possibilities for CT with 450 kV mesofocus tubes]. DGZfP-Jahrestagung 2022, paper Mo.3.C.2 (abstract plus slides).
+- title-orig: Neue Möglichkeiten für die CT durch Mesofocus-Röhren mit 450 kV
+- lang: de
+- type: conference
+- tier: T3
+- copyright: OL:CC-BY-ND-4.0
+- read-copy: https://jt2022.dgzfp.de/portals/jt2022/bb177/inhalt/mo.3.c.2.pdf (publisher version; local library/mesofocus-450kv-ct-geometric-calibration_zscherpel_2022.txt)
+- found: 2026-11-11 WebSearch "dgzfp.de Jahrestagung Prüfkörper dimensionelle Computertomographie Kalibrierung Referenzobjekt pdf"
+- areas: P0-09, P0-08, P1-03
+- summary: BAM (with a tube manufacturer's staff as co-authors) runs a 450 kV mesofocus source in a freely movable modular and helical
+  CT set-up without mechanical alignment. Instead, detector, rotation-axis and source positions are found by geometric calibration
+  from a calibration body of three steel spheres in a 3D-printed frame, from about 30 projections, and passed to the reconstruction.
+  Recorded here for the calibration body used at high energy and for dense parts (Ni-based turbine blade, thick 316L AM parts).
+  Tube-internal details are not recorded (§ 4.3).
+- concepts: Kalibrierkörper (calibration body), geometrische Kalibrierung der Achspositionen (geometric calibration of axis positions), Kugelprojektionen
+  (sphere projections), Spiral-CT, high-energy CT of dense parts.
+- inputs/outputs: ~30 radiographs of the 3-sphere body -> detector tilt/offset and distances -> corrected reconstruction parameters.
+- materials/conditions: three steel spheres in a 3D-printed frame; 450 kV, 50–450 W, 50 µm detector pixels with 2x2 binning; turbine blade 20 cm high, up to 40 mm thick (Ni 63 %, W 13 %, Co 11 %, Cr 8 % by XRF).
+- reported-results: example calibration values (a detector shift of about 7.4 px and tilts of about 2.24° and 0.13°); basic spatial resolution SRb at 450 kV stated as 0.1 mm (duplex wire D10).
+- stated-limitations: SNR at 50 µm pixels needs binning; slide format, no uncertainty analysis of the calibration.
+- implementations-mentioned: open reconstruction code clFDK and an in-house Python script for the calibration analysis; commercial analysis software named (fact only).
+
+### spatial-resolution-mtf-line-pairs-ct_staude_2011
+- cite: Staude, A.; Goebbels, J. (2011). Ortsauflösung in der Computertomographie – Vergleich von MTF und Linienpaarstrukturen [Spatial resolution in computed tomography – comparison of MTF and line-pair structures]. DGZfP-Jahrestagung 2011, Bremen, paper Mo.3.B.1.
+- title-orig: Ortsauflösung in der Computertomographie – Vergleich von MTF und Linienpaarstrukturen
+- lang: de
+- type: conference
+- tier: T2
+- copyright: OL:CC-BY-ND-3.0-DE
+- read-copy: https://opus4.kobv.de/opus4-bam/files/24977/mo3b1.pdf (BAM repository copy of the proceedings paper; local library/spatial-resolution-mtf-line-pairs-ct_staude_2011.txt)
+- found: 2026-11-11 WebSearch "dgzfp.de Jahrestagung Prüfkörper dimensionelle Computertomographie Kalibrierung Referenzobjekt pdf"
+- areas: P0-09, P0-07
+- summary: BAM makes the line-pair test cylinders described in the then draft EN 16016-3 (square material/air structures of equal
+  width in a 65 mm cylinder; drafts show aluminium, PMMA and steel versions; eight sizes from 0.4 to 2.5 mm, 1.25 to 0.2 LP/mm)
+  in brass and aluminium, and compares the line-pair contrast factor with the MTF from the cylinder edge (ISO 15708-2:2002)
+  on the same data sets, with and without beam-hardening correction. The brass body was scanned on a 12 MeV linac CT.
+- concepts: Linienpaarstrukturen (line-pair structures), Kontrastfaktor R (contrast factor), MTF from cylinder edge (Kantenmethode),
+  Aufhärtungskorrektur (beam-hardening correction), Makro-CT vs Mikro-CT test bodies, high-energy (linac) test body.
+- inputs/outputs: reconstructed volumes of the test cylinders -> MTF curves and contrast-factor curves (LP/mm).
+- materials/conditions: brass body, 12 MeV linac, 20 mm Fe prefilter, magnification 1.38, voxel 0.145 mm; aluminium body, 200 kV, 1 mm Cu, voxel 35.8 µm, focal spot about 8 µm, magnification 5.6.
+- reported-results: for the macro-CT (linac) case line pairs and edge MTF gave nearly identical resolution; on the aluminium µCT data a
+  resolution of about 11 LP/mm at contrast 0.2 (about 1 LP per 2.5 voxels) without beam-hardening correction, and a large difference
+  after correction; contrast factors appear lower than MTF because of different normalisation (as stated).
+- stated-limitations: line-pair structures well below 1 mm cannot be manufactured, so they suit macro-CT only; the draft standard's
+  evaluation description is ambiguous (averaging, extrema selection) and contains a misprint.
+- follow-up: EN 16016-3 and ISO 15708 (P0-07); structural-resolution-frequency-response_flessner_2014.
+
+### duplex-plate-iqi-high-energy-radiography_ewert_2022
+- cite: Ewert, U.; Salamon, M.; Hörauf, F.; Zscherpel, U.; Roth, H. (2022). Neue Testkörper zur Messung der Basisortsauflösung und Unschärfe sowie für die Brennfleckmessung in der Hochenergie-Radiographie [New test bodies for measuring basic spatial resolution and unsharpness and for focal-spot measurement in high-energy radiography]. DGZfP-Jahrestagung 2022, Poster 9 (extended abstract).
+- title-orig: Neue Testkörper zur Messung der Basisortsauflösung und Unschärfe sowie für die Brennfleckmessung in der Hochenergie-Radiographie
+- lang: de
+- type: conference
+- tier: T3
+- copyright: OL:CC-BY-ND-4.0
+- read-copy: https://jt2022.dgzfp.de/portals/jt2022/bb177/inhalt/p9.pdf (publisher version, 2-page abstract; local library/duplex-plate-iqi-high-energy-radiography_ewert_2022.txt)
+- found: 2026-11-11 WebSearch "dgzfp.de Portals Computertomographie Referenzkörper Hochenergie Stahl dimensionell Messunsicherheit Kugeln Prüfkörper"
+- areas: P0-09, P0-08
+- summary: Authors from an IQI maker, Fraunhofer EZRT, BAM and a CT vendor describe a duplex-plate image-quality test body for
+  basic spatial resolution at energies above 1 MeV and steel thicknesses above 25 mm Fe, where duplex-wire IQIs give too little
+  contrast. Tungsten plate pairs of rectangular cross-section (gap equal to plate thickness, plate height six times the thickness)
+  revive a 1960s CERL design that is no longer available. Checked by simulation and by linac measurements through steel plate
+  stacks up to 100 mm; a curved-edge copper test body after IEC 62976:2017 is used for linac focal-spot size from the MTF and LSF.
+  Proposed for international standardisation (first draft presented at ASTM; not read).
+- concepts: Doppelplatten-Bildgütetestkörper (DP-BPK, duplex-plate IQI), Doppeldraht-BPK (duplex wire, ISO 19232-5), Basisortsauflösung SRb
+  (basic spatial resolution, image and detector plane), Unschärfe (unsharpness), Brennfleck (focal spot), LINAC, IEC 62976 edge test body.
+- materials/conditions: W plate pairs; Cu curved-edge body; energies above 8 MeV with high scatter ratios simulated; steel up to 100 mm.
+- reported-results: not given in the abstract (results presented in the talk).
+- stated-limitations: abstract only.
+- follow-up: P0-08 focal-spot-structured-targets_ewert_2021; IEC 62976:2017 (linac focal spot, designation); ISO 19232-5.
+
+### detail-detectability-ct-hole-phantoms_ewert_2023
+- cite: Ewert, U.; Herold, F.; Roth, H.; Wohlgemuth, F. (2023). Numerische Vorhersage der Detail-Erkennbarkeit durch menschliche Bewerter in der industriellen Computer-Tomographie [Numerical prediction of detail visibility by human observers in industrial CT]. DACH-Jahrestagung 2023, Friedrichshafen, paper Di.2.A.1 (abstract plus slides).
+- title-orig: Numerische Vorhersage der Detail-Erkennbarkeit durch menschliche Bewerter in der industriellen Computer-Tomographie
+- lang: de
+- type: conference
+- tier: T3
+- copyright: OL:CC-BY-ND-4.0
+- read-copy: https://jt2023.dgzfp.de/Portals/jt2023/BB180/Inhalt/di.2.a.1.pdf (publisher version; local library/detail-detectability-ct-hole-phantoms_ewert_2023.txt)
+- found: 2026-11-11 WebSearch (same query as above)
+- areas: P0-09, P0-07
+- summary: Authors from an IQI maker, two CT vendors and a CT service company predict the visibility limit of small round
+  indications in CT slices from the intersection of the contrast-detail diagram (CDF combined with MTF) with the MTF, scaled by a
+  physiological factor. Test phantoms: cylinders for MTF ("Phantom A") and aluminium hole discs (40 mm diameter, drilled holes
+  50–250 µm; "Phantom B") for monitoring detail-contrast sensitivity; a round robin with these discs; hole-group plates
+  ("Phantom B2") planned. The procedure is said to be described in an ASTM standard and in DGZfP guideline D7 (neither read).
+- concepts: Detail-Erkennbarkeit (detail detectability), Kontrast-Detail-Diagramm CDD, Contrast Discrimination Function CDF, MTF,
+  physiologischer Faktor c, Formfaktor (cylinder holes vs pores), Lochtestscheiben (hole test discs), Ringversuch (round robin).
+- materials/conditions: aluminium discs with 50–250 µm holes; beam-hardening reduces detectability (as stated).
+- reported-results: detectability limit depends on ray path length and indication shape; slide-level detail only.
+- stated-limitations: slide format; numbers per system not tabulated in the text.
+- follow-up: P0-07 holds ASTM E3505-25 and E1695 by designation; DGZfP-Richtlinie D7 (designation only, not seen).
+
+### iso-tc213-wg10-ct-artefact-debate_balsamo_2023
+- cite: Balsamo, A. (2023). Riunione della ISO/TC213 Dimensional and Geometrical Product Specification and Verification, Londra (GB), 2023-02-27/03-10 [Report on the ISO/TC 213 meeting, London 2023]. PROBING (newsletter of Associazione CMM Club Italia) 30:18–28. IRIS INRiM hdl:11696/77499
+- title-orig: Riunione della ISO/TC213 Dimensional and Geometrical Product Specification and Verification
+- lang: it
+- type: report
+- tier: T3
+- copyright: OL:CC (repository record states "Licenza: Creative Commons", variant not given)
+- read-copy: https://iris.inrim.it/retrieve/af68a4f0-9590-41a8-9a53-b64bff0abc35/2023-07%20Probing%2030%20-%20ISO-TC%20213%20Londra%202023-02.03.pdf (publisher version in INRiM repository; local library/iso-tc213-wg10-ct-artefact-debate_balsamo_2023.txt)
+- found: 2026-11-11 WebSearch "tesi tomografia computerizzata metrologia dimensionale campione di riferimento oggetto di riferimento sfere taratura"
+- areas: P0-09, P0-07
+- summary: INRiM's report on ISO/TC 213 WG 10 (CMMs) states that ISO/DIS 10360-11 was abandoned after twelve years for lack of
+  consensus, mainly over which test artefacts to use, and a new ISO TS on CT was started (NMIJ and PTB project leaders).
+  The two reasons given: CT error sources are not settled enough to agree which tests reveal them, and countries push their own approaches.
+  WG 10 then reviewed the proposed artefact types with a Pugh matrix: sphere forest (parallel stylus shafts on a base, sphere-centre
+  coordinates as measurands), ball plate, cylinder with spheres, and one further recently proposed design (not recorded here, see
+  P0-09 excluded.md). The open question is whether to prescribe one artefact type for comparability or to
+  set design criteria and leave the choice free; an experimental comparison of artefacts on the same CT was proposed but needs
+  shared artefacts and many systems. Also reports ISO/PWI TR 11335 on structural resolution (PSB vs CEB methods) and
+  ISO/CD TS 15530-2 (multiple orientations with calibrated simple standards).
+- concepts: foresta di sfere (sphere forest), piatto con sfere (ball plate), cilindro con sfere (cylinder with spheres), matrice di Pugh (Pugh matrix), PSB (profile-based spectral) and CEB (curve-edge-based)
+  structural-resolution methods, specifica tecnica (TS).
+- stated-limitations: meeting report, no data.
+- follow-up: P0-07 (ISO 10360-11 status, ISO TS on CT, ISO/PWI TR 11335).
+
+### ct-traceability-dimensional-metrology-thesis_horvaticnovak_2018
+- cite: Horvatić Novak, A. (2018). Uspostavljanje sljedivosti kod računalne tomografije u dimenzionalnom mjeriteljstvu [Establishing traceability of computed tomography in dimensional metrology]. PhD thesis, University of Zagreb, Faculty of Mechanical Engineering and Naval Architecture (FSB) (supervisor B. Runje).
+- title-orig: Uspostavljanje sljedivosti kod računalne tomografije u dimenzionalnom mjeriteljstvu
+- lang: hr
+- type: thesis-phd
+- tier: T2
+- copyright: FR
+- read-copy: https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/newsboard/372/29122/Novak_AH_Doktorski_rad.pdf (thesis as posted on the faculty website for the public defence; local library/ct-traceability-dimensional-metrology-thesis_horvaticnovak_2018.txt); the repository copy (repozitorij.fsb.unizg.hr fsb:5802) is behind a robot check
+- found: 2026-11-11 WebSearch "\"Reference objects for error correction in CT dimensional measurement\" Horvatić Novak Runje"
+- areas: P0-09, P0-06, P0-07
+- summary: Croatian thesis linked to the national dimensional laboratory at FSB. Chapter 3 surveys existing CT reference objects by purpose
+  (voxel-size correction with ruby spheres, grey-value threshold determination, others) and by geometry, and the reference
+  objects used in the CT Audit and CIA-CT comparisons. From the gaps found it proposes a new reference object following
+  VDI/VDE 2630-1.3: 13 spheres on CFRP rods along the three axes — a central zirconia ceramic sphere, a first ring of ruby
+  spheres and an outer ring of smallest aluminium spheres; Al and ruby spheres carry bores; sphere diameters scale 1 : 1.5 : 2
+  (Al : ruby : ceramic) and rod lengths are equal. Experimental chapters study projections, magnification, beam-hardening
+  correction, positioning, noise reduction and roughness on Al and polymer cylinders against a tactile CMM; uncertainty is
+  evaluated by virtual CT plus Monte Carlo (JCGM 101) and by the ISO 15530-3 / VDI/VDE 2630-2.1 substitution method.
+- concepts: referentni predmet (reference object), korekcija veličine voksela (voxel-size correction), granična vrijednost sive skale (grey-value threshold),
+  sljedivost (traceability), mjerna nesigurnost (measurement uncertainty), supstitucijska metoda; design rules beyond VDI/VDE 2630-1.3:
+  threshold-independent features, penetrable material for available power, temporally stable material, whole object visible at high
+  magnification, low-attenuation fixtures that do not disturb the grey-value histogram.
+- inputs/outputs: CMM reference values -> CT deviations -> uncertainty budgets; proposed artefact design with material table.
+- materials/conditions: material table for Al alloy (2.70–2.84 g/cm3, CTE 21.8–26.1e-6/K), ruby (3.92–4.00 g/cm3, CTE 8.7–9.1e-6/K),
+  zirconia (6.00–6.13 g/cm3, CTE 9.8–10.2e-6/K), CFRP (1.55–1.58 g/cm3, CTE -0.4 to 0.2e-6/K) from an online database; 225 W class sources assumed.
+- reported-results: expanded uncertainties (k = 2) 16–52 µm by virtual CT + MCS and 6–34 µm by substitution, depending on the
+  characteristic, validated with En numbers (as stated for the Al and polymer cylinders).
+- stated-limitations: no existing reference object removes all systematic errors in general; the proposed object is a design proposal in the thesis.
+- implementations-mentioned: aRTist (virtual CT) used for the simulation-based uncertainty.
+- follow-up: Horvatić Novak, Runje, Samardžić, Maglić (2021) Tehnički vjesnik 28(5):1735–1741, doi:10.17559/tv-20200731144524 (blocked:BW, journal version);
+  Horvatić Novak, Runje, Medić (2019) MTSM 2019 Split, pp. 73–76 (not found readable).
+
+
+### am-microdefect-ct-sensitivity-test-block_meng_2024
+- cite: Meng, J.; Xiao, P. (2024). 一种金属增材结构中微缺陷的工业CT检测灵敏度验证方法 [A sensitivity verification method of industrial CT detection for micro-defects in metal additive manufacturing structures]. 宇航材料工艺 (Aerospace Materials & Technology) 54(6):91–97. doi:10.12044/j.issn.1007-2330.2024.06.013
+- title-orig: 一种金属增材结构中微缺陷的工业CT检测灵敏度验证方法
+- lang: zh
+- type: journal
+- tier: T2
+- copyright: unknown (abstract read)
+- read-copy: https://search.napstic.cn/literature/periodical/010yhclgy202406014 (abstract page only)
+- found: 2026-11-11 WebSearch "增材制造 孔隙 缺陷 标准样件 工业CT 检测 尺寸 精度 验证 人工缺陷 参考块"
+- areas: P0-09, P0-10
+- summary: An aircraft manufacturer's group designs an assembled test block containing a reference specimen with micro-defects, placed in
+  the region of interest of metal AM parts, to verify CT detection sensitivity there. With it they map how detectability changes with
+  geometric magnification and with eccentric distance from the rotation axis.
+- concepts: 组装式试块 (assembled test block), 参考标样 (reference specimen), 检测灵敏度 (detection sensitivity), 几何放大倍数 (magnification), 偏心距离 (eccentricity).
+- reported-results: smallest undetectable defect size grows as magnification falls and eccentricity grows; detectability and identification accuracy fall (qualitative in the abstract).
+- stated-limitations: abstract only; dimensions, alloy and defect sizes not seen.
+
+### am-small-defects-microct-metallography_tu_2024
+- cite: Tu, W.; Wang, W.; Chen, J.; Huang, Y.; Jin, C.; Wei, Q. (2024). 增材制造小缺陷的显微CT检测 [Micro-CT detection of small defects in additive manufacturing]. 无损检测 (Nondestructive Testing) 46(5):50–55, 61. doi:10.11973/wsjc202405010
+- title-orig: 增材制造小缺陷的显微CT检测
+- lang: zh
+- type: journal
+- tier: T2
+- copyright: OL:CC-BY-3.0 (journal licence as recorded by P0-07 for this journal; full text host unreachable)
+- read-copy: https://search.napstic.cn/literature/periodical/010wsjc202405010 (abstract page only; wsjc.mat-test.com timed out)
+- found: 2026-11-11 WebSearch (same query as above)
+- areas: P0-09, P0-10
+- summary: An aerospace precision-machinery institute builds two groups of metal AM specimens with designed artificial defects of two
+  types and checks micro-CT defect detection and sizing against destructive metallographic sections (the reference route).
+- concepts: 人工缺陷 (artificial defects), 缺陷试件 (defect specimens), 金相解剖 (metallographic sectioning as reference), 部分体积效应 (partial-volume effect).
+- reported-results: at 5 µm voxel size, artificial defects of 20 µm were detected; CT and metallography sizes differ by less than 10 µm;
+  smaller defects show larger sizing errors attributed to partial volume (as stated).
+- stated-limitations: abstract only; alloy and defect geometries not seen.
+
+### aviation-slm-reference-test-blocks-ct_cong_2024
+- cite: Cong, L.; Zou, Y.; Su, D.; Sun, Y.; Ji, Y. (2024). 航空增材SLM制件对比试块的代表性研究 [Representativeness of reference test blocks for aviation additive SLM parts]. 无损检测 (Nondestructive Testing) 46(8):1–6. doi:10.11973/wsjc202408001
+- title-orig: 航空增材SLM制件对比试块的代表性研究
+- lang: zh
+- type: journal
+- tier: T2
+- copyright: OL:CC-BY-3.0 (journal licence as recorded by P0-07 for this journal; full text host unreachable)
+- read-copy: https://search.napstic.cn/literature/periodical/010wsjc202408001 (abstract page only)
+- found: 2026-11-11 WebSearch (same query as above)
+- areas: P0-09, P0-10
+- summary: Tests how representative CT reference (comparison) test blocks for aviation SLM parts are by varying defect form (blind vs
+  through holes), defect location, cylindrical surface roughness of the block and the way the block matrix is made.
+- concepts: 对比试块 (reference/comparison test block), 代表性 (representativeness), 盲孔/通孔 (blind/through holes), 环形伪影 (ring artefacts), 柱面粗糙度 (surface roughness).
+- reported-results: through holes easier to detect than blind holes; location of same-size holes had no clear effect on detection, but
+  holes near the centre were more affected by ring artefacts; roughness and matrix forming method had no clear effect (qualitative, as stated).
+- stated-limitations: abstract only; dimensions and alloy not seen.
+
+### ct-spatial-resolution-test-card-6mev_xiao_2024
+- cite: Xiao, T.; Gao, D.; Dong, H.; Wang, H.; Chen, X. (2024). 工业CT空间分辨力测试卡设计及测试方法研究 [Design and test method of an industrial CT spatial-resolution test card]. 无损探伤 (Nondestructive Testing, ISSN 1671-4423) 48(1):6–11.
+- title-orig: 工业CT空间分辨力测试卡设计及测试方法研究
+- lang: zh
+- type: journal
+- tier: T2
+- copyright: unknown (abstract read)
+- read-copy: https://search.napstic.cn/literature/periodical/010wsts202401002 (abstract page only)
+- found: 2026-11-11 WebSearch "高能工业CT 加速器 标准试块 对比试块 空间分辨率 密度分辨率 测试卡 钢"
+- areas: P0-09, P0-07, P0-08
+- summary: A testing and certification company group notes that no unified, readily available test card exists for CT spatial resolution,
+  designs a line-pair test card, checks its accuracy by several methods and uses it to verify a 6 MeV (linac) industrial CT.
+- concepts: 空间分辨力测试卡 (spatial-resolution test card), 线对 (line pairs), CT值调制度 R (CT-number modulation), 对比噪声比 CNR, high-energy CT.
+- reported-results: spatial resolution of the 6 MeV system verifiable at 1 LP/mm when line-pair modulation R exceeds 10 % and CNR exceeds 3 (as stated).
+- stated-limitations: abstract only; card material and geometry not seen.
+- follow-up: compare spatial-resolution-mtf-line-pairs-ct_staude_2011 (EN 16016-3 line-pair cylinders on a 12 MeV linac).
+
+### porosity-evaluation-classification-am-xct_holgado_2025
+- cite: Holgado, I.; Ortega, N.; Yagüe-Fabra, J. A.; Plaza, S.; Villarraga-Gómez, H. (2025). Metrological evaluation and classification of porosity in metal additive manufacturing using X-ray computed tomography. Materials & Design 254:114057. doi:10.1016/j.matdes.2025.114057
+- lang: en
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://zaguan.unizar.es/record/161775/files/texto_completo.pdf (publisher version in the Zaragoza repository; local library/porosity-evaluation-classification-am-xct_holgado_2025.txt)
+- found: 2026-11-11 via the Spanish sweep: Congreso Español de Metrología 2022 abstract R132 (Holgado, Ortega, Yagüe-Fabra, Villarraga-Gómez, "Metrología dimensional para la evaluación de la calidad interna de piezas de aluminio mediante tomografía computarizada") -> Crossref -> OpenAlex OA location
+- areas: P0-09, P0-10
+- summary: CFAA (UPV/EHU) with Zaragoza (and a co-author employed by a CT vendor) build a "Modular Volumetric Artefact" holding real
+  PBF-LB porosity: a 3 mm thick AlSi10Mg AM plate made with over-melting parameters (about 40 % above recommended energy density)
+  is clamped between two precision-machined AlSi10Mg half-cylinders (Ø30 mm and Ø50 mm versions, 60 mm long) so the pores sit at a
+  known cumulative material thickness; the plate is cut by wire EDM (recast layer below 8 µm) and can be taken out so that ten pores
+  are calibrated optically (diameter, circularity, centre coordinates) by an accredited lab. Eight grade-5 Al2O3 spheres (4 mm) glued in
+  milled seats give the scale-factor correction; their distances are calibrated on a multi-sensor micro-CMM. The artefact then serves the
+  ISO 15530-3 / VDI/VDE 2630-2.1 substitution method for a nozzle-like AM test object of matching thicknesses; over- and under-melting pores
+  in the test object are then classified.
+- concepts: Modular Volumetric Artefact / material measure with real porosity, substitution method for pores, cumulative thickness,
+  over-melting (keyhole) vs under-melting (lack-of-fusion) pores, scale-factor correction with glued Al2O3 spheres, dismountable internal-feature calibration.
+- inputs/outputs: calibrated pore diameters/circularities and sphere distances -> XCT bias and expanded uncertainty per pore -> classification of pores in a real part.
+- materials/conditions: AlSi10Mg (CTE about 23.8–23.9 µm/(m·°C) as used); pores mostly 0.2–0.3 mm; pore calibration U = 0.005 mm (k = 2, 1.68–2.45 % relative);
+  scale-factor standard uncertainty at most 0.04 µm; high-resolution check at 5 µm voxel.
+- reported-results: expanded uncertainties dominated by XCT repeatability; for pores larger than five voxels all compared segmentation
+  methods gave consistent results with systematic errors around one voxel; classification of over- vs under-melting pores above 95 % accuracy (as stated).
+- stated-limitations: shown for AlSi10Mg only; transfer to high-density alloys needs scan and analysis changes and further study; defects deliberately induced.
+- implementations-mentioned: three commercial porosity-analysis modules compared (names recorded as fact only; internals not recorded, § 4.3).
+- follow-up: Chahid et al. AlSi10Mg artefact and Staude et al. aluminium artefact (refs [31], [32]); compare porosity-reference-object-xct_hermanek_2016, ct-porosity-reference-object-pbf_bonato_2025.
+
+### polymer-spheres-dimensional-stability-ct-standard_gallardo_2022
+- cite: Gallardo, D.; Díaz-Pérez, L. C.; Albajez, J. A.; Yagüe-Fabra, J. A.; Jiménez, R.; Torralba, M. (2022). Evaluación de la estabilidad dimensional de esferas calibradas poliméricas para su aplicación en un patrón de referencia para tomografía computarizada (CT) [Evaluation of the dimensional stability of calibrated polymer spheres for use in a CT reference standard]. Jornada de Jóvenes Investigadores del I3A vol. 10 (Proceedings of the XI Jornada, 16 June 2022), ISSN 2341-4790, 2 pp.
+- title-orig: Evaluación de la estabilidad dimensional de esferas calibradas poliméricas para su aplicación en un patrón de referencia para tomografía computarizada (CT)
+- lang: es
+- type: conference
+- tier: T3
+- copyright: FR
+- read-copy: https://papiro.unizar.es/ojs/index.php/jji3a/article/download/7047/5829 (publisher version, 2-page extended abstract; local library/polymer-spheres-dimensional-stability-ct-standard_gallardo_2022.txt)
+- found: 2026-11-11 WebSearch "patrón de referencia tomografía computarizada industrial metrología dimensional calibración esferas tesis doctoral"
+- areas: P0-09
+- summary: Zaragoza group tests whether low-cost polymer precision spheres can replace high-grade materials in AM-built CT reference
+  standards. A photopolymer-resin AM base plate carries four groups of four Ø12 mm spheres (PTFE, POM/Delrin, PP, nylon), plus printed
+  spheres and Ø8 mm hollow cylinders; diameters, form and distances are measured by CMM three times before and three times after,
+  and by CT, to see changes over time.
+- concepts: esferas poliméricas calibradas (calibrated polymer spheres), estabilidad dimensional (dimensional stability), patrón de referencia (reference standard),
+  placa base de resina fotopolimerizada (photopolymer base plate), dilatación homogénea (uniform growth of the base plate).
+- materials/conditions: sphere tolerances ±25 µm diameter, ±12 µm form (supplier grade); PTFE, POM, PP, PA spheres; AM resin base.
+- reported-results: distance changes 13.8 µm (CT) and 19.5 µm (CMM) absolute, 0.30 and 0.44 µm/mm relative; diameter changes (CMM after)
+  PTFE 1.64 µm, POM 4.84 µm, PP 2.35 µm, nylon 9.79 µm, printed spheres larger (tens of µm by CT); POM and PP judged the most stable;
+  base plate grows uniformly, so its future change is predictable (as stated; time span not given in the abstract).
+- stated-limitations: short abstract; time span, humidity and temperature history not given.
+- follow-up: reference-standard-xct-macro-micro_albajez_2021 (the multi-geometry standard this feeds); compare polymer-step-gauge-stability_angel_2015 and humidity-length-polymer-parts_gonzalezmadruga_2016.

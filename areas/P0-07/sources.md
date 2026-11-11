@@ -503,28 +503,39 @@ Note: the JSA webdesk preview PDFs (official free previews) were in maintenance 
 and from the NITE JCSS guidance, which cites the JIS titles. Retry previews after JSA reopens (announced for 2026-11-11).
 
 ### jis-b-7440-11-ct-cms-acceptance_jsa_2024
-- cite: JIS B 7440-11:2024 製品の幾何特性仕様（GPS）－座標測定システム（CMS）の受入検査及び定期検査－第11部：X線CTの原理を用いた座標測定システム / Geometrical product specifications (GPS) — Acceptance and reverification tests for coordinate measuring systems (CMS) — Part 11: CMSs using the principle of X-ray CT (established 2024-03-21 (Reiwa 6); competent minister: METI, Industrial Science and Technology Policy and Environment Bureau, International Standardization Division; published by JSA; status: current)
+- cite: JIS B 7440-11:2024 製品の幾何特性仕様（GPS）－座標測定システム（CMS）の受入検査及び定期検査－第11部：X線CTの原理を用いた座標測定システム / Geometrical product specifications (GPS) — Acceptance and reverification tests for coordinate measuring systems (CMS) — Part 11: CMSs using the principle of X-ray computed tomography (CT) (established 2024-03-21 (Reiwa 6); competent minister: METI, Industrial Science and Technology Policy and Environment Bureau, International Standardization Division; drafted and deliberated by JSA as accredited standards developing organisation (基本分野産業標準作成委員会); published by JSA; status: current)
 - title-orig: 製品の幾何特性仕様（GPS）－座標測定システム（CMS）の受入検査及び定期検査－第11部：X線CTの原理を用いた座標測定システム
 - lang: ja
-- copyright: PW
-- scope: National Japanese acceptance and reverification test for CT-based coordinate measuring systems, the CT part of the JIS B 7440 series
-  (Japanese counterpart of ISO 10360). Whether it is a modified adoption of ISO/DIS 10360-11 (deleted at ISO in 2022) or an independent text was not determinable
-  from public pages; the series is stated by AIST authors to track ISO/TC 213 WG 10 work. The NITE JCSS guidance uses its term 空間長さ測定 (volumetric length measurement).
-- governs: CT-CMS acceptance tests in Japan; referenced by the JCSS calibration programme for coordinate measuring machines (jcss-technical-guidance-cmm-jct20113_nite_2026).
-- related: iso-dis-10360-11-preview_iso_2021; JIS B 7440-13:2024 (optical 3D CMS, established the same day); JIS B 7442:2013 (CT vocabulary).
-- source-of-info: https://webdesk.jsa.or.jp/preview/pre_jis_b_07440_011_000_2024_j_ed10_ch.pdf (preview; unreachable 2026-11-08, details via search snippet) ; library/jcss-technical-guidance-cmm-jct20113_nite_2026.txt
-- purchase: JSA webdesk; price not checked (store in maintenance).
+- copyright: PW (full text); the free JSA preview (cover, committee page, contents, foreword, introduction and clause 1) is FR, with the usual notice forbidding unauthorised reproduction and reprinting
+- scope: (from the 2026-11-11 preview, paraphrased) The introduction states that ISO/DIS 10360-11 was issued as a DIS but the ISO project was withdrawn without publication,
+  and that this JIS was established as an independent Japanese standard (日本独自に制定) using ISO/DIS 10360-11 as reference. It is treated as a GPS general standard (JIS B 0661),
+  affects chain link F for size, distance, form, orientation, location and run-out, applies JIS B 0024 principles and the default decision rule of JIS B 0641-1 (ISO 14253-1 counterpart).
+  Two technical aims: (a) test of form and size errors measured on spheres; (b) test of the indication error of calibrated test lengths; the stated benefit is direct traceability of
+  results to the metre. Clause 1: acceptance tests verify that a CT-based CMS meets the manufacturer's specification; reverification tests let the user check it periodically.
+  Contents (from the table of contents): 5 requirements for metrological characteristics — 5.1 environmental conditions, 5.2 operating conditions, 5.3 probing form error (100 %),
+  5.4 probing form error (95 %), 5.5 probing size error, 5.6 volumetric length measurement error (空間長さ測定誤差); 6 acceptance and reverification tests (6.2 probing error, 6.3 length
+  measurement error); 7 conformity with specification (7.1 acceptance, 7.2 reverification); 8 application examples (8.1 acceptance test, 8.2 reverification test, 8.3 interim check 中間点検);
+  9 indication in product documentation and data sheets; Annex A (informative) test standards (reference artefacts) for evaluating the volumetric length measurement error;
+  Annex B (informative) GPS matrix model; explanatory commentary (解説) from p. 17. The full text is about 20 pages plus commentary.
+  Differences from the ISO DIS layout visible in the contents: both 100 % and 95 % probing form errors are named as separate characteristics; no separate clause titles for material classes,
+  obstructive bodies or pre-knowledge qualifiers appear in the contents (whether they are inside clauses 5–6 is not visible in the preview).
+- governs: CT-CMS acceptance tests, reverification tests and interim checks in Japan; referenced by the JCSS calibration programme for coordinate measuring machines (jcss-technical-guidance-cmm-jct20113_nite_2026).
+- related: iso-dis-10360-11-preview_iso_2021 (reference document); JIS B 7440 series (= ISO 10360 series); JIS B 0641-1; JIS B 0024; JIS B 0661; JIS B 7440-13:2024 (optical 3D CMS, established the same day); JIS B 7442:2013 (CT vocabulary).
+- source-of-info: https://webdesk.jsa.or.jp/preview/pre_jis_b_07440_011_000_2024_j_ed10_ch.pdf (free preview, 5 pages, read 2026-11-11; robots.txt disallows only /pdf/preview/); library/jis-b-7440-11-ct-cms-acceptance_jsa_2024.txt
+- purchase: JSA webdesk; price not checked.
 
 ### jis-b-7442-industrial-xct-vocabulary_jsa_2013
-- cite: JIS B 7442:2013 産業用X線CT装置－用語 / Industrial X-ray CT equipment — Vocabulary (established 2013-11-20; draft prepared by AIST; status: current per listing)
+- cite: JIS B 7442:2013 産業用X線CT装置－用語 / Industrial X-ray CT systems — Vocabulary (established 2013-11-20 (Heisei 25); draft by AIST; deliberated by JISC Standards Board, machine elements technical committee; published by JSA; status: current per listing)
 - title-orig: 産業用X線CT装置－用語
 - lang: ja
-- copyright: PW
-- scope: Japanese vocabulary standard for industrial X-ray CT equipment (from title; content not seen).
+- copyright: PW (full text); free JSA preview (5 pages) FR with the usual reproduction notice
+- scope: (from the 2026-11-11 preview) Main terms and definitions for industrial X-ray CT equipment and its applications, with English equivalents given for reference.
+  Terms are classified and numbered in four digits: a) common and general terms — 1) radiation and CT general terms (0001–), 2) CT performance terms (0101–);
+  b) source terms (1001–); c) detector terms (2001–); d) scanning terms (3001–); e) reconstruction terms (4001–); f) display and analysis terms (5001–); g) artefact terms (6001–).
+  The full text has the terms on pp. 1–22, a commentary (解説) on p. 23 and an index on p. 26. The individual terms are not in the preview.
 - governs: Japanese terminology for industrial CT (counterpart of ISO 15708-1 and VDI/VDE 2630-1.1).
-- source-of-info: https://webdesk.jsa.or.jp/preview/pre_jis_b_07442_000_000_2013_j_ed10_ch.pdf (preview; unreachable 2026-11-08)
+- source-of-info: https://webdesk.jsa.or.jp/preview/pre_jis_b_07442_000_000_2013_j_ed10_ch.pdf (free preview, read 2026-11-11); library/jis-b-7442-industrial-xct-vocabulary_jsa_2013.txt
 - purchase: JSA; price not checked.
-
 
 ### xct-measurement-performance_matsuzaki_2022
 - cite: Matsuzaki, K. (2022). X線CTの計測性能 [Introduction of the measurement performance of X-ray CT]. 精密工学会誌 (Journal of the Japan Society for Precision Engineering) 88(12):879-882. doi:10.2493/jjspe.88.879
@@ -1124,3 +1135,153 @@ ISO/ASTM TS 52930:2021 (IQ/OQ/PQ of PBF-LB equipment), ISO/ASTM 52941:2020 (acce
 - reported-results: stable metal and polymer walls down to 5 µm (50 µm high) were made; 2PP walls stable at aspect ratios up to about 1:5–1:10 (as stated); hole designs limited to about 50 µm and affected by beam hardening.
 - stated-limitations: manufacturing small features in a usable volume remains hard; metal printing at these scales immature.
 - follow-up: JIMA-C006-R:2006 (Japan Inspection Instruments Manufacturers' Association; designation only); ISO 19232-1; ISO 17636-2.
+
+## Language-sweep additions (2026-11-11)
+
+### ct-defect-size-uncertainty_song_2023
+- cite: Song, F.; Zhang, Y. (2023). 工业CT系统检测过程中缺欠尺寸的测量不确定度 [Measurement uncertainty of defect (missing) dimensions in the detection process of industrial CT systems]. 无损检测 (Nondestructive Testing) 45(2):44-47. doi:10.11973/wsjc202302009
+- title-orig: 工业CT系统检测过程中缺欠尺寸的测量不确定度
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-3.0 (dc.rights on the article page)
+- read-copy: https://wsjc.mat-test.com/cn/article/pdf/preview/10.11973/wsjc202302009.pdf (publisher version; text layer partly garbled)
+- found: 2026-11-11 WebSearch "GB/T 37158 工业CT 尺寸测量 标准" (also a P0-09 lead)
+- areas: P0-07, P0-06, P0-10
+- summary (translated, paraphrased): Authors from a Shanghai materials institute working on proficiency testing and standardisation build a GUM (JJF 1059.1-2012) budget
+  for measuring internal-defect size with an NDT CT system, using a calibrated aluminium cylinder with a drilled long transverse hole as a calibrated "defect".
+  Model: measured size = nominal + corrections for measurement process, detector pixel size, system spatial resolution, density resolution, dynamic error, calibration of the test piece,
+  temperature and systematic error (bias = mean minus calibrated value); all sensitivity coefficients 1. Notes that no international standard for CT metrological characteristics
+  was formally published and cites VDI/VDE 2630 as the German reference; MCM (JJF 1059.2) named as the alternative.
+- inputs/outputs: 10 repeated measurements of one defect (diameter and length, ISO-50 % threshold surface), calibration certificate of the test piece, manufacturer's resolution figures → expanded uncertainty.
+- materials/conditions: aluminium alloy cylinder Ø80 mm × 30 mm with a Ø1.5 mm × 8 mm hole; 300 kV microfocus source; 3072 × 3072 flat panel, 139 µm pixels; temperature ±2 °C uniform.
+- reported-results: largest contributors stated as measurement process, detector pixel size, spatial resolution and systematic error; expanded uncertainty for the defect length about 0.2 mm (k = 2) as stated.
+- stated-limitations: one test piece, one system, one defect geometry; pixel-size and resolution contributions taken as uniform distributions from manufacturer specifications.
+- concepts: 缺欠 (imperfection, defect); 测量不确定度; 空间分辨率 / 密度分辨率 as uncertainty contributors; 已校准试件 (calibrated test piece); 系统误差; 合成标准不确定度; 扩展不确定度.
+- follow-up: GB/T 37158-2018 (maximum detectable steel thickness, see gb-t-industrial-ct-series_sac_2012); P0-06 for GUM-based CT budgets.
+
+### gb-t-ct-standards-iso-adoptions-supplement_sac_2021
+- cite: Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样品 / 第2部分：操作和解释 / 第3部分：验证
+  (Non-destructive testing — Radiation methods for industrial computed tomography — Parts 1–3; issued 2021-12-31, in force 2022-07-01);
+  GB/T 12604.12-2021 无损检测 术语 第12部分：工业射线计算机层析成像检测 (NDT terminology, Part 12: industrial CT; issued 2021-12-31), which replaced GB/T 34365-2017 无损检测 术语 工业计算机层析成像(CT)检测 (issued 2017-09-29, abolished 2022-07-01);
+  GB/T 26593-2011 无损检测仪器 工业用X射线CT装置性能测试方法 (NDT instruments — Test method for performance of industrial X-ray CT equipment; issued 2011-06-16, in force 2011-11-01);
+  GB/T 37158-2018 无损检测 工业计算机层析成像(CT)检测最大可检测钢厚度测试方法 (test method for the maximum detectable steel thickness; issued 2018-12-28);
+  GB/T 37122-2018 CT检测用最大可检测钢厚度测试卡 (test phantom for maximum detectable steel thickness; issued 2018-12-28, in force 2019-07-01). Status: current per listings except GB/T 34365.
+- title-orig: as given in the cite line
+- lang: zh
+- copyright: PW
+- scope: GB/T 41123 is the Chinese adoption of the 2017 ISO 15708 parts 2–4 (part 1 = ISO 15708-2, part 2 = ISO 15708-3 IDT, part 3 = ISO 15708-4 "qualification", given the Chinese title 验证 "verification");
+  GB/T 12604.12 is a modified adoption (MOD) of ISO 15708-1:2017. The adoption relations come from search-result snippets of listing pages and are not confirmed from the standards' forewords.
+  GB/T 26593 (instrument-side, from the ndls.org.cn record): terms, definitions and abbreviations plus test methods for spatial resolution, density resolution, positioning-cursor accuracy,
+  slice-thickness accuracy and CT-value standard deviation; applies to factory inspection and type testing of industrial X-ray CT equipment.
+  GB/T 37158 (from a search snippet of the national catalogue): with a phantom under set spatial-resolution conditions, the outer diameter of the phantom disc at a defined threshold is taken as the
+  maximum detectable steel thickness; GB/T 37122 specifies the matching phantom. The 2018/2021 ISO-based editions postdate the 2012 GB/T series and the 2017 ISO editions have since been revised (ISO 15708-1:2024, -2/-3/-4:2025).
+- governs: NDT-side CT terminology, procedure, qualification and equipment performance tests in China.
+- related: gb-t-industrial-ct-series_sac_2012; iso-15708-1-vocabulary-preview_iso_2024, iso-15708-2-principles-preview_iso_2025, iso-15708-4-qualification-preview_iso_2025, ISO 15708-3 (P0-05);
+  KS B ISO 15708-1 (2018, confirmed 2023, revised 2024-12-27), KS B ISO 15708-3 and -4 (2025-06-26) are the Korean adoptions listed on the same ndls.org.cn ISO 15708-1 page (the -3/-4 dates coincide with the ISO 2025 publication dates and another ndls listing shows only KS B ISO 15708-1 and -2 (2018, confirmed 2023); Korean editions not confirmed from KSSN).
+- source-of-info: https://ndls.org.cn/standard/detail/c3609acfe0b60cd4ffb149b26c5bebcd (GB/T 26593); https://ndls.org.cn/standard/detail/6c3eba8a72df891f66ccee229a81c5eb (GB/T 34365);
+  https://ndls.org.cn/standard/detail/2aee67756c46dd1fb1e65662ada86a2c (ISO 15708-1 page with related GB/T and KS adoptions); search snippets for GB/T 41123 adoption relations (reseller pages not opened)
+- purchase: SAC / China Standards Press; prices not checked.
+
+### ct-spatial-resolution-two-methods_guo_2015
+- cite: Guo, Z.; Ni, P.; Cao, Y.; Qi, Z.; Qiao, R. (2015). 工业CT系统空间分辨率两种测试方法分析与评价 [Analysis and evaluation of two assessment techniques for ICT scanner spatial resolution measurement]. CT理论与应用研究 (CT Theory and Applications) 24(3):393-399. doi:10.15953/j.1004-4140.2015.24.03.08
+- title-orig: 工业CT系统空间分辨率两种测试方法分析与评价
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-3.0 (dc.rights on the article page)
+- read-copy: https://www.cttacn.org.cn/cn/article/pdf/preview/10.15953/j.1004-4140.2015.24.03.08.pdf (publisher version)
+- found: 2026-11-11 WebSearch "郭智敏 工业CT 空间分辨力 测试方法 比较" (lead from the snowball gap list)
+- areas: P0-07, P0-09
+- summary (translated, paraphrased): Compares the two spatial-resolution tests used for acceptance of industrial CT systems in China: the line-pair gauge method of GJB 5312-2004 and GB/T 29069-2012
+  (modulation per line-pair group from actual vs effective contrast) and the disc (edge) method in the style of ASTM E1695 as described in the literature (edge response → PSF → MTF),
+  implemented by the authors in their own software. Both were applied with the same settings on three systems (a 450 kV X-ray CT and two 6 MV linac CTs).
+  The line-pair results are higher than the disc MTF, strongly at low frequency; the authors explain part of the gap by square-wave versus sine-wave modulation (fundamental 4/π ≈ 1.27).
+- concepts: 空间分辨率 (spatial resolution); 圆盘法 (disc method, edge-response MTF); 线对卡法 (line-pair gauge method); 调制度 (modulation); 有效对比度; 边界响应函数 ERF; 点扩展函数 PSF; 调制传递函数 MTF; 塞规片 (feeler-gauge leaves as line-pair gauge).
+- materials/conditions: aluminium disc phantom; line-pair gauge made of metrologically checked feeler gauges (1.0–5.0 lp/mm groups); 400 kV, 2 mA, 0.25 mm slice; 6 MV, 1–2 mm slices; 512–4096 matrices.
+- reported-results: ratio of line-pair to disc modulation close to the 1.27 square-wave factor at higher frequencies (deviation a few %), far above it at the lowest frequency (deviation 30 % to 451 % depending on system), as stated in Table 2.
+- stated-limitations: three systems only; results depend on software implementation and method design, as the authors state.
+- follow-up: GJB 5312-2004 (gjb-industrial-ct-standards_gjb_2004); GB/T 29069-2012; Zhang Chaozong 2007 (技术参数对性能指标的影响, 无损检测 29(1):48-52).
+
+### xray-microtomography-metrology-comparison_budis_2013
+- cite: Budiš, M. (2013). Srovnání možností uplatnění rentgenové mikrotomografie v metrologii s konvenčními přístupy [Comparison of X-ray microtomography possibilities of application in metrology with conventional approaches]. Master's thesis, Brno University of Technology (VUT), Faculty of Mechanical Engineering. hdl:11012/24726 (NUSL: nusl-230768)
+- title-orig: Srovnání možností uplatnění rentgenové mikrotomografie v metrologii s konvenčními přístupy
+- lang: cs
+- type: thesis-msc
+- tier: T3
+- copyright: FR (dc.rights: standard licence agreement, full-text access without restriction)
+- read-copy: https://dspace.vut.cz/server/api/core/bitstreams/3e65de23-76ca-4fe0-b3e3-f1ebefae53ce/content (thesis repository, 81 pages)
+- found: 2026-11-11 NUSL record page invenio.nusl.cz/record/230768 (lead from P0-05 language sweep)
+- areas: P0-07, P0-06, P0-09
+- summary (translated, paraphrased): A laboratory-level "calibration" of a micro-CT station for length measurement, framed with Czech metrology terminology (TNI 01 0115:2009, the Czech VIM-based vocabulary)
+  and ČSN ISO 5725-1/-4 trueness (bias) and precision. Three CFRP-rod ball bars with two ruby spheres each (nominal 100, 40 and 4 mm, CMM-calibrated, U = 1–2 µm, k = 2)
+  are scanned at magnifications scaled to their size (2.88, 7.2, 72; pixel 71.4, 27.8 and 2.8 µm), five repeats each. Bias and standard deviation of the mean are fitted as functions
+  of pixel size to give an instrument uncertainty (přístrojová nejistota) usable for any resolution setting in the calibrated range, combined with type B contributions in a spreadsheet;
+  the thesis also compares micro-CT with CMM measurement capabilities and measures two industrial parts. No CT-specific standard (VDI/VDE 2630, ISO 10360) is applied.
+- concepts: přístrojová nejistota (instrument uncertainty); strannost (bias); správnost/pravdivost (trueness); shodnost/preciznost (precision); etalon / pracovní etalon (measurement standard / working standard);
+  konvenční hodnota (conventional value); kalibrační list (calibration certificate); bezpečnostní faktor for few repeats; TNI 01 0115; ČSN ISO 5725.
+- materials/conditions: ball bars of CFRP and ruby; temperature 21.8–22.5 °C; the calibration certificates state a zero CTE for the bars, which the author treats as "expansion neglected".
+- reported-results: bias and dispersion both grow as magnification falls (larger pixels), as stated; n = 5 repeats only.
+- stated-limitations: only five repeats per standard because of laboratory load; one instrument; sphere-distance only.
+- follow-up: TNI 01 0115:2009; ČSN ISO 5725-1/-4.
+
+### ct-accuracy-test-gauges_kowaluk_2015
+- cite: Kowaluk, T.; Ratajczyk, E. (2015). Wzorce do badania dokładności przemysłowych tomografów komputerowych i przykłady ich zastosowania [Gauges for accuracy tests of industrial CT scanners and examples of their application]. Mechanik 88(4):291-296. doi:10.17814/mechanik.2015.4.156
+- title-orig: Wzorce do badania dokładności przemysłowych tomografów komputerowych i przykłady ich zastosowania
+- lang: pl
+- type: journal
+- tier: T1
+- copyright: FR (publisher PDF free on mechanik.media.pl; no licence statement seen)
+- read-copy: https://www.mechanik.media.pl/pliki/do_pobrania/artykuly/18/k25-30.pdf (publisher version)
+- found: 2026-11-11 WebSearch "tomografia komputerowa metrologia współrzędnościowa sprawdzanie dokładności tomografu wzorzec błąd pomiaru długości artykuł"
+- areas: P0-07, P0-09
+- summary (translated, paraphrased): Warsaw University of Technology authors apply the VDI/VDE 2630-1.3 parameter set to a laboratory metrology CT: length measurement error E with ball-stylus gauges
+  (in-house 13- and 16-sphere gauges giving 78 and 120 reference distances, grouped in six distance series; and a vendor 22-stylus check gauge used for the test), and the material/geometry-dependent
+  parameters GS (diameter error), GF (form error of a circular section) and GG (straightness of a bore axis) with an in-house aluminium stepped cylinder (seven steps 40 to 10 mm, 5 mm through-bore,
+  CMM-calibrated). Notes that gauge blocks are limited to ~30 mm because the beam crosses the whole block, while sphere-based gauges avoid that penetration limit.
+- concepts: błąd pomiaru długości E (length measurement error); błąd skanowania PF, PS (probing form/size error); parametry wymiarowo-materiałowe GS, GF, GG (material/geometry-dependent errors); rozdzielczość Dg;
+  pomiar „w obrazie” (TS, fan beam / 2D) vs „na obrazie” (TT, cone beam / 3D); MPE_E = ±(A + L/K); wzorzec kulowy / stopniowy stożek cylindryczny (stepped cylinder cone).
+- materials/conditions: 130 kV / 39 W microfocus system, 1536 × 1920 detector (127 µm pixels); magnification 2.86; three repeats; stepped cone measured ten times per diameter.
+- reported-results: all length-error series within the manufacturer's MPE (4.5 + L/100) µm, deviations ≤ 1.8 µm, as stated; GS from −11 to −22 µm for outer diameters and about −1 µm to > 0.1 mm for inner diameters
+  (the largest attributed to a damaged bore); GG = 0.057 mm, as stated.
+- stated-limitations: one system; one damaged reference bore; uncertainty formulas given for GS and GG only.
+- follow-up: Kowaluk, Ratajczyk, Rak (2013) PAK 59(5) repeatability on a training cube (BazTech, captcha); ct-accuracy-verification-methods_ratajczyk_2016.
+
+### ct-accuracy-verification-methods_ratajczyk_2016
+- cite: Ratajczyk, E.; Kowaluk, T. (2016). Metody sprawdzania dokładności przemysłowych tomografów komputerowych [Methods of accuracy verification of industrial CT scanners]. Mechanik 89(11):1654-1659. doi:10.17814/mechanik.2016.11.478
+- title-orig: Metody sprawdzania dokładności przemysłowych tomografów komputerowych
+- lang: pl
+- type: journal
+- tier: T1
+- copyright: FR (publisher PDF free on mechanik.media.pl; no licence statement seen)
+- read-copy: https://www.mechanik.media.pl/pliki/do_pobrania/artykuly/22/478.pdf (publisher version)
+- found: 2026-11-11 WebSearch "bibliotekanauki.pl Kowaluk tomograf komputerowy sprawdzanie dokładności METROTOM wzorzec"
+- areas: P0-07
+- summary (translated, paraphrased): Polish-language account of the CT acceptance-test parameters in VDI/VDE 2630-1.3 and of an ISO 10360-11 project draft as it stood around 2016 (cited as "ISO CT 10360-11").
+  The draft described differs from the 2021 DIS (iso-dis-10360-11-preview_iso_2021): it names two measuring modes — stationary "in-image" (St, no stitching/registration of partial images) and
+  translational "on-image" (Tr) — with symbols such as P_Form.Sph.1x25::CT, P_Form.Sph.D95%::CT, P_Size.Sph.1x25::CT, P_Size.Sph.All::CT, E_Bi:Tr:CT, E_Bi:St:CT, E_Uni::CT, and material/geometry-dependent
+  G_S, G_F, G_G (with Tr/St variants) from a stepped cylinder. Length test per the draft as reported: seven spatial directions (four required, position 1 default), five test lengths each measured three times,
+  shortest ≥ 30 mm, longest ≥ 66 % of the volume diagonal, typically 210 length measurements across two measuring-volume sizes; reference-standard form and roughness < 20 % of any P MPE;
+  reference standard CTE > 2 × 10⁻⁶ K⁻¹, otherwise substitute calculation for 8–13 × 10⁻⁶ K⁻¹ or an extra test length (~50 % of the largest) on a standard with such a CTE; material of the standard must be stated;
+  Annex B multi-sphere reference standard usable for both probing and length tests.
+- concepts: tryb stacjonarny „w obrazie” (St) / tryb postępowy „na obrazie” (Tr); błąd próbkowania (probing error); dwukierunkowy / jednokierunkowy błąd pomiaru długości (bidirectional / unidirectional);
+  wzorce referencyjne (reference standards: ball bars, gauge blocks, step gauges, ball plates, hole plates, plates with spherical caps, cubes).
+- stated-limitations: a summary of guideline and draft texts; the draft was later replaced by the 2021 DIS and the ISO project was then abandoned (see digest).
+- follow-up: ISO 10360-11 committee drafts (not public); iso-dis-10360-11-preview_iso_2021; vdi-vde-2630-1-3-iso10360-ct-sensors_vdi_2011.
+
+### industrial-ct-dimensional-calibration-method_zhan_2024
+- cite: Zhan, G.; Yao, Z. (2024). 尺寸测量型工业CT的校准方法研究 [Research on calibration method of industrial CT for dimensional measurement]. 工业计量 (Industrial Metrology) 34(1):20-21, 67. doi:10.13228/j.boyuan.issn1002-1183.2022.0350
+- title-orig: 尺寸测量型工业CT的校准方法研究
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: PW (full text via Wanfang/CNKI; abstract page free)
+- read-copy: https://search.napstic.cn/literature/periodical/010gyjl202401007 (abstract page only)
+- found: 2026-11-11 lead handed over by P0-09 (log line 112); WebSearch "JJF 工业CT 校准规范 地方计量技术规范 尺寸测量 ..."
+- areas: P0-07, P0-09
+- summary (translated, paraphrased, from the abstract only): A municipal metrology institute (Shenzhen) states that the lack of a calibration specification for dimensional industrial CT makes CT results hard to trace,
+  analyses the metrological characteristics of industrial CT for dimensional measurement, and verifies them by experiment with an uncertainty analysis. Funded by the national key R&D programme (2021YFF0600104,
+  a quality-infrastructure project). Characteristics, artefacts and numbers not visible in the abstract.
+- concepts: 尺寸测量型工业CT (dimensional-measurement industrial CT); 校准方法 (calibration method); 计量特性 (metrological characteristics); 溯源 (traceability); 不确定度.
+- stated-limitations: abstract only read.
+- follow-up: full text (Wanfang); a Chinese JJF calibration specification for dimensional CT was still not found in this pass.

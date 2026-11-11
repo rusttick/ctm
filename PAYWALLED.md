@@ -115,7 +115,7 @@ Ranked within this batch; cost is per item. Slovak portal = normy.normoff.gov.sk
 | 4  | ISO 10110-18:2018 (bulk imperfections), IEC 61191-6 (BGA/LGA voids, X-ray method), EN 16296 (thermoplastic welds), EN 10163 (rolled surfaces) | see stores | P0-10 | volumetric or X-ray acceptance schemes; no free alternative |
 | 5  | ISO 14641:2018 electronic archiving (contents list read) | see ISO | P0-11 | no free alternative (CCSDS 652.1-M-3 covers ISO 16919) |
 | 6  | Mancini et al. 2018, compressing micro-CT data, MST 29:044002, doi:10.1088/1361-6501/aaa0fa | publisher | P0-04, P0-11 | only compression overview for micro-CT data |
-| 7  | du Plessis & le Roux 2018 AM round robin, doi:10.1016/j.addma.2018.09.014; Watanabe et al. 2023 NMIJ resin gauge, doi:10.1016/j.precisioneng.2023.06.009 | publisher | P0-07, P0-09 | — |
+| 7  | du Plessis & le Roux 2018 AM round robin, doi:10.1016/j.addma.2018.09.014 | publisher | P0-07, P0-09 | — |
 | 8  | Simmhan 2005 doi:10.1145/1084805.1084812; Freire 2008 doi:10.1109/MCSE.2008.79; Bajaj 2024 doi:10.1007/s10664-023-10399-4 | publisher | P0-11 | classic provenance surveys; taxonomy of unreproducible builds |
 | 9  | Potter et al. 2008 Compos. A doi:10.1016/j.compositesa.2008.04.016 | publisher | P0-10 | composites defect taxonomy |
 | 10 | NADCA Product Specification Standards and Porosity Guidebook; Blondheim 2021 doi:10.1007/s40962-021-00602-x | see NADCA | P0-10 | die-casting porosity acceptance |
