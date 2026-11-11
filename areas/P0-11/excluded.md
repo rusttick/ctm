@@ -10,5 +10,4 @@ https://www.loc.gov/preservation/digital/formats/fdd/fdd000354.shtml | ip-restri
 https://www.loc.gov/preservation/digital/formats/fdd/fdd000017.shtml | ip-restricted | 2026-11-10
 https://www.loc.gov/preservation/digital/formats/fdd/fdd000151.shtml | ip-restricted | 2026-11-10
 https://www.loc.gov/preservation/digital/formats/fdd/fdd000600.shtml | ip-restricted | 2026-11-10
-https://www.loc.gov/preservation/digital/formats/fdd/fdd000599.shtml | ip-restricted (relies on a method whose own specification is excluded in areas/P0-04/excluded.md) | 2026-11-10
-https://www.loc.gov/preservation/digital/formats/fdd/fdd000153.shtml | ip-restricted (relies on a method whose own specification is excluded in areas/P0-04/excluded.md) | 2026-11-10
+https://www.agid.gov.it/sites/agid/files/2024-06/allegato_2_formati_di_file_e_riversamento.pdf | ip-restricted | 2026-11-11

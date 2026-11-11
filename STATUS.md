@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-11)
 
-- Phase 0: in progress; B1–B5 done; B6 running (wave 1 done; wave 2 of 4: P0-04 + P0-11).
+- Phase 0: in progress; B1–B5 done; B6 running (waves 1–2 done; wave 3 of 4: P0-08 + P0-10).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -19,7 +19,7 @@ Phase 0:
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
 - [x] B5 language sweeps: B1 areas
-- [>] B6 language sweeps: B2 areas and P0-12 (wave 1 done; wave 2 running; waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
+- [>] B6 language sweeps: B2 areas and P0-12 (waves 1–2 done; wave 3 running; waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
@@ -60,6 +60,8 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B5    | P0-06 | +31 → 105 | 4      | national guidance near (≈3 %); area no (gap-fill topics) |
 | B6    | P0-07 | +7 → 66 (2 JIS entries rewritten) | 7 | national-language near (≈10 %); remaining gaps blocked |
 | B6    | P0-09 | +19 → 61 | 5 (+1 dup removed) | no (de DGZfP and zh still yield; ko, cs, fr, pl, pt, ja near) |
+| B6    | P0-04 | +13 → 73 | 2       | language sweep near (5–10 %); area no (gap fill) |
+| B6    | P0-11 | +20 → 99 (8 preview/catalogue only) | 1 | language sweep ≈30 % (national standards and archives still add); area no |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -196,7 +198,19 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   P0-09 treated "Dozwolony użytek" (Polish statutory permitted use) as personal-use only (excluded); Balsamo 2023 newsletter "members only" read as distribution, CC licence governs.
 - Manual-download candidates: Takatsuji et al. 2015 (計測と制御 54(10), J-STAGE PDF disallowed), Wohlgemuth 2022 FAU dissertation (human-read only),
   wsjc.mat-test.com CC BY papers (timed out), AIST NMIJ monograph no. 8 (connection refused).
-- B6 wave 2 (P0-04 + P0-11) launched.
+- B6 wave 2 (P0-04 + P0-11) launched; both stopped on the account spend limit, resumed after the reset and finished.
+  Required entries added: RFC 1951 (P0-04), LoC GZIP fdd000599 and PNG fdd000153 (P0-11; stale lines removed from P0-11 `excluded.md`).
+- Wave 2 check: no duplicate entries, no restricted-term mentions (one P0-11 line states the absence of a restriction, allowed by § 4.2), no `.part` files, every PDF has a `.txt`.
+- New access findings: std.samr.gov.cn search, detail pages and catalogue JSON work with curl (better than openstd for GB/T facts); kssn.net search list works;
+  journals.library.ualberta.ca names AI crawlers (not fetched); td-j.ru robots.txt shows defacement text (host looks compromised; not fetched);
+  vufind.lib.tpu.ru and francearchives.gouv.fr serve challenge pages; files.dnb.de does not resolve from the shell (robots.txt read via WebFetch, one nestor PDF fetched just before the check, logged).
+- Pending user decision: ndls.org.cn robots.txt blocks only Bytespider and YisouSpider; P0-04 did not fetch it (Bytespider is an AI-training crawler), P0-07 used it in B1.
+  Orchestrator reading: a block aimed at named third-party crawlers is not an AI-use reservation against all agents; to confirm.
+- Human-read only (for `PAYWALLED.md`): DGZfP Merkblatt ZfP 4.0-01 "DICONDE in der ZfP" (copy-protected, electronic processing reserved).
+  Manual-download candidates: Furukawa 2020 J. JWS 89(4):258 (J-STAGE PDF disallowed); Czech national library LTP book 2023 (server returns HTML).
+- P0-11 excluded the AgID file-formats annex (ip-restricted, whole source); NAK 37 (Korea) tagged FR (no for-profit copying of the text).
+- Cross-area leads from P0-04: GB/T 48559-2026 and JIS Z 3110:2017 → P0-07; GB/T 39591-2020 → P0-05.
+- B6 wave 3 (P0-08 + P0-10) launched.
 
 ## Next steps
 

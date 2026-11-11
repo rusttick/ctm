@@ -1,5 +1,5 @@
-pass-state: snowball complete 2026-11-10
-progress: snowball pass finished: 25 new entries (60 in total), 3 seed entries extended (DICOM, NXtomo, Data Exchange), 4 exclusions, 5 blocked. Next pass: language sweep (Chinese, Japanese, German, Korean first), then gap fill.
+pass-state: language-sweep complete 2026-11-11
+progress: language sweep finished: 13 new entries (73 in total), 2 entries extended (iso-12052, din-ts-25498 cross-reference), 2 exclusions, 5 blocked. Next pass: gap fill.
 
 # P0-04 digest — CT volume and projection data formats and metadata
 
@@ -10,7 +10,7 @@ Zarr v2/v3, OME-Zarr, N5, TIFF/BigTIFF/OME-TIFF and the ImageJ TIFF convention, 
 the codecs used inside them, projection-geometry description conventions, archival suitability, and the metadata a metrology pipeline needs
 (voxel size and its definition, origin/orientation, value scaling, geometry, source and spectrum, filtration, detector, corrections, provenance).
 
-Topics and where they stand after seed + snowball (details in L2):
+Topics and where they stand after seed + snowball + language sweep (details in L2):
 1. NDT imaging data standard (DICONDE/DICOM): ASTM texts designation-only; DICOM itself read in depth (CT, Enhanced CT functional groups, DX detector, X-ray 3D, file meta, filter-material codes, codec list). Two DICONDE practice papers blocked.
 2. HDF5-based containers: HDF5 spec, filter-id registry, NeXus (paper, NXtomo, base classes, no lab cone-beam definition exists), Data Exchange (paper + online reference), netCDF-4 (LoC), NXtomo conversion practice (ESRF).
 3. Chunked cloud-native arrays: Zarr v2 and v3, OME-NGFF 0.5, N5, Blosc2 framing.
@@ -19,12 +19,14 @@ Topics and where they stand after seed + snowball (details in L2):
 6. Metadata content for lab CT: lab_CT JSON schema, CT ontology (and its PMDco base), CTSimU scenario/metadata JSON (geometry with uncertainties and drifts, detector, source spectrum, filters), data-descriptor examples (walnut, 2DeteCT, photon-counting), community statements (NoCTURN, natural-history micro-CT handbook).
 7. Projection geometry conventions (B2 addition): five-parameter circular (Data Exchange/NXtomo minimum), named per-projection parameter sets (RTK 9 parameters with IEC 61217 frames; TIGRE v3 with per-projection Euler angles, CoR shift, detector rotation), free vector geometry (ASTRA, tomosipo simple vs vector, CTSimU centre + basis vectors + deviations/drifts), and 3×4 projection matrices (RTK XML, Graetz 2021 with exact matrix ↔ vector conversion and its scale ambiguity).
 8. Codecs inside formats and their IP status (B2 addition, shared with P0-11): open format descriptions with no restriction statement were recorded (Zstandard RFC 8878, LZ4 frame/block, Blosc2); the DEFLATE RFC, the ITK guide and a LoC GeoTIFF page were excluded by identifier (§ 4.2); JPEG 2000 family texts were not opened (grey); HDF5 registry shows codec licences vary from BSD/MIT/GPL to proprietary end-user licences.
+10. National and regional counterparts of DICONDE (language sweep 2026-11-11): China has GB/T 30821-2014 (base) and GB/T 43613-2023 (digital radiography), no CT-specific part; Germany has the DIN/TS 25498 project (title modelled on ISO 12052, planned as an EN) and a DGZfP Merkblatt ZfP 4.0-01 (excluded, DRM); CEN CR 13935:2000 is an older withdrawn European NDE data model; no JIS, KS, GOST or French counterpart found; Japan has a voxel-format JIS (B 9442, FAV); Korea lists only ASTM DICONDE documents and KS X ISO 12052 (DICOM).
 9. Archival suitability (B2 addition, shared with P0-11): FITS permanence rule; LoC assessments for BigTIFF, FITS, netCDF-4; LoC Recommended Formats Statement 2025–26 has no category for volumetric/tomographic data; TomoBank and 2DeteCT show "original format + normalised copy + per-dataset DOI" practice.
 
 Coverage:
 - Good: open container and header specifications; geometry conventions in open reconstruction tools; lab-CT metadata field lists.
 - Partial: DICONDE (designation-only by rule; papers mostly behind ndt.net bot wall or login); codec specifications (several excluded or grey by IP rule); archival assessments (LoC has no DICOM, NIfTI, NRRD or Zarr pages).
-- Not covered: non-English sources (language sweep pending: GB/T and JIS counterparts of DICONDE, DGZfP guidance on CT data exchange); EMVA 1288 detector characterisation (excluded on its rights notice; human-read decision for the orchestrator); netCDF/CF (fetched, judged off-domain, kept as gap-fill lead); vendor formats (out of reach by § 4.3; recorded only as "loaders exist").
+- Language sweep done (zh, ja, de, ko first; fr, ru, it, es, pl, cs, pt checks): national standards found by catalogue facts; DICONDE practice literature in zh/de/ru; raw-data definition (Sun 2014); lossless sinogram compression (pt thesis).
+- Not covered: EMVA 1288 detector characterisation (excluded on its rights notice; human-read decision for the orchestrator); netCDF/CF (fetched, judged off-domain, kept as gap-fill lead); vendor formats (out of reach by § 4.3; recorded only as "loaders exist").
 
 Cross-area holdings (not duplicated): P0-07 (CT standards and scan-parameter reporting), P0-05 (ISO 15708-3), P0-08 (CTSimU2 simulation paper; detector physics), P0-09 (AdvanCT report naming openCTJSON), P0-11 (OAIS, PREMIS, BagIt, LoC sustainability factors), P0-12 (AAS, DCC).
 
@@ -36,8 +38,9 @@ Open questions raised by the sources (recorded, not answered):
 - Spectrum and filters: explicit spectrum only in lab_CT and CTSimU (photons per s·sr·mA per bin, window included, filters excluded); DICOM filter-material codes lack typical industrial filter alloys.
 - Lossy compression: several HDF5/Zarr filters are lossy or quantising; no metrology-specific guidance on acceptable error bounds was found (Mancini 2018 blocked).
 
-Saturation: snowball axes close to saturation — the last 10 queries/snowball steps (5 Crossref, 5 OpenAlex saturation queries plus 3 forward-citation steps) gave 3 new relevant items out of about 110 hits (< 10 %).
-Area overall not saturated: language sweep and gap fill not done; DICONDE literature is access-limited rather than exhausted.
+Saturation (language sweep, 2026-11-11): the last 12 distinct queries or steps gave 2 new included items (about 5–10 % of relevant hits); national-language axes near saturation; remaining gaps are access-blocked (DGZfP Merkblatt human-read only, Kontrol' Diagnostika 2025, J-STAGE PDF).
+Earlier saturation: snowball axes close to saturation — the last 10 queries/snowball steps (5 Crossref, 5 OpenAlex saturation queries plus 3 forward-citation steps) gave 3 new relevant items out of about 110 hits (< 10 %).
+Area overall not saturated: gap fill not done; DICONDE literature is access-limited rather than exhausted.
 
 Terminology (with original-language terms where met):
 - DICONDE/DICOM: IOD, module, macro, functional group (shared/per-frame), tag, VR, VM, type 1/1C/2/2C/3, UID, transfer syntax, file meta information, preamble, "DICM" prefix, Imager Pixel Spacing, Detector Element Spacing, context group (CID).
@@ -46,7 +49,12 @@ Terminology (with original-language terms where met):
 - Headers: detached header, space directions/origin, centring, ElementSpacing vs ElementSize, qform/sform, pixdim, BITPIX, BSCALE/BZERO, WCS (CRPIX, CRVAL, CDELT, PC/CD), ImageDescription, XResolution/ResolutionUnit, spacing= (ImageJ).
 - Geometry: SOD/DSO, ODD, SDD/DSD, SAD/SID (IEC 61217 naming), magnification, CoR offset, gantry/out-of-plane/in-plane angle, Euler ZYZ, detector tilt/shift, vector geometry (s, d, u/v or H/V), projection matrix (3×4), deviation, drift, known_to_reconstruction, laminography.
 - Archival: sustainability factors, preferred/acceptable format, permanence rule ("once FITS, always FITS").
-- German terms met: Zerstörungsfreie Prüfung (ZfP); DGZfP; Lehrstuhl für Röntgenmikroskopie (source affiliation).
+- German terms met: Zerstörungsfreie Prüfung (ZfP); DGZfP; Lehrstuhl für Röntgenmikroskopie (source affiliation); ZfP 4.0; Verwaltungsschale (AAS); revisionssicher (revision-safe archiving); Merkblatt; Datenformate; Modell für ein universelles Datenformat in der ZfP (CR 13935); Übergreifende Themen der ZfP (DIN NA 062-11-01 AA).
+- Chinese: 无损检测 数字图像处理与通信 (NDT digital imaging and communication, = DICONDE); 数字射线检测图像处理与通信 (DR image processing and communication); 原始图像数据 (original image data); 偏移/增益/坏像素校正 (offset/gain/bad-pixel correction); 文件元信息, 导言, 前缀, 数据元素, 传输语法, 隐式/显式VR; 组件名称, 材料名称; 工业计算机层析成像 (industrial CT).
+- Japanese: 3Dモデル用FAVフォーマット (FAV voxel format, JIS B 9442); ボクセル; 検査結果データ; 非破壊試験 / 非破壊検査; デジタル化動向; ディジタルラジオグラフィ.
+- Korean: 비파괴검사 (NDT); 의료영상 전송 표준 (DICOM, KS X ISO 12052); 컴퓨터 단층촬영을 위한 방사선 투과법 (KS B ISO 15708).
+- Russian: система хранения данных (СХД); метаданные эксперимента; формат DCM; неразрушающий контроль; цифровая радиография.
+- Portuguese: senograma; compressão sem perdas; transformada wavelet de inteiros; bits por pixel.
 
 ## L2 topic digests
 
@@ -111,14 +119,23 @@ Terminology (with original-language terms where met):
 - Archival: loc-fits-format-description_loc_2023; loc-netcdf-4-format-description_loc_2012; recommended-formats-statement_loc_2025 (no volumetric category); micro-ct-natural-history-best-practice_keklikoglou_2019 (16-bit TIFF, minimum metadata list, storage tiers).
 - Semantics and community: pmd-core-ontology-interoperability_bayerlein_2024 (PROV-aligned process–node–object–value pattern); tomography-users-research-network_gignac_2024 (cross-scanner metadata incompatibility, proprietary rendering formats).
 
+### 9. Language sweep additions (2026-11-11)
+- National DICONDE counterparts: gbt-30821-ndt-digital-imaging-communication_sac_2014, gbt-43613-dr-image-processing-communication_sac_2023 (both PW, platform facts); din-ts-25498-diconde-workflow-data-management_din_draft (draft project); cen-cr-13935-generic-nde-data-format_cen_2000 (withdrawn); astm-e3267-diconde-bim-archiving-guide_astm_2021 (designation only, archiving); KS X ISO 12052 noted in iso-12052-dicom_iso_2026.
+- DICONDE practice and policy: diconde-file-construction-dcmtk_li_2017 (file anatomy, NDE use of patient-module tags, GB18030 character set); nde-4-0-digital-twin-interfaces_vrana_2020 (OPC UA for orders/results, DICONDE for raw data, HDF5 named as alternative); dicom-to-tiff-archival-nuclear-stockpile_mcguiness_2026 (preservation DICOM + TIFF access copy + TXT metadata; repurposed patient fields; rescaling of grey values).
+- Raw data and its preservation: raw-image-data-digital-radiography_sun_2014 (original = first image after offset, gain and bad-pixel correction; keep processing parameters, not processed images); ct-data-storage-algorithmisation_chasovnikov_2018 (experiment metadata DB with head XML file, DCM images, settings and reconstruction algorithm records).
+- Codecs and compression: deflate-compressed-data-format_deutsch_1996 (RFC 1951, required entry); lossless-compression-ct-projections-wavelet_sanches_2001 (lossless integer-wavelet coding of 16-bit sinograms vs gzip, as reported).
+- Other voxel containers: jis-b-9442-fav-format_jsa_2019 (XML-described voxel format with per-voxel material and attached inspection data).
+- Open question added: DICONDE files in practice reuse patient-module tags for component data (Li 2017; McGuiness 2026), and access-copy conversions may rescale stored grey values; neither source discusses effects on quantitative use.
+
 ### IP notes for this area
 - The TIFF 6.0 specification and two Library of Congress format pages (TIFF 6.0 and HDF5) were excluded as `ip-restricted` (excluded.md).
   Later agents should check any TIFF or HDF5 compression documentation the same way before use.
 - Full texts of ASTM standards found on a university server were not opened (`grey:unauthorised copy`).
+- Language sweep: RFC 1951 is now included (user decision 2026-11-10); DGZfP Merkblatt ZfP 4.0-01 excluded (copy-protected, notice reserves electronic processing; human-read only); a 2015 DGZfP conference slide deck excluded as vendor material (§ 4.3); JIS B 9442 carries only the generic JIS rights boilerplate (treated as no restriction statement).
 - Snowball pass: RFC 1951, a LoC GeoTIFF page and the ITK Software Guide excluded (`ip-restricted`, identifiers only); EMVA 1288 excluded (`use-restriction`, rights/trademark/licence notice); JPEG 2000 family (ITU-T T.800 / ISO/IEC 15444) not opened because its IP front matter could not be checked; GeoTIFF OGC standard not pursued.
 
 ### Leads for the next passes (snowball leads above were worked; see log 2026-11-09/10)
-- Language sweep: Chinese and Japanese NDT data-format standards (GB/T, JIS) corresponding to DICONDE; German DGZfP guidance on CT data exchange; Korean KS equivalents.
+- Language sweep (done 2026-11-11). Blocked from it: DGZfP Merkblatt ZfP 4.0-01/01E (human-read or purchase); Sudarev et al. 2025 Kontrol' Diagnostika (host appears compromised); Furukawa 2020 J. Japan Welding Society (J-STAGE PDF, manual download); Chasovnikov companion paper (CORE). Gap-fill leads: DIN/TS 25498 when published; Martins 2002 UFPR thesis; FAV paper doi:10.11370/isj.58.389; ASTM E3463-25 (designation only).
 - Blocked, worth a manual download: Biguri et al. 2016 TIGRE (CC-BY, Bath/CERN copies not scriptable); Jacob et al. 2026 DICONDE for dent digital twins (ndt.net, CC-BY); Jacob et al. 2024 DICONDE information model (DLR elib, login); Mancini et al. 2018 compression of micro-CT data (IOP).
 - Gap fill: netCDF/CF conventions; NASA ESDS-RFC-022 (netCDF-4/HDF5 endorsement, PD); FITS registry of conventions; openCTJSON (no open specification found); NoCTURN metadata outputs; Processing Neutron Imaging Data – Quo Vadis? (format discussion, other modality); WZL-XCore (Phase 2).
 - Phase 2 hand-offs: NXtomomill, tomosipo, TIGRE, RTK, CTSimU toolbox, hdf5plugin, numcodecs, Bio-Formats readers of ImageJ TIFF.

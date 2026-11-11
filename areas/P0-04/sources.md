@@ -474,7 +474,7 @@
 - copyright: PW
 - scope: Per public catalogue titles: the ISO/CEN adoption of DICOM as an international standard for medical image communication, workflow and data management; it references the NEMA DICOM standard, which is freely readable (dicom-ps3_nema_2026), so the technical content is available without purchase.
 - governs: formal international status of the DICOM data model on which DICONDE is based.
-- related: NEMA DICOM PS3 (dicom-ps3_nema_2026); EN 12052:2005 (CEN, older European standard); ASTM E2339 (DICONDE).
+- related: NEMA DICOM PS3 (dicom-ps3_nema_2026); EN 12052:2005 (CEN, older European standard); ASTM E2339 (DICONDE); Korean adoption KS X ISO 12052 보건의료정보 — 작업흐름 및 데이터 관리를 포함하는 의료영상 전송 표준(DICOM) (edition year not shown; KSSN listing 2026-11-11, language sweep); din-ts-25498-diconde-workflow-data-management_din_draft reuses this title pattern for NDT.
 - source-of-info: https://normy.normoff.gov.sk/norma/142475/ (Slovak portal API record, 2026-11-08)
 - purchase: national standards bodies; price not checked.
 
@@ -1086,3 +1086,236 @@
 - stated-limitations: community lacks a metadata standard (as stated)
 - implementations-mentioned: volume rendering and repository platforms (tables; named only)
 - follow-up: Mancini et al. 2018, compression of micro-CT data (doi:10.1088/1361-6501/aaa0fa)
+
+### deflate-compressed-data-format_deutsch_1996
+- cite: Deutsch, L. P. (1996). DEFLATE Compressed Data Format Specification version 1.3. RFC 1951 (Informational), IETF / RFC Editor, May 1996. doi:10.17487/RFC1951
+- lang: en
+- type: standard
+- tier: T1 (IETF RFC; the reference definition of the format)
+- copyright: FR (author's notice permits copying and distribution, including translations, if the notice is kept and changes are marked; no use restriction)
+- read-copy: https://www.rfc-editor.org/rfc/rfc1951.txt (local: library/deflate-compressed-data-format_deutsch_1996.txt)
+- found: 2026-11-11 required entry (user decision 2026-11-10, § 4.2: DEFLATE and formats built on it are included); first fetched 2026-11-09 in the snowball pass
+- areas: P0-04, P0-11
+- summary: Defines the lossless "deflate" bit-stream used by zlib, gzip, PNG, ZIP, TIFF (deflate compression), the HDF5 deflate filter, NetCDF-4, Zarr/numcodecs zlib/gzip codecs, NRRD "gzip" encoding, MetaImage compressed data, VTK XML zlib blocks and the DICOM deflated transfer syntaxes.
+  A stream is a series of blocks; each block is stored (uncompressed, up to 65,535 bytes), compressed with fixed Huffman codes, or compressed with dynamic Huffman codes transmitted in compact form ahead of the data.
+  Content is a mix of literal bytes and back-references (length 3–258, backward distance up to 32 KiB, may cross block boundaries); one code tree for literals/lengths and one for distances; end-of-block symbol 256.
+  Bit packing: data elements packed from the least-significant bit; Huffman codes packed starting from their most-significant bit; multi-byte numbers little-endian.
+  Compliance: a decompressor must accept the full value ranges and blocks of any size; a compressor may restrict ranges.
+  The format is stated to be independent of CPU, OS and character set, to need only bounded memory for arbitrarily long streams, and to be implementable and practised freely (§ 1.1).
+  § 4 (informative, not part of the definition) outlines a compressor using a chained hash table over 3-byte sequences with optional deferred ("lazy") match selection, tuned by run-time parameters; the RFC states this general algorithm is free to use.
+- concepts: deflate, block types BTYPE 00/01/10, stored block, fixed and dynamic Huffman codes, canonical prefix codes, code-length alphabet (HLIT, HDIST, HCLEN), literal/length and distance alphabets, 32 KiB window, maximum match 258, end-of-block code 256, worst-case expansion 5 bytes per 32 KiB block
+- inputs/outputs: byte sequence ↔ compressed bit stream (no container, no checksum; zlib RFC 1950 and gzip RFC 1952 add headers and integrity checks)
+- reported-results: worst-case expansion about 0.015 % for large inputs; text typically 2.5–3× (as stated); raster data "may compress much more" (as stated, no numbers)
+- stated-limitations: no random access into the compressed stream; not designed to match specialised (e.g. image) compressors; corruption tends to spread, so the RFC recommends an integrity check in the carrying format (§ 6)
+- implementations-mentioned: zlib (Gailly and Adler) as the reference C implementation
+- follow-up: RFC 1950 (zlib format), RFC 1952 (gzip format); per-chunk deflate in HDF5, Zarr, TIFF and VTK (see hdf5-registered-filter-plugins_hdfgroup_2026, zarr-v2-storage-specification_zarr_2016, vtk-file-formats_vtk_2026)
+
+## Language sweep 2026-11-11 — China (zh)
+
+### gbt-30821-ndt-digital-imaging-communication_sac_2014
+- cite: GB/T 30821-2014 无损检测 数字图像处理与通信 (Non-destructive testing — Practice for digital imaging and communication) (issued 2014-05-06, in force 2014-12-31; status: current; last review 2022-01-14 with conclusion "revise" (修订))
+- title-orig: 无损检测 数字图像处理与通信
+- lang: zh
+- copyright: PW (recommended national standard; full text may be viewable on openstd.samr.gov.cn, which returned empty bodies to scripts in B1; not read)
+- scope: The Chinese national counterpart of the DICONDE base practice (the English title matches ASTM E2339 wording; formal adoption degree not shown on the platform page).
+  Per the 2017 journal paper below and search-result summaries: defines an NDE image data file format aligned with DICOM, with NDE-specific information objects outside the medical modalities, a component–study–series–instance hierarchy and a modality code per file, so that images from CT, CR, ultrasonic, infrared and eddy-current inspection can be shown on one workstation independent of acquisition modality.
+- governs: container and metadata structure for NDE image exchange and archiving in China (all methods; method-specific parts follow in separate standards).
+- related: astm-e2339-diconde_astm_2021 (base practice; edition adopted not stated); GB/T 43613-2023 (digital radiography counterpart, gbt-43613-dr-image-processing-communication_sac_2023); GB/T 37540-2019 无损检测 涡流检测数字图像处理与通信 (eddy-current counterpart, out of CT scope); GB/T 25759-2010 无损检测 数字化超声检测数据的计算机传输数据段指南 (ultrasonic data segments, out of CT scope); no CT-specific (E2767-type) GB/T found on the platform (searches "图像处理与通信", "工业计算机层析成像", 2026-11-11).
+- source-of-info: https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7F38DD3A7E05397BE0A0AB82A (national standards information platform: dates, TC 56, drafting bodies, review conclusion)
+- drafting: SAC/TC 56; China Academy of Engineering Physics Institute of Applied Electronics; National X-ray Digital Imaging Instrument Centre; one company.
+- purchase: China Standards Press; price not checked.
+
+### gbt-43613-dr-image-processing-communication_sac_2023
+- cite: GB/T 43613-2023 无损检测 数字射线检测图像处理与通信 (Non-destructive testing — Image processing and communication of digital radiographic testing) (issued and in force 2023-12-28; status: current; standard category: basic (基础))
+- title-orig: 无损检测 数字射线检测图像处理与通信
+- lang: zh
+- copyright: PW (not read)
+- scope: Method-specific counterpart for digital radiography, following GB/T 30821 in the way ASTM E2699 follows E2339 (correspondence inferred from titles; adoption not stated on the platform page).
+  Relevant to CT because single radiographs, and therefore CT projections stored as DR objects, fall under it. Content not visible from public pages.
+- governs: image data and metadata of digital radiographic testing (projections).
+- related: gbt-30821-ndt-digital-imaging-communication_sac_2014; astm-e2699-diconde-dr_astm_2023; NB/T 47013.11-2023 (pressure-equipment digital radiography, listed as a similar standard on the platform).
+- source-of-info: https://std.samr.gov.cn/gb/search/gbDetailed?id=0DF2F72AE365403DE06397BE0A0A87C4
+- drafting: SAC/TC 56; drafting bodies are aerospace research institutes, a materials institute, Nanchang Hangkong University, a nuclear-services company and several companies (18 named drafters; names not recorded).
+- purchase: China Standards Press; price not checked.
+
+### diconde-file-construction-dcmtk_li_2017
+- cite: Li, Z.; Wang, M.; Zhang, J. (2017). 基于DCMTK的DICONDE文件构造生成 [Construction and generation of DICONDE files based on DCMTK]. 无损检测 (Nondestructive Testing) 39(4):49–53. doi:10.11973/wsjc201704010
+- title-orig: 基于DCMTK的DICONDE文件构造生成
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: FR (free PDF preview on the journal site; no licence statement)
+- read-copy: https://wsjc.mat-test.com/cn/article/pdf/preview/10.11973/wsjc201704010.pdf (publisher version; local: library/diconde-file-construction-dcmtk_li_2017.pdf, .txt)
+- found: 2026-11-11 WebSearch "无损检测 数字图像 通信 DICONDE 国家标准 GB/T 工业CT 数据格式"
+- areas: P0-04
+- summary (translated, paraphrased): Walks through the DICONDE information model (IOD made of modules made of attributes; normalised vs composite IODs; DIMSE-N/DIMSE-C services; SOP classes; eight service classes, four composite and four normalised) and gives a generic construction procedure: pick the service class, the SOP class, then fill the IOD attributes and choose a storage service.
+  Describes the file layout: 128-byte preamble, "DICM" prefix, group-0002 file meta information (always explicit-VR little endian; media storage SOP class/instance UIDs, transfer syntax), then the data set; data elements are tag (group, element), VR (omitted in implicit VR), length (2 or 4 bytes, even), value; pixel data in (7FE0,0010).
+  Example: a digital X-ray image stored with the DX "for presentation" storage SOP class and implicit-VR little-endian transfer syntax, written with the open DCMTK toolkit; tabulates commonly needed elements (character set, software versions, samples per pixel, photometric interpretation MONOCHROME1/2, rows, columns, bits allocated/stored, high bit, pixel representation, window centre/width).
+  NDE-specific points: (0010,0010) is Component Name rather than Patient Name; (0010,2160) used for material name; Specific Character Set GB18030 for Chinese text; DICONDE version stored as the first value of Software Versions (0018,1020) to tell DICONDE from DICOM files.
+- concepts: DICONDE 信息模型 (information model); 信息对象定义 IOD; 服务对象对类 SOP; 服务类 (service class); 文件元信息 (file meta information); 导言 (preamble); 前缀 (prefix); 数据元素 (data element); 传输语法 (transfer syntax); 隐式/显式VR (implicit/explicit VR); 小端/大端 (little/big endian); 组件名称 (component name); 材料名称 (material name)
+- inputs/outputs: 8-bit grey image + component and study attributes → DICONDE (.dcm) file
+- materials/conditions: digital radiograph of an aluminium-alloy wheel disc (example)
+- reported-results: generated files were recognised as DICONDE and read correctly, including Chinese text, by two viewers (one commercial, one from BAM; named only)
+- stated-limitations: example covers DX storage only; no CT IOD, geometry or acquisition-parameter fields
+- implementations-mentioned: DCMTK 3.6.0 (OFFIS, open source); zlib
+- follow-up: 孙朝明 (Sun Chaoming) 2014, 数字射线成像中原始图像数据的定义与保存 [definition and preservation of raw image data in digital radiography], 无损检测 36(2):56–59 (volume as printed: 35)
+
+### raw-image-data-digital-radiography_sun_2014
+- cite: Sun, C. (2014). 数字射线成像中原始图像数据的定义与保存 [Definition and preservation of original digital image data in digital radiography]. 无损检测 (Nondestructive Testing) 36(2):56–59 (article number 1000-6656(2014)02-0056-04; page footers print "2013, vol. 35, no. 2")
+- title-orig: 数字射线成像中原始图像数据的定义与保存
+- lang: zh
+- type: journal
+- tier: T1
+- copyright: FR (free PDF preview on the journal site; no licence statement)
+- read-copy: https://wsjc.mat-test.com/cn/article/pdf/preview/bd1d4806-335d-4c6a-97ec-befdff70f65a.pdf (publisher version; local: library/raw-image-data-digital-radiography_sun_2014.pdf, .txt)
+- found: 2026-11-11 backward snowball from diconde-file-construction-dcmtk_li_2017 (ref. 1)
+- areas: P0-04, P0-11
+- summary (translated, paraphrased): Practice paper written from a debate during drafting of the Chinese digital-radiography standards on what "keep the original image data" should mean.
+  Argues that the original image is the first image after detector calibration (offset/dark, gain/flat and bad-pixel correction), not the uncorrected A/D output and not the offset or gain images themselves; it should be stored at full resolution and bit depth, and only detector-calibration processing may precede storage.
+  Display processing (windowing, contrast, filtering, magnification) should not overwrite the original; the methods and parameters used during evaluation should be recorded instead of storing processed images.
+  Cites definitions of the original digital image in ASTM E2007 (CR: binary data after the initial look-up table) and the then-draft ISO 17636-2, and record-retention rules (JB/T 4730-2005: at least 7 years; nuclear in-service inspection: plant lifetime); proposes database-based management and DICONDE's study → series → instance structure for archiving.
+- concepts: 原始图像数据 (original/raw image data); 偏移校正 (offset correction); 增益校正 (gain correction); 坏像素校正 (bad-pixel correction); 查找表 LUT; 调窗 (windowing); 保存期 (retention period); 归档 (archiving)
+- inputs/outputs: detector raw frames + calibration images → stored original image + record of evaluation processing
+- stated-limitations: practice paper; the author's own image database had weak input efficiency and maintenance reliability (as stated); no CT-specific discussion
+- follow-up: ASTM E2007, E1411, E2597 (designation-only, P0-07/P0-08 overlap); ISO 17636-2 (P0-07)
+
+## Language sweep 2026-11-11 — Germany (de; German authors and DGZfP committee work)
+
+### nde-4-0-digital-twin-interfaces_vrana_2020
+- cite: Vrana, J.; DGZfP Subcommittee Interfaces (2020). NDE 4.0: The Fourth Revolution in Non-Destructive Evaluation: Digital Twin, Semantics, Interfaces, Networking, Feedback, New Markets and Integration into the Industrial Internet of Things. Materials Evaluation 78(7):835–851. doi:10.32548/2020.me-04131 (arXiv:2004.05193)
+- lang: en (German authors; written for the DGZfP technical committee ZfP 4.0, subcommittee on interfaces)
+- type: journal
+- tier: T1
+- copyright: FR (arXiv non-exclusive distribution licence)
+- read-copy: https://arxiv.org/pdf/2004.05193 (preprint; local: library/nde-4-0-digital-twin-interfaces_vrana_2020.pdf, .txt)
+- found: 2026-11-11 WebSearch "工业CT 图像 DICONDE 格式 存储 实现 论文 计算机层析成像 数据" (lead to DGZfP work on NDE data interfaces)
+- areas: P0-04, P0-12
+- summary: Position paper from the DGZfP interfaces subcommittee on how NDE data should connect to Industry 4.0 systems, by analogy with hospital IT (HL7 for orders and results, DICOM/PACS for images).
+  Proposes OPC UA for order data, status, notifications and reported results (KPIs) to ERP/MES, and DICONDE as the protocol and archive format for large raw data (radiography, CT, automated UT/ET, SAFT/TFM), with a "translator" between the two; inspection-order IDs queried digitally and stored in DICONDE metadata keep NDE raw data linked to ERP/MES records.
+  States that DICONDE fits radiography well and is established in CT, while the UT and ET DICONDE parts were not supported by device makers at the time; names HDF5 as an alternative open format with less standardised information models; stresses revision-safe storage, retrievability, integrity and data sovereignty; places the Asset Administration Shell as the digital-twin interface and suggests DICOM/DICONDE's open data dictionary as a base for NDE ontologies.
+- concepts: NDE 4.0; Industrie 4.0; Asset Administration Shell (AAS, Verwaltungsschale); OPC UA; DICONDE; HL7 analogy; PACS; RAMI 4.0; International Data Spaces (IDSA); semantic interoperability; revision-safe archiving (revisionssicher); digital twin/thread
+- inputs/outputs: inspection orders and results (OPC UA) ↔ raw image/signal data and metadata (DICONDE archive)
+- stated-limitations: concept paper; no implementation or evaluation; mapping DICONDE ↔ OPC UA and DICONDE for UT/ET still to be defined (as stated)
+- follow-up: diconde-asset-administration-shell_leinenbach_2026 (later realisation of the AAS mapping); diconde-fair-data-nde40_casperson_2025; DGZfP committee ZfP 4.0 publications (German)
+
+### din-ts-25498-diconde-workflow-data-management_din_draft
+- cite: DIN/TS 25498 (planned number) Non destructive testing — Digital Imaging and Communication in non destructive testing (DICONDE) including workflow and data management (German project title: Zerstörungsfreie Prüfung — Datenformate, per search snippets) (DIN project 06236882, started 2025-07-01; status: draft project, not yet published)
+- title-orig: (German title not shown on the English project page)
+- lang: de
+- copyright: PW (when published)
+- scope: Per the DIN project abstract: applies to every NDT procedure that produces digital test data; aims at interoperability of NDT systems by specifying network communication protocols between conforming devices, the syntax and semantics of commands and associated information, a file format and directory structure for exchange media, and the information an implementation must state when it claims conformity.
+  Excludes testing where indications are assessed manually or by threshold without recording digital data.
+  The 2026 DIN poster (Schmitt et al., doi:10.58286/32804, abstract only) states it deals with standardised NDT data formats and is meant to become a harmonised European standard; search snippets connect its scope to the EU Data Act (not on the page read).
+  The structure of the abstract (protocols, command semantics, media file format and directory, conformance statement) and the title wording ("including workflow and data management") mirror ISO 12052 (DICOM) almost word for word; whether it adopts ASTM E2339 content is not stated.
+- governs: NDE data file format, directory structure, network exchange and conformance statements (all methods, including CT).
+- related: astm-e2339-diconde_astm_2021 and the method practices; gbt-30821-ndt-digital-imaging-communication_sac_2014 (Chinese counterpart); cen-cr-13935-generic-nde-data-format_cen_2000 (earlier European model); DGZfP Merkblatt ZfP 4.0-01 (excluded, human-read only); DIN committee NA 062-11-01 AA "Übergreifende Themen der zerstörungsfreien Prüfung" (founded end of 2024).
+- source-of-info: https://www.din.de/en/wdc-proj:din21:389577877 (project page read 2026-11-11); OpenAlex abstract of doi:10.58286/32804
+- purchase: not yet available.
+
+### cen-cr-13935-generic-nde-data-format_cen_2000
+- cite: CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format model; German edition DIN-Fachbericht 89:2000 Zerstörungsfreie Prüfung — Modell für ein universelles Datenformat in der zerstörungsfreien Prüfung (status: withdrawn; text in English, 80 pages; doi:10.31030/9082465)
+- title-orig: Zerstörungsfreie Prüfung — Modell für ein universelles Datenformat in der zerstörungsfreien Prüfung (German catalogue title)
+- lang: de (catalogue), en (text)
+- copyright: PW (not read)
+- scope: Per the catalogue title only: a European technical report proposing a generic data format model for NDE data, published before DICONDE (ASTM E2339 first edition 2004). Content, and whether it covers radiography or CT, is not visible from public pages.
+- governs: generic NDE data model (historical; withdrawn).
+- related: din-ts-25498-diconde-workflow-data-management_din_draft (current DIN project on NDE data formats); astm-e2339-diconde_astm_2021.
+- source-of-info: https://www.dinmedia.de/en/technical-rule/din-fachbericht-89/36775611 (catalogue page read 2026-11-11)
+- purchase: DIN Media, EUR 66.80 incl. VAT (download or print, English), checked 2026-11-11.
+
+## Language sweep 2026-11-11 — Japan (ja)
+
+### jis-b-9442-fav-format_jsa_2019
+- cite: JIS B 9442:2019 3Dモデル用FAVフォーマットの仕様 (Specification of FAV format for 3D models) (established 2019-11-20; drafted by the Fab Earth Society Consortium (ファブ地球社会コンソーシアム) and JSA; status: current per JSA preview; corresponds to FAV specification version 1.1a per a university press release)
+- title-orig: 3Dモデル用FAVフォーマットの仕様
+- lang: ja
+- copyright: PW (full text); FR (5-page free preview; generic copyright notice forbidding unauthorised reproduction)
+- scope: From the preview: specifies the FAV ("fabricatable voxel") file format, which defines shape, material, colour, bonding strength and similar manufacturing information per volume element, for both surface and interior, and lets analysis-result and inspection-result data (検査結果データ) be attached to the design model so design, analysis and inspection steps can exchange one 3D model.
+  A voxel is the smallest building element to which shape, material, colour and bonding strength can be assigned independently; voxel shapes are not limited to cubes (cuboids, spheres, cylinders and user-defined shapes and sizes are allowed).
+  Contents list (structure of the XML-described format): principles (environment, description method, format structure, security); root <fav>; <metadata> (id, title, author, licence, note); <palette> with <geometry> and <material>; <voxel> (geometry_info, material_info, display colour, application_note properties, external <reference>); <object> with <grid> and <structure>; informative annexes with a table of all elements, structure element descriptions and XML examples.
+  A university press release (2019) states that the 2019 specification extends FAV to non-printing data such as structural-analysis results and 3D measurement data for checking dimensions and shape.
+- governs: voxel-based 3D model exchange format with per-voxel material and property data; one of the few national standards for a voxel data container.
+- related: no ISO counterpart named in the preview; 3MF volumetric extensions and other voxel formats not checked; P0-03 (CAD/model formats) and P0-05 (inspection-result data) may also use it.
+- source-of-info: https://webdesk.jsa.or.jp/preview/pre_jis_b_09442_000_000_2019_j_ed10_ch.pdf (free preview, 5 pages: committee list, imprint, contents, foreword, scope, first two definitions; local library/jis-b-9442-fav-format_jsa_2019.pdf, .txt); https://www.kri.sfc.keio.ac.jp/ja/wp/wp-content/uploads/2019/11/20191121_FAVJIS_keio.pdf (Keio SFC research institute press release, read for the version and number only)
+- notes: the foreword carries the generic JIS notice that parts of a standard might conflict with third-party rights and that METI/JISC take no responsibility for checking (same boilerplate as all JIS; no specific restriction is stated); scope note 1 states "FAV" is a registered trademark name (naming only; no use condition stated). Judgement call recorded in the log.
+- purchase: JSA webdesk; price not checked.
+
+## Language sweep 2026-11-11 — Korea (ko) and catalogue finds
+
+### astm-e3267-diconde-bim-archiving-guide_astm_2021
+- cite: ASTM E3267-21 Standard Guide for Building Information Models and Archiving for Digital Imaging and Communication in Nondestructive Evaluation (DICONDE) (published 2021-03-15; status: current per KSSN catalogue listing)
+- copyright: PW
+- scope: Title only (§ 4.4: designation, title and edition only). Listed here because it is the only DICONDE family document whose title names archiving.
+- governs: (per title) building information models and archiving of DICONDE data.
+- related: astm-e2339-diconde_astm_2021; astm-e3169-diconde-guide_astm; other DICONDE family members seen in the same listing: E3440-24 (thermography), E3463-25 (interoperability for image and presentation-state display), E3169-26 (guide, new edition), E3147-25, E2663-25, E2738-23, E2934-23, E2699-23, E2767-24e1.
+- source-of-info: https://www.kssn.net/front/search/list.do?CATAGORY=TOTAL&kwd=E3267 (Korean Standards Service Network catalogue listing, read 2026-11-11; ASTM store not read)
+- purchase: via KSSN or ASTM; price not checked.
+- note: ASTM AI-use notice applies (see astm-e2339-diconde_astm_2021); human-read only if bought.
+
+## Language sweep 2026-11-11 — Russia (ru)
+
+### ct-data-storage-algorithmisation_chasovnikov_2018
+- cite: Chasovnikov, K. V.; Popov, A. S. (supervisor Obkhodsky, A. V.) (2018). Алгоритмизация системы хранения данных для компьютерного томографа [Algorithmisation of the data storage system for a computed tomograph]. In: Молодёжь и современные информационные технологии, XV International Scientific and Practical Conference of Students, Postgraduates and Young Scientists, Tomsk, 24–27 (month as printed) 2018, vol. 7, pp. 186–188. Tomsk State University Publishing House.
+- title-orig: Алгоритмизация системы хранения данных для компьютерного томографа
+- lang: ru
+- type: conference
+- tier: T3 (student conference paper)
+- copyright: FR (repository rights field: openAccess; no licence)
+- read-copy: https://earchive.tpu.ru/bitstream/11683/50944/1/conference_tpu-2018-C21_V7_p186-188.pdf (TPU repository, handle 11683/50944; local library/ct-data-storage-algorithmisation_chasovnikov_2018.pdf, .txt)
+- found: 2026-11-11 WebSearch "подсистема хранения данных компьютерного томографа база данных метаданные эксперимента Томский политехнический"
+- areas: P0-04, P0-11
+- summary (translated, paraphrased): Describes a data-management subsystem built into the information system of a laboratory X-ray CT scanner under development at Tomsk Polytechnic.
+  Lists what one experiment produces and must be kept in full: raster image files in DICOM (DCM) format, scanner settings, computed parameters, metadata describing the experiment, and descriptions of the reconstruction algorithms used.
+  A relational database (PostgreSQL) holds a hierarchy Tomograph → Research → Detector → Algorithm → Data; each experiment directory has a head XML file describing the experiment's files, which is checked against the database structure and loaded as a new record; local and remote stores support attribute search, remote copy and selective replication.
+- concepts: система хранения данных СХД (data storage system); метаданные эксперимента (experiment metadata); головной XML-файл (head XML file); формат DCM; параметры настройки томографа (scanner settings); алгоритм реконструкции (reconstruction algorithm) as a stored record with output data type and format
+- inputs/outputs: experiment directory (DCM images, settings, XML descriptor) → database record with searchable attributes
+- reported-results: single-attribute search about 1 s on a 40 GB database (as stated, conditions not given)
+- stated-limitations: short conference paper; table fields listed but not defined; no geometry or spectrum fields beyond "measurement parameters" and "DAQ settings"
+- follow-up: the related article "Система хранения данных компьютерного томографа" (Chasovnikov, supervisor Obkhodsky; only a CORE copy found, core.ac.uk/download/161605634.pdf, not fetched: known bot wall)
+
+## Language sweep 2026-11-11 — Brazil (pt)
+
+### lossless-compression-ct-projections-wavelet_sanches_2001
+- cite: Sanches, I. J. (2001). Compressão sem perdas de projeções de tomografia computadorizada usando a transformada Wavelet [Lossless compression of computed tomography projections using the wavelet transform]. MSc dissertation, Universidade Federal do Paraná, Programa de Pós-Graduação em Informática (supervisor E. P. Ribeiro). 127 pp. hdl:1884/24753
+- title-orig: Compressão sem perdas de projeções de tomografia computadorizada usando a transformada Wavelet
+- lang: pt
+- type: thesis-msc
+- tier: T3
+- copyright: FR (UFPR institutional repository; no licence or rights field shown)
+- read-copy: https://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/24753/D%20-%20SANCHES%2c%20IONILDO%20JOSE.pdf?sequence=1&isAllowed=y (repository scan with OCR; local library/lossless-compression-ct-projections-wavelet_sanches_2001.pdf, .txt)
+- found: 2026-11-11 OpenAlex (language:pt) "tomografia computadorizada industrial formato de dados" → sibling record of Martins 2002
+- areas: P0-04, P0-11
+- summary (translated, paraphrased): Argues that CT projections (sinograms) must be stored losslessly because any loss propagates into the reconstruction, and evaluates reversible integer-to-integer wavelet transforms (S, (1,3), (2,6), (5,3) and S+P, lifting-based with precision preservation) followed by arithmetic or Huffman coding.
+  Test data: ten 16-bit sinograms from a laboratory X-ray tomograph (e.g. 768 detector columns × 90 angles), of an acrylic test phantom, concrete, a cable, babaçu nut, teeth and other samples, with reconstructions in an appendix.
+  Gives first-order entropies of the raw sinograms and of the transform coefficients, compressed file sizes and a comparison with general-purpose gzip; also splits each 16-bit sinogram into most- and least-significant byte planes.
+  Reviews lossless image coding of the time (DPCM, lossless JPEG, JPEG-LS, CALIC, BTPC, JPEG 2000 drafts) as background only; no restriction statements found in the text.
+- concepts: senograma (sinogram); compressão sem perdas (lossless compression); transformada wavelet de inteiros (integer wavelet transform); lifting scheme; transformada S+P; codificação aritmética (arithmetic coding); entropia de primeira ordem (first-order entropy); bits por pixel (bpp)
+- inputs/outputs: 16-bit sinogram → losslessly compressed bit stream (and back)
+- materials/conditions: acrylic phantom, concrete, cable, plant seed, teeth; 16-bit projections; detector and energy details not given in the parts read
+- reported-results: S+P gave the lowest coefficient entropy on all ten 16-bit sinograms (mean 5.56 bpp vs 5.63–6.19 bpp for the other transforms; raw first-order entropy 6.19–7.13 bits); mean compressed size 96,691 bytes (S+P + arithmetic), 96,954 (S+P + Huffman) vs 120,820 (gzip); on byte-split data the S transform was best (mean 4.96 bpp); all as stated by the author
+- stated-limitations: ten images only; a single scanner; computational cost higher for the byte-split variant
+- implementations-mentioned: own implementation (not published); gzip used for comparison
+- follow-up: Martins, V. (2002), Avaliação da taxa de compressão sem perdas em projeções de tomografia computadorizada, MSc UFPR, hdl:1884/24743 (same group, not read)
+
+## Language sweep 2026-11-11 — found through the sweep's DICONDE queries (en)
+
+### dicom-to-tiff-archival-nuclear-stockpile_mcguiness_2026
+- cite: McGuiness, L. (2026). DICOMs, Missiles, and Metadata: The U.S. Nuclear Weapons Program Leverages a Medical Standard. Issues in Science and Technology Librarianship (short communication, published 2026-01-07). doi:10.29173/istl2937. LANL report LA-UR-25-29163.
+- lang: en
+- type: journal
+- tier: T1 (peer-reviewed library-science journal; short communication)
+- copyright: OL:CC-BY-NC-4.0 (per OpenAlex for the publisher version; DOAJ lists CC BY-SA); AAM with US Government licence notice read
+- read-copy: https://www.osti.gov/servlets/purl/3374227 (accepted manuscript via OSTI; local library/dicom-to-tiff-archival-nuclear-stockpile_mcguiness_2026.pdf, .txt). The publisher host (journals.library.ualberta.ca) was not fetched: its robots.txt disallows AI agents by name.
+- found: 2026-11-11 OpenAlex search "DICONDE" (publication_year > 2021)
+- areas: P0-04, P0-11
+- summary: Case report from a national-laboratory research library on making about 1,243 DICOM files of industrial radiographs and CT of weapon components findable and viewable in an institutional repository.
+  Each record keeps three files: the original DICOM (preservation copy), a TIFF access copy, and a plain-text dump of all metadata including recursively flattened nested sequences (pixel data excluded).
+  Conversion logic keyed on SamplesPerPixel, BitsAllocated and PhotometricInterpretation: 8-bit grey → 8-bit TIFF, >8-bit grey → 16-bit TIFF, RGB kept, YBR converted to RGB, unknown → 8-bit grey with a log entry.
+  Problems met: 16-bit sources saved as 8-bit, low-contrast or black outputs, files missing PhotometricInterpretation, very large metadata (thousands of fields); fixed by checking BitsAllocated and rescaling pixel values to the full 16-bit range; subject-matter experts compared originals and copies visually.
+  States that the radiographers repurposed medical DICOM fields in a DICONDE-like way (e.g. weapon system in Patient ID, part serial number in Patient Name).
+- concepts: preservation copy vs access copy; DICOM nested sequences (VR SQ); metadata sidecar (TXT); BitsAllocated/BitsStored; PhotometricInterpretation (MONOCHROME1, RGB, YBR_FULL); value rescaling; repurposed patient fields
+- inputs/outputs: DICOM files (radiographs, CT) → TIFF access copies + TXT metadata dumps, alongside the original DICOM
+- reported-results: 1,243 files converted; experts saw no loss of structural detail in side-by-side comparison (as stated; no quantitative check)
+- stated-limitations: some nonstandard DICOM files defaulted to 8-bit; metadata excluded selected fields; the rescaling step changes stored grey values (as described; the author does not discuss quantitative use)
+- implementations-mentioned: own Python script using pydicom, Pillow, NumPy (not published)
+- follow-up: none in scope (references are trade press and the DICOM standard)

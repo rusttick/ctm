@@ -1,8 +1,8 @@
 # P0-11 — Reproducibility and long-term archival concepts — digest
 
-pass-state: snowball complete 2026-11-10
-progress: snowball pass finished: 38 new entries (79 in total), 8 exclusions, blocked 4 PW + 4 BW, 0 supplanted.
-  Next pass: language sweep (German Langzeitarchivierung/nestor, French archivage électronique/NF Z42-013, Japanese, Chinese GB/T electronic archives, Russian GOST R), then gap fill.
+pass-state: language-sweep complete 2026-11-11
+progress: language sweep finished: 20 new entries (99 in total), 1 exclusion (ip-restricted), blocked 8 PW (DIN 31644, DIN 31645, NF Z42-013, GB/T 18894, GB/T 17678, GB/T 23283, ISO/TR 18492, JIS Z 6017 — preview/catalogue only) + 1 BW (francearchives), 0 supplanted.
+  Next pass: gap fill (see gaps below).
 
 ## L3 area overview
 
@@ -38,6 +38,14 @@ Topics and coverage after seed + snowball (details in L2):
 - Integrity, retention and archiving of quality and measurement records: EU GMP Annex 11, MHRA 2018, PIC/S PI 041-1, WHO TRS 1033 Annex 4 (archiving vs backup, true copy, reconstruction of processing, validated migration);
   ISO 15489-1 (PW); ISO 14641 (PW); EN 9300 LOTAR (PW); OIML D 31 and WELMEC Guide 7.2:2026 (asset protection, evidence of intervention, software identifiers incl. OS and drivers).
 
+Language-sweep additions (2026-11-11; details in L2 "Language-sweep additions"):
+- Trust criteria for archives in other national traditions: German nestor criteria 2008 → DIN 31644 (PW) and the ingest/transfer guide DIN 31645 (PW); Brazilian RDC-Arq v2 (CONARQ 2023, CC BY; preservation tied to a trusted repository over the whole record life cycle, chain of custody);
+  French NF Z42-013:2020 electronic-archiving system (PW; with ISO 14641); Spanish ENI electronic-records policy norm (BOE 2012, PD).
+- Evidential value over time: German BSI TR-ESOR (re-time-stamping, evidence records RFC 4998/6283, self-contained AIPs XAIP/LXAIP/ASiC-AIP), Korean NEO packages with administrative signatures (Oh 2016), Italian AIP evidence (ingest report) in UNI 11386 SInCRO packages (AgID 2022).
+- Format policy: CINES five-list format watch (published, widely used, standardised); Korean NAK 37:2025 scored common criteria (openness, interoperability, adoption, functionality) plus type-specific significant properties incl. datasets/databases; LoC GZIP and PNG (DEFLATE-based, no restriction stated).
+- Strategy and media: ISO/TR 18492 (PW) with Chinese GB/T 23283-2026 (MOD) and Russian ГОСТ Р 54989-2012 adoptions; JIS Z 6017 optical-media inspection and migration (PW); Chinese CAD-records archiving GB/T 17678-2025 drafted with aerospace manufacturers (PW).
+- Practice: OAIS AIP built from a production management system (Kim 2025); research-data archiving across eleven disciplines (nestor 2012).
+
 Gaps (for language-sweep and gap-fill passes):
 - Blocked classics: Thompson 1984 (BW), OPM v1.1 and its formal account, Herschel 2017, Simmhan 2005, Freire 2008 (PW); Bajaj 2024 taxonomy (PW); OECD GLP No. 17 (BW); ACM artifact badging (BW); PREMIS 3 OWL page (BW); Smith 2016 software citation (BW).
 - Not yet read: NASEM 2019 consensus report itself (only the commissioned NIST paper); ProvONE (DataONE purl 503); PROV-XML; Research Object model (Bechhofer 2013); FAIR for computational workflows (2025); Milroy 2016; Parker 1997 Monte Carlo arithmetic.
@@ -45,7 +53,10 @@ Gaps (for language-sweep and gap-fill passes):
 - Records standards not recorded: VDA 4958 (only via P0-03), ISO 16175, ISO 23081, ISO 30300, ISO/TR 17797 storage-media selection, NARA format guidance, ISO 16919 current edition (PW).
 - Emulation-as-a-service literature (Rechert et al., iPRES) and preserved-system-image format standardisation not followed.
 - GPU determinism at hardware level (deterministic atomics, Chou 2020) not read; one vendor-coauthored GPU paper excluded as grey.
-- Language sweep pending (German: Langzeitarchivierung, nestor-Kriterien, DIN 31644/31645; French: archivage électronique, NF Z42-013, CINES; Japanese, Chinese GB/T 18894 electronic records archiving; Russian GOST R on electronic archives).
+- Language sweep done 2026-11-11. Still open from it: Russian GOST R texts (54471 = ISO/TR 15801, 54989 = ISO/TR 18492, ГОСТ Р ИСО 15489-2019, 7.0.8-2025) and Rosarchive orders 69/2020, 77/2023 — Russian portals unreachable;
+  Korean NAK 31-1/31-2:2022 package specs (NEO2/NEO3) and NAK 30:2022; Italian UNI 11386:2020 SInCRO text (PW); e-ARQ Brasil; ABNT NBR 15472 (OAIS adoption); Spanish NTI on authentic copy and conversion;
+  JIS Z 6016 / Z 6018; Czech NKP LTP book 2023 and NA ČR bit-preservation methodology (PDFs not served to scripts); DA/T archival standards (China, incl. four-property test); BSI TR-ESOR annexes (ERS, formats F).
+- Still no source on archival of CT volume/projection data or metrology-specific lossy-compression bounds in any language searched.
 
 Open questions (documented, not resolved):
 - Which acceptance criterion applies to a re-run inspection: bit-for-bit identity, accountable/explained differences (Pöll 2021), graded equivalence (Dietrich 2025), or statistical consistency
@@ -59,7 +70,9 @@ Open questions (documented, not resolved):
 Saturation:
 - Snowball axes near saturation: the last 10 steps (3 forward-citation lists of the seed's central papers, 2 further forward lists for saturation, 3 Crossref saturation queries, ISO 16919 and PREMIS–PROV lookups)
   yielded about 9 new relevant items out of roughly 170 hits (about 5 %); forward lists are dominated by supply-chain-security, domain-workflow and HPC-numerics papers outside P0-11's concept scope.
-- Area overall not saturated: language sweep and gap fill not done; several key classics blocked rather than exhausted.
+- Language sweep (2026-11-11): of the last 10 distinct steps (Chinese literature query, Russian portals, CyberLeninka, J-STAGE cinema record, French theses query, Polish query, Czech query, AgID guidelines query, NTI guide query, JIS query) about 3 gave new relevant items;
+  new items came mainly from national standards and archive-authority documents, not from research literature; Russian and Czech blocked by access, not exhausted.
+- Area overall not saturated: gap-fill pass not done; several key classics blocked rather than exhausted.
 
 Terminology (original-language terms where seen):
 - reproducible build (R-B); bit-for-bit / bitwise identical; rebuildability; build environment; reproducibility in space / in time; uncontrolled build input; build non-determinism;
@@ -79,8 +92,21 @@ Terminology (original-language terms where seen):
 - French: Exigences générales pour les instruments de mesure contrôlés par logiciel (OIML D 31); archivage long terme et récupération (EN 9300 FR title); archivage électronique (lead).
 - German: Langzeitarchivierung und -bereitstellung digitaler technischer Produktdokumentationen (EN 9300 DE title).
 - Dutch: Het puur functionele softwaredeploymentmodel (Dolstra thesis).
+- German (sweep): digitales Langzeitarchiv (dLZA); Langzeitverfügbarkeit; Vertrauenswürdigkeit; Zielgruppe; Repräsentationsinformation; Übergabe-/Archiv-/Nutzungspaket; signifikante Eigenschaften; Angemessenheit; Bewertbarkeit; Informationsübernahme;
+  Beweiswerterhaltung; Integritätsnachweis; Archivzeitstempel / Neuzeitstempelung; Hashbaum; Evidence Record; Bewahrungsdienst; Forschungsdaten; digitales Kuratieren.
+- French (sweep): système d'archivage électronique (SAE); archivage à valeur probatoire; archivage pérenne; format pérenne; veille de formats; migration logique; coffre-fort numérique (NF Z42-020).
+- Chinese: 电子文件 (electronic document) vs 电子档案 (electronic record); 归档 (archiving/filing); 长期保存 (long-term preservation); 真实性、完整性、可用性、安全性 (four properties); 版式文档 (fixed-layout document, OFD); 可重现构建 / 确定性构建 (reproducible / deterministic build).
+- Russian: долговременное хранение / долговременная сохранность электронных документов; электронный архив; аутентичность; целостность; достоверность; воспроизводимость вычислений.
+- Japanese: 長期保存; デジタル保存; 見読性の維持 (maintaining legibility); 媒体移行 (media migration); 定期品質検査; 情報パッケージ (AIP); 真正性; 保存メタデータ.
+- Korean: 보존포맷; 권고포맷; 수용가능포맷; 장기보존포맷 / 장기보존패키지 (NEO, NEO2, NEO3); 필수보존속성 (significant properties); 진본성; 무결성; 인캡슐레이션; 에뮬레이션; 마이그레이션; 행정전자서명.
+- Italian: conservazione digitale; sistema di conservazione; pacchetto di versamento / archiviazione / distribuzione (PdV/PdA/PdD); indice del PdA; SInCRO; unità documentaria; rapporto di versamento; evidenze di conservazione; riversamento.
+- Spanish: política de gestión de documentos electrónicos; conservación; calendario de conservación; copia auténtica; trazabilidad; custodia; e-EMGDE.
+- Portuguese (BR): repositório arquivístico digital confiável (RDC-Arq); presunção de autenticidade; cadeia de custódia; relação orgânica; Sigad; SAAI (OAIS).
+- Polish: archiwizacja długoterminowa; długoterminowa ochrona; pakiet informacyjny. Czech: dlouhodobá ochrana digitálních dokumentů (LTP); bitová ochrana; spisová služba.
 
 Access notes for other agents:
+- Language sweep 2026-11-11: std.samr.gov.cn catalogue JSON and detail pages work with curl (GB/T drafters, dates, ISO adoption); JSA webdesk /preview/ PDFs work again; din.de TOC downloads, BSI, BOE, gov.br (use /@@download/file), archives.go.kr, accesson.kr (www host), agid.gov.it, cines.fr worked;
+  files.dnb.de does not resolve locally (WebFetch works); Russian portals no connection; francearchives.gouv.fr JS challenge; m.wwwnew.nkp.cz answers 501; HAL API /search/ is robots-disallowed for scripted use.
 - OpenAlex anonymous access worked throughout this pass (2026-11-10), including cites: filters.
 - Springer Nature AM copies and KCL repository copies carry use restrictions (§ 4.4); kclpure.kcl.ac.uk, peerj.com, dl.acm.org (PDF 403), one.oecd.org (403), acm.org policy pages (403), academic.oup.com PDFs (403), degruyterbrill.com (202 holding page) and id.loc.gov ontology pages (403/502) block automated access.
 - Worked: CCSDS, OIML, WELMEC, PIC/S, WHO cdn, gov.uk, loc.gov format pages, W3C TR, rfc-editor.org, swhid.org, ocfl.io, slsa.dev, reproducible-builds.org, Copernicus, Frontiers PDFs, IJDC galleys, D-Lib, CLIR, UNT Digital Library,
@@ -180,3 +206,17 @@ Archival format assessments and codec IP status:
 
 Records integrity and legal metrology:
 - who-data-integrity-guideline_who_2021; software-guide-7-2_welmec_2026.
+
+### Language-sweep additions to the L2 topics (2026-11-11)
+
+Archival trust criteria and national frameworks:
+- kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008 → din-31644-trustworthy-archives_din_2012 (PW); ingest: din-31645-transfer-long-term-archives_din_2011 (PW);
+  diretrizes-rdc-arq-v2_conarq_2023; nf-z42-013-archivage-electronique_afnor_2020 (PW); nti-politica-gestion-documentos_boe_2012; gb-t-18894-electronic-records-archiving_sac_2016 (PW).
+Evidential value, signatures and packages:
+- tr-esor-preservation-evidence_bsi_2024; preservation-formats-open-formats_oh_2016 (NEO vs BagIt+ZIP); interoperabilita-aip-sincro_agid_2022 (SInCRO AIP, ingest evidence); oais-information-package-historiographical_kim_2025.
+Format policy and assessments:
+- cines-format-selection_cines; preservation-format-selection-criteria_nak_2025; loc-gzip-format-description_loc; loc-png-format-description_loc. One national format annex excluded by identifier (ip-restricted).
+Strategy, media and engineering records:
+- iso-tr-18492-long-term-preservation_iso_2005 (PW) with gb-t-23283-long-term-preservation-electronic-documents_sac_2026 (PW, MOD); jis-z-6017-long-term-preservation_jsa_2013 (PW); gb-t-17678-cad-files-archiving_sac_2025 (PW; cf. lotar-en9300-series_asd_2026).
+Research data:
+- lza-forschungsdaten-bestandsaufnahme_neuroth_2012.

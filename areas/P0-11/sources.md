@@ -1571,3 +1571,392 @@ FAIR, PPAP and AS9102 retention periods (areas/P0-01).
 - concepts: product data; reference / reuse / rationale (3Rs); designated community; descriptive information (OAIS); METS profile; technical data package (TDP); product life cycle support (PLCS) reference data library; standards–implementation mismatch; format multiplicity.
 - stated-limitations: position paper; proposed METS profile and prototype left as next steps.
 - related: lotar-en9300-series_asd_2026; oais-reference-model_ccsds_2024; premis-data-dictionary-v3_premis_2015; loc-step-file-format-description_loc; P0-03 (Lubell's STEP/PMI papers).
+
+### loc-gzip-format-description_loc
+- cite: Library of Congress (2024). GZIP (format description fdd000599, last significant update 2024-01-30, draft status preliminary). Sustainability of Digital Formats. https://www.loc.gov/preservation/digital/formats/fdd/fdd000599.shtml
+- type: web (archival format assessment)
+- tier: T1
+- copyright: PD (US federal government work)
+- read-copy: https://www.loc.gov/preservation/digital/formats/fdd/fdd000599.shtml (library/loc-gzip-format-description_loc.html, .txt)
+- found: 2026-11-10 LoC format browse list (screened in the snowball pass); entry added 2026-11-11 after user decision 2026-11-10 (§ 4.2 DEFLATE clause)
+- areas: P0-11, P0-04
+- summary: LoC's archival assessment of GZIP, a single-stream lossless compression wrapper (.gz) specified in RFC 1952 (v4.3), whose body is a DEFLATE stream (RFC 1951).
+  Per LoC: a file is a sequence of concatenated "members", each with a 10-byte header (magic number, method byte, modification time), optional extra fields (e.g. original file name, header CRC16),
+  the compressed payload and an 8-byte footer (CRC-32 of the uncompressed data and its length modulo 2^32); commonly combined with tar (.tar.gz) to bundle files and directory structure.
+  Sustainability factors as stated: fully disclosed (two informational RFCs with unlimited distribution); wide adoption; no external dependencies; no encryption or technical protection;
+  low transparency (needs software to read; building a decoder from scratch needs some sophistication); self-documentation limited to the header fields.
+  IP status as stated on the page: the reference program is free software under GPL-3.0-or-later; the specification text is copyrighted by its author with unlimited distribution; no restriction on the format stated.
+  LoC holds many GZIP files (mainly web archives); its Recommended Formats Statement lists GZIP as preferred for web archives.
+- concepts: lossless compression wrapper; member concatenation; CRC-32 fixity inside the file; header timestamp and original file name (a source of build non-determinism, cf. source-date-epoch-spec_reproduciblebuilds_2017);
+  zlib vs gzip vs raw DEFLATE wrappings (zlib wrapping: 6 bytes, Adler-32; gzip: at least 18 bytes, CRC-32); identifiers: MIME application/gzip (RFC 6713), PRONOM x-fmt/266, Wikidata Q10287816, NARA NF00204, magic 1F 8B 08.
+- inputs/outputs: any byte stream in; compressed member(s) with integrity check out.
+- stated-limitations: single stream only (bundling needs tar or similar); integrity check detects but does not correct errors; no encryption.
+- related: RFC 1951, RFC 1952, RFC 6713 (rfc-editor.org); loc-png-format-description_loc (same compression inside a zlib wrapping); format-sustainability-factors_loc_2026; P0-04 holds container and codec specifications.
+
+### loc-png-format-description_loc
+- cite: Library of Congress (2025). PNG (Portable Network Graphics) (format description fdd000153, last significant update 2025-07-14, draft status full). Sustainability of Digital Formats. https://www.loc.gov/preservation/digital/formats/fdd/fdd000153.shtml
+- type: web (archival format assessment)
+- tier: T1
+- copyright: PD (US federal government work)
+- read-copy: https://www.loc.gov/preservation/digital/formats/fdd/fdd000153.shtml (library/loc-png-format-description_loc.html, .txt)
+- found: 2026-11-10 LoC format browse list (screened in the snowball pass); entry added 2026-11-11 after user decision 2026-11-10 (§ 4.2 DEFLATE clause)
+- areas: P0-11, P0-04, P0-05
+- summary: LoC's archival assessment of PNG, a lossless raster format (datastream + file format) maintained by the W3C PNG Working Group; editions: W3C 1.0 (1996), 1.1, 1.2,
+  ISO/IEC 15948:2004 (= W3C Second Edition) and W3C Third Edition Recommendation (2025-06-24; adds frame-based animation, APNG).
+  Structure per LoC: an 8-byte signature followed by chunks (length, type, data, CRC); critical chunks IHDR, PLTE, IDAT, IEND, plus optional ancillary chunks; the only compression method defined is DEFLATE with a window of at most 32 KiB, always lossless.
+  Indexed, greyscale and truecolour images with optional alpha; sample depths 1–16 bits; gamma, chromaticity and full ICC profile chunks; text chunks with predefined keywords (Title, Author, Description, Creation Time, Software, Source, Comment…);
+  XMP embedding possible but practice is inconsistent.
+  Sustainability factors as stated: open standard, fully documented; very wide adoption (LoC holds over 52 million PNG files, 2025; listed as preferred or acceptable by several national archives per the OPF comparison);
+  IP status as stated on the page: none; no external dependencies; no technical protection; security notes only for application-extension and unregistered chunks.
+  LoC Recommended Formats Statement: preferred for digital photographs, other graphic images and 2D/3D CAD raster images (no version specified).
+- concepts: chunk-based datastream; critical vs ancillary chunks; per-chunk CRC (in-file fixity); 16-bit greyscale samples (relevant to storing CT slices or projections as 2D images); text-chunk metadata keywords (Software, Creation Time, Source as provenance carriers);
+  identifiers: image/png, PRONOM fmt/11, fmt/12, fmt/13, NARA NF00381–NF00383 and NF00647, Wikidata Q178051.
+- inputs/outputs: 2D raster image (single frame, or frames with APNG) in; lossless chunked file out.
+- stated-limitations: limited and inconsistent metadata practice (XMP/EXIF); no CMYK; larger files than lossy formats; still 2D only (no volumetric structure).
+- related: ISO/IEC 15948:2004 (PW; W3C Second Edition is the same text, free); W3C PNG Third Edition (2025); loc-gzip-format-description_loc (same compression, gzip wrapping); format-sustainability-factors_loc_2026.
+
+### kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008
+- cite: nestor-Arbeitsgruppe Vertrauenswürdige Archive – Zertifizierung (Bergmeyer, W.; Dobratz, S.; Hänger, A.; Huth, K.; Keitel, C.; Klump, J.; Korb, N.; Rödig, P.; Rohde-Enslin, S.; Schoger, A.; Schröder, K.; Steinke, T.; Strathmann, S.; Wiesenmüller, H.) (2008).
+  nestor-Kriterien: Kriterienkatalog vertrauenswürdige digitale Langzeitarchive, Version 2. nestor-materialien 8. Frankfurt am Main: nestor c/o Deutsche Nationalbibliothek. urn:nbn:de:0008-2008021802
+- title-orig: nestor-Kriterien: Kriterienkatalog vertrauenswürdige digitale Langzeitarchive
+- title-en: nestor criteria: catalogue of criteria for trusted digital long-term repositories (an English edition, nestor-materialien 8 eng, 2009, exists; not read)
+- lang: de
+- type: report (criteria catalogue; basis of DIN 31644)
+- tier: T2
+- copyright: FR (no licence or rights statement in the document)
+- read-copy: https://files.dnb.de/nestor/materialien/nestor_mat_08.pdf (publisher copy; fetched via WebFetch because the host did not resolve from the local shell; library/kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008.pdf, .txt)
+- found: 2026-11-11 WebSearch "nestor Kriterienkatalog vertrauenswürdige digitale Langzeitarchive Version 2"
+- areas: P0-11
+- summary: German criteria catalogue for assessing whether a digital long-term repository (digitales Langzeitarchiv, dLZA) is trustworthy, written by archives, libraries, museums and a research data centre, aligned with OAIS terms and functions.
+  Defines the repository as an organisation (people + technical systems) responsible for long-term preservation, availability and interpretability for a defined target group (Zielgruppe ≈ OAIS Designated Community),
+  "long-term" meaning across changes of hardware, software and target group; distinguishes Langzeitarchivierung from IT "archiving" in the short-term sense (zip/tar archives).
+  Trustworthiness is defined as a system operating according to its goals and specifications; integrity, authenticity, confidentiality and availability are the IT-security base values.
+  Derivation principles: abstraction, OAIS terminology; application principles: documentation, transparency (internal/external, restricted disclosure to a certifier), adequacy (Angemessenheit: criteria judged against the repository's own goals) and assessability (indicators where no measurable property exists).
+  14 criteria in three groups: A organisational framework (goals, target groups, access and interpretability, legal and contractual rules, financing, staff, long-term planning, succession, quality management and documentation);
+  B handling of objects (integrity and authenticity at ingest, archival storage and access; technical planning; SIP/AIP/DIP specification; significant properties; technical control; transformation; storage and readability; preservation strategies;
+  identification of objects and relations; metadata for description, structure, technical, logistical/rights and provenance; package-structure preservation); C infrastructure and security. Includes a checklist, glossary and an English/German core-requirements annex.
+- concepts: digitales Langzeitarchiv; Vertrauenswürdigkeit; Zielgruppe; Informationsobjekt, Repräsentation, Repräsentationsinformation; Inhaltsdaten vs Metadaten; Informationspaket (Übergabe-, Archiv-, Nutzungspaket = SIP/AIP/DIP);
+  signifikante Eigenschaften (significant properties: choose which properties to keep, possibly keep several representations); Integrität, Authentizität auf allen Stufen; Angemessenheit; Bewertbarkeit; Transparenz.
+- inputs/outputs: repository documentation and practice in; a criteria-by-criteria self-assessment or certification evidence out.
+- stated-limitations: criteria are abstract and goal-relative; examples reflect 2008 practice and are not exhaustive; some trust properties have no measurable indicator.
+- related: oais-reference-model_ccsds_2024; trustworthy-digital-repositories-audit_ccsds_2024; DIN 31644 (derived standard); nestor-Siegel (extended certification); coretrustseal-requirements-2026-2028_coretrustseal_2025.
+
+### din-31644-trustworthy-archives_din_2012
+- cite: DIN 31644:2012-04 Information und Dokumentation – Kriterien für vertrauenswürdige digitale Langzeitarchive / Information and documentation – Criteria for trustworthy digital archives (status: current)
+- title-orig: Information und Dokumentation – Kriterien für vertrauenswürdige digitale Langzeitarchive
+- lang: de
+- copyright: PW
+- scope: German national standard that turns the nestor criteria catalogue into a framework standard for trustworthy digital long-term archives (per the contents list and the DIN committee page).
+  Contents list: terms; realisation and evaluation of trustworthy archives; application principles (documentation, transparency, adequacy, assessability);
+  criteria in three groups — organisational framework (goals, appropriate use of information objects and their representations, legal and contractual rules, planning),
+  handling of information objects and their representations (integrity, authenticity, handling of packages, data management), infrastructure and security;
+  informative annexes: English–German term concordance, examples of archives, examples per criterion.
+- governs: trust criteria for any organisation that keeps digital records long term (self-assessment; basis of the nestor seal).
+- related: kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008 (source catalogue, free); din-31645-transfer-long-term-archives_din_2011; ISO 16363 / CCSDS 652.0 (trustworthy-digital-repositories-audit_ccsds_2024); nestor-Siegel.
+- source-of-info: https://www.din.de/en/getting-involved/standards-committees/nid/publications/wdc-beuth:din21:147058907 and table-of-contents PDF …/toc-1854419/download (library/din-31644-trustworthy-archives_din_2012.pdf, .txt)
+- purchase: DIN Media, from EUR 119.20 (checked 2026-11-11)
+- areas: P0-11
+- found: 2026-11-11 WebSearch "DIN 31644 Kriterien für vertrauenswürdige digitale Langzeitarchive …"
+
+### din-31645-transfer-long-term-archives_din_2011
+- cite: DIN 31645:2011-11 Information und Dokumentation – Leitfaden zur Informationsübernahme in digitale Langzeitarchive / Information and documentation – Guide to the transfer of information objects into digital long-term archives (status: current)
+- title-orig: Information und Dokumentation – Leitfaden zur Informationsübernahme in digitale Langzeitarchive
+- lang: de
+- copyright: PW
+- scope: Organisational guide for transferring information objects from a producer into a digital long-term archive while keeping integrity and authenticity; assigns responsibilities to producer and archive per planning step;
+  covers one-off transfers and repeated or automated transfer processes (DIN page).
+  Contents list: objects (selection of information to archive, analysis of the data export, adapting objects, selection and responsibility for metadata, identification, definition and documentation of significant properties);
+  processes (definition of transfer packages: relationships, content structure, package identification; validation processes and their degrees of fulfilment, people, tools and timing; transfer from the producer system: framework analysis, infrastructure check, implementation);
+  management (legal and contractual conditions incl. copyright status, liability; transfer agreement and transfer protocol; cost and staff estimates); normative annex A overview of planning steps; informative annex B metadata standards and a classification of significant properties.
+- governs: the ingest (Übernahme) step between a producing system — e.g. a measurement or inspection system — and an archive.
+- related: din-31644-trustworthy-archives_din_2012; OAIS producer–archive interface (CCSDS 651.0 / ISO 20652, not in the corpus); oais-reference-model_ccsds_2024.
+- source-of-info: https://www.din.de/en/getting-involved/standards-committees/nid/publications/wdc-beuth:din21:145158117 and table-of-contents PDF …/toc-1818277/download (library/din-31645-transfer-long-term-archives_din_2011.pdf, .txt)
+- purchase: DIN Media, from EUR 97.40 (checked 2026-11-11)
+- areas: P0-11
+- found: 2026-11-11 WebSearch "DIN 31644 … DIN 31645 Leitfaden Informationsübernahme"
+
+### tr-esor-preservation-evidence_bsi_2024
+- cite: Bundesamt für Sicherheit in der Informationstechnik (2024). BSI Technische Richtlinie 03125: Beweiswerterhaltung kryptographisch signierter Dokumente (TR-ESOR), Hauptdokument, Version 1.3 (2022-03-31), update 1.3-1 (2024-10-21). Bonn: BSI.
+- title-orig: Beweiswerterhaltung kryptographisch signierter Dokumente (TR-ESOR)
+- title-en: Preservation of evidence of cryptographically signed documents (BSI title)
+- lang: de (an English edition and an English guideline TR-ESOR-LEIT v1.3 exist; not read)
+- type: report (government technical guideline, with annexes and a certification scheme)
+- tier: T2
+- copyright: FR (© BSI 2024; no licence or use restriction stated)
+- read-copy: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03125/BSI_TR_03125_V1_3_1.pdf (publisher; library/tr-esor-preservation-evidence_bsi_2024.pdf, .txt)
+- found: 2026-11-11 WebSearch "BSI TR-03125 TR-ESOR Beweiswerterhaltung kryptographisch signierter Dokumente"
+- areas: P0-11, P0-12, P0-21
+- summary: German federal technical guideline for keeping the evidential value (Beweiswert) of signed and unsigned electronic records over legally required retention periods; based on the eIDAS Regulation (EU 910/2014), the German trust-services act (VDG § 15)
+  and the ETSI preservation standards (ETSI SR 019 510, TS 119 511, TS 119 512); it profiles existing formats rather than defining new ones.
+  Defines integrity evidence as the technical ability to prove that information is unchanged, and authenticity as the ability to identify the issuer even after a long time.
+  Core idea: signatures and time-stamps lose their proof value when algorithms or parameters stop being secure, so preserved data must be re-protected in time; a new qualified time-stamp over hash representations
+  (hash trees, Evidence Records per RFC 4998 / RFC 6283, profiled in annex TR-ESOR-ERS) is legally sufficient, and validation data (certificates, revocation data) should be collected at signing/validation time and stored with the record.
+  Specifies use cases of a preservation middleware (store signed and unsigned data, modify by versioning, retrieve, retrieve technical evidence, delete, retrieve preservation profiles and logs), self-contained archival information packages (XAIP, logical LXAIP, ASiC-AIP),
+  a reference IT architecture (application – middleware – crypto module – long-term storage) with interface requirements, recommended document and exchange formats, organisational requirements and a conformity-certification scheme.
+  Notes that some regimes (scientific studies, approval documentation) require research results to stay reproducible and evaluable over the retention period.
+- concepts: Beweiswerterhaltung (preservation of evidential value); Integritätsnachweis; Authentizität; Bewahrungsdienst (preservation service); Archivzeitstempel / Neuzeitstempelung (re-time-stamping); Hashbaum (hash tree); Evidence Record (ERS);
+  Validierungsdaten; selbsttragendes Archivinformationspaket (self-contained AIP: XAIP, LXAIP, ASiC-AIP); Preservation Evidence Policy (PEP); Eingangs-Hashwert / Eingangs-Zeitstempel (ingest hash or time-stamp for unsigned data); Aufbewahrungsfrist.
+- inputs/outputs: records (signed or not) plus validation data in; preserved AIPs with evidence records and technical evidence (validation reports) out.
+- stated-limitations: only the evidential value present from the start can be preserved; organisational hints are not a full security concept; formats limited to the profiles listed in the annexes.
+- related: DIN 31647 (preservation of evidence of signed documents, DIN counterpart; not read); ETSI TS 119 511/512 (cited in P0-12); RFC 4998, RFC 6283; oais-reference-model_ccsds_2024; iso-14641-electronic-archiving_iso_2018.
+
+### lza-forschungsdaten-bestandsaufnahme_neuroth_2012
+- cite: Neuroth, H.; Strathmann, S.; Oßwald, A.; Scheffel, R.; Klump, J.; Ludwig, J. (eds.) (2012). Langzeitarchivierung von Forschungsdaten: Eine Bestandsaufnahme. Version 2.0. Boizenburg: Verlag Werner Hülsbusch / Göttingen: Universitätsverlag. ISBN 978-3-86488-008-7. urn:nbn:de:0008-2012031401
+- title-orig: Langzeitarchivierung von Forschungsdaten: Eine Bestandsaufnahme
+- title-en: Long-term archiving of research data: a stocktaking
+- lang: de
+- type: book (edited volume, nestor)
+- tier: T2
+- copyright: OL:CC-BY-NC-SA-3.0 (digital version; simple use rights with the publisher)
+- read-copy: https://publikationen.ub.uni-frankfurt.de/opus4/files/24341/nestor_lza_forschungsdaten_bestandsaufnahme.pdf (repository copy of the publisher PDF; library/lza-forschungsdaten-bestandsaufnahme_neuroth_2012.pdf, .txt)
+- found: 2026-11-11 WebSearch "Langzeitarchivierung von Forschungsdaten Eine Bestandsaufnahme Neuroth 2012"
+- areas: P0-11
+- summary: Comparative survey of how eleven disciplines (social sciences, psycholinguistics, education, humanities, classics, geosciences, climate research, biodiversity, medicine, particle physics, astronomy) handle long-term archiving of research data,
+  each chapter structured by the same guiding questions (cooperative structures, data and metadata, internal organisation, perspectives); framed by the OAIS model and the national and international state of discussion (DFG, Alliance initiative, Wissenschaftsrat).
+  The synthesis (Ludwig) and the theses (Neuroth, Oßwald, Schwiegelshohn) state: data centres per discipline are the preferred structure, but criteria and checks for their trustworthiness were still open;
+  almost every discipline has its own (mostly XML) metadata formats and a large variety of data formats, often vendor-specific, with open formats used where instruments and prescribed software allow;
+  format diversity is limited either by a policy, de facto by instruments, or not at all; the authors argue that the larger risk is not format obsolescence as such but losing the technical environment and the background information needed to interpret the data;
+  data volumes could not be quantified but were rising sharply; preparatory data management upstream of the archive has discipline-specific and generic parts.
+- concepts: Forschungsdaten; Langzeitarchivierung vs Langzeitverfügbarkeit; digitales Kuratieren (digital curation); Datenzentrum; Nachnutzung; fachspezifische Metadatenformate; Formatvielfalt; proprietäre Gerätesoftware;
+  Hintergrundinformation zur Interpretation (≈ OAIS Representation Information); Vertrauenswürdigkeit von Datenzentren.
+- inputs/outputs: discipline practices in; comparative findings and theses out.
+- stated-limitations: exemplary selection of disciplines; state as of 2011/2012; no engineering or metrology discipline among the eleven (the closest are physics and geosciences instrument data).
+- related: kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008; oais-reference-model_ccsds_2024; nestor Handbuch (Neuroth et al., 2010, v2.3; lead, not read).
+
+### nf-z42-013-archivage-electronique_afnor_2020
+- cite: AFNOR NF Z42-013:2020-10 Archivage électronique – Recommandations et exigences / Electronic archiving – Guidance and requirements (78 p.; status: current; replaces NF Z42-013:2009-03)
+- title-orig: Archivage électronique – Recommandations et exigences
+- lang: fr
+- copyright: PW
+- scope: French national standard setting functional, organisational and security requirements and recommendations for designing and operating an electronic archiving system (Système d'Archivage Électronique, SAE)
+  whose aim is to keep an electronic record under conditions that preserve and demonstrate its integrity for the whole retention period (AFNOR catalogue summary).
+  The 2009 edition (cancelled) covered technical and organisational measures for recording, archiving, consulting and communicating digital documents to ensure their preservation and integrity.
+  Secondary sources (not used as sources) describe the 2020 edition as broader and less prescriptive than 2009, with 275 requirements and 95 recommendations, and certification through the NF 461 mark jointly with ISO 14641.
+- governs: design and operation of an archiving system for records that may need to serve as evidence (archivage à valeur probatoire).
+- related: iso-14641-electronic-archiving_iso_2018 (international counterpart, derived from the 2009 edition); NF Z42-020 (digital safe component, coffre-fort numérique; not read); NF Z44-022 MEDONA and SEDA (exchange model; see francearchives entry if added).
+- source-of-info: https://www.boutique.afnor.org/fr-fr/norme/nf-z42013/archivage-electronique-recommandations-et-exigences/fa197009/260701 (library/nf-z42-013-archivage-electronique_afnor_2020.html, .txt)
+- purchase: AFNOR boutique (price not shown in the static page; checked 2026-11-11); AFNOR states that its national and European collection can be consulted free of charge in its regional offices.
+- areas: P0-11
+- found: 2026-11-11 WebSearch "NF Z42-013 2020 archivage électronique …"
+
+### cines-format-selection_cines
+- cite: CINES – Centre Informatique National de l'Enseignement Supérieur (n.d., site © 2022). File format selection (Expertises – file format – sélection). https://www.cines.fr/preservation/expertises/file-format/selection/
+- title-orig: Sélection des formats (page body in English on the French site)
+- lang: en (French public institution; French terms: archivage pérenne, format pérenne, migration logique)
+- type: web (policy page of a national preservation centre)
+- tier: T3
+- copyright: FR (© CINES 2022)
+- read-copy: https://www.cines.fr/preservation/expertises/file-format/selection/ (library/cines-format-selection_cines.html, .txt)
+- found: 2026-11-11 WebSearch "CINES archivage pérenne formats de fichiers acceptés PAC …"
+- areas: P0-11
+- summary: Format admission policy of the French national centre for long-term preservation of higher-education and research data (platform PAC). The first condition for archiving a format is that it can be fully exploited for an unlimited period,
+  so a complete specification must be available, free and without time limits; the format may be proprietary if published. Three criteria: published, widely used (or soon to be), standardised if possible.
+  Selection serves validity checking at ingest, migration and long-term readability; the policy minimises the number of accepted formats to keep logical migration and monitoring manageable.
+  Format watch (veille) runs five lists: under review; potentially acceptable; accepted (the only public list, checked by the FACILE validation service); threatened by obsolescence (users asked to stop submitting); obsolete (no longer accepted; holdings to be migrated).
+- concepts: archivage pérenne; format pérenne; veille de formats (format watch); migration logique (logical migration); validation de format à l'ingest; list lifecycle (review → candidate → accepted → threatened → obsolete); FACILE; PAC.
+- inputs/outputs: candidate formats and monitoring signals in; format lists and migration triggers out.
+- stated-limitations: criteria are qualitative; the accepted list is published separately (FACILE) and changes over time.
+- related: format-sustainability-factors_loc_2026 (LoC factors, comparable criteria); loc-png-format-description_loc; oais-reference-model_ccsds_2024 (preservation planning); CINES PAC certification documents (Data Seal of Approval 2014–2017; not read).
+
+### gb-t-18894-electronic-records-archiving_sac_2016
+- cite: GB/T 18894-2016 电子文件归档与电子档案管理规范 / Specification on electronic documents archiving and electronic records management (recommended national standard; issued 2016-08-29, in force 2017-03-01; last review 2023-12-28: remains valid; status: current; replaces GB/T 18894-2002)
+- title-orig: 电子文件归档与电子档案管理规范
+- lang: zh
+- copyright: PW (official text readable online only through the national full-text system; not fetched — detail pages return an empty body to scripts; university reposts not used, § 4.4)
+- scope: Not read. Per the national catalogue: a management standard (CCS A14, ICS 01.140.20) under the National Archives Administration of China (国家档案局, committee 241), drafted by that administration.
+  It is the general Chinese standard for moving electronic documents (电子文件) into the archive and managing them as electronic records (电子档案); it is the base text that later sector standards (government web pages, government services, CAD files, accounting vouchers) specialise.
+- governs: archiving of electronic records produced by business systems in China (including technical and inspection documents of enterprises).
+- related: GB/T 17678-2025 (CAD records; gb-t-17678-cad-files-archiving_sac_2025); GB/T 39784-2021 电子档案管理系统通用功能要求 (general functional requirements for electronic-records management systems); GB/T 29194-2012 电子文件管理系统通用功能要求;
+  GB/T 31021.2-2014 (conformance-test rules for archive management systems); GB/T 39755.1/.2-2021 (electronic-records management capability system and its assessment); GB/T 33190-2016 (fixed-layout document storage and exchange format, OFD); GB/T 44555-2024 (packaging of electronic accounting vouchers);
+  archival industry standards DA/T 47-2009 (requirements for long-term-preservation formats of fixed-layout electronic files) and the "four properties" test (真实性、完整性、可用性、安全性 authenticity, integrity, usability, security) described in DA/T test standards (not read); iso-15489-1-records-management_iso_2016.
+- source-of-info: https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D81026D3A7E05397BE0A0AB82A (library/gb-t-18894-electronic-records-archiving_sac_2016.html, .txt); catalogue search JSON std.samr.gov.cn/gb/search/gbQueryPage
+- purchase: Standards Press of China (price not checked); free online reading through openstd.samr.gov.cn for humans
+- areas: P0-11
+- found: 2026-11-11 WebSearch "GB/T 18894-2016 电子文件归档与电子档案管理规范 …" + SAMR catalogue query "18894"
+
+### gb-t-17678-cad-files-archiving_sac_2025
+- cite: GB/T 17678-2025 CAD电子文件归档与管理规范 / Specification for filing and management of CAD electronic records (recommended national standard; issued 2025-12-31, in force 2026-07-01; status: current; replaces GB/T 17678.1-1999 and GB/T 17678.2-1999)
+- title-orig: CAD电子文件归档与管理规范
+- lang: zh
+- copyright: PW (official text not fetched; see gb-t-18894 entry for access)
+- scope: Not read. Per the national catalogue: management standard (CCS A14, ICS 01.140.20) under the National Archives Administration (committee 241); drafted by the Central Archives with a commercial-aircraft manufacturer, an aviation-industry group, a space-technology group and a power-construction group —
+  i.e. written for engineering design records. It merges and replaces the 1999 two-part standard on optical-disc storage, archiving and management of CAD files (part 1 archiving and records management; part 2 information structure on optical discs).
+- governs: archiving and management of CAD (design) records, the Chinese counterpart topic to EN 9300 LOTAR (lotar-en9300-series_asd_2026).
+- related: GB/T 18894-2016; GB/T 17679-1999 (conformance test of CAD file optical-disc archiving; current); lotar-en9300-series_asd_2026; loc-step-file-format-description_loc.
+- source-of-info: https://std.samr.gov.cn/gb/search/gbDetailed?id=473EBB99D730455EE06397BE0A0ABB9A (library/gb-t-17678-cad-files-archiving_sac_2025.html, .txt)
+- purchase: Standards Press of China (price not checked)
+- areas: P0-11, P0-03
+- found: 2026-11-11 SAMR catalogue query "电子档案", "电子文件"
+
+### gb-t-23283-long-term-preservation-electronic-documents_sac_2026
+- cite: GB/T 23283-2026 电子文档信息的长期保存 / Long-term preservation of electronic document-based information (recommended national standard, method standard; issued 2026-09-28, in force 2027-10-01; status: issued, not yet in force; replaces GB/Z 23283-2009 基于文件的电子信息的长期保存)
+- title-orig: 电子文档信息的长期保存
+- lang: zh
+- copyright: PW (official text not fetched)
+- scope: Not read. Per the national catalogue: modified adoption (MOD) of ISO/TR 18492:2005 (Long-term preservation of electronic document-based information); committee TC86/SC7 (document imaging, general issues); ICS 37.080; drafted by Renmin University of China and municipal archives of Beijing and Shanghai (one technology firm also listed).
+  The 2009 predecessor was a guidance document (GB/Z) adopting the same ISO technical report; the 2026 edition raises it to a recommended national standard.
+- governs: strategy-level guidance for keeping electronic document-based information usable and trustworthy over technology changes (ISO/TR 18492 topic).
+- related: ISO/TR 18492:2005 (PW, not in the corpus); GB/T 23286.1-2009 and GB/T 23286.3-2021 (PDF/A-1 and PDF/A-3 adoptions; iso-19005-pdfa_iso_2020); WH/T 72-2015 (library digital-resource long-term-preservation information package) and WH/Z 1-2012 (preservation metadata) — Chinese culture-sector standards listed as related by the catalogue;
+  planned standard 20255037-T-469 信息与文献 互操作和保存用数据交换协议 (information and documentation — data exchange protocol for interoperability and preservation; draft).
+- source-of-info: https://std.samr.gov.cn/gb/search/gbDetailed?id=5CB12E0EFAAC2034E06397BE0A0A34FB (library/gb-t-23283-long-term-preservation-electronic-documents_sac_2026.html, .txt)
+- purchase: Standards Press of China (price not checked)
+- areas: P0-11
+- found: 2026-11-11 SAMR catalogue query "长期保存"
+
+### iso-tr-18492-long-term-preservation_iso_2005
+- cite: ISO/TR 18492:2005 Long-term preservation of electronic document-based information (ISO/TC 171/SC 1; technical report; status: current per national catalogues)
+- copyright: PW
+- scope: Practical methodological guidance for keeping authentic electronic document-based information usable and retrievable when the retention period exceeds the life of the hardware and software that created it; addressed jointly to IT staff, document and records managers and archivists;
+  applies to information produced by information systems and kept as evidence of business transactions; excludes creation, capture and classification of the documents (store and national-body summaries).
+  Contents list: goals of a long-term preservation strategy; strategy elements — media renewal, metadata, migration; developing a strategy — policy, quality control, security, environmental control and monitoring; informative annex of national electronic-records programmes.
+- governs: preservation strategy for records kept as evidence (e.g. inspection reports and their data) beyond technology lifetimes.
+- related: national adoptions found in this pass — GB/T 23283-2026 (MOD; gb-t-23283-long-term-preservation-electronic-documents_sac_2026) and its predecessor GB/Z 23283-2009; ГОСТ Р 54989-2012/ISO/TR 18492:2005 «Обеспечение долговременной сохранности электронных документов» (Russian adoption, per secondary sources; portal unreachable);
+  AS ISO 18492-2006 (Australia); PD ISO/TR 18492:2005 (UK); DIN catalogue entry (contents list used here). Neighbours: ISO/TR 15801 (trustworthiness of electronically stored information; ГОСТ Р 54471-2011), iso-14641-electronic-archiving_iso_2018, iso-15489-1-records-management_iso_2016.
+- source-of-info: DIN table-of-contents PDF https://www.din.de/de/mitwirken/normenausschuesse/nid/veroeffentlichungen/wdc-beuth:din21:85305139/toc-9663389/download (library/iso-tr-18492-long-term-preservation_iso_2005.pdf, .txt); store summaries found by WebSearch (GSO, iss.rs, standards.ie)
+- purchase: national stores (prices not checked)
+- areas: P0-11
+- found: 2026-11-11 lead from the Chinese catalogue (adoption note of GB/T 23283-2026) and a Russian WebSearch (ГОСТ Р 54989-2012); WebSearch "ISO/TR 18492:2005 … scope"
+
+### oais-information-package-historiographical_kim_2025
+- cite: Kim, B. (金 甫榮); Nakamura, S. (中村 覚); Yamada, T. (山田 太造); Watanave, H. (渡邉 英徳) (2025). デジタル資料の長期保存のためのOAIS参照モデルによる情報パッケージの作成：東京大学史料編纂所を事例に. デジタルアーカイブ学会誌 (Journal of the Japan Society for Digital Archive) 9(3):e15–e24. doi:10.24506/jsda.9.3_e15
+- title-orig: デジタル資料の長期保存のためのOAIS参照モデルによる情報パッケージの作成：東京大学史料編纂所を事例に
+- title-en: Creation of an information package based on the OAIS reference model for the long-term preservation of digital materials: the case of the Historiographical Institute, the University of Tokyo
+- lang: ja
+- type: journal (practice paper)
+- tier: T1
+- copyright: OL:CC-BY-4.0
+- read-copy: https://www.jstage.jst.go.jp/article/jsda/9/3/9_e15/_article/-char/ja/ (landing page with abstract only; PDF path disallowed by J-STAGE robots.txt, not fetched; library/oais-information-package-historiographical_kim_2025.html, .txt)
+- found: 2026-11-11 J-STAGE API "デジタル保存"
+- areas: P0-11
+- summary: Maps the metadata of an operational image-digitisation progress-management system onto the elements of an OAIS Archival Information Package to find what blocks AIP creation in practice.
+  Per the abstract, three issues arise: (1) how to describe and package technical metadata with preservation planning, workflow and interoperability in mind; (2) making explicit the information that supports authenticity; (3) deciding the range of information the organisation can actually control.
+  Contribution as stated: testing the abstract AIP concept on a concrete production system — analogous to deriving an AIP from an inspection or scan-management database.
+- concepts: OAIS参照モデル (OAIS reference model); 情報パッケージ / AIP (アーカイブ情報パッケージ); 保存メタデータ; 技術的メタデータ (technical metadata); 真正性 (authenticity); 統制可能な情報範囲 (controllable scope of information); デジタル保存; 長期保存.
+- inputs/outputs: an existing production/management system's metadata in; a metadata-to-AIP mapping and a list of issues out.
+- stated-limitations: single case (historical-document images); details only in the full text, which was not read.
+- related: oais-reference-model_ccsds_2024; premis-data-dictionary-v3_premis_2015; kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008 (package structure criteria).
+
+### preservation-formats-open-formats_oh_2016
+- cite: Oh, S. (오세라); Jeong, M. (정미리); Yim, J. (임진희) (2016). 공개포맷에 기반한 전자기록 보존 포맷 재설계 방향 연구. 한국기록관리학회지 (Journal of Korean Society of Archives and Records Management) 16(4):79–120. doi:10.14404/JKSARM.2016.16.4.079
+- title-orig: 공개포맷에 기반한 전자기록 보존 포맷 재설계 방향 연구
+- title-en: Redesigning electronic records preservation formats based on open formats (journal's English title)
+- lang: ko
+- type: journal
+- tier: T1
+- copyright: OL:CC-BY-NC-ND-4.0
+- read-copy: https://www.accesson.kr/jksarm/assets/pdf/1351/journal-16-4-79.pdf (publisher; library/preservation-formats-open-formats_oh_2016.pdf, .txt); landing page https://www.accesson.kr/jksarm/v.16/4/79/1351
+- found: 2026-11-11 WebSearch "국가기록원 표준 NAK/S 전자기록물 장기보존 포맷 기술 규격 …"
+- areas: P0-11
+- summary: Reviews the Korean public-records long-term preservation scheme in which documents were converted to a PDF/A-1-based document preservation format and records older than 30 years were wrapped into NEO
+  (the National Archives of Korea long-term preservation format: an XML encapsulation of the records file hierarchy, original and converted files encoded inside XML, records-management metadata, management history and administrative digital signatures, modelled on the Australian VEO).
+  Lists the operational problems reported (conversion errors, re-wrapping after any metadata change or certificate renewal, visual checking requiring decoding through a dedicated viewer) and the expected move from a proprietary word-processor format to ODF in cloud-based government document production.
+  Proposes: keep ODF source documents in ODF extended with records-management metadata instead of converting to PDF/A-1; use ODF as a target for migrating proprietary formats; replace the XML-encapsulated package by a BagIt package zipped per ISO/IEC 21320-1 (ZIP profile) with signatures and metadata as separate files.
+  Background chapter compares migration, emulation and encapsulation as preservation strategies and Korean literature calling for a national emulation strategy.
+- concepts: 문서보존포맷 (document preservation format); 장기보존포맷 (long-term preservation format) NEO; 인캡슐레이션 (encapsulation); 마이그레이션 (migration); 에뮬레이션 (emulation); 진본성 (authenticity); 무결성 (integrity);
+  행정전자서명 (administrative digital signature) and 시점확인 (time-stamping) inside the package; 공개포맷 / 오픈포맷 (open format); BagIt + ISO/IEC 21320 ZIP package; VEO (Victorian Electronic Records Strategy encapsulated object).
+- inputs/outputs: records in proprietary or open office formats plus metadata and signatures in; a proposed package and format policy out.
+- stated-limitations: proposal stage; national standards then in force (NAK/TS 2, NAK/TS 3) were later revised (NAK 30:2022, NAK 37:2022 per secondary sources; not read).
+- related: bagit-packaging-format_kunze_2018; ocfl-specification-v11_ocfl_2024; tr-esor-preservation-evidence_bsi_2024 (signatures and re-time-stamping in AIPs); iso-19005-pdfa_iso_2020; emulation-virtualization-preservation_rosenthal_2015.
+
+### preservation-format-selection-criteria_nak_2025
+- cite: 국가기록원 (National Archives of Korea) (2025). NAK 37:2025(v2.0) 전자기록물 보존포맷 선정기준 / Selection criteria for preservation format of digital records, version 2.0 (first issued 2022-10-17 as v1.0, NAK notice 2022-5; revised 2025-12-26, notice 2025-10). Daejeon: National Archives of Korea.
+- title-orig: 전자기록물 보존포맷 선정기준
+- lang: ko
+- type: standard (national records-management public standard; free)
+- tier: T1
+- copyright: FR (public work freely usable under Korean Copyright Act art. 24-2 with attribution; for-profit unauthorised reproduction and distribution of the text prohibited — a restriction on copying the text, treated like an NC term under § 4.4; ideas usable)
+- read-copy: https://www.archives.go.kr/next/newdata/standardCondition.do → downloadFile.do (NAK 37 2025(v2.0) PDF; library/preservation-format-selection-criteria_nak_2025.pdf, .txt)
+- found: 2026-11-11 WebSearch "NAK 37:2022 보존포맷 선정기준 …" + NAK standards list page
+- areas: P0-11, P0-04
+- summary: Korean national standard that lets each public body choose preservation formats that keep digital records authentic and renderable over time, replacing the earlier single PDF/A-1b document preservation format rule.
+  Common criteria for all record types: 4 top criteria with 11 sub-criteria — openness (public availability: not locked to one vendor, other software exists, free read and free write, analysable with basic tools; disclosure: a standard and/or open-source code exists),
+  interoperability (independence from OS, hardware and specific software; compatibility across versions and release cycles, roadmap; convertibility without information loss), adoption (ubiquity vs concentration in a specific community, scored separately with concentration as an exception),
+  functionality (self-documentation, machine readability, protection mechanisms such as error detection, searchability); each item is a scored yes/no question.
+  Type-specific criteria with significant properties (필수보존속성) for documents, audiovisual records and datasets (database type: character encoding, query strings and displayed queries, descriptive/technical/administrative metadata, schema, routines, linkage; further dataset subtypes in the full text).
+  Method: formats scoring above a threshold on common criteria become candidates; candidates above a threshold on type criteria become recommended formats, split into preservation formats (internationally standardised, e.g. ISO, Ecma) and acceptable formats (not standardised);
+  thresholds are left to each body's policy (higher: few stable formats; lower: broader choice); annexes list evaluated formats; NARA transfer-format tables cited as a model.
+- concepts: 보존포맷 (preservation format); 권고포맷 (recommended format); 수용가능포맷 (acceptable format); 공통기준 / 고유기준 (common / type-specific criteria); 개방성, 상호운용성, 채택, 기능성; 공개가용성; 공표; 독립성; 호환성; 변환가능성; 편재성 / 편중성 (ubiquity / concentration);
+  자체문서화; 기계가독성; 보호메커니즘; 필수보존속성 (significant properties); 진본성; 재현 (rendering/reproduction); 데이터세트 유형 (dataset type); 장기보존패키지 NEO2 (XML, NAK 31-1) / NEO3 (directory-structured, NAK 31-2).
+- inputs/outputs: candidate file formats in; scores, recommended / preservation / acceptable format lists out.
+- stated-limitations: type-specific criteria exist only for documents, audiovisual and dataset records; others to be added; threshold scores not fixed.
+- related: format-sustainability-factors_loc_2026; cines-format-selection_cines; preservation-formats-open-formats_oh_2016; NAK 30:2022 (PDF/A-1b document preservation format), NAK 31-1:2022 (NEO2) and NAK 31-2:2022 (NEO3) long-term preservation package specifications (listed on the same NAK page; not read).
+
+### interoperabilita-aip-sincro_agid_2022
+- cite: Agenzia per l'Italia Digitale (AgID), working group on preservation systems, sub-group 3 (2022). Modelli di interoperabilità tra sistemi di conservazione (Interoperabilità AIP). Rome: AgID, December 2022. https://www.agid.gov.it/sites/default/files/repository_files/interoperabilita_aip.pdf
+- title-orig: Modelli di interoperabilità tra sistemi di conservazione
+- title-en: Interoperability models between preservation systems (AIP interoperability)
+- lang: it
+- type: report (government working-group report)
+- tier: T2
+- copyright: FR (no licence statement in the document)
+- read-copy: publisher PDF (library/interoperabilita-aip-sincro_agid_2022.pdf, .txt)
+- found: 2026-11-11 WebSearch "agid.gov.it Linee guida … sistema di conservazione pacchetto di archiviazione UNI 11386"
+- areas: P0-11
+- summary: Italian guidelines on electronic documents (in force 1 January 2022) make the UNI 11386 SInCRO XML index mandatory for the archival information package (pacchetto di archiviazione, PdA = AIP) and ask that dissemination packages for exchange between preservation systems coincide with or contain AIPs; the guideline states the goal but not how.
+  This report combines SInCRO (common syntax: PIndex with SelfDescription, PVolume, FileGroup, File, Process; the 2020 revision adds ID/Label/Description, a Relation element and the process roles Submitter, Holder, AuthorizedSigner) with the semantic metadata sets of the guidelines' annex 5,
+  using the documentary unit (unità documentaria, UD) as the smallest content element, and defines seven AIP models (one or several UDs per AIP; metadata attached at volume, file-group or file level), tested against use cases.
+  It also proposes how to carry preservation evidence inside the AIP — submission-package index, ingest report (rapporto di versamento, required by regulation, signed or not) and other evidence — as one file group per submission, one for all evidence, or one per evidence item, linked by Relation; and sketches an interoperable AIP index (declaration, controlled vocabularies, namespaces, MoreInfo structuring).
+- concepts: conservazione digitale; sistema di conservazione; pacchetto di versamento / archiviazione / distribuzione (PdV/PdA/PdD = SIP/AIP/DIP); indice del PdA; UNI 11386:2020 SInCRO (PIndex, PVolume, FileGroup, Relation, Process roles); unità documentaria; rapporto di versamento (ingest receipt);
+  evidenze di conservazione (preservation evidence); polo di conservazione; interoperabilità tra conservatori (exchange of AIPs between custodians, i.e. exit from a preservation provider).
+- inputs/outputs: SInCRO index + annex-5 metadata + content in; AIP structure models and an index proposal out.
+- stated-limitations: SInCRO gives syntax, not semantics; evidence handling varies strongly between systems; models are proposals to start further analysis.
+- related: UNI 11386:2020 (PW, not read); oais-reference-model_ccsds_2024; bagit-packaging-format_kunze_2018; ocfl-specification-v11_ocfl_2024; preservation-format-selection-criteria_nak_2025 (Korean packages NEO2/NEO3);
+  AgID Allegato 2 "Formati di file e riversamento" excluded (see excluded.md).
+
+### diretrizes-rdc-arq-v2_conarq_2023
+- cite: Conselho Nacional de Arquivos (CONARQ), Câmara Técnica Consultiva – Certificação de Repositórios Arquivísticos Digitais Confiáveis (2023). Diretrizes para implementação de repositórios arquivísticos digitais confiáveis (RDC-Arq), versão 2. Resolução CONARQ nº 51, de 25 de agosto de 2023. Rio de Janeiro: Arquivo Nacional. ISBN 978-85-7009-024-9
+- title-orig: Diretrizes para implementação de repositórios arquivísticos digitais confiáveis – RDC-Arq
+- title-en: Guidelines for implementing trustworthy digital archival repositories (RDC-Arq), version 2
+- lang: pt (Brazil)
+- type: report (national archival council guideline adopted by resolution)
+- tier: T2
+- copyright: OL:CC-BY-4.0
+- read-copy: https://www.gov.br/conarq/pt-br/assuntos/noticias/diretrizes-para-a-implementacao-de-repositorios-arquivisticos-digitais-confiaveis-versao-2/DIRETRIZESRDCArq12DEZ2023.pdf/@@download/file (publisher; library/diretrizes-rdc-arq-v2_conarq_2023.pdf, .txt)
+- found: 2026-11-11 WebSearch "Resolução nº 51 2023 CONARQ diretrizes repositórios arquivísticos digitais confiáveis" (gov.br)
+- areas: P0-11
+- summary: Brazilian guideline (replacing Resolution 43/2015) for repositories that keep archival records authentic — defined as identity plus integrity — confidential, available and accessible over long periods, built on OAIS (Brazilian adoption ABNT NBR 15472:2007, "SAAI"),
+  ISO 16363 and ISO 16919 (TRAC lineage). Key position: preservation must be tied to a trustworthy repository across the whole record life cycle (current, intermediate and permanent phases), not only after transfer to a public archive;
+  records in current and intermediate phases are to be managed in a records-management system (Sigad, per e-ARQ Brasil) that preserves the archival bond (relação orgânica) and controls the life cycle, and any business system that creates records must include the basic Sigad functions;
+  the change of custody at transfer to permanent keeping is treated as a break in the chain of custody (cadeia de custódia) that the repository must bridge. Covers organisational infrastructure (including contracts, licences and liabilities), digital-object management and technology/security requirements,
+  and how the repository's processes and per-document metadata support the presumption of authenticity (presunção de autenticidade).
+- concepts: repositório arquivístico digital confiável (RDC-Arq); autenticidade = identidade + integridade; presunção de autenticidade; cadeia de custódia (chain of custody); relação orgânica (archival bond); Sigad / e-ARQ Brasil; ciclo vital (current / intermediate / permanent phases); SAAI (ABNT NBR 15472 = OAIS); consórcio de preservação.
+- inputs/outputs: records from a Sigad or business system in; trustworthy preservation and access, with documented custody and authenticity evidence, out.
+- stated-limitations: guideline level; certification requirements and audit rules were assigned to a separate technical chamber.
+- related: oais-reference-model_ccsds_2024; trustworthy-digital-repositories-audit_ccsds_2024; audit-bodies-trustworthy-repositories_ccsds_2024; kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008; e-ARQ Brasil (requirements for Sigad; lead, not read); ABNT NBR 15472:2007 (PW, not read).
+
+### nti-politica-gestion-documentos_boe_2012
+- cite: Secretaría de Estado de Administraciones Públicas (2012). Resolución de 28 de junio de 2012, por la que se aprueba la Norma Técnica de Interoperabilidad de Política de gestión de documentos electrónicos. Boletín Oficial del Estado núm. 178, 26 de julio de 2012, BOE-A-2012-10048.
+- title-orig: Norma Técnica de Interoperabilidad de Política de gestión de documentos electrónicos
+- title-en: Technical interoperability standard on electronic records management policy (Spain)
+- lang: es
+- type: standard (government technical norm published as a legal resolution)
+- tier: T2
+- copyright: PD (Spanish official legal texts are excluded from copyright, LPI art. 13)
+- read-copy: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2012-10048 (library/nti-politica-gestion-documentos_boe_2012.html, .txt)
+- found: 2026-11-11 WebSearch "Norma Técnica de Interoperabilidad Política de gestión de documentos electrónicos …"
+- areas: P0-11
+- summary: One of the Spanish National Interoperability Framework (ENI) technical norms; sets the minimum content of an organisation's electronic-records policy. Actors: top management, process owners, qualified records staff, all staff.
+  A records-handling programme applies continuously over the whole life cycle and must guarantee authenticity, integrity, confidentiality, availability and traceability, protecting physical and logical preservation of documents and their context.
+  Minimum processes: capture (with mandatory minimum metadata per the electronic-document norm), legal registration, classification (file formation per the electronic-file norm), description, access with traceability of actions, appraisal (essential documents, retention periods, decision of the appraisal authority),
+  preservation according to retention calendars, transfer between repositories with custody responsibilities, and destruction under the national security framework. Metadata must stay permanently linked to each document; institutional metadata schemes build on the national e-EMGDE scheme.
+  Staff training and maturity requirements for external preservation service providers.
+- concepts: política de gestión de documentos electrónicos; programa de tratamiento; ciclo de vida; autenticidad, integridad, confidencialidad, disponibilidad, trazabilidad; captura; calificación; plazos / calendarios de conservación; documentos esenciales; transferencia entre repositorios; custodia; e-EMGDE (metadata scheme); copia auténtica y conversión (sister NTI).
+- inputs/outputs: organisational context in; a records policy and programme out.
+- stated-limitations: policy level; technical detail delegated to sister NTIs (electronic document, electronic file, digitisation, authentic copy and conversion) and to the metadata scheme.
+- related: iso-15489-1-records-management_iso_2016; diretrizes-rdc-arq-v2_conarq_2023; gb-t-18894-electronic-records-archiving_sac_2016; NTI de Procedimientos de copiado auténtico y conversión (lead, not read).
+
+### jis-z-6017-long-term-preservation_jsa_2013
+- cite: JIS Z 6017:2013 電子化文書の長期保存方法 / Document management – Long-term preservation for electronic imaging documents (revised 2013-09-20, replaces JIS Z 6017:2006; draft by JIIMA and JSA; status: current per JSA, no later revision found)
+- title-orig: 電子化文書の長期保存方法
+- lang: ja
+- copyright: PW (free preview of front matter, contents and clauses 1–2 only)
+- scope: Specifies, for paper or microfilm documents digitised per JIS Z 6016, the recording media hardware and its use system, maintenance of legibility (見読性の維持), media-migration procedure and disposal for long-term retention; the recording media covered are optical discs (compatibility and long retention given as the reason).
+  Contents list: documented retention rules and procedures (company rules, duties of the business and of the records department, management ledger); types of preserved files (incl. electronic signature and time-stamp); legibility maintenance (media and drives for long-term use, initial quality inspection, periodic post-recording inspection, optical-disc inspection flow, handling and storage);
+  disposal; audit and retention of audit records; normative annex A on preserved-file types and long-term operation models; informative annexes on an optical-disc operation model and a Dublin-Core-based ledger.
+  Per a national-library news item (not a primary source): the 2013 revision moved periodic optical-disc inspection from 3 to about 5 years and added Blu-ray media.
+- governs: media-based long-term retention with periodic inspection and migration (bit-level preservation practice for scanned records).
+- related: JIS Z 6016 (digitisation process for paper and microfilm documents); JIS Z 6018:2021 (COM/COLD long-term preservation, corresponds to ISO 11506:2017); JIS X 0836 (Dublin Core); bit-preservation-solved-problem_rosenthal_2010; levels-digital-preservation-matrix_ndsa_2019.
+- source-of-info: https://webdesk.jsa.or.jp/preview/pre_jis_z_06017_000_000_2013_j_ed10_ch.pdf (library/jis-z-6017-long-term-preservation_jsa_2013.pdf, .txt)
+- purchase: JSA webdesk (price not checked)
+- areas: P0-11
+- found: 2026-11-11 WebSearch "JIS Z 6017 電子化文書の長期保存方法 規格 適用範囲 改正"
