@@ -7,7 +7,7 @@ Cost inputs: price as shown on the date checked, registration burden.
 Prices are as recorded by agents on 2026-11-08 and may differ between national stores.
 Full per-item details (scope, related standards, sellers) are in the standard entries in `areas/*/sources.md`.
 
-Updated after Phase 0 batches B1–B4 (2026-11-10).
+Updated after Phase 0 batches B1–B5 (2026-11-10).
 
 ## Free registration (RW): low cost, high benefit
 
@@ -122,6 +122,24 @@ Ranked within this batch; cost is per item. Slovak portal = normy.normoff.gov.sk
 | 11 | EN 572-2, ISO 12543-6, EN 10228 series, EN 843-6, ISO 4628 series, ISO 14917, ISO 14923, ISO 3252, MPIF 35 (store login) | see stores | P0-10 | process-specific defect terms and acceptance |
 | —  | Other recorded PW items (Avitzur 1968, Valberg 2002, Le Saux 2010, GJB 5311/5312-2004 (not public), Jacob et al. 2024 DLR elib 206798 (login), xraylib paper (UGent login)) | | | see area logs |
 
+## Standards and publications (PW), batch B5 (national standards from the language sweeps)
+
+| rank | item | price seen | areas | why |
+|------|------|------------|-------|-----|
+| 1  | JIS B 0060-1…-10 (digital product technical documentation, Japanese MBD) | see JSA (in maintenance until 2026-11-11) | P0-03, P0-02 | primary Japanese MBD series; no free alternative |
+| 2  | GB/T 46849.1~.9-2025 (Chinese MBD; part 5 inspection data, part 8 data check) | see SAC | P0-03 | new national MBD series |
+| 3  | ISO 10303-59 (STEP product-data-quality criteria and inspection results) | see ISO | P0-03 | no free alternative |
+| 4  | ГОСТ Р 56173-2014 (Russian aerospace FAI); ГОСТ 15.309-98 | see Rosstandart | P0-01 | primary Russian FAI standards; only unauthorised mirrors online |
+| 5  | ГОСТ 2.052-2021 / ГОСТ Р 2.052-2024 (electronic product model) | see Rosstandart | P0-03 | primary Russian/CIS MBD standard |
+| 6  | ГОСТ Р 58973-2020 (test-report rules); ГОСТ 3.1502-85 | see Rosstandart | P0-05 | — |
+| 7  | Laquai & Krasniqi 2026, tm – Technisches Messen, doi:10.1515/teme-2026-0008 | publisher | P0-05, P0-12 | DCC schema used as a machine-readable AM test report |
+| 8  | Weise & Wöger 1993, MST 4:1 | publisher | P0-06 | primary Bayesian basis of DIN 1319-4 and GUM-S1 (119 citations) |
+| 9  | VDA 4955 (CAD data quality); VDA Band 1 (2026, EUR 35) | see VDA | P0-03, P0-05 | — |
+| 10 | GOST R 2.308-2023, GOST 24642-81, GB/T 4249-2018, ČSN 01 4401/4405, UNI 7226, ABNT NBR 6409, PN-78/M-02137, KS A ISO 1101 | see stores | P0-02 | national and legacy tolerancing dialects |
+| 11 | JIS G 0415:2024, JEC-4003:2025, NF X07-011, FD X07-012, RG.Aéro 000 16, DIN 55350-18, ISO 16228 | see stores | P0-05 | national inspection-document conventions |
+| 12 | API Spec Q1 10th ed. (already B3 row 14); GJB 1442A, RB/T 214-2017 | see stores | P0-05 | — |
+| —  | Other recorded PW items (Gaiser 1997, Schmidt 2009 TU Dresden thesis, Zhang & Xin 2024 (Wanfang), Hinrichs 2009 (DNB reading room, RW)) | | | see area logs |
+
 ## AI-use prohibited (human-read only, even if bought)
 
 ASTM's store and IPC's 2024 AI statement prohibit using AI on their standards (IPC also forbids text and data mining of metadata).
@@ -168,4 +186,8 @@ research.manchester.ac.uk files (403), one.oecd.org, dl.acm.org, id.loc.gov onto
 publications.rwth-aachen.de (JS challenge), academic.oup.com PDFs, ChemRxiv PDFs; elib.dlr.de full texts need a login (RW).
 Unreachable or transient: repozitorij.fsb.hr (timeout), opus.bibliothek.uni-augsburg.de (timeout), JAXA repository (503), iteh.es (DNS).
 OpenAlex anonymous use has a daily budget (HTTP 429 after many snowball steps).
+Added in B5: theses.cz (proof-of-work), SciELO search (403), prs.pl (403), rheinmetall.com (403), repositorio.cetys.mx (403),
+repositorio.ufsc.br (Turnstile), UPCT repository (browser check), cims-journal.cn and txxb.com.cn (403), JSA webdesk / JISC (maintenance, 502).
+AI agents disallowed by name in robots.txt (treated as an AI-use reservation): sciengine.com, Kraków University of Technology library.
+No connection: ttbz.org.cn, camet.org.cn, ndls.org.cn, jjg.spc.org.cn, Russian standards portals, knab.go.kr. CNKI/Wanfang full texts need access.
 Their free-to-read items go to `MANUAL_DOWNLOADS.md`.

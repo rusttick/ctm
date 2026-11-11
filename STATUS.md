@@ -2,7 +2,7 @@
 
 ## Current state (2026-11-10)
 
-- Phase 0: in progress; B1–B4 done; B5 running (waves 1–2 done; wave 3: P0-06).
+- Phase 0: in progress; B1–B5 done; B6 is next.
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -18,7 +18,7 @@ Phase 0:
 - [x] B2 seed: P0-04 data formats, P0-07 CT standards, P0-08 X-ray physics, P0-09 artefacts, P0-10 defects, P0-11 reproducibility
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
-- [>] B5 language sweeps: B1 areas (waves 1–2 done; wave 3: P0-06)
+- [x] B5 language sweeps: B1 areas
 - [ ] B6 language sweeps: B2 areas and P0-12
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
@@ -57,6 +57,7 @@ Phase 1 and Phase 2 batches are planned after Phase 0 (the area lists in `AREAS.
 | B5    | P0-02 | +31 → 106 | 2      | literature near per language (3–4 %); national catalogues still add |
 | B5    | P0-03 | +26 → 99 | 4       | no (≈60 % of non-English; ja and zh still yield) |
 | B5    | P0-05 | +25 → 85 | 0       | near for national forms at current access (≈70 %) |
+| B5    | P0-06 | +31 → 105 | 4      | national guidance near (≈3 %); area no (gap-fill topics) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -169,22 +170,29 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - P0-05 proposes an area: integrity and tamper-evidence of inspection and test records (spans P0-05, P0-11, P0-12).
   P0-03 notes a possible split: product data quality and definition-quality checking.
 - P0-03: the JAMA exemplar 3D annotated dataset sits behind an anonymous questionnaire (user decision).
-- B5 wave 3 (P0-06) launched.
+- B5 wave 3 (P0-06) launched and finished.
+- B5 end-of-batch check: no duplicate entries across areas (repeated `###` headings are language sections), no restricted terms, no `.part` files,
+  every PDF has a `.txt`; library 1.3 GB, clones 280 MB. `PAYWALLED.md` (B5 national-standards table, new walls and AI-disallow hosts),
+  `MANUAL_DOWNLOADS.md` (ranks 97–106, human-read-only B5 table), `AREAS.md` (statuses, proposed P0-21, B5 scope additions), guidelines § 5 / § 5.1.
+- ILAC G8 reissued unchanged as Global ACI-TECH-1-002 (G) on 2026-06-26 (P0-06 update line); ILAC P9 successor still not public (P0-07).
 
 ## Next steps
 
-1. B5 language sweeps for the B1 areas in waves of 2: wave 1 P0-01 + P0-02 (done), wave 2 P0-03 + P0-05 (done), wave 3 P0-06 (running).
-   Before each wave, mark its areas `active` in `AREAS.md` and the B5 line `[>]` here; commit.
-2. After B5, run the end-of-batch steps (§ 13), then B6 (language sweeps: B2 areas and P0-12).
+1. User decision on the J-STAGE-derived entries (see the session log); then, if kept, append correction lines to the affected logs.
+2. B6 language sweeps: P0-04, P0-07, P0-08, P0-09, P0-10, P0-11, P0-12, in waves of 2 (e.g. P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12).
+   Before each wave, mark its areas `active` in `AREAS.md` and the B6 line `[>]` here; commit.
+3. After B6, run the end-of-batch steps (§ 13), then B7 gap fill.
 
-## B5 launch notes
+## B6 launch notes
 
-- Language sweeps: each agent reads its area files first and uses the language-sweep leads in its digest (§ 11 translation rules).
-- Remind every agent of § 4.4 (ASTM/IPC and joint ISO/ASTM designation only; repository and accepted-manuscript terms;
-  PTB OAR rights field) and § 4.2 (never name excluded document classes).
-- P0-01: GOST 15.309, GJB 908A, and the B3 language-sweep leads in its digest.
-- B6: tell P0-04 to add an entry for RFC 1951 and P0-11 to add entries for the LoC GZIP and PNG pages (see log correction lines).
-- WebSearch may fail on the spend limit; OpenAlex has an anonymous daily budget; Crossref is the fallback.
+- Language sweeps: each agent reads its area files first and uses the language leads in its digest (§ 11 translation rules).
+- Access rules: robots.txt check before the first scripted call to each service (§ 5); known disallowed paths are listed in § 5.
+- Remind every agent of § 4.4 (ASTM/IPC and joint ISO/ASTM designation only; repository and AM terms; PTB OAR rights field) and § 4.2.
+- P0-04: add an entry for RFC 1951 (DEFLATE); P0-11: add entries for the LoC GZIP (fdd000599) and PNG (fdd000153) pages (user decision 2026-11-10).
+- P0-07: retry the JIS B 7440-11 preview (JSA webdesk) — due after 2026-11-11; Czech CT-metrology theses lead.
+- P0-09: language sweep leads in its digest (zh, ko, de, fr, it, cs, hr).
+- P0-10: German VDG/DVS, Chinese GB/T, GOST 19200, PN-85/H-83105, JIS.
+- P0-11: NF Z42-013, DIN 31644/31645 and nestor, GB/T electronic-records standards, GOST R electronic-archive standards.
 - Helper scripts go in `<session scratchpad>/<AREA>/`.
 
 ## Open items

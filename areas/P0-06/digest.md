@@ -1,7 +1,8 @@
 # P0-06 — Metrology fundamentals: uncertainty, traceability, decision rules — digest
 
-pass-state: snowball complete 2026-11-09
-progress: snowball pass finished with 33 new entries (74 in total, some are series entries), 0 new exclusions, 1 supplanted, 13 PW and 10 BW items logged; next pass: language sweep, then gap fill.
+pass-state: language sweep complete 2026-11-10
+progress: language sweep finished: 31 new entries (zh 4, ja 6, ru 4, ko 1, fr 4, de 2, it 1, pl 2, cs 3, es 1, pt 3; 105 entries in total incl. series entries), 2 update lines (ILAC G8 → Global ACI-TECH-1-002; ILAC G17 → Global ACI-TECH-1-003), 4 grey exclusions (3 lines), 0 supplanted, 7 blocked items logged; next pass: gap fill.
+(snowball pass complete 2026-11-09: finished with 33 new entries (74 in total, some are series entries), 0 new exclusions, 1 supplanted, 13 PW and 10 BW items logged; next pass: language sweep, then gap fill.)
 (seed pass finished 2026-11-08 with 41 entries, 2 exclusions, 17 PW and 4 BW items.)
 
 ## L3 area overview
@@ -34,14 +35,31 @@ Topics and coverage after the seed and snowball passes:
 - Quantisation and discretisation: DKD-E 13-1 (quantisation of indications); EMUE pixel/voxel example and GUM-5 example 11 (seed).
 - Economics of measurement: Forbes 2006 (PW); Dietlmaier 2012 thesis on the monetary benefit of a measurement result (BW, manual download).
 
-Gaps (for language sweep and gap fill):
-- Theses: only one doctoral thesis included (virtual CMM, Brunel); German theses (FAU, PTB-affiliated) found but the FAU repository now serves script-only pages; Bayesian-metrology theses not found by OpenAlex dissertation search.
+Additions from the language sweep (2026-11-10):
+- National adaptations of ILAC G8 decision-rule guidance: China CNAS-GL015:2022 (+ CNAS-TRL-010:2019 worked JCGM 106 statistics, C_m-based rules, "accuracy method"), Korea KOLAS-G-002, Italy ACCREDIA DT-10-DT (worked tables incl. ISO 14253-1 default k_w),
+  Russia MI 3682-2024 (VNIIM/UNIIM; OIML G 19 + ILAC G8 for calibration, inverse problem: assign an accuracy limit from a required conformance probability), Germany planned DKD-L 13-4 (slides), translations pl/de/cs/es.
+  ILAC G8 was reissued unchanged as Global ACI-TECH-1-002 (G) on 2026-06-26 (ILAC role transferred to Global ACI); ILAC G17 → Global ACI-TECH-1-003 (G).
+- National uncertainty guides: Japan JCG200 (EA-4/02 translation + additions), JAB RL340 (when testing needs an uncertainty: quantitative vs ordinal vs nominal results), France COFRAC LAB GTA 18 (dimensional calibration: budgets, traceability, reports, ISO 14253-1 zones vs FD X07-022 risk reporting).
+- National GUM/VIM adoptions (catalogue or official translations): GB/T 27418/27419 + JJF 1059.1/.2 + JJF 1001 (zh, with plans to adopt GUM-1, GUM-6, S2 and an NDT uncertainty guide); GOST 34100.x + RMG 29 (ru); JIS Z 8103 / TS Z 0033 (withdrawn) / JIS Z 8404 (ja);
+  NF ENV 13005 and FD X07-022/-023/-039 (fr); CEM Spanish VIM/GUM/S1/JCGM 106 (es); Inmetro/IPQ Portuguese GUM/S1/VIM (pt); TNI 01 4109-3 (cs, cited); GPS chain GB/T 18779.x, GB/T 24635.x, JIS B 0641-1.
+- Reporting limits: the Czech accreditation body forbids an overall conformity statement derived from a set of partial conformities (application-iso-17025-mpa-10-01_cia_2023) — relevant to FAI reports with many characteristics; computed (simulation) results must be checked against tests and marked.
+- Task-specific CMM uncertainty, non-English: JSPE form-deviation autocorrelation model (Takamasu 2003), artefact calibration → parameter covariance → measurement uncertainty (Takamasu 2003/2005), French "equivalent defects" + permutation thesis (Hennebelle 2007),
+  point-cloud parameter uncertainty (Jalid 2009), Czech nano-CMM substitution vs MCM (Brlica 2017), Brazilian 21-error volumetric model (Camargo 2000).
+- Bayesian: bounded-measurand coverage intervals with four priors incl. TSP (Stepanov & Chunovkina 2024, CC BY); Weise & Wöger Bayesian theory (1992/1993, PW).
+- Software as part of the uncertainty problem: model validation → propagation → reference-data testing (Slaev & Chunovkina 2009 book).
+- Detection rather than measurement uncertainty for NDT indications: POD/PFI/ROC review (Grześkowiak 2024, pl; shared with P1-14).
+- Decision rules combined with data reconciliation of redundant measurements (Matos 2023, pt thesis).
+
+Gaps (for gap fill; language-sweep gaps updated 2026-11-10):
+- Theses: after the language sweep three doctoral theses are held (virtual CMM, Brunel; Hennebelle 2007, ENSAM; Matos 2023, PUC-Rio) plus msc theses (Camargo 2000, Brlica 2017); German theses (FAU, PTB-affiliated) found but the FAU repository now serves script-only pages; Bayesian-metrology theses not found by OpenAlex dissertation search.
 - Blocked high-value items: Cox 2007 largest consistent subset; Forbes 2013 form-assessment uncertainty; Senin 2021 point-cloud model; virtual-experiment cluster (MDPI/IOP); Dark uncertainty (Thompson & Ellison 2011).
 - Not yet recorded: ISO/IEC Guide 98-x and 99 as ISO editions of GUM/VIM; ISO 3534-1/-2 (statistics vocabulary; Slovak portal has 2008/2009 editions); ISO/TS 17865 (cited by DKD-R 4-5; not found on the Slovak portal);
   ISO 22514 parts 3, 5, 6, 8; DAkkS-DKD-5 / 71 SD 0 025 (certificate wording); NIST Uncertainty Machine paper (closed); NPL BPG 6.
 - Uncertainty and traceability for machine-learning measurement stages: one 2026 review found (PW); no open source yet.
-- Language sweep pending: German (DIN 1319, DKD-L 13-1 read; VDA 5), Chinese (JJF 1059.1/.2, GB/T 27418, JJF 1064 CMM), Japanese (JIS Z 8103, TS Z 0033), Russian (GOST R 54500, RMG 29, VNIIM KC work),
-  French (NF ENV 13005, FD X07-022), Italian (INRiM risk work is in English), Polish, Czech, Spanish.
+- Language sweep done (2026-11-10). Remaining non-English gaps: texts of JJF 1059.1/.2 and JJF 1094 (jjg.spc.org.cn unreachable), RB/T 197-2015 (Chinese reporting of conformity), JIS texts (JSA webdesk maintenance), DKD-L 13-4 final text,
+  COOMET R/GM/14 (KC data evaluation), Chinese NDT uncertainty guide (plan 20255792-T-469, draft), Grześkowiak part 2 (17025 practice for NDT), Korean KOLAS-G-001:2024 text, JJF 1064 (CMM calibration spec; not searched in this pass).
+- Blocked theses with task-specific / multi-sensor uncertainty: Schmidt 2023 (RWTH, BW), UPCT CMM-verification thesis (BW), UFSC CMM uncertainty theses (BW); Sładek monograph (robots AI reservation).
+- Successor documents to check: Global ACI-TECH-1-003 (G) (ex ILAC G17); other ILAC P-/G-documents renamed under Global ACI (P10, P14 in this area).
 
 Open questions (documented, not resolved):
 - How JCGM 106 (probabilistic, prior-based) and ISO 14253-1 (default rule with uncertainty burden on the prover) relate in a given contract; ISO/TR 14253-6, ISO/TS 14253-4 and ILAC G8 describe alternatives.
@@ -51,10 +69,10 @@ Open questions (documented, not resolved):
 - How a GUM-S1 coverage interval should be read (Stoudt 2021: a proportion of the output distribution, not a confidence interval for a parameter).
 - How traceability is carried when an upstream result is only a conformity statement (EMUE D2-5).
 
-Saturation: not saturated. Evidence (last ten steps of this pass, new relevant items / step):
-DKD TC 13 page (4 new of 4), CIPM G-11 search (2 of 4; EURAMET guide folded in), NIST PMC search (2 of ~17), Kuselman search (1 of 15, 1 supplanted), dissertation search (0 usable of 30; 1 blocked),
-ISO 10012 check (0, dup), ISO 22514 search (1 series entry), VIM4 (1), forward citations of three included works (2 read + ~6 relevant but blocked of 75).
-Roughly 15–20 % of hits in the last ten steps were new and relevant, above the 10 % threshold; the virtual-experiment and conformity-risk clusters are still growing.
+Saturation (after the language sweep): not saturated overall, but national guidance is close to saturation. Evidence (last ten steps of the language sweep, new relevant items / step):
+COOMET R/GM/14 search (0 of 9), German total-risk search (0 of 9), DKD guideline search (1 of 9), Russian KC/Chunovkina search (1 of 9), Inmetro GUM/VIM (1 of 9), BDTD three queries (2 of 152), Spanish thesis search (0 usable of 9; 1 blocked),
+UFSC (0; blocked), CEM translations (1 of 10), Czech theses (1 of 9). About 7 new relevant items in roughly 230 hits (~3 % of hits, ~0.7 per step); most new items are national restatements of documents already held.
+Earlier (snowball) evidence: 15–20 % new; gap-fill topics (multi-characteristic total risk, ML-measurement traceability, virtual-experiment cluster) remain open.
 
 Terminology (with original-language terms collected so far):
 - measurand; measurement model; Type A / Type B evaluation; law of propagation of uncertainty (LPU); GUM uncertainty framework (GUF);
@@ -69,7 +87,17 @@ Terminology (with original-language terms collected so far):
 - de: Messunsicherheit; Messunsicherheitsbilanz; Einflussgröße; Empfindlichkeitskoeffizient; Prüfprozesseignung; Messsystemanalyse; Messprozesseignung; Rückführung / Rückführbarkeit;
   Entscheidungsregel; Messabweichung (error of measurement); Grenzwert der Längenmessabweichung (MPE); Überdeckungswahrscheinlichkeit; Zwischenprüfung (intermediate check); Kalibrierschein; Quantisierung.
 - fr: incertitude de mesure; Vocabulaire international de métrologie; mise en pratique; traçabilité métrologique; règle de décision.
-- cs: nejistota měření; kalibrační a měřicí schopnost (CMC). ru: ключевые сличения (key comparisons), опорное значение (reference value).
+- cs: nejistota měření; kalibrační a měřicí schopnost (CMC); rozhodovací pravidlo; výrok o shodě (statement of conformity) vs prohlášení o shodě (product declaration); mez přijetí; ochranné pásmo (guard band); jednoduché přijetí; celková shoda / dílčí shody (overall / partial conformity); substituční metoda.
+- ru: ключевые сличения (key comparisons), опорное значение (reference value); неопределенность измерений; целевая неопределенность; правило принятия решения; вероятность соответствия; защитная полоса (guard band); приемочная граница; правило простого принятия; интервал охвата; коэффициент охвата; аттестация ПО (software validation); ГСИ.
+- zh: 测量不确定度; 判定规则; 符合性声明; 容许限/规范限; 接受限; 保护带; 简单接受 (风险共担); 特定风险 / 全局风险; 合格概率; 测量能力指数 C_m; 准确度法; 检定 (legal verification); 修改采用 / 等同采用 (modified / identical adoption).
+- ja: 測定不確かさ (JIS Q 17025 wording) / 測定の不確かさ; 不確かさのバジェット; 包含係数; 校正測定能力; 適合性の表明; 判定ルール; 定量結果 / 半定量結果 / 定性結果; 形体計測; タスク固有の不確かさ; アーティファクト校正; 計測用語 (JIS Z 8103).
+- ko: 측정불확도; 의사결정 규칙; 적합성 진술; 허용한계; 채택한계; 보호대역; 단순채택 (공유 리스크); 특정 리스크 / 글로벌 리스크; 시험 불확도비.
+- fr (added): zone de conformité / zone d'incertitude / zone de non-conformité; erreur maximale tolérée (EMT); bilan d'incertitude; raccordement; défauts équivalents; méthode de permutation (multiretournement).
+- it: dichiarazione di conformità; regola decisionale; accettazione semplice; banda di guardia; probabilità di conformità; rischio di falsa accettazione (PFA); indice di capacità di misura.
+- pl: zasada podejmowania decyzji; stwierdzenie zgodności; granica akceptacji; pasmo ochronne; prosta akceptacja; ryzyko specyficzne / ogólne; niepewność wykrywania (detection uncertainty); prawdopodobieństwo wykrycia (POD).
+- es: incertidumbre de medida; regla de decisión; límite de aceptación; zona de seguridad (guard band, JCGM 106 es); riesgo del consumidor / del fabricante; índice de capacidad de medición; trazabilidad metrológica.
+- pt: incerteza-padrão; incerteza expandida; fator de abrangência; probabilidade de abrangência; bandas de guarda; limite de aceitação; reconciliação de dados; máquina de medir a três coordenadas; erro volumétrico.
+- de (added): Entscheidungsregel; Konformitätsaussage; Schutzabstand g = h·U; Messfähigkeitsindex; Prüfunsicherheitsverhältnis (TUR); Prüfwertunsicherheit (ISO 14253-5 test value uncertainty).
 
 ## L2 topic digests
 
@@ -131,3 +159,18 @@ Terminology (with original-language terms collected so far):
   inconsistent data inconsistent-key-comparison-data_chunovkina_2013; weighted-mean / chi-squared procedure key-comparison-data-evaluation_cox_2002 (PW).
 - Bayesian and interval interpretation: bayesian-part-quality-multistage_papananias_2019, coverage-intervals_stoudt_2021, brief-guide-measurement-uncertainty-iupac_possolo_2024.
 - Vocabulary revision: vim4-2cd-vocabulary-metrology_jcgm_2023.
+
+### Additions from the language sweep (2026-11-10)
+- Decision rules, national guidance: decision-rules-conformity-cnas-gl015_cnas_2022, uncertainty-conformity-decision-cnas-trl-010_cnas_2019 (zh); decision-rules-conformity-kolas-g-002_kats_2020 (ko); decision-rules-calibration-dt-10-dt_accredia_2021 (it);
+  conformity-decisions-calibration-mi-3682_uniim_2024 (ru); planned-dkd-guideline-decision-rules_czaske_2023 (de); decision-rules-global-aci-tech-1-002-czech_cia_2026 (cs; successor of ILAC G8); national-translations-ilac-g8-ea-4-02_series (pl, de);
+  french-afnor-uncertainty-conformity-documents_afnor (fr, PW); dimensional-metrology-accreditation-lab-gta-18_cofrac (fr, conformity zones vs probability reporting).
+- Reporting limits for many characteristics: application-iso-17025-mpa-10-01_cia_2023 (no overall conformity from partial conformities).
+- Uncertainty guides and national standards: uncertainty-evaluation-calibration-jcg200_nite, measurement-uncertainty-testing-jab-rl340_jab_2022, japanese-national-metrology-standards_jsa (ja); chinese-national-gum-family_sac, chinese-gps-uncertainty-decision-standards_sac (zh);
+  russian-interstate-gum-family_rst (ru); spanish-translations-jcgm-cem_series (es); portuguese-translations-gum-vim-inmetro-ipq_series (pt).
+- Task-specific coordinate-measurement uncertainty: form-deviation-uncertainty-feature-metrology_takamasu_2003, artifact-calibration-cmm-uncertainty_takamasu_2003, coordinate-metrology-uncertainty-estimation_abe_2008 (ja);
+  cmm-uncertainty-gears-equivalent-defects_hennebelle_2007, surface-parameter-uncertainty-cmm_jalid_2009 (fr); nano-cmm-uncertainty-substitution-mcm_brlica_2017 (cs); cmm-uncertainty-volumetric-error-methodology_camargo_2000 (pt).
+- Bayesian: bayesian-coverage-interval-bounded-measurand_stepanov_2024 (ru), bayesian-theory-measurement-uncertainty_weise_1992 (de/en, PW).
+- Software and uncertainty: software-validation-metrology-algorithms_slaev_2009 (ru).
+- NDT detection reliability: ndt-uncertainty-reliability-pod_grzeskowiak_2024 (pl; P1-14).
+- Guard bands with data reconciliation: data-reconciliation-guard-bands-sulfur_matos_2023 (pt).
+

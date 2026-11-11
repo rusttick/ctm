@@ -8,7 +8,7 @@ primary or official documents with no free alternative first, then sources cited
 then individual papers.
 Items whose terms forbid electronic processing are not listed here; see `PAYWALLED.md` § Human-read only.
 
-Updated after Phase 0 batches B1–B4 (2026-11-10).
+Updated after Phase 0 batches B1–B5 (2026-11-10).
 
 | done | rank | slug | areas | why |
 |------|------|------|-------|-----|
@@ -262,3 +262,39 @@ URLs:
 |------|------|-------|-----|-----|
 | [ ] | physical-virtual-assembly-ilc_stolfi_2018 | P0-07 | DTU Orbit; save only if it carries its own open licence | https://doi.org/10.1016/j.precisioneng.2017.08.018 |
 | [ ] | cfrp-time-dependent-deformation_arao_2009 | P0-09 | JAXA repository accepted manuscript (503 when tried); Springer AM terms apply unless it has its own licence | https://doi.org/10.1007/s11043-009-9081-1 |
+
+## Batch B5
+
+Language sweeps of P0-01, P0-02, P0-03, P0-05, P0-06. Notes are in English; titles are kept in the original language (§ 11).
+
+| done | rank | slug | areas | why |
+|------|------|------|-------|-----|
+| [ ] | 97  | blisk-uncertainty-information-fusion_schmidt_2023        | P0-06 | RWTH PhD (de); task-specific uncertainty by information fusion |
+| [ ] | 98  | ufsc-cmm-uncertainty-theses (virtual CMM, constraint simulation) | P0-06 | UFSC theses (pt); Cloudflare Turnstile |
+| [ ] | 99  | cmm-verification-methodology-thesis_upct                  | P0-06 | UPCT PhD (es); browser check page |
+| [ ] | 100 | fai-aerospace-structures-project_costich_cetys            | P0-01 | CETYS master's project (es) on aerospace FAI |
+| [ ] | 101 | mbd-pdq-assembly-procedia_bijnens_2018                    | P0-03 | open access, doi:10.1016/j.procir.2018.09.048 |
+| [ ] | 102 | uncertainty-methods-overview_tao_2023                     | P0-06 | NIM review (zh); host unreachable from here |
+| [ ] | 103 | local-size-asme-iso_xu_2017                               | P0-02 | 图学学报 38(6); only Chinese ASME↔ISO local-size comparison; txxb.com.cn 403 |
+| [ ] | 104 | electronic-test-report-basic-information_cas_2020 (+ T/CABC 10-2024) | P0-05 | Chinese group-standard drafts on ttbz.org.cn (no connection) |
+| [ ] | 105 | jstage-no-abstract-items: JAMA 2010 (sosei.51.83), JAMA 2017 (jjspe.83.727), JEITA 2017 (jjspe.83.722), Tanaka 2019 (isciesci.63.5_182), Yano 2006 (jjspe.72.1217) | P0-03 | J-STAGE PDFs, which its robots.txt keeps from scripts |
+| [ ] | 106 | iso-1101-asme-croatian-thesis_fsb_7814                    | P0-02 | Zagreb FSB thesis (hr) with an ISO 1101:2017 vs ASME Y14.5-2018 section; robot check |
+
+URLs:
+97. https://publications.rwth-aachen.de/record/953865
+98. https://repositorio.ufsc.br/handle/123456789/91274 (and related UFSC handles in areas/P0-06/log.md)
+99. see areas/P0-06/log.md (UPCT repository bitstream 212acf25)
+100. https://repositorio.cetys.mx/bitstream/60000/1126/1/DanielaCostich_ProyectoAplicacion.pdf
+101. https://doi.org/10.1016/j.procir.2018.09.048
+102. see areas/P0-06/log.md (计量学报 2023)
+103. see areas/P0-02/log.md (图学学报 38(6), 2017)
+104. https://www.ttbz.org.cn (T/CAS electronic test report; T/CABC 10-2024)
+105. https://doi.org/10.9773/sosei.51.83; https://doi.org/10.2493/jjspe.83.727; https://doi.org/10.2493/jjspe.83.722; https://doi.org/10.11509/isciesci.63.5_182; https://doi.org/10.2493/jjspe.72.1217
+106. repozitorij.fsb.hr (record fsb:7814)
+
+### Human-read only (B5)
+
+| slug | areas | why |
+|------|-------|-----|
+| coordinate-measurement-accuracy-monograph_sladek | P0-06 | Kraków University of Technology library; its robots.txt blocks ClaudeBot by name (treated as an AI-use reservation) |
+| Rheinmetall FAI supplier guidelines (Lieferantenleitfaden Erstmusterprüfung, RMMV WN 100) | P0-01 | rheinmetall.com 403; check for proprietary notices before use |

@@ -14,7 +14,7 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-03 | Input representations: CAD, PMI, characteristic definition           | pass:lang |
 | P0-04 | CT volume and projection data formats and metadata                   | pass:snowball |
 | P0-05 | Output and report formats                                            | pass:lang |
-| P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | active |
+| P0-06 | Metrology fundamentals: uncertainty, traceability, decision rules    | pass:lang |
 | P0-07 | CT metrology standards and performance verification                  | pass:snowball |
 | P0-08 | X-ray physics and material limits                                    | pass:snowball |
 | P0-09 | Reference objects and calibration artefacts                          | pass:snowball |
@@ -29,6 +29,7 @@ Areas may be added, merged or split at any time; record the change in the change
 | P0-18 | Product-standard tolerancing dialects                                | proposed |
 | P0-19 | Conformity decisions across many characteristics                     | proposed |
 | P0-20 | Uncertainty and traceability of machine-learning measurement stages  | proposed |
+| P0-21 | Integrity and tamper-evidence of inspection and test records         | proposed |
 
 Scope notes:
 - P0-01: aerospace (AS9102, IAQG), automotive (PPAP/AIAG, VDA), medical device, defence, energy, rail,
@@ -75,6 +76,8 @@ Scope notes:
   only the IUPAC/CITAC guide found, nothing for GPS characteristics.
 - P0-20 (proposed by P0-06 in B3): uncertainty and traceability of learned measurement stages; one 2026 review found (PW);
   overlaps P1-17 and P1-19.
+- P0-21 (proposed by P0-05 in B5): integrity, data control and tamper-evidence of inspection and test records (G-ENAC-24, ISO/IEC 17020:2026
+  data clause, Korean anti-forgery and digital test reports, blockchain QC records, Russian Order 2510); spans P0-05, P0-11 and P0-12.
 
 Scope additions from B1 (for the snowball and gap-fill passes):
 - P0-01: FAI analogues in sectors that do not use the term (medical IQ/OQ/PQ process validation, nuclear commercial-grade
@@ -90,6 +93,16 @@ Scope additions from B1 (for the snowball and gap-fill passes):
   NDT report clauses for castings and welds, additive build reports).
 - P0-06: VDI/VDE 2617, DIN 1319, ISO 10012, ISO/TS 23165, ISO 14253-3/-4; task-specific and Bayesian uncertainty theses.
 - P0-07: accreditation and proficiency testing (ISO/IEC 17043, interlaboratory comparisons in general).
+
+Scope additions from B5:
+- P0-01: EU CPR type determination and FPC, PED; classification-society type approval (IACS UR Z26, DNV, LR, ABS, PRS); API Q2, ISO 29001,
+  IOGP JIP33; ГОСТ РВ 15 / ДСТУ В 15 test categories; legal status of FAI/PPAP approval.
+- P0-02: ST SEV / RGW unified standards behind the Soviet, Polish and Czechoslovak legacy dialects; JIS B 0021/0022/0024/0420-1 (retry JSA after 2026-11-11).
+- P0-03: product data quality and definition-quality checking now has a non-English strand (ISO 10303-59, JSPE PDQ series, Chinese
+  completeness checks, VDA 4955); possible future split.
+- P0-05: KOLAS-R report rules, NMPA Announcement 126 annex; OIML "part 3" test-report pattern as a precedent for normative report layouts.
+- P0-06: total risk across many characteristics (with P0-19); ČIA MPA 10-01 forbids an overall conformity statement built from partial ones.
+- P0-07, P0-10: Czech CT-metrology theses (CTU, VUT, UTB, Charles University), lead from P0-05. P0-12: AIST DCC review (Takatsuji 2023), VNIIFTRI 2024.
 
 Scope additions from B4:
 - P0-04: archival of CT projection and volume data (no Library of Congress assessment for DICOM, NIfTI, NRRD or Zarr found);
@@ -203,3 +216,4 @@ Scope notes:
 - 2026-11-09: after B2, P0-04/07/08/09/10/11 at pass:seed; proposed P0-13 to P0-17; scope additions from B2.
 - 2026-11-09: after B3, P0-01/02/03/05/06 at pass:snowball, P0-12 at pass:seed; proposed P0-18 to P0-20; scope additions from B3.
 - 2026-11-10: after B4, P0-04/07/08/09/10/11 at pass:snowball (none saturated); scope additions from B4; no new areas proposed.
+- 2026-11-10: after B5, P0-01/02/03/05/06 at pass:lang; proposed P0-21; scope additions from B5.
