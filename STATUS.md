@@ -1,8 +1,8 @@
 # STATUS
 
-## Current state (2026-11-10)
+## Current state (2026-11-11)
 
-- Phase 0: in progress; B1–B5 done; B6 is next.
+- Phase 0: in progress; B1–B5 done; B6 prepared (launch in the next session).
 - Phase 1: not started.
 - Phase 2: not started.
 
@@ -19,7 +19,7 @@ Phase 0:
 - [x] B3 snowball: B1 areas, plus P0-12 seed
 - [x] B4 snowball: B2 areas
 - [x] B5 language sweeps: B1 areas
-- [ ] B6 language sweeps: B2 areas and P0-12
+- [ ] B6 language sweeps: B2 areas and P0-12 (waves: P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12)
 - [ ] B7 gap fill: areas not yet saturated, plus the B1–B3 scope additions in `AREAS.md` and the `proposed` areas (P0-13 to P0-20)
 - [ ] P0 wrap-up: `overviews/P0.md`, `PAYWALLED.md`, `MANUAL_DOWNLOADS.md`; user checkpoint
 
@@ -176,12 +176,15 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   `MANUAL_DOWNLOADS.md` (ranks 97–106, human-read-only B5 table), `AREAS.md` (statuses, proposed P0-21, B5 scope additions), guidelines § 5 / § 5.1.
 - ILAC G8 reissued unchanged as Global ACI-TECH-1-002 (G) on 2026-06-26 (P0-06 update line); ILAC P9 successor still not public (P0-07).
 
+- User decisions (2026-11-11): the J-STAGE-derived entries are kept, with a correction line in each affected log
+  (P0-01, P0-02, P0-03, P0-07, P0-09, P0-10); the JAMA exemplar 3DA dataset goes to `MANUAL_DOWNLOADS.md` (rank 107).
+  Proposed P0-21 accepted as `proposed`. Session ended with B6 prepared, not launched.
+
 ## Next steps
 
-1. User decision on the J-STAGE-derived entries (see the session log); then, if kept, append correction lines to the affected logs.
-2. B6 language sweeps: P0-04, P0-07, P0-08, P0-09, P0-10, P0-11, P0-12, in waves of 2 (e.g. P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12).
+1. Recovery check (§ 13.0.1), then launch B6 language sweeps: P0-04, P0-07, P0-08, P0-09, P0-10, P0-11, P0-12, in waves of 2 (e.g. P0-07 + P0-09, P0-04 + P0-11, P0-08 + P0-10, P0-12).
    Before each wave, mark its areas `active` in `AREAS.md` and the B6 line `[>]` here; commit.
-3. After B6, run the end-of-batch steps (§ 13), then B7 gap fill.
+2. After B6, run the end-of-batch steps (§ 13), then B7 gap fill.
 
 ## B6 launch notes
 
@@ -189,7 +192,8 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - Access rules: robots.txt check before the first scripted call to each service (§ 5); known disallowed paths are listed in § 5.
 - Remind every agent of § 4.4 (ASTM/IPC and joint ISO/ASTM designation only; repository and AM terms; PTB OAR rights field) and § 4.2.
 - P0-04: add an entry for RFC 1951 (DEFLATE); P0-11: add entries for the LoC GZIP (fdd000599) and PNG (fdd000153) pages (user decision 2026-11-10).
-- P0-07: retry the JIS B 7440-11 preview (JSA webdesk) — due after 2026-11-11; Czech CT-metrology theses lead.
+- P0-07: retry the JIS B 7440-11 preview (JSA webdesk; due now, landing pages only per robots.txt); Czech CT-metrology theses lead.
+- P0-02 JIS B 0021/0022/0024/0420-1 and P0-03 JIS B 0060 checks also wait on JSA; not part of B6 (gap fill).
 - P0-09: language sweep leads in its digest (zh, ko, de, fr, it, cs, hr).
 - P0-10: German VDG/DVS, Chinese GB/T, GOST 19200, PN-85/H-83105, JIS.
 - P0-11: NF Z42-013, DIN 31644/31645 and nestor, GB/T electronic-records standards, GOST R electronic-archive standards.
@@ -204,6 +208,5 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - P0-05 gap fill or P2-08: the open-source IPC CFX SDK repository may now be read (user decision 2026-11-09).
 - JSA webdesk: retry the free JIS B 7440-11:2024 preview after 2026-11-11 (P0-07; B6 language sweep).
 - User decisions 2026-11-10: EMVA 1288 is not read (noted only); Lifton 2025 stays in P0-08.
-- Pending (user): J-STAGE-derived entries (see session log); JAMA exemplar dataset behind a questionnaire.
 - User decision 2026-11-10: DEFLATE is included. RFC 1951 (P0-04) and the LoC GZIP and PNG pages (P0-11) are removed from the
   exclusion logs (correction lines in both logs); § 4.2 clarified. Entries are to be added in the next pass for P0-04 and P0-11 (B6).

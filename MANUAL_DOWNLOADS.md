@@ -279,6 +279,7 @@ Language sweeps of P0-01, P0-02, P0-03, P0-05, P0-06. Notes are in English; titl
 | [ ] | 104 | electronic-test-report-basic-information_cas_2020 (+ T/CABC 10-2024) | P0-05 | Chinese group-standard drafts on ttbz.org.cn (no connection) |
 | [ ] | 105 | jstage-no-abstract-items: JAMA 2010 (sosei.51.83), JAMA 2017 (jjspe.83.727), JEITA 2017 (jjspe.83.722), Tanaka 2019 (isciesci.63.5_182), Yano 2006 (jjspe.72.1217) | P0-03 | J-STAGE PDFs, which its robots.txt keeps from scripts |
 | [ ] | 106 | iso-1101-asme-croatian-thesis_fsb_7814                    | P0-02 | Zagreb FSB thesis (hr) with an ISO 1101:2017 vs ASME Y14.5-2018 section; robot check |
+| [ ] | 107 | jama-exemplar-3da-dataset_jama                            | P0-03 | JAMA public exemplar 3D annotated (3DA) models; offered after an anonymous questionnaire (user decision 2026-11-11: fetch by hand); save under data/ |
 
 URLs:
 97. https://publications.rwth-aachen.de/record/953865
@@ -291,6 +292,7 @@ URLs:
 104. https://www.ttbz.org.cn (T/CAS electronic test report; T/CABC 10-2024)
 105. https://doi.org/10.9773/sosei.51.83; https://doi.org/10.2493/jjspe.83.727; https://doi.org/10.2493/jjspe.83.722; https://doi.org/10.11509/isciesci.63.5_182; https://doi.org/10.2493/jjspe.72.1217
 106. repozitorij.fsb.hr (record fsb:7814)
+107. https://www.jama.or.jp/operation/it/dg_egr/3d_drawing.html (questionnaire, then download)
 
 ### Human-read only (B5)
 

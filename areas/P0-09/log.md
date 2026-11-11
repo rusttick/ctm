@@ -102,3 +102,4 @@
 2026-11-09 | p0-09-snowball-agent | Copernicus | 10.5194/jsss-12-1-2023 | 1 | included interface-structural-resolution-simulation_busch_2023
 2026-11-09 | p0-09-snowball-agent | - | author lists marked '?' in the blocked lines for 10.1088/1681-7575/ac579e and 10.1016/j.cirp.2020.05.009 | - | correction: author lists not verified (records not readable); cite by DOI and title only
 2026-11-09 | p0-09-snowball-agent | - | pass: snowball complete; 20 included (19 live), 4 excluded, 10 blocked items + 1 service block, 2 supplanted; digest L3/L2 updated | - | -
+2026-11-11 | orchestrator | - | - | - | correction: 6 J-STAGE PDF(s) cited in sources.md were fetched by script although J-STAGE robots.txt disallows /*_pdf (found 2026-11-10); the papers are free to read; user decision 2026-11-11: entries kept; future J-STAGE access uses landing pages only (§ 5)
