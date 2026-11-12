@@ -174,6 +174,8 @@ How we use each category:
   JSA webdesk disallows `/pdf/preview/` (`/preview/pre_jis_*.pdf` is allowed). AI agents named in `robots.txt` (do not fetch): open.fau.de, repositorio-aberto.up.pt,
   journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12).
   Express text-and-data-mining reservation in `robots.txt` (do not fetch): degruyter.com (§ 44b UrhG; checked 2026-11-11).
+  Repository-level TDM reservation (do not fetch): DTU Orbit (orbit.dtu.dk; checked 2026-11-12). Captcha walls: opg.optica.org; PMC after a few article pages.
+  OpenAlex has a daily request budget (HTTP 429 when used up); fall back to Crossref and repository searches.
   export.arxiv.org disallows all paths (use arxiv.org/pdf at its crawl delay of 15 s). A block aimed only at other named crawlers, or a crawl delay, is not a reservation (e.g. ndls.org.cn blocks only Bytespider and YisouSpider: allowed; user decision 2026-11-11).
   Send the `robots.txt` request on its own and read it before any other request to that host; after a redirect to a new host, check that host too.
   Make requests one at a time, not in large parallel bursts.

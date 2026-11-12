@@ -1,0 +1,5 @@
+doi:10.1109/TMI.2018.2823083 (Zhang & Yu 2018 CNN-based MAR, PMC5998663) | use-restriction:accepted-manuscript notice 'personal use is permitted, but republication/redistribution requires IEEE permission'; read only the notice and abstract, copy deleted | 2026-11-12
+doi / backend.orbit.dtu.dk Enhancing_the_Accuracy_of_Computed_Tomography_Measurements_using_Data_Filtering.pdf (DTU Orbit; median filtering of CT volumes) | use-restriction:DTU Orbit footer reserves text and data mining / AI use for items without own open licence (rights page 'General rights'); not fetched | 2026-11-12
+arXiv:2512.10668 XDen-1K density field dataset of real-world objects | out-of-scope:biplanar X-ray density of household/robotics objects, not engineering material composition or CT metrology; read abstract only | 2026-11-12
+doi:10.1038/s41524-023-01032-5 (OSTI 1986242) | grey:legal status of the described method uncertain; not read | 2026-11-12
+doi:10.5201/ipol.2011.bcm_nlm (IPOL 2011 article, ipol.im/pub/art/2011/bcm_nlm) | ip-restricted | 2026-11-12
