@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 launched 2026-11-11 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T02 is next.
 
 ## Run plan
 
@@ -18,7 +18,7 @@ Phase 0 (frozen):
 
 Tracks (one at a time, in this order):
 - [x] T00 Phase 0 wrap-up, `overviews/P0.md` (sonnet)
-- [>] T01 data quality, uncertainty, calibration workflows — stages P, Q, R (sonnet)
+- [x] T01 data quality, uncertainty, calibration workflows — stages P, Q, R (sonnet)
 - [ ] T02 interpolation and edge/surface determination — H, I (sonnet)
 - [ ] T03 volume artefact correction, noise, resolution, denoising, deconvolution — E, F (sonnet)
 - [ ] T04 registration and multi-scan fusion — L, M (sonnet)
@@ -73,6 +73,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | B6    | P0-10 | +26 → 93 | 0       | no (≈50 %; national catalogues keep adding process standards) |
 | B6    | P0-12 | +20 → 56 | 1       | no (≈30 % and falling; English snowball not yet done) |
 | T00   | —     | `overviews/P0.md`, 663 lines (from digests; no new entries) | — | — |
+| T01   | T01   | 22 (≈18 blocked leads, metadata only) | 2 hosts | no (≈70 % open web; walled NDT.net/IOP/CIRP clusters not) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -254,17 +255,30 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   Digest inconsistencies recorded, not fixed (Phase 0 frozen): P0-08 and P0-11 access notes still call efetch and Zaguan usable
   (superseded by guidelines § 5 and the user decisions above); ISO 10360-11 history worded three ways (P0-07, P0-09, AREAS.md);
   P0-12 header says "Next pass: snowball (English)" though the area is frozen.
+- T01 (sonnet, 2026-11-11): 22 entries in `areas/T01/`: CT uncertainty propagation (Monte Carlo reconstruction, geometry-error surrogate,
+  variational Bayesian per-voxel variance), experimental routes, EUCoM (EMPIR) reports, point-cloud covariance propagation, multi-characteristic and
+  voxel-based conformity, ML-stage uncertainty (NPL, ensembles, dropout, conformal, calibration), simulated POD. Orchestrator check: every entry has
+  stages and data levels; no DOI duplicates with Phase 0; no ranking language beyond attributed author findings; no private details; every new PDF has a `.txt`.
+  Rule slips logged by the agent: on deepblue.lib.umich.edu, degruyter.com and theses.hal.science one request went out before `robots.txt` was read
+  (first two hosts excluded, nothing kept; the HAL path is allowed, thesis kept). Guidelines § 5 updated: deepblue (names AI agents),
+  degruyter (express § 44b TDM reservation; agent's reason corrected in `areas/T01/excluded.md`), export.arxiv.org.
+  Agent proposals (not added as areas): stage-P reliability flags (no open source; main lead on the excluded De Gruyter host);
+  one end-to-end uncertainty representation (input for T12); EUCoM open data on Zenodo (record pages allowed, `/api` disallowed; not fetched).
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Launch T01 (sonnet), then T02, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+2. Launch T02 (sonnet), then T03, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
    Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
    (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.
 3. After each track: check (§ 13), set the track status, add a batch-results row, commit.
 
 ## Open items
+
+- T01 leads for the access lists (compiled after T06): NDT.net/iCT virtual-CT and simulation cluster, Bilson 2025 (Metrologia), Maculotti 2025 (CIRP),
+  Hiller 2014 bootstrap, Binder 2022 (IOP), Müller 2012 (metrology-journal.org bot wall); see `areas/T01/log.md`.
+- EUCoM spreadsheets on Zenodo (doi:10.5281/zenodo.6563175, 6563144): candidate for T01 follow-up or T11.
 
 - Confirm whether the scanner data is a reconstructed volume or projections (user, later).
 - User: optionally fetch the items in `MANUAL_DOWNLOADS.md` and decide on `PAYWALLED.md` purchases or registrations.
