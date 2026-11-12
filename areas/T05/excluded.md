@@ -1,0 +1,3 @@
+doi:10.1115/1.4024854 (Shakarji & Srinivasan 2013, weighted total least-squares fitting of lines, planes, parallel planes; NIST-hosted tsapps pub_id=912180) | use-restriction:ASME terms-of-use stamp on every page of the NIST-hosted copy | 2026-11-12
+PTB-Mitteilungen 117 (2007) Heft 4 incl. Bartscher/Hilpert/Neuschaefer-Rube 'Industrielle Computertomographie auf dem Weg zur Koordinatenmesstechnik' (ptb.de PDF, not fetched) | use-restriction:PTB-Mitteilungen are 'personal use only' per RESEARCH_GUIDELINES 4.4 (not fetched; metadata only) | 2026-11-12
+arXiv:2609.05744 (Gaussian linear functional manifold, airborne LiDAR terrain) | out-of-scope:terrain LiDAR, no transfer to part metrology stated | 2026-11-12

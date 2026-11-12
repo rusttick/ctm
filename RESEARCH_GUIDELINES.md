@@ -176,7 +176,8 @@ How we use each category:
   JSA webdesk disallows `/pdf/preview/` (`/preview/pre_jis_*.pdf` is allowed). AI agents named in `robots.txt` (do not fetch): open.fau.de, repositorio-aberto.up.pt,
   journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12).
   Express text-and-data-mining reservation in `robots.txt` (do not fetch): degruyter.com (§ 44b UrhG; checked 2026-11-11).
-  Machine-readable TDM reservation (`/.well-known/tdmrep.json` with `"tdm-reservation": 1`; do not fetch): tandfonline.com (checked 2026-11-12).
+  Machine-readable TDM reservation (`/.well-known/tdmrep.json` with `"tdm-reservation": 1`; do not fetch): tandfonline.com, link.springer.com
+  (Springer Nature policy requires consent for all TDM purposes; checked 2026-11-12). Earlier Springer-derived entries: pending user decision (`STATUS.md`).
   After `robots.txt`, also request `/.well-known/tdmrep.json` on its own for each new publisher host; a reservation there means do not fetch.
   Repository-level TDM reservation (do not fetch): DTU Orbit (orbit.dtu.dk; checked 2026-11-12). Captcha walls: opg.optica.org; PMC after a few article pages.
   OpenAlex has a daily request budget (HTTP 429 when used up); fall back to Crossref and repository searches.
@@ -230,7 +231,7 @@ Found by agents in Phase 0 batch B1 (2026-11-08):
 Found by agents in Phase 0 batch B2 (2026-11-08):
 - Work without walls: euspen knowledge base (open PDFs), BIPM KCDB final reports, PTB OAR (`oar.ptb.de`),
   BAM OPUS (`opus4.kobv.de/opus4-bam`), Fuji Press IJAT open-access PDFs, EURAMET project-page downloads,
-  CCSDS, OIML, PIC/S, gov.uk, loc.gov, W3C, rfc-editor.org, swhid.org, Copernicus, OSF, Springer open-access PDFs.
+  CCSDS, OIML, PIC/S, gov.uk, loc.gov, W3C, rfc-editor.org, swhid.org, Copernicus, OSF, Springer open-access PDFs (withdrawn 2026-11-12: TDM reservation, see § 5).
 - OpenAlex anonymous search was paused or out of its shared daily budget for most of B2 (HTTP 429; the notice asks for a key,
   which needs an identity). Lookups by DOI kept working; use Crossref, HAL, Zenodo and OSF as fallbacks.
 - JSA webdesk (JIS previews) was still in maintenance; retry after 2026-11-11.

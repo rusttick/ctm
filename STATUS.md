@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T04 done 2026-11-12 (26 entries); T05 launched 2026-11-12 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T05 done 2026-11-12 (29 entries); T06 launched 2026-11-12 (sonnet).
 
 ## Run plan
 
@@ -22,8 +22,8 @@ Tracks (one at a time, in this order):
 - [x] T02 interpolation and edge/surface determination — H, I (sonnet)
 - [x] T03 volume artefact correction, noise, resolution, denoising, deconvolution — E, F (sonnet)
 - [x] T04 registration and multi-scan fusion — L, M (sonnet)
-- [>] T05 dimensional evaluation, GD&T/GPS, ISO 16610 filters — N (sonnet)
-- [ ] T06 defects, voids, fill, fibres, probability of detection — O (sonnet)
+- [x] T05 dimensional evaluation, GD&T/GPS, ISO 16610 filters — N (sonnet)
+- [>] T06 defects, voids, fill, fibres, probability of detection — O (sonnet)
 - [ ] T07 segmentation and surface representation — J, K (sonnet)
 - [ ] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
 - [ ] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
@@ -77,6 +77,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | T02   | T02   | 15 (≈14 blocked or metadata-only leads) | 2 | no (≈50 % open; core CT surface-determination cluster walled; de/zh not swept) |
 | T03   | T03   | 27 (≈20 blocked or metadata-only leads) | 6 lines | no (≈40–50 % new in last ten steps; industrial core walled; one zh query only) |
 | T04   | T04   | 26 (≈25 blocked or metadata-only leads) | 2 | no (≈40–50 % of last queries new; de/zh not swept) |
+| T05   | T05   | 29 (2 standard previews; ≈40 blocked or metadata-only leads) | 3 | open CMM fitting and reference software near (≈9 %); CT-specific and ISO 16610 family no (walled) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -292,17 +293,29 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   tandfonline.com: TDM reservation in tdmrep.json confirmed by the orchestrator; § 5 now asks for a tdmrep.json check per publisher host.
   Gaps: ISO 5459 vs ASME constrained L2 comparison; link from registration uncertainty to dimensional results; open datum / RPS alignment
   sources for CT; CT + tactile/optical fusion with an uncertainty model (candidates for a second T04 pass).
+- T05 (sonnet, 2026-11-12): 29 entries in `areas/T05/`: least-squares fitting (NIST, NPL), Chebyshev / minimum-zone reference algorithms and
+  intercomparison, tolerance assessment as optimisation, point-to-NURBS distance, winding numbers and signed distance fields for tessellated nominals,
+  wall thickness (ray, sphere, medial axis, local thickness), warpage metrics, reference data generation and software testing (ISO 10360-6 preview,
+  ISO/TS 16610-31 preview). Not answered: ISO 1101 default filter and partitioning, SZ/CZ/CZR, roundness filter default, ISO 14405 vs ASME statistical size,
+  product-standard evaluation algorithms. Orchestrator check: stages and data levels in every entry; no duplicates; no private details.
+  Agent slips (logged): one ASME-stamped copy read on page 1 before the stamp was seen (deleted, excluded); one tdmrep request shared a command.
+  Agent found link.springer.com declares a TDM reservation (tdmrep.json); orchestrator confirmed (Springer Nature policy: consent required for all
+  TDM purposes). Springer withdrawn as a fetch route; earlier Springer-derived entries pending user decision (Open items).
+  Agent proposals: CT-specific evaluation sweep once walls are opened by hand; minimum-zone / free-form profile area; thickness tools for T11.
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Launch T05 (sonnet), then T06, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+2. Launch T06 (sonnet), then T07, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
    Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
    (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.
 3. After each track: check (§ 13), set the track status, add a batch-results row, commit.
 
 ## Open items
+
+- Pending user decision (2026-11-12): link.springer.com declares a TDM reservation (`tdmrep.json`; policy requires consent for all TDM).
+  19 earlier entries have a link.springer.com `read-copy` (P0-01 1, P0-02 4, P0-03 2, P0-05 2, P0-07 1, P0-08 3, P0-09 2, T02 3, T03 1); the route is withdrawn.
 
 
 - T01 leads for the access lists (compiled after T06): NDT.net/iCT virtual-CT and simulation cluster, Bilson 2025 (Metrologia), Maculotti 2025 (CIRP),
