@@ -172,7 +172,7 @@ How we use each category:
   Checked 2026-11-11: NCBI E-utilities (`eutils.ncbi.nlm.nih.gov`) disallows everything (`User-agent: * Disallow: /`); do not use efetch or esearch.
   PMC article HTML pages (`pmc.ncbi.nlm.nih.gov/articles/`) are allowed. koreascience.kr disallows `*.pdf`; sciencejournals.ru PDFs redirect to a disallowed `/cgi/` path;
   JSA webdesk disallows `/pdf/preview/` (`/preview/pre_jis_*.pdf` is allowed). AI agents named in `robots.txt` (do not fetch): open.fau.de, repositorio-aberto.up.pt,
-  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11).
+  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12).
   Express text-and-data-mining reservation in `robots.txt` (do not fetch): degruyter.com (§ 44b UrhG; checked 2026-11-11).
   export.arxiv.org disallows all paths (use arxiv.org/pdf at its crawl delay of 15 s). A block aimed only at other named crawlers, or a crawl delay, is not a reservation (e.g. ndls.org.cn blocks only Bytespider and YisouSpider: allowed; user decision 2026-11-11).
   Send the `robots.txt` request on its own and read it before any other request to that host; after a redirect to a new host, check that host too.

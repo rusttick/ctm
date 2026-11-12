@@ -1,0 +1,2 @@
+researchsquare.com | use-restriction:robots.txt names AI agents (ClaudeBot, anthropic-ai, Claude-Web) and Content-Signal ai-train=no; not fetched (Xue & Wang 2026 doi:10.21203/rs.3.rs-9502773/v1, adaptive particle system surface extraction; metadata lead only) | 2026-11-12
+matheo.uliege.be Douhard 2025 master thesis 'Surface Reconstruction for Computed Tomography Volumes' hdl:2268.2/23375 | use-restriction:repository notice forbids commercial use and requires prior authorisation for any modification or summary of the document (read only the cover page, deleted) | 2026-11-12

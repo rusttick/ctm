@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T02 launched 2026-11-12 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T02 done 2026-11-12 (15 entries); T03 launched 2026-11-12 (sonnet).
 
 ## Run plan
 
@@ -19,8 +19,8 @@ Phase 0 (frozen):
 Tracks (one at a time, in this order):
 - [x] T00 Phase 0 wrap-up, `overviews/P0.md` (sonnet)
 - [x] T01 data quality, uncertainty, calibration workflows — stages P, Q, R (sonnet)
-- [>] T02 interpolation and edge/surface determination — H, I (sonnet)
-- [ ] T03 volume artefact correction, noise, resolution, denoising, deconvolution — E, F (sonnet)
+- [x] T02 interpolation and edge/surface determination — H, I (sonnet)
+- [>] T03 volume artefact correction, noise, resolution, denoising, deconvolution — E, F (sonnet)
 - [ ] T04 registration and multi-scan fusion — L, M (sonnet)
 - [ ] T05 dimensional evaluation, GD&T/GPS, ISO 16610 filters — N (sonnet)
 - [ ] T06 defects, voids, fill, fibres, probability of detection — O (sonnet)
@@ -74,6 +74,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | B6    | P0-12 | +20 → 56 | 1       | no (≈30 % and falling; English snowball not yet done) |
 | T00   | —     | `overviews/P0.md`, 663 lines (from digests; no new entries) | — | — |
 | T01   | T01   | 22 (≈18 blocked leads, metadata only) | 2 hosts | no (≈70 % open web; walled NDT.net/IOP/CIRP clusters not) |
+| T02   | T02   | 15 (≈14 blocked or metadata-only leads) | 2 | no (≈50 % open; core CT surface-determination cluster walled; de/zh not swept) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -264,11 +265,18 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   degruyter (express § 44b TDM reservation; agent's reason corrected in `areas/T01/excluded.md`), export.arxiv.org.
   Agent proposals (not added as areas): stage-P reliability flags (no open source; main lead on the excluded De Gruyter host);
   one end-to-end uncertainty representation (input for T12); EUCoM open data on Zenodo (record pages allowed, `/api` disallowed; not fetched).
+- T02 (sonnet, 2026-11-12): 15 entries in `areas/T02/`: surface determination (Canny sub-voxel, Prewitt start contour, ISO50 vs local adaptive,
+  watershed, iterative local thresholds), per-point uncertainty (local quality value, probabilistic marching cubes, interpolation-order isosurface
+  uncertainty), Gaussian-process surface and tomography with variance, multi-material survey, lab phase retrieval. Ended below 30: open material thin.
+  Orchestrator check: stages and data levels in every entry; no DOI duplicates; one restricted-term mention removed from the digest (correction line in log).
+  Agent: robots.txt read first on every host; one thesis downloaded before its use-restriction notice was seen, then deleted and excluded.
+  researchsquare.com added to § 5 (names AI agents). Gaps carried: voxel centre/corner convention; resampling-kernel effect on dimensional results;
+  PSF/ESF edge-model fitting (handed to T03). Main walls: Ontiveros 2018 and Jiménez 2020 (MDPI/PMC reCAPTCHA), Lifton 2015 (IOP).
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Launch T02 (sonnet), then T03, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+2. Launch T03 (sonnet), then T04, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
    Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
    (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.

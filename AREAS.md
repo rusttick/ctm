@@ -58,8 +58,8 @@ Model per track: see `RESEARCH_GUIDELINES.md` § 13.0.2.
 |-----|--------|-------|--------|
 | T00 | —      | Phase 0 wrap-up: `overviews/P0.md` from the twelve P0 digests | done |
 | T01 | P, Q, R | Data quality, uncertainty, calibration workflows (builds on P0-06, P0-07, P0-09; absorbs proposed P0-17, P0-19, P0-20) | done (22 entries; not saturated) |
-| T02 | H, I   | Interpolation (incl. probabilistic) and edge/surface determination, multi-material interfaces (absorbs proposed P0-16) | active |
-| T03 | E, F   | Volume-domain artefact correction; noise, resolution, denoising, deconvolution (absorbs proposed P0-15 for material data needs) | todo |
+| T02 | H, I   | Interpolation (incl. probabilistic) and edge/surface determination, multi-material interfaces (absorbs proposed P0-16) | done (15 entries; not saturated) |
+| T03 | E, F   | Volume-domain artefact correction; noise, resolution, denoising, deconvolution (absorbs proposed P0-15 for material data needs) | active |
 | T04 | L, M   | Registration and multi-scan fusion (Bayesian, orientation, energy, resolution, multi-sensor) | todo |
 | T05 | N      | Dimensional evaluation and GD&T/GPS algorithms, ISO 16610 filters, wall thickness (absorbs proposed P0-18 where algorithmic) | todo |
 | T06 | O      | Defects, voids, fill, fibres; probability of detection; volumetric acceptance measures (absorbs proposed P0-13, P0-14) | todo |
