@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T03 done 2026-11-12 (27 entries); T04 launched 2026-11-12 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T04 done 2026-11-12 (26 entries); T05 launched 2026-11-12 (sonnet).
 
 ## Run plan
 
@@ -21,8 +21,8 @@ Tracks (one at a time, in this order):
 - [x] T01 data quality, uncertainty, calibration workflows — stages P, Q, R (sonnet)
 - [x] T02 interpolation and edge/surface determination — H, I (sonnet)
 - [x] T03 volume artefact correction, noise, resolution, denoising, deconvolution — E, F (sonnet)
-- [>] T04 registration and multi-scan fusion — L, M (sonnet)
-- [ ] T05 dimensional evaluation, GD&T/GPS, ISO 16610 filters — N (sonnet)
+- [x] T04 registration and multi-scan fusion — L, M (sonnet)
+- [>] T05 dimensional evaluation, GD&T/GPS, ISO 16610 filters — N (sonnet)
 - [ ] T06 defects, voids, fill, fibres, probability of detection — O (sonnet)
 - [ ] T07 segmentation and surface representation — J, K (sonnet)
 - [ ] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
@@ -76,6 +76,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | T01   | T01   | 22 (≈18 blocked leads, metadata only) | 2 hosts | no (≈70 % open web; walled NDT.net/IOP/CIRP clusters not) |
 | T02   | T02   | 15 (≈14 blocked or metadata-only leads) | 2 | no (≈50 % open; core CT surface-determination cluster walled; de/zh not swept) |
 | T03   | T03   | 27 (≈20 blocked or metadata-only leads) | 6 lines | no (≈40–50 % new in last ten steps; industrial core walled; one zh query only) |
+| T04   | T04   | 26 (≈25 blocked or metadata-only leads) | 2 | no (≈40–50 % of last queries new; de/zh not swept) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -280,12 +281,22 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   Orchestrator check: stages and data levels in every entry; no DOI duplicates; no private details; DTU Orbit (TDM reservation) added to § 5.
   Agent slips: OpenAlex daily budget used up (429); one throwaway file written to /tmp, deleted, logged.
   Agent proposals (not added): engineering-material attenuation and composition data; learned correction stages (overlaps T01 / P0-20).
-  Pending user decision: see Open items (§ 4.2 questions from T03).
+  User decisions (2026-11-12, § 4.2): non-local means kept like DEFLATE (three T03 entries unchanged; the IPOL source stays excluded);
+  Zhao 2018 kept (a reference list alone is not a restriction statement).
+- T04 (sonnet, 2026-11-12): 26 entries in `areas/T04/`: local, global, robust and probabilistic registration; ICP covariance and Bayesian ICP;
+  point-based registration error; NIST datum-plane fitting; CAD-to-CT registration; multi-pose fusion (Kostenko 2018, Yang 2022, 2024);
+  Gaussian-process multi-sensor fusion; multi-resolution / ROI scans; multi-energy joint reconstruction.
+  Orchestrator check: stages and data levels in every entry; one shared DOI is a follow-up reference only; no private details.
+  Agent slips (logged): one source read before its restriction statement was reached (files deleted, identifier only, `ip-restricted`);
+  one repository copy downloaded before its reuse notice was seen (deleted, `use-restriction`); one log line reworded (§ 4.2).
+  tandfonline.com: TDM reservation in tdmrep.json confirmed by the orchestrator; § 5 now asks for a tdmrep.json check per publisher host.
+  Gaps: ISO 5459 vs ASME constrained L2 comparison; link from registration uncertainty to dimensional results; open datum / RPS alignment
+  sources for CT; CT + tactile/optical fusion with an uncertainty model (candidates for a second T04 pass).
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Launch T04 (sonnet), then T05, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+2. Launch T05 (sonnet), then T06, one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
    Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
    (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.
@@ -293,12 +304,6 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 
 ## Open items
 
-- Pending user decision (§ 4.2, raised by T03 on 2026-11-12):
-  (a) the item excluded as `ip-restricted` in `areas/T03/excluded.md` (IPOL 2011) carries a restriction notice for its method; three included T03 entries
-  (smith_2023, tsamos_2023, zhang_2014) use that method as one processing step and their own texts state no restriction; the digest names it in two lists.
-  Strict reading of § 4.2: remove the method from all files. Alternative: treat it like DEFLATE (widely implemented open method). Kept unchanged until decided.
-  (b) multi-material-beam-hardening-correction-ct_zhao_2018: its reference list cites items of the excluded document class for the image-domain idea;
-  the source itself states no restriction. Kept until decided.
 
 - T01 leads for the access lists (compiled after T06): NDT.net/iCT virtual-CT and simulation cluster, Bilson 2025 (Metrologia), Maculotti 2025 (CIRP),
   Hiller 2014 bootstrap, Binder 2022 (IOP), Müller 2012 (metrology-journal.org bot wall); see `areas/T01/log.md`.

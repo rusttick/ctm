@@ -1,0 +1,2 @@
+doi:10.5194/jsss-7-551-2018 | ip-restricted | 2026-11-12
+doi:10.1088/2051-672X/3/2/023001 (Wang, Leach, Jiang 2015 review of mathematical foundations of data fusion in surface metrology; eprints.hud.ac.uk/id/eprint/24794) | use-restriction:repository notice limits reuse to 'personal research or study, educational or not-for-profit purposes'; only the notice and section headings were seen, copy deleted | 2026-11-12

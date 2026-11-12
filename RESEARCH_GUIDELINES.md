@@ -98,6 +98,8 @@ How we use each category:
   Do not name the method or the patent.
 - A statement that a method is not restricted, or can be implemented and used freely, is not a restriction statement.
   Widely implemented open formats and methods (e.g. DEFLATE, RFC 1951, and the formats built on it) are included (user decision 2026-11-10).
+  Non-local means denoising is included on the same basis (user decision 2026-11-12); the source that itself carries the restriction notice stays excluded.
+- A source whose reference list cites items of the excluded class, but which itself states no restriction, is not excluded on that ground (user decision 2026-11-12).
 - Later design phases work only from the research collected here.
 
 ### 4.3 Commercial-origin material
@@ -174,6 +176,8 @@ How we use each category:
   JSA webdesk disallows `/pdf/preview/` (`/preview/pre_jis_*.pdf` is allowed). AI agents named in `robots.txt` (do not fetch): open.fau.de, repositorio-aberto.up.pt,
   journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12).
   Express text-and-data-mining reservation in `robots.txt` (do not fetch): degruyter.com (§ 44b UrhG; checked 2026-11-11).
+  Machine-readable TDM reservation (`/.well-known/tdmrep.json` with `"tdm-reservation": 1`; do not fetch): tandfonline.com (checked 2026-11-12).
+  After `robots.txt`, also request `/.well-known/tdmrep.json` on its own for each new publisher host; a reservation there means do not fetch.
   Repository-level TDM reservation (do not fetch): DTU Orbit (orbit.dtu.dk; checked 2026-11-12). Captcha walls: opg.optica.org; PMC after a few article pages.
   OpenAlex has a daily request budget (HTTP 429 when used up); fall back to Crossref and repository searches.
   export.arxiv.org disallows all paths (use arxiv.org/pdf at its crawl delay of 15 s). A block aimed only at other named crawlers, or a crawl delay, is not a reservation (e.g. ndls.org.cn blocks only Bytespider and YisouSpider: allowed; user decision 2026-11-11).
