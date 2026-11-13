@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists next, then T07.
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T07 launched 2026-11-13 (sonnet).
 
 ## Run plan
 
@@ -24,7 +24,7 @@ Tracks (one at a time, in this order):
 - [x] T04 registration and multi-scan fusion — L, M (sonnet)
 - [x] T05 dimensional evaluation, GD&T/GPS, ISO 16610 filters — N (sonnet)
 - [x] T06 defects, voids, fill, fibres, probability of detection — O (sonnet)
-- [ ] T07 segmentation and surface representation — J, K (sonnet)
+- [>] T07 segmentation and surface representation — J, K (sonnet)
 - [ ] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
 - [ ] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
 - [ ] T10 open-source tool survey, imaging side (sonnet)
@@ -312,11 +312,14 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   Ruling: a plain publisher copyright line on a copy is standard copyright (Kim 2019 kept); a terms stamp is a use restriction (T05 exclusion stands).
   Agent slips (logged): slugs renamed after logging (correction lines); arXiv pacing possibly under 15 s for a few requests.
   Agent proposals: CT POD and detectability; defect criticality methods; fill / potting / impregnation / foam (nothing found).
+- Access lists after T06 (2026-11-13): haiku draft of 141 blocked rows from T01–T06 logs, reviewed and ranked by the orchestrator.
+  `MANUAL_DOWNLOADS.md` ranks 121–142 (grouped NDT.net, MDPI, PMC, captcha items); `PAYWALLED.md` T01–T06 PW table (22 ranks) and a human-read line
+  for TDM-reserving hosts. Two `ip-restricted` items left out (§ 4.2); ResearchGate-only listings left out.
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Compile access lists (T01–T06 blocked leads; haiku draft, orchestrator review), then launch T07 (sonnet), one at a time. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+2. Launch T08 after T07 (sonnet), one at a time; access lists again after T11. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
    Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
    (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.

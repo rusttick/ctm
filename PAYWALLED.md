@@ -7,7 +7,7 @@ Cost inputs: price as shown on the date checked, registration burden.
 Prices are as recorded by agents on 2026-11-08 and may differ between national stores.
 Full per-item details (scope, related standards, sellers) are in the standard entries in `areas/*/sources.md`.
 
-Updated after Phase 0 batches B1–B5 (2026-11-10).
+Updated after Phase 0 batches B1–B5 (2026-11-10); B6; tracks T01–T06 (2026-11-13).
 
 ## Free registration (RW): low cost, high benefit
 
@@ -156,6 +156,38 @@ Ranked within this batch; cost is per item. Slovak portal = normy.normoff.gov.sk
 | 10 | Takatsuji et al. 2019, Precision Engineering (blockchain traceability) | publisher | P0-12 | — |
 | —  | Other recorded PW items: JIS Z 3001-4, JIS B 9442, ČSN/STN 42 1240, MSS SP-55-2011, ГОСТ Р 54989-2012, ГОСТ Р 54471-2011 | | | see area logs |
 
+## Standards and publications (PW), tracks T01–T06 (2026-11-13)
+
+Ranked by benefit (§ 9.6): central to a track's stage, no free alternative, tracks touched. Prices not recorded (publisher article prices).
+
+| rank | item | id | tracks | why |
+|------|------|----|--------|-----|
+| 1  | Lifton, Malcolm, McBride 2015, Meas Sci Technol 26:035003 | doi:10.1088/0957-0233/26/3/035003 | T01, T02 | uncertainty of surface determination; no free alternative |
+| 2  | Colosimo, Pacella, Senin 2015, Precision Eng (GP multisensor fusion) | S0141635914002104 | T04 | key GP fusion paper for CT/CMM-type fusion |
+| 3  | Forbes et al. 2016, Metrologia 53(4):1091 (reference data sets) | doi:10.1088/0026-1394/53/4/1091 | T05 | reference-data theory for fitting software |
+| 4  | Merging experiments and simulations in XCT POD of AM flaws, NDT&E Int 2021 | S0963869521000153 | T06, T01 | CT POD from experiment plus simulation |
+| 5  | Bilson, Cox, Pustogvar 2025, Metrologia (ML classification uncertainty) | doi:10.1088/1681-7575/ae1bae | T01 | metrological framework for ML stages (P0-20) |
+| 6  | Maculotti et al. 2025, CIRP Annals (CNN defect measurement traceability) | doi:10.1016/j.cirp.2025.03.023 | T01, T06 | traceability of learned CT measurements |
+| 7  | Multi-orientation fusion: Precision Eng 2021 (S0141635921001896); J Manuf Process 2025 (S1526612525005717) | — | T04 | scan-angle selection and volume fusion |
+| 8  | Krumm, Kasperl, Franz 2008 NDT&E Int 41:242; Brabant 2012 NDT&E Int | doi:10.1016/j.ndteint.2007.12.001; 10.1016/j.ndteint.2012.07.002 | T03 | multi-material beam-hardening correction |
+| 9  | Forbes 2013, Proc IMechE B (form of spheres, cylinders, cones) | doi:10.1177/0954405413476494 | T05 | minimum-zone by primal-dual interior point |
+| 10 | Chen & Ning 2004 PMB 49:1865; Lee 2020 Med Phys (3D MTF from sphere) | doi:10.1002/mp.14147 | T03 | 3D PSF / MTF measurement |
+| 11 | Bellens 2021, 2022, 2024 (Procedia CIRP, Polymer Testing, CIRP JMST) | doi:10.1016/j.procir.2021.01.157, …polymertesting.2022.107540, …cirpj.2024.05.004 | T06 | porosity segmentation and ML in industrial CT |
+| 12 | Pinter 2018 NDT&E Int; Composites Part B 275 (2024) | — | T06 | fibre-orientation algorithm comparison; FODF at low resolution |
+| 13 | Pomerleau, Colas, Siegwart 2015, Found Trends Robotics 4(1) | doi:10.1561/2300000035 | T04 | ICP variants review |
+| 14 | Besl & McKay 1992 IEEE PAMI; Chen & Medioni 1992 IVC; Horn 1987 JOSA A; Arun 1987 | doi:10.1109/34.121791; 10.1016/0262-8856(92)90066-C | T04 | original ICP and closed-form rigid fits; cited by several included entries |
+| 15 | Fitzpatrick, West, Maurer 1998; Wiles 2008; Danilchenko 2011 | — | T04 | registration-error (TRE/FLE) prediction |
+| 16 | Free-form profile and filters: Measurement 2013 (SQP); Procedia CIRP S2212827113005726; Precision Eng S0141635909001718; S0890695505001446 | — | T05 | free-form profile tolerance; ISO 16610 filter families |
+| 17 | Hildebrand & Rüegsegger 1997; Dougherty & Kunzelmann 2007 | — | T05 | local thickness |
+| 18 | Pirillo 2026 Procedia CIRP; Jiménez 2017 Procedia Manuf; Yagüe-Fabra 2018 Procedia CIRP | doi:10.1016/j.procir.2026.02.110; 10.1016/j.promfg.2017.09.068; 10.1016/j.procir.2018.04.036 | T02 | surface determination (few-view; gradient operators) |
+| 19 | Cao 2018 J Microscopy; Cao 2018 Meas Sci Technol | — | T03 | beam-hardening correction comparison; spectrum influence |
+| 20 | Fatigue from CT defects: Reppel 2019 ZAMM; Gebhardt 2022 GAMM; FFEMS ffe.70067; IJF S014211232200247X; MSEA S0921509324005896 | doi:10.1002/zamm.201800287; 10.1111/ffe.70067 | T06 | stereological unfolding; sqrt-area sensitivity; fatigue from pores |
+| 21 | Other leads: Neurocomputing S0925231221006524; Gobert 2020 Addit Manuf; Kim 2017 Addit Manuf; Mian 2019; Ma & Hewitt 2003; Fotouhi 2018; neutron/X-ray fusion NDT&E Int 2025; dual-energy gap Precision Eng S0141635918301909; Measurement S014381661400325X; ICP L-PBF fusion S0278612522002266; scaling-error compensation S1755581715000279; TMS 2017 serial sectioning | — | T02–T06 | see track logs |
+| 22 | MIL-HDBK-1823A (sold via Accuris; no free official copy found) | — | T06 | POD analysis handbook; NASA guides (included) reproduce its method |
+
+Already listed: Hiller 2012 (MANUAL_DOWNLOADS), Schumacher 2018 (B6 PW table), Kruth 2011 CIRP keynote (PW table, probable match).
+Free-registration items: Padova repository (Zanini 2017 thesis; CIRP JMST 2023 S1755581723001529), covered by the generic Padova line above.
+
 ## AI-use prohibited (human-read only, even if bought)
 
 ASTM's store and IPC's 2024 AI statement prohibit using AI on their standards (IPC also forbids text and data mining of metadata).
@@ -191,6 +223,16 @@ Free to read, but the terms forbid electronic processing, so agents cannot use t
 - B6: Wenzl 2008, Montanuniversität Leoben, "Bestimmung der Aufnahmegrenzen bei Computertomographieuntersuchungen" (P0-08): repository footer reserves TDM and AI training;
   best free match for the kV-versus-thickness gap.
 - B6: CTU theses whose rights field says personal use only (3, P0-07); Ryniewicz 2025 (Polish "Dozwolony użytek", P0-09).
+
+- T01–T06 (2026-11-13), hosts or items that reserve TDM or AI use (agents may not process even if bought; human reading only):
+  Springer Nature (link.springer.com): IJAMT 2014 doi:10.1007/s00170-014-5997-y; Visual Computer 2007 CAD-to-CT registration; micro-CT cascade registration chapter;
+  J Nondestr Eval 2025 doi:10.1007/s10921-025-01269-8 (CT wall thickness in lattices); Lukacs 1998; Krause 2010 (structure tensor);
+  doi:10.1007/s10489-024-05647-z; doi:10.1007/s10845-026-02982-5 (digital-twin POD); 2026 segmentation vs sqrt-area study.
+  De Gruyter: Müller, Butzhammer, Wohlgemuth 2020 tm (surface point quality; T01, T02); Pennecchi, Kuselman, Hibbert 2023 doi:10.1515/pac-2022-0801.
+  Taylor & Francis: NDT&E 2022 doi:10.1080/10589759.2022.2091135. deepblue.lib.umich.edu: Fessler & Rogers 1996, Stayman & Fessler 2004.
+  researchsquare.com: doi:10.21203/rs.3.rs-9502773/v1. sciengine.com: industrial-CT artefact-suppression review (zh). DTU Orbit: CT data-filtering study.
+  HSE: RR454 (Georgiou, POD curves). Use-notice copies: Wang, Leach, Jiang 2015 (Huddersfield AAM; IOP version is PW), Zhang & Yu 2018 (IEEE AAM),
+  Douhard 2025 (Liège TFE), NIST copy of doi:10.1115/1.4024854 and ASME DETC 2018 ISO 14405-1 size paper (ASME terms), PTB-Mitteilungen 2007 Heft 4.
 
 ## Services that block automated access (BW)
 

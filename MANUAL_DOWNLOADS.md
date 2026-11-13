@@ -8,7 +8,7 @@ primary or official documents with no free alternative first, then sources cited
 then individual papers.
 Items whose terms forbid electronic processing are not listed here; see `PAYWALLED.md` § Human-read only.
 
-Updated after Phase 0 batches B1–B5 (2026-11-10).
+Updated after Phase 0 batches B1–B5 (2026-11-10); B6; tracks T01–T06 (2026-11-13).
 
 | done | rank | slug | areas | why |
 |------|------|------|-------|-----|
@@ -340,3 +340,35 @@ URLs:
 
 See `PAYWALLED.md` § Human-read only (B6 lines): DGZfP Merkblatt ZfP 4.0-01, Wenzl 2008 (Leoben), FAU dissertations (Wohlgemuth 2022 and three for P0-08),
 Porto MSc dissertation, CTU personal-use theses.
+
+## Tracks T01–T06 (2026-11-13)
+
+Free-to-read items that block scripts, from the T01–T06 logs. Ranked by benefit (§ 9.6): tracks touched, no free alternative, method centrality as logged.
+NDT.net items are free to read in a browser (e-Journal of NDT). Full context: `areas/T0x/log.md`.
+
+| done | rank | item | id | tracks | why |
+|------|------|------|----|--------|-----|
+| [ ] | 121 | Herl 2019, artefact reduction by multipositional data fusion | doi:10.58286/23645 | T03, T04 | industrial-CT multi-pose fusion and artefact reduction |
+| [ ] | 122 | Ontiveros, Jiménez, Yagüe-Fabra 2018, Materials 11:1461 | doi:10.3390/ma11081461 | T02 | gradient-operator surface determination; only other copy on an AI-reserving host |
+| [ ] | 123 | Jiménez, Ontiveros, Yagüe-Fabra 2020, Materials 13:5650 | doi:10.3390/ma13245650 | T02 | gradient-based multi-material gap measurement |
+| [ ] | 124 | Baumgärtner, Hussein, Hausotte 2023, JMMP 7(3):103 | doi:10.3390/jmmp7030103 | T06 | simulated POD of pores by shape; CT POD is otherwise walled |
+| [ ] | 125 | Müller & Hausotte 2019 (two papers), single-point uncertainty | doi:10.58286/23665, 23666 | T01 | per-point uncertainty for geometry-element regression |
+| [ ] | 126 | Wohlgemuth & Hausotte 2020; Orgeldinger 2019 | doi:10.58286/25082, 23649 | T01 | numerical (simulation-based) uncertainty: convergence; spot size and detector unsharpness |
+| [ ] | 127 | Reuter et al. 2022–2024, CTSimU (three papers) | doi:10.58286/26578, 27715, 29234 | T01 | validation of CT simulation as a reference for uncertainty |
+| [ ] | 128 | Townsend, Pagani, Scott, Blunt 2017, Precision Eng 48:254 (open access) | doi:10.1016/j.precisioneng.2016.12.008 | T05 | areal filtering (ISO 25178-3) of CT surfaces |
+| [ ] | 129 | Baek & Pelc 2011, Med Phys 38:2122 (PMC3078160) | doi:10.1118/1.3556590 | T03 | local and global 3D noise power for FDK cone beam |
+| [ ] | 130 | Münch et al. 2009, Opt Express 17:8567 | doi:10.1364/OE.17.008567 | T03 | wavelet-FFT ring / stripe removal |
+| [ ] | 131 | Malecek, Zemek, Takeda 2025; Zápražný et al. 2013 (J Appl Cryst) | doi:10.58286/31381; doi:10.1107/s002188981300558x | T02 | lab-source phase contrast and multi-material phase retrieval (P0-16) |
+| [ ] | 132 | Khoeiniha 2025; Kielhöfer 2025; Kasperl 2026; Baldo & Dewulf 2022; Villarraga-Gómez & Smith 2019 | doi:10.58286/30731, 31391, 32928, 26577, 23641 | T01 | Bayesian reconstruction UQ; repeat-measurement distributions; CTSim; virtual CT |
+| [ ] | 133 | Stopp 2020; Enniafa & Kaftandjian 2024; Jiménez 2019 | doi:10.58286/25103, 29281, 23710 | T02 | sub-voxel multi-material surface points; surface-determination parameters |
+| [ ] | 134 | Zemek 2022; Pauwels, Cao 2019 (iCT); WCNDT 2012 data filtering; ECNDT 2006 denoising | doi:10.58286/26592; ndt.net 23724 | T03 | metal artefacts with prior images; learned scatter and beam hardening; filter effect on dimensions |
+| [ ] | 135 | KIT 14-orientation study; iCT 2019 paper 5; iCT 2016 id48 | ndt.net 26582 | T04 | multi-orientation CT fusion |
+| [ ] | 136 | Peng 2015, UNC Charlotte MS thesis (ninercommons 2264) | ninercommons 2264 | T05 | ISO 14405-1 size types and sampling |
+| [ ] | 137 | GP fusion: Applied Sciences 6(12):409; Sensors 2018 (PMC6263421); Engineering 7(9):465 | doi:10.3390/app6120409, 10.3390/s18114069 | T04 | GP multi-sensor fusion; datum-constrained registration |
+| [ ] | 138 | Müller, Hiller, Cantatore 2012, IJMQE | doi:10.1051/ijmqe/2012011 | T01 | CT uncertainty (metrology-journal.org captcha) |
+| [ ] | 139 | Heidelberg heiDOK 29459; DiVA diva2:1476868 | heiDOK 29459; diva2:1476868 | T06 | defect segmentation in industrial CT; EBM defect study |
+| [ ] | 140 | DeepDeblur3D (Tomography of Materials and Structures) | S2949673X26000070 | T03 | 3D denoise and deblur of micro-CT |
+| [ ] | 141 | Prisco & Polini 2010 (Hindawi); MDPI Materials 19(21):4721; MDPI Algorithms 13(4):82; PMC5796382 | doi:10.1155/2010/154287 | T05 | form-error evaluation; sampling for roundness; NURBS point inversion; free-form fitting |
+| [ ] | 142 | iCT 2016 id 6 (CT GD&T); NDT.net aero2010 (FRP porosity); Ametova iCT 2017 | NDT.net | T05, T06, T03 | CT-specific GD&T; FRP porosity; Tuy condition vs orientation |
+
+ResearchGate-only listings (T03, T04, T05) are not listed: no identifiable full-text source.
