@@ -62,7 +62,7 @@ Model per track: see `RESEARCH_GUIDELINES.md` § 13.0.2.
 | T03 | E, F   | Volume-domain artefact correction; noise, resolution, denoising, deconvolution (absorbs proposed P0-15 for material data needs) | done (27 entries; not saturated) |
 | T04 | L, M   | Registration and multi-scan fusion (Bayesian, orientation, energy, resolution, multi-sensor) | done (26 entries; not saturated) |
 | T05 | N      | Dimensional evaluation and GD&T/GPS algorithms, ISO 16610 filters, wall thickness (absorbs proposed P0-18 where algorithmic) | done (29 entries; CT-specific part not saturated) |
-| T06 | O      | Defects, voids, fill, fibres; probability of detection; volumetric acceptance measures (absorbs proposed P0-13, P0-14) | active |
+| T06 | O      | Defects, voids, fill, fibres; probability of detection; volumetric acceptance measures (absorbs proposed P0-13, P0-14) | done (27 entries; not saturated) |
 | T07 | J, K   | Segmentation and surface representation | todo |
 | T08 | B, C, D | Projection correction, geometry calibration, reconstruction (relevant only if D0/D1 data is available) | todo |
 | T09 | A, G, S | Scan planning, scale correction, results data model (absorbs proposed P0-21 where it concerns result records) | todo |

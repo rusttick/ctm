@@ -127,6 +127,7 @@ How we use each category:
 - Publishers' AI-use bans: ASTM (store and astm.org) and IPC (2024 AI statement) prohibit using AI on their standards
   and related material. Record ASTM and IPC standards by designation, title and edition only; do not read their store
   pages, previews or texts (`use-restriction`). The orchestrator lists them in `PAYWALLED.md` as human-read only.
+- A plain copyright line on a copy (e.g. "(c) 2019 by ASME") is standard copyright; a terms-of-use or personal-use stamp is a use restriction (orchestrator ruling 2026-11-13).
 - Accepted-manuscript and repository terms count too: Springer Nature accepted-manuscript terms (academic research only,
   no commercial use) and repository notices such as "private study or research" trigger `use-restriction`.
   Repository footers that reserve text and data mining or AI use (seen on DTU Orbit and Huddersfield Pure) apply to items
@@ -177,7 +178,7 @@ How we use each category:
   journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12).
   Express text-and-data-mining reservation in `robots.txt` (do not fetch): degruyter.com (§ 44b UrhG; checked 2026-11-11).
   Machine-readable TDM reservation (`/.well-known/tdmrep.json` with `"tdm-reservation": 1`; do not fetch): tandfonline.com, link.springer.com
-  (Springer Nature policy requires consent for all TDM purposes; checked 2026-11-12). Earlier Springer-derived entries: pending user decision (`STATUS.md`).
+  (Springer Nature policy requires consent for all TDM purposes; checked 2026-11-12). Earlier Springer-derived entries kept with a correction line in each affected log (user decision 2026-11-13).
   After `robots.txt`, also request `/.well-known/tdmrep.json` on its own for each new publisher host; a reservation there means do not fetch.
   Repository-level TDM reservation (do not fetch): DTU Orbit (orbit.dtu.dk; checked 2026-11-12). Captcha walls: opg.optica.org; PMC after a few article pages.
   OpenAlex has a daily request budget (HTTP 429 when used up); fall back to Crossref and repository searches.
