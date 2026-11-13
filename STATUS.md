@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T07 launched 2026-11-13 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T07 done 2026-11-13 (29 entries); T08 launched 2026-11-13 (sonnet).
 
 ## Run plan
 
@@ -24,8 +24,8 @@ Tracks (one at a time, in this order):
 - [x] T04 registration and multi-scan fusion — L, M (sonnet)
 - [x] T05 dimensional evaluation, GD&T/GPS, ISO 16610 filters — N (sonnet)
 - [x] T06 defects, voids, fill, fibres, probability of detection — O (sonnet)
-- [>] T07 segmentation and surface representation — J, K (sonnet)
-- [ ] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
+- [x] T07 segmentation and surface representation — J, K (sonnet)
+- [>] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
 - [ ] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
 - [ ] T10 open-source tool survey, imaging side (sonnet)
 - [ ] T11 open-source tool survey, geometry side (sonnet)
@@ -79,6 +79,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | T04   | T04   | 26 (≈25 blocked or metadata-only leads) | 2 | no (≈40–50 % of last queries new; de/zh not swept) |
 | T05   | T05   | 29 (2 standard previews; ≈40 blocked or metadata-only leads) | 3 | open CMM fitting and reference software near (≈9 %); CT-specific and ISO 16610 family no (walled) |
 | T06   | T06   | 27 (≈35 blocked or metadata-only leads) | 4 | no (5–6 of last 10 queries new) |
+| T07   | T07   | 29 (≈12 blocked or metadata-only leads) | 8 lines | no (>30 % new at the end) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -315,11 +316,20 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - Access lists after T06 (2026-11-13): haiku draft of 141 blocked rows from T01–T06 logs, reviewed and ranked by the orchestrator.
   `MANUAL_DOWNLOADS.md` ranks 121–142 (grouped NDT.net, MDPI, PMC, captcha items); `PAYWALLED.md` T01–T06 PW table (22 ranks) and a human-read line
   for TDM-reserving hosts. Two `ip-restricted` items left out (§ 4.2); ResearchGate-only listings left out.
+- T07 (sonnet, 2026-11-13): 29 entries in `areas/T07/`: mixture-model and transition-band segmentation, random walker, graph-cut solver comparison,
+  watershed hierarchies, hidden MRF, MS-D network, nnU-Net, fibre-composite U-Net, SAM3D, probabilistic U-Net, dual-energy volume decomposition;
+  MC33 topology, marching tetrahedra, dual contouring, multi-label interfaces, fill-fraction surfaces, screened Poisson, normal estimation,
+  point-cloud and mesh denoising surveys, quadric decimation, mesh repair. Orchestrator check: stages and data levels in every entry; no duplicates;
+  no restricted-term mentions. cambridge.org (tdmrep reservation) and ULiège MatheO (stamp) added to § 5.
+  Agent slips (logged): MatheO PDF downloaded before its in-PDF stamp was read (deleted); two arXiv ids guessed from memory (wrong pages, deleted).
+  Exclusions beyond the § 4.2 trigger (see Open items): one smoothing paper excluded `ip-restricted` because a web search surfaced a related
+  restricted item, not because the source states it; Boykov & Kolmogorov 2004 excluded because its code is offered for research use only.
+  Agent proposal: dimensional bias of surface-representation operations (smoothing, decimation, repair, resampling); no source quantifies it.
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Launch T08 after T07 (sonnet), one at a time; access lists again after T11. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+2. Launch T09 after T08 (sonnet), one at a time; access lists again after T11. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
    Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
    (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.
