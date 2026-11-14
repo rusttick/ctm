@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T09 done 2026-11-13 (21 entries); T10 launched 2026-11-13 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T10 done 2026-11-13 (38 tools); T11 launched 2026-11-13 (sonnet).
 
 ## Run plan
 
@@ -27,8 +27,8 @@ Tracks (one at a time, in this order):
 - [x] T07 segmentation and surface representation — J, K (sonnet)
 - [x] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
 - [x] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
-- [>] T10 open-source tool survey, imaging side (sonnet)
-- [ ] T11 open-source tool survey, geometry side (sonnet)
+- [x] T10 open-source tool survey, imaging side (sonnet)
+- [>] T11 open-source tool survey, geometry side (sonnet)
 - [ ] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
 After each track: orchestrator checks (own greps; a `haiku` agent only if the check is long), commits; access lists are compiled after T06 and after T11.
 
@@ -82,6 +82,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | T07   | T07   | 29 (≈12 blocked or metadata-only leads) | 8 lines | no (>30 % new at the end) |
 | T08   | T08   | 25 (≈9 blocked or metadata-only leads) | 4 lines | no (14 of last 16 queries new) |
 | T09   | T09   | 21 (23 less 2 duplicates; ≈12 blocked leads) | 3 | A, G no (walled); S near (<10 %; mostly Phase 0) |
+| T10   | T10   | 38 software entries (3 blocked) | 1 | no (seeded by named candidates; ≈6 of last 10 lookups new) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -343,11 +344,18 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   kept following the Zaguan and Springer precedent, with a correction line (pending user confirmation). d-nb.info noted as an open route.
   Agent slips (logged): combined robots/download commands refused before sending; one download landed in the project root (moved); one guessed DOI withdrawn.
   Gaps: no source maps QIF Results to DCC / D-SI or DICOM SR; none on signing CT volumes or projections.
+- T10 (sonnet, 2026-11-13): 38 software entries in `areas/T10/` (reconstruction toolboxes, projection and volume processing, segmentation,
+  meshing, simulators and spectrum generators, CT data I/O), with a tool × stage × data level × licence table in the digest.
+  Licences as recorded: 27 permissive, 10 copyleft (ASTRA and tomosipo GPL-3.0 are projector back ends called by several others), 1 without licence
+  (spektr 3.0, README only). Not found as open code: phantom-based cone-beam geometry calibration, sub-voxel surface determination with uncertainty,
+  probabilistic interpolation, scale correction, defect POD. MeshFix excluded on a commercial-permission clause recorded in T07 (not re-verified).
+  Orchestrator check: stages and data levels in every entry; no restricted-term mentions (the Geant4 licence clause is pointed to as § 4.2 only).
+  Clones now 2.6 GB (not committed). Agent slip (logged): one unverified statement in the Bio-Formats entry, corrected.
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Launch T11 after T10 (sonnet), then access lists, then T12 (opus). Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+2. After T11: access lists (T07–T11), then T12 (opus). Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
    Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
    (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.

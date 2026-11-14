@@ -1,0 +1,1 @@
+MeshFix (Attene 2010 reference code) | use-restriction: a T07 entry records that the code asks for written permission for commercial use, so it is not an open licence (not re-verified in T10; no code read) | 2026-11-13
