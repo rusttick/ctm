@@ -3,7 +3,8 @@
 ## Current state (2026-11-14)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T00–T10 done (2026-11-11 to 2026-11-13); T11 not started (its agent hit the account spend limit before writing anything); then access lists and T12.
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00–T10 done 2026-11-11 to 2026-11-13 (`overviews/P0.md`; 221 literature entries in T01–T09; 38 tools in T10);
+  access lists updated after T06; T11 not started (spend limit); then access lists for T07–T11 and T12.
 
 ## Run plan
 
