@@ -1,9 +1,9 @@
 # STATUS
 
-## Current state (2026-11-11)
+## Current state (2026-11-14)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T10 done 2026-11-13 (38 tools); T11 launched 2026-11-13 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T00–T10 done (2026-11-11 to 2026-11-13); T11 not started (its agent hit the account spend limit before writing anything); then access lists and T12.
 
 ## Run plan
 
@@ -28,7 +28,7 @@ Tracks (one at a time, in this order):
 - [x] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
 - [x] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
 - [x] T10 open-source tool survey, imaging side (sonnet)
-- [>] T11 open-source tool survey, geometry side (sonnet)
+- [ ] T11 open-source tool survey, geometry side (sonnet)
 - [ ] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
 After each track: orchestrator checks (own greps; a `haiku` agent only if the check is long), commits; access lists are compiled after T06 and after T11.
 
@@ -351,17 +351,32 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   probabilistic interpolation, scale correction, defect POD. MeshFix excluded on a commercial-permission clause recorded in T07 (not re-verified).
   Orchestrator check: stages and data levels in every entry; no restricted-term mentions (the Geant4 licence clause is pointed to as § 4.2 only).
   Clones now 2.6 GB (not committed). Agent slip (logged): one unverified statement in the Bio-Formats entry, corrected.
+- T11 launched 2026-11-13 (sonnet); the agent stopped at once on the account's monthly spend limit (HTTP 429; weekly limit resets 2026-11-16 19:00 New York time).
+  It wrote nothing (no `areas/T11/`, no new clones). T11 reset to todo. Session ended 2026-11-14 with cleanup; T11 is next.
 
 ## Next steps
 
-1. Recovery check (§ 13.0.1).
-2. After T11: access lists (T07–T11), then T12 (opus). Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
-   Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
-   (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
-   the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.
-3. After each track: check (§ 13), set the track status, add a batch-results row, commit.
+1. Recovery check (§ 13.0.1). Usage limit: requests are refused until the reset (2026-11-16 19:00 New York time) unless the limit is raised.
+2. Launch T11 (sonnet) with a fresh agent, area none yet. The full briefing used on 2026-11-13 is reproduced in the T11 note below; reuse it.
+3. After T11: check (§ 13), then access lists for T07–T11 (haiku draft from the logs, orchestrator ranks; leave out `ip-restricted` items and
+   ResearchGate-only listings), then T12 synthesis (opus). Before each step: mark `active` in `AREAS.md` and `[>]` here; commit.
+4. Track briefings: § 13.1 template plus the track row, its stage-map lines, `overviews/P0.md` § 4 and § 5.1, the Phase 0 digests it names;
+   § 5 access reminders (robots.txt alone first; then tdmrep.json alone for publisher hosts; known disallowed hosts incl. Springer, T&F, De Gruyter,
+   Cambridge, WRAP, www.ptb.de); § 4.2 reminders (never write the restricted word; exclude only on the source's own statement; a code licence
+   does not exclude a paper); never guess arXiv ids; helper files in the session scratchpad only. Pass `model` explicitly.
+5. Orchestrator check per track: `stages:`/`data-levels:` in every entry, DOI and slug duplicates against other areas, ranking terms,
+   restricted-term mentions, private details, `.part` files and PDFs without `.txt`; new disallowed hosts into § 5.
+
+T11 note: scope is L registration, N fitting / GD&T / filters / thickness / mesh libraries, CAD-PMI input (STEP AP242, QIF, 3MF),
+Q uncertainty software, S reporting and records (DCC, QIF Results, DICOM SR, provenance and integrity tooling); leads from `areas/T10/digest.md`
+("leads for T11"); cross-reference T10 entries instead of duplicating; existing clones (QIF community, BIPM SI Digital Framework, PTB DCC XSD, AAS)
+can be read without re-cloning; record non-commercial or permission clauses in `licence:` / `extra-terms:`; about 35 tools; digest table
+tool × stages × data levels × licence.
 
 ## Open items
+
+- User: confirm the WRAP handling (two P0-07 entries kept with a correction line, following the Zaguan and Springer decisions).
+- MeshFix was excluded in T10 on a commercial-permission clause; under the 2026-11-13 rule such clauses go into `extra-terms:` instead. Revisit in a gap pass.
 
 - Reinstated T07 items to add as entries in a later pass: doi:10.1109/ICCV.1995.466848; Boykov & Kolmogorov 2004 (TPAMI 26(9):1124).
 
