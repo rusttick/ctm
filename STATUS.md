@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T07 done 2026-11-13 (29 entries); T08 launched 2026-11-13 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T08 done 2026-11-13 (25 entries); T09 launched 2026-11-13 (sonnet).
 
 ## Run plan
 
@@ -25,8 +25,8 @@ Tracks (one at a time, in this order):
 - [x] T05 dimensional evaluation, GD&T/GPS, ISO 16610 filters — N (sonnet)
 - [x] T06 defects, voids, fill, fibres, probability of detection — O (sonnet)
 - [x] T07 segmentation and surface representation — J, K (sonnet)
-- [>] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
-- [ ] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
+- [x] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
+- [>] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
 - [ ] T10 open-source tool survey, imaging side (sonnet)
 - [ ] T11 open-source tool survey, geometry side (sonnet)
 - [ ] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
@@ -80,6 +80,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | T05   | T05   | 29 (2 standard previews; ≈40 blocked or metadata-only leads) | 3 | open CMM fitting and reference software near (≈9 %); CT-specific and ISO 16610 family no (walled) |
 | T06   | T06   | 27 (≈35 blocked or metadata-only leads) | 4 | no (5–6 of last 10 queries new) |
 | T07   | T07   | 29 (≈12 blocked or metadata-only leads) | 8 lines | no (>30 % new at the end) |
+| T08   | T08   | 25 (≈9 blocked or metadata-only leads) | 4 lines | no (14 of last 16 queries new) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -325,17 +326,27 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   Exclusions beyond the § 4.2 trigger (see Open items): one smoothing paper excluded `ip-restricted` because a web search surfaced a related
   restricted item, not because the source states it; Boykov & Kolmogorov 2004 excluded because its code is offered for research use only.
   Agent proposal: dimensional bias of surface-representation operations (smoothing, decimation, repair, resampling); no source quantifies it.
+- User decisions (2026-11-13, § 4.2): both T07 items reinstated (correction lines in `areas/T07/excluded.md`); rules added to § 4.2
+  (only the source's own statement triggers exclusion; a code licence does not exclude the paper). Entries to be written in a later pass.
+- T08 (sonnet, 2026-11-13): 25 entries in `areas/T08/`: flat-field and detector response, sinogram rings, scatter, noise, lag (B, 9);
+  geometry calibration (C, 4); algebraic, TV, statistical, polychromatic, learned and CAD-prior reconstruction and toolboxes (D, 10); all need D0/D1.
+  Orchestrator check: stages and data levels in every entry; one shared DOI is a cross-reference (Rossides 2022, P0-08); restricted-term mentions
+  in the T07 and T08 rule-slip notes reworded (correction lines). IEEE personal-use stamps excluded as before; publishup.uni-potsdam.de added to § 5.
+  Gaps: detector lag / burn-in / bad-pixel maps, drift and focal-spot estimation, projection-only self-calibration, GPU reproducibility, helical and
+  laminography, photon-counting corrections. Main walls: Lifton & Liu 2019 and Vo 2018 (Opt Express), Rührnschopf 2011 scatter review, Van Nieuwenhove 2015.
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Launch T09 after T08 (sonnet), one at a time; access lists again after T11. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+2. Launch T10 after T09 (sonnet), one at a time; access lists again after T11. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
    Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
    (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.
 3. After each track: check (§ 13), set the track status, add a batch-results row, commit.
 
 ## Open items
+
+- Reinstated T07 items to add as entries in a later pass: doi:10.1109/ICCV.1995.466848; Boykov & Kolmogorov 2004 (TPAMI 26(9):1124).
 
 
 

@@ -100,6 +100,8 @@ How we use each category:
   Widely implemented open formats and methods (e.g. DEFLATE, RFC 1951, and the formats built on it) are included (user decision 2026-11-10).
   Non-local means denoising is included on the same basis (user decision 2026-11-12); the source that itself carries the restriction notice stays excluded.
 - A source whose reference list cites items of the excluded class, but which itself states no restriction, is not excluded on that ground (user decision 2026-11-12).
+- Only the source's own statement triggers exclusion. A search result that shows a restricted item on a similar topic does not exclude a source; ignore such results (user decision 2026-11-13).
+- A licence that limits the authors' code (e.g. "research use only") does not exclude the paper that publishes the algorithm; record the paper and note that the code is not usable (user decision 2026-11-13).
 - Later design phases work only from the research collected here.
 
 ### 4.3 Commercial-origin material
@@ -175,7 +177,7 @@ How we use each category:
   Checked 2026-11-11: NCBI E-utilities (`eutils.ncbi.nlm.nih.gov`) disallows everything (`User-agent: * Disallow: /`); do not use efetch or esearch.
   PMC article HTML pages (`pmc.ncbi.nlm.nih.gov/articles/`) are allowed. koreascience.kr disallows `*.pdf`; sciencejournals.ru PDFs redirect to a disallowed `/cgi/` path;
   JSA webdesk disallows `/pdf/preview/` (`/preview/pre_jis_*.pdf` is allowed). AI agents named in `robots.txt` (do not fetch): open.fau.de, repositorio-aberto.up.pt,
-  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12).
+  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12), publishup.uni-potsdam.de (checked 2026-11-13).
   Express text-and-data-mining reservation in `robots.txt` (do not fetch): degruyter.com (§ 44b UrhG; checked 2026-11-11).
   Machine-readable TDM reservation (`/.well-known/tdmrep.json` with `"tdm-reservation": 1`; do not fetch): tandfonline.com, cambridge.org (checked 2026-11-13), link.springer.com
   (Springer Nature policy requires consent for all TDM purposes; checked 2026-11-12). Earlier Springer-derived entries kept with a correction line in each affected log (user decision 2026-11-13).
