@@ -1,0 +1,3 @@
+arXiv:2611.09754 (Lin et al., view covariance loss, IEEE TPAMI accepted version) | use-restriction: IEEE personal-use-only stamp on the arXiv copy; file deleted unread beyond the abstract page; metadata lead only (doi:10.1109/TPAMI.2025.3600072) | 2026-11-13
+www.ptb.de (host) | use-restriction: robots.txt disallows an AI agent by name (ClaudeBot: Disallow /); treated as AI-use reservation, not fetched; PTB OAR (oar.ptb.de) is a separate host | 2026-11-13
+wrap.warwick.ac.uk (host) | use-restriction: robots.txt (checked 2026-11-13) disallows AI agents by name (anthropic-ai, Claude-SearchBot and others); treated as AI-use reservation, not fetched; earlier project notes listed WRAP as open

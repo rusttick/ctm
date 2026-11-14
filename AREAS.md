@@ -65,8 +65,8 @@ Model per track: see `RESEARCH_GUIDELINES.md` § 13.0.2.
 | T06 | O      | Defects, voids, fill, fibres; probability of detection; volumetric acceptance measures (absorbs proposed P0-13, P0-14) | done (27 entries; not saturated) |
 | T07 | J, K   | Segmentation and surface representation | done (29 entries; not saturated) |
 | T08 | B, C, D | Projection correction, geometry calibration, reconstruction (relevant only if D0/D1 data is available) | done (25 entries; not saturated) |
-| T09 | A, G, S | Scan planning, scale correction, results data model (absorbs proposed P0-21 where it concerns result records) | active |
-| T10 | B–K, O | Open-source tool survey, imaging side (reconstruction, volume processing, segmentation, defect analysis) | todo |
+| T09 | A, G, S | Scan planning, scale correction, results data model (absorbs proposed P0-21 where it concerns result records) | done (21 entries; A, G not saturated) |
+| T10 | B–K, O | Open-source tool survey, imaging side (reconstruction, volume processing, segmentation, defect analysis) | active |
 | T11 | L, N, Q, S | Open-source tool survey, geometry side (mesh/point, CAD/STEP, registration, fitting/GD&T, uncertainty, reporting) | todo |
 | T12 | all    | Synthesis: stage × data-level matrix; one candidate pipeline outline per entry level D0–D4 with options and gaps (descriptive) | todo |
 

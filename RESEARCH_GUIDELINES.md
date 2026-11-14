@@ -177,7 +177,8 @@ How we use each category:
   Checked 2026-11-11: NCBI E-utilities (`eutils.ncbi.nlm.nih.gov`) disallows everything (`User-agent: * Disallow: /`); do not use efetch or esearch.
   PMC article HTML pages (`pmc.ncbi.nlm.nih.gov/articles/`) are allowed. koreascience.kr disallows `*.pdf`; sciencejournals.ru PDFs redirect to a disallowed `/cgi/` path;
   JSA webdesk disallows `/pdf/preview/` (`/preview/pre_jis_*.pdf` is allowed). AI agents named in `robots.txt` (do not fetch): open.fau.de, repositorio-aberto.up.pt,
-  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12), publishup.uni-potsdam.de (checked 2026-11-13).
+  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12), publishup.uni-potsdam.de, www.ptb.de (oar.ptb.de has no such rule), wrap.warwick.ac.uk (all checked 2026-11-13).
+  German National Library deposits (d-nb.info; robots.txt allows all) can carry open-access copies of papers from walled publishers (found by T09, 2026-11-13).
   Express text-and-data-mining reservation in `robots.txt` (do not fetch): degruyter.com (§ 44b UrhG; checked 2026-11-11).
   Machine-readable TDM reservation (`/.well-known/tdmrep.json` with `"tdm-reservation": 1`; do not fetch): tandfonline.com, cambridge.org (checked 2026-11-13), link.springer.com
   (Springer Nature policy requires consent for all TDM purposes; checked 2026-11-12). Earlier Springer-derived entries kept with a correction line in each affected log (user decision 2026-11-13).
@@ -248,7 +249,7 @@ Found by agents in Phase 0 batch B3 (2026-11-09):
 
 Found by agents in Phase 0 batch B4 (2026-11-10):
 - Work without walls: PMC (efetch withdrawn 2026-11-11, see § 5; use PMC article HTML pages), J-STAGE landing pages (PDF paths are disallowed by `robots.txt`),
-  HAL theses, OSTI reports, Library of Congress format-description pages, CCSDS documents, WRAP (Warwick) CC BY items.
+  HAL theses, OSTI reports, Library of Congress format-description pages, CCSDS documents, WRAP (Warwick) CC BY items (withdrawn 2026-11-13: robots.txt names AI agents).
 - OpenAlex anonymous use has a daily budget (HTTP 429 after many forward-citation steps); continue with Crossref.
 - WebSearch can fail on the account spend limit; agents continued with OpenAlex and Crossref.
 

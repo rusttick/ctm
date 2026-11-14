@@ -3,7 +3,7 @@
 ## Current state (2026-11-11)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T08 done 2026-11-13 (25 entries); T09 launched 2026-11-13 (sonnet).
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00 done 2026-11-11 (`overviews/P0.md`); T01 done 2026-11-11 (22 entries); T06 done 2026-11-13 (27 entries); access lists updated; T09 done 2026-11-13 (21 entries); T10 launched 2026-11-13 (sonnet).
 
 ## Run plan
 
@@ -26,8 +26,8 @@ Tracks (one at a time, in this order):
 - [x] T06 defects, voids, fill, fibres, probability of detection — O (sonnet)
 - [x] T07 segmentation and surface representation — J, K (sonnet)
 - [x] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
-- [>] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
-- [ ] T10 open-source tool survey, imaging side (sonnet)
+- [x] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
+- [>] T10 open-source tool survey, imaging side (sonnet)
 - [ ] T11 open-source tool survey, geometry side (sonnet)
 - [ ] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
 After each track: orchestrator checks (own greps; a `haiku` agent only if the check is long), commits; access lists are compiled after T06 and after T11.
@@ -81,6 +81,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | T06   | T06   | 27 (≈35 blocked or metadata-only leads) | 4 | no (5–6 of last 10 queries new) |
 | T07   | T07   | 29 (≈12 blocked or metadata-only leads) | 8 lines | no (>30 % new at the end) |
 | T08   | T08   | 25 (≈9 blocked or metadata-only leads) | 4 lines | no (14 of last 16 queries new) |
+| T09   | T09   | 21 (23 less 2 duplicates; ≈12 blocked leads) | 3 | A, G no (walled); S near (<10 %; mostly Phase 0) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -334,11 +335,19 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   in the T07 and T08 rule-slip notes reworded (correction lines). IEEE personal-use stamps excluded as before; publishup.uni-potsdam.de added to § 5.
   Gaps: detector lag / burn-in / bad-pixel maps, drift and focal-spot estimation, projection-only self-calibration, GPU reproducibility, helical and
   laminography, photon-counting corrections. Main walls: Lifton & Liu 2019 and Vo 2018 (Opt Express), Rührnschopf 2011 scatter review, Van Nieuwenhove 2015.
+- T09 (sonnet, 2026-11-13): 21 entries in `areas/T09/`: voxel-scale and geometry correction (incl. Ferrucci 2018 geometry-calibration papers),
+  planning and trajectory, parameter selection, results model and uncertainty representation, provenance and traceability, record integrity
+  (X.509 signing in STEP/QIF, hash-chain ledgers, tamper-evident logs, RFC 9162, SCITT). Orchestrator check: two entries duplicated Phase 0
+  (Ríos 2020 in P0-05, Neuschaefer-Rube 2022 in P0-09) and were removed with a correction line; stages and data levels in every entry.
+  www.ptb.de and wrap.warwick.ac.uk now name AI agents (orchestrator confirmed; oar.ptb.de does not); WRAP withdrawn; two P0-07 WRAP-derived entries
+  kept following the Zaguan and Springer precedent, with a correction line (pending user confirmation). d-nb.info noted as an open route.
+  Agent slips (logged): combined robots/download commands refused before sending; one download landed in the project root (moved); one guessed DOI withdrawn.
+  Gaps: no source maps QIF Results to DCC / D-SI or DICOM SR; none on signing CT volumes or projections.
 
 ## Next steps
 
 1. Recovery check (§ 13.0.1).
-2. Launch T10 after T09 (sonnet), one at a time; access lists again after T11. Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
+2. Launch T11 after T10 (sonnet), then access lists, then T12 (opus). Before each track: mark it `active` in `AREAS.md` and `[>]` here; commit.
    Briefing: § 13.1 template with the track row from `AREAS.md`, the stage-map lines for its stages, the track's section of `overviews/P0.md`
    (§ 4 and § 5.1) and the Phase 0 digests it names to read first, a reminder that digest access notes are superseded by guidelines § 5,
    the § 5 access notes (robots.txt first and on its own; known disallowed hosts) and § 4 reminders. Pass `model` explicitly.
