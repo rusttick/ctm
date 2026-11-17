@@ -8,7 +8,7 @@ primary or official documents with no free alternative first, then sources cited
 then individual papers.
 Items whose terms forbid electronic processing are not listed here; see `PAYWALLED.md` § Human-read only.
 
-Updated after Phase 0 batches B1–B5 (2026-11-10); B6; tracks T01–T06 (2026-11-13).
+Updated after Phase 0 batches B1–B5 (2026-11-10); B6; tracks T01–T06 (2026-11-13); tracks T07–T11 (2026-11-16).
 
 | done | rank | slug | areas | why |
 |------|------|------|-------|-----|
@@ -372,3 +372,31 @@ NDT.net items are free to read in a browser (e-Journal of NDT). Full context: `a
 | [ ] | 142 | iCT 2016 id 6 (CT GD&T); NDT.net aero2010 (FRP porosity); Ametova iCT 2017 | NDT.net | T05, T06, T03 | CT-specific GD&T; FRP porosity; Tuy condition vs orientation |
 
 ResearchGate-only listings (T03, T04, T05) are not listed: no identifiable full-text source.
+
+## Tracks T07–T11 (2026-11-16)
+
+Free-to-read items that block scripts, from the T07–T11 logs. Ranked by benefit (§ 9.6): central to a stage, no free alternative, tracks touched.
+Already listed: Ontiveros et al. 2018 (row 122; the T07 log names it under another author by mistake), ndt.net 26582 (row 135). Full context: `areas/T0x/log.md`, `areas/T1x/log.md`.
+
+| done | rank | item | id | tracks | why |
+|------|------|------|----|--------|-----|
+| [ ] | 143 | Lifton & Liu 2019, Opt Express 27(3):3217 (Soton eprints record 507721) | doi:10.1364/OE.27.003217 | T08 | multi-point flat-field correction; only industrial-CT flat-field paper found |
+| [ ] | 144 | Vo, Atwood, Drakopoulos 2018, Opt Express 26:28396 | — | T08 | most-used sinogram stripe/ring removal method |
+| [ ] | 145 | Van Nieuwenhove et al. 2015, Opt Express (dynamic / eigen flat fields) | doi:10.1364/OE.23.027975 | T08 | dynamic flat-field correction |
+| [ ] | 146 | Schlüter, Sheppard, Brown, Wildenschild 2014, Water Resour Res 50:3615 | doi:10.1002/2014WR015256 | T07 | segmentation review for X-ray CT of porous media; widely cited |
+| [ ] | 147 | Iassonov, Gebrenegus, Tuller 2009, Water Resour Res 45 | doi:10.1029/2009WR008087 | T07 | comparison of global thresholding methods on CT |
+| [ ] | 148 | Voxel-size calibration: Lifton (ndt.net 14606); Zemek et al. (two papers); Illemann et al. (grid methods; HZB 107542) | doi:10.58286/23714, 10.58286/25109, 10.1088/1361-6501/ac74a3 | T09 | scale correction (stage G); field is walled except Neuschaefer-Rube 2022 |
+| [ ] | 149 | Fischer et al. 2016, Sci Rep (object-specific trajectory optimisation) | doi:10.1038/srep19135 | T09 | trajectory planning (stage A); open access, nature.com blocks scripts |
+| [ ] | 150 | CT scan planning: Fraunhofer simulation-based planning (record b1aac582); RWTH monomaterial imaging parameters; workpiece orientation criteria; hexapod trajectories; Unity ray-casting pose prediction; Bircher iCT 2019 paper 43 | doi:10.1088/1361-6501/aae4d6, 10.58286/25083, 10.1088/1361-6501/ac08c4, 10.58286/29263 | T09 | orientation, kV and prefilter planning (stage A) |
+| [ ] | 151 | Geometry self-calibration: Wein, Ladikos, Baumgartner 2011 (Fully3D); Patel et al. 2009 (PMC2663400) | PMC2663400 | T08 | calibration from projections only (stage C) |
+| [ ] | 152 | Weiss, Brierley, von Schmid, Meisen 2024, NDT 2(1):1 | doi:10.3390/ndt2010001 | T07 | dual-energy U-Net material decomposition |
+| [ ] | 153 | Results data model: Hall & White 2021 (Metrology 1(2)); White 2025 (Metrology 5, provenance and traceability); "Modelling metrological traceability" (preprints.org) | doi:10.3390/metrology1020011, 10.3390/metrology5030052 | T09 | digital uncertainty and provenance representation (stage S) |
+| [ ] | 154 | RoboCT overview, Sensors 25:3076 | doi:10.3390/s25103076 | T09 | robot CT trajectories |
+| [ ] | 155 | Scatter: Shiroma et al. (GPU Boltzmann solver for industrial CBCT); Antwerp simulation-based scatter compensation; Zhang 2009 (zh review) | — | T08 | scatter correction (stage B) |
+| [ ] | 156 | ECNDT 2023 paper 144; CTC 2023 contribution 164 (multi-class segmentation in industrial CT) | ndt.net | T07 | learned defect segmentation |
+| [ ] | 157 | Theses: Jaeger 2024 (Heidelberg); Lifton 2015 (thesis) | — | T08 | reconstruction and calibration in industrial CT |
+| [ ] | 158 | Method papers behind T10 tools: XCal (Opt Express 2025); TIGRE 2025 (Eng Res Express) | — | T10 | software already recorded from repositories; papers for method detail |
+| [ ] | 159 | Wu & Sullivan 2003, multiple-material marching cubes | — | T07 | multi-material surface extraction |
+| [ ] | 160 | Standard uncertainty due to voxel size, Precision Eng 2022 | — | T09 | scale-error uncertainty contribution |
+
+Software behind access walls: PTB pafix (gitlab1.ptb.de, login), Monte Carlo virtual-experiment code for stage Q; gVXR source on SourceForge (robots disallows code paths; recorded from PyPI).

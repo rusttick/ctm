@@ -4,7 +4,7 @@
 
 - Phase 0: frozen after B6 (2026-11-11).
 - Tracks T00–T12 (replacing Phase 1 and Phase 2): T00–T11 done 2026-11-11 to 2026-11-16 (`overviews/P0.md`; 221 literature entries in T01–T09; 38 tools in T10; 43 in T11);
-  access lists updated after T06; next: access lists for T07–T11, then T12.
+  access lists updated after T06; access lists for T07–T11 done 2026-11-16; T12 launched 2026-11-16.
 
 ## Run plan
 
@@ -30,7 +30,7 @@ Tracks (one at a time, in this order):
 - [x] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
 - [x] T10 open-source tool survey, imaging side (sonnet)
 - [x] T11 open-source tool survey, geometry side (sonnet)
-- [ ] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
+- [>] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
 After each track: orchestrator checks (own greps; a `haiku` agent only if the check is long), commits; access lists are compiled after T06 and after T11.
 
 ## Batch results
@@ -353,7 +353,7 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   probabilistic interpolation, scale correction, defect POD. MeshFix excluded on a commercial-permission clause recorded in T07 (not re-verified).
   Orchestrator check: stages and data levels in every entry; no restricted-term mentions (the Geant4 licence clause is pointed to as § 4.2 only).
   Clones now 2.6 GB (not committed). Agent slip (logged): one unverified statement in the Bio-Formats entry, corrected.
-- T11 launched 2026-11-13 (sonnet); the agent stopped at once on the account's monthly spend limit (HTTP 429; weekly limit resets 2026-11-16 19:00 New York time).
+- T11 first launch 2026-11-13 (sonnet); the agent stopped at once on the account's monthly spend limit (HTTP 429; weekly limit resets 2026-11-16 19:00 New York time).
   It wrote nothing (no `areas/T11/`, no new clones). T11 reset to todo. Session ended 2026-11-14 with cleanup; T11 is next.
 
 - T11 (sonnet, 2026-11-16): 43 software entries in `areas/T11/` (point/mesh and volume registration, CAD/STEP/PMI and QIF tooling, 3MF,
@@ -366,6 +366,11 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   Orchestrator check: stages and data levels in every entry; overlaps with P0-03/05/12 are standard entries that pointed ahead to the software (not duplicates);
   no restricted terms, private details or credentials in the area files (the GEMIMEG desktop clone's `.gitmodules` has an internal-host credential URL; clones are not committed).
   Clones now 7.1 GB (SFA 1.8 GB, FreeCAD, VTK, surfalize, MeshLab). Proposed follow-ups: fitting/datum code; signing and time-stamping tools; virtual CMM/CT uncertainty codes.
+
+- Access lists for T07–T11 (2026-11-16): haiku draft from the logs, ranked by the orchestrator. `MANUAL_DOWNLOADS.md` ranks 143–160;
+  `PAYWALLED.md` T07–T11 table (12 rows), one registration item and a human-read-only paragraph. The T07 log names doi:10.3390/ma11081461 under the wrong
+  first author (the T02 log and row 122 are right). T11 follow-up proposals (fitting/datum code; signing and time-stamping; virtual CMM/CT uncertainty)
+  recorded as proposed gap passes, not run: research ends with T12 (user instruction 2026-11-16 to finish the project).
 
 ## Next steps
 
@@ -388,8 +393,11 @@ tool × stages × data levels × licence.
 
 ## Open items
 
-- User: confirm the WRAP handling (two P0-07 entries kept with a correction line, following the Zaguan and Springer decisions).
-- MeshFix was excluded in T10 on a commercial-permission clause; under the 2026-11-13 rule such clauses go into `extra-terms:` instead. Revisit in a gap pass.
+- Decided 2026-11-16 (orchestrator, on the user's delegation): WRAP handling confirmed. The two P0-07 entries stay with their correction line
+  (copies fetched before the reservation was seen; same as the Zaguan and Springer decisions). No new WRAP fetches.
+- Decided 2026-11-16 (orchestrator, on the user's delegation): MeshFix is re-admitted in principle. The T10 exclusion was a rule mismatch, not a source statement,
+  so it should become a software entry with the clause in `extra-terms:`. A licence read of the repository was refused by the session permission classifier
+  on 2026-11-16 and was not retried; the entry is left for a gap pass. T12 treats MeshFix as a known candidate with an unverified licence.
 
 - Reinstated T07 items to add as entries in a later pass: doi:10.1109/ICCV.1995.466848; Boykov & Kolmogorov 2004 (TPAMI 26(9):1124).
 

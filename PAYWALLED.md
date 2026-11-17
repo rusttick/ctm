@@ -7,7 +7,7 @@ Cost inputs: price as shown on the date checked, registration burden.
 Prices are as recorded by agents on 2026-11-08 and may differ between national stores.
 Full per-item details (scope, related standards, sellers) are in the standard entries in `areas/*/sources.md`.
 
-Updated after Phase 0 batches B1–B5 (2026-11-10); B6; tracks T01–T06 (2026-11-13).
+Updated after Phase 0 batches B1–B5 (2026-11-10); B6; tracks T01–T06 (2026-11-13); tracks T07–T11 (2026-11-16).
 
 ## Free registration (RW): low cost, high benefit
 
@@ -187,6 +187,33 @@ Ranked by benefit (§ 9.6): central to a track's stage, no free alternative, tra
 
 Already listed: Hiller 2012 (MANUAL_DOWNLOADS), Schumacher 2018 (B6 PW table), Kruth 2011 CIRP keynote (PW table, probable match).
 Free-registration items: Padova repository (Zanini 2017 thesis; CIRP JMST 2023 S1755581723001529), covered by the generic Padova line above.
+
+## Standards and publications (PW), tracks T07–T11 (2026-11-16)
+
+Ranked by benefit (§ 9.6): central to a track's stage, no free alternative, tracks touched. Prices not recorded.
+
+| rank | item | id | tracks | why |
+|------|------|----|--------|-----|
+| 1  | Brierley et al. 2019, NDT&E Int 107:102127 (inspection performance map) | doi:10.1016/j.ndteint.2019.102127 | T09 | only paper defining the performance map for CT set-up |
+| 2  | Rührnschopf & Klingenbeck 2011, Med Phys 38(7):4296 (scatter review, parts 1 and 2) | doi:10.1118/1.3599033; 10.1118/1.3589140 | T08 | standard scatter-correction review; cited by several entries |
+| 3  | Hall & White 2021, Measurement: Sensors (digital representation of uncertainty) | doi:10.1016/j.measen.2021.100074 | T09 | uncertainty in the results data model (stage S) |
+| 4  | Sezgin & Sankur 2004, J Electron Imaging 13(1):146 | — | T07 | survey of 40 thresholding methods |
+| 5  | Multi-material CT segmentation for boundary surfaces, Computer-Aided Design 2010 | S0010448509002152 | T07 | multi-material surface extraction of mechanical parts |
+| 6  | Threshold selection for dimensional XCT, Precision Eng 2017 | S0141635917301721 | T07, T02 | threshold choice for dimensional metrology |
+| 7  | Sub-voxel edge location from partial volume, J Vis Commun Image Represent 2023 | S1047320323001785 | T07 | sub-voxel edges |
+| 8  | Geometry self-calibration: Meng et al. 2012 IEEE TMI; Xiao 2018 IEEE Access; Cai 2017 J X-ray Sci Technol | — | T08 | calibration from projection symmetry |
+| 9  | De Man et al. 2001, IEEE TMI 20:999 | — | T08 | polychromatic iterative reconstruction |
+| 10 | Linde et al. 2025, Tomography of Materials and Structures 7:100058 | — | T09 | few-view robot CT |
+| 11 | Nelms et al. 2009, Med Phys | doi:10.1118/1.3222730 | T08 | bad-pixel correction |
+| 12 | Other leads: Rashid 2016 (DC tetra decomposition); Measurement 2024 level-set paper | — | T07 | see track log |
+
+Free registration: IEEE DataPort, PhysX-ResUNet multi-material industrial micro-CT benchmark with CAD meshes (T07).
+
+Human-read only from T07–T11 (AI-use or TDM reservation, or a copy restricted to non-commercial research): Cambridge Data-Centric Engineering multiphase segmentation;
+Springer IJAMT 2018 surface-extraction comparison (doi:10.1007/s00170-018-1950-9); Gibson 1998 surface nets (MERL TR99-24 and the MICCAI version);
+Boykov & Kolmogorov comparison PDF (ISTA host; the paper itself is a reinstated lead, see STATUS); Douhard MSc thesis (MatheO); Lesaint 2017 and Lin 2025 TPAMI (IEEE personal-use copies);
+Springer robot-CT trajectory paper (doi:10.1007/s10921-022-00888-9); Precision Eng 2025 stopping rules (S0141635925000315; WRAP copy); PTB EMRP CT good practice guide 2016 (www.ptb.de);
+SPAM source repository (gricad-gitlab robots). Items excluded as `ip-restricted` are not listed.
 
 ## AI-use prohibited (human-read only, even if bought)
 
