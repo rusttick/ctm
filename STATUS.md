@@ -4,7 +4,7 @@
 
 - Phase 0: frozen after B6 (2026-11-11).
 - Tracks T00–T12 (replacing Phase 1 and Phase 2): T00–T10 done 2026-11-11 to 2026-11-13 (`overviews/P0.md`; 221 literature entries in T01–T09; 38 tools in T10);
-  access lists updated after T06; T11 not started (spend limit); then access lists for T07–T11 and T12.
+  access lists updated after T06; T11 launched 2026-11-16; then access lists for T07–T11 and T12.
 
 ## Run plan
 
@@ -29,7 +29,7 @@ Tracks (one at a time, in this order):
 - [x] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
 - [x] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
 - [x] T10 open-source tool survey, imaging side (sonnet)
-- [ ] T11 open-source tool survey, geometry side (sonnet)
+- [>] T11 open-source tool survey, geometry side (sonnet)
 - [ ] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
 After each track: orchestrator checks (own greps; a `haiku` agent only if the check is long), commits; access lists are compiled after T06 and after T11.
 
