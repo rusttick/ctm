@@ -1,5 +1,5 @@
 pass-state: track complete 2026-11-13 (t09-agent)
-progress: pass finished with 23 entries, 3 exclusion lines (1 IEEE personal-use stamp item, 2 hosts with AI-agent reservations: ptb.de, wrap.warwick.ac.uk), 12 blocked or metadata-only leads, 0 supplanted.
+progress: pass finished with 23 entries (21 after the orchestrator removed 2 duplicates of Phase 0 entries, 2026-11-13), 3 exclusion lines (1 IEEE personal-use stamp item, 2 hosts with AI-agent reservations: ptb.de, wrap.warwick.ac.uk), 12 blocked or metadata-only leads, 0 supplanted.
 
 # T09 — Scan planning, scale correction, results data model — digest
 

@@ -1,1 +1,2 @@
 MeshFix (Attene 2010 reference code) | use-restriction: a T07 entry records that the code asks for written permission for commercial use, so it is not an open licence (not re-verified in T10; no code read) | 2026-11-13
+MeshFix | correction 2026-11-16 (orchestrator): exclusion withdrawn; a commercial-permission clause goes into extra-terms: (rule of 2026-11-13). Entry pending a licence read (gap pass); see STATUS open items | 2026-11-16

@@ -1,10 +1,11 @@
 # STATUS
 
-## Current state (2026-11-14)
+## Current state (2026-11-16)
 
 - Phase 0: frozen after B6 (2026-11-11).
 - Tracks T00–T12 (replacing Phase 1 and Phase 2): T00–T11 done 2026-11-11 to 2026-11-16 (`overviews/P0.md`; 221 literature entries in T01–T09; 38 tools in T10; 43 in T11);
-  access lists updated after T06; access lists for T07–T11 done 2026-11-16; T12 launched 2026-11-16.
+  access lists updated after T06 and after T11; T12 synthesis done 2026-11-16 (`overviews/T12.md`).
+- The research phase is complete. The next phase (analysis, then design; `PROJECT.md` § Phases) is out of scope for these research sessions.
 
 ## Run plan
 
@@ -30,7 +31,7 @@ Tracks (one at a time, in this order):
 - [x] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
 - [x] T10 open-source tool survey, imaging side (sonnet)
 - [x] T11 open-source tool survey, geometry side (sonnet)
-- [>] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
+- [x] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
 After each track: orchestrator checks (own greps; a `haiku` agent only if the check is long), commits; access lists are compiled after T06 and after T11.
 
 ## Batch results
@@ -357,7 +358,7 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   It wrote nothing (no `areas/T11/`, no new clones). T11 reset to todo. Session ended 2026-11-14 with cleanup; T11 is next.
 
 - T11 (sonnet, 2026-11-16): 43 software entries in `areas/T11/` (point/mesh and volume registration, CAD/STEP/PMI and QIF tooling, 3MF,
-  thickness, uncertainty calculators incl. EUCoM spreadsheets (CC-BY-NC-3.0 in `extra-terms:`), DCC/D-SI/AAS/provenance/integrity tooling), with the
+  thickness, uncertainty calculators incl. EUCoM spreadsheets (non-commercial licence recorded in `licence:` (data set CC-BY-NC-ND-3.0)), DCC/D-SI/AAS/provenance/integrity tooling), with the
   tool × stage × data level × licence table. Excluded: METAS UncLib (proprietary licence). NIST SFA: no licence file (recorded as none stated);
   scan2cad-deviation: no licence file. Not found as open code: minimum-zone/Chebyshev fitting, datum reference frame solver, ISO 16610 profile filters,
   point-to-CAD-face assignment from STEP, virtual CMM/CT uncertainty simulation, NIST Uncertainty Machine source, QIF Results writer for CT, DICOM SR for industrial CT.
@@ -372,24 +373,25 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
   first author (the T02 log and row 122 are right). T11 follow-up proposals (fitting/datum code; signing and time-stamping; virtual CMM/CT uncertainty)
   recorded as proposed gap passes, not run: research ends with T12 (user instruction 2026-11-16 to finish the project).
 
+- T12 (opus, 2026-11-16): `overviews/T12.md` (717 lines): stage × data-level matrix (95 cells, 15 n/a; 11 of the remaining 80 have no open code:
+  E at D2–D3, G at D0–D4, H at D4, M at D2–D4), one pipeline outline per entry level D0–D4, cross-cutting threads (uncertainty chain, results
+  data model, materials and defects, GD&T and CAD/PMI), consolidated gap list with access-list pointers, licence landscape, coverage table.
+  Main gaps as stated there: no end-to-end uncertainty chain; GD&T evaluation beyond least squares (minimum zone, DRF, ISO 16610, ISO 14405) has no
+  open code; scale correction and fusion have no open code; few volume-only artefact corrections, none validated dimensionally; defect-measurement
+  uncertainty, POD code and several defect and material classes have no source; no QIF ↔ DCC / D-SI ↔ DICOM SR mapping.
+  Orchestrator check: all 363 cited keys resolve to entries; no restricted terms or private details; descriptive only.
+  Inconsistencies found by T12 and corrected 2026-11-16 (correction lines): T11 blocked count and licence counts, T11 data-level tags and SPAM licence
+  conflict (noted, unresolved), T09 entry count, MeshFix exclusion line in T10. Left as is because Phase 0 is frozen (noted for the analysis phase):
+  short-form keys in `overviews/P0.md` (e.g. frizza_2024 for measurand-iso-gps-verification_frizza_2024); unidentified "VUT 2016" / "KIT 2016"
+  phase-contrast leads in P0.md; P0-10 BDG P 201–203 entry still says not free (T06 holds the free entries).
+
 ## Next steps
 
-1. Recovery check (§ 13.0.1). Usage limit: requests are refused until the reset (2026-11-16 19:00 New York time) unless the limit is raised.
-2. T11 done 2026-11-16.
-3. After T11: check (§ 13), then access lists for T07–T11 (haiku draft from the logs, orchestrator ranks; leave out `ip-restricted` items and
-   ResearchGate-only listings), then T12 synthesis (opus). Before each step: mark `active` in `AREAS.md` and `[>]` here; commit.
-4. Track briefings: § 13.1 template plus the track row, its stage-map lines, `overviews/P0.md` § 4 and § 5.1, the Phase 0 digests it names;
-   § 5 access reminders (robots.txt alone first; then tdmrep.json alone for publisher hosts; known disallowed hosts incl. Springer, T&F, De Gruyter,
-   Cambridge, WRAP, www.ptb.de); § 4.2 reminders (never write the restricted word; exclude only on the source's own statement; a code licence
-   does not exclude a paper); never guess arXiv ids; helper files in the session scratchpad only. Pass `model` explicitly.
-5. Orchestrator check per track: `stages:`/`data-levels:` in every entry, DOI and slug duplicates against other areas, ranking terms,
-   restricted-term mentions, private details, `.part` files and PDFs without `.txt`; new disallowed hosts into § 5.
-
-T11 note: scope is L registration, N fitting / GD&T / filters / thickness / mesh libraries, CAD-PMI input (STEP AP242, QIF, 3MF),
-Q uncertainty software, S reporting and records (DCC, QIF Results, DICOM SR, provenance and integrity tooling); leads from `areas/T10/digest.md`
-("leads for T11"); cross-reference T10 entries instead of duplicating; existing clones (QIF community, BIPM SI Digital Framework, PTB DCC XSD, AAS)
-can be read without re-cloning; record non-commercial or permission clauses in `licence:` / `extra-terms:`; about 35 tools; digest table
-tool × stages × data levels × licence.
+Research phase complete (T00–T12). Optional work, only if the user reopens research:
+1. Gap passes proposed by the tracks: fitting/datum code; signing and time-stamping tools; virtual CMM/CT uncertainty codes;
+   MeshFix entry (licence read); reinstated T07 items; T01 EUCoM follow-up; P0-05 IPC CFX SDK; JIS previews.
+2. Items the user may fetch or buy: `MANUAL_DOWNLOADS.md` (ranks up to 160) and `PAYWALLED.md`; several close gaps listed in `overviews/T12.md` § 5.
+3. Recovery and briefing rules for any further pass: § 13.0.1 and § 13.1 of the guidelines.
 
 ## Open items
 

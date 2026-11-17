@@ -68,7 +68,7 @@ Model per track: see `RESEARCH_GUIDELINES.md` § 13.0.2.
 | T09 | A, G, S | Scan planning, scale correction, results data model (absorbs proposed P0-21 where it concerns result records) | done (21 entries; A, G not saturated) |
 | T10 | B–K, O | Open-source tool survey, imaging side (reconstruction, volume processing, segmentation, defect analysis) | done (38 tools; not saturated) |
 | T11 | L, N, Q, S | Open-source tool survey, geometry side (mesh/point, CAD/STEP, registration, fitting/GD&T, uncertainty, reporting) | done |
-| T12 | all    | Synthesis: stage × data-level matrix; one candidate pipeline outline per entry level D0–D4 with options and gaps (descriptive) | active |
+| T12 | all    | Synthesis: stage × data-level matrix; one candidate pipeline outline per entry level D0–D4 with options and gaps (descriptive) | done |
 
 Proposed Phase 0 areas P0-13 to P0-21 are not run as separate areas; their topics are folded into the tracks above.
 

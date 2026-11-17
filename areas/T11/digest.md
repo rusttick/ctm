@@ -1,7 +1,7 @@
 # T11 — Open-source tool survey, geometry side (stages L, N, Q, S) — digest
 
 pass-state: track complete 2026-11-16 (t11-agent)
-progress: 43 entries in sources.md (3 are cross-references to T10/ITK entries); 1 exclusion; 0 blocked; 5 targeted searches; ~35-tool cap exceeded slightly because short registration, CAD and record entries were grouped.
+progress: 43 entries in sources.md (3 are cross-references to T10/ITK entries); 1 exclusion; 2 blocked (SPAM source, PTB pafix; corrected by the orchestrator 2026-11-16); 5 targeted searches; ~35-tool cap exceeded slightly because short registration, CAD and record entries were grouped.
 
 ## L3 area overview
 
@@ -59,6 +59,7 @@ No evaluation or ranking is made. Entries in areas/T10 are cross-referenced, not
 | highdicom, NXtomomill, CTSimU toolbox (T10) | S, Q-side simulation | D1-D3 | MIT, MIT, Apache-2.0 |
 | scan2cad-deviation | L, N | D4 | none (all rights reserved) |
 
+Correction (orchestrator, 2026-11-16, from the T12 recount by entry): 25 permissive, 1 CC-BY content, 7 weak copyleft, 7 GPL, 1 non-commercial, 2 without licence (43). The counts below are the original estimate.
 Licence counts over the 43 entries (including the cross-references): permissive about 27 (MIT, BSD, Apache, BSL-1.0), weak copyleft (LGPL, MPL-2.0, EUPL-1.2) 8, strong copyleft (GPL) 7 (MeshLab/VCGlib, PyMeshLab, CloudCompare, libigl copyleft part, localthickness, surfalize, StepParser, SPAM), non-commercial 1 (EUCoM), none or not stated 2 (scan2cad-deviation, SFA).
 Counts are approximate and entry-based; tools with split licences (libigl, FreeCAD plugins) are counted once.
 
