@@ -3,8 +3,8 @@
 ## Current state (2026-11-14)
 
 - Phase 0: frozen after B6 (2026-11-11).
-- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00–T10 done 2026-11-11 to 2026-11-13 (`overviews/P0.md`; 221 literature entries in T01–T09; 38 tools in T10);
-  access lists updated after T06; T11 launched 2026-11-16; then access lists for T07–T11 and T12.
+- Tracks T00–T12 (replacing Phase 1 and Phase 2): T00–T11 done 2026-11-11 to 2026-11-16 (`overviews/P0.md`; 221 literature entries in T01–T09; 38 tools in T10; 43 in T11);
+  access lists updated after T06; next: access lists for T07–T11, then T12.
 
 ## Run plan
 
@@ -29,7 +29,7 @@ Tracks (one at a time, in this order):
 - [x] T08 projection correction, geometry calibration, reconstruction — B, C, D (sonnet)
 - [x] T09 scan planning, scale correction, results data model — A, G, S (sonnet)
 - [x] T10 open-source tool survey, imaging side (sonnet)
-- [>] T11 open-source tool survey, geometry side (sonnet)
+- [x] T11 open-source tool survey, geometry side (sonnet)
 - [ ] T12 synthesis: stage × data-level matrix, one pipeline outline per entry level D0–D4 (opus)
 After each track: orchestrator checks (own greps; a `haiku` agent only if the check is long), commits; access lists are compiled after T06 and after T11.
 
@@ -84,6 +84,7 @@ After each track: orchestrator checks (own greps; a `haiku` agent only if the ch
 | T08   | T08   | 25 (≈9 blocked or metadata-only leads) | 4 lines | no (14 of last 16 queries new) |
 | T09   | T09   | 21 (23 less 2 duplicates; ≈12 blocked leads) | 3 | A, G no (walled); S near (<10 %; mostly Phase 0) |
 | T10   | T10   | 38 software entries (3 blocked) | 1 | no (seeded by named candidates; ≈6 of last 10 lookups new) |
+| T11   | T11   | 43 software entries (3 cross-references to T10/ITK) | 1 | no (≈5 of last 10 lookups new; seeded by named candidates) |
 
 B1 end-of-batch check: no duplicate entries across areas, no patent mentions, no half-written downloads;
 library 187 MB, clones 106 MB.
@@ -355,10 +356,21 @@ B2 is mostly blocked by access: many entries are citation- or abstract-only (P0-
 - T11 launched 2026-11-13 (sonnet); the agent stopped at once on the account's monthly spend limit (HTTP 429; weekly limit resets 2026-11-16 19:00 New York time).
   It wrote nothing (no `areas/T11/`, no new clones). T11 reset to todo. Session ended 2026-11-14 with cleanup; T11 is next.
 
+- T11 (sonnet, 2026-11-16): 43 software entries in `areas/T11/` (point/mesh and volume registration, CAD/STEP/PMI and QIF tooling, 3MF,
+  thickness, uncertainty calculators incl. EUCoM spreadsheets (CC-BY-NC-3.0 in `extra-terms:`), DCC/D-SI/AAS/provenance/integrity tooling), with the
+  tool × stage × data level × licence table. Excluded: METAS UncLib (proprietary licence). NIST SFA: no licence file (recorded as none stated);
+  scan2cad-deviation: no licence file. Not found as open code: minimum-zone/Chebyshev fitting, datum reference frame solver, ISO 16610 profile filters,
+  point-to-CAD-face assignment from STEP, virtual CMM/CT uncertainty simulation, NIST Uncertainty Machine source, QIF Results writer for CT, DICOM SR for industrial CT.
+  Blocked: SPAM source (gricad-gitlab robots.txt names AI agents; entry from PyPI and Zenodo only; host added to § 5 list); PTB pafix (gitlab1.ptb.de login).
+  One GitHub REST search call was refused by the permission classifier; the agent used WebSearch instead.
+  Orchestrator check: stages and data levels in every entry; overlaps with P0-03/05/12 are standard entries that pointed ahead to the software (not duplicates);
+  no restricted terms, private details or credentials in the area files (the GEMIMEG desktop clone's `.gitmodules` has an internal-host credential URL; clones are not committed).
+  Clones now 7.1 GB (SFA 1.8 GB, FreeCAD, VTK, surfalize, MeshLab). Proposed follow-ups: fitting/datum code; signing and time-stamping tools; virtual CMM/CT uncertainty codes.
+
 ## Next steps
 
 1. Recovery check (§ 13.0.1). Usage limit: requests are refused until the reset (2026-11-16 19:00 New York time) unless the limit is raised.
-2. Launch T11 (sonnet) with a fresh agent, area none yet. The full briefing used on 2026-11-13 is reproduced in the T11 note below; reuse it.
+2. T11 done 2026-11-16.
 3. After T11: check (§ 13), then access lists for T07–T11 (haiku draft from the logs, orchestrator ranks; leave out `ip-restricted` items and
    ResearchGate-only listings), then T12 synthesis (opus). Before each step: mark `active` in `AREAS.md` and `[>]` here; commit.
 4. Track briefings: § 13.1 template plus the track row, its stage-map lines, `overviews/P0.md` § 4 and § 5.1, the Phase 0 digests it names;

@@ -177,7 +177,7 @@ How we use each category:
   Checked 2026-11-11: NCBI E-utilities (`eutils.ncbi.nlm.nih.gov`) disallows everything (`User-agent: * Disallow: /`); do not use efetch or esearch.
   PMC article HTML pages (`pmc.ncbi.nlm.nih.gov/articles/`) are allowed. koreascience.kr disallows `*.pdf`; sciencejournals.ru PDFs redirect to a disallowed `/cgi/` path;
   JSA webdesk disallows `/pdf/preview/` (`/preview/pre_jis_*.pdf` is allowed). AI agents named in `robots.txt` (do not fetch): open.fau.de, repositorio-aberto.up.pt,
-  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12), publishup.uni-potsdam.de, www.ptb.de (oar.ptb.de has no such rule), wrap.warwick.ac.uk (all checked 2026-11-13).
+  journals.library.ualberta.ca, journals.rcsi.science, zaguan.unizar.es, science.lpnu.ua, deepblue.lib.umich.edu (checked 2026-11-11), researchsquare.com (checked 2026-11-12), publishup.uni-potsdam.de, www.ptb.de (oar.ptb.de has no such rule), wrap.warwick.ac.uk (all checked 2026-11-13), gricad-gitlab.univ-grenoble-alpes.fr (checked 2026-11-16).
   German National Library deposits (d-nb.info; robots.txt allows all) can carry open-access copies of papers from walled publishers (found by T09, 2026-11-13).
   Express text-and-data-mining reservation in `robots.txt` (do not fetch): degruyter.com (§ 44b UrhG; checked 2026-11-11).
   Machine-readable TDM reservation (`/.well-known/tdmrep.json` with `"tdm-reservation": 1`; do not fetch): tandfonline.com, cambridge.org (checked 2026-11-13), link.springer.com
