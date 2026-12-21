@@ -27,5 +27,5 @@ Forbes, A. B. (2006). Measurement uncertainty and optimized conformance assessme
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 <!-- referenced-by:end -->

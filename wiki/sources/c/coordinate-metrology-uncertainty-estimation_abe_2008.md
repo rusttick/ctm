@@ -30,5 +30,6 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Simulation, virtual instruments and software validation](../../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
+- [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 <!-- referenced-by:end -->

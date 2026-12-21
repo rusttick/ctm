@@ -37,4 +37,7 @@ DKD Technical Committee Length (Grimm, V.; Hageney, J.; Heißelmann, D.; et al.)
 ## Referenced by
 
 - [Leitfaden DKD-L 13-1 Praxisgerechte Ermittlung der Messunsicherheit](../p/praxisgerechte-messunsicherheit-dkd-l-13-1_dkd_2012.md)
+- [Simulation, virtual instruments and software validation](../../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
+- [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
+- [Traceability and the calibration hierarchy](../../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 <!-- referenced-by:end -->

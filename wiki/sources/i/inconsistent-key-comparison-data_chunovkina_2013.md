@@ -34,5 +34,7 @@ Chunovkina, A. G.; Zviagin, N.; Burmistrova, N. (2013). Evaluation of inconsiste
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+- [Glossary: K](../../glossary/k.md)
+- [Glossary: R](../../glossary/r.md)
 <!-- referenced-by:end -->

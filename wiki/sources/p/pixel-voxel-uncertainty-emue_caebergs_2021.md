@@ -39,6 +39,9 @@ Caebergs, T.; Cox, M. (2021). Effect of considering a 2D or 3D image as a set of
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: D](../../glossary/d.md)
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
+- [The GUM and measurement models](../../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
+- [Uncertainty from pixels, voxels and quantisation](../../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 <!-- referenced-by:end -->

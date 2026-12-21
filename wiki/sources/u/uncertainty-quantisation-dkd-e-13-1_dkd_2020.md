@@ -32,5 +32,6 @@ Frieling, R.; Klonz, M.; Funck, T.; Fleischmann, P. M. (2020). Expert report DKD
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: Q](../../glossary/q.md)
+- [Uncertainty from pixels, voxels and quantisation](../../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 <!-- referenced-by:end -->

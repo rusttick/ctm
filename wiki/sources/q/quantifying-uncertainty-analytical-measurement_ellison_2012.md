@@ -32,5 +32,5 @@ Ellison, S. L. R.; Williams, A. (eds.) (2012). Eurachem/CITAC Guide CG 4: Quanti
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Laboratory uncertainty guides and top-down evaluation](../../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
 <!-- referenced-by:end -->

@@ -106,6 +106,15 @@ In a label field, by contrast, each voxel names one material. [Fayolle et al. 20
 
 Main article: [Multi-material interfaces](../stages/multi-material-interfaces.md)
 
+### Maximum entropy principle
+
+*Also: principle of maximum entropy; Prinzip der maximalen Entropie*
+
+A rule for assigning a probability distribution to an input quantity: choose the distribution that adds no information beyond what is known. (general definition)
+GUM Supplement 1 uses it to assign input distributions. [GUM Supplement 1 (JCGM 101)](../sources/g/gum-supplement1-monte-carlo_jcgm_2008.md)
+
+Main article: [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+
 ### Maximum inscribed fit
 
 *Also: maximum inscribed; maximum-inscribed; maximum inscribed circle; maximum inscribed cylinder; largest inscribed; largest inscribed feature*
@@ -135,12 +144,20 @@ Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to
 
 ### Maximum permissible error
 
-*Also: MPE*
+*Also: MPE; erreur maximale tolérée; EMT; error máximo permitido; EMP; Grenzwert der Längenmessabweichung*
 
 The largest measurement error that a specification allows an instrument to have. [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
 CT acceptance tests state one for each tested characteristic. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+
+### Maximum permissible uncertainty
+
+*Also: MPU; MPU_EI*
+
+The largest uncertainty allowed for the test that checks an instrument against its maximum permissible error; legal metrology usually sets it at one third or one fifth of the MPE. [OIML G 19](../sources/m/measurement-uncertainty-conformity-legal-metrology_oiml_2017.md)
+
+Main article: [Statements of conformity and guard bands in practice](../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 
 ### MC33
 
@@ -159,6 +176,33 @@ One paper argues that ISO GPS does not say how to get a single value from many z
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### Measurement accuracy
+
+*Also: accuracy*
+
+Closeness of agreement between a measured value and the true value of the measurand; a concept, not a number. (general definition)
+NIST guidance advises against using "accuracy" as a quantity. [NIST TN 1297](../sources/g/guidelines-expressing-uncertainty-nist_taylor_1994.md)
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+
+### Measurement capability index
+
+*Also: C_m; Messfähigkeitsindex; 测量能力指数; índice de capacidad de medición; indice di capacità di misura*
+
+A ratio of the tolerance to the measurement uncertainty, defined in JCGM 106; a Chinese technical report writes it as T/(4u) and notes that some documents call it TUR. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md) [CNAS-TRL-010](../sources/u/uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md)
+It is not the machine-capability index of production, for which see [process capability index](p.md#process-capability-index).
+
+Main article: [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
+
+### Measurement error
+
+*Also: measurement errors; error of measurement; measurement deviation; Messabweichung*
+
+The measured value minus a reference value of the quantity. (general definition)
+Legal-metrology guidance treats error and uncertainty as distinct concepts that coexist in calibration and verification. [OIML G 19](../sources/m/measurement-uncertainty-conformity-legal-metrology_oiml_2017.md)
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+
 ### Measurement management system
 
 *Also: measurement management systems; metrological confirmation; ISO 10012*
@@ -167,18 +211,62 @@ A management system that controls measurement processes and confirms measuring e
 
 Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
 
+### Measurement model
+
+*Also: measurement models; measurement equation; measurement equations; model equation; multi-stage model; multi-stage models*
+
+The mathematical relation Y = f(X1, …, XN) between the measurand and the input quantities, on which an uncertainty evaluation rests. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
+GUM-6 gives guidance on building one, including multi-stage models in which each stage feeds the next. [GUM-6](../sources/g/gum-part6-measurement-models_jcgm_2020.md)
+
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
+
+### Measurement precision
+
+*Also: precision; intermediate precision; intermediate precision conditions*
+
+Closeness of agreement between results of repeated measurements under stated conditions: repeatability, intermediate precision or reproducibility conditions. (general definition)
+The ISO 5725 series sets the experiments that estimate it. [ISO 5725 series](../sources/i/iso-5725-accuracy-trueness-precision_iso.md)
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+
+### Measurement process capability
+
+*Also: capability of measurement processes; C_MS; C_MP; Q_MS; Q_MP; Messprozesseignung*
+
+Whether a measuring system and measurement process meet the needs of a task, stated as capability figures or ratios that compare the expanded uncertainty with the tolerance. [ISO 22514-7:2026](../sources/i/iso-22514-7-capability-measurement-processes_iso_2026.md) [VDA 5](../sources/v/vda5-measurement-test-processes_vda_2021.md)
+
+Main article: [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
+
+### Measurement standard
+
+*Also: measurement standards; etalon; etalons*
+
+A realisation of a quantity with a stated value and uncertainty, used as a reference in calibration. (general definition)
+The VIM has a chapter on measurement standards (etalons); in CT, physical references are called [reference objects](r.md#reference-object). [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
+
+Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
+
 ### Measurement system analysis
 
-*Also: MSA; gauge R&R; gage R&R; GRR; %GRR; gauge repeatability and reproducibility; number of distinct categories; ndc; gauge study*
+*Also: MSA; gauge R&R; gage R&R; GRR; %GRR; gauge repeatability and reproducibility; number of distinct categories; ndc; gauge study; Messsystemanalyse*
 
 A study of how much of a tolerance or of the process variation a measuring system's repeatability and reproducibility take up. (general definition)
 An automotive case judged one against a GRR below 10 % and at least 5 distinct categories. [Alvarado Retana et al. 2026](../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md)
 
 Main article: [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
 
+### Measurement trueness
+
+*Also: trueness*
+
+Closeness of agreement between the average of many measured values and a reference value; its lack is a bias. (general definition)
+The ISO 5725 series defines it beside precision. [ISO 5725 series](../sources/i/iso-5725-accuracy-trueness-precision_iso.md)
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+
 ### Measurement uncertainty
 
-*Also: uncertainty; uncertainty of measurement*
+*Also: uncertainty; uncertainty of measurement; Messunsicherheit; incertitude de mesure; nejistota měření; неопределенность измерений; 测量不确定度; 測定不確かさ; 測定の不確かさ; 측정불확도; incertidumbre de medida*
 
 A non-negative parameter that describes the spread of the values that can reasonably be attributed to the quantity being measured.
 [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md) [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
@@ -305,7 +393,7 @@ Main article: [Reference data and testing of fitting software](../stages/fitting
 
 ### Metrological traceability
 
-*Also: traceability; traceable*
+*Also: traceability; traceable; traçabilité métrologique; trazabilidad metrológica; rastreabilidade; Rückführung; Rückführbarkeit; raccordement*
 
 The property of a measurement result that relates it to a reference through a documented, unbroken chain of calibrations, each adding to the uncertainty.
 [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
@@ -328,6 +416,14 @@ The narrowest zone of a given shape, such as two parallel planes or two concentr
 It is found by a Chebyshev fit. [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md)
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Mise en pratique
+
+*Also: mise en pratique of the metre; MeP*
+
+Guidance on how the definition of an SI unit is realised in practice; for the metre, by the travel time of light, by interferometry, or by the silicon lattice at the nanoscale. [mise en pratique of the metre](../sources/m/mise-en-pratique-metre_bipm_2026.md)
+
+Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 
 ### Mixed-integer linear programme
 

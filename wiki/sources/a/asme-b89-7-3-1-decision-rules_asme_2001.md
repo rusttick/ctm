@@ -25,5 +25,5 @@ ASME B89.7.3.1-2001 (R2024) Guidelines for Decision Rules: Considering Measureme
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 <!-- referenced-by:end -->

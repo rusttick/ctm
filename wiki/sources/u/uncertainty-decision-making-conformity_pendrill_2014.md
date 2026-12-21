@@ -35,5 +35,9 @@ Pendrill, L. R. (2014). Using measurement uncertainty in decision-making and con
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
+- [Glossary: B](../../glossary/b.md)
 - [IUPAC/CITAC Guide: Evaluation of risks of false decisions in conformity assessment of a multicomponent material or object due to measurement uncertainty (IUPAC Technical Report)](../f/false-decision-risks-multicomponent-iupac-citac_kuselman_2020.md)
+- [Measurement system analysis and capability](../../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
+- [Uncertainty beyond measured values: detection, examination and learned stages](../../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->

@@ -191,6 +191,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Fitting geometric elements](fitting-geometric-elements.md)
 - [ISO 16610 profile and surface filters](iso-16610-filters.md)
+- [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)

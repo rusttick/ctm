@@ -32,5 +32,9 @@ JCGM-WG2 (2023). International Vocabulary of Metrology — Fundamental and gener
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: O](../../glossary/o.md)
+- [Metrology vocabulary and basic concepts](../../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+- [Uncertainty beyond measured values: detection, examination and learned stages](../../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->

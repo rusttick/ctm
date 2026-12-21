@@ -79,6 +79,7 @@ For CT inspection this matters when a drawing carries such a callout, and becaus
 - [ASME Y14.5 and the American standards line](asme-y14-5-system.md)
 - [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md)
 - [Glossary: S](../../glossary/s.md)
+- [Measurement system analysis and capability](../uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Size tolerances and the envelope question](size-tolerancing-and-envelope.md)
 - [Surface texture indications](surface-texture-indications.md)
 - [The measurand and verification of tolerances](tolerance-measurand-and-verification.md)

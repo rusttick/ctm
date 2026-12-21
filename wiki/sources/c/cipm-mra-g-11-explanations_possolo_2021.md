@@ -34,5 +34,7 @@ Possolo, A. (2021). CIPM MRA-G-11 v1.2 — explanations. Document of the JCRB Ta
 ## Referenced by
 
 - [CIPM MRA-G-11 Measurement comparisons in the CIPM MRA: Guidelines for organizing, participating and reporting](../m/measurement-comparisons-cipm-mra-g-11_bipm_2025.md)
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 - [Decision Tree for Key Comparisons](../d/decision-tree-key-comparisons_possolo_2021.md)
+- [Glossary: D](../../glossary/d.md)
 <!-- referenced-by:end -->

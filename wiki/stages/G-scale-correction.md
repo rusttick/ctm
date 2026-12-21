@@ -160,5 +160,6 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Scan planning (stage A)](A-scan-planning.md)
+- [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 - [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

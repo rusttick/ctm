@@ -37,5 +37,8 @@ DKD Fachausschuss Messunsicherheit (2012/2019). Leitfaden DKD-L 13-1 Praxisgerec
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: I](../../glossary/i.md)
 - [Inhalt des geplanten DKD-Leitfadens Entscheidungsregeln und Konformitätsaussagen](planned-dkd-guideline-decision-rules_czaske_2023.md)
+- [Laboratory uncertainty guides and top-down evaluation](../../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
+- [Measurement system analysis and capability](../../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 <!-- referenced-by:end -->

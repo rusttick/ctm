@@ -35,6 +35,7 @@ ISO 14253-1:2017 Geometrical product specifications (GPS) — Inspection by meas
 ## Referenced by
 
 - [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md)
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 - [French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitude de mesure (French](../f/french-afnor-uncertainty-conformity-documents_afnor.md)
 - [Glossary: D](../../glossary/d.md)
 - [ISO/IEC 17025:2017 — General requirements for the competence of testing and calibration laboratories](iso-iec-17025_iso_2017.md)

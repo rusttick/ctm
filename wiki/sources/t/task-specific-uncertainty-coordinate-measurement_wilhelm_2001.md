@@ -31,4 +31,5 @@ Wilhelm, R. G.; Hocken, R.; Schwenke, H. (2001). Task Specific Uncertainty in Co
 - [A Bayesian framework to estimate part quality and associated uncertainties in multistage manufacturing](../b/bayesian-part-quality-multistage_papananias_2019.md)
 - [Different Approaches in Uncertainty Evaluation for Measurement of Complex Surfaces Using Coordinate Measuring Machine](../u/uncertainty-complex-surfaces-cmm_vrba_2015.md)
 - [Evaluation and Optimization of Task-oriented Measurement Uncertainty for Coordinate Measuring Machines Based on Geometrical Product Specifications](task-oriented-uncertainty-cmm-gps_cheng_2018.md)
+- [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 <!-- referenced-by:end -->

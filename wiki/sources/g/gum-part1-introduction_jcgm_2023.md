@@ -35,4 +35,6 @@ JCGM (2023). Guide to the expression of uncertainty in measurement — Part 1: I
 ## Referenced by
 
 - [Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评定和表示 (Guide to the e](../c/chinese-national-gum-family_sac.md)
+- [Metrology vocabulary and basic concepts](../../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+- [The GUM and measurement models](../../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 <!-- referenced-by:end -->

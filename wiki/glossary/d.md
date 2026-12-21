@@ -19,6 +19,13 @@ One practice paper counts this offset correction as part of detector calibration
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 
+### Dark uncertainty
+
+A spread among the results of a comparison that their stated uncertainties do not explain. (general definition)
+Statisticians advising the international comparisons ask that it be accounted for when it is significant; hierarchical models carry it into the reference value. [Possolo 2021](../sources/c/cipm-mra-g-11-explanations_possolo_2021.md) [Possolo et al. 2021](../sources/d/decision-tree-key-comparisons_possolo_2021.md)
+
+Main article: [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+
 ### Data completeness
 
 *Also: Tuy completeness; Tuy-Smith completeness; soft Tuy completeness; completeness criterion; data completeness criterion*
@@ -100,7 +107,7 @@ Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignm
 
 ### Decision rule
 
-*Also: decision rules; regola decisionale*
+*Also: decision rules; regola decisionale; Entscheidungsregel; règle de décision; rozhodovací pravidlo; правило принятия решения; 判定规则; 判定ルール; 의사결정 규칙; zasada podejmowania decyzji; regla de decisión*
 
 A documented rule for how measurement uncertainty is taken into account when an item is accepted or rejected against a specification. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
 ISO 14253-1 sets a default rule for geometrical product specifications. [ISO 14253-1:2017](../sources/i/iso-14253-1-decision-rules_iso_2017.md)
@@ -143,6 +150,15 @@ For regression each network can output a mean and a variance. [Lakshminarayanan 
 
 Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
 
+### Definitional uncertainty
+
+*Also: incertidumbre definicional*
+
+The part of measurement uncertainty that comes from the finite detail in the definition of the measurand. (general definition)
+The VIM defines it. [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+
 ### DEFLATE
 
 *Also: deflate; zlib; gzip; RFC 1951*
@@ -150,6 +166,14 @@ Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-s
 A lossless bit-stream format of literals and back-references coded with Huffman codes, used inside zlib, gzip, PNG, TIFF, HDF5, Zarr and many others. [RFC 1951](../sources/d/deflate-compressed-data-format_deutsch_1996.md)
 
 Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
+
+### Degree of equivalence
+
+*Also: degrees of equivalence; graph of equivalence; leave-one-out degree of equivalence; bilateral degree of equivalence*
+
+The deviation of a participant's result from the key comparison reference value, with its expanded uncertainty at 95 %; plotted for all participants as a graph of equivalence. [CIPM MRA-G-11](../sources/m/measurement-comparisons-cipm-mra-g-11_bipm_2025.md)
+
+Main article: [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 
 ### Degrees of freedom
 
@@ -245,6 +269,14 @@ The smallest defect a given scan finds reliably, often stated in voxels.
 The BDG P 203 guideline states at least 2–3 native voxel sizes, i.e. 8–27 voxels for a 3D feature. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
+
+### Detection uncertainty
+
+*Also: niepewność wykrywania; niepewność badania*
+
+The uncertainty of whether a discontinuity was detected, as against the uncertainty of a measured value; it is expressed by probability of detection and false calls. [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md)
+
+Main article: [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 
 ### Detector lag
 
@@ -417,6 +449,15 @@ An iterative reconstruction algorithm that builds the image pixel by pixel from 
 Combined with a model of cone-beam artefacts, it removed the grey-value fall-off along the axis of a circular scan. [Magkos et al. 2021](../sources/c/cone-beam-artefacts-directt_magkos_2021.md)
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+
+### Discretisation uncertainty
+
+*Also: pixelisation uncertainty; voxelisation uncertainty; pixel/voxel uncertainty; pixelisation; voxelisation*
+
+The uncertainty a computed quantity takes on because the object is represented as a grid of pixels or voxels. [Caebergs & Cox 2021](../sources/p/pixel-voxel-uncertainty-emue_caebergs_2021.md)
+One worked example gives boundary pixel centres a rectangular ±1/2 pixel uncertainty. [GUM-5](../sources/g/gum-part5-examples_jcgm_2026.md)
+
+Main article: [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 
 ### DMIS
 

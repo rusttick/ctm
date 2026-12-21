@@ -40,4 +40,7 @@ Comité français d'accréditation COFRAC (2023). LAB GTA 18 Métrologie dimensi
 ## Referenced by
 
 - [French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitude de mesure (French](../f/french-afnor-uncertainty-conformity-documents_afnor.md)
+- [National adoptions and guidance on uncertainty and conformity](../../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
+- [Traceability and the calibration hierarchy](../../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
+- [Uncertainty from pixels, voxels and quantisation](../../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 <!-- referenced-by:end -->

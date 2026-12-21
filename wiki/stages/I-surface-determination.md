@@ -184,5 +184,6 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Surface representation (stage K)](K-surface-representation.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 <!-- referenced-by:end -->

@@ -81,7 +81,7 @@ Main article: [Record and document requirements by sector](../topics/report-form
 
 ### Verification of measuring instruments
 
-*Also: verification of a measuring instrument; поверка; verification certificate; verification certificates; свидетельство о поверке; constat de vérification; verification report; verification reports; notice of unfitness; извещение о непригодности*
+*Also: verification of a measuring instrument; поверка; verification certificate; verification certificates; свидетельство о поверке; constat de vérification; verification report; verification reports; notice of unfitness; извещение о непригодности; 检定*
 
 Checking whether a measuring instrument meets its metrological requirements, such as maximum permissible errors, with a conforms-or-not result. (general definition)
 French company metrology records it in a verification report; Russian legal metrology records it first in a federal registry. [NF X07-011](../sources/n/nf-x07-011-verification-report-measuring-means_afnor_1994.md) [Order No. 2510](../sources/v/verification-procedure-certificate-content-order-2510_minpromtorg_2020.md)

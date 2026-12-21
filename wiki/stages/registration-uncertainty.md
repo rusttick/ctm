@@ -84,6 +84,7 @@ In CT metrology this uncertainty enters every deviation measured after alignment
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: E](../glossary/e.md)

@@ -36,7 +36,9 @@ Papananias, M.; McLeay, T. E.; Mahfouf, M.; Kadirkamanathan, V. (2019). A Bayesi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 - [Measurement uncertainty and optimized conformance assessment](../o/optimized-conformance-assessment_forbes_2006.md)
+- [Monte Carlo, multivariate and Bayesian evaluation](../../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
 - [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

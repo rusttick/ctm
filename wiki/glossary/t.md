@@ -27,9 +27,18 @@ One framework predicts it as an error ellipse for any target location from the f
 
 Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
 
+### Target uncertainty
+
+*Also: target measurement uncertainty; целевая неопределенность*
+
+An uncertainty set in advance as the most a measurement may have for its purpose. (general definition)
+The VIM defines it, and a Russian procedure uses it when assigning accuracy limits to instruments. [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md) [MI 3682-2024](../sources/c/conformity-decisions-calibration-mi-3682_uniim_2024.md)
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+
 ### Task-specific uncertainty
 
-*Also: task-specific measurement uncertainty*
+*Also: task-specific measurement uncertainty; タスク固有の不確かさ*
 
 The uncertainty of one particular measurement (one feature of one part, measured by one procedure), as opposed to a general accuracy figure for the instrument. (general definition)
 For CT the guideline VDI/VDE 2630-2.1 determines it with calibrated workpieces. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
@@ -70,6 +79,23 @@ A document from a testing laboratory that states the test results for the items 
 ISO/IEC 17025 sets its common content, from identification on every page to the person who authorised it. [NIST 17025 crosswalk](../sources/i/iso17025-78-crosswalk_nist_2018.md)
 
 Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
+
+### Test uncertainty ratio
+
+*Also: TUR; Prüfunsicherheitsverhältnis; 测试不确定度比; 시험 불확도비*
+
+The ratio of a tolerance limit to the expanded uncertainty of the measurement, TL/U in accreditation guidance. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
+In legal metrology it is the inverse of the factor, usually 1/3 or 1/5, that sets the maximum permissible uncertainty from the MPE. [OIML G 19](../sources/m/measurement-uncertainty-conformity-legal-metrology_oiml_2017.md)
+
+Main article: [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
+
+### Test value uncertainty
+
+*Also: test uncertainty; test uncertainties; Prüfwertunsicherheit; CMM test uncertainty*
+
+The uncertainty of the values obtained when a measuring instrument is verified against its specification, such as its MPE; only contributors of the test itself enter. [ISO 14253-5:2015](../sources/i/iso-14253-5-uncertainty-verification-testing_iso_2015.md) [ISO/TS 23165:2006](../sources/i/iso-ts-23165-cmm-test-uncertainty_iso_2006.md)
+
+Main article: [Statements of conformity and guard bands in practice](../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 
 ### Test-process suitability
 
@@ -140,6 +166,14 @@ ISO renamed the tolerance frame to tolerance indicator in 2017; ASME calls it a 
 
 Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
+### Tolerance interval
+
+*Also: tolerance intervals; tolerance limit; tolerance limits; specification limit; specification limits; Toleranzgrenze; toleranční mez; 容许限; 허용한계; límite de tolerancia*
+
+A term with two senses in the record:
+- in conformity assessment, the interval of permissible values between the tolerance (specification) limits [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md). Main article: [Decision rules and the risk of wrong decisions](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
+- in statistics, an interval expected to contain a stated proportion of a population; GUM coverage intervals are read more like these than like confidence intervals [Stoudt et al. 2021](../sources/c/coverage-intervals_stoudt_2021.md). Main article: [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+
 ### Tolerance zone
 
 *Also: tolerance zones*
@@ -148,6 +182,14 @@ The region of space, such as two parallel planes or a cylinder, within which a t
 One paper notes that ISO GPS often leaves open how to turn a zone into a single measured value. [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Top-down uncertainty evaluation
+
+*Also: top-down evaluation; top-down; bottom-up evaluation; bottom-up*
+
+Evaluating uncertainty from data on how a whole method performs, such as validation, precision and interlaboratory results, instead of from a model of each effect (bottom-up). [ILAC-G17](../sources/m/measurement-uncertainty-testing_ilac_2021.md) [NIST TN 1900](../sources/s/simple-guide-uncertainty-nist_possolo_2015.md)
+
+Main article: [Laboratory uncertainty guides and top-down evaluation](../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
 
 ### Topological ambiguity
 

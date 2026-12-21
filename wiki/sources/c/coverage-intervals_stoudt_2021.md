@@ -34,5 +34,6 @@ Stoudt, S.; Pintar, A. L.; Possolo, A. (2021). Coverage Intervals. Journal of Re
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: T](../../glossary/t.md)
+- [Monte Carlo, multivariate and Bayesian evaluation](../../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
 <!-- referenced-by:end -->

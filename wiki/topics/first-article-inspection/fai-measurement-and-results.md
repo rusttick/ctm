@@ -144,6 +144,7 @@ This is where first article inspection meets [measurement uncertainty](../../glo
 ## Referenced by
 
 - [Characteristic lists and DMIS](../cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+- [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 - [Digital and model-based first article inspection](model-based-fai.md)
 - [First article and approval report forms](../report-formats/fai-and-approval-report-forms.md)
 - [First article inspection](README.md)
@@ -152,6 +153,7 @@ This is where first article inspection meets [measurement uncertainty](../../glo
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: V](../../glossary/v.md)
+- [Measurement system analysis and capability](../uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Steps of a first article inspection](fai-process-steps.md)
 - [Uncertainty in reports and result formats](../report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

@@ -37,5 +37,5 @@ Hennebelle, F. (2007). DÃ©termination des incertitudes de mesures sur machines Ã
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 <!-- referenced-by:end -->

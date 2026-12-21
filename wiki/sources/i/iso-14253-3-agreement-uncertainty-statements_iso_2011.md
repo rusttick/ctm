@@ -30,4 +30,5 @@ ISO 14253-3:2011 GPS — Inspection by measurement of workpieces and measuring e
 ## Referenced by
 
 - [Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards information platform, 202](../c/chinese-gps-uncertainty-decision-standards_sac.md)
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 <!-- referenced-by:end -->

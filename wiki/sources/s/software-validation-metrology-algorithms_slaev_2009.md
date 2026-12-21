@@ -37,5 +37,6 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Simulation, virtual instruments and software validation](../../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
+- [Uncertainty beyond measured values: detection, examination and learned stages](../../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->

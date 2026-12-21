@@ -26,4 +26,5 @@ ISO 21748:2017 Guidance for the use of repeatability, reproducibility and truene
 ## Referenced by
 
 - [Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res](../j/japanese-national-metrology-standards_jsa.md)
+- [Laboratory uncertainty guides and top-down evaluation](../../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
 <!-- referenced-by:end -->

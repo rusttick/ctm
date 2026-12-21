@@ -30,5 +30,5 @@ Cheng, Y.; Wang, Z.; Chen, X.; Li, Y.; et al. (2018). Evaluation and Optimizatio
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 <!-- referenced-by:end -->

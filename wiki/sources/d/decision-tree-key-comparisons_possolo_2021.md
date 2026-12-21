@@ -39,5 +39,8 @@ Possolo, A.; Koepke, A.; Newton, D.; Winchester, M. R. (2021). Decision Tree for
 ## Referenced by
 
 - [A brief guide to measurement uncertainty (IUPAC Technical Report)](../b/brief-guide-measurement-uncertainty-iupac_possolo_2024.md)
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: R](../../glossary/r.md)
 - [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 <!-- referenced-by:end -->

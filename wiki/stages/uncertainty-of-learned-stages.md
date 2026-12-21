@@ -95,5 +95,7 @@ This page gathers what the research found: requirements from a [national metrolo
 - [Glossary: M](../glossary/m.md)
 - [Glossary: O](../glossary/o.md)
 - [Glossary: P](../glossary/p.md)
+- [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->

@@ -35,4 +35,6 @@ Global Accreditation Cooperation Inc. (Global ACI) (2026). Global ACI-TECH-1-002
 ## Referenced by
 
 - [ILAC-G8:09/2019 Guidelines on Decision Rules and Statements of Conformity](decision-rules-statements-conformity_ilac_2019.md)
+- [National adoptions and guidance on uncertainty and conformity](../../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
+- [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 <!-- referenced-by:end -->

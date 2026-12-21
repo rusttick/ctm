@@ -38,5 +38,6 @@ ILAC (2024). ILAC-P9:01/2024 ILAC Policy for Proficiency Testing and/or Interlab
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 - [ILAC-G27:07/2019 Guidance on measurements performed as part of an inspection process (2nd edition; 1st endorsed 2017)](../m/measurements-inspection-process-ilac-g27_ilac_2019.md)
 <!-- referenced-by:end -->

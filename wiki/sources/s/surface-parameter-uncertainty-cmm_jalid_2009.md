@@ -31,5 +31,5 @@ Jalid, A.; Hariri, S.; Senelaer, J.P.; El Gharad, A. (2009). Evaluation des ince
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 <!-- referenced-by:end -->

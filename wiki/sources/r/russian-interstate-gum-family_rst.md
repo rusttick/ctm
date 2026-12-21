@@ -29,5 +29,6 @@ Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Metrology vocabulary and basic concepts](../../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+- [National adoptions and guidance on uncertainty and conformity](../../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
 <!-- referenced-by:end -->

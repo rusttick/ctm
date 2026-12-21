@@ -32,4 +32,6 @@ ISO 14253-2:2011 GPS — Inspection by measurement of workpieces and measuring e
 ## Referenced by
 
 - [Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards information platform, 202](../c/chinese-gps-uncertainty-decision-standards_sac.md)
+- [Glossary: P](../../glossary/p.md)
+- [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 <!-- referenced-by:end -->

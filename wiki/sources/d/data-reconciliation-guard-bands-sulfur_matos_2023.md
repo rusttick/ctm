@@ -33,5 +33,6 @@ Matos, A.C.H. de (2023). Reconciliação de dados e bandas de guarda aplicadas a
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 <!-- referenced-by:end -->

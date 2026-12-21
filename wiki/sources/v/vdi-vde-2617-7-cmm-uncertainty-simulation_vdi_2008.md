@@ -33,5 +33,6 @@ VDI/VDE 2617 Blatt 7:2008-09 Genauigkeit von Koordinatenmessgeräten — Kenngr�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+- [Simulation, virtual instruments and software validation](../../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
 <!-- referenced-by:end -->

@@ -36,5 +36,5 @@ Silva Ribeiro, Á.; Gölze, M.; EUROLAB TCQA (2017). Decision rules applied to c
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 <!-- referenced-by:end -->

@@ -37,4 +37,5 @@
 ## Referenced by
 
 - [ILAC-G8:09/2019 Wytyczne dotyczące zasad podejmowania decyzji i stwierdzeń zgodności, translation 2020-05-05, 21 pp.; PCA Polish translation of EA-4/02 (2021 file); de — DAkkS (2021)](../n/national-translations-ilac-g8-ea-4-02_series.md)
+- [National adoptions and guidance on uncertainty and conformity](../../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
 <!-- referenced-by:end -->

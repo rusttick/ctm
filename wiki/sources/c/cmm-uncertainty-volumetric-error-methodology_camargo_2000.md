@@ -32,5 +32,5 @@ Camargo, R. (2000). Uma metodologia para o cálculo da incerteza das medições 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 <!-- referenced-by:end -->

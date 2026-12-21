@@ -18,6 +18,14 @@ The distance from the rotation axis on which the part sits to the detector. (gen
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 
+### Observation equation
+
+*Also: observation equations*
+
+A statistical model of the measured data in terms of the measurand and errors, estimated by maximum likelihood, Bayesian or other statistical methods, as against a measurement equation. [NIST TN 1900](../sources/s/simple-guide-uncertainty-nist_possolo_2015.md)
+
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
+
 ### Obstructive body
 
 *Also: obstructing body; obstructive bodies*
@@ -111,6 +119,15 @@ A way to speed up iterative reconstruction by updating the volume from one subse
 [Yue et al. 2025](../sources/o/os-sart-limited-projections-xct-geometric-measurement_yue_2025.md) [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Ordinal quantity
+
+*Also: ordinal quantities; ordinal scale; ordinal value; semi-quantitative result; 半定量結果*
+
+A quantity whose values can be put in order but not meaningfully subtracted or divided. (general definition)
+The draft fourth edition of the VIM adds the value of an ordinal quantity; Japanese accreditation practice treats ordinal results as semi-quantitative. [VIM4 draft (2023)](../sources/v/vim4-2cd-vocabulary-metrology_jcgm_2023.md) [JAB RL340](../sources/m/measurement-uncertainty-testing-jab-rl340_jab_2022.md)
+
+Main article: [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 
 ### Orientation tolerance
 

@@ -38,5 +38,6 @@ Plant, A.L.; Hanisch, R.J. (2018). Reproducibility and Replicability in Science,
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: R](../../glossary/r.md)
+- [Metrology vocabulary and basic concepts](../../topics/uncertainty-and-conformity/metrology-vocabulary.md)
 <!-- referenced-by:end -->

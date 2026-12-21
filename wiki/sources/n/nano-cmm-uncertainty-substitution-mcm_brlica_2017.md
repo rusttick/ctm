@@ -31,5 +31,5 @@ Brlica, P. (2017). Stanovení nejistoty měření nano-CMM. Diplomová práce, V
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Simulation, virtual instruments and software validation](../../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
 <!-- referenced-by:end -->

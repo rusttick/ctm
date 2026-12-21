@@ -36,5 +36,5 @@ CCL WG-MRA (2024). CCL-GD-3 Guide to preparation of key comparison reports in di
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 <!-- referenced-by:end -->

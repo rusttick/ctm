@@ -164,5 +164,6 @@ This page lists what each record holds and how long it is kept; how individual r
 - [Production part approval and initial-sample approval](production-part-approval.md)
 - [Records, reports and certificates](../report-formats/inspection-records-reports-and-certificates.md)
 - [Standards for authoring and delivering model-based definitions](../cad-and-pmi-inputs/mbd-practice-standards.md)
+- [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 - [Steps of a first article inspection](fai-process-steps.md)
 <!-- referenced-by:end -->

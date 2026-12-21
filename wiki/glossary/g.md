@@ -123,7 +123,7 @@ Main article: [Registration (stage L)](../stages/L-registration.md)
 
 ### Global risk
 
-*Also: global consumer's risk; global producer's risk*
+*Also: global consumer's risk; global producer's risk; 全局风险; 글로벌 리스크; ryzyko ogólne*
 
 The probability of a wrong decision averaged over a population of items, using the spread of the production process; it contrasts with the specific risk for one measured item. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
 
@@ -188,7 +188,7 @@ The number stored in one voxel of a reconstructed CT volume; it rises with the X
 
 ### Guard band
 
-*Also: guard bands; guarded acceptance; guarded rejection*
+*Also: guard bands; guarded acceptance; guarded rejection; Schutzabstand; ochranné pásmo; защитная полоса; 保护带; 보호대역; pasmo ochronne; zona de seguridad; bandas de guarda; banda di guardia*
 
 A margin by which the acceptance limit is moved away from the tolerance limit to lower the risk of a wrong decision; it is often set equal to the expanded uncertainty. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
 

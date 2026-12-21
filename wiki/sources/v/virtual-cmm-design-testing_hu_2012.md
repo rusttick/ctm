@@ -36,5 +36,7 @@ Hu, Y.; Yang, Q.; Sun, X. (2012). Design, Implementation, and Testing of Advance
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 - [Investigation and development of an advanced virtual coordinate measuring machine](virtual-cmm-advanced_hu_2010.md)
+- [Simulation, virtual instruments and software validation](../../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
 <!-- referenced-by:end -->

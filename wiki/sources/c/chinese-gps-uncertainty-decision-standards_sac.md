@@ -30,5 +30,5 @@ Chinese national adoptions of the GPS uncertainty and decision-rule standards (T
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National adoptions and guidance on uncertainty and conformity](../../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
 <!-- referenced-by:end -->

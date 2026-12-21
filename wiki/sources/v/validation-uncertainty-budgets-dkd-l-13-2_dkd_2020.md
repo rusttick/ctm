@@ -30,5 +30,5 @@ DKD Technical Committee Measurement Uncertainty (2020). Guide DKD-L 13-2 Validat
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Laboratory uncertainty guides and top-down evaluation](../../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
 <!-- referenced-by:end -->

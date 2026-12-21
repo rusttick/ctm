@@ -115,6 +115,7 @@ This page compares what the research records for printed certificates, first-art
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 - [Digital certificates and reports as outputs](digital-certificates-and-reports.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: Q](../../glossary/q.md)
@@ -123,4 +124,5 @@ This page compares what the research records for printed certificates, first-art
 - [QIF results and statistics](qif-results-and-statistics.md)
 - [Report and output formats](README.md)
 - [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md)
+- [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 <!-- referenced-by:end -->

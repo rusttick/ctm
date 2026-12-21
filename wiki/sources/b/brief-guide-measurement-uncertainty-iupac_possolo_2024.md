@@ -27,5 +27,6 @@ Possolo, A.; Hibbert, D. B.; Stohner, J.; Bodnar, O.; Meija, J. (2024). A brief 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Monte Carlo, multivariate and Bayesian evaluation](../../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+- [The GUM and measurement models](../../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 <!-- referenced-by:end -->

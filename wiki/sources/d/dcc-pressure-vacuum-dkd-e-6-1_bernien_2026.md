@@ -47,4 +47,5 @@ Bernien, M.; Brzoska, S.; Bundschuh, M.; Denzel, M.; Sabuga, W.; Scheppner, S.; 
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Metrology Database — DKD refType vocabulary (TemaTres 3.6)](dkd-reftype-vocabulary-tematres_dkd_2026.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 <!-- referenced-by:end -->

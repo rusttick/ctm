@@ -71,6 +71,15 @@ The configuration that passed the previous first article inspection, against whi
 
 Main article: [When first article inspection is required](../topics/first-article-inspection/fai-triggers-and-repeats.md)
 
+### Bayesian inference
+
+*Also: Bayesian approach; Bayesian methods; Bayesian evaluation; Bayesian statistics; Bayes' theorem; prior; prior distribution; posterior; posterior distribution; Bayessche Theorie*
+
+Updating a prior probability distribution of a quantity with measured data, through Bayes' theorem, to a posterior distribution from which estimate and uncertainty are read. (general definition)
+In conformity assessment the prior can come from production data. [Pendrill 2014](../sources/u/uncertainty-decision-making-conformity_pendrill_2014.md) [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
+
+Main article: [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+
 ### Bayesian reconstruction
 
 *Also: posterior variance; posterior mean*

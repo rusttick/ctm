@@ -155,4 +155,5 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->

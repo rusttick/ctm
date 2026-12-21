@@ -285,7 +285,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 13. Topic: CAD and PMI inputs (17 pages, 52 glossary entries)
 - [x] 14. Topic: CT data formats and metadata (13 pages, 52 glossary entries)
 - [x] 15. Topic: report and output formats (14 pages, 42 glossary entries)
-- [ ] 16–22. The other seven topic folders, in the order of the table in § 3.2
+- [x] 16. Topic: measurement uncertainty and conformity (15 pages, 43 glossary entries)
+- [ ] 17–22. The other six topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -361,3 +362,5 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Digest attributes the DICOM TID 1500 report content to the DICOM entry of P0-04, which does not record it; the T09 Bridge entry does.
   - Digest places requirement definitions in ECSS-Q-ST-20C annexes, and report clauses in ISO 17636-2, ISO 17635 and EN 12681, that their entries do not record.
   - The ISO/IEC 17020:2026 update sits inside the 2012 entry.
+- Run 16 (uncertainty and conformity): the inconsistencies found are ones the entries themselves already flag
+  (GUM Amendment 1 DOI, EUROLAB TR 1/2017 example numbers, VDA 5 ratios from earlier editions, MSA thresholds from secondary sources, Stoudt 2021 copyright tag).

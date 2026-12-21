@@ -27,5 +27,5 @@ Cox, M. G. (2002). The evaluation of key comparison data. Metrologia 39(6):589â€
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 <!-- referenced-by:end -->

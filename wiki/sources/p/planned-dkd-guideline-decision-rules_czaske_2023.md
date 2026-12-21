@@ -36,5 +36,6 @@ Czaske, M. (2023). Inhalt des geplanten DKD-Leitfadens Entscheidungsregeln und K
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National adoptions and guidance on uncertainty and conformity](../../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
+- [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 <!-- referenced-by:end -->

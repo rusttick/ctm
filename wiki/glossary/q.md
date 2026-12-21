@@ -76,3 +76,12 @@ Main article: [Lineage of results formats](../topics/report-formats/results-form
 An oil-and-gas procurement specification per equipment type that sets quality-system, inspection and traceability requirements; an information requirements specification lists the documents to deliver. [IOGP JIP33](../sources/i/iogp-jip33-quality-requirements-specifications_iogp_2022.md)
 
 Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
+
+### Quantisation uncertainty
+
+*Also: quantisation contribution; rounding uncertainty; scale uncertainty; Quantisierung*
+
+The uncertainty a reading takes on because it is shown in discrete steps. A German expert report splits it into scale and rounding parts that combine into a triangular distribution two steps wide. [DKD-E 13-1](../sources/u/uncertainty-quantisation-dkd-e-13-1_dkd_2020.md)
+Quantisation in data compression is a different use of the word; see [lossy compression](l.md#lossy-compression).
+
+Main article: [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)

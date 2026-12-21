@@ -144,6 +144,7 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: C](../glossary/c.md)
@@ -154,6 +155,7 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
+- [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Registration (stage L)](L-registration.md)
 - [Scan planning (stage A)](A-scan-planning.md)
 <!-- referenced-by:end -->

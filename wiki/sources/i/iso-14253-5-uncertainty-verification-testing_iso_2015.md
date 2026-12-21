@@ -24,5 +24,6 @@ ISO 14253-5:2015 GPS — Inspection by measurement of workpieces and measuring e
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: T](../../glossary/t.md)
+- [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 <!-- referenced-by:end -->

@@ -20,6 +20,23 @@ One CT conformity method uses it on the grey values in shells inside and outside
 
 Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
 
+### Key comparison
+
+*Also: key comparisons; supplementary comparison; supplementary comparisons; ключевые сличения*
+
+A comparison of national measurement standards under the CIPM MRA; only CIPM key comparisons produce a key comparison reference value. [CIPM MRA-G-11](../sources/m/measurement-comparisons-cipm-mra-g-11_bipm_2025.md)
+
+Main article: [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+
+### Key comparison reference value
+
+*Also: KCRV; опорное значение*
+
+The reference value computed from the participants' results of a key comparison, with its standard uncertainty, by a method fixed in the protocol. [CIPM MRA-G-11](../sources/m/measurement-comparisons-cipm-mra-g-11_bipm_2025.md)
+For consistent data it is often a weighted mean; inconsistent data need further assumptions. [Chunovkina et al. 2013](../sources/i/inconsistent-key-comparison-data_chunovkina_2013.md)
+
+Main article: [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+
 ### Keyhole pore
 
 *Also: keyhole pores; keyhole; keyholes; keyhole porosity; over-melting pore*

@@ -31,5 +31,6 @@ ISO 22514 series Statistical methods in process management — Capability and pe
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Measurement system analysis and capability](../../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 <!-- referenced-by:end -->

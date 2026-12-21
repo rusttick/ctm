@@ -122,7 +122,7 @@ Main article: [Checking the quality of a supplied definition](../topics/cad-and-
 
 ### Sensitivity matrix
 
-*Also: sensitivity matrices; sensitivity coefficient; sensitivity coefficients*
+*Also: sensitivity matrices; sensitivity coefficient; sensitivity coefficients; Empfindlichkeitskoeffizient; 感度係数*
 
 The matrix of partial derivatives of a model's outputs with respect to its inputs; it turns an input covariance into an output covariance. [GUM Supplement 2 (JCGM 102)](../sources/g/gum-supplement2-multivariate_jcgm_2011.md)
 Such matrices have been tabulated for least-squares fitted features. [Forbes 2022](../sources/s/sensitivity-gaussian-associated-features_forbes_2022.md)
@@ -216,7 +216,7 @@ Main article: [Per-cavity, per-tool and per-site practice](../topics/first-artic
 
 ### Simple acceptance
 
-*Also: shared risk*
+*Also: shared risk; jednoduché přijetí; правило простого принятия; 简单接受; 단순채택; prosta akceptacja; accettazione semplice; aceptación simple; einfache Akzeptanz*
 
 A decision rule without a guard band: an item is accepted when its measured value lies inside the tolerance. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
 Citing that guideline, one note gives up to 50 % probability of false accept at the tolerance limit. [Čop 2023](../sources/s/statements-conformity-laboratories_cop_2023.md)
@@ -318,7 +318,7 @@ Main article: [First article records and reports](../topics/first-article-inspec
 
 ### Specific risk
 
-*Also: specific consumer's risk; specific producer's risk*
+*Also: specific consumer's risk; specific producer's risk; 特定风险; 특정 리스크; ryzyko specyficzne*
 
 The probability of a wrong decision for one particular item, given its measured result. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
 
@@ -369,7 +369,7 @@ Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.
 
 ### Standard uncertainty
 
-*Also: combined standard uncertainty; expanded uncertainty*
+*Also: combined standard uncertainty; expanded uncertainty; incerteza-padrão; incerteza expandida; incertidumbre típica; incertidumbre expandida*
 
 Measurement uncertainty expressed as a standard deviation.
 Standard uncertainties of all inputs combine into a combined standard uncertainty; multiplied by a coverage factor, it gives the expanded uncertainty. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
@@ -520,7 +520,7 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 
 ### Substitution method
 
-*Also: substitution approach; substitution measurement; Substitutionsverfahren*
+*Also: substitution approach; substitution measurement; Substitutionsverfahren; substituční metoda*
 
 Finding the uncertainty of a measuring task by measuring a calibrated workpiece of similar size and geometry in the same way as the part and comparing with its calibrated values.
 [ISO 15530-3:2011](../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md) [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)

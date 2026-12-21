@@ -28,4 +28,7 @@ ASME B89.7 series, other documents: B89.7.1 (guidelines for addressing measureme
 ## Referenced by
 
 - [ASME B89.4.23-2020 — X-Ray Computed Tomography (CT) Performance Evaluation](asme-b89-4-23-xct-performance-evaluation_asme_2020.md)
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
+- [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
+- [Traceability and the calibration hierarchy](../../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 <!-- referenced-by:end -->

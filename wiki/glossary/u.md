@@ -19,7 +19,7 @@ Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and
 
 ### Uncertainty budget
 
-*Also: uncertainty budgets; Messunsicherheitsbudget*
+*Also: uncertainty budgets; Messunsicherheitsbudget; Messunsicherheitsbilanz; bilan d'incertitude; 不確かさのバジェット*
 
 A table of the contributions to a measurement uncertainty, each with its standard uncertainty, and of how they combine. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 

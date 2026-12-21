@@ -40,5 +40,10 @@ JCGM (2026). Guide to the expression of uncertainty in measurement — Part 5: E
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: R](../../glossary/r.md)
+- [Monte Carlo, multivariate and Bayesian evaluation](../../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+- [The GUM and measurement models](../../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
+- [Uncertainty from pixels, voxels and quantisation](../../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 <!-- referenced-by:end -->

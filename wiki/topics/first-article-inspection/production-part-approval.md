@@ -129,6 +129,7 @@ The same scheme appears as initial-sample approval in German practice and has be
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
+- [Measurement system analysis and capability](../uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [National first article regimes](fai-national-regimes.md)
 - [Per-cavity, per-tool and per-site practice](fai-per-cavity-tool-and-site.md)
 - [What first article inspection is](fai-definition-and-scope.md)

@@ -33,4 +33,6 @@ Chinese national adoptions of the GUM suite and the national metrology specifica
 ## Referenced by
 
 - [Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards information platform, 202](chinese-gps-uncertainty-decision-standards_sac.md)
+- [Metrology vocabulary and basic concepts](../../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+- [National adoptions and guidance on uncertainty and conformity](../../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
 <!-- referenced-by:end -->

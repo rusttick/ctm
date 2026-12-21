@@ -126,5 +126,6 @@ These methods start from projections ([D0 (raw projections)](../data-levels/D0-r
 - [Surface determination (stage I)](I-surface-determination.md)
 - [Surface representation (stage K)](K-surface-representation.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 - [Uncertainty of a registration](registration-uncertainty.md)
 <!-- referenced-by:end -->

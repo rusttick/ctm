@@ -35,5 +35,8 @@ CIPM / JCRB (2025). CIPM MRA-G-11 Measurement comparisons in the CIPM MRA: Guide
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: K](../../glossary/k.md)
 <!-- referenced-by:end -->

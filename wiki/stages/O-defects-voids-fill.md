@@ -177,6 +177,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Glossary: C](../glossary/c.md)
 - [Glossary: V](../glossary/v.md)
 - [Learned segmentation](learned-segmentation.md)
+- [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Pore and void measures](pore-and-void-measures.md)
 - [Probability of detection](probability-of-detection.md)
 - [Product definition for additive manufacturing](../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
@@ -184,5 +185,6 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Segmentation (stage J)](J-segmentation.md)
 - [Tolerancing specific to manufacturing processes](../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 - [Wall thickness and warpage](wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

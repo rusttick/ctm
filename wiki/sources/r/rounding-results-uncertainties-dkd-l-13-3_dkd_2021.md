@@ -30,4 +30,5 @@ DKD Technical Committee Measurement Uncertainty (2021). Guide DKD-L 13-3 Roundin
 ## Referenced by
 
 - [Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertainty by calibration lab](../n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md)
+- [Laboratory uncertainty guides and top-down evaluation](../../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
 <!-- referenced-by:end -->

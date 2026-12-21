@@ -173,6 +173,7 @@ Details are on [Provenance and integrity of result records](result-record-proven
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Formats for result records](result-record-formats.md)
 - [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
 - [Report and output formats](../topics/report-formats/README.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)

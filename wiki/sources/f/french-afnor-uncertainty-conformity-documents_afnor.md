@@ -30,5 +30,5 @@ French national documents on uncertainty and conformity (AFNOR; series entry): N
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National adoptions and guidance on uncertainty and conformity](../../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
 <!-- referenced-by:end -->

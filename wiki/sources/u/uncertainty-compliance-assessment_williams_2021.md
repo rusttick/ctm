@@ -36,4 +36,5 @@ Williams, A.; Magnusson, B. (eds.) (2021). Eurachem/CITAC Guide: Use of uncertai
 
 - [Decision rules applied to conformity assessment](../d/decision-rules-conformity-eurolab-tr1_eurolab_2017.md)
 - [Reconciliação de dados e bandas de guarda aplicadas ao estabelecimento de limites de enxofre em combustíveis com foco no atendimento às especificações](../d/data-reconciliation-guard-bands-sulfur_matos_2023.md)
+- [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 <!-- referenced-by:end -->

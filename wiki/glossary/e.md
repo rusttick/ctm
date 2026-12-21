@@ -24,6 +24,15 @@ Main article: [Surface determination (stage I)](../stages/I-surface-determinatio
 The grey-value profile across a sharp edge in an image; differentiated, it gives the line spread function and from that the resolution of the system.
 An error-function fit to it gives the edge location and the blur width. [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md)
 
+### Effective degrees of freedom
+
+*Also: Welch–Satterthwaite formula; Welch-Satterthwaite formula; Welch–Satterthwaite; 有効自由度; graus de liberdade efetivos*
+
+A number computed by the Welch–Satterthwaite formula from the degrees of freedom of the input uncertainties; it sets the coverage factor for a stated coverage probability. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
+It is not the rigid-body sense of [degrees of freedom](d.md#degrees-of-freedom) used for datums.
+
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
+
 ### Elastic surface nets
 
 *Also: constrained elastic surface nets*

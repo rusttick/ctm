@@ -76,6 +76,15 @@ A self-supervised denoising method for tomography: the projections are split int
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Nominal property
+
+*Also: nominal properties; examination; examinand; examined value; nominal scale; 名義的性質*
+
+A property that has no magnitude, such as a class or a yes-or-no state; the draft fourth edition of the VIM calls its evaluation an examination. [VIM4 draft (2023)](../sources/v/vim4-2cd-vocabulary-metrology_jcgm_2023.md)
+Japanese accreditation practice treats such results as qualitative and asks for controlled conditions instead of an uncertainty. [JAB RL340](../sources/m/measurement-uncertainty-testing-jab-rl340_jab_2022.md)
+
+Main article: [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
+
 ### Nominal–actual comparison
 
 *Also: nominal-actual comparison; nominal-to-scan deviation; deviation to CAD; deviation map; CAD comparison*
@@ -84,6 +93,14 @@ Comparing measured surface points with the CAD model after alignment, usually as
 One warpage study computes the deviation at each mesh vertex along the surface normal, which fails for large distortions. [Martin et al. 2021](../sources/w/warpage-metrics-composite-components_martin_2021.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Non-binary statement of conformity
+
+*Also: non-binary statements; non-binary decision rule; conditional pass; conditional fail; binary statement; binary decision rule*
+
+A statement of conformity with more than two outcomes, such as pass, conditional pass, conditional fail and fail, set by guard bands around the tolerance limit. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
+
+Main article: [Statements of conformity and guard bands in practice](../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 
 ### Non-destructive testing
 

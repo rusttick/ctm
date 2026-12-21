@@ -129,4 +129,5 @@ This page covers what the research holds on judging defects measured by CT: mode
 - [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Pore and void measures](pore-and-void-measures.md)
 - [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->

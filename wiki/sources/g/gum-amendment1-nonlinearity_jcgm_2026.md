@@ -34,4 +34,6 @@ JCGM (2026). Evaluation of measurement data — Guide to the expression of uncer
 ## Referenced by
 
 - [Evaluation of measurement data — Guide to the expression of uncertainty in measurement](gum-jcgm100_jcgm_2008.md)
+- [Monte Carlo, multivariate and Bayesian evaluation](../../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+- [The GUM and measurement models](../../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 <!-- referenced-by:end -->

@@ -81,6 +81,15 @@ It needs finer voxels than texture-based orientation methods; at 3 µm voxels, 7
 
 Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
 
+### Influence quantity
+
+*Also: influence quantities; Einflussgröße*
+
+A quantity that is not the measurand but affects the result, such as temperature. (general definition)
+German practice guides identify and quantify influence quantities as a step of every budget. [DKD-L 13-1](../sources/p/praxisgerechte-messunsicherheit-dkd-l-13-1_dkd_2012.md)
+
+Main article: [Laboratory uncertainty guides and top-down evaluation](../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
+
 ### Information object definition
 
 *Also: IOD; IODs; information object definitions; 信息对象定义*
@@ -184,6 +193,14 @@ Measuring the same object in several laboratories and comparing the results. (ge
 The normalised error of ISO/IEC 17043 is one score used for such comparisons. [Frese et al. 2022](../sources/e/eucom-d3-d4-report_euramet_2022.md)
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+
+### International vocabulary of metrology
+
+*Also: VIM; VIM3; VIM4; JCGM 200; Vocabulaire international de métrologie; Vocabulario Internacional de Metrología; Vocabulário Internacional de Metrologia*
+
+The reference vocabulary of metrology, published by the Joint Committee for Guides in Metrology; the third edition (JCGM 200:2012) is current and a fourth is in draft. [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md) [VIM4 draft (2023)](../sources/v/vim4-2cd-vocabulary-metrology_jcgm_2023.md)
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
 
 ### Interpolation
 

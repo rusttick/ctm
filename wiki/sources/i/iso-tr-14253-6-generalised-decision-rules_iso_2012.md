@@ -29,5 +29,5 @@ ISO/TR 14253-6:2012 GPS — Inspection by measurement of workpieces and measurin
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 <!-- referenced-by:end -->

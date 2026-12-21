@@ -2,6 +2,14 @@
 
 # Glossary: A
 
+### Acceptance limit
+
+*Also: acceptance limits; acceptance interval; acceptance intervals; acceptance zone; acceptance zones; rejection zone; rejection interval; Akzeptanzgrenze; Annahmegrenze; mez přijetí; приемочная граница; 接受限; 채택한계; granica akceptacji; límite de aceptación; limite de aceitação*
+
+A limit on the measured value that decides acceptance; a guard band moves it inside the tolerance limit, and under simple acceptance the two coincide. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md) [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
+
+Main article: [Decision rules and the risk of wrong decisions](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
+
 ### Acceptance test
 
 *Also: acceptance tests; acceptance testing*

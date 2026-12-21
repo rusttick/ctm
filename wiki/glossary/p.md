@@ -353,6 +353,15 @@ It learns the spread from several expert outlines per image. [Kohl et al. 2018](
 
 Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
 
+### Probability density function
+
+*Also: probability density functions; probability distribution; probability distributions; Wahrscheinlichkeitsdichte*
+
+A function that describes how probable each value of a continuous quantity is. (general definition)
+GUM Supplement 1 propagates such distributions instead of standard uncertainties alone; JCGM 106 uses one for the measurand in conformity decisions. [GUM Supplement 1 (JCGM 101)](../sources/g/gum-supplement1-monte-carlo_jcgm_2008.md) [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
+
+Main article: [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+
 ### Probability of detection
 
 *Also: POD; POD curve; POD curves; probability of defect detection*
@@ -361,6 +370,15 @@ The probability that an inspection finds a flaw, given as a function of flaw siz
 NASA-STD-5009C requires a POD study to establish what CT can detect on fracture-critical parts. [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md)
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
+
+### Probability of false accept
+
+*Also: PFA; false accept; false acceptance; probability of false acceptance; false reject; false rejection; probability of false reject; rischio di falsa accettazione; falešné přijetí; błędna akceptacja; 错误接受*
+
+The probability that an item accepted by a decision rule does not in fact conform; the probability of false reject is the converse. (general definition)
+Under simple acceptance it reaches up to 50 % at the tolerance limit; with a guard band w = U, up to 2.5 % (normal distribution, as stated). [Čop 2023](../sources/s/statements-conformity-laboratories_cop_2023.md)
+
+Main article: [Statements of conformity and guard bands in practice](../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 
 ### Probability of false call
 
@@ -379,6 +397,14 @@ In CT acceptance tests, the errors found when a calibrated sphere is measured: t
 The surface-determination threshold affects both. [Moroni & Petrò 2016](../sources/t/threshold-performance-verification-ct_moroni_2016.md)
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+
+### Procedure for uncertainty management
+
+*Also: PUMA*
+
+An iterative procedure of ISO 14253-2: start from an upper-bound uncertainty budget and refine only the dominant contributors until the uncertainty is fit for the task. [ISO 14253-2:2011](../sources/i/iso-14253-2-gps-uncertainty-puma_iso_2011.md)
+
+Main article: [Task-specific uncertainty in coordinate measurement](../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 
 ### Process capability index
 
@@ -400,7 +426,7 @@ Main article: [Process validation and qualification](../topics/first-article-ins
 
 ### Producer's risk
 
-*Also: producer risk; producer's risks*
+*Also: producer risk; producer's risks; riesgo del fabricante*
 
 The probability that a conforming item is rejected. (general definition)
 JCGM 106 separates the specific risk for one item from the global risk over a population. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)

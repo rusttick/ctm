@@ -38,11 +38,17 @@ JCGM (2012). Evaluation of measurement data — The role of measurement uncertai
 ## Referenced by
 
 - [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md)
+- [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 - [French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitude de mesure (French](../f/french-afnor-uncertainty-conformity-documents_afnor.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: B](../../glossary/b.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: G](../../glossary/g.md)
+- [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
+- [Glossary: T](../../glossary/t.md)
 - [ISO 14253-1:2017 — Geometrical product specifications (GPS) — Inspection by measurement of workpieces and measuring equipment — Part 1: Decision rules for verifying conformity or nonconformity with specifications](../i/iso-14253-1-decision-rules_iso_2017.md)
 - [ISO/IEC 17025:2017 — General requirements for the competence of testing and calibration laboratories](../i/iso-iec-17025_iso_2017.md)
+- [Measurement system analysis and capability](../../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 <!-- referenced-by:end -->

@@ -31,5 +31,5 @@ Hu, Y. (2010). Investigation and development of an advanced virtual coordinate m
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Simulation, virtual instruments and software validation](../../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
 <!-- referenced-by:end -->

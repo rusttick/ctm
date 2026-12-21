@@ -31,5 +31,6 @@ Weise, K.; Wöger, W. (1992). Eine Bayessche Theorie der Messunsicherheit. PTB-B
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+- [Monte Carlo, multivariate and Bayesian evaluation](../../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
 <!-- referenced-by:end -->

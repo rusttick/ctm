@@ -19,6 +19,24 @@ ISO 15530-3 uses calibrated workpieces of similar size and geometry to find the 
 
 Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
+### Calibration
+
+*Also: calibrations; instrument calibration; wzorcowanie*
+
+A term with several senses in the record:
+- relating the indications of an instrument or the value of a standard to a reference, with a stated uncertainty (general definition); each calibration is a link of the traceability chain [ILAC-P10](../sources/p/policy-metrological-traceability_ilac_2020.md). Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
+- finding the acquisition geometry of a CT scanner: see [geometry calibration](g.md#geometry-calibration);
+- calibrating a reference artefact, or correcting the voxel scale: see [reference object](r.md#reference-object) and [Scale correction (stage G)](../stages/G-scale-correction.md).
+
+### Calibration and measurement capability
+
+*Also: CMC; CMCs; calibration and measurement capabilities; 校正測定能力; kalibrační a měřicí schopnost*
+
+The smallest uncertainty a calibration laboratory offers its customers under normal conditions, stated on its accreditation scope as an expanded uncertainty at about 95 %; a certificate may not state less. [ILAC-P14](../sources/p/policy-uncertainty-calibration_ilac_2020.md)
+National metrology institutes list theirs in the BIPM key comparison database. [ILAC-P10](../sources/p/policy-metrological-traceability_ilac_2020.md)
+
+Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
+
 ### Calibration certificate
 
 *Also: calibration certificates; certificat d'étalonnage; certificado de calibração*
@@ -27,6 +45,15 @@ A document from a calibration laboratory giving calibration results with their u
 French company metrology separates it from the verification report, which states only whether an instrument conforms. [FD X07-012](../sources/f/fd-x07-012-calibration-certificate-measuring-means_afnor_1995.md) [NF X07-011](../sources/n/nf-x07-011-verification-report-measuring-means_afnor_1994.md)
 
 Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
+
+### Calibration hierarchy
+
+*Also: traceability chain; traceability chains; calibration chain*
+
+The sequence of calibrations from a reference, such as the realisation of an SI unit, down to the final measuring system, each link adding its uncertainty. (general definition)
+The VIM defines the traceability chain beside metrological traceability. [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
+
+Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 
 ### Canny edge detector
 
@@ -152,6 +179,14 @@ Zarr version 3 can pack many chunks into one stored object (a shard). [Zarr v3 s
 
 Main article: [Chunked array stores: Zarr, OME-Zarr and N5](../topics/ct-data-formats/chunked-array-stores.md)
 
+### CIPM MRA
+
+*Also: KCDB; BIPM KCDB; key comparison database*
+
+The international arrangement under which the calibration services of national metrology institutes, with their capabilities, are listed in the BIPM key comparison database (KCDB) and supported by key comparisons. [ILAC-P10](../sources/p/policy-metrological-traceability_ilac_2020.md) [CIPM MRA-G-11](../sources/m/measurement-comparisons-cipm-mra-g-11_bipm_2025.md)
+
+Main article: [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+
 ### Cloud of points check
 
 *Also: COPS; cloud of points*
@@ -266,6 +301,15 @@ For segmentation it keeps, per pixel, every class above a threshold fixed on the
 
 Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
 
+### Conformance probability
+
+*Also: probability of conformity; probability of conformance; conformance probabilities; probabilità di conformità; probabilidad de conformidad; вероятность соответствия; 合格概率*
+
+The probability, given a measured value and its uncertainty, that the true value of the item lies within the tolerance. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
+Some decision rules accept an item when it reaches a set value, such as 95 %. [ACCREDIA DT-10-DT](../sources/d/decision-rules-calibration-dt-10-dt_accredia_2021.md)
+
+Main article: [Decision rules and the risk of wrong decisions](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
+
 ### Conformance testing
 
 *Also: conformance test; conformance tests; conformance checking*
@@ -276,7 +320,7 @@ Main article: [Testing PMI in CAD software and exchange files](../topics/cad-and
 
 ### Conformity assessment
 
-*Also: conformity; conformance; statement of conformity; statements of conformity; conformity statement; Konformitätsaussage; déclaration de conformité*
+*Also: conformity; conformance; statement of conformity; statements of conformity; conformity statement; Konformitätsaussage; déclaration de conformité; výrok o shodě; 符合性声明; 適合性の表明; 적합성 진술; stwierdzenie zgodności; dichiarazione di conformità*
 
 Deciding whether an item meets its specified requirements, such as a tolerance, when the measurement has an uncertainty.
 JCGM 106 treats it with probability distributions for the measured quantity. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
@@ -328,7 +372,7 @@ Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignm
 
 ### Consumer's risk
 
-*Also: consumer risk; consumer's risks*
+*Also: consumer risk; consumer's risks; riesgo del consumidor*
 
 The probability that a nonconforming item is accepted. (general definition)
 JCGM 106 separates the specific risk for one item from the global risk over a population. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
@@ -410,6 +454,14 @@ Detector blur correlates the noise of projections, and reconstruction correlates
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Correlation
+
+*Also: correlated inputs; correlated input quantities; shared effects; 相関*
+
+A statistical dependence between quantities; in an uncertainty evaluation, inputs that share an effect are correlated and their covariances enter the propagation. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md) [GUM-6](../sources/g/gum-part6-measurement-models_jcgm_2020.md)
+
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
+
 ### Correlation uncertainty
 
 *Also: niepewność korelacji*
@@ -438,7 +490,7 @@ Main article: [Uncertainty of a registration](../stages/registration-uncertainty
 
 ### Coverage factor
 
-*Also: coverage factor k*
+*Also: coverage factor k; коэффициент охвата; 包含係数; fator de abrangência; factor de cobertura*
 
 The number by which a combined standard uncertainty is multiplied to give an expanded uncertainty; the GUM chooses it from the effective degrees of freedom. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 CT budgets in the record use k = 2. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
@@ -447,7 +499,7 @@ Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and
 
 ### Coverage interval
 
-*Also: coverage intervals; coverage probability; coverage region; coverage regions; hyper-ellipsoidal coverage region*
+*Also: coverage intervals; coverage probability; coverage region; coverage regions; hyper-ellipsoidal coverage region; shortest coverage interval; интервал охвата; Überdeckungswahrscheinlichkeit; probabilidade de abrangência*
 
 An interval that contains the value of a quantity with a stated probability. (general definition)
 D-SI can state uncertainty as a coverage interval with standard uncertainty, bounds and probability, and as hyper-ellipsoidal coverage regions for vectors. [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md)

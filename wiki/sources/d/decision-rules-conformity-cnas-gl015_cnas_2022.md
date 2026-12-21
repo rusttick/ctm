@@ -43,4 +43,5 @@
 - [Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards information platform, 202](../c/chinese-gps-uncertainty-decision-standards_sac.md)
 - [CNAS-TRL-010:2019 测量不确定度在符合性判定中的应用 (CNAS technical report)](../u/uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md)
 - [KOLAS-G-002 의사결정 규칙 및 적합성 진술에 관한 지침](decision-rules-conformity-kolas-g-002_kats_2020.md)
+- [National adoptions and guidance on uncertainty and conformity](../../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
 <!-- referenced-by:end -->

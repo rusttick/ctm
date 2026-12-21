@@ -41,6 +41,7 @@ Alvarado Retana, W. M.; Salazar Lozano, M. Á.; Salazar Butzmann, S. G.; Butzman
 ## Referenced by
 
 - [Glossary: M](../../glossary/m.md)
+- [Measurement system analysis and capability](../../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
 - [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)

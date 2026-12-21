@@ -31,5 +31,5 @@ ISO 13528:2022 Statistical methods for use in proficiency testing by interlabora
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 <!-- referenced-by:end -->

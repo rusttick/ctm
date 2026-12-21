@@ -44,6 +44,7 @@ Endress+Hauser Sicherheitstechnik (EHS) (2016). Leitfaden für Erstbemusterungen
 - [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: P](../../glossary/p.md)
+- [Measurement system analysis and capability](../../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
 - [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)

@@ -28,6 +28,14 @@ One variant derives the weights from a noise model. [Drees et al. 2022](../sourc
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 
+### Random-effects model
+
+*Also: random-effects models; random effects; laboratory effect; laboratory effects; DerSimonian–Laird; DerSimonian-Laird*
+
+A statistical model in which each laboratory's result carries its own random bias around a common value, so that results that disagree can still be combined. [Possolo et al. 2021](../sources/d/decision-tree-key-comparisons_possolo_2021.md) [Chunovkina et al. 2013](../sources/i/inconsistent-key-comparison-data_chunovkina_2013.md)
+
+Main article: [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+
 ### RANSAC
 
 *Also: random sample consensus*
@@ -62,6 +70,15 @@ A file of voxel values only, with no description; type, dimensions, byte order a
 ImageJ's raw import asks for exactly these. [Ferreira & Rasband 2012](../sources/i/imagej-user-guide_ferreira_2012.md)
 
 Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
+
+### Rectangular distribution
+
+*Also: rectangular distributions; uniform distribution; uniform distributions*
+
+A distribution in which every value between two limits is equally likely. (general definition)
+The GUM uses it for Type B evaluations; a ±1/2 pixel rectangular uncertainty gives about 0.29 pixel. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md) [GUM-5](../sources/g/gum-part5-examples_jcgm_2026.md)
+
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 
 ### Reference defect
 
@@ -175,6 +192,14 @@ The closeness of results when the same measurement is repeated with the same pro
 CT uncertainty budgets carry it as a term of its own. [Jiménez et al. 2017](../sources/e/experimental-uncertainty-3d-complex-geometry-ct_jimenez_2017.md)
 
 Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
+
+### Reproducibility
+
+*Also: reproducibility conditions*
+
+A term with several senses in the record:
+- in the VIM and ISO 5725 sense, the precision of results under changed, stated conditions such as other laboratories, operators or instruments [Plant & Hanisch 2018](../sources/r/reproducibility-metrology-perspective_plant_2018.md) [ISO 5725 series](../sources/i/iso-5725-accuracy-trueness-precision_iso.md). Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+- in computing, obtaining the same result again from the same data and code, up to [bitwise reproducibility](b.md#bitwise-reproducibility): see [Reproducibility and archival](../topics/reproducibility-and-archival/README.md).
 
 ### Reprojection error
 

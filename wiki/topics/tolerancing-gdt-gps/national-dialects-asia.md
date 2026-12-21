@@ -128,6 +128,7 @@ A drawing from these countries must be read against the national edition it cite
 ## Referenced by
 
 - [Legacy editions on old drawings](legacy-tolerancing-editions.md)
+- [National adoptions and guidance on uncertainty and conformity](../uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
 - [National dialects: Europe and the Americas](national-dialects-europe-and-americas.md)
 - [National practice for model-based definition](../cad-and-pmi-inputs/national-mbd-practice.md)
 - [Tolerancing: GD&T and GPS](README.md)

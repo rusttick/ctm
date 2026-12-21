@@ -38,7 +38,9 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
 - [Reports of laboratories and inspection bodies](../../topics/report-formats/laboratory-and-inspection-body-reports.md)
+- [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 - [Towards fully automated metrological traceability in process monitoring: a demonstrator approach highlighting the benefits of Digital Calibration Certificates (DCCs)](../a/automated-traceability-process-monitoring-dcc_brunner_2026.md)
 <!-- referenced-by:end -->
