@@ -35,6 +35,10 @@ Moore, J.; Allan, C.; Besson, S.; Burel, J.-M.; Diel, E.; Gault, D.; Kozlowski, 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Chunked array stores: Zarr, OME-Zarr and N5](../../topics/ct-data-formats/chunked-array-stores.md)
+- [Glossary: M](../../glossary/m.md)
 - [Next-generation file format (NGFF) specifications, version 0.5 (OME-Zarr)](ome-ngff-specification-0-5_ngff_2025.md)
 - [OME-TIFF specification, and OME data model schema 2016-06 (ome.xsd)](ome-tiff-specification_ome_2025.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
 <!-- referenced-by:end -->

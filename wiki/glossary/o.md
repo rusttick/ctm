@@ -10,6 +10,14 @@ A reference model for digital archives, with functions such as ingest, archival 
 
 Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 
+### Object-to-detector distance
+
+*Also: ODD; object–detector distance; rotation-centre-to-detector distance*
+
+The distance from the rotation axis on which the part sits to the detector. (general definition)
+
+Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
 ### Obstructive body
 
 *Also: obstructing body; obstructive bodies*
@@ -35,6 +43,22 @@ A tolerance zone built by offsetting the nominal boundary outwards and inwards; 
 
 Main article: [Formal semantics and proposed tolerancing languages](../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
 
+### OME-TIFF
+
+*Also: OME-XML*
+
+TIFF or BigTIFF with an XML metadata document, including physical voxel sizes and units, in the description tag of the first image. [OME-TIFF specification](../sources/o/ome-tiff-specification_ome_2025.md)
+
+Main article: [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff-stacks.md)
+
+### OME-Zarr
+
+*Also: OME-NGFF; NGFF; next-generation file format*
+
+A layout on Zarr for images, with axes and units, a scale and offset per resolution level, and label images. [OME-NGFF 0.5](../sources/o/ome-ngff-specification-0-5_ngff_2025.md)
+
+Main article: [Chunked array stores: Zarr, OME-Zarr and N5](../topics/ct-data-formats/chunked-array-stores.md)
+
 ### One-sided fit
 
 *Also: one-sided fitting; one-sided minimax; two-sided fit; two-sided minimax*
@@ -43,6 +67,24 @@ A fit in which the ideal element must stay on one side of all points, outside or
 Inscribed and circumscribed fits are one-sided. [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md)
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Ontology
+
+*Also: ontologies; OWL; OWL 2; application ontology*
+
+A formal vocabulary of classes and relations that lets a program check and link data. (general definition)
+One CT metadata schema was turned into an ontology with forms generated from it. [Kirchner et al. 2026](../sources/n/nano-ct-ontology-eln_kirchner_2026.md)
+
+Main article: [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md)
+
+### OPC UA
+
+*Also: OPC Unified Architecture*
+
+An industrial communication standard with information models for machines and their data. (general definition)
+A German NDT committee paper proposes it for inspection orders and results, beside DICONDE for raw data. [Vrana & DGZfP Subcommittee Interfaces 2020](../sources/n/nde-4-0-digital-twin-interfaces_vrana_2020.md)
+
+Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
 ### Operator self-verification
 

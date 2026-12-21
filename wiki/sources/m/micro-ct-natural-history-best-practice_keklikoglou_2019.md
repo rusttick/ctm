@@ -37,5 +37,9 @@ Keklikoglou, K.; Faulwetter, S.; Chatzinikolaou, E.; Wils, P.; Brecko, J.; Kvač
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
 <!-- referenced-by:end -->

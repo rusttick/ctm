@@ -168,6 +168,7 @@ Details are on [Provenance and integrity of result records](result-record-proven
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md)
+- [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Formats for result records](result-record-formats.md)

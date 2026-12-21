@@ -35,6 +35,8 @@ Library of Congress (2025). Recommended Formats Statement 2025–2026. Washingto
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
 - [LAS (LASer) File Format, Version 1.4 (format description fdd000418, last significant update 2020-01-30, draft status full)](../l/loc-las-1-4-format-description_loc.md)
 - [STEP-file, ISO 10303-21 (format description fdd000448, last significant update 2026-07-30, draft status preliminary)](../l/loc-step-file-format-description_loc.md)
 <!-- referenced-by:end -->

@@ -11,6 +11,15 @@ In laser powder-bed-fused titanium it overlapped with gas pores in every single 
 
 Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
 
+### Laminography
+
+*Also: computed laminography; tilted-axis laminography*
+
+A scan in which the rotation axis is tilted away from perpendicular to the beam. (general definition)
+Vector geometries can describe it directly. [van Aarle et al. 2016](../sources/a/astra-toolbox-fast-flexible_vanaarle_2016.md)
+
+Main article: [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
+
 ### Laser powder bed fusion
 
 *Also: L-PBF; LPBF; PBF-LB/M; laser powder-bed fusion; laser powder-bed-fused; selective laser melting; SLM; DMLS*
@@ -164,6 +173,24 @@ On a binary volume, the size of the largest sphere that fits inside the object a
 
 Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 
+### Lossless compression
+
+*Also: lossless; lossless codec; lossless codecs; compressão sem perdas*
+
+Compression from which the original data can be restored bit for bit. (general definition)
+One thesis argues CT projections must be stored losslessly, because any loss propagates into the reconstruction. [Sanches 2001](../sources/l/lossless-compression-ct-projections-wavelet_sanches_2001.md)
+
+Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
+
+### Lossy compression
+
+*Also: lossy; lossy codec; lossy codecs; quantisation; error-bounded compression*
+
+Compression that discards some information to save space, so the restored data differ from the original. (general definition)
+Several registered HDF5 filters are lossy or quantising. [HDF5 filter registry](../sources/h/hdf5-registered-filter-plugins_hdfgroup_2026.md)
+
+Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
+
 ### Lot
 
 *Also: lots; batch; batches; production lot; pilot lot; first industrial lot; installation series; опытная партия; первая промышленная партия; установочная серия*
@@ -180,3 +207,11 @@ Main article: [Per-cavity, per-tool and per-site practice](../topics/first-artic
 The aerospace standard series EN 9300 for long-term archiving and retrieval of 3D CAD, PMI and product data, with parts for explicit geometry, graphic PMI and semantic PMI. [EN 9300a](../sources/e/en-9300-lotar_asd_2024.md) [EN 9300b](../sources/l/lotar-en9300-series_asd_2026.md)
 
 Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
+
+### LZ4
+
+*Also: LZ4HC; LZ4 frame*
+
+A fast lossless compression format of literals and match copies with no entropy coder, in blocks and frames. [LZ4 format description](../sources/l/lz4-frame-format_collet_2020.md)
+
+Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)

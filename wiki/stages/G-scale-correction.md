@@ -147,6 +147,7 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
 ## Referenced by
 
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
+- [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Geometry calibration (stage C)](C-geometry-calibration.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: G](../glossary/g.md)
@@ -159,4 +160,5 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Scan planning (stage A)](A-scan-planning.md)
+- [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

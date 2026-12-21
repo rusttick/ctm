@@ -39,6 +39,9 @@ Könnecke, M.; Akeroyd, F.A.; Bernstein, H.J.; Brewster, A.S.; Campbell, S.I.; C
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Glossary: N](../../glossary/n.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 - [NXtomo (X-ray or neutron tomography raw data) and NXtomoproc (tomography reconstruction result) application definitions](nxtomo-application-definition_niac_2026.md)
 - [NXtomomill](../../software/nxtomomill.md)
 - [Overcoming the data processing challenges of unifying tomography techniques at ESRF. J. Phys.: Conf](nxtomo-esrf-tomography-processing_payno_2022.md)

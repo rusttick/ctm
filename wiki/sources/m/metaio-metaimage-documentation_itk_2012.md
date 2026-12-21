@@ -37,5 +37,9 @@ Insight Software Consortium (n.d., archived ITK wiki). ITK/MetaIO/Documentation 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: M](../../glossary/m.md)
+- [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

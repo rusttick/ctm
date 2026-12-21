@@ -37,6 +37,9 @@ Blosc Development Team (2026). Blosc/Blosc2 Chunk Format (README_CHUNK_FORMAT.rs
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: S](../../glossary/s.md)
 - [hdf5plugin](../../software/hdf5plugin.md)
 - [JPEG XL Image Coding System (format description fdd000536, last significant update 2023-01-10, draft status preliminary)](../l/loc-jpeg-xl-format-description_loc.md)
 <!-- referenced-by:end -->

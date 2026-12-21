@@ -27,5 +27,5 @@ ASTM E3147-25 Standard Practice for Evaluating DICONDE Interoperability of Nonde
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 <!-- referenced-by:end -->

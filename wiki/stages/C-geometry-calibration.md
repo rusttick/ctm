@@ -165,10 +165,13 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 ## Referenced by
 
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
+- [CT data formats and metadata](../topics/ct-data-formats/README.md)
+- [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: G](../glossary/g.md)
+- [Glossary: O](../glossary/o.md)
 - [Glossary: P](../glossary/p.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: V](../glossary/v.md)

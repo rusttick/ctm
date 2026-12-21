@@ -35,7 +35,10 @@ JIS B 9442:2019 3Dモデル用FAVフォーマットの仕様 (Specification of F
 ## Referenced by
 
 - [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [National standards for NDT image data](../../topics/ct-data-formats/national-nde-data-standards.md)
 - [Product definition for additive manufacturing](../../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Segmentation (stage J)](../../stages/J-segmentation.md)
 - [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

@@ -35,6 +35,8 @@ ASTM E2339-21 Standard Practice for Digital Imaging and Communication in Nondest
 - [ASTM E3267-21 — Standard Guide for Building Information Models and Archiving for Digital Imaging and Communication in Nondestructive Evaluation (DICONDE)](astm-e3267-diconde-bim-archiving-guide_astm_2021.md)
 - [CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format model; German edition DIN-Fachbericht 89:2000 Zerstörungsfreie Prüfung — Modell für e](../c/cen-cr-13935-generic-nde-data-format_cen_2000.md)
 - [DICOM PS3 2026d — Digital Imaging and Communications in Medicine, Parts 1–22 (notably PS3.3 Information Object Definitions, PS3.5 Data Structures and Encoding, PS3.6 Data Dictionary, PS3.10 Media Storage and File Format, PS3.16 Content Mapping Resource)](../d/dicom-ps3_nema_2026.md)
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 - [DIN/TS 25498 — Non destructive testing — Digital Imaging and Communication in non destructive testing (DICONDE) including workflow and data management (German project title: Zerstörungsfreie Prüfung — Datenformate, per search snippets)](../d/din-ts-25498-diconde-workflow-data-management_din_draft.md)
 - [GB/T 30821-2014 — 无损检测 数字图像处理与通信 (Non-destructive testing — Practice for digital imaging and communication)](../g/gbt-30821-ndt-digital-imaging-communication_sac_2014.md)
+- [Glossary: D](../../glossary/d.md)
 <!-- referenced-by:end -->

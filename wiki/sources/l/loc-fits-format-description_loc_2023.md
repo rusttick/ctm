@@ -33,5 +33,5 @@ Library of Congress (2023). Flexible Image Transport System (FITS), Version 3.0.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
 <!-- referenced-by:end -->

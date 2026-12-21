@@ -55,6 +55,15 @@ A phased method for planning a new product and its production, from product need
 
 Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
 
+### Affine transform
+
+*Also: affine transformation; affine mapping; affine mappings; qform; sform*
+
+A linear mapping plus a shift; for a volume, it turns voxel indices into positions in space, including spacing, rotation and origin. (general definition)
+NIfTI stores two, with codes naming their frames. [Cox 2004](../sources/n/nifti-1-data-format_cox_2004.md)
+
+Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
+
 ### Aleatoric uncertainty
 
 *Also: aleatoric; heteroscedastic aleatoric uncertainty*
@@ -173,7 +182,7 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
 ### Asset administration shell
 
-*Also: AAS; asset administration shells; AAS submodel; submodel template*
+*Also: AAS; asset administration shells; AAS submodel; submodel template; Verwaltungsschale*
 
 A standard digital description of an industrial asset, made of submodels for different kinds of data. (general definition)
 One submodel template holds quality-control data for machining: feature definitions with tolerances and, per measurement, the actual value and an in- or out-of-specification result. [IDTA 02049](../sources/i/idta-02049-quality-control-machining_idta_2025.md)

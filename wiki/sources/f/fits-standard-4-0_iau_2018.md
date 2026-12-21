@@ -36,5 +36,13 @@ IAU FITS Working Group (2016; language-edited 2018). Definition of the Flexible 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
 - [Flexible Image Transport System (FITS), Version 3.0](../l/loc-fits-format-description_loc_2023.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: W](../../glossary/w.md)
+- [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

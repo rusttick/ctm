@@ -40,5 +40,8 @@ Deutsch, L. P. (1996). DEFLATE Compressed Data Format Specification version 1.3.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: D](../../glossary/d.md)
 <!-- referenced-by:end -->

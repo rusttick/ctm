@@ -36,5 +36,6 @@ Cheng, A.; Henderson, R.; Mastronarde, D.; Ludtke, S.J.; Schoenmakers, R.H.M.; S
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

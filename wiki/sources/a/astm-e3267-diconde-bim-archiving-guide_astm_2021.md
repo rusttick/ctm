@@ -28,5 +28,7 @@ ASTM E3267-21 Standard Guide for Building Information Models and Archiving for D
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
+- [National standards for NDT image data](../../topics/ct-data-formats/national-nde-data-standards.md)
 <!-- referenced-by:end -->

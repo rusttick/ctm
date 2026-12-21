@@ -88,6 +88,15 @@ Slow movement of the focal spot and the manipulator during a scan as the system 
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
+### TIFF
+
+*Also: Tagged Image File Format; TIFF stack; TIFF stacks; ImageDescription; ImageDescription tag*
+
+An image file format of tagged images; a CT data set often comes as a stack of TIFF images, one per projection or slice. (general definition)
+Classic TIFF uses 32-bit offsets, which limits a file to 4 GB. [Library of Congress: BigTIFF](../sources/b/bigtiff-format-description_loc_2024.md)
+
+Main article: [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff-stacks.md)
+
 ### Time stamp
 
 *Also: time stamps; time-stamp; time-stamps; timestamp; timestamps; trusted time stamp; time-stamping authority; TSA*
@@ -181,6 +190,14 @@ The path of the source and detector relative to the part during a scan; a circle
 Recent methods choose trajectories by data completeness and by penalising rays through long material paths. [Schneider et al. 2026](../sources/g/gradient-trajectory-optimisation-sparse-view-cbct_schneider_2026.md)
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
+### Transfer syntax
+
+*Also: transfer syntaxes; transfer syntax UID; 传输语法*
+
+The rule a DICOM file names in its header for encoding what follows: byte order, implicit or explicit value representation, and any compression. [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md)
+
+Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
 ### Transition band
 

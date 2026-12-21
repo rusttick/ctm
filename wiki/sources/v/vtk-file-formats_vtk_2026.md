@@ -36,4 +36,8 @@ VTK Developers (2026). VTK File Formats: Simple Legacy Formats; XML File Formats
 ## Referenced by
 
 - [DEFLATE Compressed Data Format Specification version 1.3](../d/deflate-compressed-data-format_deutsch_1996.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

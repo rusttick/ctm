@@ -25,6 +25,8 @@ Not yet written.
 - [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
+- [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Registration (stage L)](../stages/L-registration.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)

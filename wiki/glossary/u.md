@@ -33,6 +33,15 @@ A profile tolerance zone not centred on the exact surface; ISO writes UZ with a 
 
 Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
+### Unique identifier
+
+*Also: UID; UIDs; DICOM UID; SOP instance UID; Frame of Reference UID*
+
+A globally unique dotted number that DICOM gives each study, series, object and frame of reference, so files can refer to each other. (general definition)
+In DICONDE the identifiers make each inspection traceable. [Jacob et al. 2023](../sources/d/diconde-ndt-data-exchange_jacob_2023.md)
+
+Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
+
 ### Unsigned distance field
 
 *Also: UDF; unsigned distance function*

@@ -37,4 +37,6 @@ Open Microscopy Environment (2025). OME-TIFF specification, and OME data model s
 ## Referenced by
 
 - [Bio-Formats](../../software/bio-formats.md)
+- [Glossary: O](../../glossary/o.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
 <!-- referenced-by:end -->

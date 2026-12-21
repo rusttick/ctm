@@ -26,5 +26,5 @@ ASTM E2738 Standard Practice for Digital Imaging and Communication in Nondestruc
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 <!-- referenced-by:end -->

@@ -283,7 +283,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 11. Topic: first article inspection (13 pages, 53 glossary entries)
 - [x] 12. Topic: tolerancing, GD&T and GPS (16 pages, 39 glossary entries)
 - [x] 13. Topic: CAD and PMI inputs (17 pages, 52 glossary entries)
-- [ ] 14–22. The other nine topic folders, in the order of the table in § 3.2
+- [x] 14. Topic: CT data formats and metadata (13 pages, 52 glossary entries)
+- [ ] 15–22. The other eight topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -349,3 +350,8 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - JIS B 0060 parts 1–2: the series entry says established October 2015; kanada_2017 says published June 2015.
   - AP203 and AP214 are in the P0-03 scope but have no entries of their own.
   - `overviews/P0.md` § 2 cites the short key "lipman_2015", which matches two P0-03 entries.
+- Run 14 (CT data formats):
+  - `areas/P0-04/digest.md` topic 8 still says the DEFLATE RFC was excluded; the user decision of 2026-11-10 and the entry have it included.
+  - Two facts appear only in the digest's open questions, not in the entries: the RTK detector origin and the CTSimU image origin.
+  - Sun 2014: cited as volume 36(2); the page footers print 2013, vol. 35, no. 2.
+  - Licence mismatches noted in entries: Zarr v3 (CC-BY-3.0 vs 4.0), the PMDco paper, McGuiness 2026.

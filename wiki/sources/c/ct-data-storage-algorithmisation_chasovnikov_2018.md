@@ -35,5 +35,8 @@ Chasovnikov, K. V.; Popov, A. S. (supervisor Obkhodsky, A. V.) (2018). Алго�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [National standards for NDT image data](../../topics/ct-data-formats/national-nde-data-standards.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
 <!-- referenced-by:end -->

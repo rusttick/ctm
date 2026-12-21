@@ -71,3 +71,11 @@ For a point and a closed surface, how many times the surface wraps around the po
 A generalised form gives a robust inside-or-outside answer for meshes with holes or self-intersections and for point clouds. [Barill et al. 2018](../sources/f/fast-winding-numbers-soups-clouds_barill_2018.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### World coordinate system
+
+*Also: WCS; world coordinates; CRPIX; CRVAL; CDELT*
+
+A set of header keywords that maps pixel indices to physical coordinates through a reference pixel, its value and a scale or matrix. [FITS 4.0](../sources/f/fits-standard-4-0_iau_2018.md)
+
+Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)

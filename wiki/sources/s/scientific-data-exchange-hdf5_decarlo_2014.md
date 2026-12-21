@@ -41,8 +41,15 @@ De Carlo, F.; Gürsoy, D.; Marone, F.; Rivers, M.; Parkinson, D.Y.; Khan, F.; Sc
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: S](../../glossary/s.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 - [OME-TIFF specification, and OME data model schema 2016-06 (ome.xsd)](../o/ome-tiff-specification_ome_2025.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
 - [The role of networks to overcome large-scale challenges in tomography: The non-clinical tomography users research network](../t/tomography-users-research-network_gignac_2024.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
 - [TIGRE v3: Efficient and easy to use iterative computed tomographic reconstruction toolbox for real datasets](../t/tigre-v3-iterative-toolbox_biguri_2025.md)
 - [TomoBank: a tomographic data repository for computational x-ray science](../t/tomobank-tomographic-data-repository_decarlo_2018.md)
 - [tomopy](../../software/tomopy.md)

@@ -39,5 +39,9 @@ Der Sarkissian, H.; Lucka, F.; van Eijnatten, M.; Colacicco, G.; Coban, S.B.; Ba
 ## Referenced by
 
 - [2DeteCT — A large 2D expandable, trainable, experimental Computed Tomography dataset for machine learning](../0-9/2detect-ct-dataset-machine-learning_kiss_2023.md)
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Fast and flexible X-ray tomography using the ASTRA toolbox](../a/astra-toolbox-fast-flexible_vanaarle_2016.md)
+- [Glossary: B](../../glossary/b.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
 <!-- referenced-by:end -->

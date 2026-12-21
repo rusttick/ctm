@@ -36,6 +36,7 @@ Library of Congress (2025). Sustainability of Digital Formats: Planning for Libr
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
 - [File format selection (Expertises – file format – sélection)](../c/cines-format-selection_cines.md)
 - [Flexible Image Transport System (FITS), Version 3.0](../l/loc-fits-format-description_loc_2023.md)
 - [GZIP (format description fdd000599, last significant update 2024-01-30, draft status preliminary)](../l/loc-gzip-format-description_loc.md)

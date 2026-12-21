@@ -44,8 +44,13 @@ WIPANO CTSimU Project (2023). CTSimU Scenario Descriptions — a data format spe
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
 - [CTSimU toolbox](../../software/ctsimu-toolbox.md)
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: J](../../glossary/j.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

@@ -98,7 +98,7 @@ Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
 ### Persistent identifier
 
-*Also: persistent identifiers; PID; QPId; QPid; QIF persistent identifier*
+*Also: persistent identifiers; PID; QPId; QPid; QIF persistent identifier; DOI; digital object identifier*
 
 An identifier that stays the same for an item across files and versions. (general definition)
 QIF links results to their characteristic definitions across files with such identifiers, which QIF 4.0 calls UUIDs. [Dimensional Metrology Standards Consortium 2018b](../sources/q/qif3-results-statistics-schema_dmsc_2018.md) [Dimensional Metrology Standards Consortium 2023](../sources/q/qif-4-0-draft_dmsc_2024.md)
@@ -327,6 +327,15 @@ An edge-detection filter; a 3D version can find surfaces and material interfaces
 [Busch & Hausotte 2022](../sources/e/edge-detection-surface-determination-ct_busch_2022.md)
 
 Main article: [Multi-material interfaces](../stages/multi-material-interfaces.md)
+
+### Private tag
+
+*Also: private tags; private group; private attribute; private dictionary*
+
+A DICOM attribute in an odd-numbered group that a writer defines for content the standard lacks; readers that do not know it ignore it. (general definition)
+One pipeline published its private dictionary with the files. [Song 2026](../sources/h/heritage-ct-dicom-pipeline_song_2026.md)
+
+Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
 ### Probabilistic marching cubes
 

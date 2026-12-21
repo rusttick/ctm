@@ -32,5 +32,7 @@ Library of Congress (2012). NetCDF-4 (Network Common Data Form, version 4). Sust
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 - [Recommended Formats Statement 2025–2026](../r/recommended-formats-statement_loc_2025.md)
 <!-- referenced-by:end -->

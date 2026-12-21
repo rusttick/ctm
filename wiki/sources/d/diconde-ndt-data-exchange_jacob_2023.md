@@ -36,5 +36,8 @@ Jacob, G.; Tuppatsch, J.-P.; Rodeck, R.; Raddatz, F.; Wende, G. (2023). Using DI
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: U](../../glossary/u.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

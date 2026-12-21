@@ -37,6 +37,12 @@ NeXus International Advisory Committee (2026). NXtomo (X-ray or neutron tomograp
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
+- [Glossary: N](../../glossary/n.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 - [NeXus base classes NXsource, NXattenuator, NXfilter, NXdetector, NXtransformations](nexus-base-classes_niac_2026.md)
 - [NXtomomill](../../software/nxtomomill.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

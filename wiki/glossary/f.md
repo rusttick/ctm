@@ -11,6 +11,15 @@ Design and process FMEAs are elements of production part approval. [Hermans & Li
 
 Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
 
+### FAIR data principles
+
+*Also: FAIR principles; FAIR data; findable, accessible, interoperable, reusable*
+
+Principles that data be findable, accessible, interoperable and reusable. (general definition)
+A network of CT users works on persistent identifiers and metadata standards to that end. [Gignac et al. 2024](../sources/t/tomography-users-research-network_gignac_2024.md)
+
+Main article: [Archiving CT data](../topics/ct-data-formats/ct-data-archival.md)
+
 ### Fatigue
 
 *Also: fatigue life; fatigue strength; high-cycle fatigue; HCF; cyclic strength*
@@ -117,6 +126,14 @@ The share of the volume around a grid node that a voxelised structure fills; one
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### Filter pipeline
+
+*Also: HDF5 filter; HDF5 filters; filter id; filter ids; HDF5 filter plugin*
+
+The ordered list of filters, such as compression, that HDF5 applies to each chunk; the file stores only numeric filter ids and their parameters. [HDF5 filter registry](../sources/h/hdf5-registered-filter-plugins_hdfgroup_2026.md)
+
+Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
+
 ### Filtered back-projection
 
 *Also: FBP; filtered backprojection; filtered back-projections*
@@ -159,9 +176,17 @@ Checking the first and last parts made after a job set-up; automotive practice d
 
 Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
 
+### FITS
+
+*Also: Flexible Image Transport System; BITPIX*
+
+The astronomy format of ASCII keyword headers and big-endian binary arrays, with world coordinates, value scaling and a rule that valid files stay valid. [FITS 4.0](../sources/f/fits-standard-4-0_iau_2018.md)
+
+Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
+
 ### Flat-field correction
 
-*Also: flat field; flat fields; flat-field; gain correction; gain-offset correction; two-point flat field; blank scan; white field; Hellfeld- und Dunkelbildkorrektur; correction de champ plat*
+*Also: flat field; flat fields; flat-field; gain correction; gain-offset correction; two-point flat field; blank scan; white field; Hellfeld- und Dunkelbildkorrektur; correction de champ plat; 增益校正*
 
 Division of each projection by an image taken without the object (the flat field or blank scan), after subtracting the dark field, so that differences between pixels cancel.
 The two-point form assumes a straight-line response per pixel; extensions fit a full response curve. [Croton et al. 2018](../sources/p/pixelwise-response-correction-ring-artifact_croton_2018.md) [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)

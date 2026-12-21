@@ -21,7 +21,7 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
 ### Bad pixel
 
-*Also: bad pixels; dead pixel; defective pixel; defective pixels; bad-pixel correction*
+*Also: bad pixels; dead pixel; defective pixel; defective pixels; bad-pixel correction; 坏像素校正*
 
 A detector pixel whose response is faulty or missing.
 Bad-pixel correction is part of the detector calibration, with dark and gain correction, that one practice paper places before the original image is stored. [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)
@@ -151,6 +151,14 @@ The CT guideline VDI/VDE 2630-2.1 adds an uncorrected systematic deviation to th
 
 Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
+### BigTIFF
+
+*Also: Big TIFF*
+
+The 64-bit-offset variant of TIFF for files beyond 4 GB: header version 43 instead of 42 and larger directory entries. [Library of Congress: BigTIFF](../sources/b/bigtiff-format-description_loc_2024.md)
+
+Main article: [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff-stacks.md)
+
 ### Bilateral filter
 
 *Also: bilateral; bilateral filtering*
@@ -185,6 +193,24 @@ Turning a grey or colour image into black and white, as a first step in reading 
 
 Main article: [Extracting requirements from drawings](../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 
+### Binning
+
+*Also: hardware binning; pixel binning*
+
+Adding the signals of neighbouring detector pixels into one larger pixel. (general definition)
+One data set used 2×2 binning for an effective pixel of 149.6 µm. [Der Sarkissian et al. 2019](../sources/c/cone-beam-ct-walnut-data-collection_dersarkissian_2019.md)
+
+Main article: [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md)
+
+### Bit depth
+
+*Also: bits allocated; bits stored; bit-depth conversion*
+
+The number of bits used per stored value, for example 8, 16 or 32. (general definition)
+A practice paper asks that the original radiograph be kept at full bit depth. [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)
+
+Main article: [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
+
 ### Bitwise reproducibility
 
 *Also: bit-wise reproducibility; bitwise-reproducible; bit-identical*
@@ -211,6 +237,14 @@ A shared, append-only record kept by several parties, in which each block is bou
 One design keeps inspection records of serial-numbered parts on a permissioned ledger, with the images stored elsewhere and bound by their hash. [Hafez et al. 2026](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md)
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Blosc
+
+*Also: Blosc2; meta-compressor*
+
+A meta-compressor that splits a chunk into blocks, applies filters such as shuffle, and hands each block to an inner codec. [Blosc2 format description](../sources/b/blosc2-chunk-format_blosc_2026.md)
+
+Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
 
 ### Bootstrap
 

@@ -36,5 +36,9 @@ Jørgensen, J.S.; Ametova, E.; Burca, G.; Fardell, G.; Papoutsellis, E.; Pasca, 
 
 - [3D projection geometry (ThreeDCircularProjectionGeometry)](../r/rtk-3d-circular-geometry_rtk_2026.md)
 - [Core Imaging Library — Part II: multichannel reconstruction for dynamic and spectral tomography](core-imaging-library-part2_papoutsellis_2021.md)
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Fast and flexible X-ray tomography using the ASTRA toolbox](../a/astra-toolbox-fast-flexible_vanaarle_2016.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
 <!-- referenced-by:end -->

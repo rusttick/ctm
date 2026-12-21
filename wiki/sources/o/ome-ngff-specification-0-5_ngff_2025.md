@@ -37,5 +37,8 @@ OME-NGFF community (2025). Next-generation file format (NGFF) specifications, ve
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Chunked array stores: Zarr, OME-Zarr and N5](../../topics/ct-data-formats/chunked-array-stores.md)
+- [Glossary: O](../../glossary/o.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 - [Zarr core specification, version 3](../z/zarr-v3-core-specification_zarr_2023.md)
 <!-- referenced-by:end -->

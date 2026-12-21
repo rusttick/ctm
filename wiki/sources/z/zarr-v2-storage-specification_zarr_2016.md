@@ -37,6 +37,9 @@ Zarr Developers (2016, with later clarifications). Zarr Storage Specification Ve
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Chunked array stores: Zarr, OME-Zarr and N5](../../topics/ct-data-formats/chunked-array-stores.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
 - [DEFLATE Compressed Data Format Specification version 1.3](../d/deflate-compressed-data-format_deutsch_1996.md)
+- [Glossary: Z](../../glossary/z.md)
 - [numcodecs](../../software/numcodecs.md)
 <!-- referenced-by:end -->

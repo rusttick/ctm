@@ -36,5 +36,6 @@ De Carlo, F.; Gürsoy, D.; Ching, D. J.; Batenburg, K. J.; Ludwig, W.; Mancini, 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 <!-- referenced-by:end -->

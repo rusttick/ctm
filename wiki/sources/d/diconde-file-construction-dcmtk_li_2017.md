@@ -38,5 +38,8 @@ Li, Z.; Wang, M.; Zhang, J. (2017). 基于DCMTK的DICONDE文件构造生成 [Con
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
+- [Glossary: V](../../glossary/v.md)
+- [National standards for NDT image data](../../topics/ct-data-formats/national-nde-data-standards.md)
 - [数字射线成像中原始图像数据的定义与保存 [Definition and preservation of original digital image data in digital radiography]](../r/raw-image-data-digital-radiography_sun_2014.md)
 <!-- referenced-by:end -->

@@ -36,10 +36,14 @@ Moore, J.; Basurto-Lozada, D.; Besson, S.; et al. (2023). OME-Zarr: a cloud-opti
 ## Referenced by
 
 - [Blosc/Blosc2 Chunk Format (README_CHUNK_FORMAT.rst) and Blosc2 Contiguous Frame Format (README_CFRAME_FORMAT.rst). c-blosc2 repository, main branch, read 2026-11-09](../b/blosc2-chunk-format_blosc_2026.md)
+- [Chunked array stores: Zarr, OME-Zarr and N5](../../topics/ct-data-formats/chunked-array-stores.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
 - [N5 — file-system specification version 4.0.0 (README of the N5 API repository)](../n/n5-specification_saalfeld_2026.md)
 - [numcodecs](../../software/numcodecs.md)
 - [OME-NGFF: a next-generation file format for expanding bioimaging data-access strategies](ome-ngff-next-generation_moore_2021.md)
 - [OME-TIFF specification, and OME data model schema 2016-06 (ome.xsd)](ome-tiff-specification_ome_2025.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
 - [Segmentation (stage J)](../../stages/J-segmentation.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
 - [Zarr Storage Specification Version 2 (status: superseded by v3)](../z/zarr-v2-storage-specification_zarr_2016.md)
 <!-- referenced-by:end -->

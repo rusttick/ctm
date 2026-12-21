@@ -12,7 +12,7 @@ Main article: [Digital quality infrastructure](../topics/digital-quality-infrast
 
 ### Dark field
 
-*Also: dark fields; dark image; dark frame; offset image; offset correction; Dunkelbild*
+*Also: dark fields; dark image; dark frame; offset image; offset correction; Dunkelbild; 偏移校正*
 
 An image taken without X-rays, giving each pixel's signal with no radiation; it is subtracted before the flat-field division.
 One practice paper counts this offset correction as part of detector calibration. [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)
@@ -26,6 +26,14 @@ Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-co
 How fully a set of source positions samples the object for exact reconstruction. One paper replaces the yes-or-no Tuy test by a graded score of how well planes through a region are covered. [Schneider & Maier 2026](../sources/s/soft-tuy-completeness-projection-selection_schneider_2026.md)
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
+### Data Exchange
+
+*Also: DXfile; Scientific Data Exchange; dxchange*
+
+A simple HDF5 layout for tomography: projections, dark and white fields with their angles, mandatory units and a provenance table. [De Carlo et al. 2014](../sources/s/scientific-data-exchange-hdf5_decarlo_2014.md)
+
+Main article: [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 
 ### Data fusion
 
@@ -116,6 +124,14 @@ Several neural networks of the same design, trained from different random starts
 For regression each network can output a mean and a variance. [Lakshminarayanan et al. 2017](../sources/d/deep-ensembles-predictive-uncertainty_lakshminarayanan_2016.md)
 
 Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
+
+### DEFLATE
+
+*Also: deflate; zlib; gzip; RFC 1951*
+
+A lossless bit-stream format of literals and back-references coded with Huffman codes, used inside zlib, gzip, PNG, TIFF, HDF5, Zarr and many others. [RFC 1951](../sources/d/deflate-compressed-data-format_deutsch_1996.md)
+
+Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
 
 ### Degrees of freedom
 
@@ -263,6 +279,15 @@ Main article: [CT data formats and metadata](../topics/ct-data-formats/README.md
 A DICOM document that holds analysis results; its measurement-report template stores coded findings, numbers with coded units and regions of interest, with references to the source images. [Bridge et al. 2022](../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md)
 
 Main article: [Formats for result records](../stages/result-record-formats.md)
+
+### DICONDE
+
+*Also: Digital Imaging and Communication in Nondestructive Evaluation; DICONDE file; DICONDE files; 无损检测 数字图像处理与通信*
+
+The NDT counterpart of DICOM: the same tagged file structure and services, with NDT-specific information objects and the patient level renamed to the inspected component. [Jacob et al. 2023](../sources/d/diconde-ndt-data-exchange_jacob_2023.md)
+The ASTM practices that define it were recorded by designation and title only. [ASTM E2339-21](../sources/a/astm-e2339-diconde_astm_2021.md)
+
+Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
 ### Digital calibration certificate
 

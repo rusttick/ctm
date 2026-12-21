@@ -155,6 +155,24 @@ An algorithm for the maximum inscribed sphere at a surface point: a large sphere
 
 Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 
+### Shuffle filter
+
+*Also: shuffle; byte shuffle; bit shuffle; bitshuffle*
+
+A filter that regroups the bytes (or bits) of numbers so that similar ones sit together, which helps a following compressor. (general definition)
+Blosc offers both forms. [Blosc2 format description](../sources/b/blosc2-chunk-format_blosc_2026.md)
+
+Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
+
+### Sidecar file
+
+*Also: sidecar files; sidecar metadata; sidecar metadata files*
+
+A separate file kept next to a data file to hold metadata the data format cannot carry. (general definition)
+TIFF data often need one. [De Carlo et al. 2014](../sources/s/scientific-data-exchange-hdf5_decarlo_2014.md)
+
+Main article: [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff-stacks.md)
+
 ### Signal-response data
 
 *Also: signal response; signal-response; â versus a; a-hat versus a*
@@ -214,7 +232,7 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 
 ### Sinogram
 
-*Also: sinograms*
+*Also: sinograms; senograma*
 
 The projection data of one detector row arranged by angle, one line per view; a point in the object traces a sine curve in it. (general definition)
 

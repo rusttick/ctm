@@ -178,7 +178,9 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md)
 - [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
+- [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Flat fields and ring correction](flat-field-and-ring-correction.md)
 - [Geometry calibration (stage C)](C-geometry-calibration.md)
 - [Glossary: B](../glossary/b.md)
@@ -188,6 +190,7 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 - [Glossary: T](../glossary/t.md)
 - [Measuring resolution and noise](resolution-and-noise-measurement.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
+- [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
 - [Reconstruction (stage D)](D-reconstruction.md)
 - [Scale correction (stage G)](G-scale-correction.md)
 - [Scan planning (stage A)](A-scan-planning.md)

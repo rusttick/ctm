@@ -36,5 +36,8 @@ Collet, Y. (2013–2026). LZ4 Frame Format Description (version 1.6.5) and LZ4 B
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [Glossary: L](../../glossary/l.md)
 - [JPEG XL Image Coding System (format description fdd000536, last significant update 2023-01-10, draft status preliminary)](loc-jpeg-xl-format-description_loc.md)
 <!-- referenced-by:end -->

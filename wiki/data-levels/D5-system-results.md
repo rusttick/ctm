@@ -8,5 +8,6 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

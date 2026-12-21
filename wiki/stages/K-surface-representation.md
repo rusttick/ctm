@@ -160,6 +160,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 ## Referenced by
 
 - [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
+- [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: E](../glossary/e.md)
@@ -178,6 +179,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
+- [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Registration (stage L)](L-registration.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)

@@ -37,7 +37,9 @@ van Aarle, W.; Palenstijn, W.J.; Cant, J.; Janssens, E.; Bleichrodt, F.; Dabravo
 ## Referenced by
 
 - [ASTRA Toolbox](../../software/astra-toolbox.md)
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Glossary: L](../../glossary/l.md)
 - [Glossary: V](../../glossary/v.md)
 - [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 - [Tomosipo: fast, flexible, and convenient 3D tomography for complex scanning geometries in Python](../t/tomosipo-3d-tomography-python_hendriksen_2021.md)

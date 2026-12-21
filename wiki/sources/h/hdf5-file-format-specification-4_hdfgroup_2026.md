@@ -36,6 +36,11 @@ The HDF Group (2026). HDF5 File Format Specification Version 4.0 (for HDF5 libra
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: V](../../glossary/v.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 - [hdf5plugin](../../software/hdf5plugin.md)
 - [NetCDF-4 (Network Common Data Form, version 4)](../l/loc-netcdf-4-format-description_loc_2012.md)
 - [Registered HDF5 Filter Plugins](hdf5-registered-filter-plugins_hdfgroup_2026.md)

@@ -35,6 +35,10 @@ Miles, A.; Striebel, J.; Rzepka, N.; Maitin-Shepard, J.; Moore, J. (eds.) (2023,
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Chunked array stores: Zarr, OME-Zarr and N5](../../topics/ct-data-formats/chunked-array-stores.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: Z](../../glossary/z.md)
 - [N5 — file-system specification version 4.0.0 (README of the N5 API repository)](../n/n5-specification_saalfeld_2026.md)
 - [numcodecs](../../software/numcodecs.md)
 - [Zarr Storage Specification Version 2 (status: superseded by v3)](zarr-v2-storage-specification_zarr_2016.md)

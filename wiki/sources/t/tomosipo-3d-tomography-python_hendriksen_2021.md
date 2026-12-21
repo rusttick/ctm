@@ -37,5 +37,6 @@ Hendriksen, A. A.; Schut, D.; Palenstijn, W. J.; Viganò, N.; Kim, J.; Pelt, D. 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
 - [tomosipo](../../software/tomosipo.md)
 <!-- referenced-by:end -->

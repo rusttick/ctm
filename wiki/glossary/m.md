@@ -219,6 +219,23 @@ Moving the vertices of a mesh to reduce noise. Smoothing equally in all directio
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 
+### Metadata
+
+*Also: metadata schema; acquisition metadata; scan metadata; метаданные эксперимента*
+
+Data about data: here, how a scan was made and processed, stored beside the images. (general definition)
+Users report that CT metadata fields are named differently across scanners. [Gignac et al. 2024](../sources/t/tomography-users-research-network_gignac_2024.md)
+
+Main article: [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md)
+
+### MetaImage
+
+*Also: MetaIO; .mhd; .mha; MHD; MHA*
+
+The "key = value" text header of ITK-based tools, detached or combined with the data; it separates voxel spacing from voxel size. [MetaIO documentation](../sources/m/metaio-metaimage-documentation_itk_2012.md)
+
+Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
+
 ### Metal artefact
 
 *Also: metal artefacts; metal artifact; metal artifacts; metal-induced artefacts*
@@ -470,6 +487,7 @@ Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 *Also: image pyramid; multi-resolution registration; pyramid*
 
 Running a registration first on coarse, downsampled copies of the images and then refining it on finer ones. [Avants et al. 2014](../sources/i/itk-image-registration-framework_avants_2014.md)
+- In image storage formats such as OME-Zarr, the word names a set of downsampled copies of an image stored side by side, one per resolution level. [Moore et al. 2021](../sources/o/ome-ngff-next-generation_moore_2021.md)
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 

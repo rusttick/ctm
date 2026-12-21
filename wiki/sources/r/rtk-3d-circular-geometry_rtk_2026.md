@@ -38,6 +38,7 @@ RTK Consortium (2026). 3D projection geometry (ThreeDCircularProjectionGeometry)
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 - [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 - [RTK](../../software/rtk.md)

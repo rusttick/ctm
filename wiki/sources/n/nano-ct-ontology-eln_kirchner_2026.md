@@ -35,6 +35,8 @@ Kirchner, F.; Wieland, D.C.F.; Irvine, S.; Schimek, S.; Reimers, J.; Aversa, R.;
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Glossary: O](../../glossary/o.md)
 - [Lab CT metadata schema (JSON Schema draft 2020-12): "lab_CT.json"](../l/lab-ct-metadata-schema_kit_2024.md)
 - [PMD Core Ontology: Achieving semantic interoperability in materials science](../p/pmd-core-ontology-interoperability_bayerlein_2024.md)
 <!-- referenced-by:end -->

@@ -29,5 +29,6 @@ ASTM E2699-23 Standard Practice for Digital Imaging and Communication in Nondest
 ## Referenced by
 
 - [ASTM E1475-13(2023) — Standard Guide for Data Fields for Computerized Transfer of Digital Radiological Examination Data](astm-e1475-radiological-data-fields_astm_2023.md)
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 - [GB/T 43613-2023 — 无损检测 数字射线检测图像处理与通信 (Non-destructive testing — Image processing and communication of digital radiographic testing)](../g/gbt-43613-dr-image-processing-communication_sac_2023.md)
 <!-- referenced-by:end -->

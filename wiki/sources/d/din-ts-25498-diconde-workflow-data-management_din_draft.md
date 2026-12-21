@@ -35,4 +35,5 @@ DIN/TS 25498 (planned number) Non destructive testing — Digital Imaging and Co
 
 - [CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format model; German edition DIN-Fachbericht 89:2000 Zerstörungsfreie Prüfung — Modell für e](../c/cen-cr-13935-generic-nde-data-format_cen_2000.md)
 - [ISO 12052:2026 — Health informatics — Digital imaging and communication in medicine (DICOM) including workflow and data management](../i/iso-12052-dicom_iso_2026.md)
+- [National standards for NDT image data](../../topics/ct-data-formats/national-nde-data-standards.md)
 <!-- referenced-by:end -->

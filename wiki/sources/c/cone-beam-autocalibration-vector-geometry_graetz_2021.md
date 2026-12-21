@@ -39,10 +39,12 @@ Graetz (Dittmann), J. (2021). Auto-calibration of cone beam geometries from arbi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Geometric calibration using bundle adjustment for cone-beam computed tomography devices](../g/geometric-calibration-bundle-adjustment-cbct_ladikos_2012.md)
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: V](../../glossary/v.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

@@ -36,7 +36,10 @@ The HDF Group (2026). Registered HDF5 Filter Plugins. hdf5_plugins repository, d
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
 - [DEFLATE Compressed Data Format Specification version 1.3](../d/deflate-compressed-data-format_deutsch_1996.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: L](../../glossary/l.md)
 - [hdf5plugin](../../software/hdf5plugin.md)
 - [JPEG XL Image Coding System (format description fdd000536, last significant update 2023-01-10, draft status preliminary)](../l/loc-jpeg-xl-format-description_loc.md)
 <!-- referenced-by:end -->

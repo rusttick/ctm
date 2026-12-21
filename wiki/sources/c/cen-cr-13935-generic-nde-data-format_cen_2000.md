@@ -30,4 +30,5 @@ CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format mod
 ## Referenced by
 
 - [DIN/TS 25498 — Non destructive testing — Digital Imaging and Communication in non destructive testing (DICONDE) including workflow and data management (German project title: Zerstörungsfreie Prüfung — Datenformate, per search snippets)](../d/din-ts-25498-diconde-workflow-data-management_din_draft.md)
+- [National standards for NDT image data](../../topics/ct-data-formats/national-nde-data-standards.md)
 <!-- referenced-by:end -->

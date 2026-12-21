@@ -29,5 +29,5 @@ Python package that bundles HDF5 compression filter plugins and makes them avail
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
 <!-- referenced-by:end -->

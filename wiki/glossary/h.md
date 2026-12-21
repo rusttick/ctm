@@ -29,6 +29,24 @@ It is used to compare iso-surface methods with analytic shapes; quadric decimati
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### HDF5
+
+*Also: Hierarchical Data Format 5; HDF; HDF5 file*
+
+A binary container format for many named, typed arrays with attributes in one file, with optional chunking and compression. [HDF5 format specification](../sources/h/hdf5-file-format-specification-4_hdfgroup_2026.md)
+NeXus, Data Exchange and netCDF-4 are built on it.
+
+Main article: [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
+
+### Header
+
+*Also: headers; file header; detached header; detached headers; text header*
+
+The part of a file, or a separate small file, that describes the data: type, size, byte order and often spacing and origin. (general definition)
+A detached NRRD or MetaImage header can describe an existing RAW file without changing it. [NRRD definition (Kindlmann)](../sources/n/nrrd-format-definition_kindlmann_2005.md) [MetaIO documentation](../sources/m/metaio-metaimage-documentation_itk_2012.md)
+
+Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
+
 ### Hermite data
 
 The points where a surface crosses the edges of a grid, each with the surface normal there; dual contouring builds its mesh from them. [Ju et al. 2002](../sources/d/dual-contouring-hermite-data_ju_2002.md)
@@ -105,3 +123,12 @@ A detection method in which each data point votes for all shapes it could belong
 One paper finds cylinders in point clouds in two low-dimensional steps: axis direction, then centre and radius. [Rabbani & van den Heuvel 2005](../sources/h/hough-transform-cylinders-point-clouds_rabbani_2005.md)
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Hounsfield unit
+
+*Also: HU; Hounsfield units; nominal HU; CT number*
+
+A medical grey-value scale on which water is 0 and air is −1000. (general definition)
+It is DICOM's default rescale type for CT; one source states that industrial CT systems are not calibrated to it. [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md) [Song 2026](../sources/h/heritage-ct-dicom-pipeline_song_2026.md)
+
+Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)

@@ -67,6 +67,15 @@ European space rules accept items on one at a delivery review board; NASA agrees
 
 Main article: [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
 
+### Endianness
+
+*Also: byte order; little-endian; big-endian; little endian; big endian*
+
+The order in which the bytes of a multi-byte number are stored: least significant first (little-endian) or most significant first (big-endian). (general definition)
+A RAW file does not record it, so its header must. [MetaIO documentation](../sources/m/metaio-metaimage-documentation_itk_2012.md)
+
+Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
+
 ### Engineering drawing
 
 *Also: engineering drawings; technical drawing; technical drawings; 2D drawing; 2D drawings; dessin d'ingénierie*

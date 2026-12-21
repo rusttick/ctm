@@ -28,5 +28,7 @@ ISO 12052:2026 Health informatics — Digital imaging and communication in medic
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 - [highdicom](../../software/highdicom.md)
+- [National standards for NDT image data](../../topics/ct-data-formats/national-nde-data-standards.md)
 <!-- referenced-by:end -->

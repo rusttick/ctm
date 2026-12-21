@@ -34,5 +34,7 @@ Payno, H.; Paleo, P.; Nemoz, C.; Cloetens, P.; Di Michiel, M.; Rack, A.; Taffore
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: V](../../glossary/v.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 - [NXtomomill](../../software/nxtomomill.md)
 <!-- referenced-by:end -->

@@ -37,5 +37,10 @@ Song, J.-I. (2026). Pipeline integrating cultural heritage X-ray computed radiog
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: R](../../glossary/r.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

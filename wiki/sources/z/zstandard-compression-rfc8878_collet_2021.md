@@ -36,6 +36,10 @@ Collet, Y.; Kucherawy, M. (Ed.) (2021). Zstandard Compression and the 'applicati
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: Z](../../glossary/z.md)
 - [hdf5plugin](../../software/hdf5plugin.md)
 - [JPEG XL Image Coding System (format description fdd000536, last significant update 2023-01-10, draft status preliminary)](../l/loc-jpeg-xl-format-description_loc.md)
 <!-- referenced-by:end -->

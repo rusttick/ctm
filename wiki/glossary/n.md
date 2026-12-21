@@ -2,6 +2,14 @@
 
 # Glossary: N
 
+### N5
+
+*Also: N5 format*
+
+A chunked N-dimensional array container in which groups are directories with JSON attributes and each chunk is a file with a small big-endian header. [N5 specification](../sources/n/n5-specification_saalfeld_2026.md)
+
+Main article: [Chunked array stores: Zarr, OME-Zarr and N5](../topics/ct-data-formats/chunked-array-stores.md)
+
 ### National metrology institute
 
 *Also: national metrology institutes; national measurement institute*
@@ -27,6 +35,22 @@ Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 In US defence practice, a format for exchange between machines, such as STEP, IGES or STL; native formats are those of the authoring system, viewable formats are for people. [US Army DEVCOM Armaments Center 2024](../sources/m/mil-std-31000-tdps-acquisition_windham_2024.md)
 
 Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+
+### NeXus
+
+*Also: NeXus format; NeXus base class; base class; base classes; application definition; application definitions; NXDL*
+
+A data format for neutron, X-ray and muon experiments built on HDF5: a group hierarchy, optional named fields (base classes) and per-technique required content (application definitions). [Könnecke et al. 2015](../sources/n/nexus-data-format_koennecke_2015.md)
+
+Main article: [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
+
+### NIfTI
+
+*Also: NIfTI-1; NIfTI-2; .nii*
+
+A neuroimaging volume format with two affine voxel-to-world mappings and a value slope and intercept; NIfTI-2 widens the header to 64-bit sizes. [Cox 2004](../sources/n/nifti-1-data-format_cox_2004.md) [NIfTI-2 definition](../sources/n/nifti-2-format_nifti_2011.md)
+
+Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 
 ### NN-FDK
 
@@ -63,7 +87,7 @@ Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to
 
 ### Non-destructive testing
 
-*Also: NDT; NDE; non-destructive evaluation; nondestructive testing; nondestructive evaluation; non-destructive inspection*
+*Also: NDT; NDE; non-destructive evaluation; nondestructive testing; nondestructive evaluation; non-destructive inspection; Zerstörungsfreie Prüfung; ZfP; 无损检测; 비파괴검사*
 
 Inspecting a part for flaws without damaging it, by X-ray, ultrasound, eddy currents and similar methods. (general definition)
 One review argues that its result is an indication rather than a measured value, so detection uncertainty is the relevant quantity. [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md)
@@ -135,6 +159,14 @@ Main article: [Experimental uncertainty routes](../stages/experimental-uncertain
 
 The square root of the mean squared difference between a result and a reference, divided by a normalising value; lower means closer. (general definition)
 
+### NRRD
+
+*Also: nearly raw raster data; .nrrd; .nhdr*
+
+A plain-text header format for N-dimensional rasters, with fields for spacing, origin, directions and per-axis cell or node centring. [NRRD definition (Kindlmann)](../sources/n/nrrd-format-definition_kindlmann_2005.md)
+
+Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
+
 ### Nuisance parameter
 
 *Also: nuisance parameters*
@@ -161,3 +193,12 @@ A smooth curve or surface defined by control points, weights and knot vectors; m
 The closest point on a NURBS surface is found by iteration from a start point. [Beer 2022](../sources/g/geometrical-operations-nurbs-surfaces_beer_2022.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### NXtomo
+
+*Also: NXtomoproc; image_key*
+
+The NeXus application definition for raw tomography data: a frame stack whose frames are marked as projection, flat, dark or invalid, with a rotation angle each. [NXtomo definition](../sources/n/nxtomo-application-definition_niac_2026.md)
+NXtomoproc is its counterpart for a reconstructed volume.
+
+Main article: [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)

@@ -19,6 +19,24 @@ One review sorts learned artefact methods by whether they work on projections, o
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 
+### Image file directory
+
+*Also: IFD; IFDs; image file directories*
+
+The table in a TIFF file that lists the tags and data offsets of one image; a multi-page TIFF has one per page. (general definition)
+BigTIFF widens its entries from 12 to 20 bytes. [Library of Congress: BigTIFF](../sources/b/bigtiff-format-description_loc_2024.md)
+
+Main article: [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff-stacks.md)
+
+### Image orientation
+
+*Also: direction cosines; image position; space directions; Direction matrix*
+
+The directions of a volume's rows, columns and slices in a physical frame, given as unit vectors or a matrix. (general definition)
+DICOM gives them as direction cosines, NRRD as one vector per axis that includes the spacing. [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md) [NRRD definition (Kindlmann)](../sources/n/nrrd-format-definition_kindlmann_2005.md)
+
+Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
+
 ### Image quality indicator
 
 *Also: IQI; IQIs; representative quality indicator; RQI*
@@ -62,6 +80,14 @@ Finding each fibre in a CT volume and following its centre line, which gives its
 It needs finer voxels than texture-based orientation methods; at 3 µm voxels, 76.9 % of glass fibres were extracted correctly in one study. [Salaberger et al. 2015](../sources/f/fibre-orientation-accuracy-xct_salaberger_2015.md) [Martulli et al. 2025](../sources/f/fibre-length-orientation-automated-microct-sfrp_martulli_2025.md)
 
 Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
+
+### Information object definition
+
+*Also: IOD; IODs; information object definitions; 信息对象定义*
+
+In DICOM and DICONDE, the definition of one kind of stored object, such as a CT image, as a set of modules and macros of attributes. [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md)
+
+Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
 ### Inspection performance map
 

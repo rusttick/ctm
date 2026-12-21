@@ -31,4 +31,5 @@ ASTM E2767-24e1 Standard Practice for Digital Imaging and Communication in Nonde
 ## Referenced by
 
 - [ASTM E1475-13(2023) — Standard Guide for Data Fields for Computerized Transfer of Digital Radiological Examination Data](astm-e1475-radiological-data-fields_astm_2023.md)
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 <!-- referenced-by:end -->

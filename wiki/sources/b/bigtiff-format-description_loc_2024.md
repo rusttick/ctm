@@ -34,8 +34,13 @@ Library of Congress (2024). BigTIFF (format description fdd000328, last signific
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
 - [Definition of the Flexible Image Transport System (FITS), The FITS Standard, Version 4.0 (updated 2016-07-22; language-edited 2018-08-13)](../f/fits-standard-4-0_iau_2018.md)
 - [Flexible Image Transport System (FITS), Version 3.0](../l/loc-fits-format-description_loc_2023.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: T](../../glossary/t.md)
 - [NetCDF-4 (Network Common Data Form, version 4)](../l/loc-netcdf-4-format-description_loc_2012.md)
 - [Recommended Formats Statement 2025–2026](../r/recommended-formats-statement_loc_2025.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
 <!-- referenced-by:end -->

@@ -29,6 +29,7 @@ Pure-Python package on top of pydicom for reading DICOM images (frames, spatial 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)
 <!-- referenced-by:end -->

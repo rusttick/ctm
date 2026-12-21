@@ -33,4 +33,6 @@ GB/T 43613-2023 无损检测 数字射线检测图像处理与通信 (Non-destru
 ## Referenced by
 
 - [GB/T 30821-2014 — 无损检测 数字图像处理与通信 (Non-destructive testing — Practice for digital imaging and communication)](gbt-30821-ndt-digital-imaging-communication_sac_2014.md)
+- [National standards for NDT image data](../../topics/ct-data-formats/national-nde-data-standards.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
 <!-- referenced-by:end -->

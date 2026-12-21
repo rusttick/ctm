@@ -37,5 +37,10 @@ Ferreira, T.; Rasband, W. (2012). ImageJ User Guide — IJ 1.46r. National Insti
 ## Referenced by
 
 - [Bio-Formats](../../software/bio-formats.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [Glossary: R](../../glossary/r.md)
 - [Rasband, W. S. et al. (ImageJ 1.x source code). ij/io/FileSaver.java (method getDescriptionString) and ij/io/TiffDecoder.java. github.com/imagej/ImageJ, master](imagej-tiff-description-convention_rasband_2026.md)
+- [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

@@ -10,6 +10,15 @@ A value such as volume, area, centroid or an annotation count written into an ex
 
 Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 
+### Value representation
+
+*Also: VR; value representations; value multiplicity; VM; implicit VR; explicit VR; 隐式VR; 显式VR*
+
+The data type of a DICOM attribute (for example text, integer, decimal or sequence); value multiplicity is how many values it holds. [Leinenbach et al. 2026](../sources/d/diconde-asset-administration-shell_leinenbach_2026.md)
+In implicit-VR files the type is left out and taken from the dictionary. [Li et al. 2017](../sources/d/diconde-file-construction-dcmtk_li_2017.md)
+
+Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
+
 ### Variables data
 
 *Also: variables; variable data; attribute data; attributes; 変数データ; 属性データ*
@@ -88,6 +97,15 @@ The fixed boundary formed by a feature's maximum (or least) material size combin
 ISO 2692:2021 allows this virtual size to be indicated directly. [ISO 2692:2021](../sources/i/iso-2692-mmr-lmr-rpr_iso_2021.md) [鈴木伸哉 Suzuki & 小池忠男 Koike 2018](../sources/m/mmr-explanation_suzuki_2018.md)
 
 Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+
+### Virtual dataset
+
+*Also: VDS; virtual datasets; HDF5 virtual dataset*
+
+An HDF5 dataset that maps pieces of other datasets, possibly in other files, without copying them. [HDF5 format specification](../sources/h/hdf5-file-format-specification-4_hdfgroup_2026.md)
+One converter builds NXtomo files this way. [Payno et al. 2022](../sources/n/nxtomo-esrf-tomography-processing_payno_2022.md)
+
+Main article: [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 
 ### Virtual experiment
 

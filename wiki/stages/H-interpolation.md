@@ -156,6 +156,7 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Glossary: G](../glossary/g.md)
 - [Glossary: I](../glossary/i.md)
 - [Glossary: P](../glossary/p.md)
@@ -168,4 +169,5 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 - [Surface representation (stage K)](K-surface-representation.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
+- [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

@@ -136,7 +136,10 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md)
 - [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+- [CT data formats and metadata](../topics/ct-data-formats/README.md)
+- [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 - [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
@@ -150,6 +153,7 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 - [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
 - [QIF on the input side](../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
+- [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
 - [Results data model (stage S)](S-results-data-model.md)
 - [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
 <!-- referenced-by:end -->

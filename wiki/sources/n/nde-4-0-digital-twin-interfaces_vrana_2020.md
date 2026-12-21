@@ -33,5 +33,9 @@ Vrana, J.; DGZfP Subcommittee Interfaces (2020). NDE 4.0: The Fourth Revolution 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
+- [Glossary: O](../../glossary/o.md)
+- [HDF5, NeXus and Data Exchange](../../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
 <!-- referenced-by:end -->

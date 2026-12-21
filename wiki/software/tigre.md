@@ -29,7 +29,9 @@ Tomographic Iterative GPU-based Reconstruction toolbox: MATLAB and Python librar
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 <!-- referenced-by:end -->

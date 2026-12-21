@@ -38,4 +38,6 @@ Rasband, W. S. et al. (ImageJ 1.x source code). ij/io/FileSaver.java (method get
 ## Referenced by
 
 - [Bio-Formats](../../software/bio-formats.md)
+- [TIFF stacks, BigTIFF and OME-TIFF](../../topics/ct-data-formats/tiff-stacks.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

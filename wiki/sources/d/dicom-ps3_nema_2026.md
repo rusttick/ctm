@@ -50,8 +50,18 @@ NEMA (2026). DICOM PS3 2026d — Digital Imaging and Communications in Medicine,
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: D](../../glossary/d.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: T](../../glossary/t.md)
 - [highdicom](../../software/highdicom.md)
 - [Highdicom: A Python library for standardized encoding of image annotations and machine learning model outputs in pathology and radiology](../h/highdicom-python-library-dicom-annotations_bridge_2021.md)
+- [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

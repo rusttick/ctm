@@ -34,5 +34,6 @@ Papoutsellis, E.; Ametova, E.; Delplancke, C.; Fardell, G.; Jørgensen, J. S.; P
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
 <!-- referenced-by:end -->

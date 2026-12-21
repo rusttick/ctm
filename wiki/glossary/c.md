@@ -125,6 +125,24 @@ For form it gives the minimum zone; its cost has corners and hidden local minima
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
+### Checksum
+
+*Also: checksums; content checksum; CHECKSUM; DATASUM*
+
+A short value computed from data and stored with it, so that later corruption can be detected. (general definition)
+Zstandard frames, HDF5 metadata and FITS units can carry one; DEFLATE cannot. [RFC 8878](../sources/z/zstandard-compression-rfc8878_collet_2021.md) [HDF5 format specification](../sources/h/hdf5-file-format-specification-4_hdfgroup_2026.md) [FITS 4.0](../sources/f/fits-standard-4-0_iau_2018.md) [RFC 1951](../sources/d/deflate-compressed-data-format_deutsch_1996.md)
+
+Main article: [Archiving CT data](../topics/ct-data-formats/ct-data-archival.md)
+
+### Chunk
+
+*Also: chunks; chunking; chunked; chunk grid; shard; sharding; sharding codec*
+
+A fixed-size block of an array that is stored and compressed on its own, so a reader can fetch one region without reading the rest. (general definition)
+Zarr version 3 can pack many chunks into one stored object (a shard). [Zarr v3 specification](../sources/z/zarr-v3-core-specification_zarr_2023.md)
+
+Main article: [Chunked array stores: Zarr, OME-Zarr and N5](../topics/ct-data-formats/chunked-array-stores.md)
+
 ### Cloud of points check
 
 *Also: COPS; cloud of points*
@@ -132,6 +150,15 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 A validation property: sample points on each face of a STEP model, so the receiver can check that the translated face stays within an accepted deviation. [CAx Implementor Forum 2023a](../sources/r/rp-geometric-validation-properties_caxif_2024.md)
 
 Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
+
+### Codec
+
+*Also: codecs; compression codec; compressor; compressors*
+
+A method for encoding data, here a compression method applied to chunks or blocks inside a container. (general definition)
+Zarr version 3 lists its codecs as an ordered chain. [Zarr v3 specification](../sources/z/zarr-v3-core-specification_zarr_2023.md)
+
+Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
 
 ### Coefficient of thermal expansion
 
@@ -298,6 +325,15 @@ The probability that a nonconforming item is accepted. (general definition)
 JCGM 106 separates the specific risk for one item from the global risk over a population. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
 
 Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+
+### Container format
+
+*Also: container; containers; container formats; file container*
+
+A file format that packages data arrays together with their descriptions, without fixing what they mean. (general definition)
+HDF5, Zarr and the DICOM file format are examples in this wiki. [HDF5 format specification](../sources/h/hdf5-file-format-specification-4_hdfgroup_2026.md)
+
+Main article: [CT data formats and metadata](../topics/ct-data-formats/README.md)
 
 ### Contrast-detail diagram
 

@@ -36,5 +36,10 @@ Kindlmann, G. (Teem project) (n.d., text states it covers the format as supporte
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: N](../../glossary/n.md)
+- [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
+- [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

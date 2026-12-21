@@ -43,6 +43,26 @@ A drawing stored as an image, from digital tools or from scans and photographs o
 
 Main article: [Engineering drawings as an input](../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
 
+### Raw data
+
+*Also: raw projections; original image; original image data; 原始图像数据*
+
+A term with more than one meaning in the record:
+- in this wiki's data levels, projections at each angle with dark and flat fields and the scan parameters ([D0 (raw projections)](../data-levels/D0-raw-projections.md));
+- in one radiography practice paper, the first image after offset, gain and bad-pixel correction, which this wiki calls corrected projections ([D1 (corrected projections)](../data-levels/D1-corrected-projections.md)) [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md);
+- in DICOM, stored pixel values as against values after rescaling [Song 2026](../sources/h/heritage-ct-dicom-pipeline_song_2026.md).
+
+Main article: [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
+
+### RAW volume
+
+*Also: RAW file; RAW files; raw volume; brick of bytes; RAW plus header*
+
+A file of voxel values only, with no description; type, dimensions, byte order and preamble length must come from elsewhere. (general definition)
+ImageJ's raw import asks for exactly these. [Ferreira & Rasband 2012](../sources/i/imagej-user-guide_ferreira_2012.md)
+
+Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
+
 ### Reference defect
 
 *Also: reference defects; artificial defect; artificial defects; flaw phantom; flaw phantoms; calibrated defect; seeded flaw*
@@ -163,6 +183,15 @@ A beam-hardening correction that segments a first reconstruction into materials,
 [Van Gompel et al. 2011](../sources/i/iterative-beam-hardening-correction-ct_vangompel_2011.md) [Cao et al. 2019](../sources/m/multi-material-beam-hardening-segmentation_cao_2019.md) [Zhao et al. 2018](../sources/m/multi-material-beam-hardening-correction-ct_zhao_2018.md)
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
+### Rescale slope and intercept
+
+*Also: rescale slope; rescale intercept; Rescale Slope/Intercept; rescale type; value scaling; scl_slope; scl_inter; BSCALE; BZERO*
+
+A linear mapping, output = slope × stored value + intercept, that a header gives to turn stored integers into meaningful values. (general definition)
+DICOM, NIfTI and FITS each carry one. [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md) [Cox 2004](../sources/n/nifti-1-data-format_cox_2004.md) [FITS 4.0](../sources/f/fits-standard-4-0_iau_2018.md)
+
+Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
 
 ### Response surface methodology
 

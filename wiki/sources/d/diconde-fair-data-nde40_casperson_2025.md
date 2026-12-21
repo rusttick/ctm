@@ -28,5 +28,6 @@ Casperson, R.; Leinenbach, F.; Martin, J. (2025). DICONDE: Enabling FAIR Data an
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 - [NDE 4.0: The Fourth Revolution in Non-Destructive Evaluation: Digital Twin, Semantics, Interfaces, Networking, Feedback, New Markets and Integration into the Industrial Internet of Things](../n/nde-4-0-digital-twin-interfaces_vrana_2020.md)
 <!-- referenced-by:end -->

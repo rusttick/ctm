@@ -27,4 +27,5 @@ ASTM E3169 Standard Guide for Digital Imaging and Communication in Nondestructiv
 ## Referenced by
 
 - [ASTM E3267-21 — Standard Guide for Building Information Models and Archiving for Digital Imaging and Communication in Nondestructive Evaluation (DICONDE)](astm-e3267-diconde-bim-archiving-guide_astm_2021.md)
+- [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 <!-- referenced-by:end -->

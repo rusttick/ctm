@@ -38,5 +38,6 @@ Sanches, I. J. (2001). Compressão sem perdas de projeções de tomografia compu
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [Glossary: L](../../glossary/l.md)
 <!-- referenced-by:end -->

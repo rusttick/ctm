@@ -29,9 +29,11 @@ Python framework (CCPi collaboration, UKRI-STFC, University of Manchester and ma
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Glossary: C](../glossary/c.md)
+- [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 - [Phase-contrast edge effects](../stages/phase-contrast-edge-effects.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)

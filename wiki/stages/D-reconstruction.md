@@ -177,6 +177,8 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 ## Referenced by
 
 - [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
+- [CT data formats and metadata](../topics/ct-data-formats/README.md)
+- [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Geometry calibration (stage C)](C-geometry-calibration.md)
 - [Glossary: A](../glossary/a.md)
