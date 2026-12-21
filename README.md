@@ -1,6 +1,6 @@
 # ctm — open-source industrial CT metrology process (research phase)
 
-- [`wiki/`](wiki/README.md) — the research as linked pages for reading on GitHub: start here
+- [wiki/](wiki/README.md) — the research as linked pages for reading on GitHub: start here
 - `PROJECT.md` — requirements
 - `RESEARCH_GUIDELINES.md` — research rules, templates, subagent briefing
 - `AREAS.md` — data levels, stage map, tracks, areas and their status
