@@ -5,6 +5,8 @@
 - Phase 0: frozen after B6 (2026-11-11).
 - Tracks T00–T12 (replacing Phase 1 and Phase 2): T00–T11 done 2026-11-11 to 2026-11-16 (`overviews/P0.md`; 221 literature entries in T01–T09; 38 tools in T10; 43 in T11);
   access lists updated after T06 and after T11; T12 synthesis done 2026-11-16 (`overviews/T12.md`).
+- 2026-12-21: a reading layer for GitHub was added in `wiki/` (about 300 written pages, a glossary, one generated page per source and tool);
+  it restates this record by subject and changes nothing in it. Plan and run log: `plan_readable.md`; rules: `wiki/about/writing-rules.md`.
 - The research phase is complete. The next phase (analysis, then design; `PROJECT.md` § Phases) is out of scope for these research sessions.
 
 ## Run plan
