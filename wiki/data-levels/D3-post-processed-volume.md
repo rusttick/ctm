@@ -8,6 +8,7 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 - [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
@@ -22,4 +23,5 @@ Not yet written.
 - [Surface representation (stage K)](../stages/K-surface-representation.md)
 - [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+- [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

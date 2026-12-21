@@ -34,5 +34,7 @@ Diaz, C. (1995). Algorithm Testing and Evaluation Program for Coordinate Measuri
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: A](../../glossary/a.md)
+- [Reference data and testing of fitting software](../../stages/fitting-software-reference-data.md)
 <!-- referenced-by:end -->

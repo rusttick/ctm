@@ -2,13 +2,22 @@
 
 # Glossary: G
 
+### Gauss-Newton method
+
+*Also: Gauss-Newton; Gauss–Newton*
+
+An iterative method for nonlinear least squares that solves a linearised problem at each step. (general definition)
+An NPL report uses it, with stable parametrisations, to fit circles, spheres, cylinders and cones. [Forbes 1991](../sources/l/least-squares-best-fit-geometric-elements_forbes_1989.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
 ### Gaussian filter
 
-*Also: Gaussian smoothing; Gaussian filtering*
+*Also: Gaussian smoothing; Gaussian filtering; Gaussian profile filter; ISO 16610-21*
 
-A smoothing filter that replaces each value by a weighted mean of its neighbours, with weights that fall off as a Gaussian curve. (general definition)
-
-Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+A filter whose weights fall off as a Gaussian curve; the term is used in two senses.
+- Volume smoothing: each value is replaced by a weighted mean of its neighbours. (general definition) Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- Surface-texture filter of ISO 16610-21 (successor of ISO 11562): it separates roughness from waviness and form in a measured profile. [Pang et al. 2025](../sources/s/ssa-roughness-profile-separation_pang_2025.md) Main article: [ISO 16610 profile and surface filters](../stages/iso-16610-filters.md)
 
 ### Gaussian mixture model
 

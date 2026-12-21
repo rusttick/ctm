@@ -36,5 +36,8 @@ Cox, M.G.; Forbes, A.B. (1999 reissue of DITC 211/92). Strategies for testing fo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: N](../../glossary/n.md)
 - [ISO 10360-6:2001 — Geometrical product specifications (GPS) - Acceptance and reverification tests for coordinate measuring machines (CMM) - Part 6: Estimation of errors in computing Gaussian associated features](../i/iso-10360-6-gaussian-associated-features-software-test_iso_2001.md)
+- [Reference data and testing of fitting software](../../stages/fitting-software-reference-data.md)
 <!-- referenced-by:end -->

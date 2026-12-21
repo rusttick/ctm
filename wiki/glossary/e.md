@@ -42,6 +42,15 @@ The research holds no description of how it works.
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 
+### Envelope requirement
+
+*Also: envelope; envelope rule; Hüllbedingung; Rule #1; independence principle*
+
+A rule for features of size that the surface must not cross a perfect-form envelope at maximum material size. (general definition)
+ASME Y14.5 works with Rule #1 and the actual mating envelope; the dimensioning standard declared in a model (ASME or ISO) sets whether envelope or independence is the default. [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md) [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Epistemic uncertainty
 
 *Also: epistemic*
@@ -50,6 +59,14 @@ Uncertainty about the model itself rather than about the data. (general definiti
 One learned method for the covariance of iterative closest point estimates it with a variational Bayesian approximation. [De Maio & Lacroix 2022](../sources/d/deep-bayesian-icp-covariance_demaio_2022.md)
 
 Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
+### Epsilon-shape
+
+*Also: epsilon-shapes; epsilon-map; epsilon-maps*
+
+A thickness model on triangle meshes that marks every part of an object, or of the space around it, that is thinner than a chosen threshold. [Cabiddu & Attene 2017](../sources/e/epsilon-shapes-thin-features_cabiddu_2017.md)
+
+Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 
 ### Error-function edge model
 

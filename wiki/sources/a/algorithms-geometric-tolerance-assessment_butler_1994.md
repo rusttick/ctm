@@ -35,5 +35,7 @@ Butler, B.P.; Forbes, A.B.; Harris, P.M. (1994). Algorithms for geometric tolera
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 - [Geometric tolerance assessment](../g/geometric-tolerance-assessment_forbes_1999.md)
 <!-- referenced-by:end -->

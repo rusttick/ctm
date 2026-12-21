@@ -38,6 +38,8 @@ Malik, M.M.; Heinzl, C.; Groeller, M.E. (2008). Variance Comparison for Volumetr
 ## Referenced by
 
 - [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 - [Registration (stage L)](../../stages/L-registration.md)
 - [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

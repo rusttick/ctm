@@ -2,6 +2,15 @@
 
 # Glossary: B
 
+### B-rep
+
+*Also: boundary representation; exact B-rep; exact geometry*
+
+A CAD model that describes a solid by its exact bounding faces, edges and vertices, each face carrying a mathematical surface. (general definition)
+Semantic GD&T in STEP AP242 is meant only for exact B-rep geometry, not for tessellated geometry. [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Back-projection
 
 *Also: backprojection; back-projector; back-projects; back-projected*

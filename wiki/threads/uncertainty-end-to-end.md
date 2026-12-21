@@ -8,6 +8,7 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 - [Learned segmentation](../stages/learned-segmentation.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)

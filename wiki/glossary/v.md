@@ -45,6 +45,15 @@ The loss of volume when a mesh is smoothed, so that the smoothed part is smaller
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 
+### Voronoi diagram
+
+*Also: Voronoi diagrams; nearest-neighbour Voronoi diagram; furthest-neighbour Voronoi diagram*
+
+A division of space into cells, one per point, holding the places closer to that point than to any other (or, furthest-neighbour, further). (general definition)
+The centre of a constrained least-squares inscribed or circumscribed circle or sphere lies on it. [Shakarji & Srinivasan 2018](../sources/c/constrained-ls-circles-spheres-algorithms_shakarji_2018.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
 ### Voxel
 
 A volume element: one cell of the regular 3D grid of a CT volume, holding one grey value (general definition).

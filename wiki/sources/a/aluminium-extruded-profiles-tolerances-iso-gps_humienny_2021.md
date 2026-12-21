@@ -28,5 +28,5 @@ Humienny, Z.; Błaszczyk, M. (2021). Tolerances for aluminium alloy-extruded pro
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 <!-- referenced-by:end -->

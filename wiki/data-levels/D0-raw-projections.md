@@ -8,6 +8,7 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Glossary: P](../glossary/p.md)

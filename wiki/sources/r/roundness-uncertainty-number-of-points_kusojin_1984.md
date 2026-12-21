@@ -38,5 +38,7 @@ Kusojin, K. (久曽神煌); Narusawa, Y.; Mori, T.; Kobayashi, F.; Toyoyama, A. 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: R](../../glossary/r.md)
 <!-- referenced-by:end -->

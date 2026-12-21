@@ -2,6 +2,15 @@
 
 # Glossary: L
 
+### Least-squares fit
+
+*Also: least-squares fits; least squares; least-squares; Gaussian association; Gaussian fit; Gaussian associated feature; Gauß-Ausgleich; orthogonal distance regression; total least squares*
+
+A fit that minimises the sum of squared distances from the points to the ideal element, measured at right angles to it. [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md)
+It is the most widely used fit in coordinate metrology, partly because it is tractable, usually unique and well tested. [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
 ### Leave-one-out cross-validation
 
 *Also: leave-one-out*
@@ -26,6 +35,15 @@ The probability that a chosen iso-level passes through a grid cell, computed fro
 It shows where a surface may lie, cell by cell; it is not a length uncertainty. [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md)
 
 Main article: [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
+
+### Levenberg-Marquardt algorithm
+
+*Also: Levenberg-Marquardt; Levenberg–Marquardt; LM*
+
+An iterative method for nonlinear least squares that blends Gauss-Newton steps with small gradient steps to stay stable. (general definition)
+NIST reference algorithms use it with normalised parameters for circles, spheres, cylinders, cones and tori. [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
 ### Limited-angle tomography
 
@@ -69,3 +87,11 @@ A number given to each extracted surface point that rates its reliability, from 
 It is an indicator, not a calibrated uncertainty. [Fleßner et al. 2014a](../sources/l/local-quality-value-surface-points-ct_flessner_2014.md)
 
 Main article: [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
+
+### Local thickness
+
+*Also: local thickness map; Hildebrand-Rüegsegger thickness*
+
+On a binary volume, the size of the largest sphere that fits inside the object and contains the point; the result is a thickness value per voxel. [Dahl & Dahl 2023](../sources/f/fast-local-thickness_dahl_2023.md)
+
+Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)

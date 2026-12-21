@@ -28,5 +28,6 @@ ISO 2692:2021 Geometrical product specifications (GPS) — Geometrical toleranci
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Glossary: M](../../glossary/m.md)
 <!-- referenced-by:end -->

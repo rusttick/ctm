@@ -36,6 +36,8 @@ CAx Implementor Forum (CAx-IF) (2019). Recommended Practices for 3D Tessellated 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Glossary: T](../../glossary/t.md)
 - [Recommended Practices for Alternative Shapes](rp-alternative-shapes_caxif_2025.md)
 - [Recommended Practices for Geometric and Assembly Validation Properties](rp-geometric-validation-properties_caxif_2024.md)
 - [Registration (stage L)](../../stages/L-registration.md)

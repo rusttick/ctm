@@ -20,6 +20,15 @@ Their settings (subset choice, start volume, number of iterations) changed measu
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Algorithm Testing System
+
+*Also: ATS; ATEP-CMS; Algorithm Testing and Evaluation Program*
+
+NIST's system for checking fitting software: a data generator, reference algorithms and a comparator. [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md)
+Under ATEP-CMS, NIST sent data sets to users of coordinate measuring systems and compared their fit results with its own. [Diaz 1995](../sources/a/atep-cms-algorithm-testing-program_diaz_1995.md)
+
+Main article: [Reference data and testing of fitting software](../stages/fitting-software-reference-data.md)
+
 ### Anti-scatter grid
 
 *Also: anti-scatter grids; 2D anti-scatter grid*

@@ -31,10 +31,13 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 - [Data quality and limits (stage P)](stages/P-data-quality.md)
 - [Datum and best-fit alignment](stages/datum-and-best-fit-alignment.md)
 - [Defects, voids and fill (stage O)](stages/O-defects-voids-fill.md)
+- [Deviation to CAD and tolerance assessment](stages/deviation-to-cad-and-tolerance-assessment.md)
 - [Dimensional evaluation (stage N)](stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](stages/fitting-geometric-elements.md)
 - [Flat fields and ring correction](stages/flat-field-and-ring-correction.md)
 - [Geometry calibration (stage C)](stages/C-geometry-calibration.md)
 - [Interpolation and sampling (stage H)](stages/H-interpolation.md)
+- [ISO 16610 profile and surface filters](stages/iso-16610-filters.md)
 - [Learned segmentation](stages/learned-segmentation.md)
 - [Measuring resolution and noise](stages/resolution-and-noise-measurement.md)
 - [Mesh and point-cloud processing](stages/mesh-and-point-cloud-processing.md)
@@ -46,6 +49,7 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 - [Projection correction (stage B)](stages/B-projection-correction.md)
 - [Reconstruction (stage D)](stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](stages/reconstruction-uncertainty-and-reproducibility.md)
+- [Reference data and testing of fitting software](stages/fitting-software-reference-data.md)
 - [Registration (stage L)](stages/L-registration.md)
 - [Results data model (stage S)](stages/S-results-data-model.md)
 - [Scale correction (stage G)](stages/G-scale-correction.md)
@@ -59,6 +63,7 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 - [Uncertainty of a registration](stages/registration-uncertainty.md)
 - [Uncertainty of the surface position](stages/surface-position-uncertainty.md)
 - [Volume artefact correction (stage E)](stages/E-volume-artefact-correction.md)
+- [Wall thickness and warpage](stages/wall-thickness-and-warpage.md)
 
 ## Start
 

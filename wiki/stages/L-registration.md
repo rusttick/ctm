@@ -161,6 +161,7 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 ## Referenced by
 
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md)
+- [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: 0-9](../glossary/0-9.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
@@ -178,4 +179,5 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 - [Point-set registration: ICP and global methods](point-set-registration.md)
 - [Surface representation (stage K)](K-surface-representation.md)
 - [Uncertainty of a registration](registration-uncertainty.md)
+- [Wall thickness and warpage](wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

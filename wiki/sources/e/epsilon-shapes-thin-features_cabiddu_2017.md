@@ -37,5 +37,9 @@ Cabiddu, D.; Attene, M. (2017, v2 2018). Epsilon-shapes: characterizing, detecti
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: S](../../glossary/s.md)
+- [Wall thickness and warpage](../../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

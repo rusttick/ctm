@@ -37,5 +37,5 @@ Abdul-Rahman, H.; Chernov, N. (2015). Fast and numerically stable circle fit. [a
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
 <!-- referenced-by:end -->

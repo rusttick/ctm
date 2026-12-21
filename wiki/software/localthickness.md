@@ -21,5 +21,6 @@ Python implementation of a fast local-thickness algorithm in 2D and 3D (CVPR-W 2
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

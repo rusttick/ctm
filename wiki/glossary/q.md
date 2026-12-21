@@ -2,6 +2,15 @@
 
 # Glossary: Q
 
+### QIF
+
+*Also: Quality Information Framework; QIF 3.0; ISO 23952*
+
+An XML standard for quality data: product definition, measurement plans, rules, resources and results. [Dimensional Metrology Standards Consortium 2018a](../sources/q/qif3-mbd-plan-schema_dmsc_2018.md)
+Each characteristic has a definition, a nominal, an item on the part and an actual (measured) value.
+
+Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
+
 ### Quadratic error function
 
 *Also: QEF*

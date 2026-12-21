@@ -26,6 +26,15 @@ A self-supervised denoising method for tomography: the projections are split int
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Nominal–actual comparison
+
+*Also: nominal-actual comparison; nominal-to-scan deviation; deviation to CAD; deviation map; CAD comparison*
+
+Comparing measured surface points with the CAD model after alignment, usually as a colour map of the deviation at each point. (general definition)
+One warpage study computes the deviation at each mesh vertex along the surface normal, which fails for large distortions. [Martin et al. 2021](../sources/w/warpage-metrics-composite-components_martin_2021.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Non-local means
 
 *Also: NLM; non-local-means; NLM filter; non-local means filter*
@@ -64,3 +73,21 @@ Main article: [Registration (stage L)](../stages/L-registration.md)
 *Also: NRMSE; RMSE; root-mean-square error*
 
 The square root of the mean squared difference between a result and a reference, divided by a normalising value; lower means closer. (general definition)
+
+### Null-space data generation
+
+*Also: null-space method; null-space perturbation; reference pair; reference pairs*
+
+A way to make test data for fitting software with a known best fit: points are moved off a chosen element so that the optimality conditions still hold for it. [Cox & Forbes 1999](../sources/s/strategies-testing-form-assessment-software_cox_1999.md)
+A data set together with its known result is called a reference pair. [Cox et al. 2001](../sources/v/validation-cmm-form-assessment-software_cox_2001.md)
+
+Main article: [Reference data and testing of fitting software](../stages/fitting-software-reference-data.md)
+
+### NURBS
+
+*Also: non-uniform rational B-spline; B-spline; B-spline surface; NURBS surface; NURBS surfaces*
+
+A smooth curve or surface defined by control points, weights and knot vectors; most CAD systems describe free-form faces this way. (general definition)
+The closest point on a NURBS surface is found by iteration from a start point. [Beer 2022](../sources/g/geometrical-operations-nurbs-surfaces_beer_2022.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)

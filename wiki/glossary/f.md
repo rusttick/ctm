@@ -20,6 +20,15 @@ Two global methods take their correspondences from FPFH descriptors; the researc
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Feature of size
+
+*Also: features of size; Größenmaßelement*
+
+A feature with a size that can be measured between opposite points, such as a cylinder, a sphere or two parallel opposite planes. (general definition)
+ISO 14405-1 defines which kinds of size can be specified for it. [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Fiducial
 
 *Also: fiducials; fiducial marker; fiducial markers; landmark; landmarks*
@@ -63,6 +72,15 @@ The two-point form assumes a straight-line response per pixel; extensions fit a 
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 
+### Flatness
+
+*Also: flatness tolerance*
+
+How far a surface departs from a perfect plane: the gap between two parallel planes that hold all its points. (general definition)
+ISO 1101 defines it among the form tolerances. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
 ### Flying edges
 
 *Also: discrete flying edges*
@@ -80,6 +98,15 @@ The small area on the X-ray tube target where the X-rays are produced. (general 
 Its size blurs the projections, and thermal drift moves it during a scan. [Karimi et al. 2022](../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md) [de Oliveira et al. 2014](../sources/t/thermal-drift-geometric-errors-ct_deoliveira_2014.md)
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### Form error
+
+*Also: form errors; form deviation; Formabweichung; form characteristic*
+
+How far a measured feature departs from its ideal shape, as for straightness, flatness, roundness or cylindricity. (general definition)
+Its value depends on the fitting criterion; one paper states that least squares overestimates it compared with minimum zone. [Ravindra et al. 2007](../sources/m/minimum-zone-cylindricity-cmm-data_ravindra_2007.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
 ### Forward projection
 

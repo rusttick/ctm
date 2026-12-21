@@ -35,5 +35,7 @@ Moroni, G.; Petrò, S.; Polini, W. (2017). Geometrical product specification and
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

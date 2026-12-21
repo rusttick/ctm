@@ -40,5 +40,11 @@ Shakarji, C.M. (1998). Least-Squares Fitting Algorithms of the NIST Algorithm Te
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
+- [Reference data and testing of fitting software](../../stages/fitting-software-reference-data.md)
 <!-- referenced-by:end -->

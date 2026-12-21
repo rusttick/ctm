@@ -25,5 +25,7 @@ ISO 5458:2018 Geometrical product specifications (GPS) — Geometrical toleranci
 ## Referenced by
 
 - [Application of new rules for pattern specification according ISO GPS. MM Science Journal 2020(4):4170–4178](../p/pattern-specification-rules-iso-gps_petr_2020.md)
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Glossary: C](../../glossary/c.md)
 - [Język specyfikacji geometrii wyrobów – tajemniczy i nieznany czy drugi język ojczysty każdego inżyniera? Mechanik 93(7):18–23](../g/gps-language-second-native-language_humienny_2020.md)
 <!-- referenced-by:end -->

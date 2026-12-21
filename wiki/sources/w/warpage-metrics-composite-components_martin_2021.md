@@ -38,5 +38,8 @@ Martin, E.J.; Tutunea-Fatan, O.R.; Gergely, R.; Okonski, D.A. (2021). Quantitati
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: W](../../glossary/w.md)
+- [Wall thickness and warpage](../../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

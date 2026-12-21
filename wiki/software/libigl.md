@@ -22,7 +22,10 @@ header-based C++ geometry-processing library (meshes, Eigen matrices); includes 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 - [Registration (stage L)](../stages/L-registration.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)
+- [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

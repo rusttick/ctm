@@ -22,6 +22,9 @@ GUI and command-line application for 3D point clouds and triangle meshes; origin
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

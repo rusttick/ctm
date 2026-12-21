@@ -167,6 +167,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 ## Referenced by
 
 - [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
+- [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: G](../glossary/g.md)

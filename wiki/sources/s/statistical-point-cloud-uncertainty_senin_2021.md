@@ -29,5 +29,5 @@ Senin, N.; Catalucci, S.; Moretti, M.; Leach, R. K. (2021). Statistical point cl
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 <!-- referenced-by:end -->

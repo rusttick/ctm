@@ -40,5 +40,9 @@ Inui, M.; Umezu, N.; Shimane, R. (2016). Shrinking sphere: A parallel algorithm 
 ## Referenced by
 
 - [BoneJ](../../software/bonej.md)
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: S](../../glossary/s.md)
 - [PoreSpy](../../software/porespy.md)
+- [Wall thickness and warpage](../../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

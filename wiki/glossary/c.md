@@ -46,6 +46,15 @@ A survey of point-cloud denoising uses it to score results. [Wang et al. 2025](.
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 
+### Chebyshev fit
+
+*Also: Chebyshev fits; minimax fit; Chebyshev association; Chebyshev best fit; Tschebyscheff-Ausgleich*
+
+A fit that minimises the largest distance from the points to the ideal element, rather than the sum of squared distances. [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md)
+For form it gives the minimum zone; its cost has corners and hidden local minima, so it is harder to compute than least squares. [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
 ### Coherent point drift
 
 *Also: CPD*
@@ -54,6 +63,14 @@ A probabilistic point-set registration: the points of one set are the centres of
 It needs no explicit point pairs, and has rigid, affine and non-rigid forms. [Myronenko & Song 2010](../sources/c/coherent-point-drift-registration_myronenko_2010.md)
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
+
+### Combined zone
+
+*Also: CZ; CZR; SZ; SIM; separate zones; simultaneous requirement*
+
+ISO modifiers that group several tolerance zones with fixed location or orientation to each other (CZ, CZR) or state that they apply together (SIM); SZ keeps zones separate. [ISO 5458:2018](../sources/i/iso-5458-pattern-combined-specification_iso_2018.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
 ### Cone beam
 
@@ -126,6 +143,15 @@ One simulation study uses (mean of object − mean of background) / (standard de
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
 
+### Convex hull
+
+*Also: convex hulls*
+
+The smallest convex shape that contains a set of points. (general definition)
+Combinatorial Chebyshev fitting methods and a 2D minimum-zone line search work on it. [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md) [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
 ### Convolutional neural network
 
 *Also: CNN; neural network; neural networks; deep learning; deep network*
@@ -169,3 +195,21 @@ Main article: [Uncertainty of a registration](../stages/registration-uncertainty
 ### Cupping
 
 An image artefact in which a homogeneous object shows lower grey values towards its centre than near its edges (general definition).
+
+### Cut-off wavelength
+
+*Also: cut-off; cutoff; cutoff wavelength; nesting index; λc*
+
+The wavelength at which a surface-texture filter separates what it keeps from what it removes, for example roughness from waviness. (general definition)
+ISO 16610 calls this filter setting the nesting index; ISO/TS 16610-31 gives recommended values. [ISO/TS 16610-31:2010](../sources/i/iso-ts-16610-31-robust-gaussian-regression-filter_iso_2010.md)
+
+Main article: [ISO 16610 profile and surface filters](../stages/iso-16610-filters.md)
+
+### Cylindricity
+
+*Also: 円筒度; cylindrical form error*
+
+How far a cylindrical surface departs from a perfect cylinder: the gap between two coaxial cylinders that hold all its points. (general definition)
+It is evaluated by minimum zone, least-squares, maximum inscribed or minimum circumscribed reference cylinders. [Ravindra et al. 2007](../sources/m/minimum-zone-cylindricity-cmm-data_ravindra_2007.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)

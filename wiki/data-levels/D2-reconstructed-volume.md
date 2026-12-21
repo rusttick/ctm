@@ -8,6 +8,8 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 - [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
@@ -22,4 +24,5 @@ Not yet written.
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+- [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

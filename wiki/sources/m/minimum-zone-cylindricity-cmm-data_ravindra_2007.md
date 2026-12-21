@@ -38,5 +38,7 @@ Ravindra, K.; Das, C.V.; Valli, M.P.; Rao, D.N. (2007). Evaluation of form error
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
 <!-- referenced-by:end -->

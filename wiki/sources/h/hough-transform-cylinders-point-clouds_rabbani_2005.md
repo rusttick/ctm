@@ -38,5 +38,7 @@ Rabbani, T.; van den Heuvel, F. (2005). Efficient Hough transform for automatic 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: H](../../glossary/h.md)
 <!-- referenced-by:end -->

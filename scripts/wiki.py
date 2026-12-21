@@ -364,7 +364,7 @@ def expand(text, page, by_key, short, ptable, gtable):
     bad = []
 
     def cite(m):
-        key, _, txt = m.group(1).partition('|')
+        key, _, txt = m.group(1).replace('\\|', '|').partition('|')
         e = resolve_key(key.strip(), by_key, short)
         if not e:
             bad.append('[@%s]' % key.strip())
@@ -372,7 +372,7 @@ def expand(text, page, by_key, short, ptable, gtable):
         return '[%s](%s)' % (txt.strip() or e.label, rel(e.path, page))
 
     def link(m):
-        name, _, txt = m.group(1).partition('|')
+        name, _, txt = m.group(1).replace('\\|', '|').partition('|')
         name, txt = name.strip(), txt.strip()
         if name.startswith('rec:'):
             target = os.path.join(ROOT, name[4:].split('#')[0])

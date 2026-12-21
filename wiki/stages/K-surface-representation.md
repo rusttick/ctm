@@ -159,6 +159,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: F](../glossary/f.md)
@@ -172,6 +173,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [Glossary: T](../glossary/t.md)
 - [Glossary: U](../glossary/u.md)
 - [Interpolation and sampling (stage H)](H-interpolation.md)
+- [ISO 16610 profile and surface filters](iso-16610-filters.md)
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Registration (stage L)](L-registration.md)

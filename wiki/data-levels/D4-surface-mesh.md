@@ -9,6 +9,8 @@ Not yet written.
 ## Referenced by
 
 - [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Glossary: P](../glossary/p.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
@@ -23,4 +25,5 @@ Not yet written.
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+- [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

@@ -37,5 +37,7 @@ Forbes, A.B. (1991, revised ed. of the April 1989 report). Least-squares best-fi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: G](../../glossary/g.md)
 <!-- referenced-by:end -->

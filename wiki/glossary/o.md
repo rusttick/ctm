@@ -11,6 +11,15 @@ Dual contouring simplifies on one, and screened Poisson reconstruction solves on
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### One-sided fit
+
+*Also: one-sided fitting; one-sided minimax; two-sided fit; two-sided minimax*
+
+A fit in which the ideal element must stay on one side of all points, outside or inside the material; a two-sided fit lets points lie on both sides. [Feng & Hopp 1991](../sources/r/review-geometric-tolerancing-theories-algorithms_feng_1991.md)
+Inscribed and circumscribed fits are one-sided. [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
 ### Ordered subsets
 
 *Also: OS; ordered-subsets*

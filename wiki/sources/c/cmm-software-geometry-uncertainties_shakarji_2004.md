@@ -36,5 +36,7 @@ Shakarji, C.M.; Raffaldi, J. (2004). Evaluating Coordinate Measuring Machine Sof
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: M](../../glossary/m.md)
+- [Reference data and testing of fitting software](../../stages/fitting-software-reference-data.md)
 <!-- referenced-by:end -->

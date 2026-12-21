@@ -35,5 +35,6 @@ Shimokawabe, A. (下河辺明); Toyoyama, A.; Fukuda, M. (1984). Evaluation of f
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: M](../../glossary/m.md)
 <!-- referenced-by:end -->

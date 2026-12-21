@@ -21,5 +21,6 @@ ITK filters for binary thinning in 3D (skeleton) and medial thickness estimation
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

@@ -28,5 +28,5 @@ Leirmo, T.L.; Semeniuta, O.; Martinsen, K. (2020). Tolerancing from STL data: A 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
 <!-- referenced-by:end -->

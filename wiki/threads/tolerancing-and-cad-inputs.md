@@ -9,4 +9,6 @@ Not yet written.
 ## Referenced by
 
 - [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+- [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 <!-- referenced-by:end -->

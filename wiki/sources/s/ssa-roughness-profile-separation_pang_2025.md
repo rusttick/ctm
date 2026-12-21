@@ -38,5 +38,10 @@ Pang, Z.; Gan, X.; Kong, M. (2025). Surface roughness profile separation using s
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
+- [ISO 16610 profile and surface filters](../../stages/iso-16610-filters.md)
 - [ISO/TS 16610-31:2010 — Geometrical product specifications (GPS) - Filtration - Part 31: Robust profile filters: Gaussian regression filters](../i/iso-ts-16610-31-robust-gaussian-regression-filter_iso_2010.md)
 <!-- referenced-by:end -->

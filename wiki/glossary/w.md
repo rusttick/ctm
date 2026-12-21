@@ -2,6 +2,24 @@
 
 # Glossary: W
 
+### Wall thickness
+
+*Also: thickness; thickness analysis; ray method; ray-based thickness; Wanddickenmessung; 肉厚*
+
+The distance across the material at a point of a part. (general definition)
+On meshes it is defined by a ray cast inward along the normal or by the largest inscribed sphere; the two fail in different places. [Baltadouros & Duflou 2026](../sources/p/process-aware-thickness-analysis-cad_baltadouros_2026.md)
+
+Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
+
+### Warpage
+
+*Also: warp; warping*
+
+Unwanted bending or twisting of a part away from its nominal shape, for example after moulding. (general definition)
+One study reduces it to single-number metrics of the deviation from CAD. [Martin et al. 2021](../sources/w/warpage-metrics-composite-components_martin_2021.md)
+
+Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
+
 ### Watershed
 
 A region-based segmentation method; applied to the gradient-magnitude image of a CT volume, it gives a binary volume of the part.
@@ -35,3 +53,12 @@ A higher-order interpolation scheme; it is one of the interpolants compared with
 [Ouermi et al. 2024](../sources/i/isosurface-uncertainty-interpolation-methods_ouermi_2024.md)
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+
+### Winding number
+
+*Also: winding numbers; generalised winding number; generalized winding number; fast winding number; fast winding numbers*
+
+For a point and a closed surface, how many times the surface wraps around the point: about 1 inside and 0 outside. (general definition)
+A generalised form gives a robust inside-or-outside answer for meshes with holes or self-intersections and for point clouds. [Barill et al. 2018](../sources/f/fast-winding-numbers-soups-clouds_barill_2018.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)

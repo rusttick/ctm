@@ -8,5 +8,5 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Reference data and testing of fitting software](fitting-software-reference-data.md)
 <!-- referenced-by:end -->

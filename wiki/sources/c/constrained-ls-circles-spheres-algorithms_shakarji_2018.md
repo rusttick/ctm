@@ -40,5 +40,7 @@ Shakarji, C.M.; Srinivasan, V. (2018). On Algorithms and Heuristics for Constrai
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: V](../../glossary/v.md)
 <!-- referenced-by:end -->

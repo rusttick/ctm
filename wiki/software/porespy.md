@@ -29,6 +29,8 @@ Python collection of image-analysis tools for 3D images of porous materials from
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)
+- [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

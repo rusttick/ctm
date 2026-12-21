@@ -45,6 +45,8 @@ C++/Python library for 3D data processing: point clouds, triangle meshes, voxel 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 - [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 - [Registration (stage L)](../stages/L-registration.md)

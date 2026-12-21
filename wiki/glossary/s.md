@@ -77,11 +77,62 @@ The second version can come from a split of the projections or from another cont
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Shape diameter function
+
+*Also: shape diameter*
+
+A thickness measure on meshes: rays are cast inward in a cone around the normal and their lengths averaged. [Cabiddu & Attene 2017](../sources/e/epsilon-shapes-thin-features_cabiddu_2017.md)
+It is sensitive to the number of rays and behaves unexpectedly near extremities.
+
+Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
+
+### Shrinking sphere
+
+*Also: shrinking-sphere algorithm; shrinking sphere algorithm*
+
+An algorithm for the maximum inscribed sphere at a surface point: a large sphere is repeatedly replaced by a smaller one set by the most constraining polygon. [Inui et al. 2016](../sources/s/shrinking-sphere-thickness-3d-objects_inui_2016.md)
+
+Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
+
 ### Signal-to-noise ratio
 
 *Also: SNR*
 
 The strength of a signal divided by the strength of its noise; a larger value means a cleaner signal. (general definition)
+
+### Signed distance
+
+*Also: signed distances; signed distance field; signed distance fields; signed distance function; signed deviation*
+
+A distance to a surface with a sign that says whether the point lies inside or outside. (general definition)
+Defective meshes make the sign hard to get; offset surfaces and winding numbers are two ways. [Xu & Barbic 2014](../sources/s/signed-distance-fields-polygon-soup_xu_2014.md) [Barill et al. 2018](../sources/f/fast-winding-numbers-soups-clouds_barill_2018.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Simulated annealing
+
+*Also: annealing*
+
+A random search for a global minimum that accepts some uphill steps, fewer as it proceeds. (general definition)
+NIST reference algorithms for minimum-zone, inscribed and circumscribed fits use it because those costs have hidden local minima. [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Singular spectrum analysis
+
+*Also: SSA*
+
+A signal decomposition: the profile is embedded in a matrix, split by singular value decomposition, grouped and averaged back. [Pang et al. 2025](../sources/s/ssa-roughness-profile-separation_pang_2025.md)
+
+Main article: [ISO 16610 profile and surface filters](../stages/iso-16610-filters.md)
+
+### Singular value decomposition
+
+*Also: SVD; eigenvector fit*
+
+A matrix factorisation that, applied to centred points, gives the least-squares plane or line directly. [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
 ### Sinogram
 
@@ -142,6 +193,14 @@ Standard uncertainties of all inputs combine into a combined standard uncertaint
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 
+### STEP
+
+*Also: ISO 10303; STEP AP242; AP242; Part 21; STEP file*
+
+The ISO 10303 standard for exchanging product data; its application protocol AP242 carries 3D geometry and machine-readable GD&T. [ISO 10303-242:2025](../sources/i/iso-10303-242_iso_2025.md)
+
+Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
+
 ### Step wedge
 
 *Also: step wedges; step-wedge*
@@ -167,6 +226,15 @@ Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 A Markov chain Monte Carlo sampler driven by gradients. One source uses it to draw samples of the poses that an ICP registration could reach, so that symmetries and wrong pairings show in the result. [Maken et al. 2020](../sources/b/bayesian-icp-motion-uncertainty_maken_2020.md)
 
 Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
+### Straightness
+
+*Also: straightness tolerance*
+
+How far a line on a part departs from a straight line. (general definition)
+ISO 1101 defines it among the form tolerances. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
 ### Streak artefact
 
@@ -215,6 +283,14 @@ Finer than one voxel: a sub-voxel method places surface points between voxel cen
 [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### Substitute feature
+
+*Also: substitute features; associated feature; associated features; substitute element; Ausgleichselement; association*
+
+The ideal element (plane, circle, cylinder) fitted to measured points to stand in for a real feature. [Feng & Hopp 1991](../sources/r/review-geometric-tolerancing-theories-algorithms_feng_1991.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
 ### Super-resolution
 

@@ -39,5 +39,9 @@ Srinivasan, V.; Shakarji, C.M.; Morse, E.P. (2012). On the Enduring Appeal of Le
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: M](../../glossary/m.md)
 <!-- referenced-by:end -->

@@ -19,6 +19,15 @@ One framework predicts it as an error ellipse for any target location from the f
 
 Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
 
+### Tessellated geometry
+
+*Also: tessellated model; tessellated nominal; tessellated nominals; tessellation; tessellated*
+
+A surface made of many small flat facets, usually triangles, as in STL files. (general definition)
+One recommended practice keeps a link from each facet to its exact CAD face so measurement stays exact. [CAx Implementor Forum 2019](../sources/r/rp-tessellated-3d-geometry_caxif_2024.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Thermal drift
 
 *Also: drift*
@@ -26,6 +35,15 @@ Main article: [Uncertainty of a registration](../stages/registration-uncertainty
 Slow movement of the focal spot and the manipulator during a scan as the system heats up, which shifts later projections against earlier ones. [de Oliveira et al. 2014](../sources/t/thermal-drift-geometric-errors-ct_deoliveira_2014.md)
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### Tolerance zone
+
+*Also: tolerance zones*
+
+The region of space, such as two parallel planes or a cylinder, within which a toleranced feature must lie. (general definition)
+One paper notes that ISO GPS often leaves open how to turn a zone into a single measured value. [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
 ### Topological ambiguity
 
@@ -103,3 +121,11 @@ Main article: [Registration (stage L)](../stages/L-registration.md)
 A condition on the source path for cone-beam data to be complete; a circular orbit does not meet it, so FDK volumes lose grey value along the rotation axis as the cone angle grows. [Magkos et al. 2021](../sources/c/cone-beam-artefacts-directt_magkos_2021.md)
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+
+### Two-point size
+
+*Also: two-point sizes; LP; local size; statistical size*
+
+A size measured between two opposite points; ISO 14405-1 also defines least-squares, inscribed, circumscribed and statistical sizes. [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)

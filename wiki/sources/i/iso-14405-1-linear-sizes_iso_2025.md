@@ -28,5 +28,8 @@ ISO 14405-1:2025 Geometrical product specifications (GPS) — Dimensional tolera
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: T](../../glossary/t.md)
 <!-- referenced-by:end -->

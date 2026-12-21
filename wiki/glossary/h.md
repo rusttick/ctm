@@ -34,3 +34,12 @@ Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 A beam-hardening artefact in which dark bands between holes in a dense part cross and form regular spots that can be mistaken for real features. [Chen et al. 2016](../sources/b/beam-hardening-new-manifestation-correction_chen_2016.md)
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
+### Hough transform
+
+*Also: Hough; sequential Hough transform*
+
+A detection method in which each data point votes for all shapes it could belong to; shapes with many votes are found. (general definition)
+One paper finds cylinders in point clouds in two low-dimensional steps: axis direction, then centre and radius. [Rabbani & van den Heuvel 2005](../sources/h/hough-transform-cylinders-point-clouds_rabbani_2005.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)

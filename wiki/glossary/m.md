@@ -70,6 +70,33 @@ In a label field, by contrast, each voxel names one material. [Fayolle et al. 20
 
 Main article: [Multi-material interfaces](../stages/multi-material-interfaces.md)
 
+### Maximum inscribed fit
+
+*Also: maximum inscribed; maximum-inscribed; maximum inscribed circle; maximum inscribed cylinder; largest inscribed; largest inscribed feature*
+
+The largest ideal circle, sphere or cylinder that fits inside the measured points. [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md)
+It is a one-sided relative of the Chebyshev fit. [Feng & Hopp 1991](../sources/r/review-geometric-tolerancing-theories-algorithms_feng_1991.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Maximum inscribed sphere
+
+*Also: MIS; inscribed sphere; sphere method; sphere-based thickness; Kugelmethode*
+
+In thickness analysis, the largest sphere inside the material that touches a given surface point; its diameter is the thickness there. [Inui et al. 2016](../sources/s/shrinking-sphere-thickness-3d-objects_inui_2016.md)
+It underestimates thickness near convex edges and corners. [Baltadouros & Duflou 2026](../sources/p/process-aware-thickness-analysis-cad_baltadouros_2026.md)
+
+Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
+
+### Maximum material requirement
+
+*Also: MMR; maximum material condition; MMC; least material requirement; LMR; LMC; reciprocity requirement; RPR; bonus tolerance*
+
+An ISO modifier that ties a geometrical tolerance to the size of a feature, typically to secure assembly (MMR) or a minimum wall (LMR). [ISO 2692:2021](../sources/i/iso-2692-mmr-lmr-rpr_iso_2021.md)
+It applies only to cylinders and pairs of parallel opposite planes; ASME expresses the idea with MMC and LMC modifiers.
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Maximum permissible error
 
 *Also: MPE*
@@ -87,6 +114,15 @@ A form of marching cubes that reduces the 256 sign patterns of a cell to 33 case
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### Measurand
+
+*Also: measurands; operative measurand*
+
+The quantity intended to be measured. (general definition)
+One paper argues that ISO GPS does not say how to get a single value from many zone tolerances, and proposes a definition. [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Measurement uncertainty
 
 *Also: uncertainty; uncertainty of measurement*
@@ -95,6 +131,15 @@ A non-negative parameter that describes the spread of the values that can reason
 [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md) [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Medial axis
+
+*Also: medial axis transform; medial axis transformation; MAT; skeleton*
+
+The set of centres of all spheres (or circles) inside a shape that touch its boundary at two or more points. (general definition)
+It is a reference for thickness but costly and sensitive to noise on meshes; it also yields minimum zones for straightness and flatness. [Cabiddu & Attene 2017](../sources/e/epsilon-shapes-thin-features_cabiddu_2017.md) [Feng & Hopp 1991](../sources/r/review-geometric-tolerancing-theories-algorithms_feng_1991.md)
+
+Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 
 ### Median filter
 
@@ -156,6 +201,14 @@ Metal artefact reduction treats it as void and fills it by interpolation. [Amirk
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 
+### Methods divergence
+
+*Also: method divergence*
+
+The finding that different fitting software, or software and hand gauging, give different results for the same part; a 1988 alert brought it to attention. [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md) [Shakarji & Raffaldi 2004](../sources/c/cmm-software-geometry-uncertainties_shakarji_2004.md)
+
+Main article: [Reference data and testing of fitting software](../stages/fitting-software-reference-data.md)
+
 ### Metrological traceability
 
 *Also: traceability; traceable*
@@ -164,6 +217,23 @@ The property of a measurement result that relates it to a reference through a do
 [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Minimum circumscribed fit
+
+*Also: minimum circumscribed; minimum-circumscribed; minimum circumscribed circle; minimum circumscribed cylinder; smallest circumscribed*
+
+The smallest ideal circle, sphere or cylinder that encloses all measured points. [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Minimum zone
+
+*Also: minimum-zone; MZ; minimum zone method; minimum tolerance zone; 最小領域法*
+
+The narrowest zone of a given shape, such as two parallel planes or two concentric circles, that contains all measured points; its width is the form error. [Shimokawabe et al. 1984](../sources/m/minimum-zone-form-errors-method_shimokawabe_1984.md)
+It is found by a Chebyshev fit. [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
 ### Mixed-scale dense network
 

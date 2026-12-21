@@ -38,5 +38,6 @@ Petrò, S.; Pagani, L.; Moroni, G. (2021). Conformance and nonconformance in seg
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 <!-- referenced-by:end -->

@@ -38,7 +38,11 @@ CAx Implementor Forum (CAx-IF, now MBx Interoperability Forum) (2024). Recommend
 ## Referenced by
 
 - [An Innovative Approach to PMI Analysis and Enhancing Information Flow Efficiency](../p/pmi-analysis-step-information-flow_qiao_2023.md)
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
 - [EN 9300 — series, Aerospace series — LOTAR — LOng Term Archiving and Retrieval of digital technical product documentation such as 3D, CAD and PDM data (ASD-STAN / CEN; joint with the LOTAR International project). Parts of interest: -001:2024 …](../e/en-9300-lotar_asd_2024.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: P](../../glossary/p.md)
 - [ISO 10303-242:2025 — Industrial automation systems and integration — Product data representation and exchange — Part 242: Application protocol: Managed model-based 3D engineering](../i/iso-10303-242_iso_2025.md)
 - [Recommended Practices for 3D Tessellated Geometry](rp-tessellated-3d-geometry_caxif_2024.md)
 - [Recommended Practices for Geometric and Assembly Validation Properties](rp-geometric-validation-properties_caxif_2024.md)

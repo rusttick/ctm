@@ -96,6 +96,15 @@ An iterative reconstruction in which a trained artefact-reduction network serves
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### PMI
+
+*Also: product and manufacturing information; semantic PMI; graphic PMI; presentation PMI*
+
+Dimensions, tolerances, datums and notes attached to a 3D CAD model instead of a drawing. (general definition)
+Semantic PMI is machine-readable; graphic (presentation) PMI is only for display. [Lipman & Filliben 2020](../sources/t/testing-gdt-implementations-cad_lipman_2020.md) [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md)
+
+Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
+
 ### Point cloud
 
 *Also: point clouds; point set; point sets*
@@ -165,6 +174,15 @@ It needs the spectrum and the attenuation curves of the materials, or estimates 
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Position tolerance
+
+*Also: position; positional tolerance; true position; location tolerance*
+
+A geometrical tolerance that limits how far a feature, usually an axis or centre plane, may lie from its exact place relative to datums. (general definition)
+ISO 1101 defines it with the other location tolerances. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Prewitt operator
 
 *Also: Prewitt; 3D Prewitt*
@@ -199,6 +217,15 @@ The surface-determination threshold affects both. [Moroni & Petrò 2016](../sour
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### Profile tolerance
+
+*Also: profile tolerances; profile of a surface; profile of a line; surface profile tolerance; line profile tolerance; profile tolerancing*
+
+A tolerance that keeps a line or surface of any shape inside a zone around its exact nominal shape. (general definition)
+ISO 1660 sets the rules for line and surface profiles, including offset and unequal zones. [ISO 1660:2017](../sources/i/iso-1660-profile-tolerancing_iso_2017.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Projection
 
 *Also: projections; radiograph; radiographs; projection image; X-ray projection*
@@ -224,3 +251,12 @@ A 3×4 matrix that maps a 3D point to its position on the detector for one view;
 The direct linear transform estimates it from marker images. [Ladikos & Wein 2012](../sources/g/geometric-calibration-bundle-adjustment-cbct_ladikos_2012.md)
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### Pseudonormal
+
+*Also: pseudonormals; angle-weighted pseudonormal; pseudonormal test*
+
+A normal assigned to a vertex or edge of a mesh, used to decide whether a nearby point lies inside or outside. (general definition)
+Winding numbers and offset-surface methods replace or limit this test on defective meshes. [Barill et al. 2018](../sources/f/fast-winding-numbers-soups-clouds_barill_2018.md) [Xu & Barbic 2014](../sources/s/signed-distance-fields-polygon-soup_xu_2014.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)

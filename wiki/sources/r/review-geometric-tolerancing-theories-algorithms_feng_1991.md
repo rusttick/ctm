@@ -35,5 +35,9 @@ Feng, S.C.; Hopp, T.H. (1991). A Review of Current Geometric Tolerancing Theorie
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: O](../../glossary/o.md)
+- [Glossary: S](../../glossary/s.md)
 <!-- referenced-by:end -->

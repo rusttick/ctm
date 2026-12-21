@@ -27,6 +27,14 @@ The research found no source on it for CT data.
 
 Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
 
+### Reference software
+
+*Also: reference algorithm; reference algorithms; reference implementation*
+
+Fitting software built and checked by a national metrology institute so that other software can be compared with it. [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md) [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md)
+
+Main article: [Reference data and testing of fitting software](../stages/fitting-software-reference-data.md)
+
 ### Region-of-interest CT
 
 *Also: ROI CT; region of interest; region-of-interest; ROI; local tomography*
@@ -104,3 +112,38 @@ A fitting cost that grows slowly for large residuals, so that outliers pull the 
 One global method uses a scaled Geman-McClure penalty, another a multi-sensor registration with M-estimation. [Zhou et al. 2016](../sources/f/fast-global-registration_zhou_2016.md) [Ding et al. 2020](../sources/g/gp-multisensor-fusion-complex-surfaces_ding_2020.md)
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
+
+### Robust Gaussian regression filter
+
+*Also: robust Gaussian filter; robust Gaussian regression; ISO 16610-31*
+
+A profile filter that fits a local second-degree polynomial with Gaussian weights and iterates so that spikes get zero weight. [ISO/TS 16610-31:2010](../sources/i/iso-ts-16610-31-robust-gaussian-regression-filter_iso_2010.md)
+
+Main article: [ISO 16610 profile and surface filters](../stages/iso-16610-filters.md)
+
+### Roughness
+
+*Also: roughness profile; surface roughness; waviness; Ra; Rq; Rku*
+
+The fine, short-wavelength part of a surface's texture; waviness is the longer-wavelength part, and form the overall shape. (general definition)
+Filters split a measured profile into these parts before parameters such as Ra are computed. [Pang et al. 2025](../sources/s/ssa-roughness-profile-separation_pang_2025.md)
+
+Main article: [ISO 16610 profile and surface filters](../stages/iso-16610-filters.md)
+
+### Roundness
+
+*Also: circularity; 真円度; roundness error*
+
+How far a circular section departs from a perfect circle: the gap between two concentric circles that hold all its points. (general definition)
+Its uncertainty falls as the number of measured points grows. [Kusojin et al. 1984](../sources/r/roundness-uncertainty-number-of-points_kusojin_1984.md)
+
+Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Runout
+
+*Also: run-out; total run-out; circular run-out*
+
+A tolerance on the variation of a surface as the part turns about a datum axis. (general definition)
+ISO 1101 defines it; the research found no algorithm source for evaluating it. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)

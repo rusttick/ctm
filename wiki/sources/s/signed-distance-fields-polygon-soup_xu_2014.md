@@ -36,5 +36,8 @@ Xu, H.; Barbic, J. (2014). Signed Distance Fields for Polygon Soup Meshes. Proc.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: S](../../glossary/s.md)
 <!-- referenced-by:end -->

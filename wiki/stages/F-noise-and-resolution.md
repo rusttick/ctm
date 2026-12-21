@@ -158,6 +158,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
@@ -167,6 +168,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - [Glossary: P](../glossary/p.md)
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
+- [ISO 16610 profile and surface filters](iso-16610-filters.md)
 - [Learned segmentation](learned-segmentation.md)
 - [Measuring resolution and noise](resolution-and-noise-measurement.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)

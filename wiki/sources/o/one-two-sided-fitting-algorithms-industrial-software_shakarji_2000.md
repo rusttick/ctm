@@ -36,5 +36,10 @@ Shakarji, C.M. (c. 2000; year not printed, latest reference 1998). Evaluation of
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: O](../../glossary/o.md)
+- [Glossary: S](../../glossary/s.md)
+- [Reference data and testing of fitting software](../../stages/fitting-software-reference-data.md)
 <!-- referenced-by:end -->

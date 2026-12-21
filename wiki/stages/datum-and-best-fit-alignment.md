@@ -97,6 +97,9 @@ Aligning CT data through these datums, instead of by a [best-fit alignment](../g
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
+- [Fitting geometric elements](fitting-geometric-elements.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)

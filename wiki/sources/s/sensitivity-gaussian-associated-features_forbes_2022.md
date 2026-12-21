@@ -35,5 +35,5 @@ Forbes, A. (2022). Sensitivity analysis for Gaussian-associated features. Applie
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 <!-- referenced-by:end -->

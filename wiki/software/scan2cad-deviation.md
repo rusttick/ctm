@@ -20,5 +20,7 @@ small Gradio demo that aligns an as-built point cloud to a CAD mesh by an SVD-ba
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

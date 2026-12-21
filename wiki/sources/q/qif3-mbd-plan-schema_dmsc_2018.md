@@ -39,5 +39,6 @@ Dimensional Metrology Standards Consortium (2018). Quality Information Framework
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Glossary: Q](../../glossary/q.md)
 <!-- referenced-by:end -->

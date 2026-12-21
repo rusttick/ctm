@@ -40,5 +40,8 @@ Dahl, V.A.; Dahl, A.B. (2023). Fast Local Thickness. Proc. IEEE/CVF CVPR Worksho
 ## Referenced by
 
 - [BoneJ](../../software/bonej.md)
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: L](../../glossary/l.md)
 - [PoreSpy](../../software/porespy.md)
+- [Wall thickness and warpage](../../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

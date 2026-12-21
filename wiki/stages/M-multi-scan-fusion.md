@@ -145,6 +145,7 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 ## Referenced by
 
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md)
+- [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: J](../glossary/j.md)
