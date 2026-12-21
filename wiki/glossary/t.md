@@ -36,6 +36,15 @@ For CT the guideline VDI/VDE 2630-2.1 determines it with calibrated workpieces. 
 
 Main article: [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 
+### Technical data package
+
+*Also: TDP; TDPs; technical data packages*
+
+The set of design and manufacturing data that defines an item for procurement and production. (general definition)
+A 2010 workshop found that the first article report is not required as part of one. [Frechette et al. 2011](../sources/m/mbe-tdp-requirements_frechette_2011.md)
+
+Main article: [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
+
 ### Tessellated geometry
 
 *Also: tessellated model; tessellated nominal; tessellated nominals; tessellation; tessellated*
@@ -215,6 +224,15 @@ Evaluating a standard uncertainty by statistical analysis of repeated observatio
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 
+### Type approval
+
+*Also: TA; type-approval; type approval certificate; type approval certificates*
+
+Approval of a product type, after design review and prototype tests, so that units of the type need not each be assessed. (general definition)
+One classification society's rules set, per item, type approval, type approval with works recognition, or design assessment of the specific unit. [BV NR266](../sources/s/survey-materials-equipment-classification-nr266_bureau-veritas_2026.md)
+
+Main article: [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
+
 ### Type B evaluation
 
 *Also: Type B; type B evaluation of uncertainty*
@@ -222,3 +240,11 @@ Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and
 Evaluating a standard uncertainty by means other than statistics of repeated observations, such as certificates, specifications or earlier data. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Type test
+
+*Also: type tests; типовые испытания; типові випробування*
+
+In post-Soviet practice, tests run on series items that include a proposed change to design or manufacturing technology, to judge whether the change works. [Ukrainian MoD 2024](../sources/t/type-tests-serial-weapons-changes_mou_2024.md) [ГОСТ 15.309-98](../sources/g/gost-15-309-testing-acceptance-produced-goods_mgs_1998.md)
+
+Main article: [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md)

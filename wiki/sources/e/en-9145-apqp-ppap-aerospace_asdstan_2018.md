@@ -29,4 +29,7 @@ EN 9145:2018 / BS EN 9145:2018 / SAE AS9145 (2016) Aerospace series — Requirem
 ## Referenced by
 
 - [Contributions concerning the possibility of implementing the APQP concept in the aerospace industry](../a/apqp-concept-aerospace-industry_pop_2018.md)
+- [Glossary: A](../../glossary/a.md)
+- [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

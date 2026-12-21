@@ -34,7 +34,12 @@ AIAG (2006). Production Part Approval Process (PPAP), 4th edition (product code 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Glossary: P](../../glossary/p.md)
+- [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
 - [VDA Band 1 — Dokumentierte Information und Aufbewahrung / Volume 1 — Documented Information and Retention](../v/vda1-documented-information-retention_vda_2026.md)
 - [VDA Band 2 — Sicherung der Qualität von Lieferungen — Produktionsprozess- und Produktfreigabe (PPF)](../v/vda2-ppf_vda_2026.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 - [Процедура одобрения производственных деталей (PPAP) в автомобильной промышленности](ppap-russian-practice_ibragimov_2025.md)
 <!-- referenced-by:end -->

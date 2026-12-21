@@ -31,5 +31,7 @@ NAVSEA S9074-AQ-GIB-010/248 Requirements for Welding and Brazing Procedure and P
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

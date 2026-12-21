@@ -30,5 +30,6 @@ EN 9162:2018 Aerospace series — Aerospace operator self-verification programs 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: O](../../glossary/o.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

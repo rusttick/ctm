@@ -163,6 +163,14 @@ Defective meshes make the sign hard to get; offset surfaces and winding numbers 
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### Significant production run
+
+*Also: significant production runs*
+
+A run made with production tooling, gauges, settings and operators to supply parts for approval; one automotive customer sets one hour to one shift and at least 300 parts. [Astemo Americas 2026](../sources/s/supplier-development-manual-section-02_astemo_2026.md)
+
+Main article: [Per-cavity, per-tool and per-site practice](../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+
 ### Simulated annealing
 
 *Also: annealing*
@@ -195,6 +203,15 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 The projection data of one detector row arranged by angle, one line per view; a point in the object traces a sine curve in it. (general definition)
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+
+### Source inspection
+
+*Also: source inspections; source verification*
+
+Inspection by the customer at the supplier's site. (general definition)
+In one study the customer's inspector picked FAI measurements, reviewed how they were made and tried to reproduce them; nuclear dedication uses source verification with hold points. [Sandia 2018](../sources/m/model-authorized-product-realization_snl_2018.md) [NRC IP 43004](../sources/i/ip-43004-commercial-grade-dedication_nrc_2023.md)
+
+Main article: [Steps of a first article inspection](../topics/first-article-inspection/fai-process-steps.md)
 
 ### Source-to-detector distance
 
@@ -229,6 +246,15 @@ How fine a detail an image can still show separately. (general definition)
 In one CT study it was lower at the edge of the scan field than on the rotation axis. [Shan et al. 2026](../sources/n/non-uniform-spatial-resolution-xct-mtf_shan_2026.md)
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### Special process
+
+*Also: special processes; special-process supplier; special-process suppliers*
+
+A production process, such as heat treatment, plating or non-destructive testing, whose result cannot be fully checked on the finished part and is controlled by approving the process and its supplier. (general definition)
+The second aerospace first-article form lists special processes with their certificates. [9102 forms (IAQG 2020)](../sources/a/as9102-forms_iaqg_2020.md)
+
+Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
 
 ### Specific risk
 
@@ -396,6 +422,15 @@ Main article: [Experimental uncertainty routes](../stages/experimental-uncertain
 Learned methods that turn a low-resolution image into a higher-resolution one, trained on pairs of low- and high-resolution images. [Wang et al. 2019](../sources/s/super-resolution-micro-ct-deeprock-edsrgan_wang_2019.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Supplier
+
+*Also: suppliers; sub-tier supplier; sub-tier suppliers; sub-supplier; sub-suppliers; sub-tier*
+
+An organisation that makes parts or provides services for a customer; a sub-tier supplier works for a supplier. (general definition)
+Aerospace FAI flows down to suppliers that produce design characteristics. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+
+Main article: [What first article inspection is](../topics/first-article-inspection/fai-definition-and-scope.md)
 
 ### Surface determination
 

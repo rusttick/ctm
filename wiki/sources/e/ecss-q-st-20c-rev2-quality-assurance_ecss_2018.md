@@ -40,4 +40,12 @@ ECSS-Q-ST-20C Rev.2 (2018-02-01) Space product assurance — Quality assurance. 
 ## Referenced by
 
 - [ECSS-E-ST-10-02C — Space engineering — Verification. Noordwijk: ESA Requirements and Standards Division for ECSS. 51 pp.](ecss-e-st-10-02c-rev1-verification_ecss_2018.md)
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: P](../../glossary/p.md)
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
 <!-- referenced-by:end -->

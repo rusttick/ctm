@@ -37,5 +37,8 @@ Rosa, G. J. (2025). QRADLE: Quality Readiness and Advanced Level — a method fo
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
 <!-- referenced-by:end -->

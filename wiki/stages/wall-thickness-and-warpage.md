@@ -114,5 +114,6 @@ CT can measure both over the whole part, but each has several definitions, and t
 - [Glossary: M](../glossary/m.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: W](../glossary/w.md)
+- [Per-cavity, per-tool and per-site practice](../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
 - [Pore and void measures](pore-and-void-measures.md)
 <!-- referenced-by:end -->

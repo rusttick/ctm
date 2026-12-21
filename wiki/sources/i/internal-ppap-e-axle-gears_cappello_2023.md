@@ -35,5 +35,7 @@ Cappello, E. (2023). Internal PPAP Analysis for E-axle Gears. Master's thesis, P
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
 <!-- referenced-by:end -->

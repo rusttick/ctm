@@ -36,6 +36,15 @@ In CT it ranges from one joint reconstruction of scans at several poses to corre
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 
+### Data item description
+
+*Also: DID; data item descriptions; contract data requirements list; CDRL*
+
+A US defence document that sets the content and format of data a contractor delivers; a contract data requirements list calls it up. (general definition)
+Defence spare-parts rules use one for first article test reports. [DLAD Subpart 9.3](../sources/d/dlad-subpart-9-3-first-article_dla_2024.md) [DI-NDTI-80809B](../sources/t/test-inspection-report-did_dod_1997.md)
+
+Main article: [Authority conformity inspection and government first article testing](../topics/first-article-inspection/authority-and-government-first-article.md)
+
 ### Datum
 
 *Also: datums; datum feature; datum features; datum plane; datum planes; datum target*
@@ -116,6 +125,14 @@ Reducing random noise in an image or volume while keeping its structures. (gener
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Design characteristic
+
+*Also: design characteristics; 設計特性*
+
+Any dimensional, visual, functional, mechanical or material feature or property that makes up a design, including in-process features such as as-cast dimensions and process results such as coating thickness. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+
+Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
+
 ### Design of experiments
 
 *Also: DoE; designed experiment; central composite design*
@@ -124,6 +141,15 @@ Choosing a planned set of trial settings so that the effect of each factor on a 
 One CT study used a central composite design over four scan settings with contrast-to-noise ratio as the response. [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md)
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
+### Designed tooling
+
+*Also: qualified tooling; designed or qualified tooling; check fixture; check fixtures; checking fixture; checking fixtures; checking aid; checking aids; gabarito de controle*
+
+Product-specific tooling made to check characteristics, such as check fixtures and CMM programs. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+Aerospace FAI validates its use; one prime forbids special inspection tooling as the FAI medium. [Textron Systems 2018](../sources/s/supplier-fai-instruction-qa-sp52_textron_2018.md)
+
+Main article: [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
 
 ### Detail detectability
 
@@ -203,6 +229,14 @@ A machine-readable calibration certificate in XML, with administrative data, mea
 
 Main article: [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
 
+### Digital product definition
+
+*Also: DPD; digital product definitions*
+
+Digital files that state product requirements, such as a 3D model with reduced 2D sheets or a model with characteristics as text. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+
+Main article: [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
+
 ### Digital signature
 
 *Also: digital signatures; electronic signature; electronic signatures; XML signature; XML-DSig*
@@ -211,6 +245,15 @@ A cryptographic value computed with a private key over data, which anyone with t
 One method embeds such signatures, with metadata on who did what, inside STEP and QIF files. [Hedberg et al. 2016a](../sources/e/embedding-x509-certificates-3d-models_hedberg_2016.md)
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Digital thread
+
+*Also: digital threads*
+
+A linked flow of product data across the life cycle, from as-designed through as-built to as-fielded. (general definition)
+A US defence pilot puts first-article data into it. [Ismailov & Lewis 2024](../sources/m/model-based-first-article-inspection_ndia_2024.md)
+
+Main article: [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
 
 ### Digital twin
 

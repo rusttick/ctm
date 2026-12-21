@@ -32,5 +32,9 @@ NATO AQAP-2110 Edition D Version 1 (2016-06) NATO Quality Assurance Requirements
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 - [ČOS 051673, 1. vydání, Změna 1: Požadavky NATO na ověřování kvality při výstupní kontrole a zkoušení (implements NATO AQAP-2131(C) NATO Quality Assurance Requirements for Final Inspection and Test)](aqap-2131-final-inspection-test-cos-051673_uos_2021.md)
 <!-- referenced-by:end -->

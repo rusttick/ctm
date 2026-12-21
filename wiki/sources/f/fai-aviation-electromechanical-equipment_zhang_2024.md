@@ -32,5 +32,5 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
 <!-- referenced-by:end -->

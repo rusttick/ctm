@@ -55,6 +55,22 @@ In one CT test a ball plate covered seven measuring positions with one move. [Mo
 
 Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 
+### Ballooned drawing
+
+*Also: ballooned drawings; ballooning; ballooned document; ballooned documents; balloon number; balloon numbers; numbered drawing; バルーン文書; Positionsnummern*
+
+A drawing, purchase order or digital product definition on which every characteristic carries a unique sequential number, the "balloon", that the first-article report refers to. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+
+Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
+
+### Baseline part number
+
+*Also: baseline part; ベースラインとなる部品番号*
+
+The configuration that passed the previous first article inspection, against which a partial FAI is made. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+
+Main article: [When first article inspection is required](../topics/first-article-inspection/fai-triggers-and-repeats.md)
+
 ### Bayesian reconstruction
 
 *Also: posterior variance; posterior mean*

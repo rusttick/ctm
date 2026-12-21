@@ -30,5 +30,5 @@ EN 9100:2018 / SAE AS9100D (2016) / SJAC 9100 — Quality management systems —
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

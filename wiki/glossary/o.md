@@ -28,6 +28,14 @@ Inscribed and circumscribed fits are one-sided. [Shakarji c. 2000](../sources/o/
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
+### Operator self-verification
+
+*Also: self-verification; operator self-inspection; operator self-verification programme*
+
+Production operators checking their own work under a defined programme; aerospace FAI does not count it as independent. [EN 9162:2018](../sources/e/en-9162-operator-self-verification_asdstan_2018.md) [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+
+Main article: [What first article inspection is](../topics/first-article-inspection/fai-definition-and-scope.md)
+
 ### Ordered subsets
 
 *Also: OS; ordered-subsets*

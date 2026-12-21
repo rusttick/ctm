@@ -37,5 +37,6 @@ Minister Obrony Narodowej (2021). Decyzja Nr 116/MON z dnia 1 września 2021 r. 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: Q](../../glossary/q.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
 <!-- referenced-by:end -->

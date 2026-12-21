@@ -38,4 +38,6 @@ SAE AS9102C:2023 Aerospace Series — First Article Inspection Requirements (Rev
 ## Referenced by
 
 - [9102 Form 1 (Part Number Accountability), Form 2 (Product Accountability — Materials, Special Processes, and Functional Testing), Form 3 (Characteristic Accountability, Verification, and Compatibility Evaluation), with form instructions](as9102-forms_iaqg_2020.md)
+- [Glossary: A](../../glossary/a.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

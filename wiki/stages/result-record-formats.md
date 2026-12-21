@@ -136,6 +136,9 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
+- [First article inspection](../topics/first-article-inspection/README.md)
+- [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: K](../glossary/k.md)

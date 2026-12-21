@@ -88,12 +88,14 @@ With hundreds of characteristics on one part, the chance that at least one decis
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article inspection](../topics/first-article-inspection/README.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: G](../glossary/g.md)
 - [Glossary: K](../glossary/k.md)
 - [Glossary: P](../glossary/p.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
+- [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Results data model (stage S)](S-results-data-model.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

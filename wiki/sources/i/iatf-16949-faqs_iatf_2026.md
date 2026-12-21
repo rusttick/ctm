@@ -35,6 +35,12 @@ International Automotive Task Force (2026). IATF 16949:2016 — Frequently Asked
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: L](../../glossary/l.md)
 - [IATF 16949:2016 — Quality management system requirements for automotive production and relevant service parts organizations](iatf-16949-automotive-qms_iatf_2016.md)
 - [ISO 9001:2015 — Quality management systems — Requirements](iso-9001-qms-requirements_iso_2015.md)
+- [Process validation and qualification](../../topics/first-article-inspection/process-validation-and-qualification.md)
+- [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

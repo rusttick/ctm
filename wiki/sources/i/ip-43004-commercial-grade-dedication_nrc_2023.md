@@ -36,7 +36,13 @@ US Nuclear Regulatory Commission (2023). NRC Inspection Manual, Inspection Proce
 ## Referenced by
 
 - [ASME NQA-1-2024 — Quality Assurance Requirements for Nuclear Facility Applications](../a/asme-nqa-1-nuclear-qa_asme_2024.md)
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: S](../../glossary/s.md)
 - [ISO 19443:2018 — Quality management systems — Specific requirements for the application of ISO 9001:2015 by organizations in the supply chain of the nuclear energy sector supplying products and services important to nuclear safety (ITNS)](iso-19443-nuclear-supply-chain-qms_iso_2018.md)
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
 - [Regulatory Guide 1.164, Revision 1 — Dedication of Commercial-Grade Items for Use in Nuclear Power Plants](../r/rg-1-164-dedication-commercial-grade-items_nrc_2024.md)
 - [US NRC. 10 — CFR Part 50 Appendix B — Quality Assurance Criteria for Nuclear Power Plants and Fuel Reprocessing Plants](../c/cfr10-part50-appb-qa-criteria_nrc_2026.md)
 <!-- referenced-by:end -->

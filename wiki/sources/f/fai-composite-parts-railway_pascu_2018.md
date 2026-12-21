@@ -24,5 +24,5 @@ Pascu, C. I.; Gheorghe, S.; Popa, D.; Popa, O. (2018). Aspects about the Quality
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
 <!-- referenced-by:end -->

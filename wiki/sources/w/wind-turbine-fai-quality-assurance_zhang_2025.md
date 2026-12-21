@@ -30,5 +30,6 @@ Zhang, Y.; Gu, W.; Wang, J. (2025). Research on First Article Inspection (FAI)-D
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

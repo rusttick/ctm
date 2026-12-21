@@ -33,5 +33,7 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Process validation and qualification](../../topics/first-article-inspection/process-validation-and-qualification.md)
 <!-- referenced-by:end -->

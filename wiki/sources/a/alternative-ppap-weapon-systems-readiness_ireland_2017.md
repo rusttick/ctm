@@ -35,5 +35,8 @@ Ireland, W. C. (2017). Selection of an Alternative Production Part Approval Proc
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
 <!-- referenced-by:end -->

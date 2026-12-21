@@ -167,6 +167,7 @@ Details are on [Provenance and integrity of result records](result-record-proven
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
+- [First article inspection](../topics/first-article-inspection/README.md)
 - [Formats for result records](result-record-formats.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

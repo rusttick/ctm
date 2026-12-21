@@ -30,5 +30,5 @@ API Specification Q1, Specification for Quality Management System Requirements f
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
 <!-- referenced-by:end -->

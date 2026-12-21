@@ -2,6 +2,15 @@
 
 # Glossary: F
 
+### Failure mode and effects analysis
+
+*Also: FMEA; PFMEA; DFMEA; process FMEA; design FMEA*
+
+A structured review of how a design or process can fail, with the effects and the controls in place. (general definition)
+Design and process FMEAs are elements of production part approval. [Hermans & Liu 2013](../sources/n/new-product-development-ppap-approach_hermans_2013.md)
+
+Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
+
 ### Fatigue
 
 *Also: fatigue life; fatigue strength; high-cycle fatigue; HCF; cyclic strength*
@@ -101,12 +110,37 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
 ### First article inspection
 
-*Also: FAI; first-article inspection; first article inspection report; FAIR; first-article report*
+*Also: FAI; first-article inspection; first article inspection report; FAIR; first-article report; first article; first article qualification; first-piece inspection; контроль первого изделия; КПИ; 初回製品検査; 首件检验; 首件鉴定; 초도품검사; перевірка першого виробу; revue de premier article; contrôle de premier article; inspección de primer artículo; ispezione del primo articolo; kontrola pierwszego artykułu; kontrola prvního kusu*
 
 A complete check of the first part made by a new or changed process against every requirement of its design, recorded in a report. (general definition)
 In aerospace the report is made of three forms: part identity, materials and processes, and a table of characteristics with results. [IAQG 2020](../sources/a/as9102-forms_iaqg_2020.md)
 
 Main article: [First article inspection](../topics/first-article-inspection/README.md)
+
+### First article test
+
+*Also: FAT; first article testing; first article tests; first article approval; first article testing and approval*
+
+Tests of the first article, set in a contract, that show the contractor can supply product meeting all acceptance requirements; US procurement ends them in approval, conditional approval or disapproval. [FAR Subpart 9.3](../sources/f/far-subpart-9-3-first-article_gsa_2026.md)
+An encyclopaedia separates it, as special tests often run at outside laboratories, from FAI. [Wikipedia 2025](../sources/f/first-article-inspection_wikipedia_2026.md)
+
+Main article: [Authority conformity inspection and government first article testing](../topics/first-article-inspection/authority-and-government-first-article.md)
+
+### First production run
+
+*Also: production run; first serial run*
+
+The initial group of one or more parts made by the planned production process; aerospace FAI takes its items from it. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+
+Main article: [When first article inspection is required](../topics/first-article-inspection/fai-triggers-and-repeats.md)
+
+### First-off/last-off validation
+
+*Also: first-off; last-off; first-off/last-off; verification of job set-ups; job set-up verification*
+
+Checking the first and last parts made after a job set-up; automotive practice does it where appropriate. [IATF 16949 FAQs](../sources/i/iatf-16949-faqs_iatf_2026.md)
+
+Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
 
 ### Flat-field correction
 

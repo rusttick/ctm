@@ -35,5 +35,11 @@ Witkin, S. A. (1976). Quality Assurance Program Guidelines for Application to an
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

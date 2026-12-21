@@ -34,6 +34,8 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: T](../../glossary/t.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
 - [ГОСТ Р 58973-2020 Оценка соответствия. Правила к оформлению протоколов испытаний (English: Conformity assessment. Rules for drawing up test reports). Rosstandar](gost-r-58973-test-report-rules_rosstandart_2020.md)
 - [Як працює алгоритм проведення типових випробувань серійних зразків озброєння та військової техніки: пояснення Міноборони. mod.gov.ua (news explainer)](../t/type-tests-serial-weapons-changes_mou_2024.md)
 <!-- referenced-by:end -->

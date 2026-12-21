@@ -38,5 +38,12 @@ Hermans, J. E.; Liu, Y. (2013). Quality Management in the New Product Developmen
 ## Referenced by
 
 - [Contributions concerning the possibility of implementing the APQP concept in the aerospace industry](../a/apqp-concept-aerospace-industry_pop_2018.md)
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
 - [Tools of product quality planning in the production part approval process](../p/ppap-quality-planning-tools_rudolf_2022.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

@@ -119,10 +119,13 @@ This page covers what the research holds on judging defects measured by CT: mode
 ## Referenced by
 
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
+- [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: F](../glossary/f.md)
 - [Glossary: H](../glossary/h.md)
 - [Glossary: W](../glossary/w.md)
+- [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Pore and void measures](pore-and-void-measures.md)
+- [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
 <!-- referenced-by:end -->

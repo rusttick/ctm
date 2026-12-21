@@ -172,6 +172,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Fibre orientation and length](fibre-orientation-and-length.md)
+- [First article inspection](../topics/first-article-inspection/README.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: V](../glossary/v.md)
 - [Learned segmentation](learned-segmentation.md)

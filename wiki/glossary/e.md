@@ -2,6 +2,14 @@
 
 # Glossary: E
 
+### Early-stage control
+
+*Also: initial flow control; initial-flow control; early stage control; 初期流動管理*
+
+Japanese production practice that manages a new product under special rules from development until mass production is stable, then releases it to routine control. [高梨 千賀子 2016](../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md)
+
+Main article: [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md)
+
 ### Edge offset
 
 The systematic difference between the surface position that a surface-determination method finds and the true surface.
@@ -41,6 +49,15 @@ An empirical beam-hardening correction using two spectra; on a multi-material ho
 The research holds no description of how it works.
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
+### End item data package
+
+*Also: EIDP; acceptance data package; ADP*
+
+The set of documents delivered with an item for its acceptance review. (general definition)
+European space rules accept items on one at a delivery review board; NASA agrees the acceptance data package at the production readiness review. [ECSS-Q-ST-20C](../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md) [NPR 8735.2C](../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md)
+
+Main article: [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
 
 ### Envelope requirement
 

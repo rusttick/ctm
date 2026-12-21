@@ -39,5 +39,10 @@ Bartík, P. (2021). Zefektivnění procesu PPAP v automotive společnosti. Maste
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

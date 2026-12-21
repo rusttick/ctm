@@ -34,5 +34,6 @@ Gaiser, A. S. (1997). Die rechtliche Problematik der Erstbemusterungspraxis in d
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

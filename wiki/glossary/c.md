@@ -28,6 +28,15 @@ In CT surface determination it can supply start points that a sub-voxel step the
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
 
+### Cavity
+
+*Also: cavities; mould cavity; mold cavity; multi-cavity tool; multi-cavity mould; Formnest*
+
+One of several part-forming hollows in a mould, die or pattern; each cavity makes its own version of the part. (general definition)
+Automotive approval rules ask for a measured piece from every cavity, each identified. [Astemo Americas 2026](../sources/s/supplier-development-manual-section-02_astemo_2026.md)
+
+Main article: [Per-cavity, per-tool and per-site practice](../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+
 ### Centre of rotation
 
 *Also: CoR; COR; rotation axis; centre-of-rotation offset*
@@ -46,6 +55,15 @@ TEASER does this for registration from correspondences, given a bound on the noi
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Certificate of conformance
+
+*Also: certificates of conformance; C of C; CoC*
+
+A supplier's statement that delivered items meet the order's requirements. (general definition)
+Aerospace FAI accepts a detailed one from special-process suppliers; one prime does not accept a plain one in place of material certificates. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md) [Textron Systems 2018](../sources/s/supplier-fai-instruction-qa-sp52_textron_2018.md)
+
+Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
+
 ### Chamfer distance
 
 *Also: Chamfer*
@@ -57,12 +75,21 @@ Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-p
 
 ### Characteristic
 
-*Also: characteristics; inspection characteristic; product characteristic; key characteristic*
+*Also: characteristics; inspection characteristic; product characteristic; key characteristic; key characteristics; KC; Prüfmerkmal*
 
 A feature of a part that has a requirement, such as a dimension with a tolerance, and is checked during inspection. (general definition)
 The first-article forms list each characteristic with its number, requirement and result. [IAQG 2020](../sources/a/as9102-forms_iaqg_2020.md)
+Key characteristics are those whose variation the aerospace standard EN 9103 requires to be managed, from assemblies down to materials. [EN 9103:2023](../sources/e/en-9103-key-characteristics-variation_asdstan_2023.md)
 
 Main article: [First article inspection](../topics/first-article-inspection/README.md)
+
+### Characteristic accountability
+
+*Also: Form 3; FAI Form 3*
+
+The third aerospace first-article form: a table of every characteristic with its number, location, requirement, result, tooling used and any nonconformance. [9102 forms (IAQG 2020)](../sources/a/as9102-forms_iaqg_2020.md)
+
+Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
 
 ### Chebyshev fit
 
@@ -98,6 +125,23 @@ Main article: [Registration (stage L)](../stages/L-registration.md)
 ISO modifiers that group several tolerance zones with fixed location or orientation to each other (CZ, CZR) or state that they apply together (SIM); SZ keeps zones separate. [ISO 5458:2018](../sources/i/iso-5458-pattern-combined-specification_iso_2018.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Commercial off-the-shelf
+
+*Also: COTS; commercial off-the-shelf item; catalogue item; catalogue items; standard catalogue hardware*
+
+An item sold to a published catalogue specification rather than made to the buyer's design. (general definition)
+Aerospace FAI exempts unmodified ones and requires an FAI for modified ones. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+
+Main article: [What first article inspection is](../topics/first-article-inspection/fai-definition-and-scope.md)
+
+### Commercial-grade dedication
+
+*Also: CGD; dedication; commercial-grade item; commercial-grade items; dedication of commercial-grade items*
+
+The nuclear process that accepts a commercial item for safety-related use by verifying its critical characteristics through one of four acceptance methods. [NRC IP 43004](../sources/i/ip-43004-commercial-grade-dedication_nrc_2023.md)
+
+Main article: [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
 
 ### Compactness
 
@@ -152,6 +196,14 @@ Deciding whether an item meets its specified requirements, such as a tolerance, 
 JCGM 106 treats it with probability distributions for the measured quantity. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Conformity inspection
+
+*Also: conformity inspections; first article conformity; conformity inspection record; request for conformity*
+
+An aviation authority's inspection that an article conforms to its approved design and that the facility can produce it, recorded on a conformity inspection record. [FAA Order 8110.42D](../sources/p/pma-procedures-order-8110-42d_faa_2014.md) [FAA Order 8120.22B](../sources/p/production-approval-procedures-8120-22b_faa_2025.md)
+
+Main article: [Authority conformity inspection and government first article testing](../topics/first-article-inspection/authority-and-government-first-article.md)
 
 ### Conjugate gradient least squares
 
@@ -215,6 +267,15 @@ One simulation study uses (mean of object − mean of background) / (standard de
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
 
+### Control plan
+
+*Also: control plans; plan de contrôle*
+
+A document that lists, for each process step, the characteristics and parameters to be controlled and how. (general definition)
+It is an element of production part approval and of key-characteristic management. [Hermans & Liu 2013](../sources/n/new-product-development-ppap-approach_hermans_2013.md) [EN 9103:2023](../sources/e/en-9103-key-characteristics-variation_asdstan_2023.md)
+
+Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
+
 ### Convex hull
 
 *Also: convex hulls*
@@ -236,6 +297,14 @@ In this wiki such networks reduce artefacts, estimate scatter or act as a prior 
 *Also: CMM*
 
 A machine that measures the coordinates of points on a part, usually by touching it with a probe; CT results are often checked against CMM measurements (general definition).
+
+### Copy exactly
+
+*Also: copy-exactly; process freeze; frozen process*
+
+The semiconductor practice of freezing a process recipe, with no changes, for a period while production is ramped up. [Terwiesch & Xu 2004](../sources/c/copy-exactly-ramp-up-strategy_terwiesch_2004.md)
+
+Main article: [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
 
 ### Correlated noise
 
@@ -281,6 +350,25 @@ A thin separation in the material, with little volume but large area. (general d
 NASA's flaw sizes for fracture-critical parts are framed around cracks [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md); CT is poor at cracks lying unfavourably to the beam. [Waller et al. 2014](../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md)
 
 Main article: [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
+
+### Critical characteristic
+
+*Also: critical characteristics; CC*
+
+A characteristic singled out because its failure matters most; sectors define it differently.
+- Nuclear dedication: a characteristic whose verification gives reasonable assurance that the item will perform its safety function. [NRC IP 43004](../sources/i/ip-43004-commercial-grade-dedication_nrc_2023.md)
+- European space QA: a characteristic that is always inspected under critical-item control, never by operator self-inspection alone. [ECSS-Q-ST-20C](../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md)
+- Supplier practice: a class of special characteristic marked on the drawing, beside significant ones. [Endress+Hauser Sicherheitstechnik 2016](../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md)
+
+Main article: [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
+
+### Critical safety item
+
+*Also: CSI; critical safety items; aviation critical safety item; ship critical safety item*
+
+A US defence item whose failure, malfunction or absence could cause catastrophic or critical failure, or unacceptable risk of injury or death; it may be bought only from sources the design control activity approves. [DFARS Part 209](../sources/d/dfars-part-209-contractor-qualifications_dod_2026.md)
+
+Main article: [Authority conformity inspection and government first article testing](../topics/first-article-inspection/authority-and-government-first-article.md)
 
 ### Cupping
 

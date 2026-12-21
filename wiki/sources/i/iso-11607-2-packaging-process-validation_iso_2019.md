@@ -31,5 +31,6 @@ ISO 11607-2:2019 Packaging for terminally sterilized medical devices — Part 2:
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: I](../../glossary/i.md)
+- [Process validation and qualification](../../topics/first-article-inspection/process-validation-and-qualification.md)
 <!-- referenced-by:end -->

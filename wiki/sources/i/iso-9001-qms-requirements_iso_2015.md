@@ -33,5 +33,9 @@ ISO 9001:2015 Quality management systems — Requirements (5th edition, 2015-09;
 ## Referenced by
 
 - [API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural Gas Industry, 10th](../a/api-spec-q1-oil-gas-qms_api_2023.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: Q](../../glossary/q.md)
 - [ISO 19443:2018 — Quality management systems — Specific requirements for the application of ISO 9001:2015 by organizations in the supply chain of the nuclear energy sector supplying products and services important to nuclear safety (ITNS)](iso-19443-nuclear-supply-chain-qms_iso_2018.md)
+- [Process validation and qualification](../../topics/first-article-inspection/process-validation-and-qualification.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

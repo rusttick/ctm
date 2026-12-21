@@ -35,5 +35,7 @@ Ismailov, A.; Lewis, J. B. (2024). Strategic Standardization: Model-Based First 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
+- [Digital and model-based first article inspection](../../topics/first-article-inspection/model-based-fai.md)
+- [Glossary: D](../../glossary/d.md)
 <!-- referenced-by:end -->

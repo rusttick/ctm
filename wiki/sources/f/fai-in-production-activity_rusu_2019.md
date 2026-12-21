@@ -39,6 +39,11 @@ Rusu, M.; Soare, I.; Boțan, M.; Dragomirescu, A.; Militaru, C. (2019). FAI Firs
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Digital and model-based first article inspection](../../topics/first-article-inspection/model-based-fai.md)
 - [EN 9100:2018 — SAE AS9100D](../e/en-9100-aerospace-qms_iaqg_2018.md)
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
 - [ISO 9001:2015 — Quality management systems — Requirements](../i/iso-9001-qms-requirements_iso_2015.md)
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

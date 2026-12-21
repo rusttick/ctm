@@ -36,4 +36,8 @@ JAQG (2015). 9102 Yoku aru shitsumon to kaitō (FAQ) — 2015/01/28 [9102 Freque
 ## Referenced by
 
 - [EN 9100:2018 — SAE AS9100D](../e/en-9100-aerospace-qms_iaqg_2018.md)
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

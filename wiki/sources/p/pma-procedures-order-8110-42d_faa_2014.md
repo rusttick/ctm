@@ -36,6 +36,8 @@ US Federal Aviation Administration (2014, chg 1; chg 2 2023). Order 8110.42D —
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
+- [Glossary: C](../../glossary/c.md)
 - [Order 8110.119 — Streamlined Process for Parts Manufacturer Approval (PMA)](pma-streamlined-process_faa_2012.md)
 - [Order 8120.22B — Production Approval Procedures. 2025-09-25 (cancels 8120.22A)](production-approval-procedures-8120-22b_faa_2025.md)
 <!-- referenced-by:end -->

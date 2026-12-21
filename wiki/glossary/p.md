@@ -2,6 +2,31 @@
 
 # Glossary: P
 
+### Part number accountability
+
+*Also: Form 1; FAI Form 1; product accountability; Form 2; FAI Form 2*
+
+The first aerospace first-article form: it identifies the part and its revision, the organisation, full or partial FAI with baseline and reason, and indexes the sub-assembly reports. [9102 forms (IAQG 2020)](../sources/a/as9102-forms_iaqg_2020.md)
+The second form, product accountability, lists materials, special processes and functional tests.
+
+Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
+
+### Part submission warrant
+
+*Also: PSW; part submission warrants; гарантия отгрузки продукции*
+
+A document required with every production part approval submission, at every submission level. [AIAG PPAP 4th ed.](../sources/p/ppap-4th-edition_aiag_2006.md)
+
+Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
+
+### Partial FAI
+
+*Also: partial first article inspection; delta FAI; full FAI; full first article inspection; 部分的 FAI; 全体的 FAI; КПИ в неполном объеме*
+
+A first article inspection of only the characteristics a change affects, made against a baseline part number; a full FAI covers all characteristics again. [SJAC 9102C draft](../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md)
+
+Main article: [When first article inspection is required](../topics/first-article-inspection/fai-triggers-and-repeats.md)
+
 ### Partial-volume effect
 
 *Also: partial volume; mixed voxel; partial-volume voxel*
@@ -306,6 +331,24 @@ The surface-determination threshold affects both. [Moroni & Petrò 2016](../sour
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### Process capability index
+
+*Also: process capability indices; capability index; capability indices; Cpk; Ppk; Cp; Pp; Cmk; cmk; Cm; short-term capability; Kurzzeitfähigkeit; capability study*
+
+A number that compares a tolerance with the spread of a process or machine; Cpk and Ppk also account for an off-centre mean. (general definition)
+Stated thresholds include Cpk and Ppk above 1.33, and cmk or cpk above 1.67. [Guerra 2020](../sources/i/injection-moulding-validation-heart-valve-packaging_guerra_2020.md) [Endress+Hauser Sicherheitstechnik 2016](../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md)
+
+Main article: [Per-cavity, per-tool and per-site practice](../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+
+### Process validation
+
+*Also: validation of production processes; revalidation; process revalidation*
+
+Showing by objective evidence that a process consistently makes product meeting its requirements, required where the output cannot be fully verified by later inspection or test. (general definition)
+ISO 9001 and ISO 13485 require it for such processes. [ISO 9001:2015](../sources/i/iso-9001-qms-requirements_iso_2015.md) [ISO 13485:2016](../sources/i/iso-13485-medical-devices-qms_iso_2016.md)
+
+Main article: [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
+
 ### Producer's risk
 
 *Also: producer risk; producer's risks*
@@ -314,6 +357,24 @@ The probability that a conforming item is rejected. (general definition)
 JCGM 106 separates the specific risk for one item from the global risk over a population. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
 
 Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+
+### Production part approval process
+
+*Also: PPAP; production part approval; PPA; production process and product approval; PPF; Produktionsprozess- und Produktfreigabe; Erstbemusterung; Erstmuster; Erstmusterprüfung; Erstmusterprüfbericht; EMPB; initial-sample approval; initial sample; first-sample approval; aprovação de primeira amostra; campionatura; vzorování; процедура одобрения производственных деталей; internal PPAP; PPAP-E*
+
+The automotive procedure by which a supplier shows, before shipping production quantities, that it understands the customer's design record and that its process can make conforming product at the quoted rate. [AIAG PPAP 4th ed.](../sources/p/ppap-4th-edition_aiag_2006.md)
+Its German counterpart is production process and product approval, or initial-sample approval. [VDA Band 2](../sources/v/vda2-ppf_vda_2026.md)
+
+Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
+
+### Production readiness review
+
+*Also: PRR; production readiness reviews; manufacturing readiness review; manufacturing readiness reviews; MRR*
+
+A review before first production of whether the design, documents, processes, equipment and controls are ready. (general definition)
+European space rules hold one before the qualification model and the first flight-standard product of each batch. [ECSS-Q-ST-20C](../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md) [NPR 8735.2C](../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md)
+
+Main article: [Steps of a first article inspection](../topics/first-article-inspection/fai-process-steps.md)
 
 ### Profile tolerance
 

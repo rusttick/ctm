@@ -42,5 +42,10 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 - [ГОСТ Р 56173-2014 Системы менеджмента качества организаций авиационной, космической и оборонных отраслей промышленности. Требования к контролю первого изделия п](../g/gost-r-56173-first-article-inspection-aerospace_rosstandart_2014.md)
 <!-- referenced-by:end -->

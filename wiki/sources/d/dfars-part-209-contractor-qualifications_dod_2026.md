@@ -32,5 +32,7 @@ Department of Defense (2026). Defense Federal Acquisition Regulation Supplement 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
+- [Glossary: C](../../glossary/c.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

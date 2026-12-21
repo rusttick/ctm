@@ -280,7 +280,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 8. Stage O (6 pages, 52 glossary entries)
 - [x] 9. Stages P, Q, R (8 pages, 54 glossary entries)
 - [x] 10. Stages A, G, S (5 pages, 47 glossary entries)
-- [ ] 11–22. Topic folders, in the order of the table in § 3.2
+- [x] 11. Topic: first article inspection (13 pages, 53 glossary entries)
+- [ ] 12–22. The other eleven topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -331,3 +332,9 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Stage G: the stage map in `AREAS.md` tags it D2–D4; `overviews/T12.md` lists options at D0 and D1 as well.
   - Key year differs from citation year: qif-4-0-draft (2024 vs 2023), dcc-xsd_ptb_2024 (2019), highdicom Bridge (2021 vs 2022), lab CT metadata schema (2024 vs 2025).
   - The entry for the Ferrucci 2018 experimental paper carries its own note "author list … check".
+- Run 11 (first article inspection):
+  - `areas/P0-01/digest.md` says Chinese HB and GJB FAI standards were not found; P0-05 records HB 9102-2008 and GJB 908 entries.
+  - Master-sample retention: digest and `overviews/P0.md` § 3.8 say "master sample + 3 years"; the Astemo entry says programme life plus three years.
+  - Digest says "annual" layout inspection citing the IATF FAQ; the entry has no "annual".
+  - Digest attributes several points to NASA-STD-6030 and to the Lockheed guidebook that their entries do not hold.
+  - Key year differs from citation: Lockheed guidebook (2024 vs 2026 edition), Wikipedia FAI entry (2026 vs 2025).

@@ -35,5 +35,9 @@ Liakh, I. M.; Morokhovych, V. S.; Kliap, M. M.; Petrus, V. M. (2025). Analitychn
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
 - [Як працює алгоритм проведення типових випробувань серійних зразків озброєння та військової техніки: пояснення Міноборони. mod.gov.ua (news explainer)](../t/type-tests-serial-weapons-changes_mou_2024.md)
 <!-- referenced-by:end -->

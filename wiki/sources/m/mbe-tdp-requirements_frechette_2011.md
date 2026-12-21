@@ -33,5 +33,7 @@ Frechette, S.; Huang, P.; Carlisle, M. et al. (2011). Model Based Enterprise Tec
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Digital and model-based first article inspection](../../topics/first-article-inspection/model-based-fai.md)
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Glossary: T](../../glossary/t.md)
 <!-- referenced-by:end -->

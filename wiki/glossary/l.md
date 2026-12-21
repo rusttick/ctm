@@ -37,6 +37,14 @@ The GUM rule that combines the standard uncertainties and covariances of the inp
 
 Main article: [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
 
+### Layout inspection
+
+*Also: layout; full layout; dimensional layout; layout inspections*
+
+The complete measurement of all dimensions on the design record, without performance or material tests. [IATF 16949 FAQs](../sources/i/iatf-16949-faqs_iatf_2026.md)
+
+Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
+
 ### Least-squares fit
 
 *Also: least-squares fits; least squares; least-squares; Gaussian association; Gaussian fit; Gaussian associated feature; Gauß-Ausgleich; orthogonal distance regression; total least squares*
@@ -147,3 +155,12 @@ Main article: [Uncertainty of the surface position](../stages/surface-position-u
 On a binary volume, the size of the largest sphere that fits inside the object and contains the point; the result is a thickness value per voxel. [Dahl & Dahl 2023](../sources/f/fast-local-thickness_dahl_2023.md)
 
 Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
+
+### Lot
+
+*Also: lots; batch; batches; production lot; pilot lot; first industrial lot; installation series; опытная партия; первая промышленная партия; установочная серия*
+
+A quantity of items made under the same conditions and handled as one for inspection and acceptance. (general definition)
+Nuclear dedication bases sampling on lot or batch homogeneity; Russian practice gates series production on the first industrial lot. [NRC IP 43004](../sources/i/ip-43004-commercial-grade-dedication_nrc_2023.md) [GOST R 15.301-2016](../sources/g/gost-r-15-301-product-development-production_rosstandart_2016.md)
+
+Main article: [Per-cavity, per-tool and per-site practice](../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)

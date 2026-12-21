@@ -36,5 +36,6 @@ Bureau Veritas Marine & Offshore (2026). NR266 Requirements for Survey of Materi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [Glossary: T](../../glossary/t.md)
 <!-- referenced-by:end -->

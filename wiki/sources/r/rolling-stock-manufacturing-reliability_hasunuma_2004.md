@@ -34,5 +34,8 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

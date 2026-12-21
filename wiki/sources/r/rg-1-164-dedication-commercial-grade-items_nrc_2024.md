@@ -31,5 +31,6 @@ US Nuclear Regulatory Commission (2024). Regulatory Guide 1.164, Revision 1 — 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
 - [ISO 19443:2018 — Quality management systems — Specific requirements for the application of ISO 9001:2015 by organizations in the supply chain of the nuclear energy sector supplying products and services important to nuclear safety (ITNS)](../i/iso-19443-nuclear-supply-chain-qms_iso_2018.md)
 <!-- referenced-by:end -->

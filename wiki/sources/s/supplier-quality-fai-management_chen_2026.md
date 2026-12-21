@@ -36,5 +36,11 @@ Chen, K.; Zhang, Q. (2026). Jiyu FAI guanli de gongyingshang zhiliang youhua cel
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Process validation and qualification](../../topics/first-article-inspection/process-validation-and-qualification.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 - [谈航空机电设备的首件鉴定](../f/fai-aviation-electromechanical-equipment_zhang_2024.md)
 <!-- referenced-by:end -->

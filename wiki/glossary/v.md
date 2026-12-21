@@ -2,6 +2,15 @@
 
 # Glossary: V
 
+### Variables data
+
+*Also: variables; variable data; attribute data; attributes; 変数データ; 属性データ*
+
+Variables data are measured values; attribute data, as the aerospace FAI standard defines them, are conform or not-conform judgements. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+Aerospace FAI records toleranced characteristics as variables data to the tolerance's decimals, and attributes only where no variables method exists. [SJAC 9102C draft](../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md)
+
+Main article: [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
+
 ### Variational autoencoder
 
 *Also: VAE; conditional variational autoencoder; conditional VAE*

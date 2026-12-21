@@ -78,6 +78,15 @@ Registration that lets the shape deform, giving a displacement for every point o
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Nonconformance
+
+*Also: nonconformances; nonconformity; nonconformities; nonconforming*
+
+A failure of a product or process to meet a requirement. (general definition)
+In aerospace FAI it is recorded on the characteristic form and followed by corrective action and a partial or full new FAI. [SJAC 9102C draft](../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md)
+
+Main article: [Steps of a first article inspection](../topics/first-article-inspection/fai-process-steps.md)
+
 ### Normal vector
 
 *Also: normal; normals; surface normal; oriented normals; normal estimation*

@@ -41,5 +41,10 @@ Guerra, M. (2020). Validation of the injection molding process to produce the pr
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: P](../../glossary/p.md)
 - [ISO 11607-2:2019 — Packaging for terminally sterilized medical devices — Part 2: Validation requirements for forming, sealing and assembly processes](iso-11607-2-packaging-process-validation_iso_2019.md)
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Process validation and qualification](../../topics/first-article-inspection/process-validation-and-qualification.md)
 <!-- referenced-by:end -->

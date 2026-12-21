@@ -41,5 +41,12 @@ Nanjing University of Aeronautics and Astronautics (2018). Shoujian jianding kon
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 - [检验过程控制程序 (English: Inspection process control procedure)](../i/inspection-process-control-procedure_nuaa_2018.md)
 <!-- referenced-by:end -->

@@ -188,6 +188,7 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md)
+- [First article inspection](../topics/first-article-inspection/README.md)
 - [Glossary: T](../glossary/t.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)

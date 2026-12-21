@@ -36,5 +36,8 @@ Sandia National Laboratories; Kansas City National Security Campus (2018). Model
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Digital and model-based first article inspection](../../topics/first-article-inspection/model-based-fai.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: S](../../glossary/s.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
 <!-- referenced-by:end -->

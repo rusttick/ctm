@@ -11,6 +11,15 @@ Slides show measured lengths changing by 1–2 µm with the workpiece position a
 
 Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 
+### Mandatory inspection point
+
+*Also: MIP; MIPs; mandatory inspection points; government mandatory inspection point; government mandatory inspection points; GMIP; GMIPs; hold point; hold points*
+
+A point in production where work waits until an agreed inspection, often by the customer or government, is done. (general definition)
+Space rules place them where the next step is irreversible or a feature becomes inaccessible. [ECSS-Q-ST-20C](../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md) [NPR 8735.2C](../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md)
+
+Main article: [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
+
 ### Manifold mesh
 
 *Also: manifold; 2-manifold; non-manifold; non-manifold edge; non-manifold junction; quasi-manifold; manifoldness*
@@ -69,6 +78,15 @@ A single unknown that merges the incident X-ray spectrum with the energy depende
 It is estimated together with the density in a blind reconstruction of a single-material object. [Gu & Dogandžić 2015](../sources/p/polychromatic-reconstruction-mass-attenuation-spectrum_gu_2015.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Master sample
+
+*Also: master samples; peça modelo*
+
+An approved part kept as the reference to validate checking fixtures and production devices and to train operators. [Fischer 2021](../sources/m/master-sample-additive-manufacturing-ppap_fischer_2021.md)
+One automotive customer keeps samples and master samples per cavity, tool and line. [Astemo Americas 2026](../sources/s/supplier-development-manual-section-02_astemo_2026.md)
+
+Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
 
 ### Material fraction field
 
@@ -131,6 +149,15 @@ The quantity intended to be measured. (general definition)
 One paper argues that ISO GPS does not say how to get a single value from many zone tolerances, and proposes a definition. [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Measurement system analysis
+
+*Also: MSA; gauge R&R; gage R&R; GRR; %GRR; gauge repeatability and reproducibility; number of distinct categories; ndc; gauge study*
+
+A study of how much of a tolerance or of the process variation a measuring system's repeatability and reproducibility take up. (general definition)
+An automotive case judged one against a GRR below 10 % and at least 5 distinct categories. [Alvarado Retana et al. 2026](../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md)
+
+Main article: [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
 
 ### Measurement uncertainty
 
@@ -305,6 +332,15 @@ One method paper compares four estimators and adds sensitivity indices on the PO
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
 
+### Model-based definition
+
+*Also: MBD; model-based; model-based definitions*
+
+Using the annotated 3D model, rather than a drawing, as the authoritative product definition. (general definition)
+A study at two suppliers found first-article effort about the same in drawing-based and model-based flows. [Sandia 2018](../sources/m/model-authorized-product-realization_snl_2018.md)
+
+Main article: [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
+
 ### Model-based iterative reconstruction
 
 *Also: MBIR; statistical reconstruction; statistical image reconstruction; model-based reconstruction*
@@ -404,6 +440,15 @@ Measuring one part with several sensors, for example CT, a tactile probe and an 
 One method corrects a dense, less accurate optical data set with sparse, more accurate CMM-type points. [Ding et al. 2020](../sources/g/gp-multisensor-fusion-complex-surfaces_ding_2020.md)
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Multiple characteristics
+
+*Also: multiple characteristic; multiple actuals; n places*
+
+Identical characteristics at several locations defined once, for example "4 places". [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+FAI lists them one by one or as a minimum and maximum, with any nonconforming one separate. [9102 forms (IAQG 2020)](../sources/a/as9102-forms_iaqg_2020.md)
+
+Main article: [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
 
 ### Multiple measurements approach
 

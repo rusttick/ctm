@@ -53,6 +53,18 @@ Society of Japanese Aerospace Companies (SJAC), Japan Aerospace Quality Group (J
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Digital and model-based first article inspection](../../topics/first-article-inspection/model-based-fai.md)
 - [EN 9102:2024 — Aerospace series — First article inspection requirements](../e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: V](../../glossary/v.md)
+- [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
 - [SAE AS9102C:2023 — Aerospace Series — First Article Inspection Requirements](../a/as9102c-first-article-inspection_sae_2023.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

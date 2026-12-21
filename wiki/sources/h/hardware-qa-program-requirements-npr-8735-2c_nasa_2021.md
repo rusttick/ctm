@@ -37,5 +37,11 @@ NASA (2021, chg 2 2023). NPR 8735.2C — Hardware Quality Assurance Program Requ
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
+- [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: P](../../glossary/p.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
 <!-- referenced-by:end -->

@@ -54,6 +54,14 @@ A map of how well a CT set-up would reveal defects at each position in a part. O
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
+### Installation, operational and performance qualification
+
+*Also: IQ/OQ/PQ; IQ; OQ; PQ; installation qualification; operational qualification; performance qualification*
+
+The three stages of validating a process: check that the equipment is installed as specified, challenge it at the limits of its settings, then show repeated conforming output at nominal settings. [Guerra 2020](../sources/i/injection-moulding-validation-heart-valve-packaging_guerra_2020.md) [ISO 11607-2:2019](../sources/i/iso-11607-2-packaging-process-validation_iso_2019.md)
+
+Main article: [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
+
 ### Intensity-based registration
 
 *Also: volume-to-volume registration; image registration; grey-value registration*

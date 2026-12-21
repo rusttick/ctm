@@ -26,3 +26,20 @@ Main article: [Surface representation (stage K)](../stages/K-surface-representat
 A 4 × 4 matrix per vertex that sums squared distances to the planes of its faces; decimation merges vertex pairs where the summed error is smallest. [Garland & Heckbert 1997](../sources/s/surface-simplification-quadric-error-metrics_garland_1997.md)
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### Qualification test
+
+*Also: qualification tests; квалификационные испытания; badania kwalifikacyjne*
+
+In Russian and Polish practice, tests that end development or judge the first industrial lot, and with it the plant's readiness for series production. [GOST R 15.301-2016](../sources/g/gost-r-15-301-product-development-production_rosstandart_2016.md) [Decision 116/MON](../sources/m/military-equipment-acquisition-decision-116-mon_mon_2021.md)
+
+Main article: [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md)
+
+### Quality management system
+
+*Also: QMS; quality management systems*
+
+An organisation's documented system of policies, processes and records for meeting quality requirements. (general definition)
+ISO 9001 holds the generic requirements; sector standards for aerospace, automotive, rail, medical devices and the nuclear supply chain build on it. [ISO 9001:2015](../sources/i/iso-9001-qms-requirements_iso_2015.md)
+
+Main article: [What first article inspection is](../topics/first-article-inspection/fai-definition-and-scope.md)

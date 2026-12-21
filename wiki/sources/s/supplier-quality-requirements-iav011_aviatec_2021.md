@@ -35,5 +35,8 @@ Aviatec Global Aviation (2021). IAV 011 indice F — Exigences qualité applicab
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [Process validation and qualification](../../topics/first-article-inspection/process-validation-and-qualification.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

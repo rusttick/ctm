@@ -38,6 +38,13 @@ Defense Logistics Agency (2024). Defense Logistics Acquisition Directive (DLAD),
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
 - [Defense Federal Acquisition Regulation Supplement (DFARS) Part 209 — Contractor Qualifications (acquisition.gov edition effective 2026-05-07)](dfars-part-209-contractor-qualifications_dod_2026.md)
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Glossary: D](../../glossary/d.md)
 - [NATO AQAP-2110 — Edition D Version 1](../a/aqap-2110-quality-design-development-production_nato_2016.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

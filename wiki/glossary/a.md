@@ -11,6 +11,15 @@ The Japanese CT standard pairs it with reverification tests, which the user repe
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### Accuracy ratio
+
+*Also: accuracy ratios; 精度比*
+
+The ratio between a tolerance and the accuracy of the instrument used to check it. (general definition)
+The aerospace first-article draft advises weighing it, with measurement uncertainty, when choosing a measuring method. [SJAC 9102C draft](../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md)
+
+Main article: [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
+
 ### Acid digestion
 
 *Also: digestion; matrix digestion*
@@ -37,6 +46,14 @@ Making a part by adding material layer by layer from a digital model, rather tha
 Its defects, such as lack of fusion and keyhole pores, differ from those of welding and casting. [NASA-STD-6030](../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md)
 
 Main article: [Defects by material and process](../topics/defects-by-material-and-process/README.md)
+
+### Advanced product quality planning
+
+*Also: APQP; aerospace APQP*
+
+A phased method for planning a new product and its production, from product needs through design, process planning and validation to use and service; production part approval is its validation step. [EN 9145:2018](../sources/e/en-9145-apqp-ppap-aerospace_asdstan_2018.md)
+
+Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
 
 ### Aleatoric uncertainty
 
@@ -100,6 +117,15 @@ The share of a section's area taken by pores, measured on a microsection or mach
 The CT guideline BDG P 203 states that it is in general not comparable with volume porosity. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
 
 Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)
+
+### AS9102
+
+*Also: AS9102C; EN 9102; SJAC 9102; JIS Q 9102; IAQG 9102; 9102; 9102 family*
+
+The aerospace standard family for first article inspection, issued by SAE in the Americas, as EN 9102 in Europe and as SJAC 9102 in Japan. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
+It sets when an FAI is required, full and partial FAI, and the three report forms. [SAE AS9102C:2023](../sources/a/as9102c-first-article-inspection_sae_2023.md)
+
+Main article: [What first article inspection is](../topics/first-article-inspection/fai-definition-and-scope.md)
 
 ### ASD-POCS
 

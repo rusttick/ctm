@@ -41,7 +41,14 @@ US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
 - [Defense Federal Acquisition Regulation Supplement (DFARS) Part 209 — Contractor Qualifications (acquisition.gov edition effective 2026-05-07)](../d/dfars-part-209-contractor-qualifications_dod_2026.md)
 - [Defense Logistics Acquisition Directive (DLAD), Subpart 9.3 — First Article Testing and Approval (change 2024-0906, effective 2024-09-06), incl](../d/dlad-subpart-9-3-first-article_dla_2024.md)
+- [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
+- [Glossary: F](../../glossary/f.md)
 - [NATO AQAP-2110 — Edition D Version 1](../a/aqap-2110-quality-design-development-production_nato_2016.md)
+- [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+- [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
+- [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->
