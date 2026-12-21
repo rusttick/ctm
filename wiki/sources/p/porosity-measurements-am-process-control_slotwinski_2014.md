@@ -38,5 +38,11 @@ Slotwinski, J.A.; Garboczi, E.J.; Hebenstreit, K.M. (2014). Porosity Measurement
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: P](../../glossary/p.md)
+- [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [PoreSpy](../../software/porespy.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

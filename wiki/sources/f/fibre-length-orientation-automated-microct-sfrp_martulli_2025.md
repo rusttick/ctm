@@ -39,5 +39,10 @@ Martulli, L.M.; Sordi, M.; Dinosio, A.; Bernasconi, A. (2025). Fully automated m
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: I](../../glossary/i.md)
 - [structure-tensor](../../software/structure-tensor.md)
 <!-- referenced-by:end -->

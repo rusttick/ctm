@@ -40,5 +40,7 @@ Wong, V.W.H.; Ferguson, M.; Law, K.H.; Lee, Y.-T.T.; Witherell, P. (2021). Autom
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [nnU-Net](../../software/nnu-net.md)
 <!-- referenced-by:end -->

@@ -38,6 +38,8 @@ Deng, H.; Fitts, J.P.; Peters, C.A. (2016). Quantifying fracture geometry with X
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: P](../../glossary/p.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)

@@ -124,6 +124,8 @@ How many labelled examples a network needs, and where they came from, decides wh
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: F](../glossary/f.md)
 - [Glossary: J](../glossary/j.md)

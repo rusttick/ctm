@@ -77,6 +77,15 @@ The second version can come from a split of the projections or from another cont
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Serial sectioning
+
+*Also: serial section; serial sections; serial-section; metallography; metallographic section; microsection; microsections; Schliff*
+
+Cutting or polishing away a part layer by layer and imaging each face, so that defects can be seen and measured destructively. (general definition)
+It serves as a reference for CT porosity, though one study had to segment its own section images by machine learning. [Massey et al. 2025](../sources/d/defect-damage-am-ti5553-xct-traditional_massey_2025.md) [Nourian-Avval & Fatemi 2020](../sources/p/porosity-hpdc-metallography-radiography-microct_nourian-avval_2020.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
 ### Shape diameter function
 
 *Also: shape diameter*
@@ -93,6 +102,15 @@ Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.
 An algorithm for the maximum inscribed sphere at a surface point: a large sphere is repeatedly replaced by a smaller one set by the most constraining polygon. [Inui et al. 2016](../sources/s/shrinking-sphere-thickness-3d-objects_inui_2016.md)
 
 Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
+
+### Signal-response data
+
+*Also: signal response; signal-response; â versus a; a-hat versus a*
+
+Inspection results recorded as a measured response (â) for each flaw of known size (a); a regression of â on a, with a decision threshold, gives the POD curve.
+For CT, one study used defect volume both as response and as true size. [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md) [Le Gratiet et al. 2016](../sources/m/model-assisted-pod-metamodel-methodology_le-gratiet_2016.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 ### Signal-to-noise ratio
 
@@ -175,6 +193,15 @@ How fine a detail an image can still show separately. (general definition)
 In one CT study it was lower at the edge of the scan field than on the rotation axis. [Shan et al. 2026](../sources/n/non-uniform-spatial-resolution-xct-mtf_shan_2026.md)
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### Sphericity
+
+*Also: Sphärizität*
+
+A shape factor of a pore that is 1 for a perfect sphere and smaller for less round shapes. (general definition)
+It is used to tell gas pores from lack-of-fusion defects, but the BDG P 203 guideline states that it depends strongly on resolution. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
 ### Staircasing
 

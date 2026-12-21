@@ -37,6 +37,7 @@ Baranowski, T.; Dobrovolskij, D.; Dremel, K.; Hoelzing, A.; Lohfink, G.; Schladi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: S](../../glossary/s.md)
 - [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)

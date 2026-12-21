@@ -246,11 +246,13 @@ def label_title(e):
         authors = b.group(1)
     authors = re.sub(r'\s*\([^)]*\)\s*$', '', authors).strip(' .,;')
     people = [a.strip() for a in authors.split(';') if a.strip()]
+    if any(re.match(r'(?i)et al', a) for a in people):
+        people = [a for a in people if not re.match(r'(?i)et al', a)] + ['', '']
     def family(a):
         return re.sub(r'\s+', ' ', a.split(',')[0]).strip()
     if not people:
         lab = fallback
-    elif len(people) == 1:
+    elif len(people) == 1 or (len(people) == 2 and not people[1]):
         lab = family(people[0])
     elif len(people) == 2:
         lab = family(people[0]) + ' & ' + family(people[1])

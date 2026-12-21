@@ -201,6 +201,15 @@ Metal artefact reduction treats it as void and fills it by interpolation. [Amirk
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 
+### Metamodel
+
+*Also: metamodels; surrogate model; surrogate models; polynomial chaos*
+
+A fast approximation of a slow simulator, fitted to a limited number of its runs. (general definition)
+Polynomial-chaos and kriging metamodels cut the simulator runs needed for model-assisted POD and give confidence bands. [Le Gratiet et al. 2016](../sources/m/model-assisted-pod-metamodel-methodology_le-gratiet_2016.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
+
 ### Methods divergence
 
 *Also: method divergence*
@@ -260,6 +269,15 @@ Several independently trained models whose outputs are combined; their spread in
 Ensembling improved the calibration of segmentation networks in one study. [Mehrtash et al. 2020](../sources/c/confidence-calibration-segmentation_mehrtash_2020.md)
 
 Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
+
+### Model-assisted probability of detection
+
+*Also: MAPOD; model-assisted POD*
+
+POD estimated from a simulation of the inspection over sampled flaw sizes and nuisance inputs, instead of from many physical specimens.
+One method paper compares four estimators and adds sensitivity indices on the POD curve; it was shown on eddy-current data only. [Le Gratiet et al. 2016](../sources/m/model-assisted-pod-metamodel-methodology_le-gratiet_2016.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 ### Model-based iterative reconstruction
 

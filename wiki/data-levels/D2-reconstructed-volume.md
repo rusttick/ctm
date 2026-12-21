@@ -8,6 +8,8 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)

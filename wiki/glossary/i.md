@@ -11,6 +11,33 @@ One review sorts learned artefact methods by whether they work on projections, o
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 
+### Image quality indicator
+
+*Also: IQI; IQIs; representative quality indicator; RQI*
+
+A test object scanned with or like the part to show what the image can resolve or detect.
+A survey separates general, calibrated indicators from representative ones that resemble the part in material and thickness. [Sietins et al. 2022](../sources/m/material-evaluation-xct-book-chapter_sietins_2022.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
+
+### Inclusion
+
+*Also: inclusions; foreign body; foreign bodies; high-density inclusion*
+
+Foreign material enclosed in a part, such as a ceramic particle in metal. (general definition)
+High-density inclusions in electron-beam-melted titanium are among the CT examples in a NASA survey; the research holds no CT method source for inclusions. [Waller et al. 2014](../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md)
+
+Main article: [Defects by material and process](../topics/defects-by-material-and-process/README.md)
+
+### Individual-fibre tracking
+
+*Also: fibre tracking; individual fibre tracking; single-fibre extraction; fibre tracking algorithm*
+
+Finding each fibre in a CT volume and following its centre line, which gives its position, direction and length.
+It needs finer voxels than texture-based orientation methods; at 3 µm voxels, 76.9 % of glass fibres were extracted correctly in one study. [Salaberger et al. 2015](../sources/f/fibre-orientation-accuracy-xct_salaberger_2015.md) [Martulli et al. 2025](../sources/f/fibre-length-orientation-automated-microct-sfrp_martulli_2025.md)
+
+Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
+
 ### Intensity-based registration
 
 *Also: volume-to-volume registration; image registration; grey-value registration*

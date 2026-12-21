@@ -9,6 +9,7 @@ Not yet written.
 ## Referenced by
 
 - [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+- [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)

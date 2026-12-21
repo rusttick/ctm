@@ -29,6 +29,8 @@ Fiji/ImageJ plug-ins for trabecular-bone and bone-shape analysis (originally med
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [Pore and void measures](../stages/pore-and-void-measures.md)
 - [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

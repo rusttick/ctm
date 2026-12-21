@@ -41,5 +41,7 @@ Kim, F. H.; Robinson, S. M.; Klimov, N. N.; Scott, J. H. J. (2025). X-ray comput
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: R](../../glossary/r.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 - [一种新型工业CT空间分辨率标准器定值溯源及应用研究 [Metrological traceability and application of a new kind of industrial CT spatial resolution standard device]](../c/ct-spatial-resolution-standard-traceability_wang_2024.md)
 <!-- referenced-by:end -->

@@ -37,6 +37,15 @@ A penalised weighted least-squares variant also exists. [Elbakri & Fessler 2002]
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Percolation
+
+*Also: percolating; percolation test; burning algorithm; connected porosity*
+
+Whether the pores in a volume join into a connected network; a "burning" test spreads through connected pore voxels to find it.
+In one high-porosity CoCr sample about 93 % of the pore volume formed one connected cluster. [Slotwinski et al. 2014](../sources/p/porosity-measurements-am-process-control_slotwinski_2014.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
 ### Phantom
 
 *Also: phantoms; calibration phantom; test phantom; numerical phantom*
@@ -174,6 +183,33 @@ It needs the spectrum and the attenuation curves of the materials, or estimates 
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Pore
+
+*Also: pores; gas pore; gas pores; gas porosity; shrinkage pore*
+
+A small enclosed cavity in a material, from trapped gas or from shrinkage during solidification. (general definition)
+CT guidelines describe each pore by its volume, equivalent diameter, shape factors and distance to the surface. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
+### Porosity
+
+*Also: volume porosity; porosities; Porosität; Volumenporosität; void content; void fraction; closed porosity*
+
+The share of a volume taken by pores or voids, in per cent. (general definition)
+The BDG P 203 guideline defines it for the whole part, a free region or a geometric reference volume. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
+### Porosity key
+
+*Also: Porositätsschlüssel; porosity keys*
+
+A short code on a drawing that states the permitted porosity, the largest pore and the pore size below which pores are ignored, for a given reference area or volume.
+An example from the CT guideline is "BDG P203 - PV7 / Op6 / UOp2". [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) [BDG P 202](../sources/b/bdg-p202-volume-deficits-castings-2d_bdg_2010.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
 ### Position tolerance
 
 *Also: position; positional tolerance; true position; location tolerance*
@@ -207,6 +243,24 @@ A U-Net joined to a conditional variational autoencoder, so that repeated sampli
 It learns the spread from several expert outlines per image. [Kohl et al. 2018](../sources/p/probabilistic-unet-ambiguous-segmentation_kohl_2018.md)
 
 Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
+
+### Probability of detection
+
+*Also: POD; POD curve; POD curves; probability of defect detection*
+
+The probability that an inspection finds a flaw, given as a function of flaw size.
+NASA-STD-5009C requires a POD study to establish what CT can detect on fracture-critical parts. [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
+
+### Probability of false call
+
+*Also: POF; probability of false calls; probability of false indication; PFI; false call; false calls; probability of false positive*
+
+The probability that an inspection reports a flaw where there is none.
+It trades against POD as the decision threshold moves. [Koshti et al. 2021](../sources/p/pod-ls-pod-nasa-special-nde_koshti_2021.md) [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 ### Probing error
 

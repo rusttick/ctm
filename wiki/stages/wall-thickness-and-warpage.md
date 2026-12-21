@@ -108,9 +108,11 @@ CT can measure both over the whole part, but each has several definitions, and t
 ## Referenced by
 
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
+- [Fibre orientation and length](fibre-orientation-and-length.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: L](../glossary/l.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: W](../glossary/w.md)
+- [Pore and void measures](pore-and-void-measures.md)
 <!-- referenced-by:end -->

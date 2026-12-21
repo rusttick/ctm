@@ -38,5 +38,6 @@ Ogoke, O.F.; Johnson, K.; Glinsky, M.; Laursen, C.; Kramer, S.; Barati Farimani,
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 <!-- referenced-by:end -->

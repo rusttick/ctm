@@ -72,6 +72,15 @@ ISO modifiers that group several tolerance zones with fixed location or orientat
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### Compactness
+
+*Also: Kompaktheit*
+
+A shape factor of a single pore defined in the BDG P 203 guideline; the research does not record its formula.
+The guideline states that it depends strongly on resolution and should be used only for comparison. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
 ### Cone beam
 
 *Also: cone-beam; cone-beam CT; CBCT; circular cone beam*
@@ -191,6 +200,15 @@ A measure of how two uncertain quantities vary together; a covariance matrix hol
 For a rigid registration it is a 6 × 6 matrix over three rotations and three translations. [Brossard et al. 2020](../sources/i/icp-covariance-estimation-3d_brossard_2019.md)
 
 Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
+### Crack
+
+*Also: cracks; crack-like flaw; crack-like flaws; planar defect; planar defects; planar flaw*
+
+A thin separation in the material, with little volume but large area. (general definition)
+NASA's flaw sizes for fracture-critical parts are framed around cracks [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md); CT is poor at cracks lying unfavourably to the beam. [Waller et al. 2014](../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md)
+
+Main article: [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 
 ### Cupping
 

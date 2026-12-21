@@ -40,5 +40,6 @@ Ewert, U.; Herold, F.; Roth, H.; Wohlgemuth, F. (2023). Numerische Vorhersage de
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

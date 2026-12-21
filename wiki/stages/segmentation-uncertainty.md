@@ -95,6 +95,8 @@ This is the raw material for carrying segmentation doubt into later measurements
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: P](../glossary/p.md)

@@ -38,5 +38,10 @@ Nourian-Avval, A.; Fatemi, A. (2020). Characterization and Analysis of Porositie
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: S](../../glossary/s.md)
+- [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

@@ -2,6 +2,33 @@
 
 # Glossary: L
 
+### Lack of fusion
+
+*Also: LoF; lack-of-fusion; lack-of-fusion pore; lack-of-fusion pores; lack-of-fusion defect; lack-of-fusion defects; under-melting pore*
+
+An irregular void left where melted material did not bond fully to the track or layer beside it. (general definition)
+In laser powder-bed-fused titanium it overlapped with gas pores in every single shape parameter, so classification needed several parameters. [Poudel et al. 2022](../sources/v/volumetric-defect-classification-feature-based-am_poudel_2022.md)
+
+Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+
+### Laser powder bed fusion
+
+*Also: L-PBF; LPBF; PBF-LB/M; laser powder-bed fusion; laser powder-bed-fused; selective laser melting; SLM; DMLS*
+
+Additive manufacturing of metal in which a laser melts thin layers of powder, one after another. (general definition)
+A NASA standard names planar defects along the build plane as the concern that is hard for CT. [MSFC-STD-3716](../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md)
+
+Main article: [Defects by material and process](../topics/defects-by-material-and-process/README.md)
+
+### LASSO regression
+
+*Also: LASSO; lasso*
+
+Linear regression with a penalty that shrinks the coefficients of weak factors to zero, so the remaining ones can be ranked. (general definition)
+One study used it to rank CT scan settings by their effect on image noise. [Kim et al. 2019a](../sources/x/xct-acquisition-parameters-image-quality-pod_kim_2019.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
+
 ### Least-squares fit
 
 *Also: least-squares fits; least squares; least-squares; Gaussian association; Gaussian fit; Gaussian associated feature; Gauß-Ausgleich; orthogonal distance regression; total least squares*
@@ -52,6 +79,15 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 A scan that covers only part of the full rotation, so some viewing directions are missing from the data. (general definition)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Limited-sample POD
+
+*Also: LS-POD; limited sample probability of detection; limited-sample probability of detection*
+
+A NASA procedure that demonstrates 90/95 POD at one target flaw size from about 10–30 flawed and 40–60 unflawed measurements.
+It applies only to signal-response methods. [Koshti et al. 2021](../sources/p/pod-ls-pod-nasa-special-nde_koshti_2021.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 ### Line spread function
 

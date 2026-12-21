@@ -2,6 +2,33 @@
 
 # Glossary: A
 
+### Acid digestion
+
+*Also: digestion; matrix digestion*
+
+A destructive way to find the fibre, matrix and void content of a composite: the matrix is dissolved in acid and the fibres are weighed. (general definition)
+In one comparison with CT, sulfuric-acid digestion varied about one third as much as nitric-acid digestion; digestion cannot show void shape. [Elkolali et al. 2022](../sources/v/void-content-cfrp-destructive-nondestructive_elkolali_2022.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
+### Active learning
+
+*Also: active-learning*
+
+A way of building a labelled training set step by step: the model segments new data, an expert corrects the result, and the model is retrained on the corrections.
+One pipeline used it to label flaws in CT volumes of thousands of additively made coupons. [Ziabari et al. 2025](../sources/x/xct-porosity-high-throughput-am-ornl_ziabari_2025.md)
+
+Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+
+### Additive manufacturing
+
+*Also: AM; additively manufactured; additively made; 3D printing*
+
+Making a part by adding material layer by layer from a digital model, rather than by removing or forming material. (general definition)
+Its defects, such as lack of fusion and keyhole pores, differ from those of welding and casting. [NASA-STD-6030](../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md)
+
+Main article: [Defects by material and process](../topics/defects-by-material-and-process/README.md)
+
 ### Aleatoric uncertainty
 
 *Also: aleatoric; heteroscedastic aleatoric uncertainty*
@@ -37,6 +64,24 @@ A grid of thin absorbing plates in front of the detector that passes rays coming
 One industrial study used a printed tungsten grid at 450 kV; it needs a second scan. [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+
+### Archimedes method
+
+*Also: Archimedes; Archimedes density*
+
+Finding a part's density, and so its porosity, by weighing it in air and in a liquid. (general definition)
+On metal additive samples it disagreed with CT, partly because pores open to the surface count differently. [Slotwinski et al. 2014](../sources/p/porosity-measurements-am-process-control_slotwinski_2014.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
+### Area porosity
+
+*Also: Flächenporosität; 2D porosity; pore content in % of area*
+
+The share of a section's area taken by pores, measured on a microsection or machined face. [BDG P 202](../sources/b/bdg-p202-volume-deficits-castings-2d_bdg_2010.md)
+The CT guideline BDG P 203 states that it is in general not comparable with volume porosity. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
+
+Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)
 
 ### ASD-POCS
 

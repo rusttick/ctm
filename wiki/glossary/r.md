@@ -2,6 +2,15 @@
 
 # Glossary: R
 
+### Random forest
+
+*Also: random forests; random-forest classifier; random-forest*
+
+A classifier that combines the votes of many decision trees, each trained on a random part of the data and features. (general definition)
+Trained on markers drawn in the same CT volume, it found small pores with the fewest false positives in one comparison. [Massey et al. 2025](../sources/d/defect-damage-am-ti5553-xct-traditional_massey_2025.md)
+
+Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+
 ### Random walker
 
 *Also: random walker segmentation; random walks*
@@ -17,6 +26,15 @@ Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 
 A procedure for fitting a model to data that contain outliers. It is named among global registration routes, and one CAD-to-CT method uses it to discard wrong ellipse centres. [Huang et al. 2021](../sources/p/point-cloud-registration-survey_huang_2021.md) [Ogonowski et al. 2026](../sources/c/cad-to-ct-registration-cylinders-ellipse-axis_ogonowski_2026.md)
 The research holds no description of how it works.
+
+### Reference defect
+
+*Also: reference defects; artificial defect; artificial defects; flaw phantom; flaw phantoms; calibrated defect; seeded flaw*
+
+A defect of known, calibrated size built into a test object, used to check how well CT finds and sizes real defects.
+Examples are milled calottes closed inside an aluminium body and etched holes sealed in silicon. [Hermanek & Carmignato 2016](../sources/p/porosity-reference-object-xct_hermanek_2016.md) [Kim et al. 2025b](../sources/x/xct-flaw-phantom-photolithography_kim_2025.md)
+
+Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 
 ### Reference point system
 
@@ -34,6 +52,15 @@ Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignm
 Fitting software built and checked by a national metrology institute so that other software can be compared with it. [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md) [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md)
 
 Main article: [Reference data and testing of fitting software](../stages/fitting-software-reference-data.md)
+
+### Reference volume
+
+*Also: reference volumes; Bezugsvolumen; reference area; reference areas*
+
+The region of a part, set on the drawing, in which porosity is evaluated; in 2D evaluation it is a reference area of a section.
+BDG P 203 states that porosity values depend on its size and place. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
 ### Region-of-interest CT
 
@@ -59,6 +86,15 @@ A term added to the reconstruction cost that favours plausible volumes, such as 
 [Pramanik et al. 2025](../sources/l/learned-iterative-reconstruction-industrial-cone-beam_pramanik_2025.md) [Dasgupta et al. 2023](../sources/g/gp-tomography-reconstruction-uncertainty_dasgupta_2023.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Reliably detectable flaw size
+
+*Also: a90/95; a90; a90/95 flaw size; 90/95 POD; s90*
+
+The flaw size found with 90 % probability (a90), or with 90 % probability at 95 % confidence (a90/95).
+NASA-STD-5009C defines it after MIL-HDBK-1823A. [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md) [Le Gratiet et al. 2016](../sources/m/model-assisted-pod-metamodel-methodology_le-gratiet_2016.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 ### Reprojection-based beam-hardening correction
 

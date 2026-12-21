@@ -33,5 +33,5 @@ Cong, L.; Zou, Y.; Su, D.; Sun, Y.; Ji, Y. (2024). 航空增材SLM制件对比�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

@@ -44,5 +44,7 @@ Holgado, I.; Ortega, N.; Yagüe-Fabra, J. A.; Plaza, S.; Villarraga-Gómez, H. (
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Glossary: K](../../glossary/k.md)
+- [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

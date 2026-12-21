@@ -28,6 +28,15 @@ Bad-pixel correction is part of the detector calibration, with dark and gain cor
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
+### Ball grid array
+
+*Also: BGA; BGAs; land grid array; LGA; column grid array; CGA*
+
+An electronic package soldered to a board through an array of solder balls (or columns) underneath it, so the joints are hidden from view. (general definition)
+Voids in these joints are inspected by X-ray; CT separates stacked layers that 2D X-ray cannot. [Ghaffarian 2012](../sources/0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md)
+
+Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+
 ### Bayesian reconstruction
 
 *Also: posterior variance; posterior mean*
@@ -134,6 +143,15 @@ Deconvolution in which the blur kernel is not known beforehand and is estimated 
 It has been used for a scatter kernel in projections and for the 3D point spread function of a volume. [Xie & Yan 2016](../sources/s/scatter-correction-regularized-deconvolution-cbct_xie_2016.md) [Song et al. 2022](../sources/v/volume-deconvolution-measured-psf-ct-calcification_song_2022.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Bootstrap
+
+*Also: bootstrapping; bootstrapped; bootstrap confidence band*
+
+Estimating the spread of a result by recomputing it many times on data resampled with replacement. (general definition)
+CT studies use it for confidence bands on POD curves and intervals on Dice scores. [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md) [Era et al. 2024](../sources/p/promptable-defect-segmentation-sam-lam-xct_era_2023.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 ### Branch and bound
 

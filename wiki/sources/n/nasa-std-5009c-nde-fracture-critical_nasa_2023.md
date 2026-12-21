@@ -38,5 +38,12 @@ NASA (2023). NASA-STD-5009C Nondestructive Evaluation Requirements for Fracture 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: R](../../glossary/r.md)
 - [MSFC-STD-3716 — . Standard for Additively Manufactured Spaceflight Hardware by Laser Powder Bed Fusion in Metals. NASA Marshall Space Flight Center.](../m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

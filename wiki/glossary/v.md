@@ -28,6 +28,15 @@ Light spreading inside the scintillator that adds signal beyond the directly hit
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 
+### Void
+
+*Also: voids; volume deficit; volume deficits; Volumendefizit*
+
+An empty space inside a part; in castings the guidelines call gas and shrinkage porosity together volume deficits. (general definition)
+In composites, void content is measured by CT or by acid digestion. [BDG P 202](../sources/b/bdg-p202-volume-deficits-castings-2d_bdg_2010.md) [Elkolali et al. 2022](../sources/v/void-content-cfrp-destructive-nondestructive_elkolali_2022.md)
+
+Main article: [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
+
 ### Volume fraction
 
 *Also: volume fractions; phase fraction; phase fractions*

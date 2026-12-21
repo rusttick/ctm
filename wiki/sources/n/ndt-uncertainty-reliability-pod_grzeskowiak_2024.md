@@ -40,5 +40,8 @@ Grześkowiak, P. (2024). Niepewność i wiarygodność badań nieniszczących, C
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: P](../../glossary/p.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

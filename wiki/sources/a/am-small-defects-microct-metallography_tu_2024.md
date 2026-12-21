@@ -33,5 +33,5 @@ Tu, W.; Wang, W.; Chen, J.; Huang, Y.; Jin, C.; Wei, Q. (2024). 增材制造小�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

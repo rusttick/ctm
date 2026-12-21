@@ -18,6 +18,15 @@ A sampled CT volume gives grey values, so these data must come from a sub-voxel 
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### Hessian matrix
+
+*Also: Hessian; Hessian eigenvalue; Hessian eigenvalues*
+
+The matrix of second derivatives of the grey values at a point; its eigenvalues show whether the local structure is a line, a plane or a blob. (general definition)
+A fibre-tracking method separates fibre from matrix voxels by its smallest eigenvalue. [Martulli et al. 2025](../sources/f/fibre-length-orientation-automated-microct-sfrp_martulli_2025.md)
+
+Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
+
 ### Hierarchical segmentation
 
 *Also: ultrametric watershed; ultrametric watersheds; watershed cut; watershed cuts; segmentation hierarchy*
@@ -26,6 +35,24 @@ A nested series of segmentations from fine to coarse, made by merging small regi
 One paper proves that every such hierarchy corresponds to an ultrametric watershed, so a watershed can compute it; picking a level needs an outside criterion. [Najman 2011](../sources/u/ultrametric-watersheds-hierarchical-segmentations_najman_2011.md)
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
+### High-pressure die casting
+
+*Also: HPDC; high-pressure die-cast; die casting; die-cast*
+
+Casting by forcing molten metal into a steel mould under high pressure; it is prone to gas and shrinkage porosity. (general definition)
+One study compared radiography, metallography and CT of porosity in die-cast A356 aluminium. [Nourian-Avval & Fatemi 2020](../sources/p/porosity-hpdc-metallography-radiography-microct_nourian-avval_2020.md)
+
+Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)
+
+### Hit/miss data
+
+*Also: hit/miss; hit-miss; hit/miss POD*
+
+Inspection results recorded only as found or not found for each flaw of known size; a POD curve is then fitted to these binary calls.
+A NASA guide asks for 60 flaws in a hit/miss study, against 40 for signal response. [NASA Engineering and Safety Center 2022](../sources/p/pod-nasa-nde-standard-study_nesc_2022.md) [Le Gratiet et al. 2016](../sources/m/model-assisted-pod-metamodel-methodology_le-gratiet_2016.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 ### Hole artefact
 

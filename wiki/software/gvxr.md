@@ -19,7 +19,7 @@ GPU (OpenGL/GLSL) library that simulates X-ray attenuation images of triangle-me
 - **Packaging:** PyPI (`gvxr`), source on SourceForge
 - **Reproducibility:** versioned wheels on PyPI; no statement on bitwise GPU reproducibility
 - **Input and output formats:** meshes STL, PLY, 3DS, OBJ, DXF, X3D, DAE; tetrahedral INP (experimental); JSON setup
-- **Algorithms:** ray/mesh absorption by Beer-Lambert with spectra (polychromatic), Poisson noise option, scintillator/PSF detector models; marching cubes iso-surface in Python (2.1.0 announcement). Corpus: [Vidal & et al 2024](../sources/x/xray-simulation-gvxr-ct-setup_vidal_2024.md) (T01/T08 area), [Reuter et al. 2023](../sources/c/ctsimu2-realistic-simulation_reuter_2023.md).
+- **Algorithms:** ray/mesh absorption by Beer-Lambert with spectra (polychromatic), Poisson noise option, scintillator/PSF detector models; marching cubes iso-surface in Python (2.1.0 announcement). Corpus: [Vidal et al. 2024](../sources/x/xray-simulation-gvxr-ct-setup_vidal_2024.md) (T01/T08 area), [Reuter et al. 2023](../sources/c/ctsimu2-realistic-simulation_reuter_2023.md).
 - **Training data:** none
 - **Pipeline stages:** A (simulation-based planning), Q-side simulation (leads to T11); generates D0 test data
 - **Stated constraints:** for use "when photon scattering is negligible" (PyPI page)

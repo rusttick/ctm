@@ -172,6 +172,8 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: G](../glossary/g.md)
 - [Glossary: H](../glossary/h.md)

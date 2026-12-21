@@ -35,6 +35,8 @@ Ghaffarian, R. (2012). 3D X-ray CT for BGA/CGA Workmanship Defect Detection. JPL
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Glossary: B](../../glossary/b.md)
 - [IEC 61191-6:2010 — Printed board assemblies — Part 6: Evaluation criteria for voids in soldered joints of BGA and LGA and measurement method](../i/iec-61191-6-bga-lga-void-criteria_iec_2010.md)
 - [NASA-STD-8739.1B — Change 2](../n/nasa-std-87391b-polymeric-application-electronics_nasa_2016.md)
 <!-- referenced-by:end -->

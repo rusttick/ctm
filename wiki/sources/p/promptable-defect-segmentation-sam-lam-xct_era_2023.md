@@ -40,6 +40,9 @@ Era, I.Z.; Ahmed, I.; Liu, Z.; Das, S. (2024). An Unsupervised Approach Towards 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Glossary: B](../../glossary/b.md)
 - [Glossary: F](../../glossary/f.md)
 - [Learned segmentation](../../stages/learned-segmentation.md)
 <!-- referenced-by:end -->

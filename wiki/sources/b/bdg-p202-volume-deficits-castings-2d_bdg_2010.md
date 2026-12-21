@@ -38,5 +38,8 @@ BDG Reference Sheet P 202 (version September 2010, BDG layout August 2015): Volu
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: V](../../glossary/v.md)
 <!-- referenced-by:end -->

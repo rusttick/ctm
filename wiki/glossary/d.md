@@ -38,6 +38,24 @@ One paper breaks it into a point, a line through the point and a plane containin
 
 Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
 
+### Decision threshold
+
+*Also: decision thresholds*
+
+In signal-response POD, the response level above which an indication counts as a detected flaw; raising it lowers false calls and POD alike.
+One CT study set it at 8 voxels of defect volume. [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md) [Koshti et al. 2021](../sources/p/pod-ls-pod-nasa-special-nde_koshti_2021.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
+
+### Decision tree
+
+*Also: decision trees*
+
+A classifier that assigns a class through a sequence of tests on feature values. (general definition)
+One reached 98.8 % test accuracy in sorting additive-manufacturing defects into three types from shape parameters. [Poudel et al. 2022](../sources/v/volumetric-defect-classification-feature-based-am_poudel_2022.md)
+
+Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+
 ### Deconvolution
 
 *Also: deconvolve; deconvolved; deconvolving; Entfaltung*
@@ -47,6 +65,15 @@ It sharpens edges but can amplify noise and cause ringing. [Zhang et al. 2014](.
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Delamination
+
+*Also: delaminations; disbond; disbonds*
+
+Separation between layers of a laminate, coating or layered part. (general definition)
+NASA-STD-5009C counts delaminations and disbonds among simulated induced flaws [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md); a defect catalogue for laser powder-bed fusion lists delamination as a structural defect. [VDI 3405 Blatt 2.8](../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md)
+
+Main article: [Defects by material and process](../topics/defects-by-material-and-process/README.md)
+
 ### Denoising
 
 *Also: denoise; denoised; denoiser; noise reduction*
@@ -54,6 +81,24 @@ Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.
 Reducing random noise in an image or volume while keeping its structures. (general definition)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Detail detectability
+
+*Also: Detail-Erkennbarkeit; detail detection sensitivity; DDS*
+
+The smallest detail, such as a drilled hole, that can be seen in a CT slice.
+One method predicts it from contrast-detail curves and the MTF and tests it on aluminium discs with 50–250 µm holes. [Ewert et al. 2023](../sources/d/detail-detectability-ct-hole-phantoms_ewert_2023.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
+
+### Detectability limit
+
+*Also: detectability limits; detection limit; minimum detectable defect size; smallest detectable pore*
+
+The smallest defect a given scan finds reliably, often stated in voxels.
+The BDG P 203 guideline states at least 2–3 native voxel sizes, i.e. 8–27 voxels for a 3D feature. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 ### Detector lag
 
@@ -108,6 +153,15 @@ An iterative reconstruction algorithm that builds the image pixel by pixel from 
 Combined with a model of cone-beam artefacts, it removed the grey-value fall-off along the axis of a circular scan. [Magkos et al. 2021](../sources/c/cone-beam-artefacts-directt_magkos_2021.md)
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+
+### Domain adaptation
+
+*Also: sim-to-real; sim-to-real domain adaptation; domain gap; domain shift*
+
+Training a model so that what it learned on one kind of data, such as simulated images, also works on another, such as real images.
+A defect detector trained only on simulated X-ray images reached at most about 11 % average recall on real images; adaptation with unlabelled real images helped. [Kemeter et al. 2024](../sources/d/defect-detection-simulated-data-reduce-labeling_kemeter_2024.md)
+
+Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
 
 ### Dual contouring
 

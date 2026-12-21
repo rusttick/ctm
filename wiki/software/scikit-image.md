@@ -29,9 +29,12 @@ General Python image-processing library (scikit-image team); relevant here for t
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Glossary: O](../glossary/o.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Pore and void measures](../stages/pore-and-void-measures.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)

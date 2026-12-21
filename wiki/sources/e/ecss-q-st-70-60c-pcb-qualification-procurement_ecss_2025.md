@@ -35,5 +35,5 @@ ECSS-Q-ST-70-60C Rev.1 (30 April 2025). Space product assurance — Qualificatio
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
 <!-- referenced-by:end -->

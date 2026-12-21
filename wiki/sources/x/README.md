@@ -31,7 +31,7 @@
 - [Xray mass attenuation coefficients (2004)](xray-mass-attenuation-coefficients_hubbell_2004.md) — Hubbell, J.H.; Seltzer, S.M. (2004, v1.4; first issued 1995 as NISTIR 5632). Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption 
 - [Budiš 2013](xray-microtomography-metrology-comparison_budis_2013.md) — Srovnání možností uplatnění rentgenové mikrotomografie v metrologii s konvenčními přístupy [Comparison of X-ray microtomography possibilities of appli
 - [Andriiashen et al. 2024](xray-scatter-defect-detection-pod_andriiashen_2024.md) — Quantifying the effect of X-ray scattering for data generation in real-time defect detection
-- [Vidal & et al 2024](xray-simulation-gvxr-ct-setup_vidal_2024.md) — X-ray simulations with gVXR as a useful tool for education, data analysis, set-up of CT scans, and scanner development
+- [Vidal et al. 2024](xray-simulation-gvxr-ct-setup_vidal_2024.md) — X-ray simulations with gVXR as a useful tool for education, data analysis, set-up of CT scans, and scanner development
 - [Lifton & Malcolm 2021](xray-spectrum-qde-bezier-estimation_lifton_2021.md) — Estimating the Product of the X-ray Spectrum and Quantum Detection Efficiency of a CT System and Its Application to Beam Hardening Correction
 - [Deslattes et al. 2005](xray-transition-energies_deslattes_2005.md) — X-ray Transition Energies Database, NIST Standard Reference Database 128 (data last updated September 2005)
 - [Flay 2016](xray-tube-factors-dimensional-ct_flay_2016.md) — An investigation of the factors associated with the X-ray tube and their influence on dimensional measurement in micro-focus cone-beam industrial X-ra

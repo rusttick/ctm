@@ -32,5 +32,5 @@ IEC 61191-6:2010 Printed board assemblies — Part 6: Evaluation criteria for vo
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
 <!-- referenced-by:end -->

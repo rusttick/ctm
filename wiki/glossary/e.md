@@ -68,6 +68,15 @@ A thickness model on triangle meshes that marks every part of an object, or of t
 
 Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 
+### Equivalent diameter
+
+*Also: equivalent diameters; Äquivalenzdurchmesser; volume-equivalent diameter; volume-equivalent radius; equivalent radius; equivalent circle diameter*
+
+The diameter of a sphere with the same volume as a pore; in a 2D section, of a circle with the same area. (general definition)
+CT porosity guidelines and pore-based fatigue models use it as the size of a pore. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) [Palchoudhary et al. 2024](../sources/m/multiscale-probabilistic-hcf-process-pores_palchoudhary_2024.md)
+
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
 ### Error-function edge model
 
 *Also: erf fit; erf edge model; error-function fit; error function; erf*
@@ -82,3 +91,12 @@ Main article: [Measuring resolution and noise](../stages/resolution-and-noise-me
 
 An iterative fitting procedure for probabilistic models; coherent point drift uses it to fit its Gaussian mixture to a point set. [Myronenko & Song 2010](../sources/c/coherent-point-drift-registration_myronenko_2010.md)
 The research holds no description of how it works.
+
+### Extreme value statistics
+
+*Also: extreme-value statistics; Gumbel distribution; generalised extreme value distribution; GEV; block maxima*
+
+Statistics of the largest values in samples, used to estimate the largest defect likely in a part from the defects seen in sections or scans.
+One study fitted Gumbel and generalised extreme value distributions to 2D and 3D defect data and checked them against fracture surfaces. [Nourian-Avval & Fatemi 2020](../sources/p/porosity-hpdc-metallography-radiography-microct_nourian-avval_2020.md)
+
+Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)

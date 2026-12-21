@@ -184,6 +184,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 ## Referenced by
 
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md)
+- [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md)
 - [Fitting geometric elements](fitting-geometric-elements.md)
 - [ISO 16610 profile and surface filters](iso-16610-filters.md)

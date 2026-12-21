@@ -39,5 +39,9 @@ Palchoudhary, A.; Ovalle, C.; Maurel, V.; Kerfriden, P. (2024). A multi-scale pr
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: W](../../glossary/w.md)
 <!-- referenced-by:end -->

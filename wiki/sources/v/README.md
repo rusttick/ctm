@@ -36,7 +36,7 @@
 - [Neeluru & Ahuja 2019](void-segmentation-bga-unet-synthetic_neeluru_2019.md) — Void region segmentation in ball grid array using U-Net approach and synthetic data
 - [Mehdikhani et al. 2019b](voids-frp-composites-review_mehdikhani_2019.md) — Voids in fiber-reinforced polymer composites: A review on their formation, characteristics, and effects on mechanical performance
 - [Song et al. 2022](volume-deconvolution-measured-psf-ct-calcification_song_2022.md) — Improved accuracy and reproducibility of coronary artery calcification features using deconvolution
-- [Poudel & et al 2022](volumetric-defect-classification-feature-based-am_poudel_2022.md) — Feature-based volumetric defect classification in metal additive manufacturing
+- [Poudel et al. 2022](volumetric-defect-classification-feature-based-am_poudel_2022.md) — Feature-based volumetric defect classification in metal additive manufacturing
 - [Wong et al. 2021](volumetric-segmentation-am-defects-3d-unet_wong_2021.md) — Automatic Volumetric Segmentation of Additive Manufacturing Defects with 3D U-Net
 - [Yang et al. 2013](voxel-size-automatic-calibration-cbct_yang_2013.md) — Automatic Calibration Method of Voxel Size for Cone-beam 3D-CT Scanning System
 - [VTK Developers 2026](vtk-file-formats_vtk_2026.md) — VTK File Formats: Simple Legacy Formats; XML File Formats; VTKHDF File Format specification

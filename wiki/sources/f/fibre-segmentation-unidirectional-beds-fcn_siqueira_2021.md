@@ -39,5 +39,6 @@ de Siqueira, A.F.; Ushizima, D.M.; van der Walt, S.J. (2021). A reusable pipelin
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 <!-- referenced-by:end -->

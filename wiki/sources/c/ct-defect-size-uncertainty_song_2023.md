@@ -40,5 +40,5 @@ Song, F.; Zhang, Y. (2023). 工业CT系统检测过程中缺欠尺寸的测量�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 <!-- referenced-by:end -->

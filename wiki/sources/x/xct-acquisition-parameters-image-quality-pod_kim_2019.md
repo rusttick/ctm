@@ -38,5 +38,8 @@ Kim, F.H.; Pintar, A.L.; Moylan, S.P.; Garboczi, E.J. (2019). The Influence of X
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Glossary: L](../../glossary/l.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 - [Probability of detection of X-ray computed tomography of additive manufacturing defects](xct-pod-am-defects-signal-response_kim_2019.md)
 <!-- referenced-by:end -->

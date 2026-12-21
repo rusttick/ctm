@@ -42,5 +42,7 @@ Hermanek, P.; Carmignato, S. (2016). Reference object for evaluating the accurac
 ## Referenced by
 
 - [Einflüsse bei der messtechnischen Erfassung innenliegender Merkmale mittels Computertomographie [Influences on the measurement of internal features by computed tomography]](../i/internal-features-multimaterial-step-cylinder_uhlmann_2015.md)
+- [Glossary: R](../../glossary/r.md)
 - [Metrological evaluation and classification of porosity in metal additive manufacturing using X-ray computed tomography](porosity-evaluation-classification-am-xct_holgado_2025.md)
+- [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

@@ -38,5 +38,7 @@ Utu, I.-D.; Utu, D. (2026). From Fiber Architecture to Digital Twins: Characteri
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
+- [Glossary: F](../../glossary/f.md)
 <!-- referenced-by:end -->

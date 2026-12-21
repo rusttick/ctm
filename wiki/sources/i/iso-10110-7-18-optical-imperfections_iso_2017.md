@@ -32,5 +32,5 @@ ISO 10110-7:2017 Optics and photonics — Preparation of drawings for optical el
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
 <!-- referenced-by:end -->

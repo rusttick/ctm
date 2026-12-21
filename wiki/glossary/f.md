@@ -2,6 +2,15 @@
 
 # Glossary: F
 
+### Fatigue
+
+*Also: fatigue life; fatigue strength; high-cycle fatigue; HCF; cyclic strength*
+
+Damage and eventual fracture of a material under repeated loading below its static strength. (general definition)
+Pores act as starting points, so CT-measured pore size, shape and depth are used to predict fatigue life. [Moon et al. 2021](../sources/p/pore-surface-characteristics-fatigue-nn-lpbf_moon_2021.md) [Palchoudhary et al. 2024](../sources/m/multiscale-probabilistic-hcf-process-pores_palchoudhary_2024.md)
+
+Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)
+
 ### FDK algorithm
 
 *Also: FDK; Feldkamp-Davis-Kress; Feldkamp–Davis–Kress; Feldkamp algorithm*
@@ -28,6 +37,33 @@ A feature with a size that can be measured between opposite points, such as a cy
 ISO 14405-1 defines which kinds of size can be specified for it. [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Fibre length distribution
+
+*Also: FLD; fibre length distributions; fibre orientation distribution; FOD*
+
+The spread of fibre lengths in a short-fibre composite, usually given with the distribution of fibre directions.
+Tracking single fibres in CT yields both for far more fibres than counting by hand. [Martulli et al. 2025](../sources/f/fibre-length-orientation-automated-microct-sfrp_martulli_2025.md)
+
+Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
+
+### Fibre orientation tensor
+
+*Also: orientation tensor; orientation tensors; second-order orientation tensor*
+
+A matrix that summarises the directions of the fibres in a region; texture-based methods build it by averaging local structure tensors.
+In one study its diagonal values barely changed between 1 and 3 µm voxels. [Salaberger et al. 2015](../sources/f/fibre-orientation-accuracy-xct_salaberger_2015.md) [Utu & Utu 2026](../sources/f/fibre-architecture-digital-twins-sfrp-review_utu_2026.md)
+
+Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
+
+### Fibre-reinforced polymer
+
+*Also: FRP; fibre composite; fibre composites; CFRP; GFRP; carbon-fibre reinforced polymer; glass-fibre reinforced polymer; short-fibre reinforced polymer; SFRP*
+
+A plastic stiffened by embedded glass or carbon fibres, either short fibres in moulded parts or long fibres in laminates. (general definition)
+CT measures its fibre orientation and length and its void content. [Utu & Utu 2026](../sources/f/fibre-architecture-digital-twins-sfrp-review_utu_2026.md) [Mehdikhani et al. 2019a](../sources/v/void-dataset-cfrp-microct_mehdikhani_2019.md)
+
+Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
 
 ### Fiducial
 
@@ -125,3 +161,12 @@ A large pretrained network used without retraining. The Segment Anything Model s
 Sources use it slice by slice on CT and MRI volumes and on CT slices of printed metal parts. [Chan et al. 2024](../sources/s/sam3d-zero-shot-3d-segmentation_chan_2024.md) [Era et al. 2024](../sources/p/promptable-defect-segmentation-sam-lam-xct_era_2023.md)
 
 Main article: [Learned segmentation](../stages/learned-segmentation.md)
+
+### Fracture mechanics
+
+*Also: fracture-mechanics; damage tolerance; damage-tolerance analysis; fitness-for-service*
+
+The study of how cracks grow and when they cause failure, used to set the largest flaw a part may contain. (general definition)
+NASA-STD-5009C assumes reliably detectable crack sizes as initial flaws in damage-tolerance analysis; procedures such as BS 7910 and API 579 were not found in open form. [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md)
+
+Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)

@@ -45,6 +45,15 @@ The research holds no description of it; the original paper (Münch 2009) was no
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 
+### Weakest-link model
+
+*Also: weakest link; weakest-link; weakest-link probability of failure*
+
+A model in which a part fails when its weakest element fails, so the probability of failure grows with the stressed volume. (general definition)
+One fatigue model applies it element by element to finite-element specimens holding pores from CT. [Palchoudhary et al. 2024](../sources/m/multiscale-probabilistic-hcf-process-pores_palchoudhary_2024.md)
+
+Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)
+
 ### WENO interpolation
 
 *Also: WENO; weighted essentially non-oscillatory interpolation*

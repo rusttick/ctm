@@ -46,4 +46,5 @@ Zanini, F.; Carmignato, S. (2019). Enhancing fiber length measurements performed
 ## Referenced by
 
 - [Einflüsse bei der messtechnischen Erfassung innenliegender Merkmale mittels Computertomographie [Influences on the measurement of internal features by computed tomography]](../i/internal-features-multimaterial-step-cylinder_uhlmann_2015.md)
+- [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 <!-- referenced-by:end -->

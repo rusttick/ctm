@@ -39,8 +39,11 @@ Smith, J.D.; Garcia, C.; Rodriguez, J.; Scharf, T.W. (2023). Quantitative estima
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: N](../../glossary/n.md)
 - [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
+- [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [PoreSpy](../../software/porespy.md)
 <!-- referenced-by:end -->

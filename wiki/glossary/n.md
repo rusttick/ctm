@@ -35,6 +35,15 @@ One warpage study computes the deviation at each mesh vertex along the surface n
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### Non-destructive testing
+
+*Also: NDT; NDE; non-destructive evaluation; nondestructive testing; nondestructive evaluation; non-destructive inspection*
+
+Inspecting a part for flaws without damaging it, by X-ray, ultrasound, eddy currents and similar methods. (general definition)
+One review argues that its result is an indication rather than a measured value, so detection uncertainty is the relevant quantity. [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md)
+
+Main article: [Probability of detection](../stages/probability-of-detection.md)
+
 ### Non-local means
 
 *Also: NLM; non-local-means; NLM filter; non-local means filter*

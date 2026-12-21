@@ -43,7 +43,10 @@ NASA (2021). NASA-STD-6030 Additive Manufacturing Requirements for Spaceflight S
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Glossary: A](../../glossary/a.md)
 - [ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM co-publica](../i/iso-astm-am-part-qualification-data-standards_iso.md)
 - [MSFC-STD-3716 — . Standard for Additively Manufactured Spaceflight Hardware by Laser Powder Bed Fusion in Metals. NASA Marshall Space Flight Center.](../m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 - [VDI 3405 Blatt 2.8:2022-12 — Additive Fertigungsverfahren — Pulverbettbasiertes Schmelzen von Metall mittels Laserstrahl (PBF-LB/M) — Fehlerkatalog — Fehlerbilder beim Laser-Strahlschmelzen (Additive manufacturing processes — Powder bed fusion of metal with laser beam …](../v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md)
 <!-- referenced-by:end -->

@@ -46,6 +46,7 @@ Andriiashen, V.; van Liere, R.; van Leeuwen, T.; Batenburg, K.J. (2024). Quantif
 
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 <!-- referenced-by:end -->

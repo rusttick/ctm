@@ -38,5 +38,9 @@ Kim, F.H.; Pintar, A.L.; Fox, J.; Tarr, J.; Donmez, M.A.; Obaton, A.-F. (2019). 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: S](../../glossary/s.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

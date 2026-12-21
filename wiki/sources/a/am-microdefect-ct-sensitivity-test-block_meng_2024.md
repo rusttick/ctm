@@ -34,5 +34,5 @@ Meng, J.; Xiao, P. (2024). 一种金属增材结构中微缺陷的工业CT检测
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

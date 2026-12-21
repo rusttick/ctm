@@ -40,5 +40,6 @@ VDI 3405 Blatt 2.8:2022-12 Additive Fertigungsverfahren — Pulverbettbasiertes 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Glossary: D](../../glossary/d.md)
 <!-- referenced-by:end -->

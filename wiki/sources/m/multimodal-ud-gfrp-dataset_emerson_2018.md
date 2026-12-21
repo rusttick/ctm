@@ -38,5 +38,5 @@ Emerson, M.J.; Dahl, V.A.; Conradsen, K.; Mikkelsen, L.P.; Dahl, A.B. (2018). A 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 <!-- referenced-by:end -->
