@@ -102,6 +102,7 @@ With hundreds of characteristics on one part, the chance that at least one decis
 - [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Processing stages](README.md)
 - [Report and output formats](../topics/report-formats/README.md)
 - [Results data model (stage S)](S-results-data-model.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

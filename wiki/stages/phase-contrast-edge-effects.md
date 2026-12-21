@@ -69,5 +69,6 @@ The fringes carry through reconstruction into the volume, right where surface de
 - [Glossary: P](../glossary/p.md)
 - [Metal and multi-material effects](../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
 - [Multi-material interfaces](multi-material-interfaces.md)
+- [Processing stages](README.md)
 - [Surface determination (stage I)](I-surface-determination.md)
 <!-- referenced-by:end -->

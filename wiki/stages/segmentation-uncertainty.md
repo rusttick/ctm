@@ -102,6 +102,7 @@ This is the raw material for carrying segmentation doubt into later measurements
 - [Glossary: P](../glossary/p.md)
 - [Glossary: V](../glossary/v.md)
 - [Learned segmentation](learned-segmentation.md)
+- [Processing stages](README.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of learned stages](uncertainty-of-learned-stages.md)

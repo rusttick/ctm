@@ -139,5 +139,6 @@ These numbers depend on how each is defined and on the threshold and voxel size 
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
+- [Processing stages](README.md)
 - [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

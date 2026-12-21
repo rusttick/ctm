@@ -115,6 +115,7 @@ This [scatter](../glossary/s.md#scatter) lowers contrast, causes cupping and str
 - [Glossary: S](../glossary/s.md)
 - [Glossary: V](../glossary/v.md)
 - [High-energy (MeV) CT](../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Processing stages](README.md)
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Scatter physics](../topics/xray-physics-and-material-limits/scatter-physics.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)

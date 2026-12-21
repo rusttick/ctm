@@ -243,6 +243,12 @@ The BIPM's machine-actionable encoding of the SI Brochure as linked knowledge gr
 
 Main article: [The digital SI: values, units and uncertainty for machines](../topics/digital-quality-infrastructure/digital-si-and-units.md)
 
+### Side data
+
+Data delivered beside the scan at any [data level](d.md#data-level): scans of calibration or reference objects, and the scan settings and logs.
+
+Main article: [Data levels](../data-levels/README.md)
+
 ### Sidecar file
 
 *Also: sidecar files; sidecar metadata; sidecar metadata files*
@@ -375,6 +381,14 @@ Main article: [Powder metallurgy and sintering defects](../topics/defects-by-mat
 A model of the real surface of a workpiece, with all its imperfections, on which GPS specifications are defined; a measured point set can stand for it. [Ballu et al. 2015](../sources/f/formal-language-geospelling_ballu_2015.md) [ISO 17450-1:2011](../sources/i/iso-17450-1-model-specification-verification_iso_2011.md)
 
 Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+
+### Slice
+
+*Also: slices; CT slice; CT slices*
+
+One 2D cross-section of a CT volume, one voxel thick; volumes are often viewed and stored slice by slice. (general definition)
+
+Main article: [Reconstructed volume (data level D2)](../data-levels/D2-reconstructed-volume.md)
 
 ### Small interlaboratory comparison
 

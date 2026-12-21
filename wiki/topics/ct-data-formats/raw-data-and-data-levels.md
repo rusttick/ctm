@@ -114,10 +114,17 @@ The word "raw" is used for more than one of them, and each format family can car
 
 - [Acquisition metadata for CT metrology](ct-acquisition-metadata.md)
 - [Archiving CT data](ct-data-archival.md)
+- [Corrected projections (data level D1)](../../data-levels/D1-corrected-projections.md)
 - [CT data formats and metadata](README.md)
+- [Data levels](../../data-levels/README.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: R](../../glossary/r.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
 - [National standards for NDT image data](national-nde-data-standards.md)
+- [Post-processed volume (data level D3)](../../data-levels/D3-post-processed-volume.md)
+- [Raw projections (data level D0)](../../data-levels/D0-raw-projections.md)
+- [Reconstructed volume (data level D2)](../../data-levels/D2-reconstructed-volume.md)
+- [Results from the system software (data level D5)](../../data-levels/D5-system-results.md)
+- [Surface mesh or point cloud (data level D4)](../../data-levels/D4-surface-mesh.md)
 - [TIFF stacks, BigTIFF and OME-TIFF](tiff-stacks.md)
 <!-- referenced-by:end -->

@@ -165,6 +165,7 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 ## Referenced by
 
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
+- [Corrected projections (data level D1)](../data-levels/D1-corrected-projections.md)
 - [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
@@ -178,12 +179,17 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 - [Glossary: S](../glossary/s.md)
 - [Glossary: V](../glossary/v.md)
 - [Objects for geometry and voxel-size calibration](../topics/reference-objects/geometry-calibration-objects.md)
+- [Processing stages](README.md)
 - [Projection correction (stage B)](B-projection-correction.md)
+- [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
+- [Reconstructed volume (data level D2)](../data-levels/D2-reconstructed-volume.md)
 - [Reconstruction (stage D)](D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
 - [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Scale correction (stage G)](G-scale-correction.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
 - [Test positions and sensitivity to geometry errors](../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
+- [The processing pipeline](../start/pipeline.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 <!-- referenced-by:end -->

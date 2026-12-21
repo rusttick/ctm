@@ -284,6 +284,14 @@ A dual-energy study states its test samples in it, for example tungsten of 12.2 
 
 Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 
+### Artefact
+
+*Also: artefacts; artifact; artifacts; image artefact; image artefacts*
+
+A word with two senses in CT metrology:
+- an error in a CT image that does not exist in the object, such as rings, streaks or a shifted edge (general definition); see [stage E (volume artefact correction)](../stages/E-volume-artefact-correction.md);
+- a physical object of known geometry used to calibrate or test a CT system; see [reference object](r.md#reference-object).
+
 ### AS9102
 
 *Also: AS9102C; EN 9102; SJAC 9102; JIS Q 9102; IAQG 9102; 9102; 9102 family*

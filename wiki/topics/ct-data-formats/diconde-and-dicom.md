@@ -139,6 +139,7 @@ DICOM's modules are medical, but DICONDE reuses them, and they show which acquis
 - [Acquisition metadata for CT metrology](ct-acquisition-metadata.md)
 - [Asset administration shell and digital product passports](../digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [Compression codecs inside CT formats](compression-codecs.md)
+- [Corrected projections (data level D1)](../../data-levels/D1-corrected-projections.md)
 - [CT and NDT report clauses](../report-formats/ct-and-ndt-report-clauses.md)
 - [CT data formats and metadata](README.md)
 - [Glossary: D](../../glossary/d.md)
@@ -149,4 +150,7 @@ DICOM's modules are medical, but DICONDE reuses them, and they show which acquis
 - [Glossary: U](../../glossary/u.md)
 - [Glossary: V](../../glossary/v.md)
 - [National standards for NDT image data](national-nde-data-standards.md)
+- [Post-processed volume (data level D3)](../../data-levels/D3-post-processed-volume.md)
+- [Raw projections (data level D0)](../../data-levels/D0-raw-projections.md)
+- [Reconstructed volume (data level D2)](../../data-levels/D2-reconstructed-volume.md)
 <!-- referenced-by:end -->

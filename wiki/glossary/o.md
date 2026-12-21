@@ -121,6 +121,15 @@ A German NDT committee paper proposes it for inspection orders and results, besi
 
 Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
+### Open-source software
+
+*Also: open source; open-source; OSS; open-source tool; open-source tools*
+
+Software whose source code is published under a licence that lets anyone use, study, change and share it. (general definition)
+The project uses only open-source components, and each inherits the duties of its licence.
+
+Main article: [Open-source software](../software/README.md)
+
 ### Operator self-verification
 
 *Also: self-verification; operator self-inspection; operator self-verification programme*

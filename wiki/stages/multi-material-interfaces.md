@@ -92,6 +92,7 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 - [Metal and multi-material effects](../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
+- [Processing stages](README.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Surface determination (stage I)](I-surface-determination.md)

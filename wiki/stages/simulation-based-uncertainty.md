@@ -125,6 +125,8 @@ Details on what they output per voxel are on [Reconstruction uncertainty and rep
 - [Glossary: V](../glossary/v.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+- [Processing stages](README.md)
+- [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
 - [Scan planning (stage A)](A-scan-planning.md)
 - [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation, virtual instruments and software validation](../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)

@@ -177,6 +177,7 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 ## Referenced by
 
 - [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
+- [Corrected projections (data level D1)](../data-levels/D1-corrected-projections.md)
 - [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
@@ -198,11 +199,17 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - [ISO 16610 profile and surface filters](iso-16610-filters.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
+- [Overview](../start/overview.md)
+- [Processing stages](README.md)
 - [Projection correction (stage B)](B-projection-correction.md)
+- [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
+- [Reconstructed volume (data level D2)](../data-levels/D2-reconstructed-volume.md)
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
 - [Registration (stage L)](L-registration.md)
 - [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
+- [The processing pipeline](../start/pipeline.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

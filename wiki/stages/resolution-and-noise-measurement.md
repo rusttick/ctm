@@ -130,6 +130,8 @@ These figures describe the data that surface determination works on, and simulat
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md)
 - [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+- [Post-processed volume (data level D3)](../data-levels/D3-post-processed-volume.md)
+- [Processing stages](README.md)
 - [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 - [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

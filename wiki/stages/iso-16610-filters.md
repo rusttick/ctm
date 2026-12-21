@@ -98,7 +98,10 @@ In this wiki "filtering" has three other meanings as well, each handled at a dif
 - [Glossary: G](../glossary/g.md)
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
+- [Processing stages](README.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
 - [Surface texture indications](../topics/tolerancing-gdt-gps/surface-texture-indications.md)
 - [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+- [The processing pipeline](../start/pipeline.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 <!-- referenced-by:end -->

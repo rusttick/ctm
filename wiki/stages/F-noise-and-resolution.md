@@ -158,6 +158,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Corrected projections (data level D1)](../data-levels/D1-corrected-projections.md)
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
@@ -177,8 +178,14 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md)
 - [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+- [Post-processed volume (data level D3)](../data-levels/D3-post-processed-volume.md)
+- [Processing stages](README.md)
+- [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
+- [Reconstructed volume (data level D2)](../data-levels/D2-reconstructed-volume.md)
 - [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Scale correction (stage G)](G-scale-correction.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
+- [The processing pipeline](../start/pipeline.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 - [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)

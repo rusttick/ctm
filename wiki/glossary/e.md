@@ -191,6 +191,15 @@ ISO 128-1 reads "technical drawing" as the whole documentation package that spec
 
 Main article: [Engineering drawings as an input](../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
 
+### Entry level
+
+*Also: entry levels; entry data level*
+
+The [data level](d.md#data-level) at which a scan's data enter the processing, set by what the scanner can export.
+The research outlines one pipeline for each entry level from [D0 (raw projections)](../data-levels/D0-raw-projections.md) to [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md).
+
+Main article: [Data levels](../data-levels/README.md)
+
 ### Envelope requirement
 
 *Also: envelope; envelope rule; Hüllbedingung; Rule #1*

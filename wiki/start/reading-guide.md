@@ -93,5 +93,7 @@ Source pages use two more codes.
 ## Referenced by
 
 - [CT metrology research wiki](../README.md)
+- [Overview](overview.md)
+- [Start here](README.md)
 - [Writing rules for wiki pages](../about/writing-rules.md)
 <!-- referenced-by:end -->

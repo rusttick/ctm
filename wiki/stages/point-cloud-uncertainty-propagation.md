@@ -105,6 +105,8 @@ For coordinate measurements it starts from the [covariance](../glossary/c.md#cov
 - [Glossary: S](../glossary/s.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+- [Processing stages](README.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
 - [Task-specific uncertainty in coordinate measurement](../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 - [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

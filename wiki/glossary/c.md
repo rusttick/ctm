@@ -407,6 +407,14 @@ Radiography standards set requirements for it beside digital detector arrays. [E
 
 Main article: [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 
+### Computed tomography
+
+*Also: CT; X-ray computed tomography; X-ray CT; XCT; industrial CT; industrial computed tomography*
+
+Imaging that records X-ray images of an object from many angles and computes from them a 3D volume of the object's X-ray attenuation. (general definition)
+
+Main article: [Overview](../start/overview.md)
+
 ### Cone beam
 
 *Also: cone-beam; cone-beam CT; CBCT; circular cone beam*

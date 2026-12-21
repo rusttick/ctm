@@ -147,6 +147,7 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
 ## Referenced by
 
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
+- [Corrected projections (data level D1)](../data-levels/D1-corrected-projections.md)
 - [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Geometry calibration (stage C)](C-geometry-calibration.md)
 - [Glossary: C](../glossary/c.md)
@@ -160,10 +161,16 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Objects for geometry and voxel-size calibration](../topics/reference-objects/geometry-calibration-objects.md)
+- [Post-processed volume (data level D3)](../data-levels/D3-post-processed-volume.md)
+- [Processing stages](README.md)
+- [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
+- [Reconstructed volume (data level D2)](../data-levels/D2-reconstructed-volume.md)
 - [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Scan planning (stage A)](A-scan-planning.md)
 - [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../topics/reference-objects/sphere-based-length-standards.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
 - [Test positions and sensitivity to geometry errors](../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
+- [The processing pipeline](../start/pipeline.md)
 - [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 - [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

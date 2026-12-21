@@ -89,6 +89,15 @@ At the small angles of one micro-CT set-up at 200 kV it contributed more scatter
 
 Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 
+### Reconstructed volume
+
+*Also: reconstructed volumes; CT volume; CT volumes; volume data*
+
+The 3D grid of grey values that reconstruction computes from the projections of a CT scan; each voxel holds one value. (general definition)
+In the data levels of this wiki, the volume as the system's reconstruction left it is [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), and a filtered or otherwise processed one is [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md).
+
+Main article: [Reconstructed volume (data level D2)](../data-levels/D2-reconstructed-volume.md)
+
 ### Records management
 
 *Also: records-management system; records management system; Sigad; ISO 15489*

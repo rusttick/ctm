@@ -156,7 +156,13 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+- [Pipeline from D2, steps 8 to 14](../data-levels/pipeline-from-d2-steps-8-to-14.md)
+- [Post-processed volume (data level D3)](../data-levels/D3-post-processed-volume.md)
+- [Processing stages](README.md)
+- [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
 - [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Registration (stage L)](L-registration.md)
 - [Scan planning (stage A)](A-scan-planning.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
+- [The processing pipeline](../start/pipeline.md)
 <!-- referenced-by:end -->

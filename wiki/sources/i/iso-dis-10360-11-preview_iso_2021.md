@@ -77,6 +77,7 @@ ISO/DIS 10360-11:2021 Geometrical product specifications (GPS) — Acceptance an
 - [Metody sprawdzania dokładności przemysłowych tomografów komputerowych [Methods of accuracy verification of industrial CT scanners]](../c/ct-accuracy-verification-methods_ratajczyk_2016.md)
 - [Operator choices in CT performance tests](../../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
 - [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Raw projections (data level D0)](../../data-levels/D0-raw-projections.md)
 - [Registration (stage L)](../../stages/L-registration.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)

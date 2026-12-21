@@ -152,4 +152,5 @@ Learned segmentation in general is on [Learned segmentation](learned-segmentatio
 - [Glossary: L](../glossary/l.md)
 - [Glossary: R](../glossary/r.md)
 - [Pore and void measures](pore-and-void-measures.md)
+- [Processing stages](README.md)
 <!-- referenced-by:end -->

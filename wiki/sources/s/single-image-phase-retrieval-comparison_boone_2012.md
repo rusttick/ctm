@@ -38,6 +38,7 @@ Boone, M.N.; Devulder, W.; Dierick, M.; Brabant, L.; Pauwels, E.; Van Hoorebeke,
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Corrected projections (data level D1)](../../data-levels/D1-corrected-projections.md)
 - [Glossary: P](../../glossary/p.md)
 - [Phase-contrast edge effects](../../stages/phase-contrast-edge-effects.md)
 <!-- referenced-by:end -->

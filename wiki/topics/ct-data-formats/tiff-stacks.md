@@ -123,5 +123,8 @@ The project's data currently open in Fiji, which bundles ImageJ, so its conventi
 - [Glossary: O](../../glossary/o.md)
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: T](../../glossary/t.md)
+- [Post-processed volume (data level D3)](../../data-levels/D3-post-processed-volume.md)
+- [Raw projections (data level D0)](../../data-levels/D0-raw-projections.md)
 - [RAW volumes and volume headers](raw-and-volume-headers.md)
+- [Reconstructed volume (data level D2)](../../data-levels/D2-reconstructed-volume.md)
 <!-- referenced-by:end -->

@@ -51,4 +51,5 @@ JIS B 7440-11:2024 製品の幾何特性仕様（GPS）－座標測定システ�
 - [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
 - [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [Raw projections (data level D0)](../../data-levels/D0-raw-projections.md)
 <!-- referenced-by:end -->

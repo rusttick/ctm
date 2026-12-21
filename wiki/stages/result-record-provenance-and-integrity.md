@@ -150,6 +150,7 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
 - [Identifiers for instruments, artefacts and documents](../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [Keeping the evidential value of archived records](../topics/reproducibility-and-archival/evidential-value-over-time.md)
 - [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Processing stages](README.md)
 - [Provenance models](../topics/reproducibility-and-archival/provenance-models.md)
 - [Report and output formats](../topics/report-formats/README.md)
 - [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)

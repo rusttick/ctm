@@ -121,6 +121,7 @@ These methods start from projections ([D0 (raw projections)](../data-levels/D0-r
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Operator choices in CT performance tests](../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
+- [Processing stages](README.md)
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
 - [Registration (stage L)](L-registration.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)

@@ -106,6 +106,7 @@ Aligning CT data through these datums, instead of by a [best-fit alignment](../g
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: R](../glossary/r.md)
+- [Processing stages](README.md)
 - [Registration (stage L)](L-registration.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 <!-- referenced-by:end -->

@@ -158,6 +158,7 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [Processing stages](README.md)
 - [Scatter physics](../topics/xray-physics-and-material-limits/scatter-physics.md)
 - [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

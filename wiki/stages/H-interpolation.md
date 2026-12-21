@@ -156,6 +156,7 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Corrected projections (data level D1)](../data-levels/D1-corrected-projections.md)
 - [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Glossary: G](../glossary/g.md)
 - [Glossary: I](../glossary/i.md)
@@ -164,10 +165,16 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 - [Glossary: W](../glossary/w.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Multi-material interfaces](multi-material-interfaces.md)
+- [Post-processed volume (data level D3)](../data-levels/D3-post-processed-volume.md)
+- [Processing stages](README.md)
+- [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
+- [Reconstructed volume (data level D2)](../data-levels/D2-reconstructed-volume.md)
 - [Scale correction (stage G)](G-scale-correction.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Surface determination (stage I)](I-surface-determination.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
 - [Surface representation (stage K)](K-surface-representation.md)
+- [The processing pipeline](../start/pipeline.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)

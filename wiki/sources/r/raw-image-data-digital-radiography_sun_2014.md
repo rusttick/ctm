@@ -38,6 +38,7 @@ Sun, C. (2014). 数字射线成像中原始图像数据的定义与保存 [Defin
 ## Referenced by
 
 - [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [Corrected projections (data level D1)](../../data-levels/D1-corrected-projections.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: F](../../glossary/f.md)

@@ -94,6 +94,8 @@ These methods come from robotics and computer graphics; none of the sources on t
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Processing stages](README.md)
 - [Registration (stage L)](L-registration.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
 - [Uncertainty of a registration](registration-uncertainty.md)
 <!-- referenced-by:end -->

@@ -31,5 +31,6 @@ Senin, N.; Catalucci, S.; Moretti, M.; Leach, R. K. (2021). Statistical point cl
 
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 - [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md)
+- [Surface mesh or point cloud (data level D4)](../../data-levels/D4-surface-mesh.md)
 - [Task-specific uncertainty in coordinate measurement](../../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 <!-- referenced-by:end -->

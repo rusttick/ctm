@@ -110,5 +110,7 @@
 - [Glossary: O](../../glossary/o.md)
 - [Glossary: Z](../../glossary/z.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
+- [Post-processed volume (data level D3)](../../data-levels/D3-post-processed-volume.md)
+- [Reconstructed volume (data level D2)](../../data-levels/D2-reconstructed-volume.md)
 - [TIFF stacks, BigTIFF and OME-TIFF](tiff-stacks.md)
 <!-- referenced-by:end -->

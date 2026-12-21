@@ -93,6 +93,7 @@ In CT metrology this uncertainty enters every deviation measured after alignment
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
 - [Point-set registration: ICP and global methods](point-set-registration.md)
+- [Processing stages](README.md)
 - [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)
 - [Registration (stage L)](L-registration.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

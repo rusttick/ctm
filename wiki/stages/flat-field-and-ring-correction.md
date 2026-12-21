@@ -109,6 +109,7 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Corrected projections (data level D1)](../data-levels/D1-corrected-projections.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: F](../glossary/f.md)
 - [Glossary: P](../glossary/p.md)
@@ -116,6 +117,7 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
 - [Glossary: S](../glossary/s.md)
 - [Glossary: W](../glossary/w.md)
 - [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+- [Processing stages](README.md)
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)

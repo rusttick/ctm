@@ -131,10 +131,13 @@ Large X-ray facilities and several reconstruction tools use them for projection 
 - [Acquisition metadata for CT metrology](ct-acquisition-metadata.md)
 - [Chunked array stores: Zarr, OME-Zarr and N5](chunked-array-stores.md)
 - [Compression codecs inside CT formats](compression-codecs.md)
+- [Corrected projections (data level D1)](../../data-levels/D1-corrected-projections.md)
 - [CT data formats and metadata](README.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: H](../../glossary/h.md)
 - [Glossary: N](../../glossary/n.md)
 - [Glossary: V](../../glossary/v.md)
 - [Provenance models](../reproducibility-and-archival/provenance-models.md)
+- [Raw projections (data level D0)](../../data-levels/D0-raw-projections.md)
+- [Reconstructed volume (data level D2)](../../data-levels/D2-reconstructed-volume.md)
 <!-- referenced-by:end -->

@@ -40,5 +40,6 @@ Zhao, W.; Li, D.; Niu, K.; Qin, W.; Peng, H.; Niu, T. (2018). Multi-materials be
 - [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Glossary: R](../../glossary/r.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Reconstructed volume (data level D2)](../../data-levels/D2-reconstructed-volume.md)
 - [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

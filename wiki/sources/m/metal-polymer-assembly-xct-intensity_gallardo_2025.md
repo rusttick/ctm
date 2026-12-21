@@ -52,6 +52,7 @@ Gallardo, D.; Díaz, L.-C.; Albajez, J.A.; Yagüe-Fabra, J.A. (2025). Metal-Poly
 - [On the effect of material density in dimensional evaluations by X-ray computed tomography of metal-polymer multi-material parts](metal-polymer-material-density-xct_gallardo_2024.md)
 - [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 - [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+- [Raw projections (data level D0)](../../data-levels/D0-raw-projections.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
 - [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)

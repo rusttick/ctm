@@ -130,6 +130,7 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - [Laboratory uncertainty guides and top-down evaluation](../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+- [Processing stages](README.md)
 - [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)
 - [Scale correction (stage G)](G-scale-correction.md)
 - [Scan planning (stage A)](A-scan-planning.md)

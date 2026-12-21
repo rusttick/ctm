@@ -292,7 +292,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 20. Topic: defects by material and process (18 pages, 57 glossary entries)
 - [x] 21. Topic: reproducibility and archival (19 pages, 55 glossary entries)
 - [x] 22. Topic: digital quality infrastructure (15 pages, 38 glossary entries)
-- [ ] 23. Data-level pages, stages hub, start pages
+- [x] 23. Data-level pages, stages hub, start pages (12 pages, 10 glossary entries)
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
 - [ ] 26. Audit by the orchestrator, then repair runs
@@ -400,3 +400,7 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - DCC schema version: the P0-05 entry says 3.3.0; the T11 record of the same repository says the version attribute is "1.0".
   - A DAkkS FAQ prints its object identifier with the leading "1." missing in one answer.
   - The digest names two 2026 papers (Volinsky, Melzer) that have no entry.
+- Run 23 (data levels, start pages):
+  - `overviews/T12.md` § 3.1 step 10 says "H to S as in § 3.3 steps 4–14"; in § 3.3 stage H is step 6.
+  - "Works on" lines of the stage pages P, G and M differ from the stage map in `AREAS.md` because they follow `overviews/T12.md`.
+  - Tool cross-references: `overviews/T12.md` § 6.1 says 2, `STATUS.md` says 3.

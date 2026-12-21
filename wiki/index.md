@@ -17,6 +17,7 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 
 - [Data levels](data-levels/README.md)
 - [Corrected projections (data level D1)](data-levels/D1-corrected-projections.md)
+- [Pipeline from D2, steps 8 to 14](data-levels/pipeline-from-d2-steps-8-to-14.md)
 - [Post-processed volume (data level D3)](data-levels/D3-post-processed-volume.md)
 - [Raw projections (data level D0)](data-levels/D0-raw-projections.md)
 - [Reconstructed volume (data level D2)](data-levels/D2-reconstructed-volume.md)

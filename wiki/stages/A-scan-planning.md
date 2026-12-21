@@ -157,6 +157,7 @@ Physics of penetration and material limits is on [X-ray physics and material lim
 ## Referenced by
 
 - [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
+- [Corrected projections (data level D1)](../data-levels/D1-corrected-projections.md)
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: E](../glossary/e.md)
@@ -166,12 +167,19 @@ Physics of penetration and material limits is on [X-ray physics and material lim
 - [Glossary: P](../glossary/p.md)
 - [Glossary: R](../glossary/r.md)
 - [Glossary: T](../glossary/t.md)
+- [Overview](../start/overview.md)
 - [Penetration limits and voltage selection](../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Post-processed volume (data level D3)](../data-levels/D3-post-processed-volume.md)
+- [Processing stages](README.md)
 - [Projection correction (stage B)](B-projection-correction.md)
+- [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
+- [Reconstructed volume (data level D2)](../data-levels/D2-reconstructed-volume.md)
 - [Report and output formats](../topics/report-formats/README.md)
 - [Scale correction (stage G)](G-scale-correction.md)
 - [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](simulation-based-uncertainty.md)
+- [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
+- [The processing pipeline](../start/pipeline.md)
 - [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 - [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

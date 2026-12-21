@@ -536,6 +536,23 @@ ISO 9001 and ISO 13485 require it for such processes. [ISO 9001:2015](../sources
 
 Main article: [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
 
+### Processing pipeline
+
+*Also: processing chain; pipeline outline; pipeline outlines*
+
+The ordered chain of [processing stages](p.md#processing-stage) that a part's data pass through from the scan to the result.
+The research describes one candidate outline for each [entry level](e.md#entry-level), with the options of each stage side by side.
+
+Main article: [The processing pipeline](../start/pipeline.md)
+
+### Processing stage
+
+*Also: processing stages; stage map*
+
+In this research, one of 19 steps between the scanner's data and the reported result, lettered from scan planning ([stage A (scan planning)](../stages/A-scan-planning.md)) to the results data model ([stage S (results data model)](../stages/S-results-data-model.md)).
+
+Main article: [Processing stages](../stages/README.md)
+
 ### Producer's risk
 
 *Also: producer risk; producer's risks; riesgo del fabricante*

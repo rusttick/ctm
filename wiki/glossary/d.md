@@ -78,6 +78,15 @@ Defence spare-parts rules use one for first article test reports. [DLAD Subpart 
 
 Main article: [Authority conformity inspection and government first article testing](../topics/first-article-inspection/authority-and-government-first-article.md)
 
+### Data level
+
+*Also: data levels; data-level ladder*
+
+In this research, one of six forms in which a CT system may hand over its data, from raw projections ([D0 (raw projections)](../data-levels/D0-raw-projections.md)) to results computed by the system's own software ([D5 (results from the system software)](../data-levels/D5-system-results.md)).
+Each level has lost some information that the level above it still holds.
+
+Main article: [Data levels](../data-levels/README.md)
+
 ### Data pedigree
 
 *Also: material pedigree*

@@ -115,4 +115,5 @@ Two kinds of method exist: texture methods that read an average direction from t
 - [Glossary: H](../glossary/h.md)
 - [Glossary: I](../glossary/i.md)
 - [Polymer and elastomer moulding defects](../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
+- [Processing stages](README.md)
 <!-- referenced-by:end -->

@@ -97,6 +97,7 @@ This page gathers what the research found: requirements from a [national metrolo
 - [Glossary: P](../glossary/p.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
+- [Processing stages](README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->
