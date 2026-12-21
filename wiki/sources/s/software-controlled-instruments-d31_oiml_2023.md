@@ -39,5 +39,8 @@ OIML (2023). General requirements for software controlled measuring instruments.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving quality and measurement records](../../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: S](../../glossary/s.md)
 - [WELMEC Guide 7.2 Software Guide, Version 2026 (first issue of the recast, June 2026; Guide 7.2:2025 usable for an 18-month transition)](software-guide-7-2_welmec_2026.md)
 <!-- referenced-by:end -->

@@ -35,5 +35,7 @@ Benureau, F.C.Y.; Rougier, N.P. (2018). Re-run, Repeat, Reproduce, Reuse, Replic
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving and identifying source code](../../topics/reproducibility-and-archival/software-source-archival.md)
+- [Glossary: R](../../glossary/r.md)
+- [Repeatability, reproducibility and replicability](../../topics/reproducibility-and-archival/reproducibility-terminology.md)
 <!-- referenced-by:end -->

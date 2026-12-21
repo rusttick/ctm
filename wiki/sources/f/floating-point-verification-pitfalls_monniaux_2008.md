@@ -37,4 +37,5 @@ Monniaux, D. (2008). The pitfalls of verifying floating-point computations. ACM 
 ## Referenced by
 
 - [Floating-point arithmetic](floating-point-arithmetic-survey_boldo_2023.md)
+- [Floating-point results across platforms](../../topics/reproducibility-and-archival/floating-point-reproducibility.md)
 <!-- referenced-by:end -->

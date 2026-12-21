@@ -33,5 +33,5 @@ Library of Congress (2023). JPEG XL Image Coding System (format description fdd0
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
 <!-- referenced-by:end -->

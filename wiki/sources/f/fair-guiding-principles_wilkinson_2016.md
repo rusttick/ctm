@@ -35,5 +35,7 @@ Wilkinson, M. D.; Dumontier, M.; Aalbersberg, IJ. J.; et al. (2016). The FAIR Gu
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [FAIR principles for data, software and measurements](../../topics/reproducibility-and-archival/fair-for-data-and-software.md)
+- [Glossary: F](../../glossary/f.md)
+- [Provenance models](../../topics/reproducibility-and-archival/provenance-models.md)
 <!-- referenced-by:end -->

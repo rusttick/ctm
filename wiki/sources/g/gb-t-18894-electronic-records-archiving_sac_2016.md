@@ -33,5 +33,7 @@ GB/T 18894-2016 电子文件归档与电子档案管理规范 / Specification on
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving quality and measurement records](../../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
+- [Keeping the evidential value of archived records](../../topics/reproducibility-and-archival/evidential-value-over-time.md)
 - [Resolución de 28 de junio de 2012, por la que se aprueba la Norma Técnica de Interoperabilidad de Política de gestión de documentos electrónicos](../n/nti-politica-gestion-documentos_boe_2012.md)
 <!-- referenced-by:end -->

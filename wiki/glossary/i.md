@@ -281,6 +281,14 @@ Estimating a value between the points of a grid from the neighbouring grid value
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### Intrinsic identifier
+
+*Also: intrinsic identifiers; extrinsic identifier; extrinsic identifiers; identifier for digital objects; IDO; DIO*
+
+An identifier computed from the object itself, such as a cryptographic hash, which anyone holding a copy can check without a registry. An extrinsic identifier, such as a DOI, is assigned and resolved by a registry. [Di Cosmo et al. 2018](../sources/i/identifiers-software-source-preservation_dicosmo_2018.md)
+
+Main article: [Archiving and identifying source code](../topics/reproducibility-and-archival/software-source-archival.md)
+
 ### Invar
 
 *Also: Invar foil*

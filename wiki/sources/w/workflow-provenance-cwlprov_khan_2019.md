@@ -41,5 +41,8 @@ Khan, F.Z.; Soiland-Reyes, S.; Sinnott, R.O.; Lonie, A.; Goble, C.; Crusoe, M.R.
 
 - [Computational reproducibility of scientific workflows at extreme scales](workflow-reproducibility-extreme-scales_pouchard_2019.md)
 - [Fusion of computational and experimental provenance in RO-Crate](../r/ro-crate-computational-experimental-provenance_ott_2026.md)
+- [Glossary: W](../../glossary/w.md)
+- [Provenance models](../../topics/reproducibility-and-archival/provenance-models.md)
 - [Why and Where: A Characterization of Data Provenance](why-where-data-provenance_buneman_2001.md)
+- [Workflow provenance and research objects](../../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 <!-- referenced-by:end -->

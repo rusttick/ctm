@@ -39,5 +39,6 @@ Agenzia per l'Italia Digitale (AgID), working group on preservation systems, sub
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Keeping the evidential value of archived records](../../topics/reproducibility-and-archival/evidential-value-over-time.md)
+- [The OAIS reference model](../../topics/reproducibility-and-archival/oais-reference-model.md)
 <!-- referenced-by:end -->

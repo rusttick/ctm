@@ -34,5 +34,8 @@ Boldo, S.; Jeannerod, C.-P.; Melquiond, G.; Muller, J.-M. (2023). Floating-point
 ## Referenced by
 
 - [Conjugate Gradient Solvers with High Accuracy and Bit-wise Reproducibility between CPU and GPU using Ozaki scheme](../c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md)
+- [Floating-point results across platforms](../../topics/reproducibility-and-archival/floating-point-reproducibility.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
 - [Nine time steps: ultra-fast statistical consistency testing of the Community Earth System Model (pyCECT v3.0)](../u/ultra-fast-consistency-testing_milroy_2018.md)
 <!-- referenced-by:end -->

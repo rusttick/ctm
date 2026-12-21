@@ -120,6 +120,7 @@ Its annex for inspection bodies asks for:
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving quality and measurement records](../reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 - [Digital certificates and reports as outputs](digital-certificates-and-reports.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: E](../../glossary/e.md)
@@ -129,4 +130,5 @@ Its annex for inspection bodies asks for:
 - [Record and document requirements by sector](sector-record-requirements.md)
 - [Report and output formats](README.md)
 - [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md)
+- [Reproducibility and archival](../reproducibility-and-archival/README.md)
 <!-- referenced-by:end -->

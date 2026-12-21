@@ -131,6 +131,7 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
 ## Referenced by
 
 - [Archiving CT data](../topics/ct-data-formats/ct-data-archival.md)
+- [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 - [Electronic records, signatures and data integrity](../topics/report-formats/electronic-records-and-data-integrity.md)
 - [Formats for result records](result-record-formats.md)
 - [Glossary: A](../glossary/a.md)
@@ -144,8 +145,12 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
 - [Glossary: P](../glossary/p.md)
 - [Glossary: T](../glossary/t.md)
 - [Glossary: X](../glossary/x.md)
+- [Keeping the evidential value of archived records](../topics/reproducibility-and-archival/evidential-value-over-time.md)
 - [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Provenance models](../topics/reproducibility-and-archival/provenance-models.md)
 - [Report and output formats](../topics/report-formats/README.md)
+- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)
 - [Results data model (stage S)](S-results-data-model.md)
+- [Software supply-chain attestation](../topics/reproducibility-and-archival/supply-chain-attestation.md)
 - [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

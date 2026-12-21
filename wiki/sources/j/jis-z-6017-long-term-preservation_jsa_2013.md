@@ -33,5 +33,5 @@ JIS Z 6017:2013 電子化文書の長期保存方法 / Document management – L
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Preservation metadata, packaging and fixity](../../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 <!-- referenced-by:end -->

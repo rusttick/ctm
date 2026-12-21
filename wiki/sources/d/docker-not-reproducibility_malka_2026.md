@@ -33,5 +33,7 @@ Malka, J.; Zacchiroli, S.; Zimmermann, T. (2026). Docker Does Not Guarantee Repr
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Build environments, package managers and containers](../../topics/reproducibility-and-archival/build-environments-and-containers.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: P](../../glossary/p.md)
 <!-- referenced-by:end -->

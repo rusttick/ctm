@@ -21,4 +21,5 @@ framework for signed supply-chain metadata: a layout lists steps and authorised 
 ## Referenced by
 
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [Software supply-chain attestation](../topics/reproducibility-and-archival/supply-chain-attestation.md)
 <!-- referenced-by:end -->

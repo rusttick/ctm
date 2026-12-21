@@ -117,6 +117,7 @@ For measurement data the question is whether the codec is [lossless](../../gloss
 ## Referenced by
 
 - [Archiving CT data](ct-data-archival.md)
+- [Assessing file formats for archiving](../reproducibility-and-archival/archival-format-assessment.md)
 - [Chunked array stores: Zarr, OME-Zarr and N5](chunked-array-stores.md)
 - [CT data formats and metadata](README.md)
 - [DICONDE and DICOM](diconde-and-dicom.md)
@@ -129,4 +130,5 @@ For measurement data the question is whether the codec is [lossless](../../gloss
 - [Glossary: Z](../../glossary/z.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
 - [RAW volumes and volume headers](raw-and-volume-headers.md)
+- [Reproducibility and archival](../reproducibility-and-archival/README.md)
 <!-- referenced-by:end -->

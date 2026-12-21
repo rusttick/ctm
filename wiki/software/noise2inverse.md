@@ -28,6 +28,8 @@ Reference code of the Noise2Inverse self-supervised denoising method for tomogra
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 <!-- referenced-by:end -->

@@ -42,5 +42,6 @@ European Commission (2011). EudraLex Volume 4, Good Manufacturing Practice, Anne
 ## Referenced by
 
 - ['GXP' Data Integrity Guidance and Definitions, Revision 1, March 2018](gxp-data-integrity-guidance_mhra_2018.md)
+- [Archiving quality and measurement records](../../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 - [Guideline on data integrity](../w/who-data-integrity-guideline_who_2021.md)
 <!-- referenced-by:end -->

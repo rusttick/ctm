@@ -39,5 +39,8 @@ Pöll, M.; Roland, M. (2021). Analyzing the Reproducibility of System Image Buil
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accepting a re-run](../../topics/reproducibility-and-archival/accepting-a-re-run.md)
+- [Glossary: A](../../glossary/a.md)
 - [Levels of Binary Equivalence for the Comparison of Binaries from Alternative Builds](../l/levels-binary-equivalence_dietrich_2025.md)
+- [Reproducible builds](../../topics/reproducibility-and-archival/reproducible-builds.md)
 <!-- referenced-by:end -->

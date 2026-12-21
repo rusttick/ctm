@@ -104,6 +104,8 @@ Exchange files can carry check values that let the receiver confirm nothing chan
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving quality and measurement records](../reproducibility-and-archival/quality-and-measurement-record-archiving.md)
+- [Assessing file formats for archiving](../reproducibility-and-archival/archival-format-assessment.md)
 - [CAD and PMI inputs](README.md)
 - [Checking the quality of a supplied definition](definition-quality-checking.md)
 - [Glossary: C](../../glossary/c.md)
@@ -111,7 +113,10 @@ Exchange files can carry check values that let the receiver confirm nothing chan
 - [Glossary: O](../../glossary/o.md)
 - [Glossary: V](../../glossary/v.md)
 - [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md)
+- [Keeping the evidential value of archived records](../reproducibility-and-archival/evidential-value-over-time.md)
 - [National practice for model-based definition](national-mbd-practice.md)
+- [Reproducibility and archival](../reproducibility-and-archival/README.md)
 - [STEP application protocols](step-application-protocols.md)
 - [Testing PMI in CAD software and exchange files](pmi-conformance-testing.md)
+- [The OAIS reference model](../reproducibility-and-archival/oais-reference-model.md)
 <!-- referenced-by:end -->

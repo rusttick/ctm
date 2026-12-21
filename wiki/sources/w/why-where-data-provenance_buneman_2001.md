@@ -33,5 +33,6 @@ Buneman, P.; Khanna, S.; Tan, W.-C. (2001). Why and Where: A Characterization of
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: P](../../glossary/p.md)
+- [Provenance models](../../topics/reproducibility-and-archival/provenance-models.md)
 <!-- referenced-by:end -->

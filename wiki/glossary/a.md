@@ -28,6 +28,14 @@ The Japanese CT standard pairs it with reverification tests, which the user repe
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### Accountable build
+
+*Also: accountable builds; accountable difference; accountable differences; unaccountable difference*
+
+A relaxed criterion for rebuilt software: two builds of the same source are accountable when every difference between them has an identified, explainable origin, such as a signature made with a key the re-builder does not hold. [Pöll & Roland 2021](../sources/a/aosp-system-image-reproducibility_poll_2021.md)
+
+Main article: [Reproducible builds](../topics/reproducibility-and-archival/reproducible-builds.md)
+
 ### Accreditation
 
 *Also: accredited; accreditation body; accreditation bodies; national accreditation body; accreditation mark; accreditation symbol; marchio ACCREDIA; laboratory accreditation; 实验室认可*
@@ -232,6 +240,15 @@ On metal additive samples it disagreed with CT, partly because pores open to the
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
+### Archival information package
+
+*Also: AIP; AIPs; archival information packages; information package; information packages; SIP; DIP; submission information package; dissemination information package; preservation description information; PDI; Übergabepaket; Archivpaket; Nutzungspaket; pacchetto di archiviazione; PdA; PdV; PdD; 情報パッケージ*
+
+In the OAIS model, the package an archive keeps: the content with the information needed to interpret it, plus preservation description information on its provenance, context, identifiers, fixity and access rights.
+Producers deliver submission packages (SIP) and users receive dissemination packages (DIP). [OAIS (CCSDS 650.0-M-3)](../sources/o/oais-reference-model_ccsds_2024.md)
+
+Main article: [The OAIS reference model](../topics/reproducibility-and-archival/oais-reference-model.md)
+
 ### Area of technical competence
 
 *Also: areas of technical competence*
@@ -319,6 +336,15 @@ A secure, time-stamped log of who created, changed or deleted a record and when,
 An accreditation guide asks that changes to inspection records stay traceable to the originals. [G-ENAC-24](../sources/d/data-integrity-guide-g-enac-24_enac_2022.md)
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Authenticity
+
+*Also: authentic; presumption of authenticity; presunção de autenticidade; 真正性; 진본성; 真实性*
+
+Of a record: identity plus integrity, in the definition of a Brazilian archival guideline. [CONARQ RDC-Arq v2](../sources/d/diretrizes-rdc-arq-v2_conarq_2023.md)
+Records management names authenticity, reliability, integrity and useability as what makes a record authoritative evidence. [ISO 15489-1:2016](../sources/i/iso-15489-1-records-management_iso_2016.md)
+
+Main article: [Keeping the evidential value of archived records](../topics/reproducibility-and-archival/evidential-value-over-time.md)
 
 ### Authoritative data
 

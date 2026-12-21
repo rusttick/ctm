@@ -42,5 +42,8 @@ Collange, S.; Defour, D.; Graillat, S.; Iakymchuk, R. (2015). Numerical Reproduc
 - [Computational reproducibility of scientific workflows at extreme scales](../w/workflow-reproducibility-extreme-scales_pouchard_2019.md)
 - [Conjugate Gradient Solvers with High Accuracy and Bit-wise Reproducibility between CPU and GPU using Ozaki scheme](../c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md)
 - [Efficient Reproducible Floating Point Summation and BLAS. Technical Report UCB/EECS-2016-121, EECS Department, University of California, Berkeley](../r/reproducible-summation-blas_ahrens_2016.md)
+- [Floating-point results across platforms](../../topics/reproducibility-and-archival/floating-point-reproducibility.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: R](../../glossary/r.md)
 - [Re-run, Repeat, Reproduce, Reuse, Replicate: Transforming Code into Scientific Contributions](../r/rerun-repeat-reproduce-reuse-replicate_benureau_2018.md)
 <!-- referenced-by:end -->

@@ -306,6 +306,14 @@ One CT study used a central composite design over four scan settings with contra
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
+### Designated community
+
+*Also: Designated Community; Zielgruppe*
+
+In the OAIS model, the group of users for whom an archive preserves information; long-term preservation means keeping the information independently understandable by this group. [OAIS (CCSDS 650.0-M-3)](../sources/o/oais-reference-model_ccsds_2024.md)
+
+Main article: [The OAIS reference model](../topics/reproducibility-and-archival/oais-reference-model.md)
+
 ### Designed tooling
 
 *Also: qualified tooling; designed or qualified tooling; check fixture; check fixtures; checking fixture; checking fixtures; checking aid; checking aids; gabarito de controle*
@@ -666,6 +674,15 @@ Main article: [X-ray detector physics](../topics/xray-physics-and-material-limit
 A plain-text CAD drawing format of group codes and values, mainly for 2D drawings, maintained by one CAD vendor and openly documented. [Library of Congress 2026a](../sources/d/dxf-format-description_loc_2024.md)
 
 Main article: [Engineering drawings as an input](../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+
+### Dynamic record
+
+*Also: dynamic records; static record; static records*
+
+An electronic record that can still be re-processed, interrogated or trended, as against a static one such as a printout.
+Data-integrity guidance asks that dynamic raw data stay available in that state; a paper printout of a dynamic record is not the raw data. [MHRA 2018](../sources/g/gxp-data-integrity-guidance_mhra_2018.md)
+
+Main article: [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 
 ### Dynamic tolerance diagram
 

@@ -32,5 +32,7 @@ Dolstra, E.; Löh, A.; Pierron, N. (2010). NixOS: A purely functional Linux dist
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Build environments, package managers and containers](../../topics/reproducibility-and-archival/build-environments-and-containers.md)
+- [Non-determinism in GPUs and learned components](../../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
+- [Reproducible builds](../../topics/reproducibility-and-archival/reproducible-builds.md)
 <!-- referenced-by:end -->

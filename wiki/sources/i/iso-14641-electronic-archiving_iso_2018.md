@@ -35,4 +35,6 @@ ISO 14641:2018 Electronic document management — Design and operation of an inf
 - [AFNOR NF Z42-013:2020-10 — Archivage électronique – Recommandations et exigences / Electronic archiving – Guidance and requirements](../n/nf-z42-013-archivage-electronique_afnor_2020.md)
 - [BSI Technische Richtlinie 03125: Beweiswerterhaltung kryptographisch signierter Dokumente (TR-ESOR), Hauptdokument, Version 1.3 (2022-03-31), update 1.3-1 (2024-10-21)](../t/tr-esor-preservation-evidence_bsi_2024.md)
 - [ISO/TR 18492:2005 — Long-term preservation of electronic document-based information](iso-tr-18492-long-term-preservation_iso_2005.md)
+- [Keeping the evidential value of archived records](../../topics/reproducibility-and-archival/evidential-value-over-time.md)
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

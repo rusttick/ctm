@@ -37,4 +37,5 @@ Rothenberg, J. (1999). Avoiding Technological Quicksand: Finding a Viable Techni
 ## Referenced by
 
 - [Emulation as a Digital Preservation Strategy](../e/emulation-preservation-strategy_granger_2000.md)
+- [Migration, emulation and virtualisation](../../topics/reproducibility-and-archival/migration-and-emulation.md)
 <!-- referenced-by:end -->

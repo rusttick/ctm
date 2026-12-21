@@ -39,4 +39,5 @@ Groth, P.; Moreau, L. (eds.) (2013). PROV-Overview: An Overview of the PROV Fami
 - [Constraints of the PROV Data Model](prov-constraints_w3c_2013.md)
 - [PROV-DM: The PROV Data Model](prov-data-model_w3c_2013.md)
 - [PROV-O: The PROV Ontology](prov-ontology_w3c_2013.md)
+- [Provenance models](../../topics/reproducibility-and-archival/provenance-models.md)
 <!-- referenced-by:end -->

@@ -33,4 +33,5 @@ GB/T 23283-2026 电子文档信息的长期保存 / Long-term preservation of el
 ## Referenced by
 
 - [ISO/TR 18492:2005 — Long-term preservation of electronic document-based information](../i/iso-tr-18492-long-term-preservation_iso_2005.md)
+- [Migration, emulation and virtualisation](../../topics/reproducibility-and-archival/migration-and-emulation.md)
 <!-- referenced-by:end -->

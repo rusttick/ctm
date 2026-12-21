@@ -29,8 +29,10 @@ Self-configuring framework for supervised semantic segmentation of 2D/3D images:
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Learned segmentation](../stages/learned-segmentation.md)
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)
 <!-- referenced-by:end -->

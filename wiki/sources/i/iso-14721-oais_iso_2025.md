@@ -28,5 +28,5 @@ ISO 14721:2025 Space data system practices — Reference model for an open archi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [The OAIS reference model](../../topics/reproducibility-and-archival/oais-reference-model.md)
 <!-- referenced-by:end -->

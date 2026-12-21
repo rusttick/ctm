@@ -36,8 +36,10 @@ Kunze, J.; Littman, J.; Madden, E.; Scancella, J.; Adams, C. (2018). The BagIt F
 ## Referenced by
 
 - [Bit Preservation: A Solved Problem? International Journal of Digital Curation 5(1):134–148](bit-preservation-solved-problem_rosenthal_2010.md)
+- [Glossary: B](../../glossary/b.md)
 - [Modelli di interoperabilità tra sistemi di conservazione (Interoperabilità AIP)](../i/interoperabilita-aip-sincro_agid_2022.md)
 - [Oxford Common File Layout Specification, version 1.1 (7 October 2022, updated 7 November 2024)](../o/ocfl-specification-v11_ocfl_2024.md)
+- [Preservation metadata, packaging and fixity](../../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 - [Sharing interoperable workflow provenance: A review of best practices and their practical application in CWLProv](../w/workflow-provenance-cwlprov_khan_2019.md)
 - [공개포맷에 기반한 전자기록 보존 포맷 재설계 방향 연구](../p/preservation-formats-open-formats_oh_2016.md)
 <!-- referenced-by:end -->

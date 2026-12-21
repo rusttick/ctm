@@ -39,5 +39,7 @@ OpenSSF SLSA community (2025). Supply-chain Levels for Software Artifacts (SLSA)
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: B](../../glossary/b.md)
 - [Levels of Binary Equivalence for the Comparison of Binaries from Alternative Builds](../l/levels-binary-equivalence_dietrich_2025.md)
+- [Software supply-chain attestation](../../topics/reproducibility-and-archival/supply-chain-attestation.md)
 <!-- referenced-by:end -->

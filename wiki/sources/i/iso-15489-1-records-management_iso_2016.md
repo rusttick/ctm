@@ -31,8 +31,12 @@ ISO 15489-1:2016 Information and documentation — Records management — Part 1
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving quality and measurement records](../../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 - [GB/T 18894-2016 — 电子文件归档与电子档案管理规范 / Specification on electronic documents archiving and electronic records management](../g/gb-t-18894-electronic-records-archiving_sac_2016.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: R](../../glossary/r.md)
 - [ISO 14641:2018 — Electronic document management — Design and operation of an information system for the preservation of electronic documents — Specifications](iso-14641-electronic-archiving_iso_2018.md)
 - [ISO/TR 18492:2005 — Long-term preservation of electronic document-based information](iso-tr-18492-long-term-preservation_iso_2005.md)
+- [Keeping the evidential value of archived records](../../topics/reproducibility-and-archival/evidential-value-over-time.md)
 - [Resolución de 28 de junio de 2012, por la que se aprueba la Norma Técnica de Interoperabilidad de Política de gestión de documentos electrónicos](../n/nti-politica-gestion-documentos_boe_2012.md)
 <!-- referenced-by:end -->

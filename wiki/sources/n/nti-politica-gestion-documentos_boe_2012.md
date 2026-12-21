@@ -37,5 +37,5 @@ Secretaría de Estado de Administraciones Públicas (2012). Resolución de 28 de
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving quality and measurement records](../../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 <!-- referenced-by:end -->

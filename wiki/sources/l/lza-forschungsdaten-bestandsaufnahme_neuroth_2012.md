@@ -35,5 +35,7 @@ Neuroth, H.; Strathmann, S.; Oßwald, A.; Scheffel, R.; Klump, J.; Ludwig, J. (e
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
+- [The OAIS reference model](../../topics/reproducibility-and-archival/oais-reference-model.md)
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

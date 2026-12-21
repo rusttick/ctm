@@ -35,4 +35,5 @@ DIN 31645:2011-11 Information und Dokumentation – Leitfaden zur Informationsü
 ## Referenced by
 
 - [DIN 31644:2012-04 — Information und Dokumentation – Kriterien für vertrauenswürdige digitale Langzeitarchive / Information and documentation – Criteria for trustworthy digital archives](din-31644-trustworthy-archives_din_2012.md)
+- [The OAIS reference model](../../topics/reproducibility-and-archival/oais-reference-model.md)
 <!-- referenced-by:end -->

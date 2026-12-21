@@ -170,6 +170,15 @@ Aerospace FAI accepts a detailed one from special-process suppliers; one prime d
 
 Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
 
+### Chain of custody
+
+*Also: cadeia de custódia*
+
+The documented succession of those responsible for keeping a record. (general definition)
+A Brazilian archival guideline treats transfer to permanent keeping as a break in this chain that a trustworthy repository must bridge. [CONARQ RDC-Arq v2](../sources/d/diretrizes-rdc-arq-v2_conarq_2023.md)
+
+Main article: [Keeping the evidential value of archived records](../topics/reproducibility-and-archival/evidential-value-over-time.md)
+
 ### Chamfer distance
 
 *Also: Chamfer*
@@ -512,6 +521,24 @@ HDF5, Zarr and the DICOM file format are examples in this wiki. [HDF5 format spe
 
 Main article: [CT data formats and metadata](../topics/ct-data-formats/README.md)
 
+### Container image
+
+*Also: container images; software container; software containers; Docker image; OCI image; container recipe*
+
+A layered file-system snapshot, built from a recipe file, that packages a program with the software it needs; not to be confused with a [container format](c.md#container-format) for data.
+Rebuilding 5298 historical images from their recipes gave no image with its original hash. [Malka et al. 2026](../sources/d/docker-not-reproducibility_malka_2026.md)
+
+Main article: [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
+
+### Content addressing
+
+*Also: content-addressed; content-addressable; content-addressed storage; content-addressable store; input-addressed*
+
+Naming stored content by a hash of the content itself, so that identical content is stored once and any change gives a different name. An input-addressed store names a component by a hash of its build inputs instead. [Dolstra 2006](../sources/f/functional-software-deployment-model_dolstra_2006.md)
+The OCFL layout addresses files by SHA-512 or SHA-256 digests. [OCFL 1.1](../sources/o/ocfl-specification-v11_ocfl_2024.md)
+
+Main article: [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
+
 ### Contrast-detail diagram
 
 *Also: CDD; contrast discrimination function; CDF; диаграмма контраст-детализация*
@@ -577,6 +604,14 @@ Main article: [Acceptance and reverification test documents for CT](../topics/ct
 The semiconductor practice of freezing a process recipe, with no changes, for a period while production is ramped up. [Terwiesch & Xu 2004](../sources/c/copy-exactly-ramp-up-strategy_terwiesch_2004.md)
 
 Main article: [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
+
+### Correct rounding
+
+*Also: correctly rounded; rounding mode; rounding modes; rounding direction; faithful rounding*
+
+Returning the floating-point number nearest to the exact result in the chosen rounding direction. A correctly rounded result is unique and so the same on every platform; maths libraries that do not round correctly give results that depend on the implementation. [Boldo et al. 2023](../sources/f/floating-point-arithmetic-survey_boldo_2023.md)
+
+Main article: [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md)
 
 ### Correlated noise
 

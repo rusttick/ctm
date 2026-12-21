@@ -34,5 +34,5 @@ Granger, S. (2000). Emulation as a Digital Preservation Strategy. D-Lib Magazine
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Migration, emulation and virtualisation](../../topics/reproducibility-and-archival/migration-and-emulation.md)
 <!-- referenced-by:end -->

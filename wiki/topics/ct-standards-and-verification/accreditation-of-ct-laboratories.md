@@ -128,4 +128,5 @@ Only Japanese and Chinese sources in the record describe CT within accreditation
 - [National CT standards and practice](national-ct-standards.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
 - [Proficiency testing and the scoring of comparisons](proficiency-testing-and-scoring.md)
+- [Trustworthy repositories and their certification](../reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

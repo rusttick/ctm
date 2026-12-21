@@ -21,5 +21,6 @@ Electron wrapper (v1.5.2) of the GEMIMEG tool, a GUI for creating and reading DC
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

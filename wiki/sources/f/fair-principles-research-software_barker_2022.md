@@ -33,6 +33,9 @@ Barker, M.; Chue Hong, N. P.; Katz, D. S.; Lamprecht, A.-L.; Martinez-Ortiz, C.;
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving and identifying source code](../../topics/reproducibility-and-archival/software-source-archival.md)
 - [Archiving and Referencing Source Code with Software Heritage](../a/archiving-referencing-source-code-swh_dicosmo_2020.md)
+- [FAIR principles for data, software and measurements](../../topics/reproducibility-and-archival/fair-for-data-and-software.md)
+- [Glossary: F](../../glossary/f.md)
 - [The FAIR Guiding Principles for scientific data management and stewardship](fair-guiding-principles_wilkinson_2016.md)
 <!-- referenced-by:end -->

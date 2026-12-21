@@ -19,6 +19,15 @@ Trained on markers drawn in the same CT volume, it found small pores with the fe
 
 Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
 
+### Random seed
+
+*Also: random seeds; seed value; random-number seed*
+
+The starting value of a pseudo-random number generator; fixing and recording it makes a program that uses randomness repeatable. [Benureau & Rougier 2018](../sources/r/rerun-repeat-reproduce-reuse-replicate_benureau_2018.md)
+Not the hand-labelled [seeds](s.md#seed) of a segmentation.
+
+Main article: [Repeatability, reproducibility and replicability](../topics/reproducibility-and-archival/reproducibility-terminology.md)
+
 ### Random walker
 
 *Also: random walker segmentation; random walks*
@@ -79,6 +88,14 @@ Scattering in which the photon changes direction without losing energy. [Cullen 
 At the small angles of one micro-CT set-up at 200 kV it contributed more scatter than Compton scattering. [Chyba 2009](../sources/m/monte-carlo-xray-interactions-sample-detector-ct_chyba_2009.md)
 
 Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
+
+### Records management
+
+*Also: records-management system; records management system; Sigad; ISO 15489*
+
+Controlling how records are created, captured, described, kept and disposed of, so that they remain authoritative evidence over time. [ISO 15489-1:2016](../sources/i/iso-15489-1-records-management_iso_2016.md)
+
+Main article: [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 
 ### Rectangular distribution
 
@@ -220,6 +237,24 @@ CT uncertainty budgets carry it as a term of its own. [Jiménez et al. 2017](../
 
 Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
+### Replicability
+
+*Also: replicable*
+
+A term whose meaning depends on the convention:
+- in the Claerbout convention, obtaining similar results with new software written from the published description; in the ACM convention, which follows metrology, a different team obtaining the result with the same setup or the authors' artefacts [Plesser 2018](../sources/r/reproducibility-replicability-terminology_plesser_2018.md);
+- in a five-step scheme for research code, the published description alone suffices to write new code that gets the same result [Benureau & Rougier 2018](../sources/r/rerun-repeat-reproduce-reuse-replicate_benureau_2018.md).
+
+Main article: [Repeatability, reproducibility and replicability](../topics/reproducibility-and-archival/reproducibility-terminology.md)
+
+### Representation information
+
+*Also: Representation Information; Repräsentationsinformation*
+
+In the OAIS model, the information needed to interpret a data object's bits as meaningful content: its structure and semantics, possibly with rendering software. [OAIS (CCSDS 650.0-M-3)](../sources/o/oais-reference-model_ccsds_2024.md)
+
+Main article: [The OAIS reference model](../topics/reproducibility-and-archival/oais-reference-model.md)
+
 ### Reproducibility
 
 *Also: reproducibility conditions*
@@ -227,6 +262,24 @@ Main article: [Experimental uncertainty routes](../stages/experimental-uncertain
 A term with several senses in the record:
 - in the VIM and ISO 5725 sense, the precision of results under changed, stated conditions such as other laboratories, operators or instruments [Plant & Hanisch 2018](../sources/r/reproducibility-metrology-perspective_plant_2018.md) [ISO 5725 series](../sources/i/iso-5725-accuracy-trueness-precision_iso.md). Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
 - in computing, obtaining the same result again from the same data and code, up to [bitwise reproducibility](b.md#bitwise-reproducibility): see [Reproducibility and archival](../topics/reproducibility-and-archival/README.md).
+- in computing conventions that differ among themselves: re-running the same code on the same data (Claerbout), or a different team with a different setup and independent artefacts (ACM, after metrology) [Plesser 2018](../sources/r/reproducibility-replicability-terminology_plesser_2018.md); in a five-step scheme, another person obtaining the published result from the original code [Benureau & Rougier 2018](../sources/r/rerun-repeat-reproduce-reuse-replicate_benureau_2018.md). Main article: [Repeatability, reproducibility and replicability](../topics/reproducibility-and-archival/reproducibility-terminology.md)
+
+### Reproducible build
+
+*Also: reproducible builds; R-B; deterministic build; SOURCE_DATE_EPOCH; timestamp clamping; 可重现构建; 确定性构建*
+
+A build that yields bit-for-bit identical artefacts whenever the same source version and build dependencies are used, whatever the build environment, so that independent builders can compare checksums. [Lamb & Zacchiroli 2022](../sources/r/reproducible-builds-supply-chains_lamb_2022.md)
+The SOURCE_DATE_EPOCH variable fixes the dates embedded during a build. [SOURCE_DATE_EPOCH specification](../sources/s/source-date-epoch-spec_reproduciblebuilds_2017.md)
+
+Main article: [Reproducible builds](../topics/reproducibility-and-archival/reproducible-builds.md)
+
+### Reproducible summation
+
+*Also: superaccumulator; long accumulator; Kulisch accumulator; pre-rounding; Ozaki scheme; error-free transformation; reproducible BLAS*
+
+Ways of summing floating-point numbers so that the result does not depend on order: an exact long accumulator with one final rounding, pre-rounding into fixed bins, or splitting operands so that their products are exact. [Collange et al. 2015](../sources/n/numerical-reproducibility-parallel-reduction_collange_2015.md) [Ahrens et al. 2016](../sources/r/reproducible-summation-blas_ahrens_2016.md) [Mukunoki et al. 2021](../sources/c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md)
+
+Main article: [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md)
 
 ### Reprojection error
 
@@ -262,6 +315,15 @@ A linear mapping, output = slope × stored value + intercept, that a header give
 DICOM, NIfTI and FITS each carry one. [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md) [Cox 2004](../sources/n/nifti-1-data-format_cox_2004.md) [FITS 4.0](../sources/f/fits-standard-4-0_iau_2018.md)
 
 Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
+
+### Research object
+
+*Also: research objects; RO-Crate; RO-Crates; Process Run Crate; Workflow Run Crate; Provenance Run Crate*
+
+A package of the artefacts behind a research result (data, software, workflows) with machine-readable metadata on identifiers, provenance and relations.
+RO-Crate realises it with one JSON-LD file; profiles of it record tool and workflow runs. [Soiland-Reyes et al. 2022](../sources/r/ro-crate-research-artefacts_soilandreyes_2022.md) [Leo et al. 2024](../sources/w/workflow-run-provenance-ro-crate_leo_2024.md)
+
+Main article: [Workflow provenance and research objects](../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 
 ### Response surface methodology
 

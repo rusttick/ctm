@@ -39,4 +39,5 @@ NDSA Levels of Preservation Revisions Working Group (2019). Levels of Digital Pr
 
 - [Bit Preservation: A Solved Problem? International Journal of Digital Curation 5(1):134–148](../b/bit-preservation-solved-problem_rosenthal_2010.md)
 - [JIS Z 6017:2013 — 電子化文書の長期保存方法 / Document management – Long-term preservation for electronic imaging documents](../j/jis-z-6017-long-term-preservation_jsa_2013.md)
+- [Preservation metadata, packaging and fixity](../../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 <!-- referenced-by:end -->

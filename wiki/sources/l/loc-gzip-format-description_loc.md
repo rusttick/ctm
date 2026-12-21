@@ -37,5 +37,7 @@ Library of Congress (2024). GZIP (format description fdd000599, last significant
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
 - [PNG (Portable Network Graphics) (format description fdd000153, last significant update 2025-07-14, draft status full)](loc-png-format-description_loc.md)
+- [Reproducible builds](../../topics/reproducibility-and-archival/reproducible-builds.md)
 <!-- referenced-by:end -->

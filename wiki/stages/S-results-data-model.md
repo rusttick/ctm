@@ -177,6 +177,8 @@ Details are on [Provenance and integrity of result records](result-record-proven
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
 - [Report and output formats](../topics/report-formats/README.md)
+- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Workflow provenance and research objects](../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 <!-- referenced-by:end -->

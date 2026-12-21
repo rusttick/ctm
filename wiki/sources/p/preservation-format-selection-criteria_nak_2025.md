@@ -39,5 +39,8 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
+- [Glossary: S](../../glossary/s.md)
+- [Keeping the evidential value of archived records](../../topics/reproducibility-and-archival/evidential-value-over-time.md)
 - [Modelli di interoperabilità tra sistemi di conservazione (Interoperabilità AIP)](../i/interoperabilita-aip-sincro_agid_2022.md)
 <!-- referenced-by:end -->

@@ -37,4 +37,6 @@ Fourné, M.; Wermke, D.; Enck, W.; Fahl, S.; Acar, Y. (2023). It's like flossing
 ## Referenced by
 
 - [in-toto: Providing farm-to-table guarantees for bits and bytes](../i/in-toto-supply-chain-integrity_torresarias_2019.md)
+- [Reproducible builds](../../topics/reproducibility-and-archival/reproducible-builds.md)
+- [Software supply-chain attestation](../../topics/reproducibility-and-archival/supply-chain-attestation.md)
 <!-- referenced-by:end -->

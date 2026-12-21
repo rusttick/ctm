@@ -181,6 +181,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Registration (stage L)](L-registration.md)
+- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Surface determination (stage I)](I-surface-determination.md)

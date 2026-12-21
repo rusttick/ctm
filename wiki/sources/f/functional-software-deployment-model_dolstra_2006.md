@@ -42,6 +42,9 @@ Dolstra, E. (2006). The Purely Functional Software Deployment Model. PhD thesis,
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Build environments, package managers and containers](../../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Building a Secure Software Supply Chain with GNU Guix](../s/secure-supply-chain-guix_courtes_2023.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
 - [NixOS: A purely functional Linux distribution](../n/nixos-purely-functional-distribution_dolstra_2010.md)
 <!-- referenced-by:end -->

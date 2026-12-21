@@ -35,6 +35,9 @@ Courtès, L. (2023). Building a Secure Software Supply Chain with GNU Guix. The 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: B](../../glossary/b.md)
+- [Reproducible builds](../../topics/reproducibility-and-archival/reproducible-builds.md)
+- [Software supply-chain attestation](../../topics/reproducibility-and-archival/supply-chain-attestation.md)
 - [Source Code Archiving to the Rescue of Reproducible Deployment](source-code-archiving-reproducible-deployment_courtes_2024.md)
 - [The Impact of Hardware Variability on Applications Packaged with Docker and Guix: a Case Study in Neuroimaging](../h/hardware-variability-docker-guix_vila_2024.md)
 <!-- referenced-by:end -->

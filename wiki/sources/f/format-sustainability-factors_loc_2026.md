@@ -37,8 +37,10 @@ Library of Congress (2025). Sustainability of Digital Formats: Planning for Libr
 ## Referenced by
 
 - [Archiving CT data](../../topics/ct-data-formats/ct-data-archival.md)
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
 - [File format selection (Expertises – file format – sélection)](../c/cines-format-selection_cines.md)
 - [Flexible Image Transport System (FITS), Version 3.0](../l/loc-fits-format-description_loc_2023.md)
+- [Glossary: F](../../glossary/f.md)
 - [GZIP (format description fdd000599, last significant update 2024-01-30, draft status preliminary)](../l/loc-gzip-format-description_loc.md)
 - [ISO 19005 — series, Document management — Electronic document file format for long-term preservation (PDF/A): Part 1](../i/iso-19005-pdfa_iso_2020.md)
 - [JPEG XL Image Coding System (format description fdd000536, last significant update 2023-01-10, draft status preliminary)](../l/loc-jpeg-xl-format-description_loc.md)

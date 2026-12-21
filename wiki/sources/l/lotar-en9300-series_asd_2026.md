@@ -39,5 +39,6 @@ EN 9300 series, Aerospace series — LOTAR — LOng Term Archiving and Retrieval
 - [Metadata for Long Term Preservation of Product Data](../p/product-data-preservation-metadata_lubell_2010.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [STEP-file, ISO 10303-21 (format description fdd000448, last significant update 2026-07-30, draft status preliminary)](loc-step-file-format-description_loc.md)
+- [The OAIS reference model](../../topics/reproducibility-and-archival/oais-reference-model.md)
 - [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

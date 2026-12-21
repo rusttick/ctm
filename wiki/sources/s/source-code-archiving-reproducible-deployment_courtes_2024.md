@@ -37,5 +37,8 @@ Courtès, L.; Sample, T.; Tournier, S.; Zacchiroli, S. (2024). Source Code Archi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving and identifying source code](../../topics/reproducibility-and-archival/software-source-archival.md)
+- [Build environments, package managers and containers](../../topics/reproducibility-and-archival/build-environments-and-containers.md)
+- [Glossary: L](../../glossary/l.md)
+- [The OAIS reference model](../../topics/reproducibility-and-archival/oais-reference-model.md)
 <!-- referenced-by:end -->

@@ -131,6 +131,7 @@ How many labelled examples a network needs, and where they came from, decides wh
 - [Glossary: F](../glossary/f.md)
 - [Glossary: J](../glossary/j.md)
 - [Glossary: M](../glossary/m.md)
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Uncertainty of learned stages](uncertainty-of-learned-stages.md)

@@ -319,6 +319,14 @@ The topology guarantee of MC33 holds under this model of the cell. [Lewiner et a
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### True copy
+
+*Also: true copies; certified true copy*
+
+A copy verified to keep the content, context and structure of the original record; for a dynamic electronic record it must keep the full content and meaning. [WHO TRS 1033 Annex 4](../sources/w/who-data-integrity-guideline_who_2021.md) [PIC/S PI 041-1](../sources/d/data-management-integrity-pi041_pics_2021.md)
+
+Main article: [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
+
 ### Truncated least squares
 
 *Also: truncated-least-squares*
@@ -327,6 +335,14 @@ A least-squares cost in which each residual counts only up to a set bound, so th
 TEASER uses it to estimate scale, rotation and translation from correspondences that are mostly wrong. [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
+
+### Trustworthy digital repository
+
+*Also: trustworthy digital repositories; TDR; trusted digital repository; trustworthy repository; trustworthy data repository; CoreTrustSeal; RDC-Arq; repositório arquivístico digital confiável*
+
+An archive able to keep digitally encoded information understandable and usable over the long term, judged against audit criteria for its organisation, its handling of objects and its security. [CCSDS 652.1-M-3](../sources/a/audit-bodies-trustworthy-repositories_ccsds_2024.md) [CCSDS 652.0-M-2](../sources/t/trustworthy-digital-repositories-audit_ccsds_2024.md)
+
+Main article: [Trustworthy repositories and their certification](../topics/reproducibility-and-archival/trustworthy-repositories.md)
 
 ### Tube current
 

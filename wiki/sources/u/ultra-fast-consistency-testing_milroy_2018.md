@@ -38,7 +38,9 @@ Milroy, D.J.; Baker, A.H.; Hammerling, D.M.; Jessup, E.R. (2018). Nine time step
 ## Referenced by
 
 - [A Numerical Variability Approach to Results Stability Tests and Its Application to Neuroimaging](../n/numerical-variability-stability-tests_chatelain_2024.md)
+- [Accepting a re-run](../../topics/reproducibility-and-archival/accepting-a-re-run.md)
 - [Computational reproducibility of scientific workflows at extreme scales](../w/workflow-reproducibility-extreme-scales_pouchard_2019.md)
+- [Glossary: F](../../glossary/f.md)
 - [Levels of Binary Equivalence for the Comparison of Binaries from Alternative Builds](../l/levels-binary-equivalence_dietrich_2025.md)
 - [The Impact of Hardware Variability on Applications Packaged with Docker and Guix: a Case Study in Neuroimaging](../h/hardware-variability-docker-guix_vila_2024.md)
 <!-- referenced-by:end -->

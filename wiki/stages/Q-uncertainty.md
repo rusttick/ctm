@@ -183,6 +183,7 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accepting a re-run](../topics/reproducibility-and-archival/accepting-a-re-run.md)
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md)
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
@@ -200,6 +201,7 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Reference data and testing of fitting software](fitting-software-reference-data.md)
 - [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Report and output formats](../topics/report-formats/README.md)
+- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)
 - [Results data model (stage S)](S-results-data-model.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Simulation-based uncertainty](simulation-based-uncertainty.md)

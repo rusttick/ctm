@@ -33,5 +33,6 @@ Lubell, J. (2010). Metadata for Long Term Preservation of Product Data. Proceedi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Preservation metadata, packaging and fixity](../../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
+- [The OAIS reference model](../../topics/reproducibility-and-archival/oais-reference-model.md)
 <!-- referenced-by:end -->

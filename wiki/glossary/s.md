@@ -260,6 +260,14 @@ A run made with production tooling, gauges, settings and operators to supply par
 
 Main article: [Per-cavity, per-tool and per-site practice](../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
 
+### Significant properties
+
+*Also: significant property; signifikante Eigenschaften; 필수보존속성*
+
+The properties of a digital object that must survive preservation actions such as migration. German criteria ask archives to choose and document them; a Korean standard lists them for documents, audiovisual records and datasets. [nestor criteria 2008](../sources/k/kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008.md) [NAK 37:2025](../sources/p/preservation-format-selection-criteria_nak_2025.md)
+
+Main article: [Assessing file formats for archiving](../topics/reproducibility-and-archival/archival-format-assessment.md)
+
 ### Simple acceptance
 
 *Also: shared risk; jednoduché přijetí; правило простого принятия; 简单接受; 단순채택; prosta akceptacja; accettazione semplice; aceptación simple; einfache Akzeptanz*
@@ -343,6 +351,24 @@ A comparison organised by and among at most seven laboratories, organisers inclu
 A European guideline sets when it can serve accreditation. [EA-4/21 INF:2026](../sources/s/small-interlaboratory-comparisons_ea_2026.md)
 
 Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
+
+### Software bill of materials
+
+*Also: SBOM; SBOMs*
+
+A list of the components, with their versions, that make up a piece of software. (general definition)
+The research holds no source on it.
+
+Main article: [Software supply-chain attestation](../topics/reproducibility-and-archival/supply-chain-attestation.md)
+
+### Software identification
+
+*Also: software identifier; software identifiers; legally relevant software*
+
+Readable characters, such as name, version and checksum, that identify the legally relevant software of a measuring instrument and can be checked in service. [OIML D 31](../sources/s/software-controlled-instruments-d31_oiml_2023.md)
+A European guide extends identifiers to the operating system, drivers and their configuration. [WELMEC Guide 7.2](../sources/s/software-guide-7-2_welmec_2026.md)
+
+Main article: [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 
 ### Solder void
 
@@ -509,6 +535,14 @@ Measurement uncertainty expressed as a standard deviation.
 Standard uncertainties of all inputs combine into a combined standard uncertainty; multiplied by a coverage factor, it gives the expanded uncertainty. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Statistical consistency test
+
+*Also: ensemble consistency test; results stability test; accepted ensemble; statistical acceptance*
+
+A test that accepts a result from a changed machine, compiler or software version if it falls within the variability of a reference, estimated from perturbed runs, instead of demanding identical bits. [Baker et al. 2015](../sources/e/ensemble-consistency-test-cesm_baker_2015.md) [Chatelain et al. 2024](../sources/n/numerical-variability-stability-tests_chatelain_2024.md)
+
+Main article: [Accepting a re-run](../topics/reproducibility-and-archival/accepting-a-re-run.md)
 
 ### Statistical process control
 
@@ -704,6 +738,14 @@ Aerospace FAI flows down to suppliers that produce design characteristics. [EN 9
 
 Main article: [What first article inspection is](../topics/first-article-inspection/fai-definition-and-scope.md)
 
+### Supply-chain attestation
+
+*Also: attestation; attestations; software supply chain; in-toto; link metadata; supply-chain layout; functionary*
+
+A signed statement about a step in making software: who performed it, which inputs ("materials") it used and which outputs ("products") it made, each identified by a hash. in-toto chains such statements under a signed layout. [Torres-Arias et al. 2019](../sources/i/in-toto-supply-chain-integrity_torresarias_2019.md)
+
+Main article: [Software supply-chain attestation](../topics/reproducibility-and-archival/supply-chain-attestation.md)
+
 ### Surface determination
 
 *Also: Oberflächenbestimmung; surface extraction*
@@ -739,6 +781,15 @@ A number computed from a filtered surface profile or area, such as Ra, Rz or Sa,
 ISO 21920-3 sets default filters and lengths for each profile parameter when the callout omits them. [ISO 21920-3:2021](../sources/i/iso-21920-3-profile-specification-operators_iso_2021.md) [Berglund et al. 2020](../sources/f/functional-tolerancing-surface-texture-review_berglund_2020.md)
 
 Main article: [Surface texture indications](../topics/tolerancing-gdt-gps/surface-texture-indications.md)
+
+### SWHID
+
+*Also: SWHIDs; SoftWare Hash IDentifier; ISO/IEC 18670; Software Heritage*
+
+An intrinsic identifier for software source artefacts (contents, directories, revisions, releases and snapshots), computed by hash, of the form swh:1:<type>:<hash>, with optional qualifiers for origin, path and lines. [SWHID v1.2](../sources/s/swhid-specification-v12_swhid_2025.md)
+It comes from the Software Heritage source archive. [Di Cosmo et al. 2018](../sources/i/identifiers-software-source-preservation_dicosmo_2018.md)
+
+Main article: [Archiving and identifying source code](../topics/reproducibility-and-archival/software-source-archival.md)
 
 ### Synchrotron
 

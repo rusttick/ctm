@@ -101,6 +101,7 @@ Two more papers were recorded but blocked: an overview of the certificate for an
 ## Referenced by
 
 - [Additive manufacturing data and build records](additive-manufacturing-data-records.md)
+- [Assessing file formats for archiving](../reproducibility-and-archival/archival-format-assessment.md)
 - [Electronic records, signatures and data integrity](electronic-records-and-data-integrity.md)
 - [Glossary: D](../../glossary/d.md)
 - [Material certificates and product inspection documents](material-inspection-documents.md)

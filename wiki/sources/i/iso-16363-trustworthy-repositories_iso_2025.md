@@ -28,5 +28,5 @@ ISO 16363:2025 Space data and information transfer systems — Audit and certifi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

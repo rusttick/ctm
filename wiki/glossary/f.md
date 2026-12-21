@@ -17,8 +17,17 @@ Main article: [Production part approval and initial-sample approval](../topics/f
 
 Principles that data be findable, accessible, interoperable and reusable. (general definition)
 A network of CT users works on persistent identifiers and metadata standards to that end. [Gignac et al. 2024](../sources/t/tomography-users-research-network_gignac_2024.md)
+The 2016 paper sets out fifteen principles, from a globally unique persistent identifier to detailed provenance; see [FAIR principles for data, software and measurements](../topics/reproducibility-and-archival/fair-for-data-and-software.md). [Wilkinson et al. 2016](../sources/f/fair-guiding-principles_wilkinson_2016.md)
 
 Main article: [Archiving CT data](../topics/ct-data-formats/ct-data-archival.md)
+
+### FAIR principles for research software
+
+*Also: FAIR4RS*
+
+The FAIR principles adapted to software: identifiers for each version and level of granularity, a licence, provenance and qualified references to dependencies. [Barker et al. 2022](../sources/f/fair-principles-research-software_barker_2022.md)
+
+Main article: [FAIR principles for data, software and measurements](../topics/reproducibility-and-archival/fair-for-data-and-software.md)
 
 ### Fan beam
 
@@ -210,6 +219,15 @@ The astronomy format of ASCII keyword headers and big-endian binary arrays, with
 
 Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 
+### Fixity
+
+*Also: fixity check; fixity checks; fixity information; bit preservation; bit half-life*
+
+The property that a digital object's bits have not changed, checked by recomputing stored checksums or hashes. [PREMIS 3.0](../sources/p/premis-data-dictionary-v3_premis_2015.md)
+One paper argues that keeping bits unchanged at today's scale is not a solved problem, and proposes "bit half-life" as a first metric. [Rosenthal 2010](../sources/b/bit-preservation-solved-problem_rosenthal_2010.md)
+
+Main article: [Preservation metadata, packaging and fixity](../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
+
 ### Flash
 
 *Also: バリ; облой; mould flash*
@@ -255,6 +273,15 @@ The NIST fractography guide prefers it to "defect", because flaws exist in virtu
 
 Main article: [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 
+### Floating-point arithmetic
+
+*Also: floating point; floating-point; IEEE 754; ISO/IEC 60559; non-associativity; non-associative; double rounding; extended precision*
+
+Arithmetic on numbers stored with a fixed number of significant digits and an exponent, rounding after each operation. (general definition)
+Because of that rounding, addition is not associative, so the order of a parallel sum changes its result. [Collange et al. 2015](../sources/n/numerical-reproducibility-parallel-reduction_collange_2015.md) [IEEE 754-2019](../sources/i/ieee-754-floating-point_ieee_2019.md)
+
+Main article: [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md)
+
 ### Flying edges
 
 *Also: discrete flying edges*
@@ -299,6 +326,22 @@ How far a measured feature departs from its ideal shape, as for straightness, fl
 Its value depends on the fitting criterion; one paper states that least squares overestimates it compared with minimum zone. [Ravindra et al. 2007](../sources/m/minimum-zone-cylindricity-cmm-data_ravindra_2007.md)
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Format migration
+
+*Also: migration; digital migration; data migration; refreshment; logical migration; migration logique; media migration; 媒体移行; 마이그레이션*
+
+Moving preserved content to new media or a new format so that it stays usable. The OAIS model names four kinds: refreshment, replication, repackaging and transformation. [OAIS (CCSDS 650.0-M-3)](../sources/o/oais-reference-model_ccsds_2024.md)
+
+Main article: [Migration, emulation and virtualisation](../topics/reproducibility-and-archival/migration-and-emulation.md)
+
+### Format sustainability factors
+
+*Also: sustainability factors; format sustainability; format watch; veille de formats*
+
+Criteria for judging whether a file format can keep content usable over time. The Library of Congress names disclosure, adoption, transparency, self-documentation, external dependencies and technical protection among them. [Library of Congress: sustainability factors](../sources/f/format-sustainability-factors_loc_2026.md)
+
+Main article: [Assessing file formats for archiving](../topics/reproducibility-and-archival/archival-format-assessment.md)
 
 ### Forward projection
 
@@ -353,3 +396,20 @@ A gauge that embodies the worst-case mating geometry of a part, which the part m
 One comparison describes ASME as leaning to attribute inspection with such gauges; a French thesis built a virtual gauge on a CMM. [Iglesias & Cazzola Duarte 2026](../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md) [Pairel 1995b](../sources/v/virtual-gauge-functional-metrology_pairel_1995.md)
 
 Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+
+### Functional package manager
+
+*Also: functional package managers; functional package management; functional deployment model; purely functional deployment model; closure; closures; store path*
+
+A package manager that builds each component as a pure function of its declared inputs, stores it under a path containing a hash of those inputs, and deploys it with its closure, everything it references. [Dolstra 2006](../sources/f/functional-software-deployment-model_dolstra_2006.md)
+
+Main article: [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
+
+### Fused multiply-add
+
+*Also: FMA; FMA contraction*
+
+One machine operation that computes a × b + c with a single rounding; whether a compiler uses it changes results. [Boldo et al. 2023](../sources/f/floating-point-arithmetic-survey_boldo_2023.md)
+Enabling FMA with AVX2 made a climate consistency test fail and changed image-registration results across CPUs. [Milroy et al. 2018](../sources/u/ultra-fast-consistency-testing_milroy_2018.md) [Vila et al. 2024](../sources/h/hardware-variability-docker-guix_vila_2024.md)
+
+Main article: [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md)

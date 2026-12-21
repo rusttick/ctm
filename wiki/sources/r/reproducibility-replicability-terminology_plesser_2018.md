@@ -39,7 +39,9 @@ Plesser, H. E. (2018). Reproducibility vs. Replicability: A Brief History of a C
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: R](../../glossary/r.md)
 - [Re-run, Repeat, Reproduce, Reuse, Replicate: Transforming Code into Scientific Contributions](rerun-repeat-reproduce-reuse-replicate_benureau_2018.md)
+- [Repeatability, reproducibility and replicability](../../topics/reproducibility-and-archival/reproducibility-terminology.md)
 - [Reproducibility and Replicability in Science, A Metrology Perspective](reproducibility-metrology-perspective_plant_2018.md)
 - [Reproducibility of neuroimaging analyses across operating systems](reproducibility-analyses-across-os_glatard_2015.md)
 <!-- referenced-by:end -->

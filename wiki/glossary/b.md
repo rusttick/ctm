@@ -19,6 +19,15 @@ The operation that spreads each measured projection value back along its ray thr
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Backup
+
+*Also: backups; back-up; archive and backup*
+
+A periodic copy of live data, kept for restoring them after a failure or disaster.
+Data-integrity guidance separates it from an archive, which is protected long-term storage of complete records for the whole retention period. [WHO TRS 1033 Annex 4](../sources/w/who-data-integrity-guideline_who_2021.md) [MHRA 2018](../sources/g/gxp-data-integrity-guidance_mhra_2018.md)
+
+Main article: [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
+
 ### Bad pixel
 
 *Also: bad pixels; dead pixel; defective pixel; defective pixels; bad-pixel correction; 坏像素校正*
@@ -27,6 +36,14 @@ A detector pixel whose response is faulty or missing.
 Bad-pixel correction is part of the detector calibration, with dark and gain correction, that one practice paper places before the original image is stored. [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### BagIt
+
+*Also: bag; bags; BagIt bag; RFC 8493*
+
+A file-layout convention for storing and moving any digital content: a "bag" holds a payload directory and manifests that list a checksum for every file, and is valid when every checksum verifies. [RFC 8493 (BagIt)](../sources/b/bagit-packaging-format_kunze_2018.md)
+
+Main article: [Preservation metadata, packaging and fixity](../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 
 ### Ball bar
 
@@ -246,7 +263,7 @@ Main article: [Raw data and data levels in CT files](../topics/ct-data-formats/r
 
 ### Bitwise reproducibility
 
-*Also: bit-wise reproducibility; bitwise-reproducible; bit-identical*
+*Also: bit-wise reproducibility; bitwise-reproducible; bit-identical; bit-for-bit; bit-for-bit identical; BFB; bitwise identical*
 
 Getting exactly the same bits in a result when the same computation runs on another platform.
 In iterative solvers, rounding and the order of parallel sums usually prevent it. [Mukunoki et al. 2021](../sources/c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md)
@@ -306,6 +323,15 @@ CT studies use it for confidence bands on POD curves and intervals on Dice score
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
 
+### Bootstrappable build
+
+*Also: bootstrappable builds; full-source bootstrap; binary seed; trusting-trust attack*
+
+Building a whole software system from source, starting from a very small opaque binary "seed", so that little unverifiable code remains at the root.
+One distribution reduced its seed from about 250 MiB to a few hundred bytes. [Courtès 2023](../sources/s/secure-supply-chain-guix_courtes_2023.md)
+
+Main article: [Reproducible builds](../topics/reproducibility-and-archival/reproducible-builds.md)
+
 ### Branch and bound
 
 *Also: branch-and-bound*
@@ -339,6 +365,23 @@ An irregularity seen on a part during or after an additive build, recorded on vi
 MSFC-STD-3716 lists witness lines, unusual discolouration, laminar defects (cracks, tears), separation from supports and geometric distortion. [MSFC-STD-3716](../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md)
 
 Main article: [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+
+### Build environment
+
+*Also: build environments; reproducibility in space; reproducibility in time; rebuildability; rebuildable*
+
+All the components and variables, at exact versions, needed to build a piece of software. It is reproducible "in space" if it can be obtained on another machine, and "in time" if that does not decay. [Malka et al. 2024](../sources/b/build-environments-space-time_malka_2024.md)
+"Rebuildable" means only that a build succeeds, not that its output is identical. [Malka et al. 2025](../sources/f/functional-package-reproducible-scale_malka_2025.md)
+
+Main article: [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
+
+### Build provenance
+
+*Also: SLSA; SLSA provenance; SLSA build levels; Supply-chain Levels for Software Artifacts; provenance attestation*
+
+A signed record that a build platform produced given artefacts by executing a stated build definition with stated inputs. SLSA defines its format and grades builds in levels L0 to L3. [SLSA v1.2](../sources/s/slsa-build-provenance-v12_openssf_2025.md)
+
+Main article: [Software supply-chain attestation](../topics/reproducibility-and-archival/supply-chain-attestation.md)
 
 ### Build record
 

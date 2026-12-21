@@ -40,6 +40,7 @@ Di Cosmo, R.; Zacchiroli, S. (2017). Software Heritage: Why and How to Preserve 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving and identifying source code](../../topics/reproducibility-and-archival/software-source-archival.md)
 - [Archiving and Referencing Source Code with Software Heritage](../a/archiving-referencing-source-code-swh_dicosmo_2020.md)
 - [Bit Preservation: A Solved Problem? International Journal of Digital Curation 5(1):134–148](../b/bit-preservation-solved-problem_rosenthal_2010.md)
 - [Source Code Archiving to the Rescue of Reproducible Deployment](source-code-archiving-reproducible-deployment_courtes_2024.md)

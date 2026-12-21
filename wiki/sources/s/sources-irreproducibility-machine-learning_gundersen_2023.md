@@ -39,6 +39,8 @@ Gundersen, O.E.; Coakley, K.; Kirkpatrick, C.R.; Gil, Y. (2023). Sources of Irre
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Non-determinism in GPUs and learned components](../../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Randomness in Neural Network Training: Characterizing the Impact of Tooling](../r/randomness-neural-network-training-tooling_zhuang_2022.md)
 - [Re-run, Repeat, Reproduce, Reuse, Replicate: Transforming Code into Scientific Contributions](../r/rerun-repeat-reproduce-reuse-replicate_benureau_2018.md)
+- [Repeatability, reproducibility and replicability](../../topics/reproducibility-and-archival/reproducibility-terminology.md)
 <!-- referenced-by:end -->

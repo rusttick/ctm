@@ -71,6 +71,14 @@ A fixed neighbourhood size trades robustness to noise against rounding off sharp
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 
+### PDF/A
+
+*Also: ISO 19005; PDF/A-3; PDF/A-4*
+
+The ISO 19005 series of PDF profiles for preserving the visual appearance of page-based documents over time; PDF/A-3 allows embedded files of any type. [ISO 19005 (PDF/A)](../sources/i/iso-19005-pdfa_iso_2020.md)
+
+Main article: [Assessing file formats for archiving](../topics/reproducibility-and-archival/archival-format-assessment.md)
+
 ### PDF/E
 
 *Also: PDF/E-1; ISO 24517-1*
@@ -200,6 +208,15 @@ Main article: [Photon statistics, noise and photon starvation](../topics/xray-ph
 A thick absorbing plate with a small hole; its image in a projection approximates the point spread function of source and detector together. [Zhang et al. 2014](../sources/p/psf-modeling-image-restoration-cone-beam-ct_zhang_2014.md)
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### Pinning
+
+*Also: pinned; version pinning; digest pinning; pinned dependencies*
+
+Fixing a dependency to an exact version or content digest instead of a version range or a mutable tag. (general definition)
+A study of container rebuilds notes a trade-off between pinning, for reproducibility, and taking security updates. [Malka et al. 2026](../sources/d/docker-not-reproducibility_malka_2026.md)
+
+Main article: [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
 
 ### Plug-and-play prior
 
@@ -381,6 +398,22 @@ A quick first scan of a part used to plan the main scan. (general definition)
 One trajectory method can use it in place of a CAD model. [Schneider et al. 2026](../sources/g/gradient-trajectory-optimisation-sparse-view-cbct_schneider_2026.md)
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
+### Preservation metadata
+
+*Also: PREMIS; PREMIS Data Dictionary*
+
+Information an archive keeps so that digital objects stay usable and authentic. The PREMIS dictionary organises it as objects (with fixity, format and relationships), events, agents and rights. [PREMIS 3.0](../sources/p/premis-data-dictionary-v3_premis_2015.md)
+
+Main article: [Preservation metadata, packaging and fixity](../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
+
+### Preservation objective
+
+*Also: preservation objectives; Preservation Objectives*
+
+In OAIS Issue 3, a specific, actionable and measurable aim of preservation, such as being able to re-process a dataset and obtain the expected products, checked against reference results made at ingest. [OAIS (CCSDS 650.0-M-3)](../sources/o/oais-reference-model_ccsds_2024.md)
+
+Main article: [The OAIS reference model](../topics/reproducibility-and-archival/oais-reference-model.md)
 
 ### Prewitt operator
 
@@ -586,10 +619,11 @@ Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-s
 
 ### Provenance
 
-*Also: data provenance; PROV; W3C PROV; PROV-DM; PROV-O*
+*Also: data provenance; PROV; W3C PROV; PROV-DM; PROV-O; why-provenance; where-provenance; lineage*
 
 A record of where data came from: which activities, using which inputs, by which people or programs, produced them. [PROV-DM](../sources/p/prov-data-model_w3c_2013.md)
 A metrology study notes that traceability chains already express the provenance of a result. [Cheney et al. 2021](../sources/p/provenance-curation-quality-metrology_cheney_2021.md)
+Database research separates why-provenance, the source records that caused an output to exist, from where-provenance, the place a value was copied from. [Buneman et al. 2001](../sources/w/why-where-data-provenance_buneman_2001.md) The models are compared on [Provenance models](../topics/reproducibility-and-archival/provenance-models.md).
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
 

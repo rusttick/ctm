@@ -39,6 +39,8 @@ Baker, A. H.; Hammerling, D. M.; Levy, M. N.; Xu, H.; Dennis, J. M.; Eaton, B. E
 ## Referenced by
 
 - [A Numerical Variability Approach to Results Stability Tests and Its Application to Neuroimaging](../n/numerical-variability-stability-tests_chatelain_2024.md)
+- [Accepting a re-run](../../topics/reproducibility-and-archival/accepting-a-re-run.md)
 - [Computational reproducibility of scientific workflows at extreme scales](../w/workflow-reproducibility-extreme-scales_pouchard_2019.md)
+- [Glossary: S](../../glossary/s.md)
 - [Nine time steps: ultra-fast statistical consistency testing of the Community Earth System Model (pyCECT v3.0)](../u/ultra-fast-consistency-testing_milroy_2018.md)
 <!-- referenced-by:end -->

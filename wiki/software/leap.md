@@ -31,6 +31,7 @@ C++/CUDA library with Python interface (and PyTorch modules) for 3D tomography: 
 
 - [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)

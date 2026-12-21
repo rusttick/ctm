@@ -111,15 +111,20 @@ The record holds archival assessments of some of the formats CT data use and sev
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Assessing file formats for archiving](../reproducibility-and-archival/archival-format-assessment.md)
 - [Compression codecs inside CT formats](compression-codecs.md)
 - [CT data formats and metadata](README.md)
 - [DICONDE and DICOM](diconde-and-dicom.md)
 - [Electronic records, signatures and data integrity](../report-formats/electronic-records-and-data-integrity.md)
+- [FAIR principles for data, software and measurements](../reproducibility-and-archival/fair-for-data-and-software.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: F](../../glossary/f.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
 - [National standards for NDT image data](national-nde-data-standards.md)
+- [Preservation metadata, packaging and fixity](../reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 - [Raw data and data levels in CT files](raw-data-and-data-levels.md)
 - [RAW volumes and volume headers](raw-and-volume-headers.md)
+- [Reproducibility and archival](../reproducibility-and-archival/README.md)
+- [The OAIS reference model](../reproducibility-and-archival/oais-reference-model.md)
 - [TIFF stacks, BigTIFF and OME-TIFF](tiff-stacks.md)
 <!-- referenced-by:end -->

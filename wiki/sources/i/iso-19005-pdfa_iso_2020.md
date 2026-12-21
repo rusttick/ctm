@@ -29,8 +29,10 @@ ISO 19005 series, Document management — Electronic document file format for lo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
 - [ETSI EN 319 — 142-1 V1.2.1](../p/pades-baseline-signatures-en-319-142-1_etsi_2024.md)
 - [GB/T 23283-2026 — 电子文档信息的长期保存 / Long-term preservation of electronic document-based information](../g/gb-t-23283-long-term-preservation-electronic-documents_sac_2026.md)
+- [Glossary: P](../../glossary/p.md)
 - [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 - [공개포맷에 기반한 전자기록 보존 포맷 재설계 방향 연구](../p/preservation-formats-open-formats_oh_2016.md)
 <!-- referenced-by:end -->

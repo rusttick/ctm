@@ -35,5 +35,7 @@ Lamb, C.; Luo, X. (2017). SOURCE_DATE_EPOCH specification, revision 1.1 (27 Nove
 ## Referenced by
 
 - [Docker Does Not Guarantee Reproducibility](../d/docker-not-reproducibility_malka_2026.md)
+- [Glossary: R](../../glossary/r.md)
 - [GZIP (format description fdd000599, last significant update 2024-01-30, draft status preliminary)](../l/loc-gzip-format-description_loc.md)
+- [Reproducible builds](../../topics/reproducibility-and-archival/reproducible-builds.md)
 <!-- referenced-by:end -->

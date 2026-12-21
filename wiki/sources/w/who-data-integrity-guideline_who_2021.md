@@ -33,5 +33,7 @@ World Health Organization (2021). Guideline on data integrity. Annex 4 in: WHO E
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving quality and measurement records](../../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: T](../../glossary/t.md)
 <!-- referenced-by:end -->

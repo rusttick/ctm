@@ -29,7 +29,9 @@ Python implementation of the Mixed-Scale Dense convolutional neural network (Pel
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Learned segmentation](../stages/learned-segmentation.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)
 <!-- referenced-by:end -->

@@ -652,6 +652,15 @@ Main article: [Measuring resolution and noise](../stages/resolution-and-noise-me
 
 X-rays of a single photon energy, as from a synchrotron monochromator or in an idealised simulation; laboratory tubes give a polychromatic beam. (general definition)
 
+### Monte Carlo arithmetic
+
+*Also: MCA; random rounding; numerical variability; significant bits*
+
+Running a computation many times with small random perturbations of its rounding, to measure how much its results vary numerically.
+One test samples it at full double precision and counts the significant bits of each voxel. [Chatelain et al. 2024](../sources/n/numerical-variability-stability-tests_chatelain_2024.md)
+
+Main article: [Accepting a re-run](../topics/reproducibility-and-archival/accepting-a-re-run.md)
+
 ### Monte Carlo dropout
 
 *Also: MC dropout*

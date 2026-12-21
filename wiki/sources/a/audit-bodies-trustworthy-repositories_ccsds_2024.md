@@ -33,4 +33,6 @@ CCSDS (2024). Requirements for Bodies Providing Audit and Certification of Candi
 ## Referenced by
 
 - [Diretrizes para implementação de repositórios arquivísticos digitais confiáveis (RDC-Arq), versão 2](../d/diretrizes-rdc-arq-v2_conarq_2023.md)
+- [Glossary: T](../../glossary/t.md)
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

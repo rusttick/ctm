@@ -31,5 +31,5 @@ Kim, B. (金 甫榮); Nakamura, S. (中村 覚); Yamada, T. (山田 太造); Wat
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [The OAIS reference model](../../topics/reproducibility-and-archival/oais-reference-model.md)
 <!-- referenced-by:end -->

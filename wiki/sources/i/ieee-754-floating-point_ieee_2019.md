@@ -30,5 +30,6 @@ IEEE 754-2019 IEEE Standard for Floating-Point Arithmetic (IEEE Computer Society
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Floating-point results across platforms](../../topics/reproducibility-and-archival/floating-point-reproducibility.md)
+- [Glossary: F](../../glossary/f.md)
 <!-- referenced-by:end -->

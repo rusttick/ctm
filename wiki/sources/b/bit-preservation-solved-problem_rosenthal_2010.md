@@ -37,5 +37,7 @@ Rosenthal, D.S.H. (2010). Bit Preservation: A Solved Problem? International Jour
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: F](../../glossary/f.md)
 - [JIS Z 6017:2013 — 電子化文書の長期保存方法 / Document management – Long-term preservation for electronic imaging documents](../j/jis-z-6017-long-term-preservation_jsa_2013.md)
+- [Preservation metadata, packaging and fixity](../../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 <!-- referenced-by:end -->

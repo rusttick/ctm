@@ -34,6 +34,9 @@ Di Cosmo, R.; Gruenpeter, M.; Zacchiroli, S. (2018). Identifiers for Digital Obj
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving and identifying source code](../../topics/reproducibility-and-archival/software-source-archival.md)
 - [Archiving and Referencing Source Code with Software Heritage](../a/archiving-referencing-source-code-swh_dicosmo_2020.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: S](../../glossary/s.md)
 - [Software Heritage: Why and How to Preserve Software Source Code](../s/software-heritage-why-how_dicosmo_2017.md)
 <!-- referenced-by:end -->

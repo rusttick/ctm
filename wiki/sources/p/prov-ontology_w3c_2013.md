@@ -32,4 +32,5 @@ Lebo, T.; Sahoo, S.; McGuinness, D. (eds.) (2013). PROV-O: The PROV Ontology. W3
 ## Referenced by
 
 - [PROV-Overview: An Overview of the PROV Family of Documents](prov-overview_w3c_2013.md)
+- [Provenance models](../../topics/reproducibility-and-archival/provenance-models.md)
 <!-- referenced-by:end -->

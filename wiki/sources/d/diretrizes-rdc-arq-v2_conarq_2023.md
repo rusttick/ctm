@@ -38,5 +38,9 @@ Conselho Nacional de Arquivos (CONARQ), Câmara Técnica Consultiva – Certific
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: C](../../glossary/c.md)
+- [Keeping the evidential value of archived records](../../topics/reproducibility-and-archival/evidential-value-over-time.md)
 - [Resolución de 28 de junio de 2012, por la que se aprueba la Norma Técnica de Interoperabilidad de Política de gestión de documentos electrónicos](../n/nti-politica-gestion-documentos_boe_2012.md)
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

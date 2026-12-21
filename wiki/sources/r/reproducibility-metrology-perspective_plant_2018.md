@@ -38,6 +38,9 @@ Plant, A.L.; Hanisch, R.J. (2018). Reproducibility and Replicability in Science,
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accepting a re-run](../../topics/reproducibility-and-archival/accepting-a-re-run.md)
+- [FAIR principles for data, software and measurements](../../topics/reproducibility-and-archival/fair-for-data-and-software.md)
 - [Glossary: R](../../glossary/r.md)
 - [Metrology vocabulary and basic concepts](../../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+- [Repeatability, reproducibility and replicability](../../topics/reproducibility-and-archival/reproducibility-terminology.md)
 <!-- referenced-by:end -->

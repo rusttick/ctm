@@ -36,4 +36,6 @@ Ahrens, W.; Nguyen, H. D.; Demmel, J. (2016). Efficient Reproducible Floating Po
 ## Referenced by
 
 - [Conjugate Gradient Solvers with High Accuracy and Bit-wise Reproducibility between CPU and GPU using Ozaki scheme](../c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md)
+- [Floating-point results across platforms](../../topics/reproducibility-and-archival/floating-point-reproducibility.md)
+- [Glossary: R](../../glossary/r.md)
 <!-- referenced-by:end -->

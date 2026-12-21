@@ -35,8 +35,11 @@ Soiland-Reyes, S.; Sefton, P.; Crosas, M.; Castro, L. J.; Coppens, F.; Fernánde
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [FAIR principles for data, software and measurements](../../topics/reproducibility-and-archival/fair-for-data-and-software.md)
 - [Fusion of computational and experimental provenance in RO-Crate](ro-crate-computational-experimental-provenance_ott_2026.md)
+- [Glossary: R](../../glossary/r.md)
 - [Oxford Common File Layout Specification, version 1.1 (7 October 2022, updated 7 November 2024)](../o/ocfl-specification-v11_ocfl_2024.md)
 - [Sharing interoperable workflow provenance: A review of best practices and their practical application in CWLProv](../w/workflow-provenance-cwlprov_khan_2019.md)
 - [The BagIt File Packaging Format (V1.0)](../b/bagit-packaging-format_kunze_2018.md)
+- [Workflow provenance and research objects](../../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 <!-- referenced-by:end -->

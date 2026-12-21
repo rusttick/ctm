@@ -147,6 +147,7 @@ This page lists what each record holds and how long it is kept; how individual r
 ## Referenced by
 
 - [Archiving CT data](../ct-data-formats/ct-data-archival.md)
+- [Archiving quality and measurement records](../reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 - [Authority conformity inspection and government first article testing](authority-and-government-first-article.md)
 - [Characteristic lists and DMIS](../cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Electronic records, signatures and data integrity](../report-formats/electronic-records-and-data-integrity.md)

@@ -36,6 +36,9 @@ PIC/S (2021). Good Practices for Data Management and Integrity in Regulated GMP/
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving quality and measurement records](../../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
+- [Glossary: T](../../glossary/t.md)
 - [Guideline on data integrity](../w/who-data-integrity-guideline_who_2021.md)
+- [Migration, emulation and virtualisation](../../topics/reproducibility-and-archival/migration-and-emulation.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

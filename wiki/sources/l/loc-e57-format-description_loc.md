@@ -31,6 +31,7 @@ Library of Congress (2023). ASTM E57 3D file format (E57) (format description fd
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
 - [LAS (LASer) File Format, Version 1.4 (format description fdd000418, last significant update 2020-01-30, draft status full)](loc-las-1-4-format-description_loc.md)
 - [Polygon File Format (PLY) Family (format description fdd000501, last significant update 2025-02-20, draft status preliminary)](loc-ply-format-description_loc.md)
 - [Surface representation (stage K)](../../stages/K-surface-representation.md)

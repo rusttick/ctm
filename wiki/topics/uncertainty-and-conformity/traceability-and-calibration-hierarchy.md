@@ -114,6 +114,7 @@ For dimensional measurement the chain runs from the definition of the metre thro
 
 - [Accreditation of CT laboratories](../ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 - [Comparing and combining measurement results](comparing-and-combining-results.md)
+- [FAIR principles for data, software and measurements](../reproducibility-and-archival/fair-for-data-and-software.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: M](../../glossary/m.md)
 - [How reference objects are calibrated](../reference-objects/calibrating-reference-objects.md)

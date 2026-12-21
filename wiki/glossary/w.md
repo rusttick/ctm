@@ -90,6 +90,23 @@ Space AM production reports include witness-specimen test results. [ECSS-Q-ST-70
 
 Main article: [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
 
+### Workflow
+
+*Also: workflows; computational workflow; computational workflows; workflow run; workflow management system*
+
+A defined sequence of computational steps, each a tool with inputs, parameters and outputs, run by a workflow management system. (general definition)
+
+Main article: [Workflow provenance and research objects](../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
+
+### Workflow provenance
+
+*Also: retrospective provenance; prospective provenance; provenance levels; CWLProv*
+
+The record of a workflow: prospectively its plan, with formal parameters; retrospectively what actually ran, with values, times, software and data. [Leo et al. 2024](../sources/w/workflow-run-provenance-ro-crate_leo_2024.md)
+One review grades it in levels 0 to 3. [Khan et al. 2019](../sources/w/workflow-provenance-cwlprov_khan_2019.md)
+
+Main article: [Workflow provenance and research objects](../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
+
 ### Workpiece-near reference standard
 
 *Also: workpiece-near standard; workpiece-like reference object; workpiece-like reference objects; werkstücknaher Prüfkörper*

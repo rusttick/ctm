@@ -200,6 +200,15 @@ Multi-label versions exist; solvers differ in speed and memory. [Jensen et al. 2
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 
+### Graphics processing unit
+
+*Also: GPU; GPUs; graphics card*
+
+A processor with many parallel cores, built for graphics and widely used for numerical computing. (general definition)
+A preservation review describes faithful emulation of a recent GPU as infeasible. [Rosenthal 2015](../sources/e/emulation-virtualization-preservation_rosenthal_2015.md)
+
+Main article: [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
+
 ### Grating interferometry
 
 *Also: Talbot–Lau interferometer; Talbot–Lau; grating interferometer*

@@ -42,5 +42,10 @@ Rosenthal, D.S.H. (2015). Emulation & Virtualization as Preservation Strategies.
 
 - [Avoiding Technological Quicksand: Finding a Viable Technical Foundation for Digital Preservation](../a/avoiding-technological-quicksand_rothenberg_1999.md)
 - [Emulation as a Digital Preservation Strategy](emulation-preservation-strategy_granger_2000.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: V](../../glossary/v.md)
+- [Migration, emulation and virtualisation](../../topics/reproducibility-and-archival/migration-and-emulation.md)
+- [Non-determinism in GPUs and learned components](../../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [공개포맷에 기반한 전자기록 보존 포맷 재설계 방향 연구](../p/preservation-formats-open-formats_oh_2016.md)
 <!-- referenced-by:end -->

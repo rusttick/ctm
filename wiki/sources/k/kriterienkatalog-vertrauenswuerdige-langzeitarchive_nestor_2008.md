@@ -43,6 +43,8 @@ nestor-Arbeitsgruppe Vertrauenswürdige Archive – Zertifizierung (Bergmeyer, W
 
 - [DIN 31644:2012-04 — Information und Dokumentation – Kriterien für vertrauenswürdige digitale Langzeitarchive / Information and documentation – Criteria for trustworthy digital archives](../d/din-31644-trustworthy-archives_din_2012.md)
 - [Diretrizes para implementação de repositórios arquivísticos digitais confiáveis (RDC-Arq), versão 2](../d/diretrizes-rdc-arq-v2_conarq_2023.md)
+- [Glossary: S](../../glossary/s.md)
 - [Langzeitarchivierung von Forschungsdaten: Eine Bestandsaufnahme](../l/lza-forschungsdaten-bestandsaufnahme_neuroth_2012.md)
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 - [デジタル資料の長期保存のためのOAIS参照モデルによる情報パッケージの作成：東京大学史料編纂所を事例に](../o/oais-information-package-historiographical_kim_2025.md)
 <!-- referenced-by:end -->

@@ -39,5 +39,9 @@ Oh, S. (오세라); Jeong, M. (정미리); Yim, J. (임진희) (2016). 공개포
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
+- [Keeping the evidential value of archived records](../../topics/reproducibility-and-archival/evidential-value-over-time.md)
+- [Migration, emulation and virtualisation](../../topics/reproducibility-and-archival/migration-and-emulation.md)
 - [NAK 37:2025(v2.0) 전자기록물 보존포맷 선정기준 / Selection criteria for preservation format of digital records, version 2.0 (first issued 2022-10-17 as v1.0, NAK notice 2022-5; revised 2025-12-26, notice 2025-10)](preservation-format-selection-criteria_nak_2025.md)
+- [Preservation metadata, packaging and fixity](../../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 <!-- referenced-by:end -->

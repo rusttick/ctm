@@ -39,7 +39,10 @@ Malka, J.; Zacchiroli, S.; Zimmermann, T. (2025). Does Functional Package Manage
 ## Referenced by
 
 - [Analyzing the Reproducibility of System Image Builds from the Android Open Source Project](../a/aosp-system-image-reproducibility_poll_2021.md)
+- [Build environments, package managers and containers](../../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Docker Does Not Guarantee Reproducibility](../d/docker-not-reproducibility_malka_2026.md)
+- [Glossary: B](../../glossary/b.md)
 - [Reproducibility of Build Environments through Space and Time](../b/build-environments-space-time_malka_2024.md)
+- [Reproducible builds](../../topics/reproducibility-and-archival/reproducible-builds.md)
 - [SOURCE_DATE_EPOCH specification, revision 1.1 (27 November 2017; revision 1.0 of 1 September 2015)](../s/source-date-epoch-spec_reproduciblebuilds_2017.md)
 <!-- referenced-by:end -->

@@ -111,6 +111,15 @@ One review argues that its result is an indication rather than a measured value,
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
 
+### Non-determinism
+
+*Also: nondeterminism; non-deterministic; build non-determinism; implementation noise; algorithmic noise; deterministic training*
+
+Variation between runs of the same program on the same inputs; in builds it comes from hash-table iteration order, file-system ordering, randomness, uninitialised memory and parallelism. [Lamb & Zacchiroli 2022](../sources/r/reproducible-builds-supply-chains_lamb_2022.md)
+In neural-network training, noise from libraries and hardware ("implementation noise") was found substantial on its own. [Zhuang et al. 2022](../sources/r/randomness-neural-network-training-tooling_zhuang_2022.md)
+
+Main article: [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
+
 ### Non-local means
 
 *Also: NLM; non-local-means; NLM filter; non-local means filter*

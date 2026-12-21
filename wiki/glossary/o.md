@@ -4,9 +4,10 @@
 
 ### OAIS
 
-*Also: Open Archival Information System; ISO 14721*
+*Also: Open Archival Information System; ISO 14721; CCSDS 650.0-M-3*
 
 A reference model for digital archives, with functions such as ingest, archival storage and retrieval; the LOTAR series and VDA 4958 build on it. [EN 9300b](../sources/l/lotar-en9300-series_asd_2026.md) [Ball 2013](../sources/p/preserving-cad_ball_2013.md)
+The free CCSDS text, identical in model to ISO 14721:2025, defines information packages, the designated community and preservation objectives; see [The OAIS reference model](../topics/reproducibility-and-archival/oais-reference-model.md). [OAIS (CCSDS 650.0-M-3)](../sources/o/oais-reference-model_ccsds_2024.md)
 
 Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 
@@ -33,6 +34,14 @@ Main article: [The GUM and measurement models](../topics/uncertainty-and-conform
 An uncalibrated piece of the same material class, placed beside a reference standard in a CT test so that X-rays pass through more material, as in a real part. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md) [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md)
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+
+### OCFL
+
+*Also: Oxford Common File Layout*
+
+A specification for storing versioned digital objects on any file system so that they can be understood from the files alone, with immutable version directories and an inventory that addresses content by SHA-512 or SHA-256 digests. [OCFL 1.1](../sources/o/ocfl-specification-v11_ocfl_2024.md)
+
+Main article: [Preservation metadata, packaging and fixity](../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 
 ### Octree
 

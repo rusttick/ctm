@@ -36,5 +36,7 @@ WELMEC e.V. (2026). WELMEC Guide 7.2 Software Guide, Version 2026 (first issue o
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Archiving quality and measurement records](../../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: S](../../glossary/s.md)
 <!-- referenced-by:end -->

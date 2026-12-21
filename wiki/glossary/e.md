@@ -119,6 +119,15 @@ The research holds no description of how it works.
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 
+### Emulation
+
+*Also: emulator; emulators; emulation-as-a-service; preserved system image; execution fidelity; experiential fidelity; 에뮬레이션*
+
+Running old software on an imitation of its original computer, each instruction of the old machine being translated for the new one.
+A 2015 review finds it feasible for legacy artefacts but costlier per item than migration, and describes faithful emulation of a recent GPU as infeasible. [Rosenthal 2015](../sources/e/emulation-virtualization-preservation_rosenthal_2015.md)
+
+Main article: [Migration, emulation and virtualisation](../topics/reproducibility-and-archival/migration-and-emulation.md)
+
 ### Encapsulation
 
 *Also: potting; encapsulant*
@@ -241,6 +250,14 @@ It is method B2 of the EUCoM project. [EUCoM consortium 2022](../sources/e/eucom
 
 Main article: [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
 
+### Evidence of intervention
+
+*Also: evidence of an intervention*
+
+In legal metrology, the trace that a change leaves on a measuring instrument, such as an audit-trail entry with a time stamp and the software identifiers before and after. [WELMEC Guide 7.2](../sources/s/software-guide-7-2_welmec_2026.md) [OIML D 31](../sources/s/software-controlled-instruments-d31_oiml_2023.md)
+
+Main article: [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
+
 ### Evidence record
 
 *Also: evidence records; RFC 4998; RFC 6283; re-time-stamping*
@@ -248,6 +265,15 @@ Main article: [Propagating uncertainty through point clouds and fitted features]
 A structure that keeps proof of a record's integrity over decades by time-stamping hash trees again before the algorithms used become weak. [BSI TR-ESOR](../sources/t/tr-esor-preservation-evidence_bsi_2024.md)
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Evidential value
+
+*Also: preservation of evidential value; Beweiswert; Beweiswerterhaltung; archivage à valeur probatoire*
+
+The ability of a record to serve as proof, for example of its integrity and of who issued it.
+A German guideline keeps it over decades by re-protecting signed records with new time stamps before their algorithms weaken. [BSI TR-ESOR](../sources/t/tr-esor-preservation-evidence_bsi_2024.md)
+
+Main article: [Keeping the evidential value of archived records](../topics/reproducibility-and-archival/evidential-value-over-time.md)
 
 ### Exchangeability
 

@@ -41,7 +41,11 @@ Medicines and Healthcare products Regulatory Agency (2018). 'GXP' Data Integrity
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving quality and measurement records](../../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 - [Emulation & Virtualization as Preservation Strategies](../e/emulation-virtualization-preservation_rosenthal_2015.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: D](../../glossary/d.md)
 - [Good Practices for Data Management and Integrity in Regulated GMP/GDP Environments](../d/data-management-integrity-pi041_pics_2021.md)
 - [Guideline on data integrity](../w/who-data-integrity-guideline_who_2021.md)
+- [Migration, emulation and virtualisation](../../topics/reproducibility-and-archival/migration-and-emulation.md)
 <!-- referenced-by:end -->

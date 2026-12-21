@@ -44,7 +44,11 @@ Lamb, C.; Zacchiroli, S. (2022). Reproducible Builds: Increasing the Integrity o
 
 - [Building a Secure Software Supply Chain with GNU Guix](../s/secure-supply-chain-guix_courtes_2023.md)
 - [Docker Does Not Guarantee Reproducibility](../d/docker-not-reproducibility_malka_2026.md)
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: R](../../glossary/r.md)
 - [Levels of Binary Equivalence for the Comparison of Binaries from Alternative Builds](../l/levels-binary-equivalence_dietrich_2025.md)
+- [Repeatability, reproducibility and replicability](../../topics/reproducibility-and-archival/reproducibility-terminology.md)
+- [Reproducible builds](../../topics/reproducibility-and-archival/reproducible-builds.md)
 - [Source Code Archiving to the Rescue of Reproducible Deployment](../s/source-code-archiving-reproducible-deployment_courtes_2024.md)
 - [SOURCE_DATE_EPOCH specification, revision 1.1 (27 November 2017; revision 1.0 of 1 September 2015)](../s/source-date-epoch-spec_reproduciblebuilds_2017.md)
 <!-- referenced-by:end -->

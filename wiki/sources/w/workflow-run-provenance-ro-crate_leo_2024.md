@@ -41,9 +41,12 @@ Leo, S.; Crusoe, M. R.; Rodríguez-Navas, L.; Sirvent, R.; Kanitz, A.; De Geest,
 ## Referenced by
 
 - [Fusion of computational and experimental provenance in RO-Crate](../r/ro-crate-computational-experimental-provenance_ott_2026.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: W](../../glossary/w.md)
 - [Packaging research artefacts with RO-Crate](../r/ro-crate-research-artefacts_soilandreyes_2022.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [Sharing interoperable workflow provenance: A review of best practices and their practical application in CWLProv](workflow-provenance-cwlprov_khan_2019.md)
 - [Supply-chain Levels for Software Artifacts (SLSA) specification v1.2: "Build: Provenance" (predicate type https://slsa.dev/provenance/v1) and "Build: Track Basics" (status: Approved)](../s/slsa-build-provenance-v12_openssf_2025.md)
+- [Workflow provenance and research objects](../../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 <!-- referenced-by:end -->

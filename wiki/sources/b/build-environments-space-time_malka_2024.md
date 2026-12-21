@@ -39,8 +39,12 @@ Malka, J.; Zacchiroli, S.; Zimmermann, T. (2024). Reproducibility of Build Envir
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Build environments, package managers and containers](../../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Docker Does Not Guarantee Reproducibility](../d/docker-not-reproducibility_malka_2026.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: L](../../glossary/l.md)
 - [NixOS: A purely functional Linux distribution](../n/nixos-purely-functional-distribution_dolstra_2010.md)
+- [Repeatability, reproducibility and replicability](../../topics/reproducibility-and-archival/reproducibility-terminology.md)
 - [Source Code Archiving to the Rescue of Reproducible Deployment](../s/source-code-archiving-reproducible-deployment_courtes_2024.md)
 - [The Purely Functional Software Deployment Model](../f/functional-software-deployment-model_dolstra_2006.md)
 <!-- referenced-by:end -->

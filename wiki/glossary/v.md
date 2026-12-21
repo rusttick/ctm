@@ -132,6 +132,14 @@ A numerical model that produces simulated data mimicking a real measurement; wit
 
 Main article: [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
 
+### Virtual machine
+
+*Also: virtual machines; virtualisation; virtualization; hypervisor; paravirtualisation*
+
+A software imitation of a computer on which an operating system runs. In virtualisation, guest and host share an instruction set so most instructions run natively; in emulation each is translated. [Rosenthal 2015](../sources/e/emulation-virtualization-preservation_rosenthal_2015.md)
+
+Main article: [Migration, emulation and virtualisation](../topics/reproducibility-and-archival/migration-and-emulation.md)
+
 ### Void
 
 *Also: voids; volume deficit; volume deficits; Volumendefizit; ボイド; 空洞*

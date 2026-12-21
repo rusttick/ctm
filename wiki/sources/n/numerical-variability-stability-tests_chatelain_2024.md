@@ -41,5 +41,8 @@ Chatelain, Y.; Tetrel, L.; Markiewicz, C.J.; Goncalves, M.; Kiar, G.; Esteban, O
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accepting a re-run](../../topics/reproducibility-and-archival/accepting-a-re-run.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: S](../../glossary/s.md)
 - [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md)
 <!-- referenced-by:end -->

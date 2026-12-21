@@ -37,4 +37,5 @@ CoreTrustSeal Standards and Certification Board (2025). CoreTrustSeal Trustworth
 
 - [nestor-Kriterien: Kriterienkatalog vertrauenswürdige digitale Langzeitarchive, Version 2. nestor-materialien 8](../k/kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008.md)
 - [Requirements for Bodies Providing Audit and Certification of Candidate Trustworthy Digital Repositories](../a/audit-bodies-trustworthy-repositories_ccsds_2024.md)
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

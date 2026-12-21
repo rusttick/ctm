@@ -34,6 +34,7 @@ Di Cosmo, R. (2020). Archiving and Referencing Source Code with Software Heritag
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving and identifying source code](../../topics/reproducibility-and-archival/software-source-archival.md)
 - [Re-run, Repeat, Reproduce, Reuse, Replicate: Transforming Code into Scientific Contributions](../r/rerun-repeat-reproduce-reuse-replicate_benureau_2018.md)
 - [Source Code Archiving to the Rescue of Reproducible Deployment](../s/source-code-archiving-reproducible-deployment_courtes_2024.md)
 <!-- referenced-by:end -->

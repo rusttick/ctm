@@ -107,11 +107,15 @@ A second question is whether the same data and software give the same volume on 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accepting a re-run](../topics/reproducibility-and-archival/accepting-a-re-run.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
+- [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md)
 - [Geometry calibration (stage C)](C-geometry-calibration.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: V](../glossary/v.md)
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Reconstruction (stage D)](D-reconstruction.md)
+- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)
 - [Simulation, virtual instruments and software validation](../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
 - [Simulation-based uncertainty](simulation-based-uncertainty.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

@@ -33,5 +33,6 @@ AFNOR NF Z42-013:2020-10 Archivage électronique – Recommandations et exigence
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Keeping the evidential value of archived records](../../topics/reproducibility-and-archival/evidential-value-over-time.md)
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

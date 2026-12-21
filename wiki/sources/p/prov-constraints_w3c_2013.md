@@ -27,4 +27,5 @@ Cheney, J.; Missier, P.; Moreau, L. (eds.); De Nies, T. (2013). Constraints of t
 ## Referenced by
 
 - [PROV-Overview: An Overview of the PROV Family of Documents](prov-overview_w3c_2013.md)
+- [Provenance models](../../topics/reproducibility-and-archival/provenance-models.md)
 <!-- referenced-by:end -->

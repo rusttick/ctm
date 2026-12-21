@@ -29,6 +29,7 @@ Not yet written.
 - [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Registration (stage L)](../stages/L-registration.md)
+- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
 - [Scale correction (stage G)](../stages/G-scale-correction.md)
 - [Scan planning (stage A)](../stages/A-scan-planning.md)

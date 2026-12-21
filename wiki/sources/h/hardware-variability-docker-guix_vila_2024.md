@@ -40,6 +40,10 @@ Vila, G.; Medernach, E.; Gonzalez Pepe, I.; Bonnet, A.; Chatelain, Y.; Sdika, M.
 ## Referenced by
 
 - [A Numerical Variability Approach to Results Stability Tests and Its Application to Neuroimaging](../n/numerical-variability-stability-tests_chatelain_2024.md)
+- [Accepting a re-run](../../topics/reproducibility-and-archival/accepting-a-re-run.md)
+- [Build environments, package managers and containers](../../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Docker Does Not Guarantee Reproducibility](../d/docker-not-reproducibility_malka_2026.md)
 - [Emulation & Virtualization as Preservation Strategies](../e/emulation-virtualization-preservation_rosenthal_2015.md)
+- [Floating-point results across platforms](../../topics/reproducibility-and-archival/floating-point-reproducibility.md)
+- [Glossary: F](../../glossary/f.md)
 <!-- referenced-by:end -->

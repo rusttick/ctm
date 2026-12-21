@@ -39,6 +39,7 @@ Glatard, T.; Lewis, L. B.; Ferreira da Silva, R.; Adalat, R.; Beck, N.; Lepage, 
 ## Referenced by
 
 - [A Numerical Variability Approach to Results Stability Tests and Its Application to Neuroimaging](../n/numerical-variability-stability-tests_chatelain_2024.md)
+- [Floating-point results across platforms](../../topics/reproducibility-and-archival/floating-point-reproducibility.md)
 - [Reproducibility and Replicability in Science, A Metrology Perspective](reproducibility-metrology-perspective_plant_2018.md)
 - [The Impact of Hardware Variability on Applications Packaged with Docker and Guix: a Case Study in Neuroimaging](../h/hardware-variability-docker-guix_vila_2024.md)
 <!-- referenced-by:end -->

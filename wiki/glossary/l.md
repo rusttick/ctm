@@ -122,6 +122,14 @@ It shows where a surface may lie, cell by cell; it is not a length uncertainty. 
 
 Main article: [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 
+### Levels of binary equivalence
+
+*Also: binary equivalence; graded equivalence*
+
+Four grades for deciding whether binaries from different builds of one source match: identical bytes, differences only in non-semantic bytes or order, equivalent instructions after normalisation, and statistical similarity. [Dietrich et al. 2025](../sources/l/levels-binary-equivalence_dietrich_2025.md)
+
+Main article: [Reproducible builds](../topics/reproducibility-and-archival/reproducible-builds.md)
+
 ### Levenberg-Marquardt algorithm
 
 *Also: Levenberg-Marquardt; Levenberg–Marquardt; LM*
@@ -183,6 +191,13 @@ A German CT guideline covers tubes and linear accelerators; a Chinese resolution
 
 Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 
+### Link rot
+
+The loss over time of resources at the addresses that point to them. (general definition)
+One study found 91.5 % of package sources still available unchanged upstream after five years. [Courtès et al. 2024](../sources/s/source-code-archiving-reproducible-deployment_courtes_2024.md)
+
+Main article: [Archiving and identifying source code](../topics/reproducibility-and-archival/software-source-archival.md)
+
 ### Local adaptive threshold
 
 *Also: locally adaptive threshold; local threshold; local adaptive thresholding*
@@ -208,6 +223,23 @@ Main article: [Uncertainty of the surface position](../stages/surface-position-u
 On a binary volume, the size of the largest sphere that fits inside the object and contains the point; the result is a thickness value per voxel. [Dahl & Dahl 2023](../sources/f/fast-local-thickness_dahl_2023.md)
 
 Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
+
+### Lock file
+
+*Also: lock files; lockfile; lockfiles*
+
+A file that records the exact versions of all dependencies resolved for a project, so that the same set can be installed again. (general definition)
+One study contrasts lock files with pinning the whole software stack. [Malka et al. 2024](../sources/b/build-environments-space-time_malka_2024.md)
+
+Main article: [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
+
+### Long-term preservation
+
+*Also: long-term archiving; digital preservation; Langzeitarchivierung; 长期保存; 長期保存*
+
+Keeping information independently understandable by its designated community over a time long enough for technology, formats and the users' knowledge to change, with evidence supporting its authenticity. [OAIS (CCSDS 650.0-M-3)](../sources/o/oais-reference-model_ccsds_2024.md)
+
+Main article: [The OAIS reference model](../topics/reproducibility-and-archival/oais-reference-model.md)
 
 ### Lossless compression
 

@@ -38,6 +38,9 @@ Jefferies, N.; Metz, R.; Morley, J.; Warner, S.; Woods, A. (eds.) (2024). Oxford
 ## Referenced by
 
 - [Bit Preservation: A Solved Problem? International Journal of Digital Curation 5(1):134–148](../b/bit-preservation-solved-problem_rosenthal_2010.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: O](../../glossary/o.md)
 - [Modelli di interoperabilità tra sistemi di conservazione (Interoperabilità AIP)](../i/interoperabilita-aip-sincro_agid_2022.md)
+- [Preservation metadata, packaging and fixity](../../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 - [공개포맷에 기반한 전자기록 보존 포맷 재설계 방향 연구](../p/preservation-formats-open-formats_oh_2016.md)
 <!-- referenced-by:end -->

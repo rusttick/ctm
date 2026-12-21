@@ -35,5 +35,7 @@ CINES – Centre Informatique National de l'Enseignement Supérieur (n.d., site 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
+- [Migration, emulation and virtualisation](../../topics/reproducibility-and-archival/migration-and-emulation.md)
 - [NAK 37:2025(v2.0) 전자기록물 보존포맷 선정기준 / Selection criteria for preservation format of digital records, version 2.0 (first issued 2022-10-17 as v1.0, NAK notice 2022-5; revised 2025-12-26, notice 2025-10)](../p/preservation-format-selection-criteria_nak_2025.md)
 <!-- referenced-by:end -->

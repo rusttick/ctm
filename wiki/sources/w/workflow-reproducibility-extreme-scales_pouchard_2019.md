@@ -36,5 +36,7 @@ Pouchard, L.; Baldwin, S.; Elsethagen, T.; Jha, S.; Raju, B.; Stephan, E.; Tang,
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Accepting a re-run](../../topics/reproducibility-and-archival/accepting-a-re-run.md)
+- [Repeatability, reproducibility and replicability](../../topics/reproducibility-and-archival/reproducibility-terminology.md)
+- [Workflow provenance and research objects](../../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 <!-- referenced-by:end -->

@@ -186,6 +186,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Product definition for additive manufacturing](../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
 - [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Report and output formats](../topics/report-formats/README.md)
+- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Tolerancing specific to manufacturing processes](../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

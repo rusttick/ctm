@@ -33,6 +33,7 @@ Library of Congress (2020). LAS (LASer) File Format, Version 1.4 (format descrip
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
 - [ASTM E57 3D file format (E57) (format description fdd000563, last significant update 2023-02-06, draft status preliminary)](loc-e57-format-description_loc.md)
 - [Polygon File Format (PLY) Family (format description fdd000501, last significant update 2025-02-20, draft status preliminary)](loc-ply-format-description_loc.md)
 <!-- referenced-by:end -->

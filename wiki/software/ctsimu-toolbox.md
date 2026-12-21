@@ -29,6 +29,7 @@ Python modules from BAM for the CTSimU simulation intercomparison: reading CTSim
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Calibration and verification workflows (stage R)](../stages/R-calibration-and-verification.md)
 - [Data quality and limits (stage P)](../stages/P-data-quality.md)
 - [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)

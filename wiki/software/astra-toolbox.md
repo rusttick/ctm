@@ -29,9 +29,11 @@ GPU primitives (forward and back projection) for 2D parallel/fan and 3D parallel
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 - [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)

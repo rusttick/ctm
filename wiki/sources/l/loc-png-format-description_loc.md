@@ -34,6 +34,7 @@ Library of Congress (2025). PNG (Portable Network Graphics) (format description 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Assessing file formats for archiving](../../topics/reproducibility-and-archival/archival-format-assessment.md)
 - [File format selection (Expertises – file format – sélection)](../c/cines-format-selection_cines.md)
 - [GZIP (format description fdd000599, last significant update 2024-01-30, draft status preliminary)](loc-gzip-format-description_loc.md)
 <!-- referenced-by:end -->

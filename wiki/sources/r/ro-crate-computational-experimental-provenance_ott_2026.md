@@ -36,5 +36,5 @@ Ott, C.; Schneider, K.; Weil, H.L.; Wetzels, F.; Zimmer, D.; Garth, C.; Mühlhau
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Workflow provenance and research objects](../../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 <!-- referenced-by:end -->

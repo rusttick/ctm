@@ -36,4 +36,5 @@ DIN 31644:2012-04 Information und Dokumentation – Kriterien für vertrauenswü
 ## Referenced by
 
 - [DIN 31645:2011-11 — Information und Dokumentation – Leitfaden zur Informationsübernahme in digitale Langzeitarchive / Information and documentation – Guide to the transfer of information objects into digital long-term archives](din-31645-transfer-long-term-archives_din_2011.md)
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

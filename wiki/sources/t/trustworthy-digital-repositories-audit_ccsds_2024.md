@@ -42,7 +42,9 @@ CCSDS (2024). Audit and Certification of Trustworthy Digital Repositories. Recom
 
 - [CoreTrustSeal Trustworthy Data Repositories Requirements 2026–2028, v01.00 (with separate Extended Guidance and Glossary)](../c/coretrustseal-requirements-2026-2028_coretrustseal_2025.md)
 - [Diretrizes para implementação de repositórios arquivísticos digitais confiáveis (RDC-Arq), versão 2](../d/diretrizes-rdc-arq-v2_conarq_2023.md)
+- [Glossary: T](../../glossary/t.md)
 - [ISO 16363:2025 — Space data and information transfer systems — Audit and certification of trustworthy digital repositories](../i/iso-16363-trustworthy-repositories_iso_2025.md)
 - [nestor-Kriterien: Kriterienkatalog vertrauenswürdige digitale Langzeitarchive, Version 2. nestor-materialien 8](../k/kriterienkatalog-vertrauenswuerdige-langzeitarchive_nestor_2008.md)
 - [Requirements for Bodies Providing Audit and Certification of Candidate Trustworthy Digital Repositories](../a/audit-bodies-trustworthy-repositories_ccsds_2024.md)
+- [Trustworthy repositories and their certification](../../topics/reproducibility-and-archival/trustworthy-repositories.md)
 <!-- referenced-by:end -->

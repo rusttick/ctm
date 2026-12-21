@@ -290,7 +290,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 18. Topic: X-ray physics and material limits (16 pages, 39 glossary entries)
 - [x] 19. Topic: reference objects and calibration artefacts (15 pages, 35 glossary entries)
 - [x] 20. Topic: defects by material and process (18 pages, 57 glossary entries)
-- [ ] 21–22. The other two topic folders, in the order of the table in § 3.2
+- [x] 21. Topic: reproducibility and archival (19 pages, 55 glossary entries)
+- [ ] 22. Topic: digital quality infrastructure
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -391,3 +392,7 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
     to designation, title and edition. The written wiki pages use none of it; the generated source pages mirror the entries as they are.
   - Polish casting scheme: 64 defects in 5 groups (Jakubec 2015) against four upper groups (Sika 2020).
   - NASA-STD-6030 volumetric examples belong to a requirement checked on cross-sections, not on CT volumes.
+- Run 21 (reproducibility and archival):
+  - Copyright tags flagged: Vila 2024 and Gundersen 2023 carry both a CC licence and a personal-copy notice; Fourné 2023 is all rights reserved on one host and CC-BY on another.
+  - ISO 14641 entry says the French counterpart was not checked; the NF Z42-013 entry records ISO 14641 as its counterpart.
+  - `AREAS.md` and the P0-11 digest header still point tools to "P2-12"; the tools are in T10 and T11.

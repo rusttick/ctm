@@ -40,5 +40,6 @@ Zhuang, D.; Zhang, X.; Song, S.L.; Hooker, S. (2022). Randomness in Neural Netwo
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: N](../../glossary/n.md)
+- [Non-determinism in GPUs and learned components](../../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 <!-- referenced-by:end -->

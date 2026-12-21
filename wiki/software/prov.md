@@ -20,5 +20,7 @@ Python implementation of the W3C PROV data model with import and export in PROV-
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Provenance models](../topics/reproducibility-and-archival/provenance-models.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [Workflow provenance and research objects](../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 <!-- referenced-by:end -->
