@@ -7,7 +7,7 @@ Python buffer-compression and transformation codecs used by Zarr (v2 and v3) chu
 
 ## As recorded: numcodecs
 
-- **Stages:** [I surface determination](../stages/I-surface-determination.md)/[O defects, voids and fill](../stages/O-defects-voids-fill.md) (stage-map extension)
+- **Stages:** I/O (stage-map extension)
 - **Data levels:** [D0](../data-levels/D0-raw-projections.md)–[D3](../data-levels/D3-post-processed-volume.md)
 - **Project:** https://numcodecs.readthedocs.io; repo: https://github.com/zarr-developers/numcodecs
 - **Licence:** MIT (file: LICENSE.txt, "Copyright (c) 2015-2018 Zarr Developers"); extra-terms: bundled c-blosc sources have their own licence (directory c-blosc)

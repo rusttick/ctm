@@ -39,5 +39,8 @@ Sellán, S.; Jacobson, A. (2022). Stochastic Poisson Surface Reconstruction. ACM
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: P](../../glossary/p.md)
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

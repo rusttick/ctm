@@ -24,7 +24,7 @@ Lubell, J. (2010). Metadata for Long Term Preservation of Product Data. Proceedi
   proposing to draw it from technical-data-package option worksheets (top-down) and a product-life-cycle-support reference data library (bottom-up) inside a METS profile.
 - **Concepts:** product data; reference / reuse / rationale (3Rs); designated community; descriptive information (OAIS); METS profile; technical data package (TDP); product life cycle support (PLCS) reference data library; standards–implementation mismatch; format multiplicity.
 - **Stated limitations:** position paper; proposed METS profile and prototype left as next steps.
-- **Related:** [EN 9300b](../l/lotar-en9300-series_asd_2026.md); [CCSDS 2024b](../o/oais-reference-model_ccsds_2024.md); [PREMIS Editorial Committee 2015](premis-data-dictionary-v3_premis_2015.md); [Library of Congress 2026](../l/loc-step-file-format-description_loc.md); P0-03 (Lubell's STEP/PMI papers).
+- **Related:** [EN 9300b](../l/lotar-en9300-series_asd_2026.md); [CCSDS 2024b](../o/oais-reference-model_ccsds_2024.md); [PREMIS Editorial Committee 2015](premis-data-dictionary-v3_premis_2015.md); [Library of Congress 2026b](../l/loc-step-file-format-description_loc.md); P0-03 (Lubell's STEP/PMI papers).
 
 ## Named in the research record
 

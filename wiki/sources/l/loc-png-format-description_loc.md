@@ -34,6 +34,6 @@ Library of Congress (2025). PNG (Portable Network Graphics) (format description 
 <!-- referenced-by:start -->
 ## Referenced by
 
-- [CINES – Centre Informatique National de l'Enseignement Supérieur (n.d., site © 2022). File format selection (Expertises – file format – sélection). https://www.](../c/cines-format-selection_cines.md)
+- [File format selection (Expertises – file format – sélection)](../c/cines-format-selection_cines.md)
 - [GZIP (format description fdd000599, last significant update 2024-01-30, draft status preliminary)](loc-gzip-format-description_loc.md)
 <!-- referenced-by:end -->

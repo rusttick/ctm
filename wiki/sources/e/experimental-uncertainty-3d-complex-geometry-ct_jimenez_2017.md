@@ -38,5 +38,6 @@ Jiménez, R.; Torralba, M.; Yagüe-Fabra, J. A.; Ontiveros, S.; Tosello, G. (201
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

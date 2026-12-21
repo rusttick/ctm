@@ -17,7 +17,7 @@ NIfTI Data Format Working Group (2011). NIfTI-2 format — a 64-bit update to th
 ## Notes
 
 - **Copy read:** https://www.nitrc.org/docman/view.php/26/1302/nifti2_doc.html)
-- **Found:** 2026-11-09 follow-up of [Nifti 1 data format (2004)](nifti-1-data-format_cox_2004.md) ("NIfTI-2 (64-bit fields)"); WebSearch "NIfTI-2 format nifti2.h header 540 bytes"
+- **Found:** 2026-11-09 follow-up of [Cox 2004](nifti-1-data-format_cox_2004.md) ("NIfTI-2 (64-bit fields)"); WebSearch "NIfTI-2 format nifti2.h header 540 bytes"
 - **Summary:** Extends NIfTI-1 to 64-bit sizes without adding fields: dim[8] and vox_offset become int64, pixdim, scaling (scl_slope, scl_inter), calibration range, quaternion and sform rows become double, codes become int, magic grows to 8 bytes; seldom-used legacy fields are dropped and fields reordered for 8-byte alignment.
   Header size 540 bytes (sizeof_hdr = 540 vs 348), extension flag in bytes 541–544, so data start stays 16-byte aligned; NIfTI-1 and NIfTI-2 are told apart, and byte order detected, from the first four bytes.
   Same file layouts as NIfTI-1 (.nii, .hdr/.img pair, gzipped); the 16-bit dimension limit of NIfTI-1 (32,767 per axis) is the stated reason for the change — relevant to large industrial CT volumes stored as NIfTI.

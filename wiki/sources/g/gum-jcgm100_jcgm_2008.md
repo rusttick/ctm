@@ -43,5 +43,7 @@ JCGM (2008). Evaluation of measurement data — Guide to the expression of uncer
 ## Referenced by
 
 - [Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评定和表示 (Guide to the e](../c/chinese-national-gum-family_sac.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: S](../../glossary/s.md)
 - [Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue records seen through sea](../r/russian-interstate-gum-family_rst.md)
 <!-- referenced-by:end -->

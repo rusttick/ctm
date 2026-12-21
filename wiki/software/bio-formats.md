@@ -7,7 +7,7 @@ Java library (Open Microscopy Environment) that reads and writes many microscopy
 
 ## As recorded: Bio-Formats
 
-- **Stages:** [I surface determination](../stages/I-surface-determination.md)/[O defects, voids and fill](../stages/O-defects-voids-fill.md) (stage-map extension)
+- **Stages:** I/O (stage-map extension)
 - **Data levels:** [D2](../data-levels/D2-reconstructed-volume.md)–[D3](../data-levels/D3-post-processed-volume.md)
 - **Project:** https://www.openmicroscopy.org/bio-formats/; repo: https://github.com/ome/bioformats
 - **Licence:** GPL-2.0 for the main distribution (files: LICENSE.txt, components/formats-gpl/LICENSE.txt, components/bio-formats-plugins/LICENSE.txt); BSD-2-Clause-style licence for the formats-api and formats-bsd components (files: components/formats-api/LICENSE.txt, components/formats-bsd/LICENSE.txt; text read: OME copyright 2005–2017, redistribution conditions); extra-terms: none stated in the repository files read (the GPL and BSD components are separate directories; no statement about other licences found)

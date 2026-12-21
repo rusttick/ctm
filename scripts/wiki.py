@@ -131,6 +131,9 @@ def split_code(text):
 
 # ---------------------------------------------------------------- record parsing
 
+LIT_RE = re.compile(r'\((?:[^()\d]{0,24})?((?:1[89]|20)\d\d)[a-z]?[^)]{0,30}\)\.')
+
+
 class Entry:
     def __init__(self, key, area, group):
         self.key, self.area, self.group = key, area, group
@@ -174,7 +177,7 @@ def parse_record():
         if not names & {'cite', 'url', 'what'}:
             continue                      # a group heading, not an entry
         cite = e.get('cite') or ''
-        lit = re.search(r'\((?:1[89]|20)\d\d[a-z]?[^)]{0,30}\)\.', cite[:400])
+        lit = LIT_RE.search(cite[:400])
         if 'cite' not in names:
             e.kind = 'software'
         elif (e.get('type') or '').startswith('standard') or (not lit and names & {'governs', 'scope', 'purchase'}):
@@ -232,9 +235,9 @@ def label_title(e):
             if len(title) > 240:
                 title = title[:240].rsplit(' ', 1)[0] + ' …'
             return d, (d + ' — ' + title) if title else d
-        if not re.search(r'\((?:1[89]|20)\d\d[a-z]?[^)]{0,30}\)\.', cite[:400]):
+        if not LIT_RE.search(cite[:400]):
             return fallback + (' (' + year.group(1) + ')' if year else ''), (cite[:160] or fallback)
-    m = re.search(r'\(((?:1[89]|20)\d\d)[a-z]?[^)]{0,30}\)\.', cite[:400])
+    m = LIT_RE.search(cite[:400])
     if not m:
         return fallback + (' (' + year.group(1) + ')' if year else ''), (cite[:160] or fallback)
     authors = cite[:m.start()].strip()
@@ -310,7 +313,7 @@ def glossary_entries():
             body = body.split(RB_START)[0]
             raw.append((path, term, body))
             names = [term]
-            m = re.search(r'^Also:\s*(.+)$', body, flags=re.M)
+            m = re.search(r'^\*?Also:\s*(.+?)\*?$', body, flags=re.M)
             if m:
                 names += [a.strip() for a in m.group(1).split(';') if a.strip()]
             for n in names:
@@ -428,7 +431,7 @@ def stage_links(text, page, ptable):
     def one(m):
         k = 'stage ' + m.group(0).lower()
         return '[%s %s](%s)' % (m.group(0), STAGE_NAME[m.group(0)], rel(ptable[k][0], page)) if k in ptable else m.group(0)
-    return re.sub(r'\b[A-S]\b(?![-–])', one, text)
+    return re.sub(r'(?<![/\w])[A-S](?![\w/]|[-–][a-z])', one, text)
 
 
 def level_links(text, page, ptable):
@@ -685,6 +688,23 @@ def link_graph(pages_text):
 NO_BACKLINK_FROM = ('index.md', 'standards.md')
 
 
+def tidy_entry(block):
+    lines = [l.rstrip() for l in block.strip().split('\n')]
+    out = [lines[0], '']
+    for l in lines[1:]:
+        if not l:
+            continue
+        if l.startswith('Also:'):
+            out += ['*' + l + '*', '']
+        elif l.startswith('*Also:'):
+            out += [l, '']
+        elif l.startswith(('Main article:', 'See:')):
+            out += ['', l]
+        else:
+            out.append(l)
+    return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).rstrip() + '\n'
+
+
 def sort_glossary():
     gdir = os.path.join(WIKI, 'glossary')
     if not os.path.isdir(gdir):
@@ -694,7 +714,7 @@ def sort_glossary():
             continue
         path = os.path.join(gdir, f)
         parts = re.split(r'^(?=### )', read(path), flags=re.M)
-        head, blocks = parts[0], [b.rstrip() + '\n' for b in parts[1:]]
+        head, blocks = parts[0], [tidy_entry(b) for b in parts[1:]]
         blocks.sort(key=lambda b: b.split('\n')[0][4:].strip().lower())
         write(path, head.rstrip() + '\n\n' + '\n'.join(blocks) if blocks else head)
 
@@ -766,7 +786,8 @@ def build():
         if is_generated(p, text) or r.startswith('glossary/') or os.path.basename(p) == 'README.md':
             continue
         text = sources_section(p, text, pages)
-        block = referenced_block(p, graph.get(p, set()) - {p}, titles)
+        refs = {x for x in graph.get(p, set()) - {p} if not is_generated(x, texts[x])}
+        block = referenced_block(p, refs, titles)
         if RB_START in text and RB_END in text:
             new = text.split(RB_START)[0] + block + text.split(RB_END)[1]
         else:
@@ -789,7 +810,7 @@ ARTICLE_DIRS = ('start/', 'stages/', 'data-levels/', 'topics/', 'threads/')
 
 
 def section(text, heading):
-    m = re.search(r'^## %s\s*$(.*?)(?=^## |\Z)' % re.escape(heading), text, flags=re.M | re.S)
+    m = re.search(r'^## %s\s*$(.*?)(?=^## |^<!-- referenced-by:start -->|\Z)' % re.escape(heading), text, flags=re.M | re.S)
     return m.group(1) if m else None
 
 
@@ -868,8 +889,11 @@ def check(only):
             for h in ('See also', 'Sources', 'Built from'):
                 if section(text, h) is None and not (wr.startswith('start/') and h == 'Sources'):
                     errors[r].append('missing section: ## ' + h)
-            words = len(re.findall(r'\w+', re.sub(r'\]\([^)]*\)', ']', prose)))
-            if words > 1900:
+            counted = prose
+            for h in ('Sources', 'Built from'):
+                counted = counted.replace(section(text, h) or '\0', '')
+            words = len(re.findall(r'\w+', re.sub(r'\]\([^)]*\)', ']', counted)))
+            if words > 1650:
                 warns[r].append('long page: %d words' % words)
             for line in prose.split('\n'):
                 plain = re.sub(r'\]\([^)]*\)', ']', line)
@@ -909,7 +933,7 @@ def check(only):
     # glossary entries
     for path, term, body in graw:
         r = os.path.relpath(path, ROOT).replace(os.sep, '/')
-        core = re.sub(r'^(Also|Main article|See):.*$', '', body, flags=re.M).strip()
+        core = re.sub(r'^\*?(Also|Main article|See):.*$', '', body, flags=re.M).strip()
         if len(core) < 20:
             errors[r].append('glossary entry without a definition: ' + term)
         elif 'general definition' not in body and not LINK_RE.search(body):

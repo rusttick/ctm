@@ -18,7 +18,7 @@ ISO 16228:2017 Fasteners — Types of inspection documents (EN ISO 16228:2018; S
   on the purchaser's request at order time (38 pp. in the Slovak edition). Fastener-sector analogue of EN 10204 for products with dimensional and
   mechanical characteristics. Clause content not seen (the Slovak preview link returned HTML, not a PDF).
 - **Governs:** classes of inspection documents (certificates/reports) for fasteners, incl. who issues and signs them.
-- **Related:** [EN 10204:2004](../e/en-10204_cen_2004.md); [DIN 55350-18:1987-07](../d/din-55350-18-quality-inspection-certificates_din_1987.md).
+- **Related:** [EN 10204:2004](../e/en-10204_cen_2004.md); [DIN 55350-18:1987-07 Begriffe der… 1986](../d/din-55350-18-quality-inspection-certificates_din_1987.md).
 - **Source of information:** https://normy.normoff.gov.sk/api/standard/?name=16228 (record 126987, standardSubject field)
 - **Purchase:** national standards bodies; not checked.
 - **Found:** 2026-11-10 lead from DIN search result list (related to DIN EN 10204); Slovak portal API
@@ -30,6 +30,6 @@ ISO 16228:2017 Fasteners — Types of inspection documents (EN ISO 16228:2018; S
 <!-- referenced-by:start -->
 ## Referenced by
 
-- [DIN 55350-18:1987-07 — Begriffe der Qualitätssicherung und Statistik; Begriffe zu Bescheinigungen über die Ergebnisse von Qualitätsprüfungen; Qualitätsprüf-Zertifikate (English: Concepts in quality and statistics; concepts relating to certificates on results of …](../d/din-55350-18-quality-inspection-certificates_din_1987.md)
+- [Committee NA 147-00-01 AA (NQSZ)](../d/din-55350-18-quality-inspection-certificates_din_1987.md)
 - [JIS G 0415:2024 — 鋼及び鋼製品—検査文書 (English: Steel and steel products — Inspection documents). Editions 1999, 2014](../j/jis-g-0415-steel-inspection-documents_jsa_2024.md)
 <!-- referenced-by:end -->

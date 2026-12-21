@@ -1,3 +1,38 @@
 [Home](../README.md) › [Glossary](README.md) › I
 
 # Glossary: I
+
+### Interpolation
+
+*Also: resampling; interpolation kernel; interpolator*
+
+Estimating a value between the points of a grid from the neighbouring grid values, for example with a nearest-neighbour, linear, cubic or B-spline kernel (general definition).
+
+Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+
+### Iso-surface
+
+*Also: isosurface; iso-value; iso-level*
+
+The surface on which the interpolated grey value equals a chosen value, the iso-value; a global threshold defines one.
+Marching cubes extracts it as a mesh. [Ouermi et al. 2024](../sources/i/isosurface-uncertainty-interpolation-methods_ouermi_2024.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
+### ISO50 threshold
+
+*Also: ISO50; ISO 50 % threshold; 50 % method*
+
+A global threshold set halfway between the grey value of the background and that of the material, taken from the two peaks of the histogram.
+[Moroni & Petrò 2016](../sources/t/threshold-performance-verification-ct_moroni_2016.md) Local adaptive methods often start from it. [Kraemer & Lanza 2016](../sources/m/measurement-procedure-dimensional-ct_kraemer_2016.md)
+
+Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### Iterative local thresholding
+
+*Also: TILT*
+
+A local-threshold segmentation for thin gaps: a mask is grown around a first estimate, a threshold is computed inside it, and both are repeated until stable.
+[Deng et al. 2016](../sources/i/iterative-local-thresholding-fracture_deng_2016.md)
+
+Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)

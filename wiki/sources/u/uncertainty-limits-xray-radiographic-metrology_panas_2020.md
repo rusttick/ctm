@@ -36,5 +36,7 @@ Panas, R.M.; Cuadra, J.A.; Mohan, K.A.; Morales, R. (2020). A Systems Approach t
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: P](../../glossary/p.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

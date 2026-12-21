@@ -42,5 +42,6 @@ Fleßner, M.; Vujaklija, N.; Helmecke, E.; Hausotte, T. (2014). Determination of
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: S](../../glossary/s.md)
 - [Ortsauflösung in der Computertomographie – Vergleich von MTF und Linienpaarstrukturen [Spatial resolution in computed tomography – comparison of MTF and line-pair structures]](spatial-resolution-mtf-line-pairs-ct_staude_2011.md)
 <!-- referenced-by:end -->

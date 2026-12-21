@@ -38,5 +38,8 @@ Brenne, E.O.; Dahl, V.A.; Jorgensen, P.S. (2021). A physical model for microstru
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: P](../../glossary/p.md)
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Multi-material interfaces](../../stages/multi-material-interfaces.md)
 <!-- referenced-by:end -->

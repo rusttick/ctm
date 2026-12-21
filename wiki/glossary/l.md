@@ -1,3 +1,37 @@
 [Home](../README.md) › [Glossary](README.md) › L
 
 # Glossary: L
+
+### Level set
+
+*Also: zero level set; level-set method; Chan-Vese*
+
+The set of points where a function defined over space takes a given value; a surface can be described as the zero level set of such a function.
+[Sellán & Jacobson 2022](../sources/s/stochastic-poisson-surface-reconstruction_sellan_2022.md) The Chan-Vese level-set method is named among region-based surface-determination methods. [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
+
+### Level-crossing probability
+
+*Also: LCP*
+
+The probability that a chosen iso-level passes through a grid cell, computed from the mean and covariance of the cell's corner values.
+It shows where a surface may lie, cell by cell; it is not a length uncertainty. [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md)
+
+Main article: [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
+
+### Local adaptive threshold
+
+*Also: locally adaptive threshold; local threshold; local adaptive thresholding*
+
+A surface-determination method that starts from a global surface and sets, for each point, its own threshold from the grey values within a search distance.
+[Kraemer & Lanza 2016](../sources/m/measurement-procedure-dimensional-ct_kraemer_2016.md)
+
+Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### Local quality value
+
+*Also: LQV*
+
+A number given to each extracted surface point that rates its reliability, from the sharpness and symmetry of the grey-value transition or the homogeneity of grey values nearby.
+It is an indicator, not a calibrated uncertainty. [Fleßner et al. 2014a](../sources/l/local-quality-value-surface-points-ct_flessner_2014.md)
+
+Main article: [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)

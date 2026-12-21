@@ -46,6 +46,8 @@ Never write a relative path to a wiki page or a source page by hand.
 - `key` is the entry key in `areas/*/sources.md` (the text after `###`).
   `python3 scripts/wiki.py key <text>` lists keys, tool names, page names and glossary terms that contain the text.
 - The default label of a standard or guide can be bare ("JCGM 2008a"); give such citations a readable text, e.g. `[@gum-jcgm100_jcgm_2008|GUM (JCGM 100)]`.
+- Use the full key. If a default label reads badly, give your own text.
+- A glossary link matches the term or an alias exactly, so write plurals and inflected forms with your own text: `[[voxel|voxels]]`.
 - Shorthand that cannot be resolved stays as typed and is reported by the check. Fix it; do not leave it.
 
 ## Page template
@@ -85,6 +87,10 @@ No source is cited on this page.
 - Leave `## Sources` empty: the build fills it with every source and tool the page cites.
 - Do not write a "Referenced by" section: the build adds it.
 - "Built from" names every record file you used and the parts of it, so a reader can check the page against the record.
+  List digests, overviews and root files; do not list `areas/*/sources.md` files (source pages already link to them).
+- Naming a digest or overview in "Built from" carries a duty: every source that file cites must be cited by the pages built from it, taken together.
+  For a digest that is your main input this means all of its sources end up on your pages.
+  The two overviews are shared by many pages, so for them cite the sources of the parts you used.
 - A hub page (`README.md` of a folder) needs only the breadcrumb, the title, a short lead and its lists of links.
 
 Extra parts by page type:
@@ -101,11 +107,15 @@ Extra parts by page type:
 
 - A two-sentence lead in plain words opens every page.
 - One idea per bullet. A bullet stays under about 200 characters, links not counted.
+- One level of nested bullets is allowed, for the conditions and results of a single study.
 - Prefer short sentences and short paragraphs to long bullets with semicolons.
-- A page stays under about 1,500 words. Split a longer subject into sub-pages in the same folder and link them from the parent.
+- A page stays under about 1,500 words, counted without the "Sources" and "Built from" sections.
+  Split a longer subject into sub-pages in the same folder and link them from the parent.
+- A sub-page is read on its own: link terms on it again even if the parent page links them.
 - Tables stay small: short cells, few columns. Turn a table with long cells into headed lists.
 - File names are lower-case words joined by hyphens, name the subject, and are unique across the whole wiki.
 - Link the first use on a page of every term that has a glossary entry, and every stage and data level.
+- If the record names a method but does not describe it, say that the research holds no description; do not supply one.
 - Write stages and data levels with their names: `[[stage I]]`, `[[D2]]`. Never a bare letter.
 - Do not use research-process codes in the text: area and track ids (`P0-07`, `T02`), batches, passes, layers, "seed", "snowball".
   They belong only in "Built from".
@@ -133,12 +143,13 @@ Main article: [[ct-acceptance-tests]]
   General definitions are for common vocabulary only (voxel, point cloud), never for a method or a standard's content.
 - `Main article:` names an existing wiki page. Leave the line out if no page fits yet.
 - A term with several meanings gets one entry that lists each sense as a bullet with its own link.
-- Entries are kept in alphabetical order by the build; append yours anywhere in the right file.
+- Entries are kept in alphabetical order by the build, which also sets the `Also:` line in italics and spaces the lines; append yours anywhere in the right file.
 
 ## Before you finish
 
 1. Run `python3 scripts/wiki.py build`. It rewrites your pages (shorthand becomes links), so read a page again before editing it further.
-2. Run `python3 scripts/wiki.py check <path of your folder or page>`.
+2. Run `python3 scripts/wiki.py check <paths>`, naming your pages or folder, `wiki/glossary`, and the record digest that is your main input
+   (for example `areas/T02`), so that dropped sources are listed.
 3. Fix every `ERROR`. Go through every `warn`:
    - "numbers not found": each listed number must be in a record file named in "Built from" or in a source entry the page cites.
      Find it and add the citation, or correct or remove the number. A number that is only a count you made (for example "three families") is fine.
@@ -153,5 +164,5 @@ Main article: [[ct-acceptance-tests]]
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Reading guide](../start/reading-guide.md)
 <!-- referenced-by:end -->

@@ -17,7 +17,7 @@ Ball, A. (2013). Preserving Computer-Aided Design (CAD). DPC Technology Watch Re
 ## Notes
 
 - **Copy read:** https://www.dpconline.org/docs/dpc-technology-watch-publications/technology-watch-reports-1/896-dpctw13-02-pdf/file (publisher copy)
-- **Found:** 2026-11-09 snowball from [Dxf format description (2024)](../d/dxf-format-description_loc_2024.md) (cited source); Crossref DOI lookup
+- **Found:** 2026-11-09 snowball from [Library of Congress 2026a](../d/dxf-format-description_loc_2024.md) (cited source); Crossref DOI lookup
 - **Summary:** Peer-reviewed technology-watch report on the history, formats and preservation of CAD models.
   Surveys exchange and viewing formats (IGES, STEP incl. LOTAR, VRML/X3D, U3D, PRC/3D PDF, JT, DWG/DXF/DWF), noting which carry B-rep, meshes, levels of detail and PMI (PRC and JT can; U3D is mesh-only until NURBS in edition 4), and that DXF and IGES have no defined conformance levels, so tools tend to implement partial support and silently drop unrecognised data.
   Describes preservation approaches: VDA 4958 (OAIS applied to industrial archives with a "requirements model" of the information needed to specify a product or prove compliance), the KIM project's lightweight formats, FACADE, SHAMAN, emulation.

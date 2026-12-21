@@ -7,7 +7,7 @@ Python package that bundles HDF5 compression filter plugins and makes them avail
 
 ## As recorded: hdf5plugin
 
-- **Stages:** [I surface determination](../stages/I-surface-determination.md)/[O defects, voids and fill](../stages/O-defects-voids-fill.md) (stage-map extension: data storage for B–[K surface representation](../stages/K-surface-representation.md))
+- **Stages:** I/O (stage-map extension: data storage for [B projection correction](../stages/B-projection-correction.md)–[K surface representation](../stages/K-surface-representation.md))
 - **Data levels:** [D0](../data-levels/D0-raw-projections.md)–[D3](../data-levels/D3-post-processed-volume.md)
 - **Project:** http://www.silx.org/doc/hdf5plugin/latest/; repo: https://github.com/silx-kit/hdf5plugin
 - **Licence:** MIT for hdf5plugin code (file: LICENSE); the bundled filters carry their own licences (lib/H5Z-SPERR, lib/H5Z-ZFP, lib/HDF5-Blosc2, lib/PyTables, lib/SPERR, lib/SZ/copyright-and-BSD-license.txt, bundled zstd, and others); extra-terms: README states the embedded filters are under different open-source licences (see its licence documentation)

@@ -32,8 +32,10 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 - [Dimensional evaluation (stage N)](stages/N-dimensional-evaluation.md)
 - [Geometry calibration (stage C)](stages/C-geometry-calibration.md)
 - [Interpolation and sampling (stage H)](stages/H-interpolation.md)
+- [Multi-material interfaces](stages/multi-material-interfaces.md)
 - [Multi-scan fusion (stage M)](stages/M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](stages/F-noise-and-resolution.md)
+- [Phase-contrast edge effects](stages/phase-contrast-edge-effects.md)
 - [Projection correction (stage B)](stages/B-projection-correction.md)
 - [Reconstruction (stage D)](stages/D-reconstruction.md)
 - [Registration (stage L)](stages/L-registration.md)
@@ -44,6 +46,7 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 - [Surface determination (stage I)](stages/I-surface-determination.md)
 - [Surface representation (stage K)](stages/K-surface-representation.md)
 - [Uncertainty (stage Q)](stages/Q-uncertainty.md)
+- [Uncertainty of the surface position](stages/surface-position-uncertainty.md)
 - [Volume artefact correction (stage E)](stages/E-volume-artefact-correction.md)
 
 ## Start

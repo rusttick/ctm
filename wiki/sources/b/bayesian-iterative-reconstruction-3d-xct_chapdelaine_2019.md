@@ -42,6 +42,9 @@ Chapdelaine, C. (2019). Bayesian iterative reconstruction methods for 3D X-ray c
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: B](../../glossary/b.md)
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 - [mbircone](../../software/mbircone.md)
 - [svmbir](../../software/svmbir.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

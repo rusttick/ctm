@@ -36,7 +36,7 @@ Library of Congress (2025). Sustainability of Digital Formats: Planning for Libr
 <!-- referenced-by:start -->
 ## Referenced by
 
-- [CINES – Centre Informatique National de l'Enseignement Supérieur (n.d., site © 2022). File format selection (Expertises – file format – sélection). https://www.](../c/cines-format-selection_cines.md)
+- [File format selection (Expertises – file format – sélection)](../c/cines-format-selection_cines.md)
 - [Flexible Image Transport System (FITS), Version 3.0](../l/loc-fits-format-description_loc_2023.md)
 - [GZIP (format description fdd000599, last significant update 2024-01-30, draft status preliminary)](../l/loc-gzip-format-description_loc.md)
 - [ISO 19005 — series, Document management — Electronic document file format for long-term preservation (PDF/A): Part 1](../i/iso-19005-pdfa_iso_2020.md)

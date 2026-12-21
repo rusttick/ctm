@@ -30,7 +30,7 @@
   자체문서화; 기계가독성; 보호메커니즘; 필수보존속성 (significant properties); 진본성; 재현 (rendering/reproduction); 데이터세트 유형 (dataset type); 장기보존패키지 NEO2 (XML, NAK 31-1) / NEO3 (directory-structured, NAK 31-2).
 - **Inputs and outputs:** candidate file formats in; scores, recommended / preservation / acceptable format lists out.
 - **Stated limitations:** type-specific criteria exist only for documents, audiovisual and dataset records; others to be added; threshold scores not fixed.
-- **Related:** [Library of Congress 2025a](../f/format-sustainability-factors_loc_2026.md); [Cines format selection](../c/cines-format-selection_cines.md); [Oh et al. 2016](preservation-formats-open-formats_oh_2016.md); NAK 30:2022 (PDF/A-1b document preservation format), NAK 31-1:2022 (NEO2) and NAK 31-2:2022 (NEO3) long-term preservation package specifications (listed on the same NAK page; not read).
+- **Related:** [Library of Congress 2025a](../f/format-sustainability-factors_loc_2026.md); [CINES – Centre Informatique National de… 2022](../c/cines-format-selection_cines.md); [Oh et al. 2016](preservation-formats-open-formats_oh_2016.md); NAK 30:2022 (PDF/A-1b document preservation format), NAK 31-1:2022 (NEO2) and NAK 31-2:2022 (NEO3) long-term preservation package specifications (listed on the same NAK page; not read).
 
 ## Named in the research record
 

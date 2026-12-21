@@ -24,7 +24,7 @@
 - [Anthony et al. 1993](chebyshev-best-fit-geometric-elements_anthony_1993.md) — Chebyshev best-fit geometric elements
 - [Chinese GPS uncertainty decision standards](chinese-gps-uncertainty-decision-standards_sac.md) — Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards information pla
 - [Chinese national GUM family](chinese-national-gum-family_sac.md) — Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评定和表示 (Guid
-- [Cines format selection](cines-format-selection_cines.md) — CINES – Centre Informatique National de l'Enseignement Supérieur (n.d., site © 2022). File format selection (Expertises – file format – sélection). ht
+- [CINES – Centre Informatique National de… 2022](cines-format-selection_cines.md) — File format selection (Expertises – file format – sélection)
 - [Possolo 2021](cipm-mra-g-11-explanations_possolo_2021.md) — CIPM MRA-G-11 v1.2 — explanations
 - [Abdul-Rahman & Chernov 2015](circle-fit-numerically-stable_abdul-rahman_2015.md) — Fast and numerically stable circle fit
 - [Smith et al. 2023](closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md) — Quantitative estimation of closed cell porosity in low density ceramic composites using X-ray microtomography

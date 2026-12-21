@@ -41,7 +41,13 @@ Heinzl, C. (2008). Analysis and Visualization of Industrial CT Data. Doctoral th
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: W](../../glossary/w.md)
 - [Multi-energy CT reconstruction using nonlocal total nuclear generalized variation](../m/multi-energy-ct-nonlocal-total-nuclear-generalized-variation_cheng_2019.md)
+- [Multi-material interfaces](../../stages/multi-material-interfaces.md)
 - [Projection-Based Metal-Artifact Reduction for Industrial 3D X-ray Computed Tomography](../p/projection-based-metal-artifact-reduction-industrial-xct_amirkhanov_2011.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
 - [Variance Comparison for Volumetric Industrial CT Data](../v/variance-comparison-volumetric-industrial-ct_malik_2008.md)
 <!-- referenced-by:end -->

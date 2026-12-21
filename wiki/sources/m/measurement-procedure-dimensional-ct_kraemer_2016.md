@@ -39,5 +39,8 @@ Kraemer, A.; Lanza, G. (2016). Assessment of the Measurement Procedure for Dimen
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: L](../../glossary/l.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

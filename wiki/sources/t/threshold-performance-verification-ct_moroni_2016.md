@@ -40,5 +40,7 @@ Moroni, G.; Petrò, S. (2016). Impact of the threshold on the performance verifi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: P](../../glossary/p.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

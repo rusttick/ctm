@@ -39,5 +39,5 @@ Caebergs, T.; Cox, M. (2021). Effect of considering a 2D or 3D image as a set of
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 <!-- referenced-by:end -->

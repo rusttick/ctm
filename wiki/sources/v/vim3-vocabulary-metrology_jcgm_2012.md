@@ -37,6 +37,7 @@ JCGM (2012). International vocabulary of metrology — Basic and general concept
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: M](../../glossary/m.md)
 - [Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res](../j/japanese-national-metrology-standards_jsa.md)
 - [Reproducibility and Replicability in Science, A Metrology Perspective](../r/reproducibility-metrology-perspective_plant_2018.md)
 <!-- referenced-by:end -->

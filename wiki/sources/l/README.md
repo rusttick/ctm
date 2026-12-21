@@ -21,7 +21,7 @@
 - [Library of Congress 2012](loc-netcdf-4-format-description_loc_2012.md) — NetCDF-4 (Network Common Data Form, version 4)
 - [Library of Congress 2025b](loc-ply-format-description_loc.md) — Polygon File Format (PLY) Family (format description fdd000501, last significant update 2025-02-20, draft status preliminary)
 - [Library of Congress 2025c](loc-png-format-description_loc.md) — PNG (Portable Network Graphics) (format description fdd000153, last significant update 2025-07-14, draft status full)
-- [Library of Congress 2026](loc-step-file-format-description_loc.md) — STEP-file, ISO 10303-21 (format description fdd000448, last significant update 2026-07-30, draft status preliminary)
+- [Library of Congress 2026b](loc-step-file-format-description_loc.md) — STEP-file, ISO 10303-21 (format description fdd000448, last significant update 2026-07-30, draft status preliminary)
 - [Baranowski et al. 2020](local-fibre-orientation-roi-ct_baranowski_2020.md) — Local Fiber Orientation from X-ray Region-of-Interest Computed Tomography of large Fiber Reinforced Composite Components
 - [Fleßner et al. 2014a](local-quality-value-surface-points-ct_flessner_2014.md) — Evaluating and visualizing the quality of surface points determined from computed tomography volume data
 - [徐旭松 Xu et al. 2017](local-size-functional-tolerancing-asme-iso_xu_2017.md) — 局部尺寸在功能公差设计中的应用和替代标注研究

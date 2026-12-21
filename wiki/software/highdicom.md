@@ -7,7 +7,7 @@ Pure-Python package on top of pydicom for reading DICOM images (frames, spatial 
 
 ## As recorded: highdicom
 
-- **Stages:** [I surface determination](../stages/I-surface-determination.md)/[O defects, voids and fill](../stages/O-defects-voids-fill.md) (stage-map extension), [J segmentation](../stages/J-segmentation.md) (segmentation storage)
+- **Stages:** I/O (stage-map extension), [J segmentation](../stages/J-segmentation.md) (segmentation storage)
 - **Data levels:** [D1](../data-levels/D1-corrected-projections.md)–[D3](../data-levels/D3-post-processed-volume.md)
 - **Project:** https://highdicom.readthedocs.io; repo: https://github.com/ImagingDataCommons/highdicom
 - **Licence:** MIT (file: LICENSE, "Copyright 2020 MGH Computational Pathology"); extra-terms: none found

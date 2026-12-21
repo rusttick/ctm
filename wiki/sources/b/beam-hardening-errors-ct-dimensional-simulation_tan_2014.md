@@ -12,7 +12,7 @@ Tan, Y.; Kiekens, K.; Welkenhuyzen, F.; Angel, J.; De Chiffre, L.; Kruth, J.-P.;
 - Quality: tier 1 (standard, peer-reviewed journal or national-institute report)
 - Access: free to read, all rights reserved — recorded as `FR`
 - Language: en
-- Stages: [I surface determination](../../stages/I-surface-determination.md) (edge offset of the surface step), [D reconstruction](../../stages/D-reconstruction.md)/[E volume artefact correction](../../stages/E-volume-artefact-correction.md) (beam-hardening correction)
+- Stages: [I surface determination](../../stages/I-surface-determination.md) (edge offset of the surface step), D/E (beam-hardening correction)
 - Data levels: [D0](../../data-levels/D0-raw-projections.md)-[D2](../../data-levels/D2-reconstructed-volume.md) (simulated polychromatic and monochromatic scans, reconstruction, local adaptive thresholding)
 - Research record: [areas/T02/sources.md](../../../areas/T02/sources.md#beam-hardening-errors-ct-dimensional-simulation_tan_2014), key `beam-hardening-errors-ct-dimensional-simulation_tan_2014`
 
@@ -40,5 +40,7 @@ Tan, Y.; Kiekens, K.; Welkenhuyzen, F.; Angel, J.; De Chiffre, L.; Kruth, J.-P.;
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: E](../../glossary/e.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

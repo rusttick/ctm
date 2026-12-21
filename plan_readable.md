@@ -271,7 +271,7 @@ Changes to the plan that follow from these:
 Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 
 - [x] 1. Script, skeleton of stub pages, generated source and software pages, writing rules
-- [ ] 2. Stages H, I (pilot for the template; checked by the orchestrator before the next run)
+- [x] 2. Stages H, I (pilot; 5 pages, 48 glossary entries; script and rules adjusted from its feedback)
 - [ ] 3. Stages B, C, D
 - [ ] 4. Stages E, F
 - [ ] 5. Stages J, K
@@ -285,3 +285,14 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
 - [ ] 26. Audit by the orchestrator, then repair runs
+
+## 11. Inconsistencies in the record reported by writers
+
+Collected for the audit and for the "about" pages; nothing in the record is changed.
+
+- Run 2 (stages H, I):
+  - scikit-image: `overviews/T12.md` § 2.2 row H and § 3.3 step 6 list it for interpolation kernels; its entry in `areas/T10/sources.md` tags stages F, I, J, K, O only.
+  - ITK entry: `stages` includes H, `pipeline-stages` does not.
+  - Two different "Jiménez 2017" papers: a walled Procedia Manufacturing paper named in `areas/T02/digest.md`, and an open Sensors paper that is a T01 entry.
+  - Stage H at D4: `overviews/T12.md` § 2.2 gives a D4 cell for H; § 3.5 lists H (grid) as not applicable at D4.
+  - `areas/T02/digest.md`: the Phase 0 leads "VUT 2016" and "KIT 2016" could not be identified.

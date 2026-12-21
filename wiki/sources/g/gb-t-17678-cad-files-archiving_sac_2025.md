@@ -19,7 +19,7 @@ GB/T 17678-2025 CAD电子文件归档与管理规范 / Specification for filing 
 - **Scope:** Not read. Per the national catalogue: management standard (CCS A14, ICS 01.140.20) under the National Archives Administration (committee 241); drafted by the Central Archives with a commercial-aircraft manufacturer, an aviation-industry group, a space-technology group and a power-construction group —
   i.e. written for engineering design records. It merges and replaces the 1999 two-part standard on optical-disc storage, archiving and management of CAD files (part 1 archiving and records management; part 2 information structure on optical discs).
 - **Governs:** archiving and management of CAD (design) records, the Chinese counterpart topic to EN 9300 LOTAR (lotar-en9300-series_asd_2026).
-- **Related:** GB/T 18894-2016; GB/T 17679-1999 (conformance test of CAD file optical-disc archiving; current); [EN 9300b](../l/lotar-en9300-series_asd_2026.md); [Library of Congress 2026](../l/loc-step-file-format-description_loc.md).
+- **Related:** GB/T 18894-2016; GB/T 17679-1999 (conformance test of CAD file optical-disc archiving; current); [EN 9300b](../l/lotar-en9300-series_asd_2026.md); [Library of Congress 2026b](../l/loc-step-file-format-description_loc.md).
 - **Source of information:** https://std.samr.gov.cn/gb/search/gbDetailed?id=473EBB99D730455EE06397BE0A0ABB9A)
 - **Purchase:** Standards Press of China (price not checked)
 - **Found:** 2026-11-11 SAMR catalogue query "电子档案", "电子文件"

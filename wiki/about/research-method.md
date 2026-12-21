@@ -8,5 +8,5 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Reading guide](../start/reading-guide.md)
 <!-- referenced-by:end -->

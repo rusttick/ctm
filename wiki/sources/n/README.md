@@ -20,7 +20,7 @@
 - [Könnecke et al. 2015](nexus-data-format_koennecke_2015.md) — The NeXus data format
 - [NF X07-011:1994-12](nf-x07-011-verification-report-measuring-means_afnor_1994.md) — NF X07-011:1994-12 — Métrologie — Essais — Métrologie dans l'entreprise — Constat de vérification des moyens de mesure (English: Metrology — Tests — C
 - [AFNOR NF Z42-013:2020-10](nf-z42-013-archivage-electronique_afnor_2020.md) — AFNOR NF Z42-013:2020-10 — Archivage électronique – Recommandations et exigences / Electronic archiving – Guidance and requirements
-- [Nifti 1 data format (2004)](nifti-1-data-format_cox_2004.md) — Cox, R.W. (with input from Ashburner, J.; Smith, S.; Jenkinson, M.) (c. 2004). NIfTI-1 File Format: Summary and Rationale (slides). NIMH, NIH. https:/
+- [Cox 2004](nifti-1-data-format_cox_2004.md) — NIfTI-1 File Format: Summary and Rationale (slides)
 - [NIfTI Data Format Working Group 2011](nifti-2-format_nifti_2011.md) — NIfTI-2 format — a 64-bit update to the NIfTI format (approved 2011-03-16)
 - [Nit dicla 021 uncertainty expression calibration](nit-dicla-021-uncertainty-expression-calibration_cgcre.md) — Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertainty by calib
 - [Dolstra et al. 2010](nixos-purely-functional-distribution_dolstra_2010.md) — NixOS: A purely functional Linux distribution

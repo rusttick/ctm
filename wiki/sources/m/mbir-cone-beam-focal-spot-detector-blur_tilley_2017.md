@@ -37,5 +37,7 @@ Tilley, S. II; Siewerdsen, J.H.; Stayman, J.W. (2016). Model-based iterative rec
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: E](../../glossary/e.md)
 - [mbircone](../../software/mbircone.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

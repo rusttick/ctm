@@ -40,5 +40,5 @@ Busch, M.; Hausotte, T. (2023). Simulation-based investigation of the metrologic
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
 <!-- referenced-by:end -->

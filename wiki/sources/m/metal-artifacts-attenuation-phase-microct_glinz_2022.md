@@ -39,5 +39,6 @@ Glinz, J.; Zabler, S.; Kastner, J.; Senck, S. (2022). Metal Artifacts in Attenua
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: B](../../glossary/b.md)
+- [Phase-contrast edge effects](../../stages/phase-contrast-edge-effects.md)
 <!-- referenced-by:end -->

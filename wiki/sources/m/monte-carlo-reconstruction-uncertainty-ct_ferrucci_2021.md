@@ -43,5 +43,7 @@ Ferrucci, M.; Ametova, E.; Dewulf, W. (2021). Monte Carlo reconstruction: a conc
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

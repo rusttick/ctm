@@ -40,5 +40,12 @@ Pirillo, F.; Shao, H.; Petrò, S.; Moroni, G. (2024). A Surface Determination Te
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: O](../../glossary/o.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: W](../../glossary/w.md)
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

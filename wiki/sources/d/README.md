@@ -64,7 +64,7 @@
 - [Takemura & Matsumuro 2011](die-casting-defect-cases_takemura_2011.md) — ダイカストの不良事例 (Defect cases in die castings)
 - [Jiang et al. 2025](differentiable-projector-rigid-motion-geometry_jiang_2025.md) — Differentiable forward and back-projector for rigid motion estimation in X-ray imaging
 - [Deutsche Akkreditierungsstelle 2024](digital-accreditation-symbol_dakks_2026.md) — The digital accreditation symbol — Machine-readable and technically verifiable; and FAQ on the digital accreditation symbol
-- [Digital certificate of conformity (2026)](digital-certificate-of-conformity_ptb_2026.md) — Physikalisch-Technische Bundesanstalt (accessed 2026-11-08). Digital Certificate of Conformity (D-CoC). Web page, https://www.dmet.ptb.de/d-coc ; spec
+- [Physikalisch-Technische Bundesanstalt 2026](digital-certificate-of-conformity_ptb_2026.md) — Digital Certificate of Conformity (D-CoC)
 - [International Atomic Energy Agency 2015](digital-industrial-radiology-training-guidelines_iaea_2015.md) — Guidelines on Training, Examination and Certification in Digital Industrial Radiology Testing (RT-D)
 - [Dinis Camara et al. 2023](digital-nist-reference-materials_diniscamara_2023.md) — DIGITAL NIST: An examination of the obstacles and opportunities in the digital transformation of NIST's reference materials
 - [Ewert & Zscherpel 2014](digital-radiography-minimum-requirements_ewert_2014.md) — Minimum Requirements for Digital Radiography Equipment and Measurement Procedures by Different Industries and Standard Organizations
@@ -86,7 +86,7 @@
 - [DIN 2769:2023](din-2769-general-tolerances_din_2023.md) — DIN 2769:2023 — Geometrische Produktspezifikation (GPS) — Allgemeintoleranzen
 - [DIN 31644:2012-04](din-31644-trustworthy-archives_din_2012.md) — DIN 31644:2012-04 — Information und Dokumentation – Kriterien für vertrauenswürdige digitale Langzeitarchive / Information and documentation – Criteri
 - [DIN 31645:2011-11](din-31645-transfer-long-term-archives_din_2011.md) — DIN 31645:2011-11 — Information und Dokumentation – Leitfaden zur Informationsübernahme in digitale Langzeitarchive / Information and documentation – 
-- [DIN 55350-18:1987-07](din-55350-18-quality-inspection-certificates_din_1987.md) — DIN 55350-18:1987-07 — Begriffe der Qualitätssicherung und Statistik; Begriffe zu Bescheinigungen über die Ergebnisse von Qualitätsprüfungen; Qualität
+- [DIN 55350-18:1987-07 Begriffe der… 1986](din-55350-18-quality-inspection-certificates_din_1987.md) — Committee NA 147-00-01 AA (NQSZ)
 - [DIN 7167:1987-01](din-7167-envelope-requirement-without-indication_din_1987.md) — DIN 7167:1987-01 — Zusammenhang zwischen Maß-, Form- und Parallelitätstoleranzen; Hüllbedingung ohne Zeichnungseintragung (Relationship between tolera
 - [DIN 7168:1991-04](din-7168-general-tolerances-legacy_din_1991.md) — DIN 7168:1991-04 — Allgemeintoleranzen; Längen- und Winkelmaße, Form und Lage; Nicht für Neukonstruktionen (General tolerances for linear and angular 
 - [DIN ISO 2768-2:1991-04](din-iso-2768-2-general-geometrical-tolerances_din_1991.md) — DIN ISO 2768-2:1991-04 — Allgemeintoleranzen; Toleranzen für Form und Lage ohne einzelne Toleranzeintragung; identisch mit ISO 2768-2:1989 (General to
@@ -113,4 +113,4 @@
 - [Zhu et al. 2024](dual-domain-regularization-ring-artifact-ct_zhu_2024.md) — A Dual-domain Regularization Method for Ring Artifact Removal of X-ray CT. arXiv:2403.08247
 - [Ewert et al. 2022a](duplex-plate-iqi-high-energy-radiography_ewert_2022.md) — Neue Testkörper zur Messung der Basisortsauflösung und Unschärfe sowie für die Brennfleckmessung in der Hochenergie-Radiographie [New test bodies for 
 - [Dvs weld imperfection guidance](dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 07
-- [Dxf format description (2024)](dxf-format-description_loc_2024.md) — Library of Congress (n.d., checked 2026-11-09). DXF (AutoCAD Drawing Interchange Format), ASCII family. Format description fdd000446. Sustainability o
+- [Library of Congress 2026a](dxf-format-description_loc_2024.md) — DXF (AutoCAD Drawing Interchange Format), ASCII family

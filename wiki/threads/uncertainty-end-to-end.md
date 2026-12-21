@@ -8,5 +8,6 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+- [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

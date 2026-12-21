@@ -38,5 +38,7 @@ Deng, H.; Fitts, J.P.; Peters, C.A. (2016). Quantifying fracture geometry with X
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: P](../../glossary/p.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

@@ -12,7 +12,7 @@ Dasgupta, A.; Graziani, C.; Di, Z.W. (2023). Simultaneous Reconstruction and Unc
 - Quality: tier 3 (preprint, master's thesis, course material or slides)
 - Access: free to read, all rights reserved — recorded as `FR`
 - Language: en
-- Stages: [H interpolation and sampling](../../stages/H-interpolation.md) (probabilistic interpolation), [C geometry calibration](../../stages/C-geometry-calibration.md)/D-adjacent (reconstruction), [Q uncertainty](../../stages/Q-uncertainty.md)
+- Stages: [H interpolation and sampling](../../stages/H-interpolation.md) (probabilistic interpolation), C/D-adjacent (reconstruction), [Q uncertainty](../../stages/Q-uncertainty.md)
 - Data levels: [D0](../../data-levels/D0-raw-projections.md)-[D1](../../data-levels/D1-corrected-projections.md) as input (projections); output [D2](../../data-levels/D2-reconstructed-volume.md)-like image with per-pixel variance
 - Research record: [areas/T02/sources.md](../../../areas/T02/sources.md#gp-tomography-reconstruction-uncertainty_dasgupta_2023), key `gp-tomography-reconstruction-uncertainty_dasgupta_2023`
 
@@ -36,5 +36,7 @@ Dasgupta, A.; Graziani, C.; Di, Z.W. (2023). Simultaneous Reconstruction and Unc
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: G](../../glossary/g.md)
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

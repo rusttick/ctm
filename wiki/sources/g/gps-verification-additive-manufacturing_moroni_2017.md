@@ -35,5 +35,5 @@ Moroni, G.; Petrò, S.; Polini, W. (2017). Geometrical product specification and
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

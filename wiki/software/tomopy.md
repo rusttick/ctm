@@ -29,5 +29,6 @@ Python toolbox from Argonne National Laboratory (Gürsoy et al.) for parallel-be
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Phase-contrast edge effects](../stages/phase-contrast-edge-effects.md)
+- [Surface determination (stage I)](../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

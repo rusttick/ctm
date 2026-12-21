@@ -7,7 +7,7 @@
 - [Kunze et al. 2018](bagit-packaging-format_kunze_2018.md) — The BagIt File Packaging Format (V1.0)
 - [Yao et al. 2025](battery-electrode-misalignment-reference_yao_2025.md) — Development of reference standards for metrological evaluation of battery electrode misalignment using X-ray computed tomography
 - [Степанов & Чуновкина 2024](bayesian-coverage-interval-bounded-measurand_stepanov_2024.md) — О применении Байесовского подхода к построению интервала охвата при ограничениях на значения измеряемой величины
-- [Bayesian CT dimensional uncertainty (2025)](bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md) — Khoeiniha, N.; Guerrero, P.; van Leeuwen, T.; Dewulf, W. (n.d., about 2025). Bayesian Uncertainty Quantification and Regularized Reconstruction for CT
+- [Khoeiniha et al. 2025](bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md) — Bayesian Uncertainty Quantification and Regularized Reconstruction for CT-Based Dimensional Metrology
 - [Maken et al. 2020](bayesian-icp-motion-uncertainty_maken_2020.md) — Estimating Motion Uncertainty with Bayesian ICP. arXiv:2004.07973 (ICRA 2020)
 - [Chapdelaine 2019](bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md) — Bayesian iterative reconstruction methods for 3D X-ray computed tomography
 - [Papananias et al. 2019](bayesian-part-quality-multistage_papananias_2019.md) — A Bayesian framework to estimate part quality and associated uncertainties in multistage manufacturing

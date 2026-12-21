@@ -41,5 +41,9 @@ Athawale, T.M.; Zhe, S.; Johnson, C.R.; Pugmire, D. et al. (2024). Data-Driven C
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: P](../../glossary/p.md)
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

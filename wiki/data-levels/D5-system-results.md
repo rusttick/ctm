@@ -8,6 +8,5 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
-- [A Blockchain-based Traceability System for AI-Driven Engine Blade Inspection ("BladeChain")](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md)
-- [Highdicom: A Python library for standardized encoding of image annotations and machine learning model outputs in pathology and radiology](../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md)
+No wiki page links here yet.
 <!-- referenced-by:end -->
