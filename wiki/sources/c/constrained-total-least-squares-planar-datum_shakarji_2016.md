@@ -36,5 +36,6 @@ Shakarji, C.M.; Srinivasan, V. (2016). Theory and algorithm for planar datum est
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Glossary: C](../../glossary/c.md)
 <!-- referenced-by:end -->

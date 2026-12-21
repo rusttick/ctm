@@ -8,13 +8,17 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Glossary: P](../glossary/p.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+- [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
+- [Registration (stage L)](../stages/L-registration.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)

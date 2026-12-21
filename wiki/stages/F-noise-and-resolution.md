@@ -169,5 +169,6 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - [Glossary: S](../glossary/s.md)
 - [Learned segmentation](learned-segmentation.md)
 - [Measuring resolution and noise](resolution-and-noise-measurement.md)
+- [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

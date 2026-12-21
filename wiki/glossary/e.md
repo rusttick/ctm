@@ -42,6 +42,15 @@ The research holds no description of how it works.
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 
+### Epistemic uncertainty
+
+*Also: epistemic*
+
+Uncertainty about the model itself rather than about the data. (general definition)
+One learned method for the covariance of iterative closest point estimates it with a variational Bayesian approximation. [De Maio & Lacroix 2022](../sources/d/deep-bayesian-icp-covariance_demaio_2022.md)
+
+Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
 ### Error-function edge model
 
 *Also: erf fit; erf edge model; error-function fit; error function; erf*
@@ -49,3 +58,10 @@ Main article: [Beam-hardening correction and material data](../stages/beam-harde
 A smooth step-shaped model of a blurred edge profile; fitting it gives the edge location and the blur width. [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md)
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### Expectation-maximisation
+
+*Also: EM; EM algorithm; expectation maximisation; expectation-maximization*
+
+An iterative fitting procedure for probabilistic models; coherent point drift uses it to fit its Gaussian mixture to a point set. [Myronenko & Song 2010](../sources/c/coherent-point-drift-registration_myronenko_2010.md)
+The research holds no description of how it works.

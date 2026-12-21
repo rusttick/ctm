@@ -37,5 +37,9 @@ Yang, H.; Shi, J.; Carlone, L. (2021). TEASER: Fast and Certifiable Point Cloud 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: T](../../glossary/t.md)
+- [Point-set registration: ICP and global methods](../../stages/point-set-registration.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

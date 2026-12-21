@@ -34,6 +34,14 @@ A patch-based denoising filter that compares small blocks of voxels within a sea
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Non-rigid registration
+
+*Also: deformable registration; non-rigid; displacement field; displacement fields*
+
+Registration that lets the shape deform, giving a displacement for every point or voxel instead of one rigid transformation. [Chand et al. 2025](../sources/d/dl-3d-volume-correlation-am-xct_chand_2025.md) [Myronenko & Song 2010](../sources/c/coherent-point-drift-registration_myronenko_2010.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
+
 ### Normal vector
 
 *Also: normal; normals; surface normal; oriented normals; normal estimation*
@@ -42,6 +50,14 @@ The direction perpendicular to a surface at a point. (general definition)
 Poisson reconstruction needs normals with a consistent orientation; one source estimates them by weighted fitting. [Kazhdan & Hoppe 2013](../sources/s/screened-poisson-surface-reconstruction_kazhdan_2013.md) [Ben-Shabat & Gould 2020](../sources/d/deepfit-surface-fitting-weighted-least-squares_ben-shabat_2020.md)
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### Normal-space sampling
+
+*Also: normal-space-directed sampling*
+
+Choosing the points used by iterative closest point so that their surface normals are spread evenly over all directions; it helps on nearly flat surfaces with small features. [Rusinkiewicz & Levoy 2001](../sources/i/icp-variants-efficient_rusinkiewicz_2001.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
 
 ### Normalised root-mean-square error
 

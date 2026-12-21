@@ -36,6 +36,12 @@ Rusinkiewicz, S.; Levoy, M. (2001). Efficient Variants of the ICP Algorithm. Pro
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: P](../../glossary/p.md)
 - [Open3D](../../software/open3d.md)
 - [PCL](../../software/pcl.md)
+- [Point-set registration: ICP and global methods](../../stages/point-set-registration.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

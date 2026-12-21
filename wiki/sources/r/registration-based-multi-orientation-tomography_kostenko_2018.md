@@ -38,5 +38,9 @@ Kostenko, A.; Andriiashen, V.; Batenburg, K.J. (2018). Registration-based multi-
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: J](../../glossary/j.md)
+- [Glossary: M](../../glossary/m.md)
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

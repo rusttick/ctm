@@ -151,6 +151,23 @@ One thesis estimated the X-ray spectrum from step-wedge transmissions. [Cao 2019
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 
+### Stitching
+
+*Also: stitched; volume stitching*
+
+Joining overlapping scans of neighbouring regions into one larger data set. (general definition)
+The research found no dedicated source on stitching industrial CT scans.
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Stochastic gradient Langevin dynamics
+
+*Also: SGLD*
+
+A Markov chain Monte Carlo sampler driven by gradients. One source uses it to draw samples of the poses that an ICP registration could reach, so that symmetries and wrong pairings show in the result. [Maken et al. 2020](../sources/b/bayesian-icp-motion-uncertainty_maken_2020.md)
+
+Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
 ### Streak artefact
 
 *Also: streak artefacts; streaks; streak; band artefacts; Streifenartefakte; 带状伪影*
@@ -174,6 +191,21 @@ Main article: [Reference objects and calibration artefacts](../topics/reference-
 *Also: SSIM*
 
 A score that compares two images in local structure, brightness and contrast; 1 means identical. (general definition)
+
+### Structure tensor
+
+*Also: structure-tensor*
+
+A local summary of the main directions in which grey values change around a voxel. (general definition)
+One source derives fibre orientation from it at about 3 voxels per fibre diameter. [Baranowski et al. 2020](../sources/l/local-fibre-orientation-roi-ct_baranowski_2020.md)
+
+### Structured-light scanning
+
+*Also: structured-light scanner; structured light; optical scanning; optical scanner; optical scanners*
+
+Measuring surface points optically by projecting light patterns onto the part and imaging them with cameras. (general definition)
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 
 ### Sub-voxel
 

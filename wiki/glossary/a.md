@@ -2,6 +2,15 @@
 
 # Glossary: A
 
+### Aleatoric uncertainty
+
+*Also: aleatoric; heteroscedastic aleatoric uncertainty*
+
+Uncertainty that comes from the input data themselves, such as sensor noise or the shape of the scene; "heteroscedastic" means it changes from one input to the next.
+One learned method predicts it for each pair of point clouds aligned by iterative closest point. [De Maio & Lacroix 2022](../sources/d/deep-bayesian-icp-covariance_demaio_2022.md)
+
+Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
 ### Algebraic reconstruction
 
 *Also: ART; SART; SIRT; OS-SART; algebraic reconstruction technique; simultaneous algebraic reconstruction technique; simultaneous iterative reconstruction technique*

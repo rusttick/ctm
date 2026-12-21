@@ -37,5 +37,9 @@ Zhou, Q.-Y.; Park, J.; Koltun, V. (2016). Fast Global Registration. Computer Vis
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: R](../../glossary/r.md)
+- [Point-set registration: ICP and global methods](../../stages/point-set-registration.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

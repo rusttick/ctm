@@ -46,5 +46,7 @@ C++/Python library for 3D data processing: point clouds, triangle meshes, voxel 
 ## Referenced by
 
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+- [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
+- [Registration (stage L)](../stages/L-registration.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

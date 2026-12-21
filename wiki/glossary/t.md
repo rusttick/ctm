@@ -2,6 +2,23 @@
 
 # Glossary: T
 
+### Tactile measurement
+
+*Also: tactile; tactile probing; tactile data; tactile probe*
+
+Measuring points by touching the part with a probe, as on a coordinate measuring machine. (general definition)
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Target registration error
+
+*Also: TRE*
+
+The error, after registration, at a point of interest that was not used for the fit.
+One framework predicts it as an error ellipse for any target location from the fiducial noise. [Potier et al. 2021](../sources/r/registration-error-estimation-framework-correlative_potier_2021.md)
+
+Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
 ### Thermal drift
 
 *Also: drift*
@@ -18,6 +35,14 @@ A sign pattern at the corners of a cell, or of one face, that allows more than o
 With uncertain corner values, several cases can occur in a cell, each with a probability. [Athawale et al. 2021](../sources/u/uncertainty-visualization-mc-topology-cases_athawale_2021.md)
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
+### Total nuclear variation
+
+*Also: TNV; nonlocal total nuclear generalized variation*
+
+A regulariser for multi-channel images that couples the channels through a low-rank constraint, so that they share structure; one source extends it with nonlocal and second-order terms for multi-energy CT. [Cheng et al. 2019](../sources/m/multi-energy-ct-nonlocal-total-nuclear-generalized-variation_cheng_2019.md)
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 
 ### Total variation
 
@@ -61,6 +86,15 @@ Estimating a value inside a cube from its eight corner values, linearly along ea
 The topology guarantee of MC33 holds under this model of the cell. [Lewiner et al. 2003](../sources/m/marching-cubes-cases-topological-guarantees_lewiner_2003.md)
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+
+### Truncated least squares
+
+*Also: truncated-least-squares*
+
+A least-squares cost in which each residual counts only up to a set bound, so that larger residuals stop pulling the result. (general definition)
+TEASER uses it to estimate scale, rotation and translation from correspondences that are mostly wrong. [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
 
 ### Tuy condition
 

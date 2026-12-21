@@ -16,6 +16,7 @@ Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.
 
 A statistical model that describes the grey values of a volume as a sum of Gaussian distributions, one per material.
 The blurred interface mixture model adds terms for voxels on blurred interfaces between materials. [Brenne et al. 2021](../sources/b/blurred-interface-mixture-model-tomography_brenne_2021.md)
+In point-set registration, coherent point drift places a Gaussian on each point of one set and fits the mixture to the other set. [Myronenko & Song 2010](../sources/c/coherent-point-drift-registration_myronenko_2010.md)
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 
@@ -28,6 +29,15 @@ Used to interpolate or reconstruct, it gives an estimate (the posterior mean) an
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### Generalized ICP
+
+*Also: GICP; generalised ICP; plane-to-plane ICP; plane-to-plane*
+
+A probabilistic form of iterative closest point in which every point carries a covariance that models the locally flat surface around it, taken from its neighbours.
+Residuals are weighted by these covariances; point-to-point and point-to-plane ICP become special cases. [Segal et al. 2009](../sources/g/generalized-icp_segal_2009.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
+
 ### Generative adversarial network
 
 *Also: GAN; GANs; adversarial network; EDSRGAN; CycleGAN*
@@ -37,6 +47,14 @@ One source notes that it recovers realistic-looking texture but may add texture 
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Geometric dimensioning and tolerancing
+
+*Also: GD&T; geometrical tolerancing*
+
+The system of symbols and rules on drawings or models that limits the size, form, orientation and location of features, usually relative to datums. (general definition)
+
+Main article: [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
+
 ### Geometry calibration
 
 *Also: geometric calibration; geometrical calibration*
@@ -44,6 +62,14 @@ Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.
 Determining the positions and orientations of the source, rotation axis and detector of a CT system, from images of reference objects or by direct measurement. [Ferrucci et al. 2015](../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md)
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### Global registration
+
+*Also: global alignment; global method; global methods*
+
+Registration that does not need a starting alignment near the answer: it searches the whole space of poses, or starts from feature correspondences. [Yang et al. 2016](../sources/g/go-icp-global-optimal-registration_yang_2016.md) [Zhou et al. 2016](../sources/f/fast-global-registration_zhou_2016.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
 
 ### Global threshold
 

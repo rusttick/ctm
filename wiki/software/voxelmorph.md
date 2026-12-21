@@ -22,5 +22,5 @@ library for learning-based deformable image registration (neural networks that p
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

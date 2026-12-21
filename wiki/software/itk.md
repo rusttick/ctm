@@ -31,6 +31,7 @@ Large C++ image-analysis toolkit (Insight Software Consortium, now NumFOCUS) wit
 
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Registration (stage L)](../stages/L-registration.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)

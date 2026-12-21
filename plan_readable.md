@@ -275,7 +275,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 3. Stages B, C, D (6 pages, 61 glossary entries)
 - [x] 4. Stages E, F (4 pages, 48 glossary entries)
 - [x] 5. Stages J, K (5 pages, 49 glossary entries)
-- [ ] 6. Stages L, M
+- [x] 6. Stages L, M (5 pages, 49 glossary entries)
 - [ ] 7. Stage N
 - [ ] 8. Stage O
 - [ ] 9. Stages P, Q, R
@@ -311,3 +311,7 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - `areas/T07/digest.md` says Cao 2019 "touches dual-energy fusion"; its entry is about segmentation-based multi-material beam-hardening correction.
   - `areas/T07/digest.md` still calls Boykov & Kolmogorov 2004 and a 1995 smoothing paper excluded; `STATUS.md` and `areas/T07/excluded.md` mark both reinstated.
   - `overviews/T12.md` § 3.5 lists PCL, trimesh, libigl, MeshLab and CloudCompare as stage-K tools at D4; their T11 entries are tagged L and N only.
+- Run 6 (stages L, M):
+  - Malik 2008: `areas/T04/digest.md` topic 4 places it at D4; its entry says it compares in the volume without meshing (D2 plus CAD).
+  - Kostenko 2018 entry: "for real data PWLS error cited as 2 % (simulated dual-axis) versus 9 %" mixes real and simulated.
+  - Blocked multi-orientation studies: the digest names a 2023 CIRP-JMST study, `overviews/T12.md` § 5.3 a 2021 Precision Engineering paper.

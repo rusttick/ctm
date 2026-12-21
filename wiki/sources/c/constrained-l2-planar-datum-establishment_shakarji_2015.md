@@ -37,5 +37,7 @@ Shakarji, C.M.; Srinivasan, V. (2015). A Constrained L2 Based Algorithm for Stan
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Glossary: C](../../glossary/c.md)
 - [Theory and algorithm for planar datum establishment using constrained total least-squares](constrained-total-least-squares-planar-datum_shakarji_2016.md)
 <!-- referenced-by:end -->

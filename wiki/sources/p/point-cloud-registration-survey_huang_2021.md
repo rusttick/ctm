@@ -36,5 +36,7 @@ Huang, X.; Mei, G.; Zhang, J.; Abbas, R. (2021). A comprehensive survey on point
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: R](../../glossary/r.md)
+- [Point-set registration: ICP and global methods](../../stages/point-set-registration.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

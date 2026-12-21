@@ -11,6 +11,38 @@ One variant derives the weights from a noise model. [Drees et al. 2022](../sourc
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 
+### RANSAC
+
+*Also: random sample consensus*
+
+A procedure for fitting a model to data that contain outliers. It is named among global registration routes, and one CAD-to-CT method uses it to discard wrong ellipse centres. [Huang et al. 2021](../sources/p/point-cloud-registration-survey_huang_2021.md) [Ogonowski et al. 2026](../sources/c/cad-to-ct-registration-cylinders-ellipse-axis_ogonowski_2026.md)
+The research holds no description of how it works.
+
+### Reference point system
+
+*Also: RPS; RPS alignment; Referenzpunktsystem; 3-2-1 alignment*
+
+Aligning a measured part through a defined set of reference points or small reference areas on it, as in "3-2-1" alignment. (general definition)
+The research found no source on it for CT data.
+
+Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+
+### Region-of-interest CT
+
+*Also: ROI CT; region of interest; region-of-interest; ROI; local tomography*
+
+Scanning only part of an object at higher magnification, so that the object extends beyond the field of view and the data are cut off at the sides. [Baranowski et al. 2020](../sources/l/local-fibre-orientation-roi-ct_baranowski_2020.md)
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Registration
+
+*Also: alignment; align; aligning; aligned; Ausrichtung; Registrierung; scan-to-CAD registration; scan-to-scan registration*
+
+Finding the transformation that brings two data sets of the same object, or a data set and its CAD model, into one coordinate system. (general definition)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
+
 ### Regularisation
 
 *Also: regularization; regulariser; regularizer; regularisation term*
@@ -38,6 +70,14 @@ A damped variant takes a damping threshold and a noise array from a homogeneous 
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Rigid transformation
+
+*Also: rigid transform; rigid transforms; rigid motion; rigid registration; pose; poses; SE(3)*
+
+A movement made only of a rotation and a translation, so all distances and angles are kept; SE(3) is the mathematical name for the set of all such movements in 3D. (general definition)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
+
 ### Ring artefact
 
 *Also: ring artefacts; ring artifact; ring artifacts; stripe artefact; stripe artefacts; Ringartefakt; artefact en anneaux*
@@ -55,3 +95,12 @@ Oscillations of grey values next to sharp edges, which sharpening or deconvoluti
 One volume deconvolution source names it as a risk for edges and small objects. [Song et al. 2022](../sources/v/volume-deconvolution-measured-psf-ct-calcification_song_2022.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Robust estimator
+
+*Also: robust estimation; M-estimator; M-estimation; robust objective; Geman-McClure*
+
+A fitting cost that grows slowly for large residuals, so that outliers pull the result less than in least squares. (general definition)
+One global method uses a scaled Geman-McClure penalty, another a multi-sensor registration with M-estimation. [Zhou et al. 2016](../sources/f/fast-global-registration_zhou_2016.md) [Ding et al. 2020](../sources/g/gp-multisensor-fusion-complex-surfaces_ding_2020.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)

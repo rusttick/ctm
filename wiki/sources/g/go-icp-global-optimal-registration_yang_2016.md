@@ -37,5 +37,8 @@ Yang, J.; Li, H.; Campbell, D.; Jia, Y. (2016). Go-ICP: A Globally Optimal Solut
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: G](../../glossary/g.md)
+- [Point-set registration: ICP and global methods](../../stages/point-set-registration.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

@@ -27,4 +27,6 @@ C++ library for 2D/3D point-cloud processing; the registration module holds many
 ## Referenced by
 
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+- [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
+- [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

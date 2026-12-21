@@ -19,3 +19,12 @@ Fitting a low-order polynomial surface to the neighbours of a point to estimate 
 One method learns a weight per neighbouring point with a network and fits by weighted least squares. [Ben-Shabat & Gould 2020](../sources/d/deepfit-surface-fitting-weighted-least-squares_ben-shabat_2020.md)
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### Joint reconstruction
+
+*Also: joint multi-pose reconstruction; joint multi-energy reconstruction; joint reconstructions*
+
+One reconstruction computed from several projection data sets at once.
+Examples: scans at several poses with each pose transform inside the forward model, or several energy channels coupled by a shared regulariser. [Kostenko et al. 2018](../sources/r/registration-based-multi-orientation-tomography_kostenko_2018.md) [Cheng et al. 2019](../sources/m/multi-energy-ct-nonlocal-total-nuclear-generalized-variation_cheng_2019.md)
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)

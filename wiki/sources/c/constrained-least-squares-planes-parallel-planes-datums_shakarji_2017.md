@@ -36,5 +36,6 @@ Shakarji, C.M.; Srinivasan, V. (2017). Convexity and Optimality Conditions for C
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
 - [Theory and algorithm for planar datum establishment using constrained total least-squares](constrained-total-least-squares-planar-datum_shakarji_2016.md)
 <!-- referenced-by:end -->

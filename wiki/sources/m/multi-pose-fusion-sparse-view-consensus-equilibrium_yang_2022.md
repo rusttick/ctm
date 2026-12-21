@@ -37,5 +37,7 @@ Yang, D.; Kemp, C.A.J.; Buzzard, G.T.; Bouman, C.A. (2022). Multi-Pose Fusion fo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: C](../../glossary/c.md)
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 - [Pixel-weighted Multi-pose Fusion for Metal Artifact Reduction in X-ray Computed Tomography](../p/pixel-weighted-multi-pose-fusion-metal-artifact_yang_2024.md)
 <!-- referenced-by:end -->

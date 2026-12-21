@@ -36,5 +36,6 @@ Maken, F.A.; Ramos, F.; Ott, L. (2020). Estimating Motion Uncertainty with Bayes
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

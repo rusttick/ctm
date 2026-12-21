@@ -32,5 +32,6 @@ Wu, Y.; Gu, Q. (2016). The Composition Principle of the Datum Reference Frame. P
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Glossary: D](../../glossary/d.md)
 <!-- referenced-by:end -->

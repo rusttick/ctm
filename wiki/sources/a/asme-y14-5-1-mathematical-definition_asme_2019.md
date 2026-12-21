@@ -29,5 +29,5 @@ ASME Y14.5.1-2019 Mathematical Definition of Dimensioning and Tolerancing Princi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
 <!-- referenced-by:end -->

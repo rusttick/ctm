@@ -24,5 +24,6 @@ C++ library with Python and MATLAB bindings for rigid registration from putative
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
+- [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

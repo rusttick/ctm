@@ -38,7 +38,11 @@ Segal, A.V.; Haehnel, D.; Thrun, S. (2009). Generalized-ICP. Robotics: Science a
 ## Referenced by
 
 - [Efficient Variants of the ICP Algorithm](../i/icp-variants-efficient_rusinkiewicz_2001.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: P](../../glossary/p.md)
 - [Open3D](../../software/open3d.md)
 - [PCL](../../software/pcl.md)
+- [Point-set registration: ICP and global methods](../../stages/point-set-registration.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 - [small_gicp](../../software/small_gicp.md)
 <!-- referenced-by:end -->

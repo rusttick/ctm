@@ -249,3 +249,37 @@ A calibrated 30 mm cube made of an aluminium half and a titanium half with bore 
 It has also been used to benchmark beam-hardening corrections on lengths. [Reiter et al. 2019](../sources/b/beam-hardening-multi-material-reference_reiter_2018.md)
 
 Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+
+### Multi-orientation tomography
+
+*Also: multi-orientation CT; multi-pose CT; multi-pose; multi-axis tomography; multi-position CT; multiple orientations; Mehrlagenmessung*
+
+Scanning one object several times in different orientations (poses) and combining the scans, so that regions poorly seen in one scan are seen better in another. [Kostenko et al. 2018](../sources/r/registration-based-multi-orientation-tomography_kostenko_2018.md)
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Multi-resolution pyramid
+
+*Also: image pyramid; multi-resolution registration; pyramid*
+
+Running a registration first on coarse, downsampled copies of the images and then refining it on finer ones. [Avants et al. 2014](../sources/i/itk-image-registration-framework_avants_2014.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
+
+### Multi-sensor coordinate metrology
+
+*Also: multisensor; multi-sensor; multi-sensor fusion; multisensor fusion; Multisensor-Koordinatenmesstechnik*
+
+Measuring one part with several sensors, for example CT, a tactile probe and an optical scanner, and combining their data. (general definition)
+One method corrects a dense, less accurate optical data set with sparse, more accurate CMM-type points. [Ding et al. 2020](../sources/g/gp-multisensor-fusion-complex-surfaces_ding_2020.md)
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Mutual information
+
+*Also: MI; normalised mutual information; normalized mutual information; NMI; Mattes mutual information*
+
+A similarity measure that is high when the grey values of one image predict those of the other, even if the two show the same material with different values. (general definition)
+CT sources use it to register volumes at two energies, rotated rescans, scans at two resolutions, and a CAD model to radiographs. [Kostenko et al. 2018](../sources/r/registration-based-multi-orientation-tomography_kostenko_2018.md) [Valtchanov et al. 2025](../sources/g/gas-turbine-blade-3d2d-registration-ct_valtchanov_2025.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)

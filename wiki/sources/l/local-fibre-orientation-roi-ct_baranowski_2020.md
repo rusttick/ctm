@@ -37,5 +37,8 @@ Baranowski, T.; Dobrovolskij, D.; Dremel, K.; Hoelzing, A.; Lohfink, G.; Schladi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 - [structure-tensor](../../software/structure-tensor.md)
 <!-- referenced-by:end -->

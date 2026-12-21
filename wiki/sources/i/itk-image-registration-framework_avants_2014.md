@@ -39,5 +39,8 @@ Avants, B.B.; Tustison, N.J.; Stauffer, M.; Song, G.; Wu, B.; Gee, J.C. (2014). 
 
 - [ANTs](../../software/ants.md)
 - [elastix](../../software/elastix.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: M](../../glossary/m.md)
 - [ITK](../../software/itk.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

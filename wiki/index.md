@@ -29,6 +29,7 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 - [Beam-hardening correction and material data](stages/beam-hardening-reprojection-and-material-data.md)
 - [Calibration and verification workflows (stage R)](stages/R-calibration-and-verification.md)
 - [Data quality and limits (stage P)](stages/P-data-quality.md)
+- [Datum and best-fit alignment](stages/datum-and-best-fit-alignment.md)
 - [Defects, voids and fill (stage O)](stages/O-defects-voids-fill.md)
 - [Dimensional evaluation (stage N)](stages/N-dimensional-evaluation.md)
 - [Flat fields and ring correction](stages/flat-field-and-ring-correction.md)
@@ -41,6 +42,7 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 - [Multi-scan fusion (stage M)](stages/M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](stages/F-noise-and-resolution.md)
 - [Phase-contrast edge effects](stages/phase-contrast-edge-effects.md)
+- [Point-set registration: ICP and global methods](stages/point-set-registration.md)
 - [Projection correction (stage B)](stages/B-projection-correction.md)
 - [Reconstruction (stage D)](stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](stages/reconstruction-uncertainty-and-reproducibility.md)
@@ -54,6 +56,7 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 - [Surface determination (stage I)](stages/I-surface-determination.md)
 - [Surface representation (stage K)](stages/K-surface-representation.md)
 - [Uncertainty (stage Q)](stages/Q-uncertainty.md)
+- [Uncertainty of a registration](stages/registration-uncertainty.md)
 - [Uncertainty of the surface position](stages/surface-position-uncertainty.md)
 - [Volume artefact correction (stage E)](stages/E-volume-artefact-correction.md)
 

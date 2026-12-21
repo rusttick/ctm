@@ -30,5 +30,6 @@ ISO/TS 15530-2:2026 GPS — CMM: Technique for determining the uncertainty of me
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 - [Uncertainty determination of X-ray computed tomography dimensional measurements of additively manufactured metal lattice structures. euspen's 21st International Conference & Exhibition, Copenhagen, June 2021 (2-page paper)](../u/uncertainty-xct-am-dimensional_zanini_2021.md)
 <!-- referenced-by:end -->

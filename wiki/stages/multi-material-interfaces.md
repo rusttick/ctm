@@ -85,6 +85,7 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 - [Glossary: D](../glossary/d.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: P](../glossary/p.md)
+- [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)

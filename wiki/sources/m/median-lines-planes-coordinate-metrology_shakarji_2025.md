@@ -36,4 +36,5 @@ Shakarji, C.M.; Srinivasan, V.; Yin, K.; Qi, Q.; Morse, E. (2025). Theory and Co
 ## Referenced by
 
 - [A Constrained L2 Based Algorithm for Standardized Planar Datum Establishment](../c/constrained-l2-planar-datum-establishment_shakarji_2015.md)
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
 <!-- referenced-by:end -->

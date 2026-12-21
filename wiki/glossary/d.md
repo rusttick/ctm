@@ -11,6 +11,33 @@ One practice paper counts this offset correction as part of detector calibration
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 
+### Data fusion
+
+*Also: fusion; multi-scan fusion; Datenfusion; image-domain fusion*
+
+Combining several data sets of the same part into one result that is better than each alone in some respect. (general definition)
+In CT it ranges from one joint reconstruction of scans at several poses to correcting a dense point cloud with sparse, more accurate points. [Kostenko et al. 2018](../sources/r/registration-based-multi-orientation-tomography_kostenko_2018.md) [Ding et al. 2020](../sources/g/gp-multisensor-fusion-complex-surfaces_ding_2020.md)
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Datum
+
+*Also: datums; datum feature; datum features; datum plane; datum planes; datum target*
+
+A reference (plane, axis, point) established from a real feature of the part, from which other features are located and toleranced. (general definition)
+ISO 5459 sets out how datums and datum systems are specified. [ISO 5459:2024](../sources/i/iso-5459-datums-datum-systems_iso_2024.md)
+
+Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+
+### Datum reference frame
+
+*Also: DRF; datum system; datum systems; datum coordinate system*
+
+A coordinate system built from up to three datums taken in order of precedence: primary, secondary, tertiary. (general definition)
+One paper breaks it into a point, a line through the point and a plane containing the line. [Wu & Gu 2016](../sources/d/drf-composition-principle_wu_2016.md)
+
+Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+
 ### Deconvolution
 
 *Also: deconvolve; deconvolved; deconvolving; Entfaltung*
@@ -63,6 +90,15 @@ A measure of the overlap between two segmentations, from 0 (none) to 1 (identica
 Several segmentation sources report it; one finds that networks trained with a Dice loss give overconfident probabilities. [Grolig et al. 2025](../sources/h/hmrf-unet-polyurethane-microct-unsupervised_grolig_2025.md) [Mehrtash et al. 2020](../sources/c/confidence-calibration-segmentation_mehrtash_2020.md)
 
 Main article: [Learned segmentation](../stages/learned-segmentation.md)
+
+### Digital volume correlation
+
+*Also: DVC; volume correlation*
+
+Matching sub-volumes of two 3D images to measure displacement and strain fields, for example in deforming materials. [SPAM](../software/spam.md)
+On CAD-versus-CT pairs it lost accuracy because the two volumes' grey values correlate poorly. [Chand et al. 2025](../sources/d/dl-3d-volume-correlation-am-xct_chand_2025.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
 
 ### DIRECTT
 

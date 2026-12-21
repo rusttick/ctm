@@ -805,7 +805,7 @@ def build():
 
 # ---------------------------------------------------------------- check
 
-CODE_RE = re.compile(r'\b(P[0-2]-\d\d|T(?:0\d|1[0-2])|B[1-8]|L[1-4])\b')
+CODE_RE = re.compile(r'\b(P[0-2]-\d\d|T(?:0\d|1[0-2]))\b')
 ARTICLE_DIRS = ('start/', 'stages/', 'data-levels/', 'topics/', 'threads/')
 
 
@@ -902,12 +902,12 @@ def check(only):
                     warns[r].append('long bullet (%d chars): %s…' % (len(plain), plain.strip()[:60]))
         if not wr.startswith('about/'):
             body = prose
-            bf = section(text, 'Built from')
-            if bf:
-                body = body.replace(bf, '')
+            for h in ('Built from', 'Sources'):
+                if section(text, h):
+                    body = body.replace(section(text, h), '')
             body_nolinks = re.sub(r'\]\([^)]*\)', ']', body)
             for k in set(re.findall(r'(?<![\w/.-])[a-z0-9][a-z0-9.+-]*_[a-z0-9_-]*[a-z0-9](?![\w/-])', body_nolinks)):
-                if k in by_key:
+                if k in by_key and by_key[k].kind != 'software':
                     errors[r].append('bare source key in text: ' + k)
             codes = sorted(set(CODE_RE.findall(body_nolinks)))
             if codes:
@@ -961,7 +961,8 @@ def check(only):
             continue
         reach.add(p)
         todo += [t for t in fwd.get(p, ()) if t not in reach]
-    orphans = [os.path.relpath(p, ROOT) for p in wiki_pages() if p not in reach]
+    orphans = [os.path.relpath(p, ROOT) for p in wiki_pages() if p not in reach
+               and not (os.path.dirname(p).endswith('glossary') and '\n### ' not in read(p))]   # empty letter files
     for o in orphans[:40]:
         errors[o.replace(os.sep, '/')].append('orphan: not reachable from README.md')
 

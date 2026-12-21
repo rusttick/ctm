@@ -28,5 +28,6 @@ ISO 5459:2024 Geometrical product specifications (GPS) — Geometrical toleranci
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Glossary: D](../../glossary/d.md)
 <!-- referenced-by:end -->

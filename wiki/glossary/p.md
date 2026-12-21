@@ -113,6 +113,14 @@ In X-ray radiography its width combines source size, scatter, detector cross-tal
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Point-to-plane distance
+
+*Also: point-to-plane; point-to-plane ICP; point-to-plane metric; point-to-point distance*
+
+The error used by iterative closest point measured from each point to the tangent plane at its partner, instead of to the partner point itself (point-to-point). [Rusinkiewicz & Levoy 2001](../sources/i/icp-variants-efficient_rusinkiewicz_2001.md) [Segal et al. 2009](../sources/g/generalized-icp_segal_2009.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
+
 ### Poisson surface reconstruction
 
 *Also: PSR; stochastic Poisson surface reconstruction*

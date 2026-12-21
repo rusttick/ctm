@@ -28,5 +28,5 @@ Berez, J. (2026). Comparison of computational methods for establishing datum ref
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
 <!-- referenced-by:end -->

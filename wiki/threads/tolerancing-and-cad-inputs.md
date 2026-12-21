@@ -8,5 +8,5 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
 <!-- referenced-by:end -->

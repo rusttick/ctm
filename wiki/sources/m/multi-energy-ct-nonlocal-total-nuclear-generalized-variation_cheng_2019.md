@@ -36,5 +36,7 @@ Cheng, K.; Jiang, M.; Yu, J.; Sun, Y. (2019). Multi-energy CT reconstruction usi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: J](../../glossary/j.md)
+- [Glossary: T](../../glossary/t.md)
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 <!-- referenced-by:end -->

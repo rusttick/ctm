@@ -40,5 +40,5 @@ Corcoran, H. C.; Brown, S. B.; Robson, S.; Speller, R. D.; McCarthy, M. B. (2016
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 <!-- referenced-by:end -->

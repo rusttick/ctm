@@ -36,5 +36,8 @@ Ding, J.; Liu, Q.; Bai, M.; Sun, P. (2020). A Multisensor Data Fusion Method Bas
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: R](../../glossary/r.md)
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 <!-- referenced-by:end -->

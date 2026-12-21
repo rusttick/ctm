@@ -36,5 +36,6 @@ Ogonowski, A.; Mrozowski, M.; Wiecek, D.; Cwiek, A.; Klimaszewski, K.; et al. (2
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: R](../../glossary/r.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

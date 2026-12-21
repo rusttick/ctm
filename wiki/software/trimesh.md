@@ -23,4 +23,5 @@ pure-Python triangle-mesh library on NumPy; loading, repair, queries, sections, 
 ## Referenced by
 
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+- [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

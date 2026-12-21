@@ -146,5 +146,6 @@ Each of these steps moves the surface, and the research found no source that sta
 - [Glossary: T](../glossary/t.md)
 - [Glossary: V](../glossary/v.md)
 - [Glossary: W](../glossary/w.md)
+- [Point-set registration: ICP and global methods](point-set-registration.md)
 - [Surface representation (stage K)](K-surface-representation.md)
 <!-- referenced-by:end -->

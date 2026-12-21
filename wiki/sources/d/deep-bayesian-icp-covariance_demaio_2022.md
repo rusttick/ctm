@@ -39,4 +39,7 @@ De Maio, A.; Lacroix, S. (2022). Deep Bayesian ICP Covariance Estimation. [arXiv
 ## Referenced by
 
 - [Estimating Motion Uncertainty with Bayesian ICP. arXiv:2004.07973 (ICRA 2020)](../b/bayesian-icp-motion-uncertainty_maken_2020.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: E](../../glossary/e.md)
+- [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

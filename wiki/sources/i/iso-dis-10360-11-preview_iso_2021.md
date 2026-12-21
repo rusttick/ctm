@@ -64,5 +64,6 @@ ISO/DIS 10360-11:2021 Geometrical product specifications (GPS) — Acceptance an
 - [Glossary: M](../../glossary/m.md)
 - [JIS B 7440-11:2024 — 製品の幾何特性仕様（GPS）－座標測定システム（CMS）の受入検査及び定期検査－第11部：X線CTの原理を用いた座標測定システム / Geometrical product specifications (GPS) — Acceptance and reverification tests for coordinate measuring systems (CMS) — Part 11: CMSs using the principle of X-ray computed …](../j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
 - [Metody sprawdzania dokładności przemysłowych tomografów komputerowych [Methods of accuracy verification of industrial CT scanners]](../c/ct-accuracy-verification-methods_ratajczyk_2016.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

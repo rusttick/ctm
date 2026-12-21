@@ -37,5 +37,8 @@ Potier, G.; Lavancier, F.; Kunne, S.; Paul-Gilloteaux, P. (2021). A Registration
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: T](../../glossary/t.md)
+- [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

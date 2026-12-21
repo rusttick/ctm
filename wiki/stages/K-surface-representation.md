@@ -174,6 +174,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
+- [Registration (stage L)](L-registration.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Surface determination (stage I)](I-surface-determination.md)

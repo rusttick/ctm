@@ -11,6 +11,33 @@ Because the data are incomplete away from the central plane, it leaves a positio
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Feature descriptor
+
+*Also: feature descriptors; FPFH; FPFH features; feature correspondences*
+
+A short numeric signature computed for each point from its neighbourhood, used to propose matching points between two scans without a starting alignment. (general definition)
+Two global methods take their correspondences from FPFH descriptors; the research holds no description of FPFH. [Zhou et al. 2016](../sources/f/fast-global-registration_zhou_2016.md) [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
+
+### Fiducial
+
+*Also: fiducials; fiducial marker; fiducial markers; landmark; landmarks*
+
+A marker or feature that can be located in both data sets and is used for point-based registration. (general definition)
+One framework predicts the registration error anywhere from the fiducial positions and their localisation noise. [Potier et al. 2021](../sources/r/registration-error-estimation-framework-correlative_potier_2021.md)
+
+Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
+### Fiducial localisation error
+
+*Also: FLE; fiducial localization error*
+
+The error in locating each fiducial in its image or point set.
+In one framework it may differ by direction (anisotropic) and from fiducial to fiducial. [Potier et al. 2021](../sources/r/registration-error-estimation-framework-correlative_potier_2021.md)
+
+Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
 ### Fill fraction
 
 *Also: volume fill fraction; fill fractions*

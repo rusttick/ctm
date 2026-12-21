@@ -29,6 +29,7 @@ GPU primitives (forward and back projection) for 2D parallel/fan and 3D parallel
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)

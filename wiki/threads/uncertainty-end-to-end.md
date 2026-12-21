@@ -13,7 +13,9 @@ Not yet written.
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+- [Registration (stage L)](../stages/L-registration.md)
 - [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
+- [Uncertainty of a registration](../stages/registration-uncertainty.md)
 - [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

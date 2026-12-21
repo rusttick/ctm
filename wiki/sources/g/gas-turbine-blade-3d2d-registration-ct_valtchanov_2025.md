@@ -37,5 +37,8 @@ Valtchanov, H.; Piche, N.; Brailovski, V.; Byers, J.; Desrosiers, C.; Guibault, 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: 0-9](../../glossary/0-9.md)
+- [Glossary: M](../../glossary/m.md)
+- [Registration (stage L)](../../stages/L-registration.md)
+- [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

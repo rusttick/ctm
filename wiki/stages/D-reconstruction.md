@@ -191,9 +191,11 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
+- [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
+- [Registration (stage L)](L-registration.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

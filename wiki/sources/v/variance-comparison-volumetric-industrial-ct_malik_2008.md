@@ -37,5 +37,7 @@ Malik, M.M.; Heinzl, C.; Groeller, M.E. (2008). Variance Comparison for Volumetr
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Registration (stage L)](../../stages/L-registration.md)
+- [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

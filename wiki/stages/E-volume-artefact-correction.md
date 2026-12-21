@@ -176,6 +176,7 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 - [Glossary: P](../glossary/p.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
+- [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Reconstruction (stage D)](D-reconstruction.md)

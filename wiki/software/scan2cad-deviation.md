@@ -20,5 +20,5 @@ small Gradio demo that aligns an as-built point cloud to a CAD mesh by an SVD-ba
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

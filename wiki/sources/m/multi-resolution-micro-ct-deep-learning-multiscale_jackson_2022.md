@@ -37,5 +37,6 @@ Jackson, S.J.; Niu, Y.; Manoorkar, S.; Mostaghimi, P.; Armstrong, R.T. (2022). D
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

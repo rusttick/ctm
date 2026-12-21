@@ -38,4 +38,6 @@ Brossard, M.; Bonnabel, S.; Barrau, A. (2020). A New Approach to 3D ICP Covarian
 ## Referenced by
 
 - [Estimating Motion Uncertainty with Bayesian ICP. arXiv:2004.07973 (ICRA 2020)](../b/bayesian-icp-motion-uncertainty_maken_2020.md)
+- [Glossary: C](../../glossary/c.md)
+- [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

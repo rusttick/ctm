@@ -29,6 +29,7 @@ Python package for model-based iterative reconstruction (MBIR) of cone-beam CT d
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

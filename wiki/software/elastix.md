@@ -21,5 +21,5 @@ ITK-based toolbox for rigid and non-rigid intensity-based registration of images
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

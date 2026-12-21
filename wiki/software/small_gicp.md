@@ -21,5 +21,5 @@ header-only C++17 library with Python bindings: parallel ICP, point-to-plane ICP
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

@@ -37,5 +37,10 @@ Myronenko, A.; Song, X. (2010). Point Set Registration: Coherent Point Drift. IE
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: N](../../glossary/n.md)
+- [Point-set registration: ICP and global methods](../../stages/point-set-registration.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

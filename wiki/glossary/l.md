@@ -2,6 +2,15 @@
 
 # Glossary: L
 
+### Leave-one-out cross-validation
+
+*Also: leave-one-out*
+
+Estimating an error by leaving out each data point in turn, fitting with the others and checking the point left out. (general definition)
+For point-based registration it underestimated the error in simulations. [Potier et al. 2021](../sources/r/registration-error-estimation-framework-correlative_potier_2021.md)
+
+Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
 ### Level set
 
 *Also: zero level set; level-set method; Chan-Vese*

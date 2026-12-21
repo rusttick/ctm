@@ -72,6 +72,15 @@ For a polychromatic beam the relation between this value and thickness is not li
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
+### Best-fit alignment
+
+*Also: best fit; best-fit; best-fit registration; Best-Fit-Ausrichtung*
+
+Aligning measured data to the CAD model by minimising the distances between all measured points and the nominal surface, rather than through datum features. (general definition)
+The research found no source that compares best-fit with datum-based alignment on CT data.
+
+Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+
 ### Bhattacharyya coefficient
 
 *Also: Bhattacharyya*
@@ -116,6 +125,14 @@ Deconvolution in which the blur kernel is not known beforehand and is estimated 
 It has been used for a scatter kernel in projections and for the 3D point spread function of a volume. [Xie & Yan 2016](../sources/s/scatter-correction-regularized-deconvolution-cbct_xie_2016.md) [Song et al. 2022](../sources/v/volume-deconvolution-measured-psf-ct-calcification_song_2022.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Branch and bound
+
+*Also: branch-and-bound*
+
+In Go-ICP, a search that splits the space of rotations and translations into ever smaller cubes and discards every cube whose error bound shows it cannot hold the best alignment. [Yang et al. 2016](../sources/g/go-icp-global-optimal-registration_yang_2016.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
 
 ### Bundle adjustment
 

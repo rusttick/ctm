@@ -10,10 +10,13 @@ Not yet written.
 
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+- [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+- [Registration (stage L)](../stages/L-registration.md)
 - [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)
 - [Surface determination (stage I)](../stages/I-surface-determination.md)

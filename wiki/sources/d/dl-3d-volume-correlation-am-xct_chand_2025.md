@@ -38,5 +38,7 @@ Chand, K.; Fritsch, T.; Hejazi, B.; Poka, K.; Bruno, G. (2025). Deep Learning ba
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: N](../../glossary/n.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

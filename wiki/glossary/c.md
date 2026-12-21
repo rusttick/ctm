@@ -2,6 +2,14 @@
 
 # Glossary: C
 
+### CAD model
+
+*Also: CAD; CAD nominal; nominal model; nominal geometry*
+
+The designed geometry of a part, made in computer-aided design (CAD) software; measured data are aligned to it and compared with it. (general definition)
+
+Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
+
 ### Canny edge detector
 
 *Also: Canny*
@@ -20,6 +28,15 @@ Open tools find it from image sharpness or cross-correlation. [CIL](../software/
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 
+### Certifiable registration
+
+*Also: certifiable; certifiable algorithm; optimality certificate*
+
+A registration method that, besides its result, can check whether the result is the global optimum, or bound its error.
+TEASER does this for registration from correspondences, given a bound on the noise of the correct ones; the check may fail when noise is large. [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
+
 ### Chamfer distance
 
 *Also: Chamfer*
@@ -28,6 +45,15 @@ A distance between two point sets: the mean distance from each point to the near
 A survey of point-cloud denoising uses it to score results. [Wang et al. 2025](../sources/d/deep-learning-point-cloud-denoising-survey_wang_2025.md)
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### Coherent point drift
+
+*Also: CPD*
+
+A probabilistic point-set registration: the points of one set are the centres of a Gaussian mixture fitted to the other set, with an extra uniform term for outliers.
+It needs no explicit point pairs, and has rigid, affine and non-rigid forms. [Myronenko & Song 2010](../sources/c/coherent-point-drift-registration_myronenko_2010.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
 
 ### Cone beam
 
@@ -73,6 +99,24 @@ An iterative least-squares reconstruction method, shown in the CIL framework pap
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Consensus equilibrium
+
+*Also: multi-agent consensus equilibrium; MACE; conjugate proximal map*
+
+An extension of plug-and-play reconstruction in which several agents, one per data set plus a denoiser that acts as the prior, are brought to one common solution.
+For scans at several poses, each pose's data term is written in a common frame through the pose transform. [Yang et al. 2022](../sources/m/multi-pose-fusion-sparse-view-consensus-equilibrium_yang_2022.md)
+
+Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Constrained least-squares datum fit
+
+*Also: constrained least squares; constrained least-squares fit; constrained L₂; constrained total least squares*
+
+A datum fit: the plane that minimises the squared distances to the measured points while lying entirely outside the material. [Shakarji & Srinivasan 2015](../sources/c/constrained-l2-planar-datum-establishment_shakarji_2015.md)
+It touches the surface like a physical surface plate, and balances like least squares when the surface would rock. [Shakarji & Srinivasan 2016](../sources/c/constrained-total-least-squares-planar-datum_shakarji_2016.md)
+
+Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+
 ### Contrast-to-noise ratio
 
 *Also: CNR*
@@ -103,6 +147,24 @@ Noise whose values in neighbouring pixels or voxels are not independent of each 
 Detector blur correlates the noise of projections, and reconstruction correlates the noise between voxels. [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md) [Hendriksen et al. 2020](../sources/n/noise2inverse-denoising-tomography_hendriksen_2020.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Correspondence
+
+*Also: correspondences; point correspondence; point correspondences; putative correspondences; data association*
+
+A pairing of a point in one data set with the point it is taken to match in the other.
+ICP re-pairs points in every iteration; global methods often start from pairs proposed by feature descriptors, most of which may be wrong. [Rusinkiewicz & Levoy 2001](../sources/i/icp-variants-efficient_rusinkiewicz_2001.md) [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
+
+Main article: [Registration (stage L)](../stages/L-registration.md)
+
+### Covariance
+
+*Also: covariance matrix; covariances*
+
+A measure of how two uncertain quantities vary together; a covariance matrix holds it for every pair of quantities, with the variances on its diagonal. (general definition)
+For a rigid registration it is a 6 × 6 matrix over three rotations and three translations. [Brossard et al. 2020](../sources/i/icp-covariance-estimation-3d_brossard_2019.md)
+
+Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
 
 ### Cupping
 

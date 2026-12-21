@@ -21,5 +21,5 @@ C++ command-line toolkit on ITK for rigid, affine and deformable (symmetric diff
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->
