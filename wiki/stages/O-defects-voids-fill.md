@@ -111,8 +111,11 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Data quality and limits (stage P)](P-data-quality.md) — the next stage; detectability limits and image quality.
 - [Segmentation (stage J)](J-segmentation.md) and [Learned segmentation](learned-segmentation.md) — segmentation methods in general.
 - [Defects by material and process](../topics/defects-by-material-and-process/README.md) — defect taxonomies and acceptance standards by manufacturing process.
+- [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md) — which acceptance limits are 2D or volumetric, and the quantities CT would have to measure.
+- [Casting defects](../topics/defects-by-material-and-process/casting-defects.md), [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md) and [Composite defects](../topics/defects-by-material-and-process/composite-defects.md) — the processes behind the casting, additive and fibre-composite cases on this page.
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md) — when a detection or examination result needs an uncertainty.
 - [Material and defect coverage](../threads/material-and-defect-coverage.md) — which materials and defect types have CT sources at all.
-- [Reference objects and calibration artefacts](../topics/reference-objects/README.md) — artefacts with calibrated pores and fibres.
+- [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md) — artefacts with calibrated pores and fibres.
 
 ## Sources
 

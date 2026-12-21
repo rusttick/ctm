@@ -22,7 +22,7 @@ This page collects the report clauses the research located, from the CT standard
   - Clause 4.5 splits analysis into feature and defect testing (4.5.2) and dimensional testing (4.5.3).
   - Only front matter and contents were read; the report clause text is paywalled.
 - The CT examination standard ASTM E1570 is recorded by designation, title and edition only [ASTM E1570-19](../../sources/a/astm-e1570-ct-examination_astm_2019.md).
-- CT report clauses of the VDI/VDE 2630 series were not read; that series is on [CT standards and performance verification](../ct-standards-and-verification/README.md).
+- CT report clauses of the VDI/VDE 2630 series were not read; that series is on [The VDI/VDE 2630 guideline series](../ct-standards-and-verification/vdi-vde-2630-series.md).
 
 ## The space NDT report
 

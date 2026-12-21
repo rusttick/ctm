@@ -97,9 +97,11 @@ The full demonstrator is described on [Using certificates automatically](automat
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md)
 - [Digital quality infrastructure](README.md)
 - [Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md)
 - [National standards families that parallel ISO](../../threads/national-standards-families.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [Results data model and records](../../threads/results-and-records.md)
 - [Using certificates automatically](automated-use-of-certificates.md)
 <!-- referenced-by:end -->

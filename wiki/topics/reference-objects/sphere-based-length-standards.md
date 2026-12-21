@@ -143,11 +143,17 @@ This page describes those objects: what they are made of, how they are laid out,
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acceptance and reverification test documents for CT](../ct-standards-and-verification/ct-acceptance-test-documents.md)
 - [Families of reference objects](reference-object-families.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: T](../../glossary/t.md)
 - [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md)
+- [How the CT acceptance test designs differ](../ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [Objects for geometry and voxel-size calibration](geometry-calibration-objects.md)
+- [Penetration limits and voltage selection](../xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 - [Reference objects and calibration artefacts](README.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
+- [Test positions and sensitivity to geometry errors](../ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
+- [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

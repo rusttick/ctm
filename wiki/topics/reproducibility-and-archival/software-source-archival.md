@@ -76,7 +76,7 @@ This page covers a universal archive of public source code, identifiers computed
 
 - A 2016 paper on software citation principles was blocked.
 - Tooling for the source archive was named but not surveyed.
-- How intrinsic identifiers (SWHIDs, content hashes, store paths) and extrinsic ones (DOIs, contextual qualifiers) are combined in one record is open; identifiers in [quality infrastructure](../../glossary/q.md#quality-infrastructure) are on [Digital quality infrastructure](../digital-quality-infrastructure/README.md).
+- How intrinsic identifiers (SWHIDs, content hashes, store paths) and extrinsic ones (DOIs, contextual qualifiers) are combined in one record is open; identifiers in [quality infrastructure](../../glossary/q.md#quality-infrastructure) are on [Identifiers for instruments, artefacts and documents](../digital-quality-infrastructure/identifiers-for-instruments-and-documents.md).
 
 ## See also
 

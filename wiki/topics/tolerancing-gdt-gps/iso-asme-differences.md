@@ -116,6 +116,7 @@ A full-text comparison against Y14.5-2018 adds case-by-case differences [Humienn
 ## Referenced by
 
 - [ASME Y14.5 and the American standards line](asme-y14-5-system.md)
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
 - [Geometrical tolerances and their modifiers](geometrical-tolerances-and-modifiers.md)
 - [National dialects: Europe and the Americas](national-dialects-europe-and-americas.md)
 - [National dialects: Japan, China and Korea](national-dialects-asia.md)

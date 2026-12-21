@@ -114,7 +114,10 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md) — the parent stage page.
 - [Fitting geometric elements](fitting-geometric-elements.md) — the fits behind size and form values.
 - [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md) — tolerancing dialects and CAD inputs across the pipeline.
-- [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md) — decision rules for conformity.
+- [Decision rules and the risk of wrong decisions](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md) — decision rules for conformity.
+- [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md) — deriving one value from a tolerance zone, and the defaults left open.
+- [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md) — profiles, patterns, combined zones and material requirements.
+- [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md) — tolerances when only a mesh of the nominal exists.
 
 ## Sources
 

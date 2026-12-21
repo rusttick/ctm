@@ -70,7 +70,7 @@ The sources describe the physics behind these [metal artefacts](../../glossary/m
 - A calibrated aluminium–titanium hole cube serves as a benchmark for [beam-hardening corrections](../../glossary/b.md#beam-hardening-correction) on dimensional measurands [Reiter et al. 2019](../../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
   - An [empirical cupping correction](../../glossary/e.md#empirical-cupping-correction) cut extreme multi-material length errors by more than a factor of 4.
   - Aluminium and titanium are a moderate pair; steel–plastic and tungsten–plastic were not covered.
-- More [reference objects](../../glossary/r.md#reference-object) are on [Reference objects and calibration artefacts](../reference-objects/README.md).
+- More [reference objects](../../glossary/r.md#reference-object) are on [Artefacts for material influence and multi-material parts](../reference-objects/material-influence-artefacts.md).
 
 ## Phase contrast in laboratory sources
 
@@ -119,7 +119,11 @@ The sources describe the physics behind these [metal artefacts](../../glossary/m
 - [Glass, ceramic and coating defects](../defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
 - [Glossary: G](../../glossary/g.md)
 - [Material and defect coverage](../../threads/material-and-defect-coverage.md)
+- [Multi-material interfaces](../../stages/multi-material-interfaces.md)
+- [Phase-contrast edge effects](../../stages/phase-contrast-edge-effects.md)
 - [Powder metallurgy and sintering defects](../defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 - [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

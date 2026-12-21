@@ -68,7 +68,7 @@ A dedicated ASME standard and several studies describe how such parts are define
 
 - [Tessellated nominals and tolerances on meshes](tessellated-nominals.md) — mesh formats and tolerances on meshes.
 - [Tolerancing specific to manufacturing processes](../tolerancing-gdt-gps/process-specific-tolerancing.md) — additive lattices and supplemental surfaces in tolerancing.
-- [Defects by material and process](../defects-by-material-and-process/README.md) — AM defects that CT looks for.
+- [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md) — AM defects that CT looks for.
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md) — porosity and fill evaluation in the pipeline.
 
 ## Sources

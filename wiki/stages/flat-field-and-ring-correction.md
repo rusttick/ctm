@@ -83,6 +83,9 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
 - [Projection correction (stage B)](B-projection-correction.md) — the parent stage page.
 - [Scatter estimation and correction](scatter-estimation-and-correction.md) — the other projection-side correction with its own sub-page.
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md) — ring removal on the reconstructed volume.
+- [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md) — flat panels, efficiency, glare, cross-talk and lag.
+- [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md) — what raw packages hold, and which data levels each format family carries.
+- [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md) — photon-counting detectors and their energy bins.
 
 ## Sources
 

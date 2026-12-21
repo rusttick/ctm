@@ -66,7 +66,7 @@ At these energies the physics changes: [Compton scattering](../../glossary/c.md#
 ## Gaps and open questions
 
 - High-energy detector efficiency data beyond simulations.
-- [Reference objects](../../glossary/r.md#reference-object) for heavy metals and MeV dimensional CT are few; see [Reference objects and calibration artefacts](../reference-objects/README.md).
+- [Reference objects](../../glossary/r.md#reference-object) for heavy metals and MeV dimensional CT are few; see [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md).
 - No readable source reports dimensional uncertainty for MeV CT.
 
 ## See also
@@ -109,6 +109,7 @@ At these energies the physics changes: [Compton scattering](../../glossary/c.md#
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
 - [Penetration limits and voltage selection](penetration-limits-and-voltage-selection.md)
 - [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)
+- [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 - [Scatter physics](scatter-physics.md)
 - [X-ray detector physics](xray-detector-physics.md)
 - [X-ray physics and material limits](README.md)

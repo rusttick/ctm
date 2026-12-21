@@ -90,7 +90,7 @@ A series of simulation studies, written to support the American and ISO test doc
 - [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md) — the test layouts these studies inform.
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md) — finding and correcting geometry errors.
 - [Scale correction (stage G)](../../stages/G-scale-correction.md) — correcting the scale error that Z-position errors cause.
-- [Reference objects and calibration artefacts](../reference-objects/README.md) — the sphere objects themselves.
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../reference-objects/sphere-based-length-standards.md) — the sphere objects themselves.
 
 ## Sources
 
@@ -113,10 +113,12 @@ A series of simulation studies, written to support the American and ISO test doc
 
 - [CT standards and performance verification](README.md)
 - [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md)
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: S](../../glossary/s.md)
 - [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [Objects for geometry and voxel-size calibration](../reference-objects/geometry-calibration-objects.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 - [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

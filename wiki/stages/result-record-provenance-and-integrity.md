@@ -87,8 +87,12 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
 
 - [Results data model (stage S)](S-results-data-model.md) — the parent page: what a record holds.
 - [Formats for result records](result-record-formats.md) — formats that carry the record.
-- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md) — archival, packaging and reproducible computation.
-- [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md) — certificates, identifiers and signing in quality infrastructure.
+- [Provenance models](../topics/reproducibility-and-archival/provenance-models.md) — the W3C PROV family, and why- and where-provenance.
+- [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md) — data-integrity rules, archive and true copies for measurement records.
+- [Keeping the evidential value of archived records](../topics/reproducibility-and-archival/evidential-value-over-time.md) — re-time-stamping and evidence records for archived records.
+- [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md) — signatures, seals and time stamps for quality documents.
+- [Identifiers for instruments, artefacts and documents](../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md) — identifiers of instruments, artefacts and documents.
+- [Electronic records, signatures and data integrity](../topics/report-formats/electronic-records-and-data-integrity.md) — electronic records, signatures and data integrity in reporting.
 
 ## Sources
 

@@ -121,7 +121,11 @@ The GUM supplements propagate whole distributions by Monte Carlo and extend the 
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: T](../../glossary/t.md)
 - [Measurement uncertainty and conformity](README.md)
+- [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md)
 - [Simulation, virtual instruments and software validation](simulation-and-virtual-experiments.md)
+- [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 - [The GUM and measurement models](gum-and-measurement-models.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [Uncertainty from pixels, voxels and quantisation](discretisation-and-quantisation-uncertainty.md)
 <!-- referenced-by:end -->

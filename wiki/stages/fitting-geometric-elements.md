@@ -96,6 +96,8 @@ The rule used for that fit — least squares, minimum zone, inscribed or circums
 - [Reference data and testing of fitting software](fitting-software-reference-data.md) — how fitting software is tested, and how industrial software fared.
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md) — constrained least-squares fits of datum planes.
 - [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md) — using fitted features to judge tolerances.
+- [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md) — kinds of size, and the envelope against independency.
+- [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md) — the GPS operator model, features and characteristics.
 
 ## Sources
 

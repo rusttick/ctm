@@ -71,7 +71,8 @@ Aligning CT data through these datums, instead of by a [best-fit alignment](../g
 ## See also
 
 - [Registration (stage L)](L-registration.md) — the parent stage page.
-- [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md) — ISO and ASME tolerancing dialects.
+- [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md) — datum systems in ISO and ASME, and how the fit changes the frame.
+- [Differences between ISO GPS and ASME Y14.5](../topics/tolerancing-gdt-gps/iso-asme-differences.md) — where the ISO and ASME dialects differ.
 - [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md) — datums and alignment across the pipeline.
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md) — evaluating tolerances in the datum frame.
 

@@ -117,6 +117,7 @@ This page sets the computing senses beside the measurement sense, so that a clai
 ## Referenced by
 
 - [Glossary: R](../../glossary/r.md)
+- [Metrology vocabulary and basic concepts](../uncertainty-and-conformity/metrology-vocabulary.md)
 - [Non-determinism in GPUs and learned components](gpu-and-machine-learning-non-determinism.md)
 - [Reproducibility and archival](README.md)
 - [Reproducible builds](reproducible-builds.md)

@@ -74,6 +74,7 @@ This is the raw material for carrying segmentation doubt into later measurements
 - [Uncertainty of the surface position](surface-position-uncertainty.md) — uncertainty of the surface position from voxel distributions.
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — how uncertainty is carried from scan to result, and where it stops.
 - [Uncertainty (stage Q)](Q-uncertainty.md) — uncertainty evaluation as a stage.
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md) — uncertainty for nominal properties and for learned stages.
 
 ## Sources
 

@@ -82,6 +82,9 @@ CT can measure both over the whole part, but each has several definitions, and t
 - [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md) — the deviations that warpage metrics summarise.
 - [Segmentation (stage J)](J-segmentation.md) — the binary volumes that local thickness needs.
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md) — porosity and other interior measures from the same tools.
+- [Tolerancing specific to manufacturing processes](../topics/tolerancing-gdt-gps/process-specific-tolerancing.md) — tolerancing for castings, mouldings and other processes, where wall thickness recurs.
+- [Polymer and elastomer moulding defects](../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md) — warpage and other moulding defects.
+- [Sheet forming and machining defects](../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md) — springback modes of formed sheet parts.
 
 ## Sources
 

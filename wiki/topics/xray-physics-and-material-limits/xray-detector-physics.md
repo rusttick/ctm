@@ -113,6 +113,7 @@ How efficiently it absorbs each energy, how far signal spreads between pixels, h
 ## Referenced by
 
 - [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md)
+- [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
 - [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: C](../../glossary/c.md)
@@ -122,6 +123,7 @@ How efficiently it absorbs each energy, how far signal spreads between pixels, h
 - [Glossary: Q](../../glossary/q.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
 - [Photon statistics, noise and photon starvation](photon-statistics-and-noise.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [Scatter physics](scatter-physics.md)
 - [Simulation tools for X-ray physics](xray-simulation-tools.md)
 - [X-ray physics and material limits](README.md)

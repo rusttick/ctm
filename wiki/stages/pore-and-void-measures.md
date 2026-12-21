@@ -81,7 +81,7 @@ These numbers depend on how each is defined and on the threshold and [voxel size
 - No source quantifies the uncertainty of pore volume, equivalent diameter, sphericity or distance to the wall against threshold, voxel size and noise for engineering materials.
   Searches returned only biomedical and rock studies, which were not included.
 - The guideline leaves the rules for the distance to the surface and the pore gap to agreement.
-- Many [reference objects](../glossary/r.md#reference-object) for porosity sit on [Reference objects and calibration artefacts](../topics/reference-objects/README.md); several Chinese papers here were read as abstracts only.
+- Many [reference objects](../glossary/r.md#reference-object) for porosity sit on [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md); several Chinese papers here were read as abstracts only.
 
 ## See also
 
@@ -89,6 +89,9 @@ These numbers depend on how each is defined and on the threshold and [voxel size
 - [Defect detection and segmentation](defect-detection-and-segmentation.md) — how the defects are found first.
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md) — how these measures enter acceptance and fatigue models.
 - [Wall thickness and warpage](wall-thickness-and-warpage.md) — the same local-thickness tools applied to walls.
+- [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md) — closed calottes, etched and printed pores and other porosity references.
+- [Casting defects](../topics/defects-by-material-and-process/casting-defects.md) — casting porosity guidelines and graded images.
+- [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md) — the quantities volumetric acceptance would need CT to measure.
 
 ## Sources
 

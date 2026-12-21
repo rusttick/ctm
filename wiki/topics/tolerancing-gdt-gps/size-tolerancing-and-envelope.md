@@ -127,6 +127,7 @@ Which size is meant, and whether the [envelope requirement](../../glossary/e.md#
 ## Referenced by
 
 - [Differences between ISO GPS and ASME Y14.5](iso-asme-differences.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
 - [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md)
 - [General tolerances](general-tolerances.md)
 - [Geometrical tolerances and their modifiers](geometrical-tolerances-and-modifiers.md)

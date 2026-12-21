@@ -87,7 +87,7 @@ Its annex for inspection bodies asks for:
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md) — provenance models, time stamps, hash chains and ledgers.
 - [Digital certificates and reports as outputs](digital-certificates-and-reports.md) — signed machine-readable certificates and reports.
 - [Archiving CT data](../ct-data-formats/ct-data-archival.md) — archiving CT data.
-- [Reproducibility and archival](../reproducibility-and-archival/README.md) — reproducibility and long-term archival.
+- [Archiving quality and measurement records](../reproducibility-and-archival/quality-and-measurement-record-archiving.md) — data-integrity rules, archive and true copies for measurement records.
 
 ## Sources
 
@@ -129,6 +129,7 @@ Its annex for inspection bodies asks for:
 - [Glossary: Q](../../glossary/q.md)
 - [Glossary: R](../../glossary/r.md)
 - [National report conventions](national-report-conventions.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Record and document requirements by sector](sector-record-requirements.md)
 - [Report and output formats](README.md)

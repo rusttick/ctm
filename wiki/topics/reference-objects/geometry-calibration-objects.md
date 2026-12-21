@@ -115,7 +115,9 @@ This page describes those objects; the methods that use them are on [Geometry ca
 ## Referenced by
 
 - [Families of reference objects](reference-object-families.md)
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 - [Glossary: C](../../glossary/c.md)
 - [Reference objects and calibration artefacts](README.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 - [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](sphere-based-length-standards.md)
 <!-- referenced-by:end -->

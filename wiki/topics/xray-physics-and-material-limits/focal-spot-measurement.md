@@ -83,7 +83,7 @@ Older standards cover spots down to a few micrometres; newer drafts, a European 
   - a 0.1 mm slit scanned across the beam gave 2.10 mm with a maximum deviation of ±0.95 %, consistent with the 2.02 mm implied by CT resolution of a 9 MeV system.
 - A French thesis measured a linac spot of about 390 µm FWHM with a scanning 10 µm tungsten slit and an ionisation chamber [Maulin 2022](../../sources/h/high-energy-high-resolution-imaging-system_maulin_2022.md).
 - A curved-edge copper test body gives the linac spot from the MTF [Ewert et al. 2022a](../../sources/d/duplex-plate-iqi-high-energy-radiography_ewert_2022.md).
-- Test bodies for spot and resolution are also catalogued on [Reference objects and calibration artefacts](../reference-objects/README.md).
+- Test bodies for spot and resolution are also catalogued on [Objects for resolution, image quality and the focal spot](../reference-objects/resolution-and-image-quality-objects.md).
 
 ## Gaps and open questions
 
@@ -95,7 +95,7 @@ Older standards cover spots down to a few micrometres; newer drafts, a European 
 
 - [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md) — what the spot does to images and how it drifts.
 - [Image quality and resolution verification](../ct-standards-and-verification/ct-image-quality-verification.md) — resolution tests that include the spot.
-- [Reference objects and calibration artefacts](../reference-objects/README.md) — the test bodies used.
+- [Objects for resolution, image quality and the focal spot](../reference-objects/resolution-and-image-quality-objects.md) — the test bodies used.
 - [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md) — edge-based resolution measurement in the volume.
 
 ## Sources
@@ -128,6 +128,7 @@ Older standards cover spots down to a few micrometres; newer drafts, a European 
 - [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md)
 - [Glossary: S](../../glossary/s.md)
 - [High-energy (MeV) CT](high-energy-mev-ct.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
 - [Objects for resolution, image quality and the focal spot](../reference-objects/resolution-and-image-quality-objects.md)
 - [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)
 - [X-ray physics and material limits](README.md)

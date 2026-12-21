@@ -104,7 +104,10 @@ This page gathers the corrections that model this error with the help of a first
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md) — the parent stage page.
 - [Projection correction (stage B)](B-projection-correction.md) — linearisation and spectrum estimation on the projections.
 - [Surface determination (stage I)](I-surface-determination.md) — how [beam-hardening correction](../glossary/b.md#beam-hardening-correction) shifts the measured edge.
-- [Reference objects and calibration artefacts](../topics/reference-objects/README.md) — the multi-material hole cube and other artefacts.
+- [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md) — the multi-material hole cube and other artefacts for material influence.
+- [Beam hardening: physics and artefacts](../topics/xray-physics-and-material-limits/beam-hardening-physics.md) — why polychromatic data are nonlinear, and the artefacts this causes.
+- [Estimating the effective spectrum from tube data and transmission measurements](../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md) — estimating the effective spectrum that model-based corrections need.
+- [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md) — the public attenuation tables and their accuracy.
 - [Material and defect coverage](../threads/material-and-defect-coverage.md) — material classes against what the research holds.
 
 ## Sources

@@ -84,7 +84,9 @@ Two kinds of method exist: texture methods that read an average direction from t
 
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md) — the parent stage page.
 - [Wall thickness and warpage](wall-thickness-and-warpage.md) — warpage of fibre-composite parts.
-- [Reference objects and calibration artefacts](../topics/reference-objects/README.md) — reference objects for fibres and pores.
+- [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md) — reference objects for fibres and pores.
+- [Composite defects](../topics/defects-by-material-and-process/composite-defects.md) — fibre-path defects and voids in composites.
+- [Polymer and elastomer moulding defects](../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md) — defects of injection-moulded thermoplastics.
 
 ## Sources
 

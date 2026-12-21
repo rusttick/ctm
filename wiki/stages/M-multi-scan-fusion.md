@@ -113,6 +113,8 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md) — other routes against metal artefacts.
 - [Multi-material interfaces](multi-material-interfaces.md) — dual-energy fusion for parts made of several materials.
 - [Uncertainty (stage Q)](Q-uncertainty.md) — how fused results would enter an uncertainty statement.
+- [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md) — statistics for comparing and combining results of several measurements.
+- [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md) — dual energy and photon counting, the physics behind scans at several energies.
 
 ## Sources
 

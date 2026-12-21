@@ -95,13 +95,19 @@ The general metrology record holds the beginnings of a vocabulary and a practice
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: N](../../glossary/n.md)
 - [Glossary: O](../../glossary/o.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
+- [Learned segmentation](../../stages/learned-segmentation.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)
 - [National adoptions and guidance on uncertainty and conformity](national-uncertainty-and-conformity-guidance.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
 - [Traceability and the calibration hierarchy](traceability-and-calibration-hierarchy.md)
 - [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
+- [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

@@ -113,7 +113,10 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
 
 - [Geometry calibration (stage C)](C-geometry-calibration.md) — calibrating the geometry from projections, when D0 is available.
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md) — scale correction inside [acceptance tests](../glossary/a.md#acceptance-test) and uncertainty routes.
-- [Reference objects and calibration artefacts](../topics/reference-objects/README.md) — sphere, grid and length artefacts.
+- [Objects for geometry and voxel-size calibration](../topics/reference-objects/geometry-calibration-objects.md) — hole-grid plates and multi-sphere standards for geometry and voxel-size calibration.
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../topics/reference-objects/sphere-based-length-standards.md) — ball bars, ball plates and other sphere arrangements with calibrated lengths.
+- [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md) — which spacing a file calls the voxel size.
+- [Test positions and sensitivity to geometry errors](../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md) — how scale and other geometry errors show up in length tests.
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md) — routes that correct scale with simple calibrated standards.
 - [Scan planning (stage A)](A-scan-planning.md) — set-up choices that affect the scale.
 

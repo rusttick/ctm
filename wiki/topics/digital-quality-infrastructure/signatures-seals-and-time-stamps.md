@@ -143,6 +143,9 @@ The W3C recommendation defines the signature used inside certificate, reference-
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: V](../../glossary/v.md)
 - [Glossary: X](../../glossary/x.md)
+- [Keeping the evidential value of archived records](../reproducibility-and-archival/evidential-value-over-time.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
+- [Software supply-chain attestation](../reproducibility-and-archival/supply-chain-attestation.md)
 - [Topics](../README.md)
 <!-- referenced-by:end -->

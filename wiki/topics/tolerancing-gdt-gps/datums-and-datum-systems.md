@@ -113,11 +113,13 @@ The standards say how a datum is specified, the literature shows that the fittin
 ## Referenced by
 
 - [ASME Y14.5 and the American standards line](asme-y14-5-system.md)
+- [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
 - [Differences between ISO GPS and ASME Y14.5](iso-asme-differences.md)
 - [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md)
 - [Geometrical tolerances and their modifiers](geometrical-tolerances-and-modifiers.md)
 - [Glossary: D](../../glossary/d.md)
 - [National dialects: Europe and the Americas](national-dialects-europe-and-americas.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 - [The measurand and verification of tolerances](tolerance-measurand-and-verification.md)
 - [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Tolerancing: GD&T and GPS](README.md)

@@ -91,7 +91,7 @@ The sources give radiographic voltage charts, one CT table, a density-based rule
 - [Scan planning (stage A)](../../stages/A-scan-planning.md) — choosing voltage, filter and pose.
 - [Material limits and measurement confidence](material-limits-and-confidence.md) — what these limits mean for confidence in results.
 - [Acceptance and reverification test documents for CT](../ct-standards-and-verification/ct-acceptance-test-documents.md) — material classes and penetration length in CT acceptance tests.
-- [Reference objects and calibration artefacts](../reference-objects/README.md) — test bodies with obstructive bodies that raise penetration length.
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../reference-objects/sphere-based-length-standards.md) — test bodies with obstructive bodies that raise penetration length.
 
 ## Sources
 
@@ -127,6 +127,7 @@ The sources give radiographic voltage charts, one CT table, a density-based rule
 
 - [Artefacts for material influence and multi-material parts](../reference-objects/material-influence-artefacts.md)
 - [Beam hardening: physics and artefacts](beam-hardening-physics.md)
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md)
 - [High-energy (MeV) CT](high-energy-mev-ct.md)
 - [Material and defect coverage](../../threads/material-and-defect-coverage.md)
@@ -134,6 +135,7 @@ The sources give radiographic voltage charts, one CT table, a density-based rule
 - [Metal and multi-material effects](metal-and-multi-material-effects.md)
 - [Photon statistics, noise and photon starvation](photon-statistics-and-noise.md)
 - [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [Two-dimensional and volumetric acceptance](../defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

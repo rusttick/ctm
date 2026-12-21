@@ -111,7 +111,7 @@ This page goes through the defect types and says, for each, which of the three t
 
 - [Material and defect coverage](material-and-defect-coverage.md) — the material classes.
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md) — the stage page.
-- [Defects by material and process](../topics/defects-by-material-and-process/README.md) — taxonomies and acceptance by process.
+- [Defects by material and process](../topics/defects-by-material-and-process/README.md) and [Taxonomy and acceptance layers](../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md) — taxonomies and acceptance by process.
 - [National standards families that parallel ISO](national-standards-families.md) — national defect schemes among the other national families.
 
 ## Sources

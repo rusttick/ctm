@@ -120,6 +120,8 @@ This page lists where such differences come from, what they did to imaging pipel
 - [Glossary: R](../../glossary/r.md)
 - [Non-determinism in GPUs and learned components](gpu-and-machine-learning-non-determinism.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
+- [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md)
 - [Reproducibility and archival](README.md)
 - [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

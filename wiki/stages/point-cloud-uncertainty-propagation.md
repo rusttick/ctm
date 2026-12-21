@@ -75,6 +75,9 @@ For coordinate measurements it starts from the [covariance](../glossary/c.md#cov
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md) — method A, the measured counterpart.
 - [Fitting geometric elements](fitting-geometric-elements.md) — the fits whose parameters these matrices describe.
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — where this sits in the whole chain.
+- [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md) — the GUM method and building measurement models.
+- [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md) — Monte Carlo and multivariate propagation.
+- [Task-specific uncertainty in coordinate measurement](../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md) — task-specific uncertainty and research on CMM uncertainty.
 
 ## Sources
 

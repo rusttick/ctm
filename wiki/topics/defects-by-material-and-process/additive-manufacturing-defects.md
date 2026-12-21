@@ -124,9 +124,13 @@ Recorded by designation, title and edition only:
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing data and build records](../report-formats/additive-manufacturing-data-records.md)
 - [Composite defects](composite-defects.md)
+- [CT standards for additive manufacturing](../ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 - [Defect criticality and fitness for purpose](defect-criticality-and-fitness-for-purpose.md)
+- [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
 - [Defects by material and process](README.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glass, ceramic and coating defects](glass-ceramic-and-coating-defects.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: D](../../glossary/d.md)
@@ -134,4 +138,6 @@ Recorded by designation, title and edition only:
 - [Glossary: M](../../glossary/m.md)
 - [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Powder metallurgy and sintering defects](powder-metallurgy-and-sintering-defects.md)
+- [Process validation and qualification](../first-article-inspection/process-validation-and-qualification.md)
+- [Product definition for additive manufacturing](../cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
 <!-- referenced-by:end -->

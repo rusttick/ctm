@@ -18,7 +18,7 @@ Most are joint ISO/ASTM or ASTM documents held by designation only, or still in 
 
 - [ASTM E3166](../../sources/a/astm-e3166-nde-metal-am-parts_astm_2020.md) Standard Guide for Nondestructive Examination of Metal Additively Manufactured Aerospace Parts After Build; edition 2020 as cited, developed as work item WK47031; current edition not verified.
 - [ISO/ASTM TR 52905:2023](../../sources/i/iso-astm-tr-52905-am-defect-detection_iso_2023.md) Additive manufacturing of metals — [Non-destructive testing](../../glossary/n.md#non-destructive-testing) and evaluation — Defect detection in parts; first edition, June 2023.
-  - Defect classes of additive processes are on [Defects by material and process](../defects-by-material-and-process/README.md).
+  - Defect classes of additive processes are on [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md).
 - Four further joint ISO/ASTM documents were seen by designation only. Their subjects:
   - test artefacts for the geometric capability of additive systems;
   - post-processing, inspection and testing of powder-bed parts;
@@ -62,7 +62,7 @@ Most are joint ISO/ASTM or ASTM documents held by designation only, or still in 
 
 ## See also
 
-- [Defects by material and process](../defects-by-material-and-process/README.md) — the defects these documents are meant to find.
+- [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md) — the defects these documents are meant to find.
 - [Pore and void measures](../../stages/pore-and-void-measures.md) — measuring pores in CT data.
 - [NDT standards for CT systems](ndt-ct-standards.md) — the general CT standards.
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md) — acceptance of defects found by CT.

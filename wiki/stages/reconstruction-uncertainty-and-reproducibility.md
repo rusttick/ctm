@@ -80,7 +80,9 @@ A second question is whether the same data and software give the same volume on 
 - [Geometry calibration (stage C)](C-geometry-calibration.md) — where the geometry parameters and their uncertainty come from.
 - [Uncertainty of the surface position](surface-position-uncertainty.md) — what happens to per-voxel spreads at the surface.
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — the uncertainty thread across all stages.
-- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md) — reproducibility of computations and records.
+- [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md) — why the same code gives different numbers on other platforms.
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md) — non-determinism on GPUs and in learned components, and GPU-dependent CT tools.
+- [Accepting a re-run](../topics/reproducibility-and-archival/accepting-a-re-run.md) — criteria for accepting a re-run, including voxel-wise stability tests.
 
 ## Sources
 

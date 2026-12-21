@@ -82,7 +82,7 @@ For CT it tells which [defects](../glossary/d.md#defect) a scan can be trusted t
   - It is meant for POD and pore-sizing studies; CT measurements of it are future work.
 - A test block placed in the region of interest showed smaller detectable defects at higher magnification and less eccentric placement (abstract only) [Meng & Xiao 2024](../sources/a/am-microdefect-ct-sensitivity-test-block_meng_2024.md).
 - In test blocks for aviation parts, through holes were easier to detect than blind holes; holes near the centre suffered from [ring artefacts](../glossary/r.md#ring-artefact) (abstract only) [Cong et al. 2024](../sources/a/aviation-slm-reference-test-blocks-ct_cong_2024.md).
-- More [reference defects](../glossary/r.md#reference-defect) are on [Reference objects and calibration artefacts](../topics/reference-objects/README.md).
+- More [reference defects](../glossary/r.md#reference-defect) are on [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md).
 
 ## Use in standards
 
@@ -102,6 +102,9 @@ For CT it tells which [defects](../glossary/d.md#defect) a scan can be trusted t
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md) — the parent stage page.
 - [Data quality and limits (stage P)](P-data-quality.md) — image quality and detectability as data-quality indicators.
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md) — measurement uncertainty and decision rules, the counterpart for measured values.
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md) — detection uncertainty, and when a test needs an uncertainty at all.
+- [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md) — detail detection sensitivity and image-quality tests in standards.
+- [Defect criticality and fitness for purpose](../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md) — production quality against fitness for purpose, and fracture-mechanics rules.
 
 ## Sources
 

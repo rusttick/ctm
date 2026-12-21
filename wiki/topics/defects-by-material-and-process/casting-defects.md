@@ -133,7 +133,9 @@ This page covers the taxonomies, the acceptance documents and the defect types t
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
 - [Defects by material and process](README.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Forging, rolling and extrusion defects](forging-rolling-and-extrusion-defects.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: C](../../glossary/c.md)
@@ -146,5 +148,6 @@ This page covers the taxonomies, the acceptance documents and the defect types t
 - [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [National defect schemes and crosswalks](national-defect-schemes-and-crosswalks.md)
 - [National standards families that parallel ISO](../../threads/national-standards-families.md)
+- [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [Two-dimensional and volumetric acceptance](two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

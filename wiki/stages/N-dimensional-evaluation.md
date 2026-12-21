@@ -118,6 +118,9 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md) — the ISO and ASME tolerancing standards themselves.
 - [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md) — how tolerances and CAD nominals enter the pipeline.
 - [Uncertainty (stage Q)](Q-uncertainty.md) and [Results data model (stage S)](S-results-data-model.md) — uncertainty of the results and how they are recorded.
+- [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md) — what a tolerance asks to be measured, and the choices of fit, filter and sampling left open.
+- [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md) — the GPS operator model, features and characteristics.
+- [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md) — how measured values are recorded in first article inspection.
 
 ## Sources
 

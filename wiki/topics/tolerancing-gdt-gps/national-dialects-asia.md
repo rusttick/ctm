@@ -96,7 +96,7 @@ A drawing from these countries must be read against the national edition it cite
 
 - [National dialects: Europe and the Americas](national-dialects-europe-and-americas.md) — the other national dialects.
 - [National first article regimes](../first-article-inspection/fai-national-regimes.md) — first article practice in the same countries.
-- [CAD and PMI inputs](../cad-and-pmi-inputs/README.md) — 3D annotation standards such as ISO 16792.
+- [Standards for authoring and delivering model-based definitions](../cad-and-pmi-inputs/mbd-practice-standards.md) — 3D annotation standards such as ISO 16792.
 
 ## Sources
 

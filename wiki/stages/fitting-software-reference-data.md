@@ -86,7 +86,8 @@ Fitting software can return a wrong diameter or [form error](../glossary/f.md#fo
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md) — the parent stage page.
 - [Fitting geometric elements](fitting-geometric-elements.md) — the fitting algorithms being tested.
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md) — verification of the whole CT measurement chain.
-- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md) — the ISO 10360 family and CT acceptance tests.
+- [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md) — the CT acceptance tests of the ISO 10360 family and their counterparts.
+- [Simulation, virtual instruments and software validation](../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md) — requirements for simulation software, and validating measurement software.
 
 ## Sources
 

@@ -26,7 +26,7 @@ US defence is piloting first-article data delivered as structured model data ins
 - A defence prime accepts [ballooning](../../glossary/b.md#ballooned-drawing) or sheet and zone references [Lockheed Martin Missiles and Fire Control 2026](../../sources/m/mfc-quality-fai-guidebook_lockheed_2024.md).
   - Models supplied by the customer are used at the stated revision; a "reference model" is not used for manufacture or acceptance.
 - Another prime requires CMM reports for model-defined parts to show the points inspected, the tolerances and the actual values [Textron Systems 2018](../../sources/s/supplier-fai-instruction-qa-sp52_textron_2018.md).
-- How semantic and presentation [PMI](../../glossary/p.md#pmi) carry tolerances in models is on [CAD and PMI inputs](../cad-and-pmi-inputs/README.md).
+- How semantic and presentation [PMI](../../glossary/p.md#pmi) carry tolerances in models is on [Semantic and presentation PMI](../cad-and-pmi-inputs/semantic-and-presentation-pmi.md).
 
 ## The US defence model-based quality pilot
 
@@ -58,13 +58,13 @@ US defence is piloting first-article data delivered as structured model data ins
 ## Gaps and open questions
 
 - The status of the defence data item after 2024; no public data item number for model-based FAI was found.
-- How the FAI forms map onto QIF results is recorded with report formats, not here; see [Report and output formats](../report-formats/README.md).
+- How the FAI forms map onto QIF results is recorded with report formats, not here; see [QIF results and statistics](../report-formats/qif-results-and-statistics.md).
 - Whether automated or volumetric reports, such as CT [nominal–actual comparisons](../../glossary/n.md#nominalactual-comparison), are accepted as FAI evidence.
 
 ## See also
 
 - [Formats for result records](../../stages/result-record-formats.md) — QIF results and the human-readable forms side by side.
-- [CAD and PMI inputs](../cad-and-pmi-inputs/README.md) — where characteristics are defined in the model.
+- [Characteristic lists and DMIS](../cad-and-pmi-inputs/characteristic-lists-and-dmis.md) — where characteristics are defined in the model.
 - [Measuring and recording results in first article inspection](fai-measurement-and-results.md) — rules for automated and CMM results.
 - [Digital quality infrastructure](../digital-quality-infrastructure/README.md) — identifiers and certificates for digital records.
 

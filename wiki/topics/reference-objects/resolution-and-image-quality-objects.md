@@ -116,9 +116,15 @@ This page describes those objects; the methods and figures of merit are on [Meas
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Families of reference objects](reference-object-families.md)
+- [Focal spot, geometric unsharpness and source stability](../xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: H](../../glossary/h.md)
+- [Image quality and resolution verification](../ct-standards-and-verification/ct-image-quality-verification.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
+- [Measuring the focal spot](../xray-physics-and-material-limits/focal-spot-measurement.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 - [Reference objects and calibration artefacts](README.md)
 - [Reference objects for high-energy CT and dense parts](high-energy-and-dense-part-artefacts.md)
 <!-- referenced-by:end -->

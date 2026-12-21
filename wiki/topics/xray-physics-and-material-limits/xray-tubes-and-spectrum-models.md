@@ -137,6 +137,7 @@ Knowing that spread, the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum), i
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: H](../../glossary/h.md)
 - [Glossary: I](../../glossary/i.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [Simulation tools for X-ray physics](xray-simulation-tools.md)
 - [X-ray attenuation and interaction data](xray-attenuation-and-interactions.md)
 - [X-ray physics and material limits](README.md)

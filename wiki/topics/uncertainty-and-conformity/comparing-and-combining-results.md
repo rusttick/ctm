@@ -14,7 +14,7 @@ Metrology has formal rules for this from international [key comparisons](../../g
 - A NIST [decision tree](../../glossary/d.md#decision-tree) picks among weighted averages, a weighted median and Bayesian hierarchical models.
 - Inconsistent data need extra assumptions: largest consistent subset, laboratory-effect models, model averaging or enlarged uncertainties.
 - Redundant measurements can also be reconciled under process constraints into one value with smaller uncertainty.
-- In CT, combining scans is the subject of [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md); interlaboratory CT practice is in [CT standards and performance verification](../ct-standards-and-verification/README.md).
+- In CT, combining scans is the subject of [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md); interlaboratory CT practice is in [CT interlaboratory comparisons](../ct-standards-and-verification/ct-interlaboratory-comparisons.md).
 
 ## Comparing two results
 
@@ -76,7 +76,7 @@ Metrology has formal rules for this from international [key comparisons](../../g
 
 - Interlaboratory experiments that estimate [repeatability](../../glossary/r.md#repeatability) and [reproducibility](../../glossary/r.md#reproducibility) follow ISO 5725-2 [ISO 5725 series](../../sources/i/iso-5725-accuracy-trueness-precision_iso.md).
 - [Accreditation](../../glossary/a.md#accreditation) uses [proficiency testing](../../glossary/p.md#proficiency-testing) and other [interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison) to monitor the validity of results [ILAC-P9](../../sources/p/policy-proficiency-testing_ilac_2024.md); scoring statistics, E_n among them, are set in ISO 13528 [ISO 13528:2022](../../sources/i/iso-13528-statistics-proficiency-testing_iso_2022.md).
-- CT interlaboratory comparisons are described in [CT standards and performance verification](../ct-standards-and-verification/README.md).
+- CT interlaboratory comparisons are described on [a page of their own](../ct-standards-and-verification/ct-interlaboratory-comparisons.md).
 
 ## Gaps and open questions
 
@@ -125,7 +125,9 @@ Metrology has formal rules for this from international [key comparisons](../../g
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 - [Proficiency testing and the scoring of comparisons](../ct-standards-and-verification/proficiency-testing-and-scoring.md)
 - [Results from the system software (data level D5)](../../data-levels/D5-system-results.md)
 - [Traceability and the calibration hierarchy](traceability-and-calibration-hierarchy.md)
+- [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

@@ -63,7 +63,7 @@ For dimensional measurement the chain runs from the definition of the metre thro
   - references of the same material and form as the object, or extra budget terms.
 - ISO 14978 sets the calibration responsibilities of supplier and user of GPS measuring equipment [ISO 14978:2018](../../sources/i/iso-14978-gps-measuring-equipment_iso_2018.md).
 - Japanese work calibrates a 3D mechanism with artefacts such as a [ball bar](../../glossary/b.md#ball-bar), to make the mechanism traceable, and carries the parameter [covariance](../../glossary/c.md#covariance) to the uncertainty of measured dimensions [Takamasu et al. 2003–2005](../../sources/a/artifact-calibration-cmm-uncertainty_takamasu_2003.md).
-- The CT side, with [reference objects](../../glossary/r.md#reference-object) and their calibration, is on [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md) and [Reference objects and calibration artefacts](../reference-objects/README.md).
+- The CT side, with [reference objects](../../glossary/r.md#reference-object) and their calibration, is on [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md) and [How reference objects are calibrated](../reference-objects/calibrating-reference-objects.md).
 
 ## Traceability through a conformity statement
 
@@ -85,7 +85,7 @@ For dimensional measurement the chain runs from the definition of the metre thro
 
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md) — calibration and verification of CT systems.
 - [Comparing and combining measurement results](comparing-and-combining-results.md) — key comparisons that support CMCs.
-- [Digital quality infrastructure](../digital-quality-infrastructure/README.md) — digital calibration certificates that carry the chain.
+- [The digital calibration certificate: concept and structure](../digital-quality-infrastructure/dcc-concept-and-structure.md) — digital calibration certificates that carry the chain.
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md) — calibration, verification and traceability in their several senses.
 
 ## Sources
@@ -114,6 +114,7 @@ For dimensional measurement the chain runs from the definition of the metre thro
 
 - [Accreditation in the trust chain](../digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
 - [Accreditation of CT laboratories](../ct-standards-and-verification/accreditation-of-ct-laboratories.md)
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [Comparing and combining measurement results](comparing-and-combining-results.md)
 - [FAIR principles for data, software and measurements](../reproducibility-and-archival/fair-for-data-and-software.md)
 - [Glossary: C](../../glossary/c.md)

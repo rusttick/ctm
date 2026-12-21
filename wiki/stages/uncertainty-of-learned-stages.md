@@ -68,6 +68,8 @@ This page gathers what the research found: requirements from a [national metrolo
 - [Uncertainty (stage Q)](Q-uncertainty.md) — the parent stage page.
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md) and [Learned segmentation](learned-segmentation.md) — the learned stage most often met in CT.
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — how learned stages fit into the whole chain.
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md) — what uncertainty frameworks say about learned stages.
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md) — sources of irreproducibility in learned components.
 
 ## Sources
 

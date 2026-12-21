@@ -147,6 +147,7 @@ This is where [first article inspection](../../glossary/f.md#first-article-inspe
 - [Characteristic lists and DMIS](../cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 - [Digital and model-based first article inspection](model-based-fai.md)
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 - [First article and approval report forms](../report-formats/fai-and-approval-report-forms.md)
 - [First article inspection](README.md)
 - [First article records and reports](fai-records-and-reports.md)

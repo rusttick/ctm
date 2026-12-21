@@ -65,7 +65,9 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 - [Surface determination (stage I)](I-surface-determination.md) — the parent stage.
 - [Segmentation (stage J)](J-segmentation.md) — assigning materials to voxels, including dual-energy decomposition.
 - [Interpolation and sampling (stage H)](H-interpolation.md) — partial-volume and mixture models.
-- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md) — why materials of different attenuation behave differently.
+- [Metal and multi-material effects](../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md) — why metal next to polymer or aluminium behaves differently, with measured effects.
+- [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md) — the multi-material hole cube and other artefacts for parts of several materials.
+- [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md) — dual energy and the limits of telling materials apart.
 
 ## Sources
 

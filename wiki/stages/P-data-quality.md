@@ -37,7 +37,7 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
   - Higher transmission went with better contrast-to-noise ratio and smaller deviations, in simulation and in real scans.
   - At the threshold I/I0 ≈ 0.16, deviations were up to about 3 times larger than with about 33 % more transmission.
   - Steel gave more noise than aluminium at the same I/I0, so equal transmission does not give equal quality across materials.
-- Photon starvation is covered on [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md).
+- Photon starvation is covered on [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md).
 - The noise power spectrum from two identical scans changed with the number of views, voltage, object diameter and slice position [Ghani et al. 2017](../sources/n/noise-power-micro-ct-system_ghani_2017.md).
   Measurement methods are on [Measuring resolution and noise](resolution-and-noise-measurement.md).
 
@@ -111,7 +111,11 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 - [Measuring resolution and noise](resolution-and-noise-measurement.md) and [Noise and resolution (stage F)](F-noise-and-resolution.md) — how resolution and noise are measured and changed.
 - [Uncertainty of the surface position](surface-position-uncertainty.md) — per-point quality and probabilities at the surface.
 - [Uncertainty (stage Q)](Q-uncertainty.md) — what is done with these limits when an uncertainty is stated.
-- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md) — penetration, scatter and starvation as physics.
+- [Material limits and measurement confidence](../topics/xray-physics-and-material-limits/material-limits-and-confidence.md) — what the research holds on making confidence scale with material and thickness.
+- [Penetration limits and voltage selection](../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md) — penetrable thickness and transmission thresholds.
+- [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md) — counting statistics, noise and photon starvation.
+- [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md) — image-quality and detail-detection tests in standards.
+- [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md) — test bodies for resolution and detectability.
 
 ## Sources
 

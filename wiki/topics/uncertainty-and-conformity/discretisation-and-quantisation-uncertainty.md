@@ -85,9 +85,12 @@ The general metrology record holds two worked treatments of pixel and voxel effe
 
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: Q](../../glossary/q.md)
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
 - [The GUM and measurement models](gum-and-measurement-models.md)
 - [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

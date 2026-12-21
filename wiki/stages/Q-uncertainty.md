@@ -128,6 +128,10 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Results data model (stage S)](S-results-data-model.md) — how value, uncertainty and decision are recorded.
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — the chain from projections to the report.
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md) — the general frameworks.
+- [The GUM](../topics/uncertainty-and-conformity/gum-and-measurement-models.md) and [Monte Carlo and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md) — the core methods.
+- [Task-specific uncertainty](../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md) — the coordinate-metrology routes CT inherited.
+- [CT uncertainty guidelines](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md) — those routes applied to CT.
+- [Decision rules](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md) — conformity decisions and their risks.
 
 ## Sources
 

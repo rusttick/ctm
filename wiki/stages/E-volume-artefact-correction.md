@@ -123,7 +123,10 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 - [Reconstruction (stage D)](D-reconstruction.md) — polyenergetic and iterative reconstruction, where some corrections live.
 - [Noise and resolution (stage F)](F-noise-and-resolution.md) — learned conditioning, [denoising](../glossary/d.md#denoising) and deblurring of volumes.
 - [Multi-material interfaces](multi-material-interfaces.md) — [surface determination](../glossary/s.md#surface-determination) where metal meets plastic.
-- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md) — physics of beam hardening, scatter and penetration.
+- [Beam hardening: physics and artefacts](../topics/xray-physics-and-material-limits/beam-hardening-physics.md) — why polychromatic data are nonlinear, the artefacts, and where streaks form.
+- [Metal and multi-material effects](../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md) — measured effects of metal next to polymer or aluminium.
+- [Scatter physics](../topics/xray-physics-and-material-limits/scatter-physics.md) — where scatter comes from and what geometry and hardware change.
+- [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md) — reference objects for material influence and multi-material parts.
 - [Material and defect coverage](../threads/material-and-defect-coverage.md) — which materials the research covers.
 
 ## Sources

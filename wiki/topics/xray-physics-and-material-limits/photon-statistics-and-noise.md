@@ -101,12 +101,16 @@ Behind long paths through dense material so few photons remain that readings bec
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: Q](../../glossary/q.md)
 - [Material limits and measurement confidence](material-limits-and-confidence.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 - [Penetration limits and voltage selection](penetration-limits-and-voltage-selection.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [Simulation tools for X-ray physics](xray-simulation-tools.md)
 - [Topics](../README.md)
 - [X-ray detector physics](xray-detector-physics.md)

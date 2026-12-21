@@ -104,6 +104,7 @@ For an inspector they decide where the characteristics are found in a model and 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../tolerancing-gdt-gps/asme-y14-5-system.md)
 - [CAD and PMI inputs](README.md)
 - [Engineering drawings as an input](engineering-drawings-as-input.md)
 - [Glossary: A](../../glossary/a.md)
@@ -111,6 +112,7 @@ For an inspector they decide where the characteristics are found in a model and 
 - [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md)
 - [Linking the definition to inspection data](definition-to-inspection-links.md)
 - [Model-based definition: concept and evidence](mbd-concept-and-adoption.md)
+- [National dialects: Japan, China and Korea](../tolerancing-gdt-gps/national-dialects-asia.md)
 - [National practice for model-based definition](national-mbd-practice.md)
 - [Product definition for additive manufacturing](additive-manufacturing-product-definition.md)
 - [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)

@@ -23,7 +23,7 @@ A CT result for a part drawn to ASME must be read against these rules and defaul
   - surface boundary versus axis interpretation, profile, symbols and [modifiers](../../glossary/m.md#modifier);
   - separate sections for form, orientation and profile.
 - Companion standards named with it: Y14.41 ([digital product definition](../../glossary/d.md#digital-product-definition)), Y14.43 (gauging) and Y14.8 (castings, forgings and moulded parts).
-  The process-specific ones are on [Tolerancing specific to manufacturing processes](process-specific-tolerancing.md); digital product definition is on [CAD and PMI inputs](../cad-and-pmi-inputs/README.md).
+  The process-specific ones are on [Tolerancing specific to manufacturing processes](process-specific-tolerancing.md); digital product definition is on [Standards for authoring and delivering model-based definitions](../cad-and-pmi-inputs/mbd-practice-standards.md).
 - The editions before 2018, back to a 1949 military standard, are on [Legacy editions on old drawings](legacy-tolerancing-editions.md).
 
 ## Defaults that set the dialect

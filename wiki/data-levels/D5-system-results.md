@@ -33,7 +33,7 @@ The stage map therefore treats D5 as usable only for comparison during validatio
 ## What the research holds for comparison
 
 - [Interlaboratory comparisons](../glossary/i.md#interlaboratory-comparison) of CT dimensional measurement, with their ways of scoring results [Carmignato et al. 2011](../sources/f/first-intercomparison-ct-dimensional_carmignato_2011.md) [Obaton et al. 2023](../sources/x/xct-comparison-campaign-aluminium_obaton_2023.md).
-- [Statements of conformity](../glossary/c.md#conformity-assessment) and how to make them, on [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md).
+- [Statements of conformity](../glossary/c.md#conformity-assessment) and how to make them, on [Statements of conformity and guard bands in practice](../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md).
 - Result records that resemble D5: [DICOM](../glossary/d.md#dicom) measurement reports [Bridge et al. 2022](../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md) and a [ledger](../glossary/b.md#blockchain) of [inspection records](../glossary/i.md#inspection-record) [Hafez et al. 2026](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md).
 
 ## What cannot be done from this level
@@ -54,7 +54,7 @@ The stage map therefore treats D5 as usable only for comparison during validatio
 
 - [Results data model (stage S)](../stages/S-results-data-model.md) — what a result record holds.
 - [Comparing and combining results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md) — how results from different sources are compared.
-- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md) — interlaboratory comparisons and [acceptance tests](../glossary/a.md#acceptance-test).
+- [CT interlaboratory comparisons](../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md) and [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md) — interlaboratory comparisons and [acceptance tests](../glossary/a.md#acceptance-test).
 
 ## Sources
 

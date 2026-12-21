@@ -115,6 +115,7 @@ This page gathers those requirements from pharmaceutical data-integrity guidance
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Electronic records, signatures and data integrity](../report-formats/electronic-records-and-data-integrity.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: E](../../glossary/e.md)
@@ -123,7 +124,10 @@ This page gathers those requirements from pharmaceutical data-integrity guidance
 - [Glossary: T](../../glossary/t.md)
 - [Keeping the evidential value of archived records](evidential-value-over-time.md)
 - [Migration, emulation and virtualisation](migration-and-emulation.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Reproducibility and archival](README.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [Results data model and records](../../threads/results-and-records.md)
 - [Trustworthy repositories and their certification](trustworthy-repositories.md)
+- [Validating translations and archiving CAD](../cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

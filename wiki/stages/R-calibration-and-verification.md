@@ -28,7 +28,7 @@ Previous: [stage Q (uncertainty)](Q-uncertainty.md) · Next: [stage S (results d
 
 ### Acceptance and reverification tests
 
-Standards themselves are on [CT standards and performance verification](../topics/ct-standards-and-verification/README.md).
+Standards themselves are on [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md).
 
 - The ISO draft for CT measuring systems (ISO/DIS 10360-11) defines, per material class (plastic, aluminium, steel), four errors with a [maximum permissible error](../glossary/m.md#maximum-permissible-error) each [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md).
   - Probing form dispersion error, probing [form error](../glossary/f.md#form-error), probing size error, and volumetric length [measurement error](../glossary/m.md#measurement-error).
@@ -111,8 +111,11 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 
 ## See also
 
-- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md) — the standards and acceptance tests in full.
+- [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md) and [How the CT acceptance test designs differ](../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md) — the acceptance test documents in full, and how their designs differ.
 - [Reference objects and calibration artefacts](../topics/reference-objects/README.md) — artefact designs and materials.
+- [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md) — how reference objects are calibrated: tactile, optical and microscopic routes.
+- [Virtual reference objects and digital records](../topics/reference-objects/virtual-reference-objects.md) — simulated reference objects, and how replicas are checked against real scanners.
+- [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md) — the calibration hierarchy that ties results to the metre.
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md) — how calibrated references become an uncertainty.
 - [Geometry calibration (stage C)](C-geometry-calibration.md) and [Scale correction (stage G)](G-scale-correction.md) — calibration of geometry and scale as processing stages.
 

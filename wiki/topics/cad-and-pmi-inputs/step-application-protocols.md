@@ -126,6 +126,7 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
 ## Referenced by
 
 - [CAD and PMI inputs](README.md)
+- [Formal semantics and proposed tolerancing languages](../tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: E](../../glossary/e.md)

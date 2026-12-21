@@ -35,7 +35,7 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 - Nearest-neighbour, linear, cubic and B-spline kernels estimate a value from the neighbouring grid points.
 - A search for studies of kernel choice (nearest, linear, cubic, B-spline, Lanczos) on CT dimensional results returned only medical and radiomics items.
 - None of the papers read states whether a voxel coordinate refers to the voxel's centre or its corner.
-  Several volume formats leave this unstated too (see [CT data formats and metadata](../topics/ct-data-formats/README.md)).
+  Several volume formats leave this unstated too (see [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)).
 
 ### Interpolation order as model uncertainty
 
@@ -125,7 +125,8 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 - [Uncertainty of the surface position](surface-position-uncertainty.md) — what the probabilistic methods say about where a surface lies.
 - [Segmentation (stage J)](J-segmentation.md) — mixture models with blurred interfaces are also segmentation methods.
 - [Surface representation (stage K)](K-surface-representation.md) — marching cubes and other ways to turn a level into a mesh.
-- [CT data formats and metadata](../topics/ct-data-formats/README.md) — voxel coordinate conventions and voxel size in file formats.
+- [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md) — voxel coordinate conventions and voxel size in file formats.
+- [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md) — worked examples of uncertainty from pixel grids, and what they mean for voxels.
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — how uncertainty passes from stage to stage.
 
 ## Sources

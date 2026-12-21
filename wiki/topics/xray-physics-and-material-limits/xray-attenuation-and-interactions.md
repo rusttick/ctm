@@ -124,6 +124,7 @@ Public databases tabulate these interactions for every element and mixture, and 
 ## Referenced by
 
 - [Beam hardening: physics and artefacts](beam-hardening-physics.md)
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: P](../../glossary/p.md)

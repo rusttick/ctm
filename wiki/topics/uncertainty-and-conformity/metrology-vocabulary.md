@@ -75,7 +75,7 @@ The research overview records terms that mean different things in different area
 
 - Reproducibility: precision under changed, stated conditions in the VIM and ISO 5725 sense, as against re-running a computation and getting the same result.
   - A metrology view of the reproducibility debate treats the VIM sense as one indicator of confidence among many, inside a fuller uncertainty analysis [Plant & Hanisch 2018](../../sources/r/reproducibility-metrology-perspective_plant_2018.md).
-  - The computing senses are on [Reproducibility and archival](../reproducibility-and-archival/README.md) and [bitwise reproducibility](../../glossary/b.md#bitwise-reproducibility).
+  - The computing senses are on [Repeatability, reproducibility and replicability](../reproducibility-and-archival/reproducibility-terminology.md) and [bitwise reproducibility](../../glossary/b.md#bitwise-reproducibility).
 - Calibration: calibrating an instrument with a certificate, as against [geometry calibration](../../glossary/g.md#geometry-calibration) of a CT scanner, calibrating an artefact, or correcting the voxel scale.
 - Validation: validating a production process, a product-data set, a model or software, or an [uncertainty budget](../../glossary/u.md#uncertainty-budget).
 - Traceability: [metrological traceability](../../glossary/m.md#metrological-traceability) to the SI, as against record or identifier traceability.

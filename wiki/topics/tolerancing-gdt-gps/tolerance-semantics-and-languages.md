@@ -82,7 +82,7 @@ Since the 1980s researchers have proposed such formal meanings, data structures 
 ## See also
 
 - [The ISO GPS system and its concepts](gps-system-and-concepts.md) — the operator model the ISO system adopted.
-- [CAD and PMI inputs](../cad-and-pmi-inputs/README.md) — how tolerances travel in STEP and other model formats.
+- [STEP application protocols](../cad-and-pmi-inputs/step-application-protocols.md) — how tolerances travel in STEP model files.
 - [Fitting geometric elements](../../stages/fitting-geometric-elements.md) — the fitting criteria that association rules name.
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md) — tolerance assessment as optimisation.
 

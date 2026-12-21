@@ -61,7 +61,7 @@ These formats differ in whether they carry exact geometry and whether their anno
   - it allows 3D artwork only as U3D, plus review comments, layers, XMP [metadata](../../glossary/m.md#metadata), encryption and signatures;
   - it forbids external content, most active code and XFA forms, and requires embedded fonts and device-independent colour;
   - per the Library of Congress, a PDF 2.0-based PDF/E-2 stalled, PDF/A-4e functionally supersedes PDF/E-1, and practical use of PDF/E-1 was reported as almost none in 2018.
-- PDF/A-4 (ISO 19005-4:2020) adds a conformance level for engineering documents with interactive 3D content, per search summaries [ISO 19005](../../sources/i/iso-19005-pdfa_iso_2020.md); archiving is on [Reproducibility and archival](../reproducibility-and-archival/README.md).
+- PDF/A-4 (ISO 19005-4:2020) adds a conformance level for engineering documents with interactive 3D content, per search summaries [ISO 19005](../../sources/i/iso-19005-pdfa_iso_2020.md); archiving is on [Assessing file formats for archiving](../reproducibility-and-archival/archival-format-assessment.md).
 - US defence [technical data packages](../../glossary/t.md#technical-data-package) from MIL-STD-31000B on include 3D-intelligent PDF viewables [US Army DEVCOM Armaments Center 2024](../../sources/m/mil-std-31000-tdps-acquisition_windham_2024.md).
 
 ## What survives in these formats

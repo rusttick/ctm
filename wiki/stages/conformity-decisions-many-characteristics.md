@@ -61,7 +61,10 @@ With hundreds of characteristics on one part, the chance that at least one decis
 ## See also
 
 - [Uncertainty (stage Q)](Q-uncertainty.md) — the parent stage page.
-- [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md) — decision rules and capability as general topics.
+- [Decision rules and the risk of wrong decisions](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md) — decision rules and risks, including many characteristics on one item.
+- [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md) — capability, and ratios between uncertainty and tolerance.
+- [Machine-readable statements of conformity](../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md) — how a decision is written into a certificate.
+- [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md) — where the list of characteristics comes from.
 - [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md) — the grey-value conformity method in the context of tolerance assessment.
 - [Results data model (stage S)](S-results-data-model.md) — how a decision and its risk are recorded.
 

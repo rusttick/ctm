@@ -81,7 +81,7 @@ Medical devices, packaging, additive manufacturing and semiconductor fabs descri
 
 - [When first article inspection is required](fai-triggers-and-repeats.md) — change triggers and the extent of repeats.
 - [First article equivalents across sectors](fai-sector-equivalents.md) — other sectors that gate production without the term.
-- [Defects by material and process](../defects-by-material-and-process/README.md) — defects of additive and moulded parts.
+- [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md) and [Polymer and elastomer moulding defects](../defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md) — defects of additive and moulded parts.
 - [Per-cavity, per-tool and per-site practice](fai-per-cavity-tool-and-site.md) — machine-to-machine differences and sample sizes.
 
 ## Sources

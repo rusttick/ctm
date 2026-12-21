@@ -113,6 +113,8 @@ The sources use two kinds of simulator: [Monte Carlo](../../glossary/m.md#monte-
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
+- [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 - [Virtual reference objects and digital records](../reference-objects/virtual-reference-objects.md)
 - [X-ray attenuation and interaction data](xray-attenuation-and-interactions.md)
 - [X-ray physics and material limits](README.md)

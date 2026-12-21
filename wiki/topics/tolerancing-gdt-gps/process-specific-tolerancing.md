@@ -126,5 +126,6 @@ A first article of such a part must be checked against those standards, and some
 - [Size tolerances and the envelope question](size-tolerancing-and-envelope.md)
 - [The measurand and verification of tolerances](tolerance-measurand-and-verification.md)
 - [Tolerancing: GD&T and GPS](README.md)
+- [Wall thickness and warpage](../../stages/wall-thickness-and-warpage.md)
 - [Welding and brazing imperfections](../defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

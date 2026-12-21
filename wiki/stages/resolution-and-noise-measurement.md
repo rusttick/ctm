@@ -89,8 +89,10 @@ These figures describe the data that surface determination works on, and simulat
 
 - [Noise and resolution (stage F)](F-noise-and-resolution.md) — the parent stage page: [denoising](../glossary/d.md#denoising) and [deconvolution](../glossary/d.md#deconvolution).
 - [Surface determination (stage I)](I-surface-determination.md) — edge fitting for surface position.
-- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md) — resolution and image-quality tests in standards.
-- [Reference objects and calibration artefacts](../topics/reference-objects/README.md) — test bodies for resolution.
+- [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md) — resolution and image-quality tests in standards.
+- [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md) — test bodies for resolution.
+- [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md) — counting statistics and detector noise.
+- [Measuring the focal spot](../topics/xray-physics-and-material-limits/focal-spot-measurement.md) — standards and methods for measuring the focal spot.
 - [Projection correction (stage B)](B-projection-correction.md) — detector and focal-spot effects on the projections.
 
 ## Sources

@@ -87,7 +87,7 @@ Mesh formats carry few or no tolerances, and the AP242 practice attaches [machin
 - [Product definition for additive manufacturing](additive-manufacturing-product-definition.md) — AM-specific characteristics, regions and lattices.
 - [STEP application protocols](step-application-protocols.md) — exact geometry and semantic PMI in AP242.
 - [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md) — mesh repair and processing in the pipeline.
-- [CT data formats and metadata](../ct-data-formats/README.md) — volume and mesh formats on the data side.
+- [RAW volumes and volume headers](../ct-data-formats/raw-and-volume-headers.md) — volume formats on the data side, among them VTK, which also holds meshes.
 
 ## Sources
 
@@ -119,12 +119,16 @@ Mesh formats carry few or no tolerances, and the AP242 practice attaches [machin
 ## Referenced by
 
 - [CAD and PMI inputs](README.md)
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: 0-9](../../glossary/0-9.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: S](../../glossary/s.md)
+- [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 - [Product definition for additive manufacturing](additive-manufacturing-product-definition.md)
+- [Registration (stage L)](../../stages/L-registration.md)
 - [STEP application protocols](step-application-protocols.md)
 - [Surface mesh or point cloud (data level D4)](../../data-levels/D4-surface-mesh.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 - [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

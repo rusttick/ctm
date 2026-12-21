@@ -111,6 +111,7 @@ This page covers such workpiece-like objects, artefacts for [additive manufactur
 ## Referenced by
 
 - [Batteries, mechanical assemblies and foams](../defects-by-material-and-process/batteries-assemblies-and-foams.md)
+- [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md)
 - [Families of reference objects](reference-object-families.md)
 - [Glossary: W](../../glossary/w.md)
 - [Reference objects and calibration artefacts](README.md)

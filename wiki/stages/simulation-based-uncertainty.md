@@ -86,6 +86,10 @@ Details on what they output per voxel are on [Reconstruction uncertainty and rep
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md) — the per-voxel outputs in detail.
 - [Scan planning (stage A)](A-scan-planning.md) — the same simulators used to plan scans.
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md) — virtual reference objects.
+- [Simulation, virtual instruments and software validation](../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md) — simulation software requirements, virtual CMMs and virtual experiments under the GUM.
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md) — Monte Carlo and deterministic X-ray simulators and their licences.
+- [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md) — the Monte Carlo method of propagation.
+- [Task-specific uncertainty and test-process suitability for CT](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md) — German guidelines that qualify simulation before it is used for CT.
 
 ## Sources
 

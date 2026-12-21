@@ -117,6 +117,7 @@ Only the [machine-readable](../../glossary/m.md#machine-readable) form lets insp
 
 - [CAD and PMI inputs](README.md)
 - [Checking the quality of a supplied definition](definition-quality-checking.md)
+- [Digital and model-based first article inspection](../first-article-inspection/model-based-fai.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: M](../../glossary/m.md)

@@ -45,7 +45,7 @@ The standards define it fully for some tolerances and leave it to the metrologis
   - It notes that classical gauge-based metrology and point-based computational metrology usually give different values for the same part.
 - ISO 1101 states that the default decision rules of ISO 14253-1 apply [ISO 1101:2017](../../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md); ISO 14253-1 sets a default rule with separate rules for proving conformity and nonconformity [ISO 14253-1:2017](../../sources/i/iso-14253-1-decision-rules_iso_2017.md).
 - A Japanese overview explains conformity decisions that shrink the conformance zone by the expanded uncertainty [Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md).
-- Decision rules in full are on [Measurement uncertainty and conformity](../uncertainty-and-conformity/README.md).
+- Decision rules in full are on [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md).
 
 ## Methods diverging: a history
 
@@ -120,6 +120,8 @@ The standards define it fully for some tolerances and leave it to the metrologis
 
 - [ASME Y14.5 and the American standards line](asme-y14-5-system.md)
 - [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
@@ -127,6 +129,7 @@ The standards define it fully for some tolerances and leave it to the metrologis
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: V](../../glossary/v.md)
+- [ISO 16610 profile and surface filters](../../stages/iso-16610-filters.md)
 - [Metrology vocabulary and basic concepts](../uncertainty-and-conformity/metrology-vocabulary.md)
 - [National dialects: Japan, China and Korea](national-dialects-asia.md)
 - [Statistical and population tolerancing](statistical-tolerancing.md)

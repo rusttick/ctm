@@ -105,7 +105,8 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md) — combining scans after they are registered.
 - [Point-set registration: ICP and global methods](point-set-registration.md), [Uncertainty of a registration](registration-uncertainty.md) and [Datum and best-fit alignment](datum-and-best-fit-alignment.md) — sub-pages of this stage.
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md) — deviations and tolerances evaluated in the aligned frame.
-- [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md) — datum systems in the ISO and ASME dialects.
+- [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md) — datum systems in the ISO and ASME dialects, and how the fit changes the frame.
+- [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md) — nominals given only as meshes.
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — where registration sits in the chain of uncertainty.
 
 ## Sources

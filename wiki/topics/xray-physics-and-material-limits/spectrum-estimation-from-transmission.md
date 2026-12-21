@@ -107,7 +107,10 @@ It can be computed from tube and filter settings, fitted to transmission measure
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acquisition metadata for CT metrology](../ct-data-formats/ct-acquisition-metadata.md)
 - [Beam hardening: physics and artefacts](beam-hardening-physics.md)
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [X-ray physics and material limits](README.md)
 - [X-ray tubes and spectrum models](xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

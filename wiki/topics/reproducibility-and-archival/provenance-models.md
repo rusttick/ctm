@@ -106,6 +106,7 @@ This page describes the W3C PROV family and the database notion of why- and wher
 - [Glossary: P](../../glossary/p.md)
 - [Ontologies and semantic approaches for certificates](../digital-quality-infrastructure/ontologies-for-certificates.md)
 - [Preservation metadata, packaging and fixity](preservation-metadata-packaging-and-fixity.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Reproducibility and archival](README.md)
 - [Software supply-chain attestation](supply-chain-attestation.md)

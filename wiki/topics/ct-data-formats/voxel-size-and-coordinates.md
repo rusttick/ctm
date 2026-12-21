@@ -136,8 +136,10 @@ File formats record each of them differently, and some leave out what a voxel co
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: W](../../glossary/w.md)
+- [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 - [Post-processed volume (data level D3)](../../data-levels/D3-post-processed-volume.md)
 - [RAW volumes and volume headers](raw-and-volume-headers.md)
 - [Reconstructed volume (data level D2)](../../data-levels/D2-reconstructed-volume.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 - [TIFF stacks, BigTIFF and OME-TIFF](tiff-stacks.md)
 <!-- referenced-by:end -->

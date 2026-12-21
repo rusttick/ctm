@@ -98,8 +98,10 @@ This page covers such virtual objects, how the sources check them against realit
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [Defect, porosity and fibre reference objects](defect-and-porosity-artefacts.md)
 - [Families of reference objects](reference-object-families.md)
 - [How reference objects are calibrated](calibrating-reference-objects.md)
 - [Reference objects and calibration artefacts](README.md)
+- [Simulation, virtual instruments and software validation](../uncertainty-and-conformity/simulation-and-virtual-experiments.md)
 <!-- referenced-by:end -->

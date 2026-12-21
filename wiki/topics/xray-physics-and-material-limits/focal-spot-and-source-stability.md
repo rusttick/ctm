@@ -77,7 +77,7 @@ The spot's size grows with tube power, it can carry a faint halo of [off-focal r
 
 - [Measuring the focal spot](focal-spot-measurement.md) — standards and methods for measuring the spot.
 - [X-ray detector physics](xray-detector-physics.md) — the detector's share of blur.
-- [Reference objects and calibration artefacts](../reference-objects/README.md) — test bodies for focal spot and drift.
+- [Objects for resolution, image quality and the focal spot](../reference-objects/resolution-and-image-quality-objects.md) — test bodies for focal spot and drift.
 - [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md) — measuring and correcting blur in the volume.
 
 ## Sources
@@ -112,11 +112,14 @@ The spot's size grows with tube power, it can carry a faint halo of [off-focal r
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 - [Glossary: G](../../glossary/g.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: O](../../glossary/o.md)
 - [Measuring the focal spot](focal-spot-measurement.md)
 - [Metal and multi-material effects](metal-and-multi-material-effects.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
+- [Phase-contrast edge effects](../../stages/phase-contrast-edge-effects.md)
 - [X-ray detector physics](xray-detector-physics.md)
 - [X-ray physics and material limits](README.md)
 - [X-ray tubes and spectrum models](xray-tubes-and-spectrum-models.md)

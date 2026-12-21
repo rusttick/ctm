@@ -101,6 +101,7 @@ Each of these steps moves the surface, and the research found no source that sta
 - [Registration (stage L)](L-registration.md) — aligning meshes and point clouds with CAD.
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md) — measuring on the processed surface.
 - [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md) — the data level these operations work on.
+- [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md) — meshes as nominals, and tolerances on meshes.
 
 ## Sources
 

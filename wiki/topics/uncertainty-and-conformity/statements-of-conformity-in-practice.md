@@ -80,7 +80,7 @@
 - ISO/TS 23165:2006 sets the test uncertainty of the CMM acceptance and [reverification test](../../glossary/r.md#reverification-test) [ISO/TS 23165:2006](../../sources/i/iso-ts-23165-cmm-test-uncertainty_iso_2006.md).
   - Only contributors of the test itself enter; the CMM errors being tested ([probing error](../../glossary/p.md#probing-error), error of indication) do not.
   - The tester carries the test uncertainty, following the ISO 14253-1 principle.
-  - CT verification standards follow it; see [CT standards and performance verification](../ct-standards-and-verification/README.md).
+  - CT verification standards follow it; see [How the CT acceptance test designs differ](../ct-standards-and-verification/ct-acceptance-test-designs-compared.md).
 - ISO 14978:2018 sets the concepts for GPS measuring equipment [ISO 14978:2018](../../sources/i/iso-14978-gps-measuring-equipment_iso_2018.md).
   - Metrological characteristics include resolution, digital step, error of indication, and temperature-related and geometric characteristics.
   - MPEs are specified as functions: constant, proportional, or proportional with a maximum.
@@ -134,4 +134,5 @@
 - [Machine-readable statements of conformity](../digital-quality-infrastructure/machine-readable-conformity-statements.md)
 - [Measurement uncertainty and conformity](README.md)
 - [National adoptions and guidance on uncertainty and conformity](national-uncertainty-and-conformity-guidance.md)
+- [Results from the system software (data level D5)](../../data-levels/D5-system-results.md)
 <!-- referenced-by:end -->

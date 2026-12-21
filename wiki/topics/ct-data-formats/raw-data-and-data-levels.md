@@ -118,6 +118,7 @@ The word "raw" is used for more than one of them, and each format family can car
 - [CT data formats and metadata](README.md)
 - [Data levels](../../data-levels/README.md)
 - [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
+- [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: R](../../glossary/r.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)

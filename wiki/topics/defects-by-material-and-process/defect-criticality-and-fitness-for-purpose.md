@@ -120,11 +120,13 @@ This page describes how the sources separate the two, and the classes, duty grou
 ## Referenced by
 
 - [Additive manufacturing defects](additive-manufacturing-defects.md)
+- [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
 - [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defect, imperfection, flaw and discontinuity](defect-imperfection-flaw-vocabulary.md)
 - [Defects by material and process](README.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: M](../../glossary/m.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 - [Taxonomy and acceptance layers](taxonomy-and-acceptance-layers.md)
 - [Welding and brazing imperfections](welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

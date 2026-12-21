@@ -86,6 +86,9 @@ This page covers what the research holds on judging defects measured by CT: mode
 
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md) — the parent stage page.
 - [Defects by material and process](../topics/defects-by-material-and-process/README.md) — defect taxonomies and acceptance standards by process.
+- [Defect criticality and fitness for purpose](../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md) — production quality against fitness for purpose, and fracture-mechanics rules.
+- [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md) — which acceptance limits are 2D and which are volumetric.
+- [Casting defects](../topics/defects-by-material-and-process/casting-defects.md) — casting atlases, graded images and porosity guidelines.
 - [Pore and void measures](pore-and-void-measures.md) — the quantities that acceptance keys use.
 - [Probability of detection](probability-of-detection.md) — how reliably a flaw of a given size is found.
 

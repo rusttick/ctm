@@ -115,6 +115,7 @@ Two more papers were recorded but blocked: an overview of the certificate for an
 - [Reference-material documents, conformity certificates and test reports](../digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 - [Report and output formats](README.md)
 - [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [Results data model and records](../../threads/results-and-records.md)
 - [The digital calibration certificate: concept and structure](../digital-quality-infrastructure/dcc-concept-and-structure.md)
 - [Uncertainty in reports and result formats](uncertainty-in-report-formats.md)

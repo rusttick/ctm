@@ -78,7 +78,7 @@ On the NDT side, the European CT series became the international ISO 15708 serie
 ## See also
 
 - [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md) — the documents that exist today.
-- [Reference objects and calibration artefacts](../reference-objects/README.md) — the artefact debate in more depth.
+- [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md) — the artefact debate in more depth.
 - [National CT standards and practice](national-ct-standards.md) — national documents and what was not found.
 
 ## Sources

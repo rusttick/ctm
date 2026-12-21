@@ -102,6 +102,8 @@ How many labelled examples a network needs, and where they came from, decides wh
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md) — probabilities and ensembles from networks.
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md) — learned segmentation of pores and defects.
 - [Noise and resolution (stage F)](F-noise-and-resolution.md) — the same network types used for denoising.
+- [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md) — why learned components and GPUs may not repeat a result exactly.
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md) — what uncertainty frameworks say about learned stages.
 
 ## Sources
 

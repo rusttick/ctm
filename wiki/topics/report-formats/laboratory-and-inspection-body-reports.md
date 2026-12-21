@@ -55,7 +55,7 @@ The Italian accreditation body published its reading with anonymised assessment 
   - the report names the specification and the decision rule and says which results the statement covers.
 - Citing the accreditation guideline and a normal distribution, it states up to 50 % [probability of false accept](../../glossary/p.md#probability-of-false-accept) at the limit for simple acceptance, and up to 2.5 % with w = U.
 - The guideline itself quotes the 17025 clauses that require the rule to be agreed, documented with its risk and named in the report [ILAC-G8](../../sources/d/decision-rules-statements-conformity_ilac_2019.md).
-- Decision rules in depth are on [Measurement uncertainty and conformity](../uncertainty-and-conformity/README.md).
+- Decision rules in depth are on [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md).
 
 ## Inspection bodies under ISO/IEC 17020
 

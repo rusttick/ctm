@@ -117,6 +117,7 @@ It is the most complete set of CT measuring documents in the record and is cited
 ## Referenced by
 
 - [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md)
+- [CT and NDT report clauses](../report-formats/ct-and-ndt-report-clauses.md)
 - [CT standards and performance verification](README.md)
 - [CT vocabulary standards](ct-vocabulary-standards.md)
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md)

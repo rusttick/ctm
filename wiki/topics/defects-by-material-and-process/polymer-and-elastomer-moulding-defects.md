@@ -101,8 +101,11 @@ This page covers the Japanese, German and Russian sources that classify these de
 ## Referenced by
 
 - [Defects by material and process](README.md)
+- [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: K](../../glossary/k.md)
 - [Glossary: S](../../glossary/s.md)
 - [Material and defect coverage](../../threads/material-and-defect-coverage.md)
+- [Process validation and qualification](../first-article-inspection/process-validation-and-qualification.md)
+- [Wall thickness and warpage](../../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

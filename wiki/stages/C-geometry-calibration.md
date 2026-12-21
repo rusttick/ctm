@@ -34,7 +34,7 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 - One paper gives the exact conversion between a projection matrix and the vector form [Graetz (Dittmann) 2021](../sources/c/cone-beam-autocalibration-vector-geometry_graetz_2021.md).
   - It states what a projection matrix cannot fix: the length unit and object scale, the zero angle, the origin along the axis, and a joint change of detector scale and distance.
   - Detector tilt towards the rotation axis is poorly determined; resolving these needs prior knowledge of the sample or the detector.
-- No data container requires per-projection geometry, and conversions between conventions exist only pairwise ([CT data formats and metadata](../topics/ct-data-formats/README.md)).
+- No data container requires per-projection geometry, and conversions between conventions exist only pairwise ([Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)).
 
 ## Method families
 
@@ -125,8 +125,10 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 - [Projection correction (stage B)](B-projection-correction.md) — the other projection-side stage.
 - [Reconstruction (stage D)](D-reconstruction.md) — where the calibrated geometry is used.
 - [Scale correction (stage G)](G-scale-correction.md) — fixing the voxel scale when geometry cannot be recalibrated.
-- [Reference objects and calibration artefacts](../topics/reference-objects/README.md) — spheres, plates and other calibration artefacts.
-- [CT data formats and metadata](../topics/ct-data-formats/README.md) — how data formats describe projection geometry.
+- [Objects for geometry and voxel-size calibration](../topics/reference-objects/geometry-calibration-objects.md) — point-marker phantoms, hole-grid foils and plates, and multi-sphere standards for geometry.
+- [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md) — how data formats describe projection geometry, as circular or per-projection parameters.
+- [Test positions and sensitivity to geometry errors](../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md) — how geometry errors show up in acceptance-test results.
+- [Focal spot, geometric unsharpness and source stability](../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md) — drift of the focal spot and stability of the source.
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md) — Monte Carlo reconstruction over geometry parameters.
 
 ## Sources

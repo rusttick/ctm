@@ -89,6 +89,8 @@ These methods start from projections ([D0 (raw projections)](../data-levels/D0-r
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — the whole chain of uncertainty from scan to result.
 - [Uncertainty (stage Q)](Q-uncertainty.md) — uncertainty evaluation as a stage.
 - [Data quality and limits (stage P)](P-data-quality.md) — quality indicators, including the local quality value.
+- [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md) — uncertainty from pixel and voxel grids.
+- [Operator choices in CT performance tests](../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md) — the threshold as an operator choice in performance tests.
 
 ## Sources
 

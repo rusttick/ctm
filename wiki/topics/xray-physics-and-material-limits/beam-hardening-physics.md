@@ -110,12 +110,14 @@ Reconstruction assumes proportional growth, so the mismatch shows up as [cupping
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
 - [Metal and multi-material effects](metal-and-multi-material-effects.md)
 - [Powder metallurgy and sintering defects](../defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 - [Scatter physics](scatter-physics.md)
 - [Topics](../README.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 - [X-ray attenuation and interaction data](xray-attenuation-and-interactions.md)
 - [X-ray physics and material limits](README.md)
 - [X-ray tubes and spectrum models](xray-tubes-and-spectrum-models.md)

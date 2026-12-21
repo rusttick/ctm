@@ -105,7 +105,7 @@ This page lists what each record holds and how long it is kept; how individual r
 
 - [Measuring and recording results in first article inspection](fai-measurement-and-results.md) — how values go into the forms.
 - [Formats for result records](../../stages/result-record-formats.md) — the forms beside machine-readable result formats.
-- [Report and output formats](../report-formats/README.md) — report formats in full.
+- [First article and approval report forms](../report-formats/fai-and-approval-report-forms.md) — the first article and approval forms among the report formats.
 - [Production part approval and initial-sample approval](production-part-approval.md) — the automotive package in context.
 
 ## Sources

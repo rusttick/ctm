@@ -87,7 +87,7 @@ The same scheme appears as initial-sample approval in German practice and has be
 - [First article records and reports](fai-records-and-reports.md) — the elements of the package.
 - [Per-cavity, per-tool and per-site practice](fai-per-cavity-tool-and-site.md) — per-cavity rules and run sizes.
 - [What first article inspection is](fai-definition-and-scope.md) — how production part approval differs from FAI.
-- [Measurement uncertainty and conformity](../uncertainty-and-conformity/README.md) — capability indices and gauge studies.
+- [Measurement system analysis and capability](../uncertainty-and-conformity/measurement-capability-and-msa.md) — capability indices and gauge studies.
 
 ## Sources
 

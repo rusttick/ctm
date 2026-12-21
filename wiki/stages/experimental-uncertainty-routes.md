@@ -94,7 +94,9 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - [Uncertainty (stage Q)](Q-uncertainty.md) — the parent stage page.
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md) — where calibrated workpieces, artefacts and scale standards come from.
 - [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md) — the project's a priori methods (B1, B2).
-- [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md) — the frameworks behind these routes.
+- [Task-specific uncertainty in coordinate measurement](../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md) — the coordinate-metrology frameworks behind these routes.
+- [Task-specific uncertainty and test-process suitability for CT](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md) — the German guidelines that apply the routes to CT.
+- [Workpiece-like reference objects and master samples](../topics/reference-objects/workpiece-like-reference-objects.md) — calibrated workpieces and master samples.
 
 ## Sources
 

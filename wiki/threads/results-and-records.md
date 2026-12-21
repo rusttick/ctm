@@ -48,7 +48,7 @@ An [asset administration shell](../glossary/a.md#asset-administration-shell) [su
 
 ## Acquisition data that a record points to
 
-[CT data formats and metadata](../topics/ct-data-formats/README.md) holds the scan side of the record.
+[CT data formats and metadata](../topics/ct-data-formats/README.md) holds the scan side of the record; see [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md).
 A lab-CT metadata schema [KIT Data Manager / NFFA-Europe contributors 2025](../sources/l/lab-ct-metadata-schema_kit_2024.md) and the CTSimU scenario format [WIPANO CTSimU Project 2023](../sources/c/ctsimu-scenario-file-format_bam_2023.md) describe the scan; [NXtomo](../glossary/n.md#nxtomo) files carry the [projections](../glossary/p.md#projection) [NeXus International Advisory Committee 2026b](../sources/n/nxtomo-application-definition_niac_2026.md).
 See [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md) and [Archiving CT data](../topics/ct-data-formats/ct-data-archival.md).
 

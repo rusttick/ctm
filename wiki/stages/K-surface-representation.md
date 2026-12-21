@@ -122,7 +122,9 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [Segmentation (stage J)](J-segmentation.md) — label volumes that multi-label extraction turns into meshes.
 - [Interpolation and sampling (stage H)](H-interpolation.md) — the interpolation model that decides where the iso-surface lies.
 - [Uncertainty of the surface position](surface-position-uncertainty.md) — uncertainty of surface points and level-crossing probabilities.
-- [CT data formats and metadata](../topics/ct-data-formats/README.md) — mesh and point-cloud formats.
+- [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md) — STL, 3MF, AMF and AP242 tessellation, and tolerances when only a mesh exists.
+- [Assessing file formats for archiving](../topics/reproducibility-and-archival/archival-format-assessment.md) — archival assessments of PLY, E57 and other point-cloud and mesh formats.
+- [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md) — volume formats, among them VTK, which also holds meshes and points.
 
 ## Sources
 

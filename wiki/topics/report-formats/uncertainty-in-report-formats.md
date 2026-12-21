@@ -117,6 +117,7 @@ This page compares what the research records for printed certificates, first-art
 
 - [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 - [Digital certificates and reports as outputs](digital-certificates-and-reports.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: Q](../../glossary/q.md)
@@ -126,6 +127,7 @@ This page compares what the research records for printed certificates, first-art
 - [QIF results and statistics](qif-results-and-statistics.md)
 - [Report and output formats](README.md)
 - [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [Results data model and records](../../threads/results-and-records.md)
 - [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 - [The digital SI: values, units and uncertainty for machines](../digital-quality-infrastructure/digital-si-and-units.md)

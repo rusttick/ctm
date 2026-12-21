@@ -58,7 +58,7 @@ For an inspection pipeline built from many open-source parts, such statements ar
   - whether the source itself is the authorised one (signed history).
 - An interview study lists build provenance and verifiable builds beside reproducible builds as concepts practitioners use [Fourné et al. 2023](../../sources/r/reproducible-builds-flossing-teeth_fourne_2023.md).
 - The in-toto entry raises, without answering, how its steps, materials and products map onto W3C PROV; see [Provenance models](provenance-models.md).
-- Signing a measurement record, rather than software, is on [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md); certificate and signature formats are on [Digital quality infrastructure](../digital-quality-infrastructure/README.md).
+- Signing a measurement record, rather than software, is on [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md); certificate and signature formats are on [Signatures, seals and time stamps for quality documents](../digital-quality-infrastructure/signatures-seals-and-time-stamps.md).
 
 ## Open-source tools
 

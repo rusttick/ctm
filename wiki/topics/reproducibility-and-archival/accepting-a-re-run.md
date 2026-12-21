@@ -100,6 +100,7 @@ The record shows four criteria in use in different communities, from bit-for-bit
 - [Glossary: S](../../glossary/s.md)
 - [Non-determinism in GPUs and learned components](gpu-and-machine-learning-non-determinism.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
+- [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md)
 - [Repeatability, reproducibility and replicability](reproducibility-terminology.md)
 - [Reproducibility and archival](README.md)
 - [Reproducible builds](reproducible-builds.md)

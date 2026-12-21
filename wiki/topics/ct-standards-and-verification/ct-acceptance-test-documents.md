@@ -105,7 +105,7 @@ The free preview was read: cover, committee page, contents, foreword, introducti
 
 - [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md) — the test layouts side by side.
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md) — the tests as a workflow.
-- [Reference objects and calibration artefacts](../reference-objects/README.md) — the spheres, ball plates and other objects the tests use.
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../reference-objects/sphere-based-length-standards.md) — the spheres, ball plates and other objects the tests use.
 - [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md) — test value uncertainty and decision rules for verification.
 
 ## Sources
@@ -126,6 +126,7 @@ The free preview was read: cover, committee page, contents, foreword, introducti
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [CT standards and performance verification](README.md)
 - [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md)
 - [Families of reference objects](../reference-objects/reference-object-families.md)
@@ -140,6 +141,9 @@ The free preview was read: cover, committee page, contents, foreword, introducti
 - [National standards families that parallel ISO](../../threads/national-standards-families.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
 - [Penetration limits and voltage selection](../xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Reference data and testing of fitting software](../../stages/fitting-software-reference-data.md)
+- [Results from the system software (data level D5)](../../data-levels/D5-system-results.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
 - [The VDI/VDE 2630 guideline series](vdi-vde-2630-series.md)
 - [Topics](../README.md)
 <!-- referenced-by:end -->

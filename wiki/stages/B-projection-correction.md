@@ -123,7 +123,9 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 - [Reconstruction (stage D)](D-reconstruction.md) — where several corrections are built into the reconstruction model.
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md) — beam hardening, rings, scatter and metal artefacts corrected on or via the volume.
 - [Raw projections (data level D0)](../data-levels/D0-raw-projections.md) and [Corrected projections (data level D1)](../data-levels/D1-corrected-projections.md) — the data levels this stage works on.
-- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md) — the physics of beam hardening, scatter and detectors.
+- [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md) — detector effects behind these corrections.
+- [Scatter physics](../topics/xray-physics-and-material-limits/scatter-physics.md) and [spectrum estimation](../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md) — scatter, and the spectrum that linearisation needs.
+- [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md) — counting statistics behind the noise models.
 
 ## Sources
 

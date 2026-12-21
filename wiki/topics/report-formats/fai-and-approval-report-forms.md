@@ -126,6 +126,8 @@ Whether a later revision exists was not checked. Older first-article data items 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article records and reports](../first-article-inspection/fai-records-and-reports.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [National report conventions](national-report-conventions.md)
 - [Record and document requirements by sector](sector-record-requirements.md)

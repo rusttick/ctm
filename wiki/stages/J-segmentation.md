@@ -131,7 +131,9 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 - [Multi-material interfaces](multi-material-interfaces.md) — interfaces between materials, dual-energy fusion and representation vocabulary.
 - [Surface representation (stage K)](K-surface-representation.md) — turning labels into meshes, including multi-label interfaces.
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md) — segmentation of pores and defects.
-- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md) — why some materials cannot be told apart.
+- [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md) — dual energy, photon counting and the limits of telling materials apart.
+- [National standards for NDT image data](../topics/ct-data-formats/national-nde-data-standards.md) — national standards for NDT image data, including the voxel format that stores a material per voxel.
+- [Chunked array stores: Zarr, OME-Zarr and N5](../topics/ct-data-formats/chunked-array-stores.md) — OME-Zarr and related stores, one way to keep label volumes.
 
 ## Sources
 

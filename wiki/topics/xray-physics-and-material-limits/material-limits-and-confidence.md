@@ -102,6 +102,7 @@ This page collects what the research holds that bears on that request, from pene
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Material and defect coverage](../../threads/material-and-defect-coverage.md)

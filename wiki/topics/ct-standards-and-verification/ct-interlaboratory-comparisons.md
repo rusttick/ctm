@@ -109,6 +109,7 @@ For dimensional CT a handful have been run since 2009; most primary reports coul
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Comparing and combining measurement results](../uncertainty-and-conformity/comparing-and-combining-results.md)
 - [CT standards and performance verification](README.md)
 - [CT standards for additive manufacturing](additive-manufacturing-ct-standards.md)
 - [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
@@ -117,4 +118,5 @@ For dimensional CT a handful have been run since 2009; most primary reports coul
 - [National CT standards and practice](national-ct-standards.md)
 - [Operator choices in CT performance tests](operator-choices-in-ct-verification.md)
 - [Proficiency testing and the scoring of comparisons](proficiency-testing-and-scoring.md)
+- [Results from the system software (data level D5)](../../data-levels/D5-system-results.md)
 <!-- referenced-by:end -->

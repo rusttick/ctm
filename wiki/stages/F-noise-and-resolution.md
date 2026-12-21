@@ -114,7 +114,10 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md) — artefact corrections, some of them learned, that come before this stage.
 - [Surface determination (stage I)](I-surface-determination.md) — edge fitting and the surface position that filters may move.
 - [Post-processed volume (data level D3)](../data-levels/D3-post-processed-volume.md) — what post-processing removes from the data.
-- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md) — image-quality and resolution tests in standards.
+- [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md) — image-quality and resolution tests in standards.
+- [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md) — test bodies for resolution and image quality.
+- [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md) — where the noise comes from: counting statistics and detector noise.
+- [Focal spot, geometric unsharpness and source stability](../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md) — focal spot size and geometric unsharpness, one source of blur.
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — how uncertainty is carried, and where it is not.
 
 ## Sources

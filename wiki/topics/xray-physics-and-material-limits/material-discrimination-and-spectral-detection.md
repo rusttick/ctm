@@ -100,10 +100,14 @@ The sources describe [dual-energy](../../glossary/d.md#dual-energy-ct) and multi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: M](../../glossary/m.md)
 - [High-energy (MeV) CT](high-energy-mev-ct.md)
+- [Multi-material interfaces](../../stages/multi-material-interfaces.md)
+- [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
 - [X-ray attenuation and interaction data](xray-attenuation-and-interactions.md)
 - [X-ray detector physics](xray-detector-physics.md)
 - [X-ray physics and material limits](README.md)

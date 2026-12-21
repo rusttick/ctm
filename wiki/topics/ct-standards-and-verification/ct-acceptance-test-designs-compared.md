@@ -102,7 +102,7 @@ A Warsaw group applied the German parameter set to a laboratory metrology CT [Ko
 - [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md) — each document on its own.
 - [Test positions and sensitivity to geometry errors](ct-test-positions-and-geometry-errors.md) — why lengths and positions are chosen as they are.
 - [Operator choices in CT performance tests](operator-choices-in-ct-verification.md) — how threshold and protocol change the outcome.
-- [Reference objects and calibration artefacts](../reference-objects/README.md) — the sphere gauges, ball plates and step cylinders.
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../reference-objects/sphere-based-length-standards.md) and [Artefacts for material influence and multi-material parts](../reference-objects/material-influence-artefacts.md) — the sphere gauges, ball plates and step cylinders.
 
 ## Sources
 
@@ -133,6 +133,7 @@ A Warsaw group applied the German parameter set to a laboratory metrology CT [Ko
 
 - [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md)
 - [Accreditation of CT laboratories](accreditation-of-ct-laboratories.md)
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [CT standards and performance verification](README.md)
 - [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md)
 - [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
@@ -144,6 +145,7 @@ A Warsaw group applied the German parameter set to a laboratory metrology CT [Ko
 - [National CT standards and practice](national-ct-standards.md)
 - [Operator choices in CT performance tests](operator-choices-in-ct-verification.md)
 - [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../reference-objects/sphere-based-length-standards.md)
+- [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 - [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md)
 - [Test positions and sensitivity to geometry errors](ct-test-positions-and-geometry-errors.md)
 <!-- referenced-by:end -->

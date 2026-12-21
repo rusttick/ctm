@@ -99,8 +99,15 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 - [Results data model (stage S)](S-results-data-model.md) — the parent page: what a record holds.
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md) — how a record shows its history and resists change.
 - [Report and output formats](../topics/report-formats/README.md) — output and report formats in full.
-- [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md) — certificates, units and identifiers.
-- [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md) — where characteristics are first defined.
+- [QIF results and statistics](../topics/report-formats/qif-results-and-statistics.md) — the QIF results and statistics documents.
+- [First article and approval report forms](../topics/report-formats/fai-and-approval-report-forms.md) — first article and approval report forms.
+- [Uncertainty in reports and result formats](../topics/report-formats/uncertainty-in-report-formats.md) — how each format states uncertainty and digits.
+- [The digital calibration certificate: concept and structure](../topics/digital-quality-infrastructure/dcc-concept-and-structure.md) — the digital calibration certificate and its structure.
+- [The digital SI: values, units and uncertainty for machines](../topics/digital-quality-infrastructure/digital-si-and-units.md) — values, units and uncertainty in machine-readable form.
+- [Identifiers for instruments, artefacts and documents](../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md) — identifiers of instruments, artefacts and documents.
+- [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md) — where characteristics are first defined, and how QIF names them.
+- [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md) — identifiers that link the definition to inspection data.
+- [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md) — the scan metadata a record points to.
 
 ## Sources
 

@@ -80,7 +80,8 @@ This [scatter](../glossary/s.md#scatter) lowers contrast, causes [cupping](../gl
 - [Flat fields and ring correction](flat-field-and-ring-correction.md) — the detector-side corrections of the same stage.
 - [Reconstruction (stage D)](D-reconstruction.md) — statistical and polyenergetic reconstruction, where scatter can be modelled.
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md) — scatter and other artefacts handled on or via the volume.
-- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md) — scatter physics and material limits.
+- [Scatter physics](../topics/xray-physics-and-material-limits/scatter-physics.md) — where scatter comes from, how large it is, and what geometry and hardware change.
+- [High-energy (MeV) CT](../topics/xray-physics-and-material-limits/high-energy-mev-ct.md) — scatter in linear-accelerator CT of thick steel.
 
 ## Sources
 

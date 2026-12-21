@@ -47,7 +47,8 @@ The fringes carry through reconstruction into the volume, right where [surface d
 
 - [Surface determination (stage I)](I-surface-determination.md) — the parent stage.
 - [Multi-material interfaces](multi-material-interfaces.md) — other edge problems in parts made of several materials.
-- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md) — the X-ray physics behind attenuation and refraction.
+- [Metal and multi-material effects](../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md) — phase contrast in laboratory sources, with edge enhancement in ordinary attenuation scans.
+- [Focal spot, geometric unsharpness and source stability](../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md) — focal spot size and geometric unsharpness.
 - [Projection correction (stage B)](B-projection-correction.md) — other corrections applied to projections.
 
 ## Sources

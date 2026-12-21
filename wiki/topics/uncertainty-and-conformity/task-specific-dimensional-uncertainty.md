@@ -108,7 +108,7 @@ The geometrical product specification (GPS) standards, German and US guidelines 
 ## See also
 
 - [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md) — calibrated workpieces and orientations applied to CT.
-- [CT standards and performance verification](../ct-standards-and-verification/README.md) — CT acceptance tests and CT guidelines.
+- [Task-specific uncertainty and test-process suitability for CT](../ct-standards-and-verification/ct-task-specific-uncertainty-standards.md) — CT guidelines and national studies on task-specific uncertainty.
 - [Reference objects and calibration artefacts](../reference-objects/README.md) — the calibrated objects these routes need.
 - [The measurand and verification of tolerances](../tolerancing-gdt-gps/tolerance-measurand-and-verification.md) — what is being measured for a tolerance.
 
@@ -142,13 +142,16 @@ The geometrical product specification (GPS) standards, German and US guidelines 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md)
 - [Glossary: P](../../glossary/p.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)
+- [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md)
 - [Simulation, virtual instruments and software validation](simulation-and-virtual-experiments.md)
 - [Task-specific uncertainty and test-process suitability for CT](../ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [The GUM and measurement models](gum-and-measurement-models.md)
 - [The VDI/VDE 2630 guideline series](../ct-standards-and-verification/vdi-vde-2630-series.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 - [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

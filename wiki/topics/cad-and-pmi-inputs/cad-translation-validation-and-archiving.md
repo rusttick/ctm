@@ -61,7 +61,7 @@ Exchange files can carry check values that let the receiver confirm nothing chan
   - exact geometry was kept in direct conversion, but the display of 3D annotations degraded; converting native to STEP and then to PDF resolved it;
   - assemblies were not satisfactory, so 2D drawings were kept for assemblies in the short term.
 - A related thesis names long-term storage among the seven processes that still depend on drawings, and notes aerospace life cycles beyond 50 years [Quintana 2011](../../sources/e/elimination-dessins-modification-ingenierie_quintana_2011.md).
-- Archiving of measurement records and [provenance](../../glossary/p.md#provenance) is on [Reproducibility and archival](../reproducibility-and-archival/README.md).
+- Archiving of measurement records and [provenance](../../glossary/p.md#provenance) is on [Archiving quality and measurement records](../reproducibility-and-archival/quality-and-measurement-record-archiving.md).
 
 ## Gaps and open questions
 

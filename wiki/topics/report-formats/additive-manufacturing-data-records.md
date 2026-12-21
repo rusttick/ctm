@@ -34,7 +34,7 @@ On CT:
 - The note asks for a [voxel size](../../glossary/v.md#voxel-size) at which the smallest acceptable defect spans at least two voxels.
 - CT may be replaced by 2D X-ray if agreed, and by customised or destructive tests where CT is not technically feasible.
 
-NASA's AM standard builds on an AM [control plan](../../glossary/c.md#control-plan), qualified material processes and part production plans, with witness specimens and quantitative NDE for the highest part class [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md); its defect content is on [Defects by material and process](../defects-by-material-and-process/README.md).
+NASA's AM standard builds on an AM [control plan](../../glossary/c.md#control-plan), qualified material processes and part production plans, with witness specimens and quantitative NDE for the highest part class [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md); its defect content is on [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md).
 
 ## Data dictionaries and data models
 

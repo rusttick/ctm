@@ -121,6 +121,7 @@ Version 1.0.0 was announced as the first stable release in June 2026 [SI Referen
 
 - [Digital maturity of the quality infrastructure and machine-readable standards](digital-maturity-and-machine-readable-standards.md)
 - [Digital quality infrastructure](README.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: Q](../../glossary/q.md)
 - [Glossary: S](../../glossary/s.md)

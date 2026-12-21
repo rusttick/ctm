@@ -121,6 +121,8 @@ Its concepts (features, operations, operators, characteristics) are the vocabula
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Fitting geometric elements](../../stages/fitting-geometric-elements.md)
 - [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: F](../../glossary/f.md)

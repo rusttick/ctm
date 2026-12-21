@@ -72,7 +72,8 @@ In this wiki "filtering" has three other meanings as well, each handled at a dif
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md) — the parent stage page.
 - [Noise and resolution (stage F)](F-noise-and-resolution.md) — filtering in the sense of volume denoising.
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md) — filtering in the sense of outlier removal and smoothing of surfaces.
-- [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md) — the tolerancing standards that call for filters.
+- [Surface texture indications](../topics/tolerancing-gdt-gps/surface-texture-indications.md) — profile and areal texture callouts, whose defaults include filters.
+- [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md) — the default filter that GPS standards leave undefined.
 
 ## Sources
 

@@ -130,6 +130,8 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md) — artefacts corrected after or around reconstruction.
 - [Reconstructed volume (data level D2)](../data-levels/D2-reconstructed-volume.md) — the data level this stage produces.
 - [Uncertainty from end to end](../threads/uncertainty-end-to-end.md) — how uncertainty is carried from stage to stage.
+- [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md) — geometry conventions of files and frameworks.
+- [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md) — why numbers differ across platforms.
 
 ## Sources
 

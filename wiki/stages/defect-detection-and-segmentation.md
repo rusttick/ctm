@@ -107,6 +107,9 @@ Learned segmentation in general is on [Learned segmentation](learned-segmentatio
 - [Segmentation (stage J)](J-segmentation.md) and [Learned segmentation](learned-segmentation.md) — segmentation methods in general.
 - [Pore and void measures](pore-and-void-measures.md) — what is computed from the segmented defects.
 - [Segmentation uncertainty](segmentation-uncertainty.md) — per-voxel probabilities and why they stop at the segmentation.
+- [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md) — reference objects with known pores and other defects.
+- [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md) — the defects of additive processes.
+- [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md) — detection uncertainty, and uncertainty for learned stages.
 
 ## Sources
 

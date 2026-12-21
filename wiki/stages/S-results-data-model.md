@@ -62,7 +62,7 @@ The stage map names four parts: value, uncertainty, [conformity](../glossary/c.m
 - An inspection ledger record carries the detector model name and version, [defects](../glossary/d.md#defect) with confidence per defect, the overall result, the inspector, the organisation and a [time stamp](../glossary/t.md#time-stamp) [Hafez et al. 2026](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md).
   - The images are stored elsewhere and bound to the record by their [hash](../glossary/h.md#hash).
 - A [DICOM](../glossary/d.md#dicom) measurement report stores regions of interest by value or by reference to a [segmentation](../glossary/s.md#segmentation), and references the source images [Bridge et al. 2022](../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md).
-- Scan descriptions can carry each parameter with unit, [standard uncertainty](../glossary/s.md#standard-uncertainty) and drift [WIPANO CTSimU Project 2023](../sources/c/ctsimu-scenario-file-format_bam_2023.md); one lab CT schema has measured and reference scaling factors [KIT Data Manager / NFFA-Europe contributors 2025](../sources/l/lab-ct-metadata-schema_kit_2024.md). See [CT data formats and metadata](../topics/ct-data-formats/README.md).
+- Scan descriptions can carry each parameter with unit, [standard uncertainty](../glossary/s.md#standard-uncertainty) and drift [WIPANO CTSimU Project 2023](../sources/c/ctsimu-scenario-file-format_bam_2023.md); one lab CT schema has measured and reference scaling factors [KIT Data Manager / NFFA-Europe contributors 2025](../sources/l/lab-ct-metadata-schema_kit_2024.md). See [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md).
 
 ## Formats and records
 
@@ -77,7 +77,7 @@ Details are on [Formats for result records](result-record-formats.md); the forma
 
 ## Provenance and integrity
 
-Details are on [Provenance and integrity of result records](result-record-provenance-and-integrity.md); archival is on [Reproducibility and archival](../topics/reproducibility-and-archival/README.md).
+Details are on [Provenance and integrity of result records](result-record-provenance-and-integrity.md); archival is on [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md).
 
 - A scoping study finds that traceability chains already [express](../glossary/e.md#express) provenance, but provenance techniques have little uptake in industrial metrology [Cheney et al. 2021](../sources/p/provenance-curation-quality-metrology_cheney_2021.md).
 - W3C PROV and workflow-run profiles describe who did what to which data [Moreau et al. 2013](../sources/p/prov-data-model_w3c_2013.md) [Leo et al. 2024](../sources/w/workflow-run-provenance-ro-crate_leo_2024.md).
@@ -114,7 +114,10 @@ Details are on [Provenance and integrity of result records](result-record-proven
 ## See also
 
 - [Results data model and records](../threads/results-and-records.md) — the cross-cutting story of results and records.
-- [Report and output formats](../topics/report-formats/README.md), [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md), [Reproducibility and archival](../topics/reproducibility-and-archival/README.md) — the formats, certificates and archival in depth.
+- [QIF results and statistics](../topics/report-formats/qif-results-and-statistics.md) and [Uncertainty in reports and result formats](../topics/report-formats/uncertainty-in-report-formats.md) — QIF results, and uncertainty in formats.
+- [Digital certificates and reports as outputs](../topics/report-formats/digital-certificates-and-reports.md) and [Machine-readable statements of conformity](../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md) — certificates as outputs, with decisions.
+- [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md) — identifiers from design to result.
+- [Reproducibility and archival](../topics/reproducibility-and-archival/README.md) — archival in depth.
 - [Uncertainty (stage Q)](Q-uncertainty.md) — where the uncertainty comes from.
 - [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md) — decisions over many characteristics.
 - [First article inspection](../topics/first-article-inspection/README.md) — the process that consumes the record.

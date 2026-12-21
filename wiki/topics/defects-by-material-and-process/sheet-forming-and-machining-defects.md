@@ -92,4 +92,5 @@ The research holds few sources here; this page covers what they classify and the
 - [Forging, rolling and extrusion defects](forging-rolling-and-extrusion-defects.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: S](../../glossary/s.md)
+- [Wall thickness and warpage](../../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

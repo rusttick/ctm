@@ -31,7 +31,7 @@ This page covers the German guideline on preserving [evidential value](../../glo
 - A reference architecture runs application, middleware, crypto module and long-term storage, with interface requirements and a conformity-certification scheme.
 - Only the evidential value present from the start can be preserved; the organisational advice is not a full security concept.
 - The guideline notes that some regimes, such as scientific studies and approval documentation, require results to stay reproducible and evaluable over the retention period.
-- Signature formats and certificates themselves are on [Digital quality infrastructure](../digital-quality-infrastructure/README.md); re-time-stamping for result records is on [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md).
+- Signature formats and certificates themselves are on [Signatures, seals and time stamps for quality documents](../digital-quality-infrastructure/signatures-seals-and-time-stamps.md); re-time-stamping for result records is on [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md).
 
 ## Archiving systems with an evidential aim
 
@@ -75,7 +75,7 @@ This page covers the German guideline on preserving [evidential value](../../glo
 ## See also
 
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md) — signatures, time stamps and logs for result records.
-- [Digital quality infrastructure](../digital-quality-infrastructure/README.md) — signature formats and machine-readable certificates.
+- [Signatures, seals and time stamps for quality documents](../digital-quality-infrastructure/signatures-seals-and-time-stamps.md) — signature formats, their validation and time stamps.
 - [Archiving quality and measurement records](quality-and-measurement-record-archiving.md) — integrity rules for regulated records.
 - [The OAIS reference model](oais-reference-model.md) — the archival packages these schemes extend.
 
@@ -106,6 +106,7 @@ This page covers the German guideline on preserving [evidential value](../../glo
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: E](../../glossary/e.md)
 - [Preservation metadata, packaging and fixity](preservation-metadata-packaging-and-fixity.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Reproducibility and archival](README.md)
 - [Results data model and records](../../threads/results-and-records.md)

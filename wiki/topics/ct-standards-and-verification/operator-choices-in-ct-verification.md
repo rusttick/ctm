@@ -107,4 +107,6 @@ The comparisons are described on [CT interlaboratory comparisons](ct-interlabora
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: P](../../glossary/p.md)
 - [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md)
+- [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

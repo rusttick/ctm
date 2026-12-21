@@ -53,7 +53,7 @@ For CT inspection this matters when a drawing carries such a callout, and becaus
 ## See also
 
 - [Size tolerances and the envelope question](size-tolerancing-and-envelope.md) — the other kinds of size in ISO 14405-1.
-- [Measurement uncertainty and conformity](../uncertainty-and-conformity/README.md) — decision rules for individual and population specifications.
+- [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md) — decision rules and the risk of wrong decisions.
 - [Fitting geometric elements](../../stages/fitting-geometric-elements.md) — least-squares and other fits that median fits sit beside.
 
 ## Sources

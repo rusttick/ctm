@@ -28,7 +28,7 @@ Planning happens before the scan, so the options are the same whatever [data lev
 
 ## Method families
 
-Physics of penetration and material limits is on [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md); this page covers how planning uses it.
+Physics of penetration and material limits is on [Penetration limits and voltage selection](../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md); this page covers how planning uses it.
 
 ### Penetration and voltage
 
@@ -108,7 +108,9 @@ Physics of penetration and material limits is on [X-ray physics and material lim
 
 ## See also
 
-- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md) — penetration, spectra and material limits in depth.
+- [Penetration limits and voltage selection](../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md) — voltage charts, penetrable thickness and filter examples behind the choice of voltage.
+- [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md) — how the tube makes its spectrum, and the spectrum models and tools.
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md) — the X-ray simulators that can try out a set-up before the scan.
 - [stage B (projection correction)](B-projection-correction.md) — the first processing stage after the scan.
 - [Simulation-based uncertainty](simulation-based-uncertainty.md) — the same simulators used to estimate uncertainty.
 - [Data quality and limits (stage P)](P-data-quality.md) — contrast, transmission and detectability as checks on the data.

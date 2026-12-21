@@ -94,7 +94,7 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 - [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md) — computing MTF and noise from data.
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md) — image-quality indicators as a pipeline stage.
 - [Probability of detection](../../stages/probability-of-detection.md) — detection reliability for defects.
-- [Reference objects and calibration artefacts](../reference-objects/README.md) — resolution and detail test objects in depth.
+- [Objects for resolution, image quality and the focal spot](../reference-objects/resolution-and-image-quality-objects.md) — resolution and detail test objects in depth.
 
 ## Sources
 
@@ -123,15 +123,19 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 - [CT standards and performance verification](README.md)
 - [CT standards for additive manufacturing](additive-manufacturing-ct-standards.md)
 - [CT vocabulary standards](ct-vocabulary-standards.md)
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: J](../../glossary/j.md)
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
 - [Measuring the focal spot](../xray-physics-and-material-limits/focal-spot-measurement.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 - [Objects for resolution, image quality and the focal spot](../reference-objects/resolution-and-image-quality-objects.md)
 - [Penetration limits and voltage selection](../xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

@@ -117,7 +117,9 @@ This page sets out the criteria used by a national library and by French and Kor
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
+- [JT, IGES and 3D PDF](../cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 - [Migration, emulation and virtualisation](migration-and-emulation.md)
 - [Preservation metadata, packaging and fixity](preservation-metadata-packaging-and-fixity.md)
 - [Reproducibility and archival](README.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

@@ -130,7 +130,10 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Multi-material interfaces](multi-material-interfaces.md) and [Phase-contrast edge effects](phase-contrast-edge-effects.md) — sub-pages of this stage.
 - [Segmentation (stage J)](J-segmentation.md) — dividing the volume into materials, which shares methods with this stage.
 - [Surface representation (stage K)](K-surface-representation.md) — turning surface points into a mesh.
-- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md) — acceptance tests in which the threshold choice matters.
+- [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md) — the acceptance tests in which the threshold choice matters.
+- [Operator choices in CT performance tests](../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md) — threshold, protocol and prior knowledge as operator choices in performance tests.
+- [Metal and multi-material effects](../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md) — metal next to lighter materials, and phase contrast in laboratory sources.
+- [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md) — uncertainty from pixel and voxel grids.
 
 ## Sources
 

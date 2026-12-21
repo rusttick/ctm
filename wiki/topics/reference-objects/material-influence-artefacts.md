@@ -111,13 +111,18 @@ This page describes the objects built to reveal that [material influence](../../
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Design criteria and the choice of artefact](artefact-design-and-choice.md)
 - [Families of reference objects](reference-object-families.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: R](../../glossary/r.md)
 - [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md)
+- [How the CT acceptance test designs differ](../ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [Material and defect coverage](../../threads/material-and-defect-coverage.md)
+- [Metal and multi-material effects](../xray-physics-and-material-limits/metal-and-multi-material-effects.md)
+- [Multi-material interfaces](../../stages/multi-material-interfaces.md)
 - [Reference objects and calibration artefacts](README.md)
 - [Reference objects for high-energy CT and dense parts](high-energy-and-dense-part-artefacts.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 - [Workpiece-like reference objects and master samples](workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

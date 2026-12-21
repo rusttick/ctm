@@ -44,7 +44,7 @@ A measurement pipeline needs them to correct the data, to judge their quality an
 - Explicit spectra appear only in lab_CT and CTSimU.
   CTSimU gives photons per second, steradian and milliampere per energy bin, including the tube window but not external filters [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md).
 - The DICOM filter-material codes do not include typical industrial filter alloys such as brass or stainless steel [DICOM PS3](../../sources/d/dicom-ps3_nema_2026.md).
-- How spectra are used and estimated is on [X-ray physics and material limits](../xray-physics-and-material-limits/README.md) and [Projection correction (stage B)](../../stages/B-projection-correction.md).
+- How spectra are used and estimated is on [Estimating the effective spectrum](../xray-physics-and-material-limits/spectrum-estimation-from-transmission.md) and [Projection correction (stage B)](../../stages/B-projection-correction.md).
 
 ## Detectors that count photons
 
@@ -119,6 +119,7 @@ A measurement pipeline needs them to correct the data, to judge their quality an
 - [CT data formats and metadata](README.md)
 - [Describing projection geometry in files](projection-geometry-conventions.md)
 - [Estimating the effective spectrum from tube data and transmission measurements](../xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: O](../../glossary/o.md)
@@ -126,6 +127,7 @@ A measurement pipeline needs them to correct the data, to judge their quality an
 - [Ontologies and semantic approaches for certificates](../digital-quality-infrastructure/ontologies-for-certificates.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Raw projections (data level D0)](../../data-levels/D0-raw-projections.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [Results data model and records](../../threads/results-and-records.md)
 - [Topics](../README.md)
 <!-- referenced-by:end -->

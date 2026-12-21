@@ -38,7 +38,7 @@ In CT metrology this uncertainty enters every deviation measured after alignment
   - In simulation the ellipses covered close to 95 %; [leave-one-out cross-validation](../glossary/l.md#leave-one-out-cross-validation) underestimated the error.
   - The source comes from correlative microscopy; the record keeps it because the mathematics does not depend on the imaging method.
   - The noise model must be known or estimated. Code: ec-clem (licence not checked).
-- [Multi-sphere standards](../glossary/m.md#multi-sphere-standard) are named in the record as fiducials for registering scans; see [Reference objects and calibration artefacts](../topics/reference-objects/README.md).
+- [Multi-sphere standards](../glossary/m.md#multi-sphere-standard) are named in the record as fiducials for registering scans; see [Sphere-based standards](../topics/reference-objects/sphere-based-length-standards.md).
 
 ## Registration error reported in CT
 
@@ -66,6 +66,8 @@ In CT metrology this uncertainty enters every deviation measured after alignment
 - [Point-set registration: ICP and global methods](point-set-registration.md) — the ICP methods whose covariance is estimated here.
 - [Uncertainty (stage Q)](Q-uncertainty.md) — combining contributors into a measurement uncertainty.
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md) — uncertainty frameworks in general.
+- [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md) — the GUM method and building measurement models.
+- [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md) — comparing and combining results with stated uncertainties.
 
 ## Sources
 

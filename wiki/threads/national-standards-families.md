@@ -88,7 +88,7 @@ This page goes country by country and says which subjects the research holds for
 ## See also
 
 - [Tolerancing dialects and CAD inputs across the pipeline](tolerancing-and-cad-inputs.md) — the tolerancing dialects in the pipeline.
-- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md) — CT standards, national and international.
+- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md) and [National CT standards and practice](../topics/ct-standards-and-verification/national-ct-standards.md) — CT standards, national and international.
 - [Material and defect coverage](material-and-defect-coverage.md) — defect taxonomies by material.
 - [How the research was done](../about/research-method.md) — how the language sweeps were run.
 

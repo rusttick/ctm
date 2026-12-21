@@ -113,15 +113,19 @@ This page gathers the identifiers the research recorded for certificates, physic
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Archiving and identifying source code](../reproducibility-and-archival/software-source-archival.md)
 - [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md)
 - [Digital quality infrastructure](README.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 - [Generating, validating and revising certificates](certificate-generation-validation-and-revision.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: P](../../glossary/p.md)
+- [Linking the definition to inspection data](../cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [National programmes for digital certificates](national-digital-certificate-programmes.md)
 - [National standards families that parallel ISO](../../threads/national-standards-families.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [The digital calibration certificate: concept and structure](dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

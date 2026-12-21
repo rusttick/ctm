@@ -97,8 +97,11 @@ Such lists can be written by hand, extracted from drawings, generated from a mod
 ## Referenced by
 
 - [CAD and PMI inputs](README.md)
+- [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md)
+- [Digital and model-based first article inspection](../first-article-inspection/model-based-fai.md)
 - [Engineering drawings as an input](engineering-drawings-as-input.md)
 - [Extracting requirements from drawings](drawing-requirement-extraction.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)

@@ -129,10 +129,12 @@ A project note from 2019 set out the structure [Wiedenhöfer et al. 2019](../../
 
 - [Digital quality infrastructure](README.md)
 - [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 - [Generating, validating and revising certificates](certificate-generation-validation-and-revision.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: H](../../glossary/h.md)
 - [Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md)
 - [National programmes for digital certificates](national-digital-certificate-programmes.md)
 - [Topics](../README.md)
+- [Traceability and the calibration hierarchy](../uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 <!-- referenced-by:end -->

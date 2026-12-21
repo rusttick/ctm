@@ -102,6 +102,8 @@ This page sets out how the sources name and classify them; how CT measures voids
 - [Additive manufacturing defects](additive-manufacturing-defects.md)
 - [Adhesive bonding and joining of plastics](adhesive-bonding-and-plastics-joining.md)
 - [Defects by material and process](README.md)
+- [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: F](../../glossary/f.md)
