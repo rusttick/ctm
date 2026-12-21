@@ -31,5 +31,6 @@ Cheng, Y.; Liu, X.; Liu, J.; Ni, Z. (2015). 利用刚性体识别的三维尺寸
 ## Referenced by
 
 - [CAD作図された機械図面に対するコンピュータ支援寸法検図システム (第1報) 一面図の局所寸法検図について](drawing-dimension-check-cad-drawings_li_1991.md)
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [三维零件模型工程尺寸完备性检查算法](dimension-completeness-mapping-matrix_luo_2018.md)
 <!-- referenced-by:end -->

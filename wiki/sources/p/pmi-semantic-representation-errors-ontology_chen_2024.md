@@ -34,4 +34,6 @@ Chen, Y.; Bai, B.; Gan, Y.; Wang, H.; Lin, X.; Chen, Y. (2024). Ontology-based m
 ## Referenced by
 
 - [A survey on 3D CAD model quality assurance and testing tools](../c/cad-model-quality-testing-survey_gonzalezlluch_2017.md)
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+- [Glossary: S](../../glossary/s.md)
 <!-- referenced-by:end -->

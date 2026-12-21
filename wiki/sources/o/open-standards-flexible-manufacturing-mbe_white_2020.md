@@ -29,5 +29,8 @@ White, M.; Holterman, E.; Bakker, T.; Maggiano, L. (2020). Open Standards for Fl
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
 <!-- referenced-by:end -->

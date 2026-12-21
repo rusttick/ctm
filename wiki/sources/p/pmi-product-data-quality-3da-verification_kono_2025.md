@@ -31,6 +31,7 @@ Kono, A.; Tanaka, F.; Onosato, M. (2025–2026). 3DAモデルにおける国際�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [STEPに基づく製品データ品質保証に関する研究 (第1報–第5報) / STEP製品データ交換のためのデータ品質管理に関する研究 (第4–5報)](../s/stepbased-pdq-assurance_tanaka_2004.md)
 - [モデルベース定義のためのグラフィックPMI国際標準データからセマンティックPMI情報の生成](../g/graphic-to-semantic-pmi-generation_murakami_2026.md)
 <!-- referenced-by:end -->

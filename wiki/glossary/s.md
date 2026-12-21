@@ -2,6 +2,14 @@
 
 # Glossary: S
 
+### Saved view
+
+*Also: saved views; model view; model views*
+
+A stored view of a 3D model that shows a chosen subset of annotations in a set orientation, possibly with a cross-section. [Cheney & Fischer 2015c](../sources/p/pmi-modeling-capability-ctc-verification_cheney_2015.md)
+
+Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+
 ### Scale error
 
 *Also: scale errors; E_S*
@@ -103,6 +111,14 @@ Training a denoising network without clean images, by using a second version of 
 The second version can come from a split of the projections or from another contrast. [Hendriksen et al. 2020](../sources/n/noise2inverse-denoising-tomography_hendriksen_2020.md) [Wagner et al. 2022](../sources/n/noise2contrast-multi-contrast-denoising_wagner_2022.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Semantic representation error
+
+*Also: semantic representation errors; SRE; SREs*
+
+An error in the machine-readable PMI of a model that may not show visually, such as a size attached to edges instead of faces or a missing dimension. [Chen et al. 2024](../sources/p/pmi-semantic-representation-errors-ontology_chen_2024.md)
+
+Main article: [Checking the quality of a supplied definition](../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 
 ### Sensitivity matrix
 
@@ -368,6 +384,14 @@ The research found no dedicated source on stitching industrial CT scans.
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 
+### STL
+
+*Also: STL file; STL files; stereolithography format*
+
+A triangle-mesh format storing facets and normals only, with no units, no metadata and no tolerances. [Library of Congress 2025e](../sources/s/stl-format-description_loc_2025.md)
+
+Main article: [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
+
 ### Stochastic gradient Langevin dynamics
 
 *Also: SGLD*
@@ -416,6 +440,14 @@ A score that compares two images in local structure, brightness and contrast; 1 
 A local summary of the main directions in which grey values change around a voxel. (general definition)
 One source derives fibre orientation from it at about 3 voxels per fibre diameter. [Baranowski et al. 2020](../sources/l/local-fibre-orientation-roi-ct_baranowski_2020.md)
 
+### Structured tessellation
+
+*Also: structured tessellated geometry; tessellated structured geometry; geometric link*
+
+Tessellated geometry in STEP that keeps one tessellated face, edge or vertex per exact B-rep entity, optionally linked back to the exact surface. [CAx Implementor Forum 2019](../sources/r/rp-tessellated-3d-geometry_caxif_2024.md)
+
+Main article: [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
+
 ### Structured-light scanning
 
 *Also: structured-light scanner; structured light; optical scanning; optical scanner; optical scanners*
@@ -457,6 +489,14 @@ Main article: [Experimental uncertainty routes](../stages/experimental-uncertain
 Learned methods that turn a low-resolution image into a higher-resolution one, trained on pairs of low- and high-resolution images. [Wang et al. 2019](../sources/s/super-resolution-micro-ct-deeprock-edsrgan_wang_2019.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Supplemental geometry
+
+*Also: supplementary geometry; 補足幾何形状; construction geometry; auxiliary geometry; reference geometry*
+
+Geometry in a model that is not part of the manufactured shape, such as datum planes, axes and centre lines, kept so that PMI can reference it. [CAx Implementor Forum 2025b](../sources/r/rp-supplemental-geometry_caxif_2025.md)
+
+Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 
 ### Supplier
 

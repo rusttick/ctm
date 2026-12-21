@@ -30,5 +30,5 @@ Ota, J.; Koezuka, T.; Arita, H.; Nakamura, T.; Tomiyama, K. (1994). 機械図面
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Extracting requirements from drawings](../../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 <!-- referenced-by:end -->

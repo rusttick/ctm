@@ -35,5 +35,8 @@ Agovic, A.; Trautner, T.; Bleicher, F. (2022). Digital Transformation – Implem
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
 <!-- referenced-by:end -->

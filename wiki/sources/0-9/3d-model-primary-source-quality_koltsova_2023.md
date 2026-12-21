@@ -35,5 +35,7 @@ Koltsova, I. A.; Kadolich, Zh. V. (2023). 3D-модель первоисточн
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 <!-- referenced-by:end -->

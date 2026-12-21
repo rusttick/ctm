@@ -33,5 +33,11 @@ US Army DEVCOM Armaments Center (2024). MIL-STD-31000 Technical Data Packages in
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: N](../../glossary/n.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 - [MIL-STD-31000B Department of Defense Standard Practice: Technical Data Packages](mil-std-31000b_dod_2018.md)
+- [Product definition for additive manufacturing](../../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
 <!-- referenced-by:end -->

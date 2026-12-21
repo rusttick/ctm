@@ -2,6 +2,14 @@
 
 # Glossary: V
 
+### Validation property
+
+*Also: validation properties; geometric validation properties; tessellated validation properties; PMI validation properties*
+
+A value such as volume, area, centroid or an annotation count written into an exchange file, so the receiver can recompute it and confirm the data survived translation. [CAx Implementor Forum 2023a](../sources/r/rp-geometric-validation-properties_caxif_2024.md)
+
+Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
+
 ### Variables data
 
 *Also: variables; variable data; attribute data; attributes; 変数データ; 属性データ*
@@ -28,6 +36,14 @@ Approximating a posterior distribution by the closest member of a simpler family
 One CT thesis uses it to reconstruct a volume together with a variance per voxel. [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md)
 
 Main article: [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+
+### Vector drawing
+
+*Also: vector drawings; vector PDF; digital PDF drawing*
+
+A drawing stored as lines and text objects, such as a CAD-exported PDF, DXF or SVG, whose text can be read without character recognition. [Villena Toro et al. 2023](../sources/o/ocr-engineering-drawings-quality-control_villenatoro_2023.md)
+
+Main article: [Engineering drawings as an input](../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
 
 ### Vector geometry
 

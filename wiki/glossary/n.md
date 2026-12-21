@@ -20,6 +20,14 @@ One CT planning framework used it over the part's rotations, translations and di
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
+### Neutral format
+
+*Also: neutral formats; neutral file; neutral files; native format; native CAD; viewable format; viewable; viewables*
+
+In US defence practice, a format for exchange between machines, such as STEP, IGES or STL; native formats are those of the authoring system, viewable formats are for people. [US Army DEVCOM Armaments Center 2024](../sources/m/mil-std-31000-tdps-acquisition_windham_2024.md)
+
+Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+
 ### NN-FDK
 
 *Also: neural-network FDK*

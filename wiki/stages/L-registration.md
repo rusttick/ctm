@@ -160,6 +160,7 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md)
 - [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
@@ -179,6 +180,7 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Point-set registration: ICP and global methods](point-set-registration.md)
 - [Surface representation (stage K)](K-surface-representation.md)
+- [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of a registration](registration-uncertainty.md)

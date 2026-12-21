@@ -39,11 +39,16 @@ Lipman, R.R.; Filliben, J.J. (2020). Testing Implementations of Geometric Dimens
 ## Referenced by
 
 - [Bezvýkresová dokumentace ve strojírenství](../d/drawingless-documentation-engineering_rondos_2023.md)
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
 - [Glossary: P](../../glossary/p.md)
 - [ISO 14306-1:2024 — Industrial automation systems and integration — JT file format specification for 3D visualization — Part 1: Overview and fundamental principles](../i/iso-14306-1_iso_2024.md)
 - [ISO 14739-1:2014 — Document management — 3D use of Product Representation Compact (PRC) format — Part 1: PRC 10001](../i/iso-14739-1_iso_2014.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 - [MIL-STD-31000B Department of Defense Standard Practice: Technical Data Packages](../m/mil-std-31000b_dod_2018.md)
 - [Ontology-based methodology for the intelligent detection of product manufacturing information semantic representation errors in the model-based definition](../p/pmi-semantic-representation-errors-ontology_chen_2024.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 - [Using semantic Geometric Dimensioning and Tolerancing (GD&T) information from STEP AP242 neutral exchange files for robotic applications](../s/semantic-gdt-step-ap242-robotic_mohammed_2023.md)
 <!-- referenced-by:end -->

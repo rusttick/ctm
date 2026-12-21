@@ -29,4 +29,5 @@ Leirmo, T.L.; Semeniuta, O.; Martinsen, K. (2020). Tolerancing from STL data: A 
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

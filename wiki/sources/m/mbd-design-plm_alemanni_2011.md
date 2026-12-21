@@ -34,5 +34,5 @@ Alemanni, M.; Destefanis, F.; Vezzetti, E. (2011). Model-based definition design
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
 <!-- referenced-by:end -->

@@ -30,6 +30,7 @@ Hiraoka, H.; Tanaka, F.; Kobayashi, K.; Soma, A. (2006). 形状データ品質�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [ISO 10303-59 — Industrial automation systems and integration — Product data representation and exchange — Part 59: Integrated generic resource: Quality of product shape data](iso-10303-59_iso_2021.md)
 - [STEPに基づく製品データ品質保証に関する研究 (第1報–第5報) / STEP製品データ交換のためのデータ品質管理に関する研究 (第4–5報)](../s/stepbased-pdq-assurance_tanaka_2004.md)
 <!-- referenced-by:end -->

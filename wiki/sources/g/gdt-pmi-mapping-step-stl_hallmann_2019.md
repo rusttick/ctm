@@ -29,4 +29,5 @@ Hallmann, M.; Goetz, S.; Schleich, B. (2019). Mapping of GD&T information and PM
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

@@ -33,5 +33,7 @@ Hoffmann, C.; Shapiro, V.; Srinivasan, V. (2014). Geometric interoperability via
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

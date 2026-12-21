@@ -110,6 +110,7 @@ The same symbol can mean something different in an older edition, and the defaul
 ## Referenced by
 
 - [ASME Y14.5 and the American standards line](asme-y14-5-system.md)
+- [Engineering drawings as an input](../cad-and-pmi-inputs/engineering-drawings-as-input.md)
 - [General tolerances](general-tolerances.md)
 - [National dialects: Europe and the Americas](national-dialects-europe-and-americas.md)
 - [Size tolerances and the envelope question](size-tolerancing-and-envelope.md)

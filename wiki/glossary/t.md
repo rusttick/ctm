@@ -96,6 +96,15 @@ A signed token from a trusted authority proving that data existed before a given
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
 
+### Title block
+
+*Also: title blocks; information block*
+
+The block on a drawing that holds identifying data such as part number, material and the standards that apply. (general definition)
+Drawing readers treat it as a separate region. [Villena Toro et al. 2023](../sources/o/ocr-engineering-drawings-quality-control_villenatoro_2023.md)
+
+Main article: [Engineering drawings as an input](../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+
 ### Tolerance acceptance rule
 
 *Also: tolerance acceptance rules; acceptance rule; maximum-tolerance rule; max rule; 16 % rule; 16% rule; median rule*

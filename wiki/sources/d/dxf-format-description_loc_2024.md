@@ -33,5 +33,7 @@ Library of Congress (n.d., checked 2026-11-09). DXF (AutoCAD Drawing Interchange
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Glossary: D](../../glossary/d.md)
 - [Preserving Computer-Aided Design (CAD)](../p/preserving-cad_ball_2013.md)
 <!-- referenced-by:end -->

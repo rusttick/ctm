@@ -33,4 +33,7 @@ Kheddouci, F. (2010). L'archivage à long terme de la maquette numérique 3D ann
 ## Referenced by
 
 - [Capture des annotations au sein de la maquette numérique en développement de produits aéronautiques](../t/transposition-annotations-maquette-aeronautique_venne_2009.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

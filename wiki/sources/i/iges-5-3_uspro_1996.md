@@ -27,5 +27,6 @@ US Product Data Association / IGES/PDES Organization (1996). Initial Graphics Ex
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: I](../../glossary/i.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 <!-- referenced-by:end -->

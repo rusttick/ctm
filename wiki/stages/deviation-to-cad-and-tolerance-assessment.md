@@ -167,6 +167,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 - [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md)
 - [Differences between ISO GPS and ASME Y14.5](../topics/tolerancing-gdt-gps/iso-asme-differences.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
@@ -187,6 +188,8 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 - [Glossary: T](../glossary/t.md)
 - [Glossary: W](../glossary/w.md)
 - [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
+- [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 - [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Wall thickness and warpage](wall-thickness-and-warpage.md)

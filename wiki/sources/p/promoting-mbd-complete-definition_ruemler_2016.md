@@ -35,5 +35,7 @@ Ruemler, S.P.; Zimmerman, K.E.; Hartman, N.W.; Hedberg, T.; Barnard Feeney, A. (
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
 <!-- referenced-by:end -->

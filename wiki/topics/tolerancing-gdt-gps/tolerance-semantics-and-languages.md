@@ -120,6 +120,7 @@ Since the 1980s researchers have proposed such formal meanings, data structures 
 - [Glossary: O](../../glossary/o.md)
 - [National dialects: Europe and the Americas](national-dialects-europe-and-americas.md)
 - [National dialects: Japan, China and Korea](national-dialects-asia.md)
+- [Semantic and presentation PMI](../cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 - [Size tolerances and the envelope question](size-tolerancing-and-envelope.md)
 - [The ISO GPS system and its concepts](gps-system-and-concepts.md)
 - [Tolerancing: GD&T and GPS](README.md)

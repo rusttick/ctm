@@ -147,6 +147,8 @@ This page lists what each record holds and how long it is kept; how individual r
 ## Referenced by
 
 - [Authority conformity inspection and government first article testing](authority-and-government-first-article.md)
+- [Characteristic lists and DMIS](../cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+- [Engineering drawings as an input](../cad-and-pmi-inputs/engineering-drawings-as-input.md)
 - [First article inspection](README.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: C](../../glossary/c.md)
@@ -156,5 +158,6 @@ This page lists what each record holds and how long it is kept; how individual r
 - [Measuring and recording results in first article inspection](fai-measurement-and-results.md)
 - [National first article regimes](fai-national-regimes.md)
 - [Production part approval and initial-sample approval](production-part-approval.md)
+- [Standards for authoring and delivering model-based definitions](../cad-and-pmi-inputs/mbd-practice-standards.md)
 - [Steps of a first article inspection](fai-process-steps.md)
 <!-- referenced-by:end -->

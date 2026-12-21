@@ -40,5 +40,12 @@ Villena Toro, J.; Wiberg, A.; Tarkian, M. (2023). Optical character recognition 
 
 - [A strategy to classify and resolve ambiguities when reverse engineering drawings to CAD models](../d/drawing-ambiguities-reverse-engineering_company_2024.md)
 - [Automatic raster engineering drawing digitisation for legacy parts towards advanced manufacturing](../r/raster-drawing-digitisation-legacy-parts_maupou_2024.md)
+- [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Extracting requirements from drawings](../../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 - [Extraction of dimension requirements from engineering drawings for supporting quality control in production processes](../d/dimension-requirements-drawings-qc_scheibel_2021.md)
+- [Glossary: O](../../glossary/o.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: T](../../glossary/t.md)
+- [Glossary: V](../../glossary/v.md)
 <!-- referenced-by:end -->

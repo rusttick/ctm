@@ -34,6 +34,10 @@ CAx Implementor Forum (CAx-IF) (2023). Recommended Practices for Geometric and A
 ## Referenced by
 
 - [EN 9300 — series, Aerospace series — LOTAR — LOng Term Archiving and Retrieval of digital technical product documentation such as 3D, CAD and PDM data (ASD-STAN / CEN; joint with the LOTAR International project). Parts of interest: -001:2024 …](../e/en-9300-lotar_asd_2024.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: V](../../glossary/v.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 - [VDA 4955 — Umfang und Qualität von CAD/CAM-Daten (Scope and quality of CAD/CAM data), Verband der Automobilindustrie, AG Datenqualität; parts 4955/1 and 4955/2](../v/vda-4955-cad-data-quality_vda_2002.md)
 - [三次元図面(MBD)による設計情報の伝達・管理における3Dモデルデータ変形問題と変形・無変形の検証技術](../m/mbd-3d-model-deformation-validation_fujitani_2010.md)
 <!-- referenced-by:end -->

@@ -32,5 +32,7 @@ CAx Implementor Forum (CAx-IF) (2025). Recommended Practices for Supplemental Ge
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
 <!-- referenced-by:end -->

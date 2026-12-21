@@ -87,6 +87,7 @@ The ISO standards for profile texture were replaced in 2021, and areal (3D) text
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Engineering drawings as an input](../cad-and-pmi-inputs/engineering-drawings-as-input.md)
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: T](../../glossary/t.md)
 - [Tolerancing: GD&T and GPS](README.md)

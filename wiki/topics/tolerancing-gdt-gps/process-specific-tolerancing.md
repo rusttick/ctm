@@ -118,6 +118,7 @@ A first article of such a part must be checked against those standards, and some
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: T](../../glossary/t.md)
 - [National dialects: Japan, China and Korea](national-dialects-asia.md)
+- [Product definition for additive manufacturing](../cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
 - [Size tolerances and the envelope question](size-tolerancing-and-envelope.md)
 - [The measurand and verification of tolerances](tolerance-measurand-and-verification.md)
 - [Tolerancing: GD&T and GPS](README.md)

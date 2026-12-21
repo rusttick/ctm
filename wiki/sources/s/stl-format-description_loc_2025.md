@@ -35,6 +35,8 @@ Library of Congress (2025). STL (STereoLithography) File Format Family. Format d
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: S](../../glossary/s.md)
 - [Glossary: T](../../glossary/t.md)
 - [Surface representation (stage K)](../../stages/K-surface-representation.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

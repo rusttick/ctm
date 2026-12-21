@@ -37,9 +37,13 @@ CAx Implementor Forum (CAx-IF) (2019). Recommended Practices for 3D Tessellated 
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Glossary: S](../../glossary/s.md)
 - [Glossary: T](../../glossary/t.md)
 - [Recommended Practices for Alternative Shapes](rp-alternative-shapes_caxif_2025.md)
 - [Recommended Practices for Geometric and Assembly Validation Properties](rp-geometric-validation-properties_caxif_2024.md)
 - [Registration (stage L)](../../stages/L-registration.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
 - [Surface representation (stage K)](../../stages/K-surface-representation.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

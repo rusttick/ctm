@@ -33,5 +33,7 @@ Molchanova, V. S. (2015). Адаптивный пороговый метод б�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Extracting requirements from drawings](../../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
+- [Glossary: B](../../glossary/b.md)
 <!-- referenced-by:end -->

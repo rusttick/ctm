@@ -36,5 +36,7 @@ Scheibel, B.; Mangler, J.; Rinderle-Ma, S. (2021). Extraction of dimension requi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Extracting requirements from drawings](../../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
 <!-- referenced-by:end -->

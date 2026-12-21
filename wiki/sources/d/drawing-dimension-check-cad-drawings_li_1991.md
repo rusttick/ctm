@@ -29,5 +29,6 @@ Li, ?.; Ono, T.; Tsujio, S. (1991). CAD作図された機械図面に対する�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+- [Extracting requirements from drawings](../../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 <!-- referenced-by:end -->

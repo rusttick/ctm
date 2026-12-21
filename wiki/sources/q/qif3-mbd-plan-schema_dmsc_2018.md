@@ -39,6 +39,12 @@ Dimensional Metrology Standards Consortium (2018). Quality Information Framework
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Glossary: C](../../glossary/c.md)
 - [Glossary: Q](../../glossary/q.md)
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 <!-- referenced-by:end -->

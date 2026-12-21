@@ -2,6 +2,14 @@
 
 # Glossary: I
 
+### IGES
+
+*Also: Initial Graphics Exchange Specification; IGES 5.3*
+
+The first neutral CAD exchange format (version 1.0 in 1980, last version 5.3 in 1996); its dimensions are drafting graphics, not semantic tolerances. [Nagel et al. 1980](../sources/i/iges-v1_nagel_1980.md) [US Product Data Association / IGES/PDES… 1996](../sources/i/iges-5-3_uspro_1996.md)
+
+Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+
 ### Image domain
 
 *Also: image-domain; volume domain; volume-domain; image space*

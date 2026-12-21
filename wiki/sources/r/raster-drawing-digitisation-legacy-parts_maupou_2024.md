@@ -36,6 +36,9 @@ Maupou, C.; Yang, Y.; Fodop, G.; Qie, Y.; Migliorini, C.; Mehdi-Souzani, C.; Anw
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Extracting requirements from drawings](../../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
+- [Glossary: R](../../glossary/r.md)
 - [Адаптивный пороговый метод бинаризации растровых изображений технических чертежей](../a/adaptive-binarisation-technical-drawings_molchanova_2015.md)
 - [機械図面自動認識システム](../m/mechanical-drawing-recognition-blackboard_ota_1994.md)
 <!-- referenced-by:end -->

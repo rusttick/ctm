@@ -30,5 +30,6 @@ González-Lluch, C.; Company, P.; Contero, M.; Camba, J. D.; Plumed, R. (2017). 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
 <!-- referenced-by:end -->

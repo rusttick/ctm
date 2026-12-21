@@ -37,3 +37,11 @@ A plain-text format for structured data as nested names and values. (general def
 One scan-description format for industrial CT is written in it. [WIPANO CTSimU Project 2023](../sources/c/ctsimu-scenario-file-format_bam_2023.md)
 
 Main article: [CT data formats and metadata](../topics/ct-data-formats/README.md)
+
+### JT
+
+*Also: JT file; JT file format; ISO 14306*
+
+A binary format for 3D visualisation of product data, standardised as ISO 14306; JT files can carry semantic and graphic PMI. [ISO 14306-1:2024](../sources/i/iso-14306-1_iso_2024.md)
+
+Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)

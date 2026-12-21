@@ -88,6 +88,7 @@ With hundreds of characteristics on one part, the chance that at least one decis
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: G](../glossary/g.md)

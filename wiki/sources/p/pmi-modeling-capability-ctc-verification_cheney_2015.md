@@ -35,6 +35,11 @@ Cheney, D.C.; Fischer, B.R. (2015). Measuring the PMI Modeling Capability in CAD
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: S](../../glossary/s.md)
 - [Measuring the PMI Modeling Capability in CAD Systems: Report 2 - Combined Test Case Validation](pmi-ctc-validation-report2_cheney_2015.md)
 - [Measuring the PMI Modeling Capability in CAD Systems: Report 3 - Fully-Toleranced Test Case Verification](pmi-ftc-verification-report3_cheney_2015.md)
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 <!-- referenced-by:end -->

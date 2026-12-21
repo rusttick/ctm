@@ -23,5 +23,6 @@ ASME Y14.47-2023 Model Organization Practices (Engineering Product Definition an
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Product definition for additive manufacturing](../../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
 <!-- referenced-by:end -->

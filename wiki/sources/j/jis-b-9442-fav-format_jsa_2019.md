@@ -34,5 +34,8 @@ JIS B 9442:2019 3Dモデル用FAVフォーマットの仕様 (Specification of F
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Product definition for additive manufacturing](../../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
 - [Segmentation (stage J)](../../stages/J-segmentation.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

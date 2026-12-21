@@ -35,5 +35,7 @@ Uski, P. (2024). Model-Based Definition in Manufacturing Ecosystems: A Case of F
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 <!-- referenced-by:end -->

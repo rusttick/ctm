@@ -183,6 +183,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)

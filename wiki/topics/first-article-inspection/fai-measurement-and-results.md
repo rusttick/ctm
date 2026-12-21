@@ -143,6 +143,7 @@ This is where first article inspection meets [measurement uncertainty](../../glo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Characteristic lists and DMIS](../cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Digital and model-based first article inspection](model-based-fai.md)
 - [First article inspection](README.md)
 - [First article records and reports](fai-records-and-reports.md)

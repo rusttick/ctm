@@ -160,6 +160,14 @@ The research holds no description of how it works.
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Bill of characteristics
+
+*Also: BoC; bills of characteristics*
+
+The list of characteristics an inspection plan must verify, with designators, identifiers, links to features, datums and tolerances. [Huang et al. 2016](../sources/q/qif-end-to-end-demo-imts_huang_2016.md)
+
+Main article: [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+
 ### Bimodal energy model
 
 *Also: two-energy model; bimodal-energy model*
@@ -168,6 +176,14 @@ A beam-hardening model that represents the polychromatic beam by two energies, w
 One learned workflow estimates these parameters from a projection value and the path length. [Rahman et al. 2023](../sources/d/deep-learning-workflow-accelerated-industrial-xct_rahman_2023.md)
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
+### Binarisation
+
+*Also: binarization; бинаризация; image binarisation*
+
+Turning a grey or colour image into black and white, as a first step in reading scanned drawings. [Molchanova 2015](../sources/a/adaptive-binarisation-technical-drawings_molchanova_2015.md)
+
+Main article: [Extracting requirements from drawings](../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 
 ### Bitwise reproducibility
 

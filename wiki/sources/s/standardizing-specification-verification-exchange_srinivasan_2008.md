@@ -26,5 +26,6 @@ Srinivasan, V. (2008). Standardizing the specification, verification, and exchan
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 <!-- referenced-by:end -->

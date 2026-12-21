@@ -8,6 +8,7 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 - [Calibration and verification workflows (stage R)](../stages/R-calibration-and-verification.md)
 - [Data quality and limits (stage P)](../stages/P-data-quality.md)
 - [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)

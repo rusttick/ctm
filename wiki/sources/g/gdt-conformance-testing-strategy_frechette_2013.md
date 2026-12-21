@@ -29,4 +29,7 @@ Frechette, S.P.; Jones, A.T.; Fischer, B.R. (2013). Strategy for Testing Conform
 ## Referenced by
 
 - [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [Glossary: C](../../glossary/c.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 <!-- referenced-by:end -->

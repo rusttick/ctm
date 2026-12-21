@@ -30,6 +30,7 @@ Tanaka, F.; Iwata, T.; Kishinami, T.; Akama, K.; Onosato, M. (2003–2005). STEP
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [ISO 10303-59 — Industrial automation systems and integration — Product data representation and exchange — Part 59: Integrated generic resource: Quality of product shape data](../i/iso-10303-59_iso_2021.md)
 - [形状データ品質の国際規格ISO 10303-59の開発](../i/iso-10303-59-shape-data-quality-development_hiraoka_2006.md)
 <!-- referenced-by:end -->

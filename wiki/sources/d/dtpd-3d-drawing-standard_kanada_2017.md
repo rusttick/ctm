@@ -36,7 +36,12 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: 0-9](../../glossary/0-9.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: M](../../glossary/m.md)
 - [JIS B 0060-1…-10 — デジタル製品技術文書情報 (Digital technical product documentation, DTPD), Japanese Standards Association / JISC. Parts 1–2 established October 2015; parts 3–4 2017 (per JAMA slides); part 8 (indication of attributes for 3D annotated models) March …](../j/jis-b0060-dtpd-series_jsa_2015.md)
 - [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 - [Surface texture indications](../../topics/tolerancing-gdt-gps/surface-texture-indications.md)
 <!-- referenced-by:end -->

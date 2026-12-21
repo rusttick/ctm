@@ -110,6 +110,7 @@ Because a CT scan measures every surface of a part, general tolerances decide wh
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Engineering drawings as an input](../cad-and-pmi-inputs/engineering-drawings-as-input.md)
 - [Glossary: G](../../glossary/g.md)
 - [Legacy editions on old drawings](legacy-tolerancing-editions.md)
 - [National dialects: Europe and the Americas](national-dialects-europe-and-americas.md)

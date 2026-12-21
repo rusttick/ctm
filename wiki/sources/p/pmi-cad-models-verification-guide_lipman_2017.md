@@ -35,8 +35,11 @@ Lipman, R.R.; Filliben, J.J. (2017). Guide to the NIST PMI CAD Models and CAD Sy
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: P](../../glossary/p.md)
 - [ISO 14306-1:2024 — Industrial automation systems and integration — JT file format specification for 3D visualization — Part 1: Overview and fundamental principles](../i/iso-14306-1_iso_2024.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 - [Measuring the PMI Modeling Capability in CAD Systems: Report 1 - Combined Test Case Verification](pmi-modeling-capability-ctc-verification_cheney_2015.md)
 - [Strategy for Testing Conformance to Geometric Dimensioning & Tolerancing Standards](../g/gdt-conformance-testing-strategy_frechette_2013.md)
 - [Testing Implementations of Geometric Dimensioning and Tolerancing in CAD Software](../t/testing-gdt-implementations-cad_lipman_2020.md)
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 <!-- referenced-by:end -->

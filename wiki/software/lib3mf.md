@@ -21,4 +21,5 @@ C++ reference implementation of the 3D Manufacturing Format with reading, writin
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

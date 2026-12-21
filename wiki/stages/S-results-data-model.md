@@ -164,11 +164,14 @@ Details are on [Provenance and integrity of result records](result-record-proven
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
+- [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Formats for result records](result-record-formats.md)
+- [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

@@ -39,5 +39,8 @@ Quintana, V. (2011). Vers l'élimination des dessins d'ingénierie des processus
 ## Referenced by
 
 - [Capture des annotations au sein de la maquette numérique en développement de produits aéronautiques](../t/transposition-annotations-maquette-aeronautique_venne_2009.md)
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 - [Will Model-based Definition replace engineering drawings throughout the product lifecycle? A global perspective from aerospace industry](../m/mbd-replace-drawings_quintana_2010.md)
 <!-- referenced-by:end -->

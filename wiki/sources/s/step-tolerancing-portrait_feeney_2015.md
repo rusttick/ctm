@@ -29,9 +29,15 @@ Barnard Feeney, A.; Frechette, S.P.; Srinivasan, V. (2015). A Portrait of an ISO
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: C](../../glossary/c.md)
 - [ISO 10303-242:2025 — Industrial automation systems and integration — Product data representation and exchange — Part 242: Application protocol: Managed model-based 3D engineering](../i/iso-10303-242_iso_2025.md)
 - [ISO 14306-1:2024 — Industrial automation systems and integration — JT file format specification for 3D visualization — Part 1: Overview and fundamental principles](../i/iso-14306-1_iso_2024.md)
 - [ISO 16792:2021 — Technical product documentation — Digital product definition data practices](../i/iso-16792_iso_2021.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 - [Standardizing the specification, verification, and exchange of product geometry: Research, status and trends](standardizing-specification-verification-exchange_srinivasan_2008.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
 - [Strategy for Testing Conformance to Geometric Dimensioning & Tolerancing Standards](../g/gdt-conformance-testing-strategy_frechette_2013.md)
 <!-- referenced-by:end -->

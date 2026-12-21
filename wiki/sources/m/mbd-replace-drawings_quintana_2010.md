@@ -28,5 +28,6 @@ Quintana, V.; Rivest, L.; Pellerin, R.; Venne, F.; Kheddouci, F. (2010). Will Mo
 ## Referenced by
 
 - [Capture des annotations au sein de la maquette numérique en développement de produits aéronautiques](../t/transposition-annotations-maquette-aeronautique_venne_2009.md)
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
 - [Vers l'élimination des dessins d'ingénierie des processus de modification d'ingénierie en aéronautique](../e/elimination-dessins-modification-ingenierie_quintana_2011.md)
 <!-- referenced-by:end -->

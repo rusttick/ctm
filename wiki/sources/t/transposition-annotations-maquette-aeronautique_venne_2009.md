@@ -33,5 +33,6 @@ Venne, F. (2009). Capture des annotations au sein de la maquette numérique en d
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 <!-- referenced-by:end -->

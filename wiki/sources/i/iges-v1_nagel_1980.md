@@ -33,5 +33,8 @@ Nagel, R.N.; Braithwaite, W.W.; Kennicott, P.R. (1980). Initial Graphics Exchang
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Glossary: I](../../glossary/i.md)
 - [Initial Graphics Exchange Specification IGES 5.3 (ANSI/US PRO/IPO-100-1996), 23 September 1996 (status: ANSI approval lapsed 2006; no further versions)](iges-5-3_uspro_1996.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 <!-- referenced-by:end -->

@@ -59,6 +59,7 @@ Dimensional Metrology Standards Consortium (2018). Quality Information Framework
 - [IEEE Std 1636.1-2018 — Software Interface for Maintenance Information Collection and Analysis (SIMICA): Exchanging Test Results and Session Information via XML and OWL](../i/ieee-1636-1-simica-test-results_ieee_2018.md)
 - [ISO 23952:2020 — Automation systems and integration — Quality information framework (QIF) — An integrated model for manufacturing quality information](../i/iso-23952_iso_2020.md)
 - [QIF 4.0 (draft revision of ANSI/DMSC QIF 3.0-2018 / ISO 23952:2020), status: draft in working group; ANSI submission intended](qif-4-0-draft_dmsc_2024.md)
+- [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 - [Quality Information Framework (QIF) 3.0 — XML schemas for the input side: QIFDocument.xsd, QIFProduct.xsd (MBD), Features.xsd, Characteristics.xsd, IntermediatesPMI.xsd, PrimitivesPMI.xsd, QIFPlan.xsd](qif3-mbd-plan-schema_dmsc_2018.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

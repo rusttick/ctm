@@ -34,5 +34,7 @@ Moreno-García, C.F.; Elyan, E.; Jayne, C. (2019). New trends on digitisation of
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Extracting requirements from drawings](../../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 - [Адаптивный пороговый метод бинаризации растровых изображений технических чертежей](../a/adaptive-binarisation-technical-drawings_molchanova_2015.md)
 <!-- referenced-by:end -->

@@ -35,6 +35,14 @@ Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 A procedure for fitting a model to data that contain outliers. It is named among global registration routes, and one CAD-to-CT method uses it to discard wrong ellipse centres. [Huang et al. 2021](../sources/p/point-cloud-registration-survey_huang_2021.md) [Ogonowski et al. 2026](../sources/c/cad-to-ct-registration-cylinders-ellipse-axis_ogonowski_2026.md)
 The research holds no description of how it works.
 
+### Raster drawing
+
+*Also: raster drawings; scanned drawing; scanned drawings; スキャン図面*
+
+A drawing stored as an image, from digital tools or from scans and photographs of paper; its text must be recognised before use. [Villena Toro et al. 2023](../sources/o/ocr-engineering-drawings-quality-control_villenatoro_2023.md) [Maupou et al. 2024](../sources/r/raster-drawing-digitisation-legacy-parts_maupou_2024.md)
+
+Main article: [Engineering drawings as an input](../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+
 ### Reference defect
 
 *Also: reference defects; artificial defect; artificial defects; flaw phantom; flaw phantoms; calibrated defect; seeded flaw*
@@ -78,6 +86,14 @@ The region of a part, set on the drawing, in which porosity is evaluated; in 2D 
 BDG P 203 states that porosity values depend on its size and place. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
+### Region indicator
+
+*Also: region indicators; bounded surface region indicator; volume region indicator*
+
+In ASME Y14.46, a symbol that bounds a surface or volume region of an additive part so that a tolerance can apply to it. [ASME Y14.46-2022](../sources/a/asme-y14-46_asme_2022.md)
+
+Main article: [Product definition for additive manufacturing](../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
 
 ### Region-of-interest CT
 

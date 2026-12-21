@@ -26,5 +26,5 @@ Goher, K.; Shehab, E.; Al-Ashaab, A. (2021). Model-Based Definition and Enterpri
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
 <!-- referenced-by:end -->

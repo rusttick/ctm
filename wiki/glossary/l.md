@@ -71,6 +71,14 @@ In acceptance tests, the error in measuring a calibrated length, such as the dis
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### Level of detail
+
+*Also: levels of detail; LOD; continuous level of detail*
+
+One of several versions of the same shape at different resolutions, for example a precise B-rep plus coarser meshes in one STEP file. [CAx Implementor Forum 2025a](../sources/r/rp-alternative-shapes_caxif_2025.md)
+
+Main article: [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
+
 ### Level set
 
 *Also: zero level set; level-set method; Chan-Vese*
@@ -164,3 +172,11 @@ A quantity of items made under the same conditions and handled as one for inspec
 Nuclear dedication bases sampling on lot or batch homogeneity; Russian practice gates series production on the first industrial lot. [NRC IP 43004](../sources/i/ip-43004-commercial-grade-dedication_nrc_2023.md) [GOST R 15.301-2016](../sources/g/gost-r-15-301-product-development-production_rosstandart_2016.md)
 
 Main article: [Per-cavity, per-tool and per-site practice](../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+
+### LOTAR
+
+*Also: EN 9300; NAS 9300; long-term archiving and retrieval*
+
+The aerospace standard series EN 9300 for long-term archiving and retrieval of 3D CAD, PMI and product data, with parts for explicit geometry, graphic PMI and semantic PMI. [EN 9300a](../sources/e/en-9300-lotar_asd_2024.md) [EN 9300b](../sources/l/lotar-en9300-series_asd_2026.md)
+
+Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)

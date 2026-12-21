@@ -33,6 +33,9 @@ Ecma International (2007). ECMA-363 Universal 3D File Format. 4th edition, June 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: U](../../glossary/u.md)
 - [ISO 24517-1:2008 — Document management — Engineering document format using PDF — Part 1: Use of PDF 1.6 (PDF/E-1)](../i/iso-24517-1_iso_2008.md)
 - [ISO 32000-2:2020 — Document management — Portable document format — Part 2: PDF 2.0](../i/iso-32000-2_iso_2020.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

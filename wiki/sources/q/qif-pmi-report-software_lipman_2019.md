@@ -34,5 +34,9 @@ Lipman, R.R. (2019). Software to Report Product and Manufacturing Information in
 ## Referenced by
 
 - [Conformance checking of PMI representation in CAD model STEP data exchange files](../p/pmi-step-conformance-checking_lipman_2015.md)
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [NIST STEP File Analyzer and Viewer](../../software/nist-step-file-analyzer-and-viewer.md)
+- [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 <!-- referenced-by:end -->

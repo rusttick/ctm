@@ -23,4 +23,5 @@ US Department of Defense (2018). MIL-STD-31000B Department of Defense Standard P
 ## Referenced by
 
 - [MIL-STD-31000 Technical Data Packages in Acquisition](mil-std-31000-tdps-acquisition_windham_2024.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
 <!-- referenced-by:end -->

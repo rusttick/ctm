@@ -30,6 +30,9 @@ VDA 4955 Umfang und Qualität von CAD/CAM-Daten (Scope and quality of CAD/CAM da
 ## Referenced by
 
 - [A survey on 3D CAD model quality assurance and testing tools](../c/cad-model-quality-testing-survey_gonzalezlluch_2017.md)
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+- [Glossary: P](../../glossary/p.md)
 - [ISO 10303-59 — Industrial automation systems and integration — Product data representation and exchange — Part 59: Integrated generic resource: Quality of product shape data](../i/iso-10303-59_iso_2021.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 - [形状データ品質の国際規格ISO 10303-59の開発](../i/iso-10303-59-shape-data-quality-development_hiraoka_2006.md)
 <!-- referenced-by:end -->

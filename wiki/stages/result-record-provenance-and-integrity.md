@@ -142,5 +142,7 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
 - [Glossary: P](../glossary/p.md)
 - [Glossary: T](../glossary/t.md)
 - [Glossary: X](../glossary/x.md)
+- [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [Results data model (stage S)](S-results-data-model.md)
+- [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

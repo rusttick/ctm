@@ -143,6 +143,14 @@ Reducing random noise in an image or volume while keeping its structures. (gener
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Derivative model
+
+*Also: derivative; derivatives; derivative file; derivative files; derivative models; master model; master and derivative*
+
+A file made from the master (authoring) model, for example a STEP, JT or 3D PDF export. US defence practice labels each file master or derivative. [US Army DEVCOM Armaments Center 2024](../sources/m/mil-std-31000-tdps-acquisition_windham_2024.md) [Cheney & Fischer 2015a](../sources/p/pmi-ctc-validation-report2_cheney_2015.md)
+
+Main article: [Standards for authoring and delivering model-based definitions](../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
+
 ### Derived feature
 
 *Also: derived features; integral feature; integral features; median line; median surface; extracted median line; производный элемент; полный элемент*
@@ -159,6 +167,14 @@ Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gp
 Any dimensional, visual, functional, mechanical or material feature or property that makes up a design, including in-process features such as as-cast dimensions and process results such as coating thickness. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
 
 Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
+
+### Design for inspection
+
+*Also: measurability analysis*
+
+Checking before release that a product definition can be measured with the organisation's rules and resources; in QIF the outcome is a measurement plan. [Morse et al. 2016](../sources/l/linking-design-tolerancing-metrology_morse_2016.md)
+
+Main article: [QIF on the input side](../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 
 ### Design of experiments
 
@@ -300,6 +316,14 @@ On CAD-versus-CT pairs it lost accuracy because the two volumes' grey values cor
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Dimensioning completeness
+
+*Also: dimension completeness; completeness check; 完备性检查; 尺寸完备性*
+
+Whether the dimensions on a model fix its geometry with none missing and none redundant. Chinese studies check it automatically. [Luo et al. 2018](../sources/d/dimension-completeness-mapping-matrix_luo_2018.md)
+
+Main article: [Checking the quality of a supplied definition](../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+
 ### DIRECTT
 
 *Also: direct iterative reconstruction of computed tomography trajectories*
@@ -309,6 +333,14 @@ Combined with a model of cone-beam artefacts, it removed the grey-value fall-off
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 
+### DMIS
+
+*Also: Dimensional Measuring Interface Standard; ISO 22093; DMIS 5.3; DMIS program*
+
+A neutral, human-readable language for dimensional measuring programs, with an input part (features, tolerances, sensors, operations) and an output part for results. [ANSI/DMIS 105.3-2016](../sources/d/dmis-5-3_dmsc_2016.md)
+
+Main article: [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+
 ### Domain adaptation
 
 *Also: sim-to-real; sim-to-real domain adaptation; domain gap; domain shift*
@@ -317,6 +349,22 @@ Training a model so that what it learned on one kind of data, such as simulated 
 A defect detector trained only on simulated X-ray images reached at most about 11 % average recall on real images; adaptation with unlabelled real images helped. [Kemeter et al. 2024](../sources/d/defect-detection-simulated-data-reduce-labeling_kemeter_2024.md)
 
 Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+
+### Drawingless product documentation
+
+*Also: drawingless; drawing-free documentation; drawingless documentation; drawingless manufacturing; zeichnungslose Produktdokumentation; ZPD; 3D master; 3D masters; 3D-Master; bezvýkresová dokumentace; безчертежная технология*
+
+Product documentation in which the 3D master model carries the definition and no drawing is made. German automotive guidance VDA 4953-2 describes it. [VDA 4953-1](../sources/v/vda-4953_vda_2014.md) [Agovic et al. 2022](../sources/d/drawingless-manufacturing-implementation_agovic_2022.md)
+
+Main article: [Standards for authoring and delivering model-based definitions](../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
+
+### DTPD
+
+*Also: digital technical product documentation; JIS B 0060; デジタル製品技術文書情報*
+
+The Japanese standard series JIS B 0060 on 3D annotated models as product definition, in ten parts. [JIS B 0060-1…-10](../sources/j/jis-b0060-dtpd-series_jsa_2015.md)
+
+Main article: [National practice for model-based definition](../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 
 ### Dual contouring
 
@@ -344,6 +392,14 @@ The GPS principle that verification mirrors specification. [Maltauro & Morse 202
 A tutorial review lists it among the principles of ISO 8015. [Zupan & Kunc 2024](../sources/i/iso-gps-principles-rules-overview_zupan_2024.md)
 
 Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+
+### DXF
+
+*Also: Drawing Interchange Format; DXF file*
+
+A plain-text CAD drawing format of group codes and values, mainly for 2D drawings, maintained by one CAD vendor and openly documented. [Library of Congress 2026a](../sources/d/dxf-format-description_loc_2024.md)
+
+Main article: [Engineering drawings as an input](../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
 
 ### Dynamic tolerance diagram
 

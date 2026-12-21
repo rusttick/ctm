@@ -19,5 +19,6 @@ XSLT checks beyond the QIF XSD, a schema-validation app and an XSLT-check app fo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [QIF on the input side](../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

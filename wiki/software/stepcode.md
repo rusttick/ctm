@@ -21,4 +21,5 @@ reads ISO 10303-11 EXPRESS schemas and generates C++ (experimental Python) code 
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
 <!-- referenced-by:end -->

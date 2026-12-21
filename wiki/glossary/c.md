@@ -46,6 +46,14 @@ Automotive approval rules ask for a measured piece from every cavity, each ident
 
 Main article: [Per-cavity, per-tool and per-site practice](../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
 
+### CAx Implementor Forum
+
+*Also: CAx-IF; MBx Interoperability Forum; implementor forum; recommended practice; recommended practices*
+
+A forum where CAD vendors test STEP translators and publish recommended practices on how to write data such as PMI into AP242 files. [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md) [Barnard Feeney et al. 2015](../sources/s/step-tolerancing-portrait_feeney_2015.md)
+
+Main article: [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
+
 ### Centre of rotation
 
 *Also: CoR; COR; rotation axis; centre-of-rotation offset*
@@ -100,6 +108,14 @@ The third aerospace first-article form: a table of every characteristic with its
 
 Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
 
+### Characteristic designator
+
+*Also: characteristic designators; criticality level; criticality*
+
+In QIF, the identifier of a characteristic: a balloon-type designator, an optional UUID and an optional criticality level (minor, major, critical, key) and area. [Dimensional Metrology Standards Consortium 2018a](../sources/q/qif3-mbd-plan-schema_dmsc_2018.md)
+
+Main article: [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+
 ### Chebyshev fit
 
 *Also: Chebyshev fits; minimax fit; Chebyshev association; Chebyshev best fit; Tschebyscheff-Ausgleich*
@@ -108,6 +124,14 @@ A fit that minimises the largest distance from the points to the ideal element, 
 For form it gives the minimum zone; its cost has corners and hidden local minima, so it is harder to compute than least squares. [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md)
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Cloud of points check
+
+*Also: COPS; cloud of points*
+
+A validation property: sample points on each face of a STEP model, so the receiver can check that the translated face stays within an accepted deviation. [CAx Implementor Forum 2023a](../sources/r/rp-geometric-validation-properties_caxif_2024.md)
+
+Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 
 ### Coefficient of thermal expansion
 
@@ -205,6 +229,14 @@ A way to turn the scores of a trained model into sets of answers that contain th
 For segmentation it keeps, per pixel, every class above a threshold fixed on the calibration set; the guarantee holds on average over images, not per pixel. [Mossina et al. 2024](../sources/c/conformal-semantic-segmentation-posthoc_mossina_2024.md)
 
 Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
+
+### Conformance testing
+
+*Also: conformance test; conformance tests; conformance checking*
+
+Testing whether software implements a standard correctly, for example whether a CAD system or a STEP file carries GD&T as the standard defines it. It can show non-conformance but not prove conformance. [Frechette et al. 2013](../sources/g/gdt-conformance-testing-strategy_frechette_2013.md)
+
+Main article: [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 
 ### Conformity assessment
 
@@ -395,6 +427,14 @@ Main article: [First article equivalents across sectors](../topics/first-article
 A US defence item whose failure, malfunction or absence could cause catastrophic or critical failure, or unacceptable risk of injury or death; it may be bought only from sources the design control activity approves. [DFARS Part 209](../sources/d/dfars-part-209-contractor-qualifications_dod_2026.md)
 
 Main article: [Authority conformity inspection and government first article testing](../topics/first-article-inspection/authority-and-government-first-article.md)
+
+### Cross-highlighting
+
+*Also: cross highlighting; associativity; 要素間連携; ассоциативность*
+
+Selecting an annotation in a model highlights the faces it applies to, and the other way round. [Cheney & Fischer 2015c](../sources/p/pmi-modeling-capability-ctc-verification_cheney_2015.md)
+
+Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 
 ### Cupping
 

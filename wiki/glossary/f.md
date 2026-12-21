@@ -55,6 +55,15 @@ One of the six operations GPS applies to features of a skin model to state or ve
 
 Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 
+### Feature recognition
+
+*Also: recognised features*
+
+Finding features such as holes, planes and cylinders, and the characteristics on them, in a model or mesh by software. (general definition)
+In a NIST experiment, inspection software recognised features and characteristics from the PMI of a model. [Hedberg et al. 2022](../sources/r/requirements-design-manufacturing-inspection_hedberg_2022.md)
+
+Main article: [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+
 ### Fibre length distribution
 
 *Also: FLD; fibre length distributions; fibre orientation distribution; FOD*

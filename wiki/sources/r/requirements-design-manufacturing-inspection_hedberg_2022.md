@@ -35,5 +35,11 @@ Hedberg, T.D.; Sharp, M.E.; Maw, T.M.M.; Helu, M.M.; Rahman, M.M.; Jadhav, S.; W
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Design, Manufacturing, and Inspection Data for a Three-Component Assembly](../d/design-manufacturing-inspection-data-assembly_hedberg_2019.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: M](../../glossary/m.md)
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
 <!-- referenced-by:end -->

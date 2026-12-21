@@ -35,4 +35,6 @@ Library of Congress (2026). STEP-file, ISO 10303-21 (format description fdd00044
 
 - [GB/T 17678-2025 — CAD电子文件归档与管理规范 / Specification for filing and management of CAD electronic records](../g/gb-t-17678-cad-files-archiving_sac_2025.md)
 - [Metadata for Long Term Preservation of Product Data](../p/product-data-preservation-metadata_lubell_2010.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

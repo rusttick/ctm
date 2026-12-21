@@ -126,6 +126,7 @@ How many labelled examples a network needs, and where they came from, decides wh
 
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
+- [Extracting requirements from drawings](../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: F](../glossary/f.md)
 - [Glossary: J](../glossary/j.md)

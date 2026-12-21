@@ -31,5 +31,9 @@ ASME Y14.46-2022 Product Definition for Additive Manufacturing (Engineering Prod
 ## Referenced by
 
 - [ASME Y14.47-2023 — Model Organization Practices](asme-y14-47_asme_2023.md)
+- [Glossary: R](../../glossary/r.md)
+- [Product definition for additive manufacturing](../../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 - [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

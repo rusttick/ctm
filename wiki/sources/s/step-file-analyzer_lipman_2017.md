@@ -37,4 +37,6 @@ Lipman, R. (2017). STEP File Analyzer Software. J. Res. Natl. Inst. Stand. Techn
 - [Conformance checking of PMI representation in CAD model STEP data exchange files](../p/pmi-step-conformance-checking_lipman_2015.md)
 - [NIST STEP File Analyzer and Viewer](../../software/nist-step-file-analyzer-and-viewer.md)
 - [Recommended Practices for the Representation and Presentation of Product Manufacturing Information (PMI) (AP242)](../r/rp-pmi-representation-presentation-ap242_caxif_2024.md)
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

@@ -31,4 +31,5 @@ Murakami, K.; Tanaka, F.; Onosato, M. (2026). モデルベース定義のため�
 ## Referenced by
 
 - [3DAモデルにおける国際標準に基づいた製品製造情報に関する製品データ品質の検証（第1報–第3報）](../p/pmi-product-data-quality-3da-verification_kono_2025.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 <!-- referenced-by:end -->

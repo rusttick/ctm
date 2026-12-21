@@ -38,5 +38,12 @@ Hedberg, T.; Lubell, J.; Fischer, L.; Maggiano, L.; Barnard Feeney, A. (2016). T
 
 - [ASME Y14.41-2019 — Digital Product Definition Data Practices](../a/asme-y14-41_asme_2019.md)
 - [ASME Y14.47-2023 — Model Organization Practices](../a/asme-y14-47_asme_2023.md)
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: M](../../glossary/m.md)
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+- [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

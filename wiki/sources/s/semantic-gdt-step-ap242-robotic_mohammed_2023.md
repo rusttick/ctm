@@ -35,4 +35,6 @@ Mohammed, S.K.; Arbo, M.H.; Tingelstad, L. (2024). Using semantic Geometric Dime
 
 - [An Innovative Approach to PMI Analysis and Enhancing Information Flow Efficiency](../p/pmi-analysis-step-information-flow_qiao_2023.md)
 - [Recommended Practices for PMI Unicode String Specifications](../r/rp-pmi-unicode-strings_caxif_2023.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 <!-- referenced-by:end -->

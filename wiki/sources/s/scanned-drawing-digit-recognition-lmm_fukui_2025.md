@@ -29,5 +29,5 @@ Fukui, C.; Wang, C.; Lan, Z.; Li, G.; Tamura, A.; Hanada, T.; Maeda, K.; Takahas
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Extracting requirements from drawings](../../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 <!-- referenced-by:end -->

@@ -32,6 +32,14 @@ A method that turns a binary volume into a smooth surface mesh while keeping fea
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### Electronic geometric model
+
+*Also: electronic model of a product; электронная геометрическая модель; электронная модель изделия*
+
+The Russian and CIS design-documentation term for a 3D model that is itself a design document, set by ГОСТ 2.052 and its 2024 Russian successor. [ГОСТ 2.052-2021](../sources/g/gost-2-052-electronic-product-model_rst_2021.md)
+
+Main article: [National practice for model-based definition](../topics/cad-and-pmi-inputs/national-mbd-practice.md)
+
 ### Empirical cupping correction
 
 *Also: ECC*
@@ -58,6 +66,15 @@ The set of documents delivered with an item for its acceptance review. (general 
 European space rules accept items on one at a delivery review board; NASA agrees the acceptance data package at the production readiness review. [ECSS-Q-ST-20C](../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md) [NPR 8735.2C](../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md)
 
 Main article: [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
+
+### Engineering drawing
+
+*Also: engineering drawings; technical drawing; technical drawings; 2D drawing; 2D drawings; dessin d'ingénierie*
+
+A drawing that specifies a product in views, dimensions, tolerances and notes. (general definition)
+ISO 128-1 reads "technical drawing" as the whole documentation package that specifies the product. [ISO 128](../sources/i/iso-128-series_iso_2022.md)
+
+Main article: [Engineering drawings as an input](../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
 
 ### Envelope requirement
 
@@ -152,6 +169,14 @@ How long the detector collects X-rays for one projection; longer times give less
 One design-of-experiments study varied it from 2000 to 10000 ms. [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md)
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
+### EXPRESS
+
+*Also: EXPRESS schema; EXPRESS schemas; ISO 10303-11*
+
+The data-modelling language in which STEP schemas are written; a Part 21 file holds data described by such a schema. [ISO 10303-21:2016](../sources/i/iso-10303-21_iso_2016.md)
+
+Main article: [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
 
 ### Extreme value statistics
 

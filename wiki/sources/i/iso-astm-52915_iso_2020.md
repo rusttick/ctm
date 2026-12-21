@@ -27,5 +27,6 @@ ISO/ASTM 52915:2020 Specification for additive manufacturing file format (AMF) V
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: A](../../glossary/a.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

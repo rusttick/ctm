@@ -31,5 +31,7 @@ Luo, L.; Liu, Y.; Zheng, G. (2018). 三维零件模型工程尺寸完备性检�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+- [Glossary: D](../../glossary/d.md)
 - [利用刚性体识别的三维尺寸标注完备性检查](dimension-completeness-rigid-body_cheng_2015.md)
 <!-- referenced-by:end -->

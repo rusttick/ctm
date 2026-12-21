@@ -136,6 +136,7 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
@@ -146,6 +147,9 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 - [Glossary: S](../glossary/s.md)
 - [Glossary: U](../glossary/u.md)
 - [Glossary: X](../glossary/x.md)
+- [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
+- [QIF on the input side](../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 - [Results data model (stage S)](S-results-data-model.md)
+- [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
 <!-- referenced-by:end -->

@@ -31,5 +31,6 @@ Liu, Q.; Fang, X.; Cheng, D.; Zhang, S.; Luo, L.; Kong, J. (2025). 基于模型�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [三维零件模型工程尺寸完备性检查算法](../d/dimension-completeness-mapping-matrix_luo_2018.md)
 <!-- referenced-by:end -->

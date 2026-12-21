@@ -24,4 +24,5 @@ C++ B-rep modelling kernel with data exchange (STEP, IGES and others) and an XDE
 
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
 <!-- referenced-by:end -->

@@ -33,5 +33,6 @@ Hedberg, T.D.; Sharp, M.E.; Maw, T.M.M.; Rahman, M.M.; Jadhav, S.; Whicker, J.J.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 <!-- referenced-by:end -->

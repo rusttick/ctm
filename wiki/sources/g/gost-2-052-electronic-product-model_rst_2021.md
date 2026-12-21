@@ -31,4 +31,6 @@
 ## Referenced by
 
 - [3D-модель первоисточник качества изделий и синергии современных цифровых технологий](../0-9/3d-model-primary-source-quality_koltsova_2023.md)
+- [Glossary: E](../../glossary/e.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 <!-- referenced-by:end -->

@@ -28,5 +28,7 @@ ISO 128 series, Technical product documentation (TPD) — General principles of 
 ## Referenced by
 
 - [ASME Y14.100-2017 — Engineering Product Definition and Related Documentation Practices](../a/asme-y14-100_asme_2017.md)
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Glossary: E](../../glossary/e.md)
 - [ISO 129-1:2018 — Technical product documentation (TPD) — Presentation of dimensions and tolerances — Part 1: General principles, with Amd 1:2020](iso-129-1_iso_2018.md)
 <!-- referenced-by:end -->

@@ -22,5 +22,6 @@ source-code bindings (C++ via CodeSynthesis and via a second generator, C#, Pyth
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [QIF on the input side](../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

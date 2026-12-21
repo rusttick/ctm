@@ -31,5 +31,5 @@ Fujitani, T.; Gordon, J.; Uchida, T. (2010). 三次元図面(MBD)による設計
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

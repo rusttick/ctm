@@ -159,6 +159,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: E](../glossary/e.md)
@@ -174,11 +175,13 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [Glossary: U](../glossary/u.md)
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 - [ISO 16610 profile and surface filters](iso-16610-filters.md)
+- [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Registration (stage L)](L-registration.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Surface determination (stage I)](I-surface-determination.md)
+- [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

@@ -35,5 +35,9 @@ Sarakai, S. (JAMA 3D-drawing JIS task) (2020). JIS DTPDに準じたJAMA 組立3D
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+- [Glossary: M](../../glossary/m.md)
 - [JIS B 0060-1…-10 — デジタル製品技術文書情報 (Digital technical product documentation, DTPD), Japanese Standards Association / JISC. Parts 1–2 established October 2015; parts 3–4 2017 (per JAMA slides); part 8 (indication of attributes for 3D annotated models) March …](jis-b0060-dtpd-series_jsa_2015.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

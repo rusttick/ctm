@@ -30,5 +30,9 @@ Ball, A. (2013). Preserving Computer-Aided Design (CAD). DPC Technology Watch Re
 ## Referenced by
 
 - [EN 9300 — series, Aerospace series — LOTAR — LOng Term Archiving and Retrieval of digital technical product documentation such as 3D, CAD and PDM data (ASD-STAN / CEN; joint with the LOTAR International project). Parts of interest: -001:2024 …](../e/en-9300-lotar_asd_2024.md)
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Glossary: O](../../glossary/o.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 - [L'archivage à long terme de la maquette numérique 3D annotée](../a/archivage-maquette-annotee-pdf3d_kheddouci_2010.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

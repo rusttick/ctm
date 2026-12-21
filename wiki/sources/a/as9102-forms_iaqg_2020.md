@@ -52,6 +52,7 @@ IAQG (2020). 9102 Form 1 (Part Number Accountability), Form 2 (Product Accountab
 ## Referenced by
 
 - [ASME Y14.45-2021 — Measurement Data Reporting](asme-y14-45-measurement-data-reporting_asme_2021.md)
+- [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Digital and model-based first article inspection](../../topics/first-article-inspection/model-based-fai.md)
 - [EN 10204:2004 — Metallic products — Types of inspection documents](../e/en-10204_cen_2004.md)
 - [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)

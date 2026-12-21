@@ -30,5 +30,6 @@ JIS B 0060-1…-10 デジタル製品技術文書情報 (Digital technical produ
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 <!-- referenced-by:end -->

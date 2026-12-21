@@ -149,4 +149,5 @@ Each of these steps moves the surface, and the research found no source that sta
 - [ISO 16610 profile and surface filters](iso-16610-filters.md)
 - [Point-set registration: ICP and global methods](point-set-registration.md)
 - [Surface representation (stage K)](K-surface-representation.md)
+- [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

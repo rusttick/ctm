@@ -24,4 +24,6 @@ Tcl application that reads an ISO 10303-21 STEP file (AP242, AP203, AP214, AP209
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
+- [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 <!-- referenced-by:end -->

@@ -29,5 +29,5 @@ Qiao, H.; Hu, S.-B.; Zhang, L.; Li, J.-H.; You, L. (2023). An Innovative Approac
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 <!-- referenced-by:end -->

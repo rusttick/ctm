@@ -35,6 +35,13 @@ Huang, H.-M.; Michaloski, J.; Campbell, D.; Stone, R.; Kramer, T.; Brown, C.; Br
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
 - [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: B](../../glossary/b.md)
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Model-based definition: concept and evidence](../../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
+- [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

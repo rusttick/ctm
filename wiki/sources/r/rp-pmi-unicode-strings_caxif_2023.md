@@ -33,5 +33,8 @@ CAx Implementor Forum (CAx-IF) (2023). Recommended Practices for PMI Unicode Str
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: P](../../glossary/p.md)
+- [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

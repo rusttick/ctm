@@ -9,6 +9,14 @@
 A convolutional neural network design used by several sources for image-to-image tasks such as artefact extraction and volume improvement.
 [Park et al. 2017](../sources/n/nonlinear-decomposition-ct-metal-artifact-reduction_park_2017.md) [Rahman et al. 2023](../sources/d/deep-learning-workflow-accelerated-industrial-xct_rahman_2023.md) The research holds no description of its structure.
 
+### U3D
+
+*Also: Universal 3D; ECMA-363*
+
+A binary 3D format for meshes, points and lines with levels of detail, embeddable in PDF; it defines no PMI. [Ecma International 2007](../sources/u/u3d-universal-3d-file-format_ecma_2007.md)
+
+Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+
 ### Uncertainty budget
 
 *Also: uncertainty budgets; Messunsicherheitsbudget*

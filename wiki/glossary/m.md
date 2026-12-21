@@ -321,6 +321,14 @@ It assumes a homogeneous material. [Berger et al. 2010](../sources/x/xcom-photon
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 
+### Model attribute
+
+*Also: model attributes; non-displayed requirement; non-displayed requirements; 非表示要求事項; атрибуты модели*
+
+A requirement held in a 3D model as data without being shown as an annotation, such as a table of hole positions and tolerances. [Sarakai 2020](../sources/j/jis-b0060-dtpd-development_jama_2020.md) [金田徹 Kanada 2017](../sources/d/dtpd-3d-drawing-standard_kanada_2017.md)
+
+Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+
 ### Model ensemble
 
 *Also: ensemble; ensembles; ensembling; ensemble of segmentations*
@@ -347,6 +355,14 @@ Using the annotated 3D model, rather than a drawing, as the authoritative produc
 A study at two suppliers found first-article effort about the same in drawing-based and model-based flows. [Sandia 2018](../sources/m/model-authorized-product-realization_snl_2018.md)
 
 Main article: [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
+
+### Model-based enterprise
+
+*Also: MBE*
+
+An organisation in which annotated 3D models drive design, manufacturing and inspection, linked by a digital thread. (general definition) [Hedberg et al. 2016b](../sources/t/testing-digital-thread_hedberg_2016.md)
+
+Main article: [Model-based definition: concept and evidence](../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
 
 ### Model-based iterative reconstruction
 
@@ -414,6 +430,15 @@ Simulating many single photon paths with random interactions to predict detector
 [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md) [Tisseur et al. 2018](../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md)
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+
+### MTConnect
+
+*Also: MTConnect data*
+
+An open standard for reading data from machine tools. (general definition)
+In a NIST experiment its identifiers were tied to data items, not to part features, so machine data could not be linked to features automatically. [Hedberg et al. 2022](../sources/r/requirements-design-manufacturing-inspection_hedberg_2022.md)
+
+Main article: [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 
 ### Multi-label marching cubes
 

@@ -82,6 +82,15 @@ Under ATEP-CMS, NIST sent data sets to users of coordinate measuring systems and
 
 Main article: [Reference data and testing of fitting software](../stages/fitting-software-reference-data.md)
 
+### AMF
+
+*Also: additive manufacturing file format; AMF file*
+
+A mesh format for additive manufacturing, standardised as ISO/ASTM 52915. [ISO/ASTM 52915:2020](../sources/i/iso-astm-52915_iso_2020.md)
+A NIST paper describes it as having curved triangles and a single tolerance value for the whole part. [Lipman & McFarlane 2015](../sources/m/mbe-concepts-additive-manufacturing_lipman_2015.md)
+
+Main article: [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
+
 ### Analysis of variance
 
 *Also: ANOVA*
@@ -91,6 +100,24 @@ The orientation method of the EUCoM project uses it to separate machine-geometry
 
 Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
+### Annotation
+
+*Also: annotations; 3D annotation; 3D annotations; displayed requirement; displayed requirements; 表示要求事項; 3D-аннотации*
+
+Text and symbols shown on a model or drawing, such as dimensions, tolerances, datums and notes. (general definition)
+Japanese 3D drawing standards call annotations displayed requirements, as against attributes held in the model without display. [金田徹 Kanada 2017](../sources/d/dtpd-3d-drawing-standard_kanada_2017.md)
+
+Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+
+### Annotation plane
+
+*Also: annotation planes; 要求事項配置面*
+
+The plane in a 3D model on which an annotation is placed and read. (general definition)
+The AP242 PMI practice and the Japanese 3D drawing standards both define it. [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md) [金田徹 Kanada 2017](../sources/d/dtpd-3d-drawing-standard_kanada_2017.md)
+
+Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+
 ### Anti-scatter grid
 
 *Also: anti-scatter grids; 2D anti-scatter grid*
@@ -99,6 +126,14 @@ A grid of thin absorbing plates in front of the detector that passes rays coming
 One industrial study used a printed tungsten grid at 450 kV; it needs a second scan. [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+
+### Application protocol
+
+*Also: AP; APs; application protocols; AP203; AP214*
+
+A part of the STEP standard (ISO 10303) that defines the data exchanged in one field of use. AP242 was formed by merging AP203 (aerospace and defence) and AP214 (automotive). [Barnard Feeney et al. 2015](../sources/s/step-tolerancing-portrait_feeney_2015.md)
+
+Main article: [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
 
 ### Archimedes method
 
@@ -162,6 +197,14 @@ A secure, time-stamped log of who created, changed or deleted a record and when,
 An accreditation guide asks that changes to inspection records stay traceable to the originals. [G-ENAC-24](../sources/d/data-integrity-guide-g-enac-24_enac_2022.md)
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Authoritative data
+
+*Also: authoritative; reference data; authoritative and reference data*
+
+In US defence technical data packages, data one may build to and inspect to; reference data may not be inspected to. [US Army DEVCOM Armaments Center 2024](../sources/m/mil-std-31000-tdps-acquisition_windham_2024.md)
+
+Main article: [Standards for authoring and delivering model-based definitions](../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
 
 ### Auxiliary feature indicator
 

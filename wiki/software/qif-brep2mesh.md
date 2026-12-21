@@ -21,4 +21,5 @@ Python command-line tool that tessellates the B-rep of a QIF MBD document and wr
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [QIF on the input side](../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 <!-- referenced-by:end -->

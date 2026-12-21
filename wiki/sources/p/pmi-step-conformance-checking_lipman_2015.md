@@ -27,5 +27,5 @@ Lipman, R.R.; Lubell, J. (2015). Conformance checking of PMI representation in C
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 <!-- referenced-by:end -->

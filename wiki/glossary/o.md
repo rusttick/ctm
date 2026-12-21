@@ -2,6 +2,14 @@
 
 # Glossary: O
 
+### OAIS
+
+*Also: Open Archival Information System; ISO 14721*
+
+A reference model for digital archives, with functions such as ingest, archival storage and retrieval; the LOTAR series and VDA 4958 build on it. [EN 9300b](../sources/l/lotar-en9300-series_asd_2026.md) [Ball 2013](../sources/p/preserving-cad_ball_2013.md)
+
+Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
+
 ### Obstructive body
 
 *Also: obstructing body; obstructive bodies*
@@ -43,6 +51,15 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 Production operators checking their own work under a defined programme; aerospace FAI does not count it as independent. [EN 9162:2018](../sources/e/en-9162-operator-self-verification_asdstan_2018.md) [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
 
 Main article: [What first article inspection is](../topics/first-article-inspection/fai-definition-and-scope.md)
+
+### Optical character recognition
+
+*Also: OCR*
+
+Reading printed or written characters from an image into text. (general definition)
+One drawing reader runs separate recognition pipelines for the title block, feature control frames and dimensions. [Villena Toro et al. 2023](../sources/o/ocr-engineering-drawings-quality-control_villenatoro_2023.md)
+
+Main article: [Extracting requirements from drawings](../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 
 ### Ordered subsets
 

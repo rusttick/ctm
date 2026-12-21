@@ -38,4 +38,5 @@ JAMA (2026). お手本データの解説 — インストルメントパネル (
 ## Referenced by
 
 - [JAMA/JAPIA CAD機能要求ガイドライン for 3D Annotated Model, JAMAEIC061 V4.0 (January 2026; V1.0 2009, V2.0 2021, V3.0 2024)](../c/cad-requirements-guideline-v4_jama_2026.md)
+- [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 <!-- referenced-by:end -->

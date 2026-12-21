@@ -33,4 +33,6 @@ Xiao, J.; Eynard, B.; Anwer, N.; Le Duigou, J.; Durupt, A. (2016). Geometric Mod
 ## Referenced by
 
 - [Exploring Model-Based Engineering Concepts for Additive Manufacturing](../m/mbe-concepts-additive-manufacturing_lipman_2015.md)
+- [Product definition for additive manufacturing](../../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

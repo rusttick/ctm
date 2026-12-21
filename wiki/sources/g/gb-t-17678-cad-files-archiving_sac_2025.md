@@ -32,4 +32,5 @@ GB/T 17678-2025 CAD电子文件归档与管理规范 / Specification for filing 
 ## Referenced by
 
 - [GB/T 18894-2016 — 电子文件归档与电子档案管理规范 / Specification on electronic documents archiving and electronic records management](gb-t-18894-electronic-records-archiving_sac_2016.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

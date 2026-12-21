@@ -28,6 +28,8 @@ EN 9300 series, Aerospace series — LOTAR — LOng Term Archiving and Retrieval
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: L](../../glossary/l.md)
 - [L'archivage à long terme de la maquette numérique 3D annotée](../a/archivage-maquette-annotee-pdf3d_kheddouci_2010.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 - [三次元図面(MBD)による設計情報の伝達・管理における3Dモデルデータ変形問題と変形・無変形の検証技術](../m/mbd-3d-model-deformation-validation_fujitani_2010.md)
 <!-- referenced-by:end -->

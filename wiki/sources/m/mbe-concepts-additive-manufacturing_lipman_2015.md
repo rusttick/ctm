@@ -34,4 +34,8 @@ Lipman, R.R.; McFarlane, J.S. (2015). Exploring Model-Based Engineering Concepts
 ## Referenced by
 
 - [ASME Y14.46-2022 — Product Definition for Additive Manufacturing](../a/asme-y14-46_asme_2022.md)
+- [Glossary: A](../../glossary/a.md)
+- [Product definition for additive manufacturing](../../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

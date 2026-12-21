@@ -37,7 +37,10 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: 0-9](../../glossary/0-9.md)
 - [ISO/ASTM 52915:2020 — Specification for additive manufacturing file format (AMF) Version 1.2](../i/iso-astm-52915_iso_2020.md)
 - [ISO/IEC 25422:2025 — Information technology — 3D Manufacturing Format (3MF) specification suite](../i/iso-iec-25422_iso_2025.md)
+- [Product definition for additive manufacturing](../../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
 - [Surface representation (stage K)](../../stages/K-surface-representation.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

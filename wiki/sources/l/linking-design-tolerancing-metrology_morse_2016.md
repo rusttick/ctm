@@ -35,5 +35,10 @@ Morse, E.; Heysiattalab, S.; Barnard Feeney, A.; Hedberg, T. (2016). Interoperab
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+- [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [End-to-end Demonstration of the Quality Information Framework (QIF) Standard at the International Manufacturing Technology Show (IMTS) 2014](../q/qif-end-to-end-demo-imts_huang_2016.md)
+- [Glossary: D](../../glossary/d.md)
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 <!-- referenced-by:end -->

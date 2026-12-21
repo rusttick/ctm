@@ -33,6 +33,7 @@ EN 9103:2023 Aerospace series — Quality management systems — Variation manag
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Glossary: C](../../glossary/c.md)
 - [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)

@@ -32,6 +32,9 @@ Dimensional Metrology Standards Consortium (2023–2024). QIF 4.0 (draft revisio
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: P](../../glossary/p.md)
+- [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 <!-- referenced-by:end -->

@@ -38,5 +38,6 @@ Khan, M.T.; Yong, Z.; Chen, L.; Tan, J.M.; Feng, W.; Moon, S.K. (2025). Automate
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Engineering drawings as an input](../../topics/cad-and-pmi-inputs/engineering-drawings-as-input.md)
+- [Extracting requirements from drawings](../../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
 <!-- referenced-by:end -->

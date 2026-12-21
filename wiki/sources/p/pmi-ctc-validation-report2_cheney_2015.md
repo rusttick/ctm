@@ -37,4 +37,8 @@ Cheney, D.C.; Fischer, B.R. (2015). Measuring the PMI Modeling Capability in CAD
 ## Referenced by
 
 - [Bezvýkresová dokumentace ve strojírenství](../d/drawingless-documentation-engineering_rondos_2023.md)
+- [Glossary: D](../../glossary/d.md)
+- [JT, IGES and 3D PDF](../../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+- [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
+- [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

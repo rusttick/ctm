@@ -32,5 +32,8 @@ CAx Implementor Forum (CAx-IF) (2025). Recommended Practices for Alternative Sha
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: L](../../glossary/l.md)
 - [Recommended Practices for 3D Tessellated Geometry](rp-tessellated-3d-geometry_caxif_2024.md)
+- [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
+- [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 <!-- referenced-by:end -->

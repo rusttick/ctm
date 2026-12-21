@@ -282,7 +282,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 10. Stages A, G, S (5 pages, 47 glossary entries)
 - [x] 11. Topic: first article inspection (13 pages, 53 glossary entries)
 - [x] 12. Topic: tolerancing, GD&T and GPS (16 pages, 39 glossary entries)
-- [ ] 13–22. The other ten topic folders, in the order of the table in § 3.2
+- [x] 13. Topic: CAD and PMI inputs (17 pages, 52 glossary entries)
+- [ ] 14–22. The other nine topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -343,3 +344,8 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Feng & Hopp 1991 is recorded twice: in P0-02 and in T05, under two keys.
   - Earlier ISO 5458 edition: the ISO 5458 entry says 1998, humienny_2020 says 2000, humienny_2023 says 1988.
   - GOST R 53442-2015 adoption degree: its entry says "not verified"; zimina_2023 calls it a modified adoption of ISO 1101:2012.
+- Run 13 (CAD and PMI inputs):
+  - qif-validation-tools licence: the P0-03 schema entry says "no licence"; the T11 software entry records BSL-1.0.
+  - JIS B 0060 parts 1–2: the series entry says established October 2015; kanada_2017 says published June 2015.
+  - AP203 and AP214 are in the P0-03 scope but have no entries of their own.
+  - `overviews/P0.md` § 2 cites the short key "lipman_2015", which matches two P0-03 entries.

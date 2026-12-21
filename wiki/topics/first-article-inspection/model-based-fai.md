@@ -90,9 +90,14 @@ US defence is piloting first-article data delivered as structured model data ins
 ## Referenced by
 
 - [Authority conformity inspection and government first article testing](authority-and-government-first-article.md)
+- [CAD and PMI inputs](../cad-and-pmi-inputs/README.md)
+- [Characteristic lists and DMIS](../cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [First article inspection](README.md)
 - [First article records and reports](fai-records-and-reports.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: T](../../glossary/t.md)
+- [Model-based definition: concept and evidence](../cad-and-pmi-inputs/mbd-concept-and-adoption.md)
+- [QIF on the input side](../cad-and-pmi-inputs/qif-product-definition-and-plans.md)
+- [Standards for authoring and delivering model-based definitions](../cad-and-pmi-inputs/mbd-practice-standards.md)
 <!-- referenced-by:end -->

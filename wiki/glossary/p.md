@@ -53,6 +53,14 @@ A fixed neighbourhood size trades robustness to noise against rounding off sharp
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 
+### PDF/E
+
+*Also: PDF/E-1; ISO 24517-1*
+
+A constrained profile of PDF 1.6 for engineering documents that allows 3D content only as U3D; its practical use was reported as almost none. [ISO 24517-1:2008](../sources/i/iso-24517-1_iso_2008.md)
+
+Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+
 ### Peak signal-to-noise ratio
 
 *Also: PSNR*
@@ -165,6 +173,22 @@ Semantic PMI is machine-readable; graphic (presentation) PMI is only for display
 
 Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 
+### PMI test case
+
+*Also: PMI test cases; CTC; FTC; STC; combined test case; combined test cases; fully-toleranced test case; fully-toleranced test cases; NIST test models*
+
+A NIST test part with PMI used to test CAD systems: combined cases collect PMI constructs, fully-toleranced cases control every feature. [Lipman & Filliben 2017](../sources/p/pmi-cad-models-verification-guide_lipman_2017.md)
+
+Main article: [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
+
+### PMI Unicode string
+
+*Also: PMI Unicode strings; Unicode string*
+
+A structured text form of a GD&T, surface-texture or weld annotation in STEP, with keywords, symbol code points and delimiters; it is not semantic representation. [CAx Implementor Forum 2023b](../sources/r/rp-pmi-unicode-strings_caxif_2023.md)
+
+Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+
 ### Point cloud
 
 *Also: point clouds; point set; point sets*
@@ -270,6 +294,14 @@ ISO 1101 defines it with the other location tolerances. [ISO 1101:2017](../sourc
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### PRC
+
+*Also: Product Representation Compact; ISO 14739-1; PDF 3D PRC*
+
+A format for exact and tessellated 3D geometry, structure and PMI embedded in PDF documents. [ISO 14739-1:2014](../sources/i/iso-14739-1_iso_2014.md)
+
+Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+
 ### Prefilter
 
 *Also: prefilters; pre-filter; pre-filters; beam filter; Vorfilter*
@@ -365,6 +397,14 @@ The probability that a conforming item is rejected. (general definition)
 JCGM 106 separates the specific risk for one item from the global risk over a population. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
 
 Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+
+### Product data quality
+
+*Also: PDQ; shape data quality; 製品データ品質; 形状データ品質; ISO 10303-59*
+
+The quality of exchanged CAD data, checked against criteria such as gaps between faces, inverted normals or tiny elements; ISO 10303-59 carries such criteria and check results in STEP. [VDA 4955](../sources/v/vda-4955-cad-data-quality_vda_2002.md) [ISO 10303-59](../sources/i/iso-10303-59_iso_2021.md)
+
+Main article: [Checking the quality of a supplied definition](../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 
 ### Production part approval process
 
