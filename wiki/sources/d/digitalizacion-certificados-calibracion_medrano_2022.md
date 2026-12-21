@@ -36,5 +36,8 @@ Medrano Montoya, A.; González de la Cruz, J. (2022). Digitalización de certifi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Accreditation in the trust chain](../../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+- [Generating, validating and revising certificates](../../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 <!-- referenced-by:end -->

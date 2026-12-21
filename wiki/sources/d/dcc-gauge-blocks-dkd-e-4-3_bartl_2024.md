@@ -45,7 +45,13 @@ Bartl, G.; Heißelmann, D.; Janzen, K.; Liske, R.; Sander, C.; et al. (2024/2025
 ## Referenced by
 
 - [Geometric Error Parameterization of a CMM via Calibrated Hole Plate Archived Utilizing DCC Formatting](../c/cmm-hole-plate-dcc_lin_2023.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: R](../../glossary/r.md)
+- [Good-practice certificates and the refType vocabulary](../../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
+- [Machine-readable statements of conformity](../../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md)
 - [Metrology Database — DKD refType vocabulary (TemaTres 3.6)](dkd-reftype-vocabulary-tematres_dkd_2026.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
+- [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 - [The quality infrastructure in the digital age: beyond machine-readable documents](../q/quality-infrastructure-digital-age_eichstaedt_2022.md)
 - [Validation methods in the preparation of XML-based Digital Calibration Certificates (DCCs)](dcc-xml-validation-methods_soylevoktem_2023.md)
 - [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)

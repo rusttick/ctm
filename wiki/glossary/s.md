@@ -62,6 +62,22 @@ The digital calibration certificate and QIF are defined by XML schemas. [Physika
 
 Main article: [Formats for result records](../stages/result-record-formats.md)
 
+### Schema validation
+
+*Also: XSD validation; validation against the schema*
+
+Checking that a file has the structure, data types and multiplicities its schema requires; it does not check logical rules between values. [Söylev Öktem et al. 2023](../sources/d/dcc-xml-validation-methods_soylevoktem_2023.md)
+
+Main article: [Generating, validating and revising certificates](../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+
+### Schematron
+
+*Also: Schematron rules; ISO/IEC 19757-3*
+
+A rule language, standardised by ISO, that checks XML documents with XPath assertions, used for rules a schema cannot express. [Söylev Öktem et al. 2023](../sources/d/dcc-xml-validation-methods_soylevoktem_2023.md)
+
+Main article: [Generating, validating and revising certificates](../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+
 ### Scintillator
 
 *Also: scintillator screen; 섬광체*
@@ -157,6 +173,15 @@ It serves as a reference for CT porosity, though one study had to segment its ow
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
+### SHACL
+
+*Also: SHACL shapes; Shapes Constraint Language*
+
+A W3C language of "shapes" that state the constraints RDF data must meet, so that the data can be validated. (general definition)
+The Semantic SI ontology checks generated data against SHACL shapes per class. [Jordan et al. 2025](../sources/s/semantic-si-ontology_jordan_2025.md)
+
+Main article: [Ontologies and semantic approaches for certificates](../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
+
 ### Shape diameter function
 
 *Also: shape diameter*
@@ -209,6 +234,14 @@ A filter that regroups the bytes (or bits) of numbers so that similar ones sit t
 Blosc offers both forms. [Blosc2 format description](../sources/b/blosc2-chunk-format_blosc_2026.md)
 
 Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
+
+### SI Reference Point
+
+*Also: SIRP; SI Digital Framework; SI Reference Points*
+
+The BIPM's machine-actionable encoding of the SI Brochure as linked knowledge graphs, with a resolvable web address for every unit, prefix, constant and decision. [SI Reference Point (BIPM)](../sources/s/si-reference-point_bipm_2026.md)
+
+Main article: [The digital SI: values, units and uncertainty for machines](../topics/digital-quality-infrastructure/digital-si-and-units.md)
 
 ### Sidecar file
 
@@ -352,6 +385,14 @@ A European guideline sets when it can serve accreditation. [EA-4/21 INF:2026](..
 
 Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 
+### SMART standards
+
+*Also: SMART standard; machine-readable standards; machine-readable standard; IDiS*
+
+Standards whose content is machine applicable, readable and transferable, the aim of programmes of the standards bodies. [Czarny et al. 2021](../sources/d/digitizing-standardization-scenarios-idis_din-dke_2021.md)
+
+Main article: [Digital maturity of the quality infrastructure and machine-readable standards](../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
+
 ### Software bill of materials
 
 *Also: SBOM; SBOMs*
@@ -403,6 +444,15 @@ Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.
 The distance from the X-ray focal spot to the rotation axis on which the part sits. (general definition)
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### SPARQL
+
+*Also: SPARQL endpoint; SPARQL query*
+
+The W3C query language for RDF data and knowledge graphs. (general definition)
+The SI Reference Point and the refType vocabulary offer SPARQL endpoints. [SI Reference Point (BIPM)](../sources/s/si-reference-point_bipm_2026.md) [DKD refType vocabulary](../sources/d/dkd-reftype-vocabulary-tematres_dkd_2026.md)
+
+Main article: [Ontologies and semantic approaches for certificates](../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
 
 ### Sparse-view CT
 
@@ -695,6 +745,14 @@ Finer than one voxel: a sub-voxel method places surface points between voxel cen
 [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### Submodel
+
+*Also: submodels; submodel element; submodel elements; semantic identifier; semanticId*
+
+A part of an asset administration shell that holds one kind of data in typed elements, each of which can point to a dictionary entry defining its meaning. [AAS metamodel (IDTA-01001)](../sources/a/aas-metamodel-idta-01001_idta_2026.md)
+
+Main article: [Asset administration shell and digital product passports](../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 
 ### Substitute feature
 

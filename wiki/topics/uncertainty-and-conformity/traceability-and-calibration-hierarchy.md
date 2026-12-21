@@ -112,6 +112,7 @@ For dimensional measurement the chain runs from the definition of the metre thro
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accreditation in the trust chain](../digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
 - [Accreditation of CT laboratories](../ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 - [Comparing and combining measurement results](comparing-and-combining-results.md)
 - [FAIR principles for data, software and measurements](../reproducibility-and-archival/fair-for-data-and-software.md)
@@ -124,4 +125,5 @@ For dimensional measurement the chain runs from the definition of the metre thro
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)
 - [National adoptions and guidance on uncertainty and conformity](national-uncertainty-and-conformity-guidance.md)
 - [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md)
+- [The digital calibration certificate: concept and structure](../digital-quality-infrastructure/dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

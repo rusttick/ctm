@@ -42,10 +42,12 @@ Industrial Digital Twin Association (2025). IDTA 02049 Quality Control for Machi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: A](../../glossary/a.md)
 - [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
 - [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
+- [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

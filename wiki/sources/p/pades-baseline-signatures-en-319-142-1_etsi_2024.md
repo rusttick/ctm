@@ -34,5 +34,7 @@ ETSI EN 319 142-1 V1.2.1 (2024-01). Electronic Signatures and Infrastructures (E
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: P](../../glossary/p.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 <!-- referenced-by:end -->

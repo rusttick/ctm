@@ -31,4 +31,6 @@ IEC 61406-1:2022 Identification Link — Part 1: General requirements (edition 1
 ## Referenced by
 
 - [EN 18219:2026 — Digital product passport — Unique identifiers](../e/en-18219-dpp-unique-identifiers_cen_2026.md)
+- [Glossary: I](../../glossary/i.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 <!-- referenced-by:end -->

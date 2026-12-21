@@ -117,6 +117,7 @@ The record holds one implementer practice for identifiers that survive from the 
 
 - [CAD and PMI inputs](README.md)
 - [Glossary: M](../../glossary/m.md)
+- [Identifiers for instruments, artefacts and documents](../digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [QIF on the input side](qif-product-definition-and-plans.md)
 - [STEP application protocols](step-application-protocols.md)
 - [Tessellated nominals and tolerances on meshes](tessellated-nominals.md)

@@ -31,5 +31,6 @@ Takatsuji, T. (2023). 計測のDXについて考える [Thinking about the digit
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Using certificates automatically](../../topics/digital-quality-infrastructure/automated-use-of-certificates.md)
 <!-- referenced-by:end -->

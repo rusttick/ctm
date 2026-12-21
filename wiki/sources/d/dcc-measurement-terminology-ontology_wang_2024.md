@@ -37,5 +37,7 @@ Wang, S.; Du, M.; Luo, Y.; Liu, Z.; Xiong, X. (2024). Design and Implementation 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Ontologies and semantic approaches for certificates](../../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
 <!-- referenced-by:end -->

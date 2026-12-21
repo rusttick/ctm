@@ -188,6 +188,7 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md)
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
+- [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md)
 - [First article inspection](../topics/first-article-inspection/README.md)

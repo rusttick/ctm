@@ -192,3 +192,11 @@ Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data
 A structural-resolution standard of two equal spheres touching; the size of the blurred neck where they meet measures resolution. [Moroni & Petrò 2018](../sources/p/performance-verification-3d-xct-discussion_moroni_2018.md) [Zanini 2017](../sources/x/xct-coordinate-metrology-industrial_zanini_2017.md)
 
 Main article: [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md)
+
+### Human-readable form
+
+*Also: human-readable; human-readable part; human-readable rendering; human-viewable*
+
+A version of a digital certificate meant for people, such as an embedded PDF or a rendered view, beside the data meant for machines. [Wiedenhöfer et al. 2019](../sources/d/dcc-universal-structure_wiedenhoefer_2019.md)
+
+Main article: [The digital calibration certificate: concept and structure](../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)

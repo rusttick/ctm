@@ -2,6 +2,14 @@
 
 # Glossary: P
 
+### PAdES
+
+*Also: PAdES baseline signature; PDF signature; document security store*
+
+The European profile for advanced signatures in PDF files, with the same four baseline levels as XAdES and a store for validation data inside the PDF. [ETSI EN 319 142-1](../sources/p/pades-baseline-signatures-en-319-142-1_etsi_2024.md)
+
+Main article: [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+
 ### Pair production
 
 *Also: triplet production; pair and triplet production; annihilation photons; annihilation radiation*
@@ -191,6 +199,14 @@ A factor c in the contrast-detail diagram for how well an observer sees a detail
 A 2025 paper reports that a 2022 round robin confirmed c = 3 for circular holes. [Obaton et al. 2025](../sources/i/image-quality-ct-standardisation_obaton_2025.md)
 
 Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+
+### PIDINST
+
+*Also: instrument PID; persistent identification of instruments*
+
+A research-data scheme for persistent, resolvable identifiers of instrument instances, with a small metadata schema, prototyped on DOIs and Handles. [Stocker et al. 2020](../sources/p/persistent-identification-instruments_stocker_2020.md)
+
+Main article: [Identifiers for instruments, artefacts and documents](../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 
 ### Pile-up
 

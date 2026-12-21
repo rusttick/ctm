@@ -42,8 +42,12 @@ Industrial Digital Twin Association (2025/2026). Specification of the Asset Admi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [EN 18219:2026 — Digital product passport — Unique identifiers](../e/en-18219-dpp-unique-identifiers_cen_2026.md)
 - [EN 18223:2026 — Digital Product Passport — System interoperability](../e/en-18223-dpp-system-interoperability_cen_2026.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: S](../../glossary/s.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [IDTA 02099-1 Digital Product Passport — Part 1: Metadata, version 1.0.1 (2026-07-08; 1.0 released 2026-05-28)](../i/idta-02099-1-digital-product-passport_idta_2026.md)
 - [IEC 61406-1:2022 — Identification Link — Part 1: General requirements](../i/iec-61406-1-identification-link_iec_2022.md)
 <!-- referenced-by:end -->

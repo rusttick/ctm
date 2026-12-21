@@ -39,4 +39,5 @@ Valdés, J. (2024). On non-SI units accepted for use with the SI in a digital sy
 ## Referenced by
 
 - [SI Reference Point, version 1.0.0 (first stable release announced 2026-06-18): knowledge graphs (TTL) of the SI Brochure, documentation and web services](../s/si-reference-point_bipm_2026.md)
+- [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 <!-- referenced-by:end -->

@@ -22,5 +22,7 @@ Electron wrapper (v1.5.2) of the GEMIMEG tool, a GUI for creating and reading DC
 ## Referenced by
 
 - [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
+- [Generating, validating and revising certificates](../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [The digital calibration certificate: concept and structure](../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

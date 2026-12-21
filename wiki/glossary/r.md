@@ -168,6 +168,14 @@ BDG P 203 states that porosity values depend on its size and place. [BDG P 203](
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
+### refType
+
+*Also: refTypes; refType attribute; refType namespace*
+
+An attribute that tags an element of a digital calibration certificate with a term from a shared vocabulary, such as length_centralLength, so that software knows what the value is. [DKD-E 4-3](../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md)
+
+Main article: [Good-practice certificates and the refType vocabulary](../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
+
 ### Region indicator
 
 *Also: region indicators; bounded surface region indicator; volume region indicator*
@@ -324,6 +332,15 @@ A package of the artefacts behind a research result (data, software, workflows) 
 RO-Crate realises it with one JSON-LD file; profiles of it record tool and workflow runs. [Soiland-Reyes et al. 2022](../sources/r/ro-crate-research-artefacts_soilandreyes_2022.md) [Leo et al. 2024](../sources/w/workflow-run-provenance-ro-crate_leo_2024.md)
 
 Main article: [Workflow provenance and research objects](../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
+
+### Resource Description Framework
+
+*Also: RDF; Turtle; TTL; linked data*
+
+A W3C model that writes data as linked statements whose terms are web addresses, used for knowledge graphs and ontologies. (general definition)
+The SI Reference Point publishes the SI as linked graphs in Turtle. [SI Reference Point (BIPM)](../sources/s/si-reference-point_bipm_2026.md)
+
+Main article: [Ontologies and semantic approaches for certificates](../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
 
 ### Response surface methodology
 

@@ -37,5 +37,6 @@ Wiedenhöfer, T.; Hutzschenreuter, D.; Smith, I.; Brown, C. (2019). Document des
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: H](../../glossary/h.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

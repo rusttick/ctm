@@ -40,5 +40,12 @@ Krah, T.; Czaske, M.; Demir, M.-A.; Doering, L.; Härtig, F.; Hutzschenreuter, D
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Generating, validating and revising certificates](../../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [Glossary: A](../../glossary/a.md)
+- [Good-practice certificates and the refType vocabulary](../../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 - [Tracking and viewing modifications in digital calibration certificates](../d/dcc-modifications-tracking-viewing_galpin_2023.md)
 <!-- referenced-by:end -->

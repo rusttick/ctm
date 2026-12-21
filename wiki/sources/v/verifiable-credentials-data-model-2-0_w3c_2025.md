@@ -39,4 +39,6 @@ Sporny, M.; Thibodeau Jr, T.; Herman, I.; Cohen, G.; Jones, M. B. (eds.) (2025).
 ## Referenced by
 
 - [Decentralized Identifiers (DIDs) v1.0: Core architecture, data model, and representations](../d/decentralized-identifiers-did-core_w3c_2022.md)
+- [Glossary: V](../../glossary/v.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 <!-- referenced-by:end -->

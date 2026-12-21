@@ -36,5 +36,10 @@ Dinis Camara, W.; Choquette, S.; Delak, K.; Hanisch, R.; Long, B.; Phillips, M.;
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Generating, validating and revising certificates](../../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
+- [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 - [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

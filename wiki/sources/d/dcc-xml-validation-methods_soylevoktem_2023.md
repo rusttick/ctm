@@ -36,5 +36,6 @@ Söylev Öktem, G.; Hackel, S.; Gloger, B.; Loewe, J.; Schönhals, S. (2023). Va
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Generating, validating and revising certificates](../../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [Glossary: S](../../glossary/s.md)
 <!-- referenced-by:end -->

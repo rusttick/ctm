@@ -102,7 +102,9 @@ This page describes the W3C PROV family and the database notion of why- and wher
 ## Referenced by
 
 - [FAIR principles for data, software and measurements](fair-for-data-and-software.md)
+- [Generating, validating and revising certificates](../digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
 - [Glossary: P](../../glossary/p.md)
+- [Ontologies and semantic approaches for certificates](../digital-quality-infrastructure/ontologies-for-certificates.md)
 - [Preservation metadata, packaging and fixity](preservation-metadata-packaging-and-fixity.md)
 - [Reproducibility and archival](README.md)
 - [Software supply-chain attestation](supply-chain-attestation.md)

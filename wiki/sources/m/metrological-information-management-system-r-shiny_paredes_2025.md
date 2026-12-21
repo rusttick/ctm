@@ -36,5 +36,8 @@ Paredes, C.; Pulido, J.; Escobar-Soto, J.; et al. (2025). A proof of concept for
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Generating, validating and revising certificates](../../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 <!-- referenced-by:end -->

@@ -92,6 +92,7 @@ This page covers the original principles, their version for research software, a
 
 - [Archiving and identifying source code](software-source-archival.md)
 - [Glossary: F](../../glossary/f.md)
+- [Identifiers for instruments, artefacts and documents](../digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [Provenance models](provenance-models.md)
 - [Reproducibility and archival](README.md)
 - [Workflow provenance and research objects](workflow-provenance-and-research-objects.md)

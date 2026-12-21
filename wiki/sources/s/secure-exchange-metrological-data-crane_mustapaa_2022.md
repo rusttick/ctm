@@ -38,5 +38,10 @@ Mustapää, T.; Tunkkari, H.; Taponen, J.; Immonen, L.; Heeren, W.; Baer, O.; Br
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [Investigation of Digital Calibration Certificate - Digital Test Report Sharing in Metrology Network](../d/dcc-dtr-sharing-metrology-network_danaci_2024.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
+- [Using certificates automatically](../../topics/digital-quality-infrastructure/automated-use-of-certificates.md)
 <!-- referenced-by:end -->

@@ -30,5 +30,6 @@ Janzen, K.; Heißelmann, D. (2024). Development of digital calibration certifica
 ## Referenced by
 
 - [Geometric Error Parameterization of a CMM via Calibrated Hole Plate Archived Utilizing DCC Formatting](../c/cmm-hole-plate-dcc_lin_2023.md)
+- [Good-practice certificates and the refType vocabulary](../../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 - [Instructions on how to use the DCC schema to create a digital calibration certificate for gauge blocks](dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md)
 <!-- referenced-by:end -->

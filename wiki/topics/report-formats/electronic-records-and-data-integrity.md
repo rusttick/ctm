@@ -120,8 +120,10 @@ Its annex for inspection bodies asks for:
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accreditation in the trust chain](../digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
 - [Archiving quality and measurement records](../reproducibility-and-archival/quality-and-measurement-record-archiving.md)
 - [Digital certificates and reports as outputs](digital-certificates-and-reports.md)
+- [Generating, validating and revising certificates](../digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: Q](../../glossary/q.md)
@@ -131,4 +133,5 @@ Its annex for inspection bodies asks for:
 - [Report and output formats](README.md)
 - [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md)
 - [Reproducibility and archival](../reproducibility-and-archival/README.md)
+- [Signatures, seals and time stamps for quality documents](../digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 <!-- referenced-by:end -->

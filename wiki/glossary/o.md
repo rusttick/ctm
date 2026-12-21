@@ -11,6 +11,15 @@ The free CCSDS text, identical in model to ISO 14721:2025, defines information p
 
 Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 
+### Object identifier
+
+*Also: OID; OIDs*
+
+A globally unique dotted number, such as 1.3.6.1.4.1.59749.1, that names an object or policy in certificates and other data. (general definition)
+The German digital accreditation symbol is marked by such an identifier in the seal certificate. [Deutsche Akkreditierungsstelle 2024](../sources/d/digital-accreditation-symbol_dakks_2026.md)
+
+Main article: [Accreditation in the trust chain](../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+
 ### Object-to-detector distance
 
 *Also: ODD; object–detector distance; rotation-centre-to-detector distance*

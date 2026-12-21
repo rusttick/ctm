@@ -119,6 +119,7 @@ PTB slides give hole-plate sizes for aluminium at low magnification [Bartscher e
 - [Families of reference objects](reference-object-families.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: S](../../glossary/s.md)
+- [Good-practice certificates and the refType vocabulary](../digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 - [Key comparisons of plate and step-gauge artefacts](artefact-key-comparisons.md)
 - [Reference objects and calibration artefacts](README.md)
 - [Reference objects for high-energy CT and dense parts](high-energy-and-dense-part-artefacts.md)

@@ -44,5 +44,13 @@ Schönhals, S.; Deschermeier, R.; Heeren, W.; Schüür, J. (2026). DCC Use Case:
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accreditation in the trust chain](../../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+- [Generating, validating and revising certificates](../../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [Glossary: D](../../glossary/d.md)
+- [Good-practice certificates and the refType vocabulary](../../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 - [The digital accreditation symbol — Machine-readable and technically verifiable; and FAQ on the digital accreditation symbol](digital-accreditation-symbol_dakks_2026.md)
+- [Using certificates automatically](../../topics/digital-quality-infrastructure/automated-use-of-certificates.md)
 <!-- referenced-by:end -->

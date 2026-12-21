@@ -31,6 +31,9 @@ EN 18219:2026 Digital product passport — Unique identifiers (CEN/CENELEC JTC 2
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [EN 18223:2026 — Digital Product Passport — System interoperability](en-18223-dpp-system-interoperability_cen_2026.md)
+- [Glossary: D](../../glossary/d.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [Report of TWG Digital Product Passport: Landscape of Digital Product Passport Standards, V1.0](../d/dpp-standards-landscape_walshe_2023.md)
 <!-- referenced-by:end -->

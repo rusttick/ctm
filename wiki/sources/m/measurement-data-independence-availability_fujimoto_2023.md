@@ -32,5 +32,5 @@ Fujimoto, T.; Shirono, K.; Ichimura, S. (2023). 計測データの効率的な�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
 <!-- referenced-by:end -->

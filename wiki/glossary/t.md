@@ -336,6 +336,24 @@ TEASER uses it to estimate scale, rotation and translation from correspondences 
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Trust anchor
+
+*Also: trust anchors; certification path; certificate path; root CA; trusted list; EU Trusted List*
+
+The trusted root certificate at which a validator ends the chain of certificates behind a signature or seal. (general definition)
+The German accreditation seal check follows the path to a named root; the issuing authority is also on the EU Trusted List. [DAkkS TSPS](../sources/d/dakks-trust-service-practice-statement_dakks_2026.md)
+
+Main article: [Accreditation in the trust chain](../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+
+### Trust service provider
+
+*Also: trust service providers; trust service; qualified trust service provider; TSPS; trust service practice statement*
+
+An organisation that issues certificates, seals or time stamps for others; a practice statement sets out its rules. (general definition)
+A qualified provider issues the German digital accreditation symbol after the accreditation body authorises it. [Deutsche Akkreditierungsstelle 2024](../sources/d/digital-accreditation-symbol_dakks_2026.md) [DAkkS TSPS](../sources/d/dakks-trust-service-practice-statement_dakks_2026.md)
+
+Main article: [Accreditation in the trust chain](../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+
 ### Trustworthy digital repository
 
 *Also: trustworthy digital repositories; TDR; trusted digital repository; trustworthy repository; trustworthy data repository; CoreTrustSeal; RDC-Arq; repositório arquivístico digital confiável*

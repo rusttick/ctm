@@ -39,5 +39,7 @@ Galpin, V.; Smith, I.; Hippolyte, J.-L. (2023). Tracking and viewing modificatio
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Generating, validating and revising certificates](../../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

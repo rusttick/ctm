@@ -42,5 +42,10 @@ Brunner, N.; Thomas, M.; Deuber, D.; Tiebe, C.; Melzer, M. (2026). Towards fully
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accreditation in the trust chain](../../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+- [Generating, validating and revising certificates](../../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [Machine-readable statements of conformity](../../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
 - [Trust Service Practice Statement (TSPS) of DAkkS — Policy for attribute confirmations in seal certificates entailing the digital accreditation symbol](../d/dakks-trust-service-practice-statement_dakks_2026.md)
+- [Using certificates automatically](../../topics/digital-quality-infrastructure/automated-use-of-certificates.md)
 <!-- referenced-by:end -->

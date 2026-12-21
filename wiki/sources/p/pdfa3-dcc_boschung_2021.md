@@ -32,4 +32,6 @@ Boschung, G.; Wollensack, M.; Zeier, M.; Blaser, C.; Hof, C.; Stathis, M.; Blatt
 - [Digital certificates and reports as outputs](../../topics/report-formats/digital-certificates-and-reports.md)
 - [ETSI EN 319 — 142-1 V1.2.1](pades-baseline-signatures-en-319-142-1_etsi_2024.md)
 - [ISO 19005 — series, Document management — Electronic document file format for long-term preservation (PDF/A): Part 1](../i/iso-19005-pdfa_iso_2020.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

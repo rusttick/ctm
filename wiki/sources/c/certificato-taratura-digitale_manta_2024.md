@@ -37,5 +37,8 @@ Manta, F. (2024). Il Certificato di Taratura Digitale. Slides, ACCREDIA event "V
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Accreditation in the trust chain](../../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+- [Digital maturity of the quality infrastructure and machine-readable standards](../../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
+- [Glossary: E](../../glossary/e.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
 <!-- referenced-by:end -->

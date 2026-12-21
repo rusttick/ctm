@@ -155,6 +155,7 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 - [CT interlaboratory comparisons](../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md)
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
+- [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md)
 - [Families of reference objects](../topics/reference-objects/reference-object-families.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
@@ -171,5 +172,6 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 - [Statements of conformity and guard bands in practice](../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 - [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Using certificates automatically](../topics/digital-quality-infrastructure/automated-use-of-certificates.md)
 - [Virtual reference objects and digital records](../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

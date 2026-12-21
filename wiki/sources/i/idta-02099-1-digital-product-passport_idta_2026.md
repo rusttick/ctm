@@ -36,5 +36,7 @@ Industrial Digital Twin Association (2026). IDTA 02099-1 Digital Product Passpor
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Asset administration shell and digital product passports](../../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
+- [Glossary: D](../../glossary/d.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 <!-- referenced-by:end -->

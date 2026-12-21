@@ -37,5 +37,6 @@ Eastlake, D.; Reagle, J.; Solo, D.; Hirsch, F.; Roessler, T.; Yiu, K. (eds.) (20
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 <!-- referenced-by:end -->

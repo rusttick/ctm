@@ -101,11 +101,13 @@ This page covers the German guideline on preserving [evidential value](../../glo
 ## Referenced by
 
 - [Archiving quality and measurement records](quality-and-measurement-record-archiving.md)
+- [Generating, validating and revising certificates](../digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: E](../../glossary/e.md)
 - [Preservation metadata, packaging and fixity](preservation-metadata-packaging-and-fixity.md)
 - [Reproducibility and archival](README.md)
+- [Signatures, seals and time stamps for quality documents](../digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 - [The OAIS reference model](oais-reference-model.md)
 - [Trustworthy repositories and their certification](trustworthy-repositories.md)
 <!-- referenced-by:end -->

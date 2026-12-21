@@ -2,6 +2,14 @@
 
 # Glossary: M
 
+### Machine-readable
+
+*Also: machine readable; machine-interpretable; machine interpretable; machine-actionable; machine-understandable; legível por máquina; interpretável por máquina*
+
+Machine-readable content can be parsed by a program; machine-interpretable content also tells the program what it means. [Wang et al. 2024b](../sources/d/dcc-measurement-terminology-ontology_wang_2024.md) [Eichstädt et al. 2022](../sources/q/quality-infrastructure-digital-age_eichstaedt_2022.md)
+
+Main article: [Ontologies and semantic approaches for certificates](../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
+
 ### Macro porosity
 
 *Also: macroporosity; micro porosity; microporosity*
@@ -257,6 +265,14 @@ One paper argues that ISO GPS does not say how to get a single value from many z
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### Measurand taxonomy
+
+*Also: measurand taxonomies; taxonomy path; Taxonomie-Pfad; measurand-based structure; Measurand-basiertes Strukturkonzept*
+
+A hierarchy of named measurands; newer certificates name the measured quantity by a dot-separated path such as Electromagnetic.Impedance.DC.Resistance. [DKD-E 1-1](../sources/d/dcc-standard-resistors-dkd-e-1-1_schuur_2026.md)
+
+Main article: [Good-practice certificates and the refType vocabulary](../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
+
 ### Measurement accuracy
 
 *Also: accuracy*
@@ -497,6 +513,14 @@ The property of a measurement result that relates it to a reference through a do
 [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Metrology information layer
+
+*Also: M-Layer; aspect; aspect identifier*
+
+A proposal to add an identifier of the quantity kind, called an aspect, to every value and unit, with registries of units, scales and conversions. [Kuster 2023](../sources/m/metrology-information-layer_kuster_2023.md)
+
+Main article: [The digital SI: values, units and uncertainty for machines](../topics/digital-quality-infrastructure/digital-si-and-units.md)
 
 ### Micro-CMM
 

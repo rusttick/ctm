@@ -111,6 +111,7 @@ A sibling procedure lists the first article record set; it is on [First article 
 - [Glossary: V](../../glossary/v.md)
 - [Material certificates and product inspection documents](material-inspection-documents.md)
 - [National report conventions](national-report-conventions.md)
+- [Reference-material documents, conformity certificates and test reports](../digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 - [Report and output formats](README.md)
 - [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md)
 <!-- referenced-by:end -->

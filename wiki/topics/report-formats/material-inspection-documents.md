@@ -83,9 +83,11 @@ EN 10204:2004 defines the types of [inspection document](../../glossary/m.md#mat
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [Digital certificates and reports as outputs](digital-certificates-and-reports.md)
 - [Glossary: M](../../glossary/m.md)
 - [National report conventions](national-report-conventions.md)
 - [Records, reports and certificates](inspection-records-reports-and-certificates.md)
+- [Reference-material documents, conformity certificates and test reports](../digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 - [Report and output formats](README.md)
 <!-- referenced-by:end -->

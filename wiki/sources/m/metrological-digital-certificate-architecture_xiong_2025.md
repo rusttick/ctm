@@ -42,4 +42,11 @@ Xiong, X.; Liu, Z.; Kan, K. (2025). The architecture of the metrological digital
 ## Referenced by
 
 - [Design and Implementation of Digital Calibration Certificate for RFID Tag Storage](../d/dcc-rfid-tag-storage_kan_2024.md)
+- [Generating, validating and revising certificates](../../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Ontologies and semantic approaches for certificates](../../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
+- [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+- [Using certificates automatically](../../topics/digital-quality-infrastructure/automated-use-of-certificates.md)
 <!-- referenced-by:end -->

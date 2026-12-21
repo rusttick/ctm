@@ -38,6 +38,7 @@ SWHID.org (2025). SoftWare Hash IDentifier (SWHID) Specification, version 1.2 (P
 - [Archiving and Referencing Source Code with Software Heritage](../a/archiving-referencing-source-code-swh_dicosmo_2020.md)
 - [Glossary: S](../../glossary/s.md)
 - [Identifiers for Digital Objects: the Case of Software Source Code Preservation](../i/identifiers-software-source-preservation_dicosmo_2018.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Software Heritage: Why and How to Preserve Software Source Code](software-heritage-why-how_dicosmo_2017.md)
 <!-- referenced-by:end -->

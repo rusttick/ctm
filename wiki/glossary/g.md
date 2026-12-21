@@ -140,6 +140,14 @@ Zerodur and Clearceram line scales shrank by about 0.16–0.23 ppm a year over t
 
 Main article: [Materials and stability of reference objects](../topics/reference-objects/artefact-materials-and-stability.md)
 
+### Global asset identifier
+
+*Also: globalAssetId; specificAssetId; specific asset identifier*
+
+The identifier of the asset an asset administration shell describes, recommended as a web address in the identification-link format; specific identifiers such as serial numbers can be added. [AAS metamodel (IDTA-01001)](../sources/a/aas-metamodel-idta-01001_idta_2026.md)
+
+Main article: [Asset administration shell and digital product passports](../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
+
 ### Global registration
 
 *Also: global alignment; global method; global methods*
@@ -164,6 +172,15 @@ One grey value used for the whole volume to separate material from background; s
 ISO50 and Otsu are global thresholds. [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### Good-practice certificate
+
+*Also: good-practice certificates; good-practice DCC; GP DCC; Expertenbericht; DKD expert report*
+
+A digital calibration certificate restricted to an agreed structure and agreed tags for one kind of calibration, so that software can interpret it. [DKD-E 4-3](../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md)
+German expert reports define them for gauge blocks, resistors, temperature and humidity, and pressure.
+
+Main article: [Good-practice certificates and the refType vocabulary](../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 
 ### Government quality assurance representative
 

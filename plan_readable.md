@@ -291,7 +291,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 19. Topic: reference objects and calibration artefacts (15 pages, 35 glossary entries)
 - [x] 20. Topic: defects by material and process (18 pages, 57 glossary entries)
 - [x] 21. Topic: reproducibility and archival (19 pages, 55 glossary entries)
-- [ ] 22. Topic: digital quality infrastructure
+- [x] 22. Topic: digital quality infrastructure (15 pages, 38 glossary entries)
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -396,3 +396,7 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Copyright tags flagged: Vila 2024 and Gundersen 2023 carry both a CC licence and a personal-copy notice; Fourné 2023 is all rights reserved on one host and CC-BY on another.
   - ISO 14641 entry says the French counterpart was not checked; the NF Z42-013 entry records ISO 14641 as its counterpart.
   - `AREAS.md` and the P0-11 digest header still point tools to "P2-12"; the tools are in T10 and T11.
+- Run 22 (digital quality infrastructure):
+  - DCC schema version: the P0-05 entry says 3.3.0; the T11 record of the same repository says the version attribute is "1.0".
+  - A DAkkS FAQ prints its object identifier with the leading "1." missing in one answer.
+  - The digest names two 2026 papers (Volinsky, Melzer) that have no entry.

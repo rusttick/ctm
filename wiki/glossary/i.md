@@ -2,6 +2,14 @@
 
 # Glossary: I
 
+### Identification link
+
+*Also: identification links; IEC 61406; Identification Link*
+
+A globally unique identifier of a physical object that is at the same time a web link to its digital information, attached as a 2D code or NFC tag. [IEC 61406-1](../sources/i/iec-61406-1-identification-link_iec_2022.md)
+
+Main article: [Identifiers for instruments, artefacts and documents](../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
+
 ### IGES
 
 *Also: Initial Graphics Exchange Specification; IGES 5.3*

@@ -4,7 +4,7 @@
 
 ### D-SI
 
-*Also: Digital System of Units; D-SI format; SI format*
+*Also: Digital System of Units; D-SI format; SI format; digital SI; 数字国际单位制; 国際単位系のデジタル表現*
 
 An XML format for numbers in metrology: value, SI unit and uncertainty, given as an expanded uncertainty or a coverage interval, with covariance for lists of values. [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md)
 
@@ -25,6 +25,15 @@ A spread among the results of a comparison that their stated uncertainties do no
 Statisticians advising the international comparisons ask that it be accounted for when it is significant; hierarchical models carry it into the reference value. [Possolo 2021](../sources/c/cipm-mra-g-11-explanations_possolo_2021.md) [Possolo et al. 2021](../sources/d/decision-tree-key-comparisons_possolo_2021.md)
 
 Main article: [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+
+### Data carrier
+
+*Also: data carriers; RFID tag; RFID tags; NFC tag; DataMatrix; QR code*
+
+A physical medium on an object, such as a printed 2D code or an RFID or NFC tag, from which a machine reads an identifier or data. (general definition)
+One group stores a reduced calibration certificate on a group of RFID tags fixed to the instrument. [Kan et al. 2024](../sources/d/dcc-rfid-tag-storage_kan_2024.md) [DPP standards landscape (StandICT.eu 2023)](../sources/d/dpp-standards-landscape_walshe_2023.md)
+
+Main article: [Identifiers for instruments, artefacts and documents](../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 
 ### Data completeness
 
@@ -130,9 +139,17 @@ A review counts it among interface-related composite defects; in bonded rubber p
 
 Main article: [Composite defects](../topics/defects-by-material-and-process/composite-defects.md)
 
+### Decentralised identifier
+
+*Also: decentralised identifiers; decentralized identifier; decentralized identifiers; DIDs; DID document*
+
+A W3C identifier whose controller can prove control without a central registry or certificate authority; it resolves to a document listing keys and service endpoints. [DID Core (W3C)](../sources/d/decentralized-identifiers-did-core_w3c_2022.md)
+
+Main article: [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+
 ### Decision rule
 
-*Also: decision rules; regola decisionale; Entscheidungsregel; règle de décision; rozhodovací pravidlo; правило принятия решения; 判定规则; 判定ルール; 의사결정 규칙; zasada podejmowania decyzji; regla de decisión*
+*Also: decision rules; regola decisionale; Entscheidungsregel; pravidlo prohlášení o shodě; règle de décision; rozhodovací pravidlo; правило принятия решения; 判定规则; 判定ルール; 의사결정 규칙; zasada podejmowania decyzji; regla de decisión*
 
 A documented rule for how measurement uncertainty is taken into account when an item is accepted or rejected against a specification. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
 ISO 14253-1 sets a default rule for geometrical product specifications. [ISO 14253-1:2017](../sources/i/iso-14253-1-decision-rules_iso_2017.md)
@@ -437,9 +454,18 @@ The ASTM practices that define it were recorded by designation and title only. [
 
 Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
+### Digital accreditation symbol
+
+*Also: digitales Akkreditierungssymbol; digital accreditation mark; marchio di accreditamento digitale*
+
+A machine-verifiable accreditation mark: an eIDAS electronic seal whose certificate carries the accreditation number and an identifier marking it as the symbol. [Deutsche Akkreditierungsstelle 2024](../sources/d/digital-accreditation-symbol_dakks_2026.md)
+The German accreditation body has offered it since 2024. [Schönhals et al. 2026](../sources/d/dcc-traceability-chain-industry-dcc2ind_schoenhals_2026.md)
+
+Main article: [Accreditation in the trust chain](../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+
 ### Digital calibration certificate
 
-*Also: DCC; DCCs; digital calibration certificates*
+*Also: DCC; DCCs; digital calibration certificates; digitaler Kalibrierschein; デジタル校正証明書; 数字校准证书; certificato di taratura digitale; digitální kalibrační list*
 
 A machine-readable calibration certificate in XML, with administrative data, measurement results with units and uncertainties, statements including conformity, and an optional signature. [Physikalisch-Technische Bundesanstalt 2019](../sources/d/dcc-xsd_ptb_2024.md)
 
@@ -453,6 +479,14 @@ A modular machine-readable XML schema for conformity-assessment results under IS
 
 Main article: [Digital certificates and reports as outputs](../topics/report-formats/digital-certificates-and-reports.md)
 
+### Digital maturity levels
+
+*Also: digital maturity level; maturity levels; utility model; digitalisation levels; livelli di digitalizzazione*
+
+A scale for how far a document can be used by machines, from paper (0) through PDF and XML to machine-executable, machine-interpretable and machine-controllable content (5). [Czarny et al. 2021](../sources/d/digitizing-standardization-scenarios-idis_din-dke_2021.md)
+
+Main article: [Digital maturity of the quality infrastructure and machine-readable standards](../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
+
 ### Digital product definition
 
 *Also: DPD; digital product definitions*
@@ -460,6 +494,15 @@ Main article: [Digital certificates and reports as outputs](../topics/report-for
 Digital files that state product requirements, such as a 3D model with reduced 2D sheets or a model with characteristics as text. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
 
 Main article: [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
+
+### Digital product passport
+
+*Also: digital product passports; DPP; DPPs; digitaler Produktpass; ESPR*
+
+A structured data set about a product, required by EU product regulation, reachable through an identifier on the product. (general definition)
+A passport document can be derived from an asset administration shell with a metadata submodel; identifiers work at model, batch or item level. [IDTA 02099-1](../sources/i/idta-02099-1-digital-product-passport_idta_2026.md) [EN 18219](../sources/e/en-18219-dpp-unique-identifiers_cen_2026.md)
+
+Main article: [Asset administration shell and digital product passports](../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 
 ### Digital quality document
 
@@ -471,7 +514,7 @@ Main article: [Digital certificates and reports as outputs](../topics/report-for
 
 ### Digital reference material document
 
-*Also: DRMD; digital reference material documents*
+*Also: DRMD; digital reference material documents; DRMC; digital reference material certificate; DCRM; digital certificate of reference material*
 
 An XML form of a reference-material certificate, built on the digital calibration certificate and D-SI, with property values, uncertainties, statements and several signatures. [Prellwitz et al. 2025](../sources/d/digital-reference-material-document_prellwitz_2025.md)
 
@@ -479,7 +522,7 @@ Main article: [Digital certificates and reports as outputs](../topics/report-for
 
 ### Digital signature
 
-*Also: digital signatures; electronic signature; electronic signatures; XML signature; XML-DSig*
+*Also: digital signatures; electronic signature; electronic signatures; XML signature; XML-DSig; firma digital*
 
 A cryptographic value computed with a private key over data, which anyone with the matching certificate can check for origin and integrity. (general definition)
 One method embeds such signatures, with metadata on who did what, inside STEP and QIF files. [Hedberg et al. 2016a](../sources/e/embedding-x509-certificates-3d-models_hedberg_2016.md)
@@ -488,7 +531,7 @@ Main article: [Provenance and integrity of result records](../stages/result-reco
 
 ### Digital test report
 
-*Also: digital test reports; electronic test report; electronic test reports; digitaler Prüfbericht; 디지털시험성적서; 电子检验检测报告*
+*Also: digital test reports; electronic test report; electronic test reports; digitaler Prüfbericht; 디지털시험성적서; 电子检验检测报告; DTR; digitální zkušební protokol*
 
 A test report issued as a machine-readable or signed electronic file instead of paper. (general definition)
 Korea distributes test reports of seven accredited bodies this way; a German project used the calibration-certificate schema for test reports of AM parts. [MOTIE 2025](../sources/d/digital-test-report-distribution-utradehub_motie_2025.md) [Laquai & Krasniqi 2026](../sources/d/digital-test-report-additive-parts-dcc_laquai_2026.md)

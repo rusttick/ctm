@@ -119,6 +119,7 @@ Industry criteria and research describe what is checked before a definition is u
 ## Referenced by
 
 - [CAD and PMI inputs](README.md)
+- [Digital maturity of the quality infrastructure and machine-readable standards](../digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
 - [Extracting requirements from drawings](drawing-requirement-extraction.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: P](../../glossary/p.md)

@@ -241,6 +241,14 @@ Keeping information independently understandable by its designated community ove
 
 Main article: [The OAIS reference model](../topics/reproducibility-and-archival/oais-reference-model.md)
 
+### Long-term validation
+
+*Also: LTV; long-term validation material; archive time stamp; archive time stamps; B-LTA*
+
+Keeping a signature checkable after its certificates expire or its algorithms weaken, by embedding validation data and renewing archive time stamps. [ETSI EN 319 132-1](../sources/x/xades-baseline-signatures-en-319-132-1_etsi_2024.md) [ETSI EN 319 102-1](../sources/s/signature-validation-procedures-en-319-102-1_etsi_2024.md)
+
+Main article: [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+
 ### Lossless compression
 
 *Also: lossless; lossless codec; lossless codecs; compressão sem perdas*

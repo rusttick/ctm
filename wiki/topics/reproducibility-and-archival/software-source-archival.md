@@ -109,6 +109,7 @@ This page covers a universal archive of public source code, identifiers computed
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: S](../../glossary/s.md)
+- [Identifiers for instruments, artefacts and documents](../digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [Repeatability, reproducibility and replicability](reproducibility-terminology.md)
 - [Reproducibility and archival](README.md)
 - [Reproducible builds](reproducible-builds.md)

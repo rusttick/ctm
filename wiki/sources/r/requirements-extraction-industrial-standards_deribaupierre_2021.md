@@ -36,5 +36,5 @@ de Ribaupierre, H.; Cutting-Decelle, A.-F.; Baumier, N.; Blumental, S. (2021). A
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Digital maturity of the quality infrastructure and machine-readable standards](../../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
 <!-- referenced-by:end -->

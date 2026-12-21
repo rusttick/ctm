@@ -137,12 +137,14 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 ## Referenced by
 
 - [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md)
+- [Asset administration shell and digital product passports](../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [CT and NDT report clauses](../topics/report-formats/ct-and-ndt-report-clauses.md)
 - [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 - [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
 - [Digital certificates and reports as outputs](../topics/report-formats/digital-certificates-and-reports.md)
+- [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
 - [First article and approval report forms](../topics/report-formats/fai-and-approval-report-forms.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
@@ -155,6 +157,8 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 - [Glossary: X](../glossary/x.md)
 - [Lineage of results formats](../topics/report-formats/results-format-lineage.md)
 - [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Machine-readable statements of conformity](../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md)
+- [Ontologies and semantic approaches for certificates](../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
 - [QIF on the input side](../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 - [QIF results and statistics](../topics/report-formats/qif-results-and-statistics.md)
@@ -162,5 +166,6 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 - [Report and output formats](../topics/report-formats/README.md)
 - [Results data model (stage S)](S-results-data-model.md)
 - [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
+- [The digital calibration certificate: concept and structure](../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 - [Uncertainty in reports and result formats](../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

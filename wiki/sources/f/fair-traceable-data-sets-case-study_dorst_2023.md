@@ -38,4 +38,5 @@ Dorst, T.; Gruber, M.; Vedurmudi, A. P.; Hutzschenreuter, D.; Eichstädt, S.; Sc
 
 - [FAIR principles for data, software and measurements](../../topics/reproducibility-and-archival/fair-for-data-and-software.md)
 - [Reproducibility and Replicability in Science, A Metrology Perspective](../r/reproducibility-metrology-perspective_plant_2018.md)
+- [Using certificates automatically](../../topics/digital-quality-infrastructure/automated-use-of-certificates.md)
 <!-- referenced-by:end -->

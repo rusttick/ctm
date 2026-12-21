@@ -35,7 +35,9 @@ Leinenbach, F.; Panchal, D.; Poondru, M. (2026). DICONDE in the Asset Administra
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
+- [Digital maturity of the quality infrastructure and machine-readable standards](../../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
 - [Glossary: V](../../glossary/v.md)
 - [NDE 4.0: The Fourth Revolution in Non-Destructive Evaluation: Digital Twin, Semantics, Interfaces, Networking, Feedback, New Markets and Integration into the Industrial Internet of Things](../n/nde-4-0-digital-twin-interfaces_vrana_2020.md)
 - [Specification of the Asset Administration Shell — Part 1: Metamodel, IDTA-01001, version 3.2 (Antora source in repository admin-shell-io/aas-specs-metamodel, commit ecd1912 of 2026-07-20; schemas in XSD, JSON Schema and RDF/SHACL)](../a/aas-metamodel-idta-01001_idta_2026.md)

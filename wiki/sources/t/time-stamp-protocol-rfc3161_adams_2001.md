@@ -39,4 +39,5 @@ Adams, C.; Cain, P.; Pinkas, D.; Zuccherato, R. (2001). Internet X.509 Public Ke
 - [Glossary: T](../../glossary/t.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Secure Exchange of Digital Metrological Data in a Smart Overhead Crane](../s/secure-exchange-metrological-data-crane_mustapaa_2022.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 <!-- referenced-by:end -->

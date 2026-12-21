@@ -119,6 +119,7 @@ Only Japanese and Chinese sources in the record describe CT within accreditation
 ## Referenced by
 
 - [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md)
+- [Accreditation in the trust chain](../digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
 - [CT standards and performance verification](README.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: E](../../glossary/e.md)
@@ -126,6 +127,7 @@ Only Japanese and Chinese sources in the record describe CT within accreditation
 - [Glossary: J](../../glossary/j.md)
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md)
 - [National CT standards and practice](national-ct-standards.md)
+- [National programmes for digital certificates](../digital-quality-infrastructure/national-digital-certificate-programmes.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
 - [Proficiency testing and the scoring of comparisons](proficiency-testing-and-scoring.md)
 - [Trustworthy repositories and their certification](../reproducibility-and-archival/trustworthy-repositories.md)

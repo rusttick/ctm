@@ -32,5 +32,6 @@ Hosaka, K. (2023). 国際単位系に基づく量・単位のデジタル表現�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 <!-- referenced-by:end -->

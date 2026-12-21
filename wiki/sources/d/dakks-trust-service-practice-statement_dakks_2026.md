@@ -39,5 +39,8 @@ Kuch, S.; Kirmes, R.; Deuber, D. (2026). Trust Service Practice Statement (TSPS)
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Accreditation in the trust chain](../../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: T](../../glossary/t.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 <!-- referenced-by:end -->

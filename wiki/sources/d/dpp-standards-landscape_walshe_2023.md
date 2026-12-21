@@ -37,5 +37,8 @@ Gayko, J.; Helfritz, B. (eds.); Walshe, R.; Farell, S.; Guth-Orlowski, S.; Rosse
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [Decentralized Identifiers (DIDs) v1.0: Core architecture, data model, and representations](decentralized-identifiers-did-core_w3c_2022.md)
+- [Glossary: D](../../glossary/d.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 <!-- referenced-by:end -->

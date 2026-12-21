@@ -35,9 +35,12 @@ Industrial Digital Twin Association (2026). IDTA 02065-1 Submodel Digital Qualit
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [Common requirements for machine-readable certificates in the ISO 17000 series](../m/machine-readable-certificates-iso17000_krah_2024.md)
 - [Digital certificates and reports as outputs](../../topics/report-formats/digital-certificates-and-reports.md)
 - [Glossary: D](../../glossary/d.md)
+- [Good-practice certificates and the refType vocabulary](../../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 - [IDTA 02099-1 Digital Product Passport — Part 1: Metadata, version 1.0.1 (2026-07-08; 1.0 released 2026-05-28)](idta-02099-1-digital-product-passport_idta_2026.md)
+- [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 - [Specification of the Asset Administration Shell — Part 1: Metamodel, IDTA-01001, version 3.2 (Antora source in repository admin-shell-io/aas-specs-metamodel, commit ecd1912 of 2026-07-20; schemas in XSD, JSON Schema and RDF/SHACL)](../a/aas-metamodel-idta-01001_idta_2026.md)
 <!-- referenced-by:end -->

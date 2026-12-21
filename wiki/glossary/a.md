@@ -81,6 +81,15 @@ Its defects, such as lack of fusion and keyhole pores, differ from those of weld
 
 Main article: [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 
+### Administrative data
+
+*Also: administrativeData; administrative layer; administrative part*
+
+The part of a digital certificate that identifies it: issuing software, core data such as identifier, languages and dates, the items, the laboratory, responsible persons and the customer. [Smith et al. 2024](../sources/d/dcc-generation-use-case-study_smith_2024.md)
+A German expert report fixes which administrative fields all certificate types of the ISO/IEC 17000 family share. [DKD-E 0-2](../sources/m/machine-readable-certificates-iso17000_krah_2024.md)
+
+Main article: [The digital calibration certificate: concept and structure](../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
+
 ### Advanced product quality planning
 
 *Also: APQP; aerospace APQP*

@@ -71,6 +71,14 @@ Light spreading inside the scintillator that adds signal beyond the directly hit
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 
+### Verifiable credential
+
+*Also: verifiable credentials; VC; VCs; verifiable presentation*
+
+A W3C data model for tamper-evident claims that an issuer makes about a subject, which a holder keeps and a verifier checks. [VC Data Model 2.0 (W3C)](../sources/v/verifiable-credentials-data-model-2-0_w3c_2025.md)
+
+Main article: [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+
 ### Verification control document
 
 *Also: VCD; VCDs; verification matrix*

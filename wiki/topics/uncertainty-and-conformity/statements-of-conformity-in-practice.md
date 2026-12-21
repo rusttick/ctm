@@ -131,6 +131,7 @@ Legal metrology and the GPS equipment standards apply the same ideas to a relate
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: T](../../glossary/t.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
+- [Machine-readable statements of conformity](../digital-quality-infrastructure/machine-readable-conformity-statements.md)
 - [Measurement uncertainty and conformity](README.md)
 - [National adoptions and guidance on uncertainty and conformity](national-uncertainty-and-conformity-guidance.md)
 <!-- referenced-by:end -->

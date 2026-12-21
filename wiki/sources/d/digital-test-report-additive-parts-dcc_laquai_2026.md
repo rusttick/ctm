@@ -40,5 +40,7 @@ Laquai, R.; Krasniqi, M. (2026). Entwicklung eines digitalen Prüfberichts für 
 - [Additive manufacturing data and build records](../../topics/report-formats/additive-manufacturing-data-records.md)
 - [Digital certificates and reports as outputs](../../topics/report-formats/digital-certificates-and-reports.md)
 - [Glossary: D](../../glossary/d.md)
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
 - [National report conventions](../../topics/report-formats/national-report-conventions.md)
+- [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 <!-- referenced-by:end -->

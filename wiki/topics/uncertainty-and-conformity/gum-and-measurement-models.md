@@ -137,5 +137,6 @@ This page describes the core method, its 2026 amendment on non-linear models, th
 - [Measurement uncertainty and conformity](README.md)
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)
+- [The digital SI: values, units and uncertainty for machines](../digital-quality-infrastructure/digital-si-and-units.md)
 - [Uncertainty from pixels, voxels and quantisation](discretisation-and-quantisation-uncertainty.md)
 <!-- referenced-by:end -->

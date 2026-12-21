@@ -41,5 +41,8 @@ Mustapää, T. (2022). Digitalisation of metrology for improving trustworthiness
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
 - [Secure Exchange of Digital Metrological Data in a Smart Overhead Crane](../s/secure-exchange-metrological-data-crane_mustapaa_2022.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+- [Using certificates automatically](../../topics/digital-quality-infrastructure/automated-use-of-certificates.md)
 <!-- referenced-by:end -->

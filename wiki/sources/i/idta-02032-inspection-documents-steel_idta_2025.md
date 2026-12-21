@@ -33,7 +33,9 @@ Industrial Digital Twin Association (2025). IDTA 02032 Inspection Documents of S
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [EN 10168:2004 — Steel products — Inspection documents — List of information and description](../e/en-10168_cen_2004.md)
 - [JIS G 0415:2024 — 鋼及び鋼製品—検査文書 (English: Steel and steel products — Inspection documents). Editions 1999, 2014](../j/jis-g-0415-steel-inspection-documents_jsa_2024.md)
 - [Material certificates and product inspection documents](../../topics/report-formats/material-inspection-documents.md)
+- [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 <!-- referenced-by:end -->

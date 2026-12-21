@@ -39,5 +39,8 @@ Czarny, D. A.; Diemer, J.; Schacht, M.; Bülow, G.; Noll, M.; Lochner, D.; Gayko
 ## Referenced by
 
 - [Automatic extraction of requirements expressed in industrial standards: a way towards machine readable standards? arXiv:2112.13091](../r/requirements-extraction-industrial-standards_deribaupierre_2021.md)
+- [Digital maturity of the quality infrastructure and machine-readable standards](../../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: S](../../glossary/s.md)
 - [The quality infrastructure in the digital age: beyond machine-readable documents](../q/quality-infrastructure-digital-age_eichstaedt_2022.md)
 <!-- referenced-by:end -->

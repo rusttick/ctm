@@ -128,10 +128,12 @@ QIF statistics refer to one or more results sets and hold study plans and study 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [First article and approval report forms](fai-and-approval-report-forms.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: S](../../glossary/s.md)
 - [Lineage of results formats](results-format-lineage.md)
 - [National report conventions](national-report-conventions.md)
+- [Reference-material documents, conformity certificates and test reports](../digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 - [Report and output formats](README.md)
 <!-- referenced-by:end -->

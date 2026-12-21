@@ -20,6 +20,14 @@ One method embeds X.509-based signatures in STEP and QIF product data. [Hedberg 
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
 
+### XAdES
+
+*Also: XAdES baseline signature; AdES; CAdES; B-B; B-T; B-LT*
+
+The European profile of the XML signature that adds signed properties and four cumulative levels, from a basic signature to long-term archival. [ETSI EN 319 132-1](../sources/x/xades-baseline-signatures-en-319-132-1_etsi_2024.md)
+
+Main article: [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+
 ### XML
 
 *Also: Extensible Markup Language*

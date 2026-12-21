@@ -10,6 +10,15 @@ Japanese production practice that manages a new product under special rules from
 
 Main article: [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md)
 
+### eAttestation
+
+*Also: eAttestations*
+
+A report or certificate of an accredited body issued electronically and sealed with the digital accreditation symbol, in PDF or XML. [Deutsche Akkreditierungsstelle 2024](../sources/d/digital-accreditation-symbol_dakks_2026.md)
+Italy's accreditation body describes it as a digital calibration certificate plus a digital accreditation mark. [Manta 2024](../sources/c/certificato-taratura-digitale_manta_2024.md)
+
+Main article: [Accreditation in the trust chain](../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+
 ### Edge offset
 
 The systematic difference between the surface position that a surface-determination method finds and the true surface.
@@ -50,6 +59,15 @@ The single photon energy that is attenuated like the whole spectrum. (general de
 Spectrum tools report it with the mean energy; TASMICS spectra with 2.5 mm aluminium have effective energies from 17 keV at 20 kV to 138 keV at 640 kV. [Vorbau & Poludniowski 2024](../sources/s/spekpy-web-spectrum-calculations_vorbau_2024.md) [Hernandez & Boone 2014](../sources/t/tasmics-tungsten-spectra-20-640kv_hernandez_2014.md)
 
 Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
+
+### eIDAS
+
+*Also: eIDAS regulation; Regulation (EU) No 910/2014*
+
+The EU regulation on electronic identification and trust services, which defines electronic signatures of persons, electronic seals of organisations and qualified trust services. (general definition)
+The German digital accreditation symbol is an electronic seal under it. [Deutsche Akkreditierungsstelle 2024](../sources/d/digital-accreditation-symbol_dakks_2026.md)
+
+Main article: [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 
 ### Elastic surface nets
 
@@ -94,7 +112,7 @@ Main article: [Electronic records, signatures and data integrity](../topics/repo
 
 ### Electronic seal
 
-*Also: electronic seals; digital seal; digital seals; e-seal; 电子签章*
+*Also: electronic seals; digital seal; digital seals; e-seal; 电子签章; elektronisches Siegel*
 
 A cryptographic seal that an organisation, rather than a person, applies to a document to show its origin and integrity. (general definition)
 One certificate trial used organisation-level seals in XAdES form; a Chinese draft embeds a seal in electronic test reports. [Nummiluikki et al. 2023](../sources/d/dcc-industrial-application_nummiluikki_2023.md) [T/CAS draft (CAS 2020)](../sources/e/electronic-test-report-basic-information_cas_2020.md)

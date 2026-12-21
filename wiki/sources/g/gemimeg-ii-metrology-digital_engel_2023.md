@@ -29,5 +29,6 @@ Engel, T. (2023). GEMIMEG-II — How metrology can go digital ... Measurement Sc
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

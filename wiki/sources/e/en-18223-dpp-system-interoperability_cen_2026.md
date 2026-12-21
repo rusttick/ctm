@@ -29,6 +29,7 @@ EN 18223:2026 Digital Product Passport — System interoperability (CEN/CENELEC 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [IDTA 02099-1 Digital Product Passport — Part 1: Metadata, version 1.0.1 (2026-07-08; 1.0 released 2026-05-28)](../i/idta-02099-1-digital-product-passport_idta_2026.md)
 - [Report of TWG Digital Product Passport: Landscape of Digital Product Passport Standards, V1.0](../d/dpp-standards-landscape_walshe_2023.md)
 <!-- referenced-by:end -->

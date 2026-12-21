@@ -137,6 +137,7 @@ DICOM's modules are medical, but DICONDE reuses them, and they show which acquis
 ## Referenced by
 
 - [Acquisition metadata for CT metrology](ct-acquisition-metadata.md)
+- [Asset administration shell and digital product passports](../digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [Compression codecs inside CT formats](compression-codecs.md)
 - [CT and NDT report clauses](../report-formats/ct-and-ndt-report-clauses.md)
 - [CT data formats and metadata](README.md)

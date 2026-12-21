@@ -118,6 +118,7 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: T](../../glossary/t.md)
+- [Machine-readable statements of conformity](../digital-quality-infrastructure/machine-readable-conformity-statements.md)
 - [Measurement system analysis and capability](measurement-capability-and-msa.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)

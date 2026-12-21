@@ -35,5 +35,7 @@ ETSI EN 319 102-1 V1.4.1 (2024-06). Electronic Signatures and Trust Infrastructu
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: L](../../glossary/l.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 - [Trust Service Practice Statement (TSPS) of DAkkS — Policy for attribute confirmations in seal certificates entailing the digital accreditation symbol](../d/dakks-trust-service-practice-statement_dakks_2026.md)
 <!-- referenced-by:end -->

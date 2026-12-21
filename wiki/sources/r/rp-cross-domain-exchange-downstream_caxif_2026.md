@@ -38,6 +38,7 @@ CAx Implementor Forum and Digital Metrology Standards Consortium (2026). Recomme
 
 - [Defining requirements for integrating information between design, manufacturing, and inspection](requirements-design-manufacturing-inspection_hedberg_2022.md)
 - [Glossary: U](../../glossary/u.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [ISO 10303-21:2016 — Industrial automation systems and integration — Product data representation and exchange — Part 21: Implementation methods: Clear text encoding of the exchange structure](../i/iso-10303-21_iso_2016.md)
 - [ISO 10303-242:2025 — Industrial automation systems and integration — Product data representation and exchange — Part 242: Application protocol: Managed model-based 3D engineering](../i/iso-10303-242_iso_2025.md)
 - [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)

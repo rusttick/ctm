@@ -35,5 +35,8 @@ Eichstädt, S.; Hutzschenreuter, D.; Niederhausen, J.; Neumann, J. (2022). The q
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Digital maturity of the quality infrastructure and machine-readable standards](../../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: Q](../../glossary/q.md)
+- [Ontologies and semantic approaches for certificates](../../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
 <!-- referenced-by:end -->

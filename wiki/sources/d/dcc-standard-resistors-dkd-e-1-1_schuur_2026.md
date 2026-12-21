@@ -37,5 +37,10 @@ Schüür, J.; Ohlrogge, M.; Melzer, M.; Judaschke, R. (2026). Anleitung zur Nutz
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: M](../../glossary/m.md)
+- [Good-practice certificates and the refType vocabulary](../../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
+- [Machine-readable statements of conformity](../../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md)
 - [Metrology Database — DKD refType vocabulary (TemaTres 3.6)](dkd-reftype-vocabulary-tematres_dkd_2026.md)
+- [Ontologies and semantic approaches for certificates](../../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

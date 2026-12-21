@@ -32,5 +32,6 @@ Knaak, (initial unknown) et al. (2025). Joint Statement of Intent on the Digital
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Digital maturity of the quality infrastructure and machine-readable standards](../../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
+- [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 <!-- referenced-by:end -->

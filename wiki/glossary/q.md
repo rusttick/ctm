@@ -52,6 +52,14 @@ STEP's way of attaching qualifiers to a measured value, such as a standard uncer
 
 Main article: [Uncertainty in reports and result formats](../topics/report-formats/uncertainty-in-report-formats.md)
 
+### Quality infrastructure
+
+*Also: QI; quality infrastructure pillars; digital quality infrastructure*
+
+The system of metrology, standardisation, accreditation, conformity assessment and market surveillance that makes measurements and products trusted. [Eichstädt et al. 2022](../sources/q/quality-infrastructure-digital-age_eichstaedt_2022.md)
+
+Main article: [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
+
 ### Quality level
 
 *Also: quality levels; Bewertungsgruppe; 质量分级; stupne kvality; niveau de qualité*
@@ -94,6 +102,15 @@ The uncertainty a reading takes on because it is shown in discrete steps. A Germ
 Quantisation in data compression is a different use of the word; see [lossy compression](l.md#lossy-compression).
 
 Main article: [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
+
+### Quantity kind
+
+*Also: quantity kinds; kind of quantity; kinds of quantity*
+
+The aspect common to quantities that can be compared with each other, such as length or temperature. (general definition)
+The SI Reference Point and the Semantic SI ontology model quantity kinds; one proposal adds a quantity-kind identifier to every value. [SI Reference Point (BIPM)](../sources/s/si-reference-point_bipm_2026.md) [Kuster 2023](../sources/m/metrology-information-layer_kuster_2023.md)
+
+Main article: [The digital SI: values, units and uncertainty for machines](../topics/digital-quality-infrastructure/digital-si-and-units.md)
 
 ### Quantum detection efficiency
 

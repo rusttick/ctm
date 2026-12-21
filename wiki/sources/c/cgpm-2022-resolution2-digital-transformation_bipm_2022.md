@@ -34,5 +34,6 @@ CGPM (2022). Resolution 2 of the 27th meeting of the General Conference on Weigh
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Digital maturity of the quality infrastructure and machine-readable standards](../../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
+- [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 <!-- referenced-by:end -->

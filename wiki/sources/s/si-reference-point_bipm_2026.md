@@ -41,7 +41,13 @@ BIPM / CIPM Forum on Metrology and Digitalization (2024–2026). SI Reference Po
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: Q](../../glossary/q.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
+- [Good-practice certificates and the refType vocabulary](../../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [Joint Statement of Intent on the Digital Transformation in the International Scientific and Quality Infrastructure](../j/joint-statement-intent-digital-transformation_bipm_2025.md)
 - [Resolution 2 of the 27th meeting of the General Conference on Weights and Measures: On the global digital transformation and the International System of Units](../c/cgpm-2022-resolution2-digital-transformation_bipm_2022.md)
+- [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 - [The Semantic SI Ontology: Engineering, Alignment, and Validation of a Semantic SI Model](semantic-si-ontology_jordan_2025.md)
 <!-- referenced-by:end -->

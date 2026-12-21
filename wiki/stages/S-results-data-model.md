@@ -164,18 +164,22 @@ Details are on [Provenance and integrity of result records](result-record-proven
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Asset administration shell and digital product passports](../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 - [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md)
 - [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Defects by material and process](../topics/defects-by-material-and-process/README.md)
+- [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Formats for result records](result-record-formats.md)
 - [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Machine-readable statements of conformity](../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
+- [Reference-material documents, conformity certificates and test reports](../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 - [Report and output formats](../topics/report-formats/README.md)
 - [Reproducibility and archival](../topics/reproducibility-and-archival/README.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)

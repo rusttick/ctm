@@ -133,6 +133,7 @@ The free preview was read: cover, committee page, contents, foreword, introducti
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: H](../../glossary/h.md)
 - [Glossary: M](../../glossary/m.md)
+- [Good-practice certificates and the refType vocabulary](../digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md)
 - [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md)
 - [National CT standards and practice](national-ct-standards.md)

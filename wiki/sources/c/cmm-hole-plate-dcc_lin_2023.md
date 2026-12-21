@@ -29,5 +29,6 @@ Lin, M.-X.; Hsieh, T.-H. (2023). Geometric Error Parameterization of a CMM via C
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Good-practice certificates and the refType vocabulary](../../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 - [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

@@ -115,6 +115,7 @@ Since the 1980s researchers have proposed such formal meanings, data structures 
 
 - [ASME Y14.5 and the American standards line](asme-y14-5-system.md)
 - [Datums and datum systems](datums-and-datum-systems.md)
+- [Digital maturity of the quality infrastructure and machine-readable standards](../digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
 - [General tolerances](general-tolerances.md)
 - [Glossary: G](../../glossary/g.md)
 - [Glossary: O](../../glossary/o.md)

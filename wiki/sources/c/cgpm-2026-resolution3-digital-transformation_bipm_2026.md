@@ -34,4 +34,5 @@ CGPM (2026). Resolution 3 of the 28th meeting of the General Conference on Weigh
 - [FAIR principles for data, software and measurements](../../topics/reproducibility-and-archival/fair-for-data-and-software.md)
 - [Resolution 2 of the 27th meeting of the General Conference on Weights and Measures: On the global digital transformation and the International System of Units](cgpm-2022-resolution2-digital-transformation_bipm_2022.md)
 - [SI Reference Point, version 1.0.0 (first stable release announced 2026-06-18): knowledge graphs (TTL) of the SI Brochure, documentation and web services](../s/si-reference-point_bipm_2026.md)
+- [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 <!-- referenced-by:end -->

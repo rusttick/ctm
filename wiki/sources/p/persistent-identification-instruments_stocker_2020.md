@@ -36,5 +36,6 @@ Stocker, M.; Darroch, L.; Krahl, R.; Habermann, T.; Devaraju, A.; Schwardmann, U
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: P](../../glossary/p.md)
+- [Identifiers for instruments, artefacts and documents](../../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 <!-- referenced-by:end -->

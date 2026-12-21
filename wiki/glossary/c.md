@@ -57,7 +57,7 @@ Main article: [Reports of laboratories and inspection bodies](../topics/report-f
 
 ### Calibration hierarchy
 
-*Also: traceability chain; traceability chains; calibration chain*
+*Also: traceability chain; traceability chains; calibration chain; Rückführungskette*
 
 The sequence of calibrations from a reference, such as the realisation of an SI unit, down to the final measuring system, each link adding its uncertainty. (general definition)
 The VIM defines the traceability chain beside metrological traceability. [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
@@ -98,6 +98,15 @@ An edge-detection method that marks voxels lying on grey-value edges.
 In CT surface determination it can supply start points that a sub-voxel step then refines. [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### Canonicalisation
+
+*Also: canonicalization; canonical XML; C14N; exclusive canonicalisation*
+
+Turning an XML document into one standard byte form before it is digested and signed, so that harmless differences in layout do not break the signature. [XML Signature 1.1 (W3C)](../sources/x/xml-signature-syntax-processing-1-1_w3c_2013.md)
+The choice of method decides what a signature covers. [ETSI EN 319 132-1](../sources/x/xades-baseline-signatures-en-319-132-1_etsi_2024.md)
+
+Main article: [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 
 ### Casting duty group
 
@@ -170,6 +179,15 @@ Aerospace FAI accepts a detailed one from special-process suppliers; one prime d
 
 Main article: [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
 
+### Certificate revocation
+
+*Also: revocation; revoked certificate; revocation status; OCSP; CRL; revocation list*
+
+Withdrawal of a public-key certificate before it expires; a validator checks the status at a reference time by an online query (OCSP) or a published list (CRL). [DAkkS TSPS](../sources/d/dakks-trust-service-practice-statement_dakks_2026.md)
+For the German accreditation seal, revocation follows withdrawal of accreditation; documents sealed before it stay valid. [Deutsche Akkreditierungsstelle 2024](../sources/d/digital-accreditation-symbol_dakks_2026.md)
+
+Main article: [Accreditation in the trust chain](../topics/digital-quality-infrastructure/accreditation-in-the-trust-chain.md)
+
 ### Chain of custody
 
 *Also: cadeia de custódia*
@@ -240,6 +258,15 @@ A fit that minimises the largest distance from the points to the ideal element, 
 For form it gives the minimum zone; its cost has corners and hidden local minima, so it is harder to compute than least squares. [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md)
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Check character
+
+*Also: check characters; check digit; check digits; ISO/IEC 7064; MOD 37,36*
+
+An extra character computed from the other characters of an identifier, so that typing or reading errors can be detected. (general definition)
+A Czech proposal for instrument identifiers ends each one with a check character by ISO/IEC 7064 MOD 37,36. [ÚNMZ pilot (Korčák 2025)](../sources/d/digitalni-kalibracni-list-prm-vii-9-25_unmz_2025.md)
+
+Main article: [Identifiers for instruments, artefacts and documents](../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 
 ### Checksum
 
@@ -565,6 +592,15 @@ A document that lists, for each process step, the characteristics and parameters
 It is an element of production part approval and of key-characteristic management. [Hermans & Liu 2013](../sources/n/new-product-development-ppap-approach_hermans_2013.md) [EN 9103:2023](../sources/e/en-9103-key-characteristics-variation_asdstan_2023.md)
 
 Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
+
+### Controlled vocabulary
+
+*Also: controlled vocabularies; thesaurus; SKOS; refType vocabulary*
+
+A maintained list of agreed terms, often with broader and narrower relations, that data can point to instead of free text. (general definition)
+The German calibration service keeps the refType terms for certificates in such a thesaurus, with a web service and a SPARQL endpoint. [DKD refType vocabulary](../sources/d/dkd-reftype-vocabulary-tematres_dkd_2026.md)
+
+Main article: [Good-practice certificates and the refType vocabulary](../topics/digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 
 ### Convex hull
 

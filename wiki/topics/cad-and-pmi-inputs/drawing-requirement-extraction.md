@@ -107,6 +107,7 @@ Research has done this since the early 1990s, from cleaning up scans to recognis
 - [CAD and PMI inputs](README.md)
 - [Characteristic lists and DMIS](characteristic-lists-and-dmis.md)
 - [Checking the quality of a supplied definition](definition-quality-checking.md)
+- [Digital maturity of the quality infrastructure and machine-readable standards](../digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
 - [Engineering drawings as an input](engineering-drawings-as-input.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: O](../../glossary/o.md)

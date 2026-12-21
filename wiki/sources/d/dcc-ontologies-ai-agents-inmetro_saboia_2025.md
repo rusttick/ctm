@@ -36,5 +36,8 @@ Saboia L. Souza, R. (2025). DCC, Ontologias e Agentes de IA. Presentation slides
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
+- [Ontologies and semantic approaches for certificates](../../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
+- [Signatures, seals and time stamps for quality documents](../../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
+- [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

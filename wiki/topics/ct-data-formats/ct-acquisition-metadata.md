@@ -123,4 +123,5 @@ A measurement pipeline needs them to correct the data, to judge their quality an
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: O](../../glossary/o.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
+- [Ontologies and semantic approaches for certificates](../digital-quality-infrastructure/ontologies-for-certificates.md)
 <!-- referenced-by:end -->

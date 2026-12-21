@@ -149,6 +149,7 @@ This page describes the routes the sources use: tactile and optical coordinate m
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: T](../../glossary/t.md)
+- [Good-practice certificates and the refType vocabulary](../digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 - [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md)
 - [Key comparisons of plate and step-gauge artefacts](artefact-key-comparisons.md)
 - [Materials and stability of reference objects](artefact-materials-and-stability.md)
