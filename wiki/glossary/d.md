@@ -157,6 +157,15 @@ For regression each network can output a mean and a variance. [Lakshminarayanan 
 
 Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
 
+### Deep reactive ion etching
+
+*Also: DRIE*
+
+A plasma process that etches deep, steep-walled holes into silicon. (general definition)
+NIST used it with photolithography to make silicon flaw phantoms with holes down to a few micrometres. [Kim et al. 2025b](../sources/x/xct-flaw-phantom-photolithography_kim_2025.md)
+
+Main article: [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
+
 ### Definitional uncertainty
 
 *Also: incertidumbre definicional*
@@ -442,7 +451,7 @@ Main article: [Digital and model-based first article inspection](../topics/first
 
 ### Digital twin
 
-*Also: digital twins; digital replica; digital replicas; virtual reference sample; digitale Nachbildung*
+*Also: digital twins; digital replica; digital replicas; virtual reference sample; virtual reference object; virtual reference objects; digitale Nachbildung*
 
 A simulation model of a specific object or measuring system, detailed enough that its simulated results can stand in for real ones. (general definition)
 A planned CT guideline is to test whether the digital replica of a measurement gives results compatible with the real one. [VDI/VDE 2630-2.3 (project)](../sources/v/vdi-vde-2630-2-3-digital-twin-project_vdi.md)
@@ -475,6 +484,15 @@ Whether the dimensions on a model fix its geometry with none missing and none re
 
 Main article: [Checking the quality of a supplied definition](../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 
+### Direct bonding
+
+*Also: silicon direct bonding; fusion bonding*
+
+Joining two polished silicon surfaces without adhesive. (general definition)
+It closed etched holes into fully enclosed pores in a NIST flaw phantom. [Kim et al. 2025b](../sources/x/xct-flaw-phantom-photolithography_kim_2025.md)
+
+Main article: [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
+
 ### DIRECTT
 
 *Also: direct iterative reconstruction of computed tomography trajectories*
@@ -492,6 +510,14 @@ The uncertainty a computed quantity takes on because the object is represented a
 One worked example gives boundary pixel centres a rectangular ±1/2 pixel uncertainty. [GUM-5](../sources/g/gum-part5-examples_jcgm_2026.md)
 
 Main article: [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
+
+### Dismountable reference object
+
+*Also: dismountable artefact; dismountable artefacts; dismountable standard; dismountable reference standard; dreiteiliger Prüfkörper*
+
+A reference object built in parts, so that features are calibrated while open and become internal once it is assembled. Examples hold milled calottes as pores or stepped cylinders of several materials. [Hermanek & Carmignato 2016](../sources/p/porosity-reference-object-xct_hermanek_2016.md) [Uhlmann et al. 2015](../sources/i/internal-features-multimaterial-step-cylinder_uhlmann_2015.md)
+
+Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
 
 ### DMIS
 
@@ -560,6 +586,14 @@ The GPS principle that verification mirrors specification. [Maltauro & Morse 202
 A tutorial review lists it among the principles of ISO 8015. [Zupan & Kunc 2024](../sources/i/iso-gps-principles-rules-overview_zupan_2024.md)
 
 Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+
+### Duplex-plate IQI
+
+*Also: duplex-plate image quality indicator; Doppelplatten-Bildgütetestkörper; DP-BPK*
+
+An image quality indicator of tungsten plate pairs, with the gap equal to the plate thickness, for basic spatial resolution above 1 MeV and through more than 25 mm of steel, where duplex wires give too little contrast. [Ewert et al. 2022a](../sources/d/duplex-plate-iqi-high-energy-radiography_ewert_2022.md)
+
+Main article: [Reference objects for high-energy CT and dense parts](../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
 
 ### Duplex-wire IQI
 

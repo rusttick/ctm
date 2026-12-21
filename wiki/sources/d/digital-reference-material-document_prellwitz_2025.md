@@ -47,4 +47,5 @@ Prellwitz, M.; Koch, C.; Richter, S.; van de Kreeke, J.; Melzer, M.; Monavari, M
 - [Glossary: D](../../glossary/d.md)
 - [IDTA 02049 Quality Control for Machining, Version 1.0 (2025-12-02)](../i/idta-02049-quality-control-machining_idta_2025.md)
 - [Verifiable Credentials Data Model v2.0](../v/verifiable-credentials-data-model-2-0_w3c_2025.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

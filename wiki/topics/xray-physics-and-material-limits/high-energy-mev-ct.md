@@ -106,6 +106,7 @@ At these energies the physics changes: [Compton scattering](../../glossary/c.md#
 - [Glossary: P](../../glossary/p.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
 - [Penetration limits and voltage selection](penetration-limits-and-voltage-selection.md)
+- [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)
 - [Scatter physics](scatter-physics.md)
 - [X-ray detector physics](xray-detector-physics.md)
 - [X-ray physics and material limits](README.md)

@@ -79,6 +79,15 @@ A sampled CT volume gives grey values, so these data must come from a sub-voxel 
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### Hertzian deformation
+
+*Also: Hertz correction; ヘルツの弾性変形*
+
+The elastic flattening where a probe or anvil presses on a curved surface, which shortens a contact measurement. (general definition)
+One sphere-diameter machine corrects for it at 0.7 N gauging force. [Kondo 2022](../sources/s/sphere-diameter-calibration-micro-cmm_kondo_2022.md)
+
+Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
+
 ### Hessian matrix
 
 *Also: Hessian; Hessian eigenvalue; Hessian eigenvalues*
@@ -125,7 +134,7 @@ Main article: [Beam-hardening correction and material data](../stages/beam-harde
 
 ### Hole plate
 
-*Also: hole plates*
+*Also: hole plates; Lochplatte; ホールプレート; 穴空き平板ゲージ; 孔板标准器*
 
 A plate with an array of holes whose positions and diameters are calibrated, used to test length and size measurement. (general definition)
 A calibrated aluminium hole plate with 56 holes served to separate physical effects in CT simulations. [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md)
@@ -157,3 +166,11 @@ A medical grey-value scale on which water is 0 and air is −1000. (general defi
 It is DICOM's default rescale type for CT; one source states that industrial CT systems are not calibrated to it. [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md) [Song 2026](../sources/h/heritage-ct-dicom-pipeline_song_2026.md)
 
 Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
+
+### Hourglass standard
+
+*Also: hourglass; hourglass artefact; hourglass standards*
+
+A structural-resolution standard of two equal spheres touching; the size of the blurred neck where they meet measures resolution. [Moroni & Petrò 2018](../sources/p/performance-verification-3d-xct-discussion_moroni_2018.md) [Zanini 2017](../sources/x/xct-coordinate-metrology-industrial_zanini_2017.md)
+
+Main article: [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md)

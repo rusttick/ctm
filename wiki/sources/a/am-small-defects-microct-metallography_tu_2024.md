@@ -33,5 +33,7 @@ Tu, W.; Wang, W.; Chen, J.; Huang, Y.; Jin, C.; Wei, Q. (2024). 增材制造小�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

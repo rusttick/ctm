@@ -52,5 +52,6 @@ WIPANO CTSimU Project (2023). CTSimU Scenario Descriptions — a data format spe
 - [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
 - [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 - [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

@@ -33,5 +33,6 @@ Wang, Z.; Wang, Y.; Fang, D. (2024). 一种新型工业CT空间分辨率标准�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
 <!-- referenced-by:end -->

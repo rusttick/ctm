@@ -37,5 +37,9 @@ Tawfik, A.; Bills, P.; Blunt, L.; Racasan, R. (2020). Development of an additive
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: U](../../glossary/u.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
 <!-- referenced-by:end -->

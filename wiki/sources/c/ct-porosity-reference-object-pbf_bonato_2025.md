@@ -41,7 +41,10 @@ Bonato, N.; Zanini, F.; Carmignato, S. (2025). Improving X-ray CT porosity analy
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
+- [Glossary: U](../../glossary/u.md)
 - [High-resolution X-ray computed tomography for additive manufacturing: towards traceable porosity defect measurements using digital twins](../t/traceable-porosity-digital-twins_bircher_2021.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
 - [Metrological evaluation and classification of porosity in metal additive manufacturing using X-ray computed tomography](../p/porosity-evaluation-classification-am-xct_holgado_2025.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

@@ -42,5 +42,10 @@ Bartscher, M.; Sato, O.; Illemann, J.; Neuschaefer-Rube, U.; Härtig, F. (2013).
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Families of reference objects](../../topics/reference-objects/reference-object-families.md)
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
+- [Reference objects for high-energy CT and dense parts](../../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

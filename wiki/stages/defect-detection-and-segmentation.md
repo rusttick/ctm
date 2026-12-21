@@ -141,6 +141,7 @@ Learned segmentation in general is on [Learned segmentation](learned-segmentatio
 ## Referenced by
 
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
+- [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: B](../glossary/b.md)

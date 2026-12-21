@@ -43,6 +43,8 @@ Balsamo, A. (2023). Riunione della ISO/TC213 Dimensional and Geometrical Product
 ## Referenced by
 
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
 - [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
 <!-- referenced-by:end -->

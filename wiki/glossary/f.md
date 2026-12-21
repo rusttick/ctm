@@ -100,6 +100,14 @@ In one study its diagonal values barely changed between 1 and 3 µm voxels. [Sal
 
 Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
 
+### Fibre-length reference object
+
+*Also: fibre artefact; fibre-length artefact; fibre gauge*
+
+A dismountable object holding single glass fibres between transparent layers, so their lengths can be calibrated optically, sandwiched between layers of a real composite part. [Zanini & Carmignato 2019](../sources/f/fibre-length-measurement-xct-composites_zanini_2019.md)
+
+Main article: [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
+
 ### Fibre-reinforced polymer
 
 *Also: FRP; fibre composite; fibre composites; CFRP; GFRP; carbon-fibre reinforced polymer; glass-fibre reinforced polymer; short-fibre reinforced polymer; SFRP*
@@ -237,6 +245,15 @@ The small area on the X-ray tube target where the X-rays are produced. (general 
 Its size blurs the projections, and thermal drift moves it during a scan. [Karimi et al. 2022](../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md) [de Oliveira et al. 2014](../sources/t/thermal-drift-geometric-errors-ct_deoliveira_2014.md)
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### Focus-variation microscopy
+
+*Also: focus variation; focus-variation microscope; focus-variation microscopes; FVM*
+
+Optical measurement of surface height from the depth at which each point is sharpest while the focus is moved. (general definition)
+It calibrated features of additive-manufactured reference objects before they were closed or scanned. [Albajez et al. 2021](../sources/r/reference-standard-xct-macro-micro_albajez_2021.md) [Tawfik et al. 2020](../sources/a/am-artifact-unfused-powder-ct_tawfik_2020.md)
+
+Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
 
 ### Form error
 

@@ -40,5 +40,9 @@ Corcoran, H. C.; Brown, S. B.; Robson, S.; Speller, R. D.; McCarthy, M. B. (2016
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
 - [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

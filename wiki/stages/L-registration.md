@@ -179,6 +179,7 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Point-set registration: ICP and global methods](point-set-registration.md)
+- [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Surface representation (stage K)](K-surface-representation.md)
 - [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)

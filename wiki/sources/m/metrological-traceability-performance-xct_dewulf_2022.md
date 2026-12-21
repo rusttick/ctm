@@ -59,15 +59,25 @@ Dewulf, W.; Bosse, H.; Carmignato, S.; Leach, R. (2022). Advances in the metrolo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Families of reference objects](../../topics/reference-objects/reference-object-families.md)
 - [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Glossary: C](../../glossary/c.md)
 - [Glossary: O](../../glossary/o.md)
 - [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
 - [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
 - [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 - [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 - [Scale correction (stage G)](../../stages/G-scale-correction.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 - [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

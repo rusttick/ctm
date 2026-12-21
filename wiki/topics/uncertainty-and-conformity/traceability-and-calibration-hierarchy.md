@@ -116,6 +116,8 @@ For dimensional measurement the chain runs from the definition of the metre thro
 - [Comparing and combining measurement results](comparing-and-combining-results.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: M](../../glossary/m.md)
+- [How reference objects are calibrated](../reference-objects/calibrating-reference-objects.md)
+- [Key comparisons of plate and step-gauge artefacts](../reference-objects/artefact-key-comparisons.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)

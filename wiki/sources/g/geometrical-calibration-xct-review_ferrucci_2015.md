@@ -46,9 +46,12 @@ Ferrucci, M.; Leach, R. K.; Giusca, C.; Carmignato, S.; Dewulf, W. (2015). Towar
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Families of reference objects](../../topics/reference-objects/reference-object-families.md)
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: G](../../glossary/g.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 - [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 - [Untersuchung der geometrischen Eigenschaften industrieller CT mit Hilfe eines neuartigen Prüfkörpers und den Methoden der Photogrammetrie [Investigation of the geometric properties of industrial CT with a novel test body and photogrammetric methods]](../c/ct-geometry-test-body-photogrammetry_neukamm_2010.md)
 <!-- referenced-by:end -->

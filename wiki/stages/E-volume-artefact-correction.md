@@ -167,6 +167,7 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md)
 - [Beam hardening: physics and artefacts](../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 - [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
 - [Flat fields and ring correction](flat-field-and-ring-correction.md)
@@ -182,6 +183,7 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Reconstruction (stage D)](D-reconstruction.md)
+- [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

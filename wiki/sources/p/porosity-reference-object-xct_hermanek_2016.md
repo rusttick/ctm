@@ -41,8 +41,11 @@ Hermanek, P.; Carmignato, S. (2016). Reference object for evaluating the accurac
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Einflüsse bei der messtechnischen Erfassung innenliegender Merkmale mittels Computertomographie [Influences on the measurement of internal features by computed tomography]](../i/internal-features-multimaterial-step-cylinder_uhlmann_2015.md)
+- [Glossary: D](../../glossary/d.md)
 - [Glossary: R](../../glossary/r.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
 - [Metrological evaluation and classification of porosity in metal additive manufacturing using X-ray computed tomography](porosity-evaluation-classification-am-xct_holgado_2025.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

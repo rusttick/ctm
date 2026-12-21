@@ -88,4 +88,5 @@ Most are joint ISO/ASTM or ASTM documents held by designation only, or still in 
 - [CT standards and performance verification](README.md)
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
+- [Workpiece-like reference objects and master samples](../reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

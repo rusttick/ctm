@@ -133,4 +133,5 @@ Details on what they output per voxel are on [Reconstruction uncertainty and rep
 - [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 - [The VDI/VDE 2630 guideline series](../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Virtual reference objects and digital records](../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

@@ -100,7 +100,7 @@ Main article: [Reference objects and calibration artefacts](../topics/reference-
 
 ### Reference object
 
-*Also: reference objects; reference standard; reference standards; reference artefact; reference artefacts; calibration artefact; calibration artefacts; test artefact; test artefacts*
+*Also: reference objects; reference standard; reference standards; reference artefact; reference artefacts; calibration artefact; calibration artefacts; test artefact; test artefacts; test body; calibration body; Prüfkörper; Kalibrierkörper; 基準器; referentni predmet; objeto de referencia*
 
 An object with calibrated dimensions or known properties that is scanned to test, calibrate or correct a CT system. (general definition)
 One thesis groups CT reference objects by purpose: verification and scale, specific properties, geometry calibration and uncertainty evaluation. [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md)
@@ -123,6 +123,15 @@ Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignm
 Fitting software built and checked by a national metrology institute so that other software can be compared with it. [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md) [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md)
 
 Main article: [Reference data and testing of fitting software](../stages/fitting-software-reference-data.md)
+
+### Reference sphere
+
+*Also: reference spheres; calibrated sphere; calibrated spheres; ruby sphere; ruby spheres; ceramic sphere; ceramic spheres; 標準球; 基準球*
+
+A precision sphere, often of ruby, alumina, silicon nitride or zirconia, whose diameter, form or centre position is calibrated. (general definition)
+National institutes calibrate sphere diameters by interferometers, length machines or micro-CMMs. [Kondo 2022](../sources/s/sphere-diameter-calibration-micro-cmm_kondo_2022.md)
+
+Main article: [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../topics/reference-objects/sphere-based-length-standards.md)
 
 ### Reference volume
 
@@ -271,6 +280,14 @@ A repeat of the acceptance test that the user makes periodically to check that t
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### Reversal method
+
+*Also: reversal calibration; reversal; Umschlagverfahren*
+
+Measuring an artefact in two orientations, for example 0° and 180°, so that errors of the instrument cancel. The DTU CT ball plate was calibrated this way on a tactile CMM. [Müller et al. 2012](../sources/c/ct-ball-plate-reference-object_muller_2012.md)
+
+Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
+
 ### Richardson-Lucy deconvolution
 
 *Also: Richardson-Lucy; Lucy-Richardson; RL; damped Richardson-Lucy*
@@ -331,6 +348,14 @@ Main article: [Registration (stage L)](../stages/L-registration.md)
 A profile filter that fits a local second-degree polynomial with Gaussian weights and iterates so that spikes get zero weight. [ISO/TS 16610-31:2010](../sources/i/iso-ts-16610-31-robust-gaussian-regression-filter_iso_2010.md)
 
 Main article: [ISO 16610 profile and surface filters](../stages/iso-16610-filters.md)
+
+### Rotationally asymmetric gauge
+
+*Also: rotationally asymmetric gauges; 回転非対称ゲージ*
+
+A gauge whose penetration length changes with projection angle, proposed for testing material influence through the form errors of small features. [Matsuzaki et al. 2017](../sources/b/bidirectional-measurement-material-xct_matsuzaki_2017.md)
+
+Main article: [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md)
 
 ### Roughness
 

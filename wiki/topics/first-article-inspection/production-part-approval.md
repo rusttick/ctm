@@ -133,4 +133,5 @@ The same scheme appears as initial-sample approval in German practice and has be
 - [National first article regimes](fai-national-regimes.md)
 - [Per-cavity, per-tool and per-site practice](fai-per-cavity-tool-and-site.md)
 - [What first article inspection is](fai-definition-and-scope.md)
+- [Workpiece-like reference objects and master samples](../reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

@@ -55,6 +55,13 @@ Neuschaefer-Rube, U. (coord.) et al. (2022). 17IND08 AdvanCT — Advanced Comput
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
 - [CTSimU Scenario Descriptions — a data format specification in JSON, version 1.2 (2023-09-05)](../c/ctsimu-scenario-file-format_bam_2023.md)
+- [Glossary: M](../../glossary/m.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
 - [Simple interim check of measuring performance for X-ray computed tomography used as coordinate measuring system](../i/interim-check-xct-performance_sato_2015.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

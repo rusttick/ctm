@@ -29,5 +29,5 @@ Lin, M.-X.; Hsieh, T.-H. (2023). Geometric Error Parameterization of a CMM via C
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

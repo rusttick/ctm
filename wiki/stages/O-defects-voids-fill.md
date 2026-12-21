@@ -182,6 +182,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Pore and void measures](pore-and-void-measures.md)
 - [Probability of detection](probability-of-detection.md)
 - [Product definition for additive manufacturing](../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
+- [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Report and output formats](../topics/report-formats/README.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Tolerancing specific to manufacturing processes](../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)

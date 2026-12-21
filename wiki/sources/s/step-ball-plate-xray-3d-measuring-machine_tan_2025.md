@@ -40,5 +40,7 @@ Tan, H.; Hu, J.; Shi, Y.; Pi, L.; Song, J.; Du, D. (2025). X射线三维尺寸�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

@@ -47,4 +47,6 @@ Takatsuji, T. (2012). APMP Regional Key Comparison APMP.L-K6.2007: Calibration o
 ## Referenced by
 
 - [EURAMET Key Comparison EURAMET.L-K6: CMM 2-D Artifact — Ball Plate](../e/euromet-l-k6-ball-plate-comparison_jusko_2013.md)
+- [Key comparisons of plate and step-gauge artefacts](../../topics/reference-objects/artefact-key-comparisons.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
 <!-- referenced-by:end -->

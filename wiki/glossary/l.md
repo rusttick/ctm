@@ -139,6 +139,15 @@ It applies only to signal-response methods. [Koshti et al. 2021](../sources/p/po
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
 
+### Line scale
+
+*Also: line scales*
+
+A bar with engraved graduation lines whose distances are calibrated, often by laser interferometer. (general definition)
+One study tracked the length of glass-ceramic and quartz line scales for two years. [Takahashi 2011](../sources/l/long-term-stability-glass-ceramic-scales_takahashi_2011.md)
+
+Main article: [Materials and stability of reference objects](../topics/reference-objects/artefact-materials-and-stability.md)
+
 ### Line spread function
 
 *Also: LSF*

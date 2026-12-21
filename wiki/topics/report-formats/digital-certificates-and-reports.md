@@ -108,4 +108,5 @@ Two more papers were recorded but blocked: an overview of the certificate for an
 - [Report and output formats](README.md)
 - [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md)
 - [Uncertainty in reports and result formats](uncertainty-in-report-formats.md)
+- [Virtual reference objects and digital records](../reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

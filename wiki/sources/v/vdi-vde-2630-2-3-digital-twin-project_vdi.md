@@ -38,4 +38,5 @@ VDI/VDE 2630 Blatt 2.3 (project) Bestimmung der Messunsicherheit durch Simulatio
 - [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 - [VDI/VDE 2630 Blatt 2.2 — Entwurf:2026-01 Bestimmung der Messunsicherheit durch Simulation — Basisqualifizierung von Software zur Durchstrahlungssimulation / Determination of measurement uncertainty by simulation — Basic qualification of software for radiation …](vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

@@ -44,4 +44,5 @@ Sun, W.; Brown, S. B.; Leach, R. K. (2012). An overview of industrial X-ray comp
 - [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 - [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 - [Operator choices in CT performance tests](../../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

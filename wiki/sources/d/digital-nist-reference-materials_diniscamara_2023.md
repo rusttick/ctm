@@ -36,5 +36,5 @@ Dinis Camara, W.; Choquette, S.; Delak, K.; Hanisch, R.; Long, B.; Phillips, M.;
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

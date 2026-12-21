@@ -35,5 +35,7 @@ Guo, X.; Ding, J.; Wang, Q.; Yuan, Y. (2024). 材料对工业CT测量精度影�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
 - [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 <!-- referenced-by:end -->

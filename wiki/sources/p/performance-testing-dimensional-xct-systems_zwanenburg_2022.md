@@ -46,9 +46,13 @@ Zwanenburg, E. A.; Williams, M. A.; Warnett, J. M. (2022). Performance testing o
 ## Referenced by
 
 - [CT interlaboratory comparisons](../../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
 - [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [Laboratory X-ray tomography for metal additive manufacturing: round robin test](../l/lab-xct-metal-am-round-robin_duplessis_2019.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
 - [Operator choices in CT performance tests](../../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 - [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

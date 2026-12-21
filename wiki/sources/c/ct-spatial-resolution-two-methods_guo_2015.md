@@ -40,4 +40,6 @@ Guo, Z.; Ni, P.; Cao, Y.; Qi, Z.; Qiao, R. (2015). 工业CT系统空间分辨率
 - [Glossary: L](../../glossary/l.md)
 - [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 - [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
+- [Reference objects for high-energy CT and dense parts](../../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
 <!-- referenced-by:end -->

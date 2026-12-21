@@ -40,5 +40,7 @@ Gallardo, D.; Díaz-Pérez, L. C.; Albajez, J. A.; Yagüe-Fabra, J. A.; Jiménez
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

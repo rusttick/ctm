@@ -34,5 +34,6 @@ Xiao, T.; Gao, D.; Dong, H.; Wang, H.; Chen, X. (2024). 工业CT空间分辨力�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
+- [Reference objects for high-energy CT and dense parts](../../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
 <!-- referenced-by:end -->

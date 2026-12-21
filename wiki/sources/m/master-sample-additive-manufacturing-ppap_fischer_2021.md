@@ -36,4 +36,5 @@ Fischer, L. A. S. (2021). Projeto para manufatura aditiva (DFAM) aplicado na fab
 - [Glossary: M](../../glossary/m.md)
 - [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

@@ -39,6 +39,8 @@ Ewert, U.; Salamon, M.; H√∂rauf, F.; Zscherpel, U.; Roth, H. (2022). Neue Testk√
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: D](../../glossary/d.md)
 - [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
 - [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
+- [Reference objects for high-energy CT and dense parts](../../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
 <!-- referenced-by:end -->

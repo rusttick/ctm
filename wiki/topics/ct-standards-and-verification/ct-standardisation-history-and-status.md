@@ -119,6 +119,7 @@ On the NDT side, the European CT series became the international ISO 15708 serie
 ## Referenced by
 
 - [CT standards and performance verification](README.md)
+- [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
 <!-- referenced-by:end -->

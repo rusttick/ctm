@@ -52,5 +52,11 @@ Zanini, F. (2017). X-ray computed tomography for coordinate metrology and indust
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Families of reference objects](../../topics/reference-objects/reference-object-families.md)
+- [Glossary: H](../../glossary/h.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

@@ -42,7 +42,9 @@ Bircher, B. A.; Wyss, S.; Gage, D.; Küng, A.; Körner, C.; Meli, F. (2021). Hig
 ## Referenced by
 
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Glossary: S](../../glossary/s.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

@@ -42,5 +42,9 @@ Angel, J.; De Chiffre, L.; Cantatore, A. (2015). Medium term stability investiga
 ## Referenced by
 
 - [Evaluación de la estabilidad dimensional de esferas calibradas poliméricas para su aplicación en un patrón de referencia para tomografía computarizada (CT) [Evaluation of the dimensional stability of](polymer-spheres-dimensional-stability-ct-standard_gallardo_2022.md)
+- [Glossary: S](../../glossary/s.md)
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
 - [The influence of humidity on accuracy length measurement on polymer parts](../h/humidity-length-polymer-parts_gonzalezmadruga_2016.md)
 <!-- referenced-by:end -->

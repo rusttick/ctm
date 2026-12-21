@@ -288,7 +288,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 16. Topic: measurement uncertainty and conformity (15 pages, 43 glossary entries)
 - [x] 17. Topic: CT standards and performance verification (16 pages, 33 glossary entries)
 - [x] 18. Topic: X-ray physics and material limits (16 pages, 39 glossary entries)
-- [ ] 19–22. The other four topic folders, in the order of the table in § 3.2
+- [x] 19. Topic: reference objects and calibration artefacts (15 pages, 35 glossary entries)
+- [ ] 20–22. The other three topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -378,3 +379,7 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Stritt 2017 thesis: two different DOIs, one in its own entry and one in the follow-up line of the von Deschwanden 2021 entry.
   - Photonuclear share and TASMIP inherent filtration are stated differently by different entries.
   - Several P0-08 entries were read through routes that `RESEARCH_GUIDELINES.md` § 5 later disallowed (already noted in `overviews/P0.md` § 7).
+- Run 19 (reference objects):
+  - Ruby expansion coefficient: 5.4e-6 /K in the Heřmánek 2017 thesis, 8.7–9.1e-6 /K in the Horvatić Novak 2018 thesis.
+  - APMP.L-K6 transit humidity: the digest gives "30–90 %RH"; the Takatsuji entry gives "< 30 % to > 90 %".
+  - Sato 2015: the expansion coefficient of the low-expansion ceramic is stated with mixed units.

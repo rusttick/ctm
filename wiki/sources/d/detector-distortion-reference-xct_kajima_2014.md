@@ -43,4 +43,7 @@ Kajima, M.; Fujimoto, H.; Watanabe, T.; Abe, M.; Takatsuji, T. (2014). 画像測
 ## Referenced by
 
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Glossary: M](../../glossary/m.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
 <!-- referenced-by:end -->

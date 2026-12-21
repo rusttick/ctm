@@ -42,4 +42,6 @@ Zscherpel, U.; Barroso, D.; Odermatt, M.; Riedo, A. (2022). Neue Möglichkeiten 
 ## Referenced by
 
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
+- [Reference objects for high-energy CT and dense parts](../../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
 <!-- referenced-by:end -->

@@ -40,5 +40,8 @@ Takahashi, A. (2011). Measurement of long-term dimensional stability of glass ce
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: S](../../glossary/s.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
 <!-- referenced-by:end -->

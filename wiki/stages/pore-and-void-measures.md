@@ -127,6 +127,7 @@ These numbers depend on how each is defined and on the threshold and voxel size 
 - [CT standards for additive manufacturing](../topics/ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
+- [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: C](../glossary/c.md)

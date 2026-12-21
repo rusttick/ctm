@@ -45,6 +45,11 @@ Holgado, I.; Ortega, N.; Yagüe-Fabra, J. A.; Plaza, S.; Villarraga-Gómez, H. (
 ## Referenced by
 
 - [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
 - [Glossary: K](../../glossary/k.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

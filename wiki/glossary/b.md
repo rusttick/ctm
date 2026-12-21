@@ -30,7 +30,7 @@ Main article: [Projection correction (stage B)](../stages/B-projection-correctio
 
 ### Ball bar
 
-*Also: ball bars*
+*Also: ball bars; Kugelstab; ボールバー; two-sphere phantom; two-ball phantom*
 
 A rigid bar carrying two spheres a known distance apart, used to test length measurement. (general definition)
 A review lists a ball bar measured in eight orientations among CT performance-evaluation artefacts. [Muralikrishnan et al. 2021a](../sources/b/b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021.md)
@@ -48,7 +48,7 @@ Main article: [Defect detection and segmentation](../stages/defect-detection-and
 
 ### Ball plate
 
-*Also: ball plates*
+*Also: ball plates; Kugelplatte; step ball plate; 台阶球板标准器; piatto con sfere*
 
 A flat plate carrying a grid of spheres whose centre positions are calibrated. (general definition)
 In one CT test a ball plate covered seven measuring positions with one move. [Moroni & Petrò 2016](../sources/t/threshold-performance-verification-ct_moroni_2016.md)

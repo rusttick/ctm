@@ -40,5 +40,9 @@ Albajez, J. A.; Nuño, S.; Díaz, L. C.; Gallardo, D.; Yagüe, J. A.; Jiménez, 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
 - [Evaluación de la estabilidad dimensional de esferas calibradas poliméricas para su aplicación en un patrón de referencia para tomografía computarizada (CT) [Evaluation of the dimensional stability of](../p/polymer-spheres-dimensional-stability-ct-standard_gallardo_2022.md)
+- [Glossary: F](../../glossary/f.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

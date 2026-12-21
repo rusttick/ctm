@@ -35,4 +35,5 @@ Jusko, O. (2012). EURAMET Key Comparison EURAMET.L-K6: CMM 2-D Artifact — Ball
 ## Referenced by
 
 - [APMP Regional Key Comparison APMP.L-K6.2007: Calibration of ball plate and hole plate](../a/apmp-l-k6-ball-hole-plate-comparison_takatsuji_2012.md)
+- [Key comparisons of plate and step-gauge artefacts](../../topics/reference-objects/artefact-key-comparisons.md)
 <!-- referenced-by:end -->

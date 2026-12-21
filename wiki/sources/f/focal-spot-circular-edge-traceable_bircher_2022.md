@@ -40,4 +40,5 @@ Bircher, B.A.; Meli, F.; Küng, A.; Sofiienko, A. (2022). Traceable x-ray focal 
 - [Focal spot shape estimation of computed X-ray radiography devices using multiple regions of interest on a single image of a tungsten sphere](focal-spot-shape-tungsten-sphere_leblanc_2026.md)
 - [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
 <!-- referenced-by:end -->

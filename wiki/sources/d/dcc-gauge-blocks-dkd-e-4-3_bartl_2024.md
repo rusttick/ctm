@@ -48,4 +48,5 @@ Bartl, G.; Heißelmann, D.; Janzen, K.; Liske, R.; Sander, C.; et al. (2024/2025
 - [Metrology Database — DKD refType vocabulary (TemaTres 3.6)](dkd-reftype-vocabulary-tematres_dkd_2026.md)
 - [The quality infrastructure in the digital age: beyond machine-readable documents](../q/quality-infrastructure-digital-age_eichstaedt_2022.md)
 - [Validation methods in the preparation of XML-based Digital Calibration Certificates (DCCs)](dcc-xml-validation-methods_soylevoktem_2023.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

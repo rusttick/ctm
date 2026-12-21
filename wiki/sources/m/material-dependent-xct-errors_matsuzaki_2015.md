@@ -41,7 +41,10 @@ Matsuzaki, K.; Sato, O.; Fujimoto, H.; Abe, M.; Takatsuji, T. (2015). 幾何形�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
 - [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)

@@ -40,6 +40,8 @@ Budiš, M. (2013). Srovnání možností uplatnění rentgenové mikrotomografie
 ## Referenced by
 
 - [Glossary: I](../../glossary/i.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
 - [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 - [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 <!-- referenced-by:end -->

@@ -127,6 +127,8 @@ The free preview was read: cover, committee page, contents, foreword, introducti
 ## Referenced by
 
 - [CT standards and performance verification](README.md)
+- [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md)
+- [Families of reference objects](../reference-objects/reference-object-families.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: H](../../glossary/h.md)

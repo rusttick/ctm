@@ -38,8 +38,12 @@ Kowaluk, T.; Ratajczyk, E. (2015). Wzorce do badania dokładności przemysłowyc
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
+- [Families of reference objects](../../topics/reference-objects/reference-object-families.md)
 - [Glossary: G](../../glossary/g.md)
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
 - [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 - [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

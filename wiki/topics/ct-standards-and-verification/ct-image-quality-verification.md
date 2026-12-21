@@ -132,5 +132,6 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 - [Measuring the focal spot](../xray-physics-and-material-limits/focal-spot-measurement.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
+- [Objects for resolution, image quality and the focal spot](../reference-objects/resolution-and-image-quality-objects.md)
 - [Penetration limits and voltage selection](../xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 <!-- referenced-by:end -->

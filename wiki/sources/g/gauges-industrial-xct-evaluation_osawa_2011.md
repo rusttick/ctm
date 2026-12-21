@@ -38,5 +38,7 @@ Osawa, S.; Fujimoto, H.; Sato, O.; Takatsuji, T. (2011). 産業用X線CT装置�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Reference objects for high-energy CT and dense parts](../../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
 <!-- referenced-by:end -->

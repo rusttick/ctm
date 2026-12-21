@@ -49,5 +49,9 @@ Kondo, Y. (2022). µ-CMMを用いた球の直径校正 [Sphere diameter measurem
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: T](../../glossary/t.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
 <!-- referenced-by:end -->

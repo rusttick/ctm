@@ -193,4 +193,5 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 - [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Wall thickness and warpage](wall-thickness-and-warpage.md)
+- [Workpiece-like reference objects and master samples](../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

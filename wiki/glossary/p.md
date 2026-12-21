@@ -11,6 +11,15 @@ The positron's annihilation adds 511 keV photons to the scatter in MeV CT. [Tiss
 
 Main article: [High-energy (MeV) CT](../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
 
+### Pan flute gauge
+
+*Also: pan flute*
+
+A CT artefact of glass tubes of different lengths; the one in the first CT comparison had five. [Carmignato et al. 2011](../sources/f/first-intercomparison-ct-dimensional_carmignato_2011.md)
+A review describes borosilicate tubes on carbon fibre. [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md)
+
+Main article: [Families of reference objects](../topics/reference-objects/reference-object-families.md)
+
 ### Part number accountability
 
 *Also: Form 1; FAI Form 1; product accountability; Form 2; FAI Form 2*
@@ -583,3 +592,12 @@ A normal assigned to a vertex or edge of a mesh, used to decide whether a nearby
 Winding numbers and offset-surface methods replace or limit this test on defective meshes. [Barill et al. 2018](../sources/f/fast-winding-numbers-soups-clouds_barill_2018.md) [Xu & Barbic 2014](../sources/s/signed-distance-fields-polygon-soup_xu_2014.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Pugh matrix
+
+*Also: matrice di Pugh*
+
+A table that rates design options against criteria relative to a baseline option. (general definition)
+An ISO working group used one to review CT artefact types. [Balsamo 2023](../sources/i/iso-tc213-wg10-ct-artefact-debate_balsamo_2023.md)
+
+Main article: [Design criteria and the choice of artefact](../topics/reference-objects/artefact-design-and-choice.md)

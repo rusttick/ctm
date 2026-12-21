@@ -116,4 +116,5 @@ A guide written for laboratories summarises the options of ISO 13528 [Eurachem P
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: Z](../../glossary/z.md)
+- [Key comparisons of plate and step-gauge artefacts](../reference-objects/artefact-key-comparisons.md)
 <!-- referenced-by:end -->

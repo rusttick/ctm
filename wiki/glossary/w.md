@@ -81,6 +81,14 @@ Space AM production reports include witness-specimen test results. [ECSS-Q-ST-70
 
 Main article: [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
 
+### Workpiece-near reference standard
+
+*Also: workpiece-near standard; workpiece-like reference object; workpiece-like reference objects; werkstücknaher Prüfkörper*
+
+A reference standard shaped like a real part, so that its errors resemble those of the measuring task. PTB and BAM split a cast cylinder head into segments for this. [Bartscher et al. 2011](../sources/c/cast-freeform-reference-standard_bartscher_2011.md)
+
+Main article: [Workpiece-like reference objects and master samples](../topics/reference-objects/workpiece-like-reference-objects.md)
+
 ### World coordinate system
 
 *Also: WCS; world coordinates; CRPIX; CRVAL; CDELT*

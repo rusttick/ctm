@@ -143,6 +143,7 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
+- [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: D](../glossary/d.md)

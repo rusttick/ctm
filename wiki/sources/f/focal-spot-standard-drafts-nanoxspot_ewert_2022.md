@@ -45,4 +45,5 @@ Ewert, U.; Jaenisch, G.-R.; Schumacher, D.; Bircher, B.; Meli, F.; Deresch, A. (
 - [Glossary: D](../../glossary/d.md)
 - [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 - [Mehr Strom oder mehr Spannung, ein Vergleich dreier Röntgenröhren in der CT. DGZfP-Jahrestagung 2014, Potsdam, Di.1.A.1](../t/tube-current-voltage-ct-comparison_illerhaus_2014.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
 <!-- referenced-by:end -->

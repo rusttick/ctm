@@ -82,6 +82,7 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: P](../glossary/p.md)

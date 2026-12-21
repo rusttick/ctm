@@ -41,4 +41,6 @@ SensMonCT II consortium (2026). Publishable summary for 23NRM05 SensMonCT II —
 - [Glossary: D](../../glossary/d.md)
 - [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
 - [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

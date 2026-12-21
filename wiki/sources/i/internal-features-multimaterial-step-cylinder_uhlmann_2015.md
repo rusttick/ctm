@@ -43,5 +43,8 @@ Uhlmann, E.; Oberschmidt, D.; Sawczyn, N. (2015). Einflüsse bei der messtechnis
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
+- [Glossary: D](../../glossary/d.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
 <!-- referenced-by:end -->

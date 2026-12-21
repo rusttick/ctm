@@ -138,4 +138,5 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 - [The VDI/VDE 2630 guideline series](../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Workpiece-like reference objects and master samples](../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

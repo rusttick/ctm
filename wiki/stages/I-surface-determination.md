@@ -182,6 +182,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Operator choices in CT performance tests](../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
+- [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Surface representation (stage K)](K-surface-representation.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)

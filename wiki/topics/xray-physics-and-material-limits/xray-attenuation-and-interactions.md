@@ -129,6 +129,7 @@ Public databases tabulate these interactions for every element and mixture, and 
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: R](../../glossary/r.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
+- [Materials and stability of reference objects](../reference-objects/artefact-materials-and-stability.md)
 - [Simulation tools for X-ray physics](xray-simulation-tools.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

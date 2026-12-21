@@ -128,6 +128,7 @@ These figures describe the data that surface determination works on, and simulat
 - [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 - [Measuring the focal spot](../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
+- [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md)
 - [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 - [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 - [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)

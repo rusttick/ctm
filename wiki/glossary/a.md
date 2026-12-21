@@ -207,6 +207,14 @@ Per one review it uses all of STEP's uncertainty concepts. [Ríos et al. 2020](.
 
 Main article: [Lineage of results formats](../topics/report-formats/results-format-lineage.md)
 
+### Aperiodic spatial frequency standard
+
+*Also: ASFS*
+
+A cylinder with small, non-repeating structures on its side; surface lines from a CT scan are compared with a reference measurement to show how much of each spatial frequency the whole chain transmits. [Fleßner et al. 2014b](../sources/s/structural-resolution-frequency-response_flessner_2014.md)
+
+Main article: [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md)
+
 ### Application protocol
 
 *Also: AP; APs; application protocols; AP203; AP214*

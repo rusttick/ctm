@@ -39,6 +39,7 @@ Salaberger, D.; Hine, P.J.; Jerabek, M.; Kastner, J. (2015). Assessment of accur
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 - [Glossary: F](../../glossary/f.md)

@@ -137,5 +137,6 @@ Tools and formats write this down in four different ways, with different frames,
 - [CT data formats and metadata](README.md)
 - [Glossary: L](../../glossary/l.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
+- [Objects for geometry and voxel-size calibration](../reference-objects/geometry-calibration-objects.md)
 - [Voxel size, coordinates and grey-value scaling](voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

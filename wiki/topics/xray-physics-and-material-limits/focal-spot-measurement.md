@@ -128,5 +128,7 @@ Older standards cover spots down to a few micrometres; newer drafts, a European 
 - [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md)
 - [Glossary: S](../../glossary/s.md)
 - [High-energy (MeV) CT](high-energy-mev-ct.md)
+- [Objects for resolution, image quality and the focal spot](../reference-objects/resolution-and-image-quality-objects.md)
+- [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

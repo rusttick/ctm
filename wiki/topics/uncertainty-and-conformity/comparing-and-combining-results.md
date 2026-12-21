@@ -121,6 +121,7 @@ Metrology has formal rules for this from international [key comparisons](../../g
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: K](../../glossary/k.md)
 - [Glossary: R](../../glossary/r.md)
+- [Key comparisons of plate and step-gauge artefacts](../reference-objects/artefact-key-comparisons.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)

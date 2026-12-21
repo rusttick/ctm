@@ -42,5 +42,9 @@ Su, S.; Dai, N.; Cheng, X.; Yu, C.; Lei, P. (2019). 基于轮廓特征的点阵�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
+- [Reference objects for high-energy CT and dense parts](../../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

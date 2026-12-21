@@ -124,6 +124,23 @@ In a label field, by contrast, each voxel names one material. [Fayolle et al. 20
 
 Main article: [Multi-material interfaces](../stages/multi-material-interfaces.md)
 
+### Material influence
+
+*Also: material-influence test; M test; 試料材質の影響*
+
+The part of a CT length error caused by the material and the length of material the X-rays cross, rather than by scale or geometry. (general definition)
+On one system a step cylinder showed it as a difference between inner- and outer-diameter errors; a hole plate did not. [Matsuzaki et al. 2015](../sources/m/material-dependent-xct-errors_matsuzaki_2015.md)
+
+Main article: [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md)
+
+### Material measure
+
+*Also: material measures*
+
+A device that reproduces a quantity of known value during use, such as a gauge block or a calibrated artefact. (general definition)
+
+Main article: [Families of reference objects](../topics/reference-objects/reference-object-families.md)
+
 ### Maximum detectable steel thickness
 
 *Also: 最大可检测钢厚度; steel-equivalent thickness*
@@ -453,6 +470,15 @@ The property of a measurement result that relates it to a reference through a do
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 
+### Micro-CMM
+
+*Also: µ-CMM; micro coordinate measuring machine; micro/nano CMM*
+
+A coordinate measuring machine with a very small probe and low contact force, for small parts and features. (general definition)
+AIST calibrated a sphere's two-point diameter on one to 21 nm (k = 2). [Kondo 2022](../sources/s/sphere-diameter-calibration-micro-cmm_kondo_2022.md)
+
+Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
+
 ### Microfocus tube
 
 *Also: microfocus; micro-focus; micro-focus tube; micro-focus tubes; microfocus tubes; microfocus source; nanofocus; minifocus; mesofocus; focal-spot class*
@@ -674,6 +700,23 @@ Measuring one part with several sensors, for example CT, a tactile probe and an 
 One method corrects a dense, less accurate optical data set with sparse, more accurate CMM-type points. [Ding et al. 2020](../sources/g/gp-multisensor-fusion-complex-surfaces_ding_2020.md)
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Multi-sphere standard
+
+*Also: multi-sphere standards; multi-sphere artefact; multi-sphere artefacts; multi-sphere object*
+
+A reference object with many calibrated spheres at different positions and heights, so that sphere distances cover the measuring volume. [Zwanenburg et al. 2022](../sources/p/performance-testing-dimensional-xct-systems_zwanenburg_2022.md)
+Ceramic, aluminium and glass-ceramic versions were made for CT geometry determination. [Neuschaefer-Rube 2022](../sources/a/advanct-final-publishable-report_euramet_2021.md)
+
+Main article: [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../topics/reference-objects/sphere-based-length-standards.md)
+
+### Multi-step method
+
+*Also: four-orientation method; multi-step*
+
+Calibrating a 2D artefact by measuring it in several rotated orientations, so that errors of the instrument and of the artefact can be separated. A tungsten–aluminium grid plate was measured in four orientations 90° apart. [Kajima et al. 2014](../sources/d/detector-distortion-reference-xct_kajima_2014.md)
+
+Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
 
 ### Multiple characteristics
 

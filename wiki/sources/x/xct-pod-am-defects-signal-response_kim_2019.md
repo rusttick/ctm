@@ -38,6 +38,7 @@ Kim, F.H.; Pintar, A.L.; Fox, J.; Tarr, J.; Donmez, M.A.; Obaton, A.-F. (2019). 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: D](../../glossary/d.md)

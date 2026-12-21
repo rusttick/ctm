@@ -42,5 +42,8 @@ Scherberich, J.; Windfelder, A. G.; Steinbart, J.; Krombach, G. A. (2025). Measu
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
 - [Scale correction (stage G)](../../stages/G-scale-correction.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

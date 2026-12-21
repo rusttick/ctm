@@ -43,5 +43,8 @@ Matsuzaki, K.; Sato, O.; Fujimoto, H.; Abe, M.; Takatsuji, T. (2017). A study of
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Glossary: R](../../glossary/r.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

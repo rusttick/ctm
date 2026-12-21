@@ -43,5 +43,9 @@ Katić, M.; Ferdelji, N.; Šestan, D. (2020). Investigation of temperature-induc
 ## Referenced by
 
 - [Charting the course towards dimensional measurement traceability by x-ray computed tomography](traceability-dimensional-xct-review_ferrucci_2021.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
 - [Scale correction (stage G)](../../stages/G-scale-correction.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

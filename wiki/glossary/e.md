@@ -59,6 +59,15 @@ A method that turns a binary volume into a smooth surface mesh while keeping fea
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### Electron beam melting
+
+*Also: EBM; electron-beam melting; electron-beam-melted*
+
+Additive manufacturing of metal in which an electron beam melts layers of powder. (general definition)
+An EBM titanium artefact held designed voids and pockets of unfused powder. [Tawfik et al. 2020](../sources/a/am-artifact-unfused-powder-ct_tawfik_2020.md)
+
+Main article: [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
+
 ### Electron density
 
 The number of electrons per unit volume of a material. (general definition)

@@ -114,7 +114,9 @@ The sources describe the physics behind these [metal artefacts](../../glossary/m
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../reference-objects/material-influence-artefacts.md)
 - [Beam hardening: physics and artefacts](beam-hardening-physics.md)
 - [Glossary: G](../../glossary/g.md)
+- [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

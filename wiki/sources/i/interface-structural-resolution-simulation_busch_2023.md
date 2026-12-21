@@ -41,4 +41,6 @@ Busch, M.; Hausotte, T. (2023). Simulation-based investigation of the metrologic
 ## Referenced by
 
 - [Glossary: S](../../glossary/s.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

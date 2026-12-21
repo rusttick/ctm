@@ -112,8 +112,11 @@ A series of simulation studies, written to support the American and ISO test doc
 ## Referenced by
 
 - [CT standards and performance verification](README.md)
+- [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md)
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: S](../../glossary/s.md)
 - [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md)
 - [National CT standards and practice](national-ct-standards.md)
+- [Objects for geometry and voxel-size calibration](../reference-objects/geometry-calibration-objects.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

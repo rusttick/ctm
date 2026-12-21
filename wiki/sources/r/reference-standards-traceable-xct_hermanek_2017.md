@@ -66,8 +66,21 @@ Heřmánek, P. (2017). Reference standards and methods for traceable X-ray compu
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [CT interlaboratory comparisons](../../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md)
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
 - [Determination of metrological structural resolution of a CT system using the frequency response on surface structures](../s/structural-resolution-frequency-response_flessner_2014.md)
+- [Families of reference objects](../../topics/reference-objects/reference-object-families.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: P](../../glossary/p.md)
 - [Glossary: R](../../glossary/r.md)
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
+- [Reference objects for high-energy CT and dense parts](../../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

@@ -51,8 +51,12 @@ Muralikrishnan, B.; Shilling, M.; Lee, V. (2021). ASME B89.4.23 performance eval
 - [A discussion on performance verification of 3D X-ray computed tomography systems](../p/performance-verification-3d-xct-discussion_moroni_2018.md)
 - [ASME B89.4.23-2020 — X-Ray Computed Tomography (CT) Performance Evaluation](../a/asme-b89-4-23-xct-performance-evaluation_asme_2020.md)
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
 - [Development of dimensional X-ray computed tomography](../d/dimensional-xct-development_fujimoto_2015.md)
 - [Glossary: B](../../glossary/b.md)
 - [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 - [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

@@ -40,5 +40,6 @@ Matsuzaki, K. (2017). 計測用X線CTの高精度化に関する調査研究 [A 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Reference objects for high-energy CT and dense parts](../../topics/reference-objects/high-energy-and-dense-part-artefacts.md)
 <!-- referenced-by:end -->

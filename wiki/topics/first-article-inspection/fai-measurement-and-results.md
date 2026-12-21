@@ -156,4 +156,5 @@ This is where first article inspection meets [measurement uncertainty](../../glo
 - [Measurement system analysis and capability](../uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Steps of a first article inspection](fai-process-steps.md)
 - [Uncertainty in reports and result formats](../report-formats/uncertainty-in-report-formats.md)
+- [Workpiece-like reference objects and master samples](../reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

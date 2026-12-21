@@ -191,6 +191,7 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 - [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
 - [Multi-material interfaces](multi-material-interfaces.md)
 - [National standards for NDT image data](../topics/ct-data-formats/national-nde-data-standards.md)
+- [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Surface determination (stage I)](I-surface-determination.md)
 - [Surface representation (stage K)](K-surface-representation.md)

@@ -42,5 +42,10 @@ Bartscher, M.; Ehrig, K.; Staude, A.; Goebbels, J.; Neuschaefer-Rube, U. (2011).
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Artefacts for material influence and multi-material parts](../../topics/reference-objects/material-influence-artefacts.md)
+- [Families of reference objects](../../topics/reference-objects/reference-object-families.md)
+- [Glossary: W](../../glossary/w.md)
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

@@ -42,5 +42,6 @@ Ewert, U.; Herold, F.; Roth, H.; Wohlgemuth, F. (2023). Numerische Vorhersage de
 
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Glossary: D](../../glossary/d.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

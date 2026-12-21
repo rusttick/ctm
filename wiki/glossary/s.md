@@ -69,6 +69,15 @@ Main article: [Formats for result records](../stages/result-record-formats.md)
 The detector layer that turns X-rays into visible light, which the pixels then record. (general definition)
 Thickness variation of a powder scintillator can cause rings, and light spreading in it causes veiling glare. [Vågberg et al. 2017](../sources/r/ring-artifact-removal-scintillator-variations_vagberg_2017.md) [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
 
+### Secular change
+
+*Also: secular changes; long-term dimensional instability; stability coefficient*
+
+A slow change in an object's dimensions over years, without any load or temperature change. (general definition)
+One study gives it in ppm per year for glass ceramics against synthetic quartz. [Takahashi 2011](../sources/l/long-term-stability-glass-ceramic-scales_takahashi_2011.md)
+
+Main article: [Materials and stability of reference objects](../topics/reference-objects/artefact-materials-and-stability.md)
+
 ### Seed
 
 *Also: seeds; seed labels; seed points; seeded*
@@ -378,7 +387,7 @@ Main article: [How the CT acceptance test designs differ](../topics/ct-standards
 
 ### Sphere forest
 
-*Also: sphere forests*
+*Also: sphere forests; probe forest; stylus forest; forest gauge; forest phantom; フォレストゲージ; foresta di sfere*
 
 A CT test artefact of spheres on parallel shafts standing on a base, with the sphere-centre coordinates as measurands. [Balsamo 2023](../sources/i/iso-tc213-wg10-ct-artefact-debate_balsamo_2023.md)
 
@@ -456,12 +465,21 @@ Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 
 ### Step cylinder
 
-*Also: step cylinders*
+*Also: step cylinders; Stufenzylinder; ステップシリンダ; 段付き円筒ゲージ*
 
 A cylinder made of sections of different diameter, so that the path length through it changes along its axis. (general definition)
 On one CT system a step cylinder showed material influence as a difference between inner- and outer-diameter errors. [Matsuzaki et al. 2015](../sources/m/material-dependent-xct-errors_matsuzaki_2015.md)
 
 Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+
+### Step gauge
+
+*Also: step gauges; Stufenendmaß; miniature step gauge; miniature step gauges*
+
+A bar with measuring faces at stepped distances from a datum face, used to calibrate length. [Coveney 2020](../sources/e/euramet-l-k5-2016-step-gauge-comparison_coveney_2020.md)
+For CT, miniature step gauges of PEEK and PPS with grooves were made. [Angel et al. 2015](../sources/p/polymer-step-gauge-stability_angel_2015.md)
+
+Main article: [Hole plates, calotte standards and step gauges](../topics/reference-objects/hole-plates-and-step-gauges.md)
 
 ### Step wedge
 
@@ -547,7 +565,7 @@ Main article: [Tessellated nominals and tolerances on meshes](../topics/cad-and-
 
 ### Structured-light scanning
 
-*Also: structured-light scanner; structured light; optical scanning; optical scanner; optical scanners*
+*Also: structured-light scanner; structured light; optical scanning; optical scanner; optical scanners; fringe projection; fringe-projection scanning*
 
 Measuring surface points optically by projecting light patterns onto the part and imaging them with cameras. (general definition)
 

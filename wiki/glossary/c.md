@@ -64,6 +64,23 @@ None was found for dimensional CT; papers state that its absence makes CT result
 
 Main article: [National CT standards and practice](../topics/ct-standards-and-verification/national-ct-standards.md)
 
+### Calotte cube
+
+*Also: calotte cubes; Kalottenwürfel*
+
+A hollow cube with calibrated spherical dimples (calottes) on its faces, used to test CT length measurement. The one circulated in the first CT comparison was of titanium, with 75 calottes on three faces. [Carmignato et al. 2011](../sources/f/first-intercomparison-ct-dimensional_carmignato_2011.md)
+
+Main article: [Hole plates, calotte standards and step gauges](../topics/reference-objects/hole-plates-and-step-gauges.md)
+
+### Calotte plate
+
+*Also: calotte plates; Kalottenplatte*
+
+A plate with a grid of calibrated spherical dimples (calottes); PTB's is made of Zerodur. [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md)
+A CT ball plate was modelled on it, with spheres in place of calottes. [Müller et al. 2012](../sources/c/ct-ball-plate-reference-object_muller_2012.md)
+
+Main article: [Hole plates, calotte standards and step gauges](../topics/reference-objects/hole-plates-and-step-gauges.md)
+
 ### Canny edge detector
 
 *Also: Canny*
@@ -231,6 +248,14 @@ Zarr version 3 lists its codecs as an ordered chain. [Zarr v3 specification](../
 
 Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
 
+### Coefficient of moisture expansion
+
+*Also: hygroscopic expansion; moisture expansion coefficient*
+
+The change in length of a part per amount of water it takes up. For moulded ABS parts one study found 69 ± 4 µm per mg of weight change, for its conditions. [Gonzalez-Madruga et al. 2016](../sources/h/humidity-length-polymer-parts_gonzalezmadruga_2016.md)
+
+Main article: [Materials and stability of reference objects](../topics/reference-objects/artefact-materials-and-stability.md)
+
 ### Coefficient of thermal expansion
 
 *Also: CTE; thermal expansion; thermal expansion coefficient; coefficients of thermal expansion*
@@ -336,6 +361,15 @@ How well the probabilities a model gives match how often it is right: a calibrat
 Segmentation networks trained with a Dice loss were overconfident, and ensembling improved their calibration. [Mehrtash et al. 2020](../sources/c/confidence-calibration-segmentation_mehrtash_2020.md)
 
 Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
+
+### Confocal laser scanning microscopy
+
+*Also: confocal microscopy; confocal microscope; CLSM*
+
+Optical measurement of surface height by scanning a focused laser spot and keeping only in-focus light. (general definition)
+It gave the reference values for a battery-electrode reference object. [Yao et al. 2025](../sources/b/battery-electrode-misalignment-reference_yao_2025.md)
+
+Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
 
 ### Conformal prediction
 
@@ -604,6 +638,15 @@ Main article: [Authority conformity inspection and government first article test
 Selecting an annotation in a model highlights the faces it applies to, and the other way round. [Cheney & Fischer 2015c](../sources/p/pmi-modeling-capability-ctc-verification_cheney_2015.md)
 
 Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+
+### CT calibration tube
+
+*Also: CT tube; CT2; calibration tube*
+
+A tubular reference object carrying steel spheres, used to calibrate the instrument geometry by a minimisation with Monte Carlo uncertainty. [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md)
+A tube scanned together with the workpiece allows concurrent scale calibration. [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md)
+
+Main article: [Objects for geometry and voxel-size calibration](../topics/reference-objects/geometry-calibration-objects.md)
 
 ### CT system qualification
 

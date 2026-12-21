@@ -41,4 +41,5 @@ Ladikos, A.; Wein, W. (2012). Geometric calibration using bundle adjustment for 
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: P](../../glossary/p.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
 <!-- referenced-by:end -->

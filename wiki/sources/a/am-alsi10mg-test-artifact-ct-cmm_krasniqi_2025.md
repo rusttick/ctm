@@ -40,5 +40,7 @@ Krasniqi, M.; Laquai, R.; Löffler, F. (2025). Evaluation of CT and CMM measurem
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

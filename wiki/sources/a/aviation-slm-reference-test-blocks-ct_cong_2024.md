@@ -33,5 +33,6 @@ Cong, L.; Zou, Y.; Su, D.; Sun, Y.; Ji, Y. (2024). 航空增材SLM制件对比�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect, porosity and fibre reference objects](../../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

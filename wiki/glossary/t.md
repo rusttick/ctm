@@ -106,6 +106,15 @@ The CT guideline VDI/VDE 2630-2.1 states it as a ratio compared with a limit. [V
 
 Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
 
+### Tetrahedron artefact
+
+*Also: CT tetrahedron; sphere tetrahedron; sphere tetrahedra; tetrahedra; micro-tetrahedron; Kugeltetraeder*
+
+Four spheres held at the corners of a tetrahedron, giving six calibrated distances in a small volume. (general definition)
+The CT tetrahedron of four ruby spheres on a carbon-fibre frame circulated in the first CT comparison. [Carmignato et al. 2011](../sources/f/first-intercomparison-ct-dimensional_carmignato_2011.md)
+
+Main article: [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../topics/reference-objects/sphere-based-length-standards.md)
+
 ### Theoretically exact dimension
 
 *Also: TED; TEDs; theoretically exact dimensions; basic dimension; basic dimensions; theoretically exact position; TEP; 理論的に正確な寸法; dimensión teóricamente exacta; dimensión básica; теоретически точный размер; 이론적으로 정확한 치수*
@@ -122,6 +131,15 @@ Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing
 Slow movement of the focal spot and the manipulator during a scan as the system heats up, which shifts later projections against earlier ones. [de Oliveira et al. 2014](../sources/t/thermal-drift-geometric-errors-ct_deoliveira_2014.md)
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### Three-sphere method
+
+*Also: three-sphere self-calibration; 三球法*
+
+A self-calibration in which three spheres are measured against each other so that probe and sphere sizes need no outside reference. (general definition)
+METAS uses it on a micro-CMM for sphere diameters. [Kondo 2022](../sources/s/sphere-diameter-calibration-micro-cmm_kondo_2022.md)
+
+Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
 
 ### TIFF
 
@@ -326,6 +344,14 @@ Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 A condition on the source path for cone-beam data to be complete; a circular orbit does not meet it, so FDK volumes lose grey value along the rotation axis as the cone angle grows. [Magkos et al. 2021](../sources/c/cone-beam-artefacts-directt_magkos_2021.md)
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+
+### Two-point diameter
+
+*Also: mean two-point diameter; 二点直径; 平均二点直径*
+
+The distance between two opposite points on a sphere through its centre; the mean over many such pairs at the equator is the sphere's calibrated diameter in one national-institute route. [Kondo 2022](../sources/s/sphere-diameter-calibration-micro-cmm_kondo_2022.md)
+
+Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
 
 ### Two-point size
 

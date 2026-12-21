@@ -37,4 +37,5 @@ Zwanenburg, E. A.; Navarro-Cía, M.; Williams, M. A.; Warnett, J. M. (2026). Mic
 - [Glossary: J](../../glossary/j.md)
 - [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 - [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
 <!-- referenced-by:end -->

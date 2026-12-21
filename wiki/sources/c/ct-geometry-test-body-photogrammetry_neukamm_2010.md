@@ -41,5 +41,7 @@ Neukamm, M.; Schulze, M.; Staude, A. (2010). Untersuchung der geometrischen Eige
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
 <!-- referenced-by:end -->

@@ -42,8 +42,11 @@ Fleßner, M.; Vujaklija, N.; Helmecke, E.; Hausotte, T. (2014). Determination of
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: A](../../glossary/a.md)
 - [Glossary: S](../../glossary/s.md)
 - [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
 - [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
+- [Objects for resolution, image quality and the focal spot](../../topics/reference-objects/resolution-and-image-quality-objects.md)
 - [Ortsauflösung in der Computertomographie – Vergleich von MTF und Linienpaarstrukturen [Spatial resolution in computed tomography – comparison of MTF and line-pair structures]](spatial-resolution-mtf-line-pairs-ct_staude_2011.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

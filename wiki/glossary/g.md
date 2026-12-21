@@ -131,6 +131,15 @@ A French-origin model of geometrical specification whose concepts (skin model, o
 
 Main article: [Formal semantics and proposed tolerancing languages](../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
 
+### Glass ceramic
+
+*Also: glass ceramics; glass-ceramic; Zerodur; Clearceram; Robax; zero-expansion glass ceramic*
+
+A glass partly crystallised so that its thermal expansion is close to zero. (general definition)
+Zerodur and Clearceram line scales shrank by about 0.16–0.23 ppm a year over two years. [Takahashi 2011](../sources/l/long-term-stability-glass-ceramic-scales_takahashi_2011.md)
+
+Main article: [Materials and stability of reference objects](../topics/reference-objects/artefact-materials-and-stability.md)
+
 ### Global registration
 
 *Also: global alignment; global method; global methods*

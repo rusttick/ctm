@@ -113,6 +113,7 @@ The sources use two kinds of simulator: [Monte Carlo](../../glossary/m.md#monte-
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Virtual reference objects and digital records](../reference-objects/virtual-reference-objects.md)
 - [X-ray attenuation and interaction data](xray-attenuation-and-interactions.md)
 - [X-ray physics and material limits](README.md)
 - [X-ray tubes and spectrum models](xray-tubes-and-spectrum-models.md)

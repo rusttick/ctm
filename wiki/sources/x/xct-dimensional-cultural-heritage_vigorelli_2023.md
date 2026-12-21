@@ -46,5 +46,9 @@ Vigorelli, L. (2023). Dimensional measurements with X-ray computed tomography an
 ## Referenced by
 
 - [Glossary: S](../../glossary/s.md)
+- [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
+- [Objects for geometry and voxel-size calibration](../../topics/reference-objects/geometry-calibration-objects.md)
 - [Scale correction (stage G)](../../stages/G-scale-correction.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

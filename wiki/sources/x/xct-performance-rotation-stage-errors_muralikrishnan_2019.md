@@ -35,5 +35,6 @@ Muralikrishnan, B.; Shilling, M.; Phillips, S.; Ren, W.; Lee, V.; Kim, F. (2019)
 ## Referenced by
 
 - [Glossary: E](../../glossary/e.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 - [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 <!-- referenced-by:end -->

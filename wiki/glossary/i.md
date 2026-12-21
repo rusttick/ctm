@@ -245,6 +245,15 @@ Estimating a value between the points of a grid from the neighbouring grid value
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### Invar
+
+*Also: Invar foil*
+
+An iron–nickel alloy with very low thermal expansion. (general definition)
+It serves as the base of a sphere forest and as etched foils for hole-grid standards, measured below 1e-6 /K. [Fujimoto et al. 2015](../sources/d/dimensional-xct-development_fujimoto_2015.md) [Neuschaefer-Rube et al. 2022](../sources/r/radiographic-scale-calibration-validation_neuschaeferrube_2022.md)
+
+Main article: [Materials and stability of reference objects](../topics/reference-objects/artefact-materials-and-stability.md)
+
 ### Invocation principle
 
 *Also: zasada powołania*

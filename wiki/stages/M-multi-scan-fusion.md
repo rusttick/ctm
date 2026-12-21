@@ -156,6 +156,7 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+- [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 - [Registration (stage L)](L-registration.md)
 - [Scan planning (stage A)](A-scan-planning.md)
 <!-- referenced-by:end -->

@@ -49,5 +49,9 @@ Horvatić Novak, A. (2018). Uspostavljanje sljedivosti kod računalne tomografij
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
+- [Families of reference objects](../../topics/reference-objects/reference-object-families.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
+- [Virtual reference objects and digital records](../../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

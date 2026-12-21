@@ -44,6 +44,13 @@ Carmignato, S.; Pierobon, A.; Savio, E. (2011). First international intercompari
 ## Referenced by
 
 - [CT interlaboratory comparisons](../../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: T](../../glossary/t.md)
+- [Hole plates, calotte standards and step gauges](../../topics/reference-objects/hole-plates-and-step-gauges.md)
+- [Key comparisons of plate and step-gauge artefacts](../../topics/reference-objects/artefact-key-comparisons.md)
+- [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
 - [Operator choices in CT performance tests](../../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../../topics/reference-objects/sphere-based-length-standards.md)
 <!-- referenced-by:end -->

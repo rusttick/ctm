@@ -121,4 +121,5 @@ Standards set requirements for such software, recent work states when its result
 - [Task-specific uncertainty and test-process suitability for CT](../ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md)
 - [Uncertainty beyond measured values: detection, examination and learned stages](detection-examination-and-learned-stages.md)
+- [Virtual reference objects and digital records](../reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

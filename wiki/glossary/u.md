@@ -33,6 +33,15 @@ A profile tolerance zone not centred on the exact surface; ISO writes UZ with a 
 
 Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
+### Unfused powder
+
+*Also: entrapped powder; powder-filled pore; powder-filled pores*
+
+Loose metal powder left inside a pore or cavity of an additively made part. [Tawfik et al. 2020](../sources/a/am-artifact-unfused-powder-ct_tawfik_2020.md)
+It makes grey-value segmentation of small pores much less accurate. [Bonato et al. 2025](../sources/c/ct-porosity-reference-object-pbf_bonato_2025.md)
+
+Main article: [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
+
 ### Unique identifier
 
 *Also: UID; UIDs; DICOM UID; SOP instance UID; Frame of Reference UID*
