@@ -39,5 +39,11 @@ Ju, T.; Losasso, F.; Schaefer, S.; Warren, J. (2002). Dual contouring of Hermite
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: O](../../glossary/o.md)
+- [Glossary: Q](../../glossary/q.md)
+- [Glossary: S](../../glossary/s.md)
+- [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

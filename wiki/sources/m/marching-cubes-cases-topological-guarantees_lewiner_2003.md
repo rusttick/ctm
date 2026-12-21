@@ -38,6 +38,9 @@ Lewiner, T.; Lopes, H.; Vieira, A.W.; Tavares, G. (2003). Efficient implementati
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: T](../../glossary/t.md)
 - [scikit-image](../../software/scikit-image.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 - [VTK](../../software/vtk.md)
 <!-- referenced-by:end -->

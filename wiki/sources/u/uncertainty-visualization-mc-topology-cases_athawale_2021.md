@@ -39,5 +39,7 @@ Athawale, T.M.; Sane, S.; Johnson, C.R. (2021). Uncertainty visualization of the
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: T](../../glossary/t.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

@@ -2,6 +2,15 @@
 
 # Glossary: R
 
+### Random walker
+
+*Also: random walker segmentation; random walks*
+
+A seeded segmentation that gives each pixel or voxel a probability for each class, computed on a graph whose edge weights follow the image.
+One variant derives the weights from a noise model. [Drees et al. 2022](../sources/n/noise-model-aware-random-walker-segmentation_drees_2022.md)
+
+Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
 ### Regularisation
 
 *Also: regularization; regulariser; regularizer; regularisation term*

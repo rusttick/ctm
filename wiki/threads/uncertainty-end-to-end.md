@@ -9,9 +9,11 @@ Not yet written.
 ## Referenced by
 
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+- [Learned segmentation](../stages/learned-segmentation.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+- [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
 - [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

@@ -32,5 +32,7 @@ General Python image-processing library (scikit-image team); relevant here for t
 - [Glossary: O](../glossary/o.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Segmentation (stage J)](../stages/J-segmentation.md)
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
+- [Surface representation (stage K)](../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

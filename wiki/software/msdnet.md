@@ -29,5 +29,7 @@ Python implementation of the Mixed-Scale Dense convolutional neural network (Pel
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Learned segmentation](../stages/learned-segmentation.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+- [Segmentation (stage J)](../stages/J-segmentation.md)
 <!-- referenced-by:end -->

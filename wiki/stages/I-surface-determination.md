@@ -178,5 +178,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Multi-material interfaces](multi-material-interfaces.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
+- [Segmentation (stage J)](J-segmentation.md)
+- [Surface representation (stage K)](K-surface-representation.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 <!-- referenced-by:end -->

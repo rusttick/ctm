@@ -1,3 +1,21 @@
 [Home](../README.md) › [Glossary](README.md) › J
 
 # Glossary: J
+
+### Jaccard index
+
+*Also: intersection over union; IoU; Jaccard*
+
+The overlap of two segmentations: the size of their intersection divided by the size of their union. (general definition)
+It scores a composite segmentation and, as one minus its value, serves as the distance in the evaluation of the probabilistic U-Net. [Bertoldo et al. 2021](../sources/m/modular-unet-xct-composites-pa66gf_bertoldo_2023.md) [Kohl et al. 2018](../sources/p/probabilistic-unet-ambiguous-segmentation_kohl_2018.md)
+
+Main article: [Learned segmentation](../stages/learned-segmentation.md)
+
+### Jet fitting
+
+*Also: weighted jet fitting; jet*
+
+Fitting a low-order polynomial surface to the neighbours of a point to estimate its normal and curvature.
+One method learns a weight per neighbouring point with a network and fits by weighted least squares. [Ben-Shabat & Gould 2020](../sources/d/deepfit-surface-fitting-weighted-least-squares_ben-shabat_2020.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)

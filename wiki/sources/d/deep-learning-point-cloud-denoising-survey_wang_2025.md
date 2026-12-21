@@ -40,5 +40,7 @@ Wang, J.; Fei, B.; de Silva Edirimuni, D.; Liu, Z.; He, Y.; Lu, X. (2025). A sur
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: O](../../glossary/o.md)
+- [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

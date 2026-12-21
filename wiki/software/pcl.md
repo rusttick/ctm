@@ -26,5 +26,5 @@ C++ library for 2D/3D point-cloud processing; the registration module holds many
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

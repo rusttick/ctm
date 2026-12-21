@@ -38,6 +38,9 @@ Najman, L. (2011). On the equivalence between hierarchical segmentations and ult
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: O](../../glossary/o.md)
 - [MorphoLibJ](../../software/morpholibj.md)
 - [scikit-image](../../software/scikit-image.md)
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
 <!-- referenced-by:end -->

@@ -39,4 +39,7 @@ Attene, M.; Campen, M.; Kobbelt, L. (2013). Polygon mesh repairing: an applicati
 ## Referenced by
 
 - [CGAL](../../software/cgal.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: S](../../glossary/s.md)
+- [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

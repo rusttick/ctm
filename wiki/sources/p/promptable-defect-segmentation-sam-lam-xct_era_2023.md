@@ -40,5 +40,6 @@ Era, I.Z.; Ahmed, I.; Liu, Z.; Das, S. (2024). An Unsupervised Approach Towards 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: F](../../glossary/f.md)
+- [Learned segmentation](../../stages/learned-segmentation.md)
 <!-- referenced-by:end -->

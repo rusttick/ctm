@@ -40,4 +40,5 @@ Fayolle, P.-A.; McLoughlin, L.; Sanchez, M.; Pasko, G.; Pasko, A. (2021). Modeli
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 - [MIND: material interface generation from UDFs for non-manifold surface reconstruction](material-interface-generation-udf-non-manifold_chen_2025.md)
 - [Multi-material interfaces](../../stages/multi-material-interfaces.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

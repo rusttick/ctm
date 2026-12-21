@@ -40,5 +40,6 @@ Bertoldo, J.P.C.; Decenciere, E.; Ryckelynck, D.; Proudhon, H. (2021, v2 2023). 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: J](../../glossary/j.md)
+- [Learned segmentation](../../stages/learned-segmentation.md)
 <!-- referenced-by:end -->

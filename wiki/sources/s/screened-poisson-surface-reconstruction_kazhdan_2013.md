@@ -39,5 +39,9 @@ Kazhdan, M.; Hoppe, H. (2013). Screened Poisson surface reconstruction. ACM Tran
 ## Referenced by
 
 - [CGAL](../../software/cgal.md)
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: O](../../glossary/o.md)
+- [Glossary: W](../../glossary/w.md)
+- [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 - [Open3D](../../software/open3d.md)
 <!-- referenced-by:end -->

@@ -39,5 +39,6 @@ Huff, E.; Poovathingal, S.J. (2026). A consistent interface reconstruction and c
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: F](../../glossary/f.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

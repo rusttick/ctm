@@ -40,6 +40,10 @@ Brenne, E.O.; Dahl, V.A.; Jorgensen, P.S. (2021). A physical model for microstru
 
 - [Glossary: G](../../glossary/g.md)
 - [Glossary: P](../../glossary/p.md)
+- [Glossary: V](../../glossary/v.md)
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 - [Multi-material interfaces](../../stages/multi-material-interfaces.md)
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

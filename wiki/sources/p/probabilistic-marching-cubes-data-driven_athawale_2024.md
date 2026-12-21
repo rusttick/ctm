@@ -44,6 +44,7 @@ Athawale, T.M.; Zhe, S.; Johnson, C.R.; Pugmire, D. et al. (2024). Data-Driven C
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: P](../../glossary/p.md)
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)
 - [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

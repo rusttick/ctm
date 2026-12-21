@@ -29,5 +29,6 @@ Self-configuring framework for supervised semantic segmentation of 2D/3D images:
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Learned segmentation](../stages/learned-segmentation.md)
+- [Segmentation (stage J)](../stages/J-segmentation.md)
 <!-- referenced-by:end -->

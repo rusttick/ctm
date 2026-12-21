@@ -39,6 +39,8 @@ Pelt, D.M.; Sethian, J.A. (2018). A mixed-scale dense convolutional neural netwo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: M](../../glossary/m.md)
+- [Learned segmentation](../../stages/learned-segmentation.md)
 - [msdnet](../../software/msdnet.md)
 - [noise2inverse](../../software/noise2inverse.md)
 <!-- referenced-by:end -->

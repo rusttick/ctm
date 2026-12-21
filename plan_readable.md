@@ -274,7 +274,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 2. Stages H, I (pilot; 5 pages, 48 glossary entries; script and rules adjusted from its feedback)
 - [x] 3. Stages B, C, D (6 pages, 61 glossary entries)
 - [x] 4. Stages E, F (4 pages, 48 glossary entries)
-- [ ] 5. Stages J, K
+- [x] 5. Stages J, K (5 pages, 49 glossary entries)
 - [ ] 6. Stages L, M
 - [ ] 7. Stage N
 - [ ] 8. Stage O
@@ -307,3 +307,7 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Keys whose year differs from the citation: wedekind_2022 (2023), tilley_2017 (2016), saiga_2017 (2018), reiter_2018 (2019).
   - Zhao 2018: the overview and digest say ±10 % attenuation mismatch was tolerated "in simulation"; the entry says values scaled to 90 % and 110 % were tested and the set-up included measured data.
   - `overviews/T12.md` § 2.2 lists Tsamos 2023 under both E and F.
+- Run 5 (stages J, K):
+  - `areas/T07/digest.md` says Cao 2019 "touches dual-energy fusion"; its entry is about segmentation-based multi-material beam-hardening correction.
+  - `areas/T07/digest.md` still calls Boykov & Kolmogorov 2004 and a 1995 smoothing paper excluded; `STATUS.md` and `areas/T07/excluded.md` mark both reinstated.
+  - `overviews/T12.md` § 3.5 lists PCL, trimesh, libigl, MeshLab and CloudCompare as stage-K tools at D4; their T11 entries are tagged L and N only.

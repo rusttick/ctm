@@ -40,5 +40,8 @@ Ben-Shabat, Y.; Gould, S. (2020). DeepFit: 3D surface fitting via neural network
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: J](../../glossary/j.md)
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: P](../../glossary/p.md)
+- [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

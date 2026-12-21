@@ -39,5 +39,6 @@ West, B.A.; Hodgdon, T.S.; Parno, M.D.; Song, A.J. (2017). Improved workflow for
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: T](../../glossary/t.md)
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
 <!-- referenced-by:end -->

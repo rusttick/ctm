@@ -35,5 +35,6 @@ Library of Congress (2025). STL (STereoLithography) File Format Family. Format d
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: T](../../glossary/t.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

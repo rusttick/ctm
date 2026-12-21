@@ -20,6 +20,15 @@ Open tools find it from image sharpness or cross-correlation. [CIL](../software/
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 
+### Chamfer distance
+
+*Also: Chamfer*
+
+A distance between two point sets: the mean distance from each point to the nearest point of the other set, taken both ways. (general definition)
+A survey of point-cloud denoising uses it to score results. [Wang et al. 2025](../sources/d/deep-learning-point-cloud-denoising-survey_wang_2025.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
 ### Cone beam
 
 *Also: cone-beam; cone-beam CT; CBCT; circular cone beam*
@@ -37,6 +46,24 @@ A reconstruction error in circular cone-beam CT that grows away from the central
 With FDK it appears as a geometric deviation that depends on position. [Xue et al. 2014](../sources/f/fdk-geometric-deviation-cone-beam-measurement_xue_2014.md) [Sidky & Pan 2008](../sources/a/asd-pocs-circular-cone-beam-tv-minimisation_sidky_2008.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Confidence calibration
+
+*Also: calibration of probabilities; probability calibration; calibrated probabilities; expected calibration error; ECE; reliability diagram*
+
+How well the probabilities a model gives match how often it is right: a calibrated model that says 80 % is right about 80 % of the time. (general definition)
+Segmentation networks trained with a Dice loss were overconfident, and ensembling improved their calibration. [Mehrtash et al. 2020](../sources/c/confidence-calibration-segmentation_mehrtash_2020.md)
+
+Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
+
+### Conformal prediction
+
+*Also: split conformal prediction; conformal risk control; conformal label sets; conformal*
+
+A way to turn the scores of a trained model into sets of answers that contain the true one at a chosen rate, using a separate labelled calibration set.
+For segmentation it keeps, per pixel, every class above a threshold fixed on the calibration set; the guarantee holds on average over images, not per pixel. [Mossina et al. 2024](../sources/c/conformal-semantic-segmentation-posthoc_mossina_2024.md)
+
+Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
 
 ### Conjugate gradient least squares
 

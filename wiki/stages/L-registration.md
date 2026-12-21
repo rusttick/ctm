@@ -8,5 +8,6 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
+- [Surface representation (stage K)](K-surface-representation.md)
 <!-- referenced-by:end -->

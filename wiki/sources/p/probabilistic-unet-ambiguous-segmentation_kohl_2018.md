@@ -40,5 +40,8 @@ Kohl, S.A.A.; Romera-Paredes, B.; Meyer, C.; De Fauw, J.; Ledsam, J.R.; Maier-He
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: J](../../glossary/j.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: V](../../glossary/v.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
 <!-- referenced-by:end -->

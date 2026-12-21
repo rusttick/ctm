@@ -34,5 +34,5 @@ JIS B 9442:2019 3Dモデル用FAVフォーマットの仕様 (Specification of F
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
 <!-- referenced-by:end -->

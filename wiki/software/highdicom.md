@@ -29,5 +29,5 @@ Pure-Python package on top of pydicom for reading DICOM images (frames, spatial 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Segmentation (stage J)](../stages/J-segmentation.md)
 <!-- referenced-by:end -->

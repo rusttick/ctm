@@ -38,5 +38,7 @@ Jensen, P.M.; Jeppesen, N.; Dahl, A.B.; Dahl, V.A. (2022). Review of serial and 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: S](../../glossary/s.md)
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
 <!-- referenced-by:end -->

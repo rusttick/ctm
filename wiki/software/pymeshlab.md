@@ -20,5 +20,5 @@ Python bindings to MeshLab's filter set, so filters run without the GUI.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

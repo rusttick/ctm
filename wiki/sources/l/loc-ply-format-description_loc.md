@@ -30,4 +30,5 @@ Library of Congress (2025). Polygon File Format (PLY) Family (format description
 
 - [ASTM E57 3D file format (E57) (format description fdd000563, last significant update 2023-02-06, draft status preliminary)](loc-e57-format-description_loc.md)
 - [LAS (LASer) File Format, Version 1.4 (format description fdd000418, last significant update 2020-01-30, draft status full)](loc-las-1-4-format-description_loc.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

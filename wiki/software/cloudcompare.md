@@ -22,5 +22,5 @@ GUI and command-line application for 3D point clouds and triangle meshes; origin
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

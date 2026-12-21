@@ -39,5 +39,8 @@ Mehrtash, A.; Wells, W. M.; Tempany, C. M.; Abolmaesumi, P.; Kapur, T. (2020). C
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: M](../../glossary/m.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
 <!-- referenced-by:end -->

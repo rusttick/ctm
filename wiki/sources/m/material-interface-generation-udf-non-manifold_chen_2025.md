@@ -38,5 +38,7 @@ Chen, X.; Hou, F.; Wang, W.; Qin, H.; He, Y. (2025). MIND: material interface ge
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: U](../../glossary/u.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

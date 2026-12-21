@@ -38,5 +38,5 @@ Gilbert, A.J.; Campbell, L.W.; Kasparek, D.M.; Rose, P.; Miller, E.A. (2025). Ad
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
 <!-- referenced-by:end -->

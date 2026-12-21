@@ -72,6 +72,15 @@ For a polychromatic beam the relation between this value and thickness is not li
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
+### Bhattacharyya coefficient
+
+*Also: Bhattacharyya*
+
+A measure of how much two probability distributions overlap, from 0 (no overlap) to 1 (identical). (general definition)
+One random-walker method derives its edge weights from it; a photon-counting study uses it to state how far iron and copper overlap. [Drees et al. 2022](../sources/n/noise-model-aware-random-walker-segmentation_drees_2022.md) [Shibuya et al. 2025](../sources/p/photon-counting-ct-element-discrimination-cdte_shibuya_2025.md)
+
+Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
 ### Bilateral filter
 
 *Also: bilateral; bilateral filtering*

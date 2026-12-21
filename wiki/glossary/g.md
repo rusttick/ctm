@@ -63,6 +63,15 @@ A way of placing a surface point: starting from an initial surface, the point mo
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
 
+### Graph cut
+
+*Also: graph cuts; min-cut/max-flow; min-cut max-flow; minimum cut; graph-cut*
+
+A segmentation that writes the task as an energy, a cost per voxel and label plus a cost between neighbours with different labels, and finds the best labelling as a minimum cut of a graph.
+Multi-label versions exist; solvers differ in speed and memory. [Jensen et al. 2022](../sources/m/min-cut-max-flow-algorithms-review-vision_jensen_2022.md)
+
+Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
 ### Gravity-centre algorithm
 
 *Also: gravity centre*

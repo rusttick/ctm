@@ -2,6 +2,15 @@
 
 # Glossary: V
 
+### Variational autoencoder
+
+*Also: VAE; conditional variational autoencoder; conditional VAE*
+
+In the probabilistic U-Net, a conditional variational autoencoder supplies a low-dimensional random code; each sample of the code gives one plausible segmentation. [Kohl et al. 2018](../sources/p/probabilistic-unet-ambiguous-segmentation_kohl_2018.md)
+The research holds no further description.
+
+Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
+
 ### Vector geometry
 
 *Also: vector form; vector geometries*
@@ -18,6 +27,23 @@ Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.
 Light spreading inside the scintillator that adds signal beyond the directly hit pixels; one study measured it separately from scatter. [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+
+### Volume fraction
+
+*Also: volume fractions; phase fraction; phase fractions*
+
+The share of a volume, or of one voxel, taken by one material or phase. (general definition)
+A mixture model reads phase fractions from the histogram; dual-energy decomposition gives one per material and voxel. [Brenne et al. 2021](../sources/b/blurred-interface-mixture-model-tomography_brenne_2021.md) [Ding et al. 2018a](../sources/i/image-domain-multi-material-decomposition-dect_ding_2017.md)
+
+Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
+### Volume shrinkage
+
+*Also: shrinkage*
+
+The loss of volume when a mesh is smoothed, so that the smoothed part is smaller than the original. [Chen et al. 2022](../sources/m/mesh-denoising-geometric-learning-survey_chen_2022.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 
 ### Voxel
 

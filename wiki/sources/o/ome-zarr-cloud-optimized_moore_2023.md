@@ -40,5 +40,6 @@ Moore, J.; Basurto-Lozada, D.; Besson, S.; et al. (2023). OME-Zarr: a cloud-opti
 - [numcodecs](../../software/numcodecs.md)
 - [OME-NGFF: a next-generation file format for expanding bioimaging data-access strategies](ome-ngff-next-generation_moore_2021.md)
 - [OME-TIFF specification, and OME data model schema 2016-06 (ome.xsd)](ome-tiff-specification_ome_2025.md)
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
 - [Zarr Storage Specification Version 2 (status: superseded by v3)](../z/zarr-v2-storage-specification_zarr_2016.md)
 <!-- referenced-by:end -->

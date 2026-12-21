@@ -38,5 +38,8 @@ Patera, J.; Skala, V. (2004). A comparison of fundamental methods for iso-surfac
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: M](../../glossary/m.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 - [VTK](../../software/vtk.md)
 <!-- referenced-by:end -->

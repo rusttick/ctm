@@ -39,5 +39,10 @@ Drees, D.; Eilers, F.; Bian, A.; Jiang, X. (2022). A Bhattacharyya coefficient-b
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
 - [scikit-image](../../software/scikit-image.md)
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
 <!-- referenced-by:end -->

@@ -55,6 +55,15 @@ Tilt towards the rotation axis is poorly determined from projections alone. [Gra
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 
+### Dice score
+
+*Also: Dice; Dice coefficient; DSC; Dice similarity coefficient; Dice loss*
+
+A measure of the overlap between two segmentations, from 0 (none) to 1 (identical). (general definition)
+Several segmentation sources report it; one finds that networks trained with a Dice loss give overconfident probabilities. [Grolig et al. 2025](../sources/h/hmrf-unet-polyurethane-microct-unsupervised_grolig_2025.md) [Mehrtash et al. 2020](../sources/c/confidence-calibration-segmentation_mehrtash_2020.md)
+
+Main article: [Learned segmentation](../stages/learned-segmentation.md)
+
 ### DIRECTT
 
 *Also: direct iterative reconstruction of computed tomography trajectories*
@@ -63,6 +72,15 @@ An iterative reconstruction algorithm that builds the image pixel by pixel from 
 Combined with a model of cone-beam artefacts, it removed the grey-value fall-off along the axis of a circular scan. [Magkos et al. 2021](../sources/c/cone-beam-artefacts-directt_magkos_2021.md)
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+
+### Dual contouring
+
+*Also: DC; manifold dual contouring*
+
+A mesh extraction method that places one vertex inside each grid cell, where an error function built from the cell's edge crossings and normals is smallest, so sharp edges and corners are kept. [Ju et al. 2002](../sources/d/dual-contouring-hermite-data_ju_2002.md)
+The manifold variant allows several vertices per cell so that the output is always a closed manifold. [Schaefer et al. 2007](../sources/m/manifold-dual-contouring_schaefer_2007.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
 ### Dual-energy CT
 

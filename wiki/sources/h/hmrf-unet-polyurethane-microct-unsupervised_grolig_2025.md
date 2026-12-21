@@ -40,5 +40,9 @@ Grolig, J.; Griem, L.; Selzer, M.; Kauczor, H.-U.; Triphan, S.M.F.; Nestler, B.;
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: M](../../glossary/m.md)
+- [Learned segmentation](../../stages/learned-segmentation.md)
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
 <!-- referenced-by:end -->

@@ -39,5 +39,6 @@ Chan, T.J.; Sahni, A.; Fang, Y.; Li, J.; Luthra, A.; Pouch, A.; Rajapakse, C.S. 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: F](../../glossary/f.md)
+- [Learned segmentation](../../stages/learned-segmentation.md)
 <!-- referenced-by:end -->

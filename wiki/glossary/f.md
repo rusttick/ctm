@@ -11,6 +11,14 @@ Because the data are incomplete away from the central plane, it leaves a positio
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Fill fraction
+
+*Also: volume fill fraction; fill fractions*
+
+The share of the volume around a grid node that a voxelised structure fills; one method draws a smooth boundary where it equals 50 %. [Huff & Poovathingal 2026](../sources/c/consistent-interface-reconstruction-fill-fractions_huff_2026.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
 ### Filtered back-projection
 
 *Also: FBP; filtered backprojection; filtered back-projections*
@@ -27,6 +35,15 @@ Division of each projection by an image taken without the object (the flat field
 The two-point form assumes a straight-line response per pixel; extensions fit a full response curve. [Croton et al. 2018](../sources/p/pixelwise-response-correction-ring-artifact_croton_2018.md) [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+
+### Flying edges
+
+*Also: discrete flying edges*
+
+An iso-surface extraction filter in [VTK](../software/vtk.md), with a discrete variant for label volumes.
+The research holds no description of how it works.
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
 ### Focal spot
 
@@ -45,3 +62,12 @@ Computing the projections that a given volume would produce in a given geometry;
 Model-based methods depend on the projector's form and on whether it is matched to the back-projector. [Topcicek et al. 2026](../sources/m/mbir-view-dependent-detector-displacements-cbct_topcicek_2026.md) [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Foundation model
+
+*Also: foundation models; Segment Anything Model; Segment Anything; SAM; SAM3D; promptable segmentation*
+
+A large pretrained network used without retraining. The Segment Anything Model segments a 2D image from prompts such as points or lines drawn by a user.
+Sources use it slice by slice on CT and MRI volumes and on CT slices of printed metal parts. [Chan et al. 2024](../sources/s/sam3d-zero-shot-3d-segmentation_chan_2024.md) [Era et al. 2024](../sources/p/promptable-defect-segmentation-sam-lam-xct_era_2023.md)
+
+Main article: [Learned segmentation](../stages/learned-segmentation.md)

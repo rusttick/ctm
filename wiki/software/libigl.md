@@ -22,5 +22,6 @@ header-based C++ geometry-processing library (meshes, Eigen matrices); includes 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+- [Surface representation (stage K)](../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

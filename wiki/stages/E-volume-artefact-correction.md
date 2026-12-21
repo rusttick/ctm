@@ -180,4 +180,5 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Reconstruction (stage D)](D-reconstruction.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
+- [Segmentation (stage J)](J-segmentation.md)
 <!-- referenced-by:end -->

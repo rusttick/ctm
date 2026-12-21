@@ -159,8 +159,11 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 - [Glossary: G](../glossary/g.md)
 - [Glossary: I](../glossary/i.md)
 - [Glossary: P](../glossary/p.md)
+- [Glossary: T](../glossary/t.md)
 - [Glossary: W](../glossary/w.md)
 - [Multi-material interfaces](multi-material-interfaces.md)
+- [Segmentation (stage J)](J-segmentation.md)
 - [Surface determination (stage I)](I-surface-determination.md)
+- [Surface representation (stage K)](K-surface-representation.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 <!-- referenced-by:end -->

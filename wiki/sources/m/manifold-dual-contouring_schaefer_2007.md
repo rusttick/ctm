@@ -38,5 +38,7 @@ Schaefer, S.; Ju, T.; Warren, J. (2007). Manifold dual contouring. IEEE Trans. V
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: M](../../glossary/m.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

@@ -34,6 +34,22 @@ Main article: [Scatter estimation and correction](../stages/scatter-estimation-a
 The detector layer that turns X-rays into visible light, which the pixels then record. (general definition)
 Thickness variation of a powder scintillator can cause rings, and light spreading in it causes veiling glare. [Vågberg et al. 2017](../sources/r/ring-artifact-removal-scintillator-variations_vagberg_2017.md) [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
 
+### Seed
+
+*Also: seeds; seed labels; seed points; seeded*
+
+Pixels or voxels that a user labels by hand before a segmentation, such as the random walker or a graph cut, labels the rest. [Drees et al. 2022](../sources/n/noise-model-aware-random-walker-segmentation_drees_2022.md) [Jensen et al. 2022](../sources/m/min-cut-max-flow-algorithms-review-vision_jensen_2022.md)
+
+Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
+### Segmentation
+
+*Also: Segmentierung; material segmentation; phase segmentation; segmented*
+
+Dividing an image or volume into regions and giving each pixel or voxel a label, such as a material or phase. (general definition)
+
+Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
 ### Self-calibration
 
 *Also: auto-calibration; online calibration; on-line calibration*
@@ -42,6 +58,15 @@ Geometry calibration from the projections of the scan itself, or from markers of
 [Graetz (Dittmann) 2021](../sources/c/cone-beam-autocalibration-vector-geometry_graetz_2021.md) [Jiang et al. 2025](../sources/d/differentiable-projector-rigid-motion-geometry_jiang_2025.md)
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### Self-intersection
+
+*Also: self-intersections; self-intersecting*
+
+A place where a mesh passes through itself. (general definition)
+It is one of the defect classes that mesh repair handles. [Attene et al. 2013](../sources/p/polygon-mesh-repairing-application-perspective_attene_2013.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 
 ### Self-supervised denoising
 
@@ -175,6 +200,15 @@ Finding the surface of a part in a CT volume and turning it into surface points,
 [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### Surface nets
+
+*Also: SurfaceNets*
+
+A dual mesh extraction method, described in the record only as the earlier method inside the dual-contouring paper; no source of its own was readable. [Ju et al. 2002](../sources/d/dual-contouring-hermite-data_ju_2002.md)
+[VTK](../software/vtk.md) has a surface nets filter.
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
 ### Synchrotron
 

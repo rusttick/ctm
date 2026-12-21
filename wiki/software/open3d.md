@@ -45,5 +45,6 @@ C++/Python library for 3D data processing: point clouds, triangle meshes, voxel 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+- [Surface representation (stage K)](../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

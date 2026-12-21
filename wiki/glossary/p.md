@@ -11,6 +11,15 @@ A voxel that straddles an interface holds a mix of the grey values of the materi
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### PCA plane fitting
+
+*Also: PCA; principal component analysis*
+
+Estimating the normal at a point by fitting a plane to its neighbours through principal component analysis.
+A fixed neighbourhood size trades robustness to noise against rounding off sharp features. [Ben-Shabat & Gould 2020](../sources/d/deepfit-surface-fitting-weighted-least-squares_ben-shabat_2020.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
 ### Peak signal-to-noise ratio
 
 *Also: PSNR*
@@ -87,6 +96,14 @@ An iterative reconstruction in which a trained artefact-reduction network serves
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Point cloud
+
+*Also: point clouds; point set; point sets*
+
+A set of 3D points on a surface, without triangles connecting them. (general definition)
+
+Main article: [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
+
 ### Point spread function
 
 *Also: PSF*
@@ -157,6 +174,13 @@ A variant of marching cubes that treats the corner values of each cell as jointl
 [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md)
 
 Main article: [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
+
+### Probabilistic U-Net
+
+A U-Net joined to a conditional variational autoencoder, so that repeated sampling gives many plausible segmentations of one image.
+It learns the spread from several expert outlines per image. [Kohl et al. 2018](../sources/p/probabilistic-unet-ambiguous-segmentation_kohl_2018.md)
+
+Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
 
 ### Probing error
 

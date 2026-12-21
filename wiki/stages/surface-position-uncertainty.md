@@ -118,6 +118,9 @@ These methods start from projections ([D0 (raw projections)](../data-levels/D0-r
 - [Glossary: M](../glossary/m.md)
 - [Glossary: P](../glossary/p.md)
 - [Interpolation and sampling (stage H)](H-interpolation.md)
+- [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
+- [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Surface determination (stage I)](I-surface-determination.md)
+- [Surface representation (stage K)](K-surface-representation.md)
 <!-- referenced-by:end -->

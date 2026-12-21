@@ -10,6 +10,15 @@ Slow movement of the focal spot and the manipulator during a scan as the system 
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
+### Topological ambiguity
+
+*Also: ambiguous case; ambiguous cases; face ambiguity; interior ambiguity; asymptotic decider*
+
+A sign pattern at the corners of a cell, or of one face, that allows more than one way of connecting the surface; resolving it wrongly leaves cracks or wrong connections. [Lewiner et al. 2003](../sources/m/marching-cubes-cases-topological-guarantees_lewiner_2003.md)
+With uncertain corner values, several cases can occur in a cell, each with a probability. [Athawale et al. 2021](../sources/u/uncertainty-visualization-mc-topology-cases_athawale_2021.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
 ### Total variation
 
 *Also: TV; TV regularisation; total-variation*
@@ -18,6 +27,40 @@ The sum of the gradient magnitudes over an image. As a regularisation term it fa
 [Sidky & Pan 2008](../sources/a/asd-pocs-circular-cone-beam-tv-minimisation_sidky_2008.md) [Aggrawal et al. 2017](../sources/c/convex-reconstruction-uncertain-flat-fields_aggrawal_2017.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Transition band
+
+*Also: transition pixels; transition voxels*
+
+The blurred band between two phases, whose grey values can look like a third phase. One workflow removes these pixels first and assigns them at the end. [West et al. 2017](../sources/u/unsupervised-multiphase-segmentation-workflow_west_2017.md)
+
+Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
+### Triangle mesh
+
+*Also: mesh; meshes; polygon mesh; triangle meshes*
+
+A surface made of triangles that share edges and corners. (general definition)
+STL files store one, with a normal per triangle. [Library of Congress 2025e](../sources/s/stl-format-description_loc_2025.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
+### Triangle soup
+
+*Also: triangle soups*
+
+A set of triangles with no guaranteed connections, orientation or closure; one repair method turns any such set into a watertight manifold mesh. [Huang et al. 2020](../sources/m/manifoldplus-watertight-manifold-triangle-soups_huang_2020.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### Trilinear interpolation
+
+*Also: trilinear*
+
+Estimating a value inside a cube from its eight corner values, linearly along each of the three axes. (general definition)
+The topology guarantee of MC33 holds under this model of the cell. [Lewiner et al. 2003](../sources/m/marching-cubes-cases-topological-guarantees_lewiner_2003.md)
+
+Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
 ### Tuy condition
 

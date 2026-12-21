@@ -39,6 +39,10 @@ Garland, M.; Heckbert, P.S. (1997). Surface simplification using quadric error m
 ## Referenced by
 
 - [CGAL](../../software/cgal.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: Q](../../glossary/q.md)
+- [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 - [Open3D](../../software/open3d.md)
 - [VTK](../../software/vtk.md)
 <!-- referenced-by:end -->

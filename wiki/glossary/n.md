@@ -34,6 +34,15 @@ A patch-based denoising filter that compares small blocks of voxels within a sea
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Normal vector
+
+*Also: normal; normals; surface normal; oriented normals; normal estimation*
+
+The direction perpendicular to a surface at a point. (general definition)
+Poisson reconstruction needs normals with a consistent orientation; one source estimates them by weighted fitting. [Kazhdan & Hoppe 2013](../sources/s/screened-poisson-surface-reconstruction_kazhdan_2013.md) [Ben-Shabat & Gould 2020](../sources/d/deepfit-surface-fitting-weighted-least-squares_ben-shabat_2020.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
 ### Normalised root-mean-square error
 
 *Also: NRMSE; RMSE; root-mean-square error*

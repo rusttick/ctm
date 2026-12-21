@@ -29,5 +29,6 @@ Fiji plugin and library (Arganda-Carreras et al.) combining Weka machine-learnin
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Learned segmentation](../stages/learned-segmentation.md)
+- [Segmentation (stage J)](../stages/J-segmentation.md)
 <!-- referenced-by:end -->

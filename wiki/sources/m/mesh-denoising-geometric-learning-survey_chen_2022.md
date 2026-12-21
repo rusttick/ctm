@@ -39,5 +39,7 @@ Chen, H.; Wei, M.; Wang, J. (2022). Geometric and learning-based mesh denoising:
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: V](../../glossary/v.md)
+- [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

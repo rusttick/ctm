@@ -2,6 +2,15 @@
 
 # Glossary: O
 
+### Octree
+
+*Also: octrees; adaptive octree*
+
+A tree that divides space into eight cubes, and each cube again into eight where more detail is needed. (general definition)
+Dual contouring simplifies on one, and screened Poisson reconstruction solves on one. [Ju et al. 2002](../sources/d/dual-contouring-hermite-data_ju_2002.md) [Kazhdan & Hoppe 2013](../sources/s/screened-poisson-surface-reconstruction_kazhdan_2013.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
 ### Ordered subsets
 
 *Also: OS; ordered-subsets*
@@ -17,3 +26,20 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
 A method that chooses one global threshold for the whole volume; it is listed among the global threshold methods for surface determination.
 [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md) It is one of the thresholds offered by [scikit-image](../software/scikit-image.md).
+
+### Outlier
+
+*Also: outliers; outlier removal; statistical outlier removal*
+
+A point far from the surface it should lie on. (general definition)
+Classical statistical outlier removal appears as one step inside some learned point-cloud denoising pipelines. [Wang et al. 2025](../sources/d/deep-learning-point-cloud-denoising-survey_wang_2025.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### Over-segmentation
+
+*Also: oversegmentation; over-segmented*
+
+Splitting an image into many more regions than there are objects. A watershed without markers does this on noisy grey-value volumes; merging the pieces gives a hierarchy. [Najman 2011](../sources/u/ultrametric-watersheds-hierarchical-segmentations_najman_2011.md)
+
+Main article: [Segmentation (stage J)](../stages/J-segmentation.md)

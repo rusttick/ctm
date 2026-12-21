@@ -40,5 +40,6 @@ Mossina, L.; Dalmau, J.; Andéol, L. (2024). Conformal semantic image segmentati
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
 <!-- referenced-by:end -->

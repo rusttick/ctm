@@ -38,5 +38,6 @@ Baktash, H.; Gillespie, M.; Crane, K. (2026). Subgrid marching tetrahedra. ACM T
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

@@ -22,5 +22,5 @@ VCGlib is the C++ template library for triangle-mesh processing that MeshLab bui
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

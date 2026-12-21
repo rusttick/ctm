@@ -39,4 +39,5 @@ Berger, M.; Tagliasacchi, A.; Seversky, L.M.; Alliez, P.; Guennebaud, G.; Levine
 ## Referenced by
 
 - [CGAL](../../software/cgal.md)
+- [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

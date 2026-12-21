@@ -8,5 +8,6 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Learned segmentation](learned-segmentation.md)
+- [Segmentation (stage J)](J-segmentation.md)
 <!-- referenced-by:end -->

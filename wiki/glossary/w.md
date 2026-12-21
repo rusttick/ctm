@@ -9,6 +9,15 @@ A region-based segmentation method; applied to the gradient-magnitude image of a
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 
+### Watertight
+
+*Also: watertight mesh; closed mesh*
+
+A mesh with no holes or gaps, so that it encloses a volume. (general definition)
+Screened Poisson reconstruction and one repair method produce such meshes. [Kazhdan & Hoppe 2013](../sources/s/screened-poisson-surface-reconstruction_kazhdan_2013.md) [Huang et al. 2020](../sources/m/manifoldplus-watertight-manifold-triangle-soups_huang_2020.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
 ### Wavelet-FFT stripe removal
 
 *Also: wavelet-FFT; Waveletfft*

@@ -39,5 +39,7 @@ Ding, Q.; Niu, T.; Zhang, X.; Long, Y. (2018). Image-domain multi-material decom
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: V](../../glossary/v.md)
+- [Segmentation (stage J)](../../stages/J-segmentation.md)
+- [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
 <!-- referenced-by:end -->

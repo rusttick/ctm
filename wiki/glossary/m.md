@@ -2,6 +2,15 @@
 
 # Glossary: M
 
+### Manifold mesh
+
+*Also: manifold; 2-manifold; non-manifold; non-manifold edge; non-manifold junction; quasi-manifold; manifoldness*
+
+A mesh in which every edge belongs to one or two faces and the faces around each vertex form a single fan, so it is a clean surface. (general definition)
+MC33 and manifold dual contouring guarantee it; junctions where three or more materials meet are non-manifold. [Lewiner et al. 2003](../sources/m/marching-cubes-cases-topological-guarantees_lewiner_2003.md) [Schaefer et al. 2007](../sources/m/manifold-dual-contouring_schaefer_2007.md) [Chen et al. 2025](../sources/m/material-interface-generation-udf-non-manifold_chen_2025.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
 ### Marching cubes
 
 *Also: MC*
@@ -11,12 +20,30 @@ A method that builds a triangle mesh of an iso-surface cell by cell, placing eac
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### Marching tetrahedra
+
+*Also: MT; MT5; MT6; subgrid marching tetrahedra*
+
+A variant of marching cubes that splits each cell into tetrahedra (for example 5, 6 or 24) and builds the mesh tetrahedron by tetrahedron. [Patera & Skala 2004](../sources/c/comparison-isosurface-extraction-methods_patera_2005.md)
+The subgrid variant allows many surface patches per tetrahedron, from counts of edge crossings. [Baktash et al. 2026](../sources/s/subgrid-marching-tetrahedra_baktash_2026.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
 ### Markov chain Monte Carlo
 
 *Also: MCMC; MALA; LipMALA*
 
 A family of methods that draw random samples from a probability distribution step by step.
 In CT reconstruction it gives a distribution of grey values per voxel. [Khoeiniha et al. (about 2025)](../sources/b/bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md)
+
+### Markov random field
+
+*Also: MRF; hidden Markov random field; HMRF; Potts model; Gauss-Markov-Potts prior*
+
+A model in which the label of each voxel depends on the labels of its neighbours. Its energy adds a term for how well a label fits the grey value and a term for agreement with the neighbours.
+One source uses such an energy as the loss of a network trained without labels; a Bayesian reconstruction uses a related prior to segment while it reconstructs. [Grolig et al. 2025](../sources/h/hmrf-unet-polyurethane-microct-unsupervised_grolig_2025.md) [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md)
+
+Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 
 ### Mass fraction
 
@@ -52,6 +79,14 @@ CT acceptance tests state one for each tested characteristic. [ISO/DIS 10360-11]
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### MC33
+
+*Also: Marching Cubes 33; marching cubes 33*
+
+A form of marching cubes that reduces the 256 sign patterns of a cell to 33 cases and resolves ambiguous ones by tests on faces and the cell interior, so the mesh is manifold and has no cracks. [Lewiner et al. 2003](../sources/m/marching-cubes-cases-topological-guarantees_lewiner_2003.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
 ### Measurement uncertainty
 
 *Also: uncertainty; uncertainty of measurement*
@@ -68,6 +103,32 @@ Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and
 A filter that replaces each value by the median of the values around it. (general definition)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Mesh decimation
+
+*Also: decimation; mesh simplification; surface simplification; decimated*
+
+Reducing the number of triangles of a mesh while keeping its shape as far as possible. (general definition)
+Quadric decimation is one method; it gives an error estimate per vertex, not a guaranteed bound. [Garland & Heckbert 1997](../sources/s/surface-simplification-quadric-error-metrics_garland_1997.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### Mesh repair
+
+*Also: repair; hole filling; Netzreparatur*
+
+Fixing defects of a mesh such as holes, gaps, self-intersections and non-manifold elements, so that later steps can use it.
+Local repairs work on the surface, global ones through a volume; guarantees are often traded against fidelity. [Attene et al. 2013](../sources/p/polygon-mesh-repairing-application-perspective_attene_2013.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### Mesh smoothing
+
+*Also: mesh denoising; Laplacian smoothing; Netzglättung*
+
+Moving the vertices of a mesh to reduce noise. Smoothing equally in all directions shrinks the model and blurs features; some methods aim to keep volume or features. [Chen et al. 2022](../sources/m/mesh-denoising-geometric-learning-survey_chen_2022.md)
+
+Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 
 ### Metal artefact
 
@@ -104,6 +165,14 @@ The property of a measurement result that relates it to a reference through a do
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 
+### Mixed-scale dense network
+
+*Also: MS-D network; MS-D; MSD network; mixed-scale dense convolutional neural network*
+
+A segmentation network whose layers apply dilated convolutions at many scales and connect every feature map to all later ones, so it has few parameters. [Pelt & Sethian 2018](../sources/m/mixed-scale-dense-cnn-image-analysis_pelt_2018.md)
+
+Main article: [Learned segmentation](../stages/learned-segmentation.md)
+
 ### Mixture rule
 
 *Also: Bragg additivity*
@@ -112,6 +181,15 @@ The attenuation of a compound or mixture taken as the mass-weighted sum of the a
 It assumes a homogeneous material. [Berger et al. 2010](../sources/x/xcom-photon-cross-sections_berger_2010.md) [Hubbell & Seltzer 2004](../sources/x/xray-mass-attenuation-coefficients_hubbell_2004.md)
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
+### Model ensemble
+
+*Also: ensemble; ensembles; ensembling; ensemble of segmentations*
+
+Several independently trained models whose outputs are combined; their spread indicates uncertainty. (general definition)
+Ensembling improved the calibration of segmentation networks in one study. [Mehrtash et al. 2020](../sources/c/confidence-calibration-segmentation_mehrtash_2020.md)
+
+Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
 
 ### Model-based iterative reconstruction
 
@@ -154,6 +232,14 @@ Simulating many single photon paths with random interactions to predict detector
 [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md) [Tisseur et al. 2018](../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md)
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+
+### Multi-label marching cubes
+
+*Also: multi-material marching cubes; multiple material marching cubes; M3C*
+
+A marching-cubes pass over a volume of labels that extracts the interfaces between regions, including junctions where three or more regions meet. [Chen et al. 2025](../sources/m/material-interface-generation-udf-non-manifold_chen_2025.md)
+
+Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
 ### Multi-material hole cube
 

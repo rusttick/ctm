@@ -39,5 +39,6 @@ Isensee, F.; Petersen, J.; Klein, A.; Zimmerer, D.; Jaeger, P.F.; Kohl, S.; Wass
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Learned segmentation](../../stages/learned-segmentation.md)
 - [nnU-Net](../../software/nnu-net.md)
 <!-- referenced-by:end -->

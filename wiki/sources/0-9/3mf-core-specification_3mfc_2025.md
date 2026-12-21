@@ -39,4 +39,5 @@
 
 - [ISO/ASTM 52915:2020 — Specification for additive manufacturing file format (AMF) Version 1.2](../i/iso-astm-52915_iso_2020.md)
 - [ISO/IEC 25422:2025 — Information technology — 3D Manufacturing Format (3MF) specification suite](../i/iso-iec-25422_iso_2025.md)
+- [Surface representation (stage K)](../../stages/K-surface-representation.md)
 <!-- referenced-by:end -->
