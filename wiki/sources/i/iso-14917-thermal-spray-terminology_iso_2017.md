@@ -28,5 +28,8 @@ ISO 14917:2017 Thermal spraying — Terminology, classification (status: current
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glass, ceramic and coating defects](../../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
+- [Glossary: T](../../glossary/t.md)
 - [ISO 14923:2003 — Thermal spraying — Characterization and testing of thermally sprayed coatings](iso-14923-thermal-spray-coating-characterization_iso_2003.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

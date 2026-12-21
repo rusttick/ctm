@@ -32,5 +32,8 @@ Arakawa, H.; Ohashi, Y. (1997). X線CTスキャナによる粉末成形体脱バ
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: D](../../glossary/d.md)
+- [Powder metallurgy and sintering defects](../../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

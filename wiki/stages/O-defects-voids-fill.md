@@ -172,6 +172,8 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
+- [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+- [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Fibre orientation and length](fibre-orientation-and-length.md)
 - [First article inspection](../topics/first-article-inspection/README.md)

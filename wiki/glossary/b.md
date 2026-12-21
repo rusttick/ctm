@@ -262,6 +262,15 @@ It has been used for a scatter kernel in projections and for the 3D point spread
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Blistering
+
+*Also: blister; blisters; bloating; フクレ; 膨れ*
+
+A local swelling of a surface or layer over trapped gas or vapour. (general definition)
+In powder injection moulding, inadequate or too-fast debinding causes bloating, blistering and cracks. [González-Gutiérrez et al. 2012](../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md) [Arakawa & Ohashi 1997](../sources/d/debinding-powder-compacts-xct_arakawa_1997.md)
+
+Main article: [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
+
 ### Blockchain
 
 *Also: ledger; ledgers; distributed ledger; permissioned ledger; smart contract; smart contracts*
@@ -278,6 +287,15 @@ Main article: [Provenance and integrity of result records](../stages/result-reco
 A meta-compressor that splits a chunk into blocks, applies filters such as shuffle, and hands each block to an inner codec. [Blosc2 format description](../sources/b/blosc2-chunk-format_blosc_2026.md)
 
 Main article: [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
+
+### Blow hole
+
+*Also: blow holes; blowhole; blowholes; ブローホール*
+
+A gas cavity in a casting; in die castings, gas or vaporised release agent caught by fast injection, near-spherical with smooth walls.
+On sections of aluminium die castings its outline had a lower fractal dimension than shrinkage porosity. [Hangai et al. 2006](../sources/p/pore-defects-die-casting-fractal_hangai_2006.md)
+
+Main article: [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
 
 ### Bootstrap
 
@@ -304,6 +322,24 @@ X-rays produced when electrons slow down in the tube target; they form the conti
 
 Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 
+### Bubble
+
+*Also: bubbles; air bubble; air bubbles; 気泡*
+
+A gas-filled cavity enclosed in glass, a polymer or a potting compound. (general definition)
+Optical-glass tolerances treat bubbles and inclusions as one category of bulk imperfection; NASA limits bubbles in potting by diameter. [ISO 10110-18](../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md) [NASA-STD-8739.1B](../sources/n/nasa-std-87391b-polymeric-application-electronics_nasa_2016.md)
+
+Main article: [Glass, ceramic and coating defects](../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
+
+### Build anomaly
+
+*Also: build anomalies; witness line; witness lines; laminar defect; laminar defects*
+
+An irregularity seen on a part during or after an additive build, recorded on visual inspection before blasting.
+MSFC-STD-3716 lists witness lines, unusual discolouration, laminar defects (cracks, tears), separation from supports and geometric distortion. [MSFC-STD-3716](../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md)
+
+Main article: [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+
 ### Build record
 
 *Also: build records; hardware production report; hardware production reports; HPR*
@@ -319,3 +355,12 @@ A calibration in which the geometry of every view and the 3D positions of the ma
 The marker positions need not be known precisely beforehand. [Ladikos & Wein 2012](../sources/g/geometric-calibration-bundle-adjustment-cbct_ladikos_2012.md)
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### Burr
+
+*Also: burrs; exit burr; entrance burr; ばり; 出口ばり; 入口ばり; 冲压件毛刺*
+
+Unwanted material left projecting at an edge after cutting, machining or stamping. (general definition)
+In face milling, burrs are classed by place relative to tool motion and, for exit burrs, by cross-section shapes that reflect deformation or fracture. [Hashimura & Dornfeld 1999](../sources/b/burr-classification-face-milling_hashimura_1999.md)
+
+Main article: [Sheet forming and machining defects](../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)

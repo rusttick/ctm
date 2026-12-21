@@ -13,7 +13,7 @@ Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.
 
 ### Warpage
 
-*Also: warp; warping*
+*Also: warp; warping; 反り; коробление*
 
 Unwanted bending or twisting of a part away from its nominal shape, for example after moulding. (general definition)
 One study reduces it to single-number metrics of the deviation from CAD. [Martin et al. 2021](../sources/w/warpage-metrics-composite-components_martin_2021.md)
@@ -62,6 +62,15 @@ A higher-order interpolation scheme; it is one of the interpolants compared with
 [Ouermi et al. 2024](../sources/i/isosurface-uncertainty-interpolation-methods_ouermi_2024.md)
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+
+### Wetting
+
+*Also: dewetting; non-wetting; poor wetting*
+
+The spreading of molten solder over a surface to form a bond. (general definition)
+Dewetting and poor or no wetting are rejection criteria in a space soldering standard, the latter also on X-ray. [ECSS-Q-ST-70-61C](../sources/e/ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md)
+
+Main article: [Electronics assembly defects](../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 
 ### Winding number
 

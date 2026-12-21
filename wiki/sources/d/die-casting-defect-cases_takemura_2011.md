@@ -35,5 +35,7 @@ Takemura, M.; Matsumuro, M. (2011). ダイカストの不良事例 (Defect cases
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Glossary: F](../../glossary/f.md)
 <!-- referenced-by:end -->

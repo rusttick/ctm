@@ -40,6 +40,7 @@ Yao, X.; Gorman, D. M.; Chatzopoulos, G.; Kubiak, P.; Sun, W. (2025). Developmen
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Batteries, mechanical assemblies and foams](../../topics/defects-by-material-and-process/batteries-assemblies-and-foams.md)
 - [Glossary: C](../../glossary/c.md)
 - [How reference objects are calibrated](../../topics/reference-objects/calibrating-reference-objects.md)
 - [Workpiece-like reference objects and master samples](../../topics/reference-objects/workpiece-like-reference-objects.md)

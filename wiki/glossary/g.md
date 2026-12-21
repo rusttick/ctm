@@ -216,6 +216,15 @@ Main article: [Metal and multi-material effects](../topics/xray-physics-and-mate
 One of three ways of extracting surface points in a published classification, beside marching cubes and the gradient maximum along the normal.
 The research did not read a description of how it works. [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
 
+### Green part
+
+*Also: green parts; green compact; brown part; brown parts; powder compact; 粉末成形体*
+
+A pressed or moulded powder part before sintering; after debinding it is called a brown part. (general definition)
+Density non-uniformity in green compacts and cracks from debinding are the defects that CT studies of such parts addressed. [González-Gutiérrez et al. 2012](../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md) [Ohashi & Arakawa 1995](../sources/d/density-distribution-powder-compacts-xct_ohashi_1995.md)
+
+Main article: [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
+
 ### Grey value
 
 *Also: gray value; grey level*

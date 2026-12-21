@@ -29,5 +29,6 @@ SAC. GB/T 42401-2023 激光熔覆修复 缺陷质量分级 (Laser cladding repai
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

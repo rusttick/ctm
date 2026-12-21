@@ -35,5 +35,8 @@ Hashimura, M.; Dornfeld, D.A. (1999). Proposal of a Burr Classification Method B
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: B](../../glossary/b.md)
 - [SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/](../g/gbt-other-process-defect-standards_sac.md)
+- [Sheet forming and machining defects](../../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

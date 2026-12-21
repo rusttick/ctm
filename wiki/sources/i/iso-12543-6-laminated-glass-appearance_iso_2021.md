@@ -29,4 +29,6 @@ ISO 12543-6:2021 Glass in building — Laminated glass and laminated safety glas
 ## Referenced by
 
 - [EN 572-2:2012 — Glass in building — Basic soda lime silicate glass products — Part 2: Float glass](../e/en-572-2-float-glass-defects_cen_2012.md)
+- [Glass, ceramic and coating defects](../../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

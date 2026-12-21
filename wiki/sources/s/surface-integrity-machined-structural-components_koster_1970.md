@@ -24,5 +24,5 @@ Koster, W.P.; Field, M.; Fritz, L.J.; Gatto, L.R.; Kahles, J.F. (1970). Surface 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Sheet forming and machining defects](../../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)
 <!-- referenced-by:end -->

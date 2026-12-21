@@ -30,5 +30,5 @@ SAC. GB/T 12811-2025 硬质泡沫塑料平均泡孔尺寸试验方法 (Test meth
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Batteries, mechanical assemblies and foams](../../topics/defects-by-material-and-process/batteries-assemblies-and-foams.md)
 <!-- referenced-by:end -->

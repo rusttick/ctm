@@ -143,6 +143,7 @@ This is where first article inspection meets [measurement uncertainty](../../glo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Batteries, mechanical assemblies and foams](../defects-by-material-and-process/batteries-assemblies-and-foams.md)
 - [Characteristic lists and DMIS](../cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 - [Digital and model-based first article inspection](model-based-fai.md)

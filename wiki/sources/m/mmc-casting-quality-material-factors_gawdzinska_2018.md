@@ -36,5 +36,8 @@ Gawdzińska, K.; Bielawski, P.; Bryll, K.; Kostecka, E. (2018). Material factors
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Composite defects](../../topics/defects-by-material-and-process/composite-defects.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

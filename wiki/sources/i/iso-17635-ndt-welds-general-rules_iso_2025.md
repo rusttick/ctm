@@ -29,4 +29,8 @@ ISO 17635:2025 Non-destructive testing of welds — General rules for metallic m
 ## Referenced by
 
 - [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
+- [Welding and brazing imperfections](../../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

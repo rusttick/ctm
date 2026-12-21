@@ -114,12 +114,16 @@ A first article of such a part must be checked against those standards, and some
 ## Referenced by
 
 - [ASME Y14.5 and the American standards line](asme-y14-5-system.md)
+- [Casting defects](../defects-by-material-and-process/casting-defects.md)
+- [Forging, rolling and extrusion defects](../defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
 - [General tolerances](general-tolerances.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: T](../../glossary/t.md)
 - [National dialects: Japan, China and Korea](national-dialects-asia.md)
+- [Polymer and elastomer moulding defects](../defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
 - [Product definition for additive manufacturing](../cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
 - [Size tolerances and the envelope question](size-tolerancing-and-envelope.md)
 - [The measurand and verification of tolerances](tolerance-measurand-and-verification.md)
 - [Tolerancing: GD&T and GPS](README.md)
+- [Welding and brazing imperfections](../defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

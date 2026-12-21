@@ -29,5 +29,5 @@ STN 42 1240 (Czechoslovak ČSN 42 1240) Chyby odliatkov. Názvoslovie a triedeni
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
 <!-- referenced-by:end -->

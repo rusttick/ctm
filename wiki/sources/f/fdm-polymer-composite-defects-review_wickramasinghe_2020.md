@@ -34,5 +34,8 @@ Wickramasinghe, S.; Do, T.; Tran, P. (2020). FDM-Based 3D Printing of Polymer an
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+- [Composite defects](../../topics/defects-by-material-and-process/composite-defects.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: M](../../glossary/m.md)
 <!-- referenced-by:end -->

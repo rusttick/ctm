@@ -33,5 +33,8 @@ Dachev, D.; Kazilas, M.; Alfano, G.; Omairey, S. (2025). Towards Reliable Adhesi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Adhesive bonding and joining of plastics](../../topics/defects-by-material-and-process/adhesive-bonding-and-plastics-joining.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Glossary: K](../../glossary/k.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

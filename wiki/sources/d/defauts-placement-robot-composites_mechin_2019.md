@@ -35,5 +35,7 @@ Méchin, P.-Y.; Clarke, M. (2019). Caractérisation de l'incidence des défauts 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Composite defects](../../topics/defects-by-material-and-process/composite-defects.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Glossary: A](../../glossary/a.md)
 <!-- referenced-by:end -->

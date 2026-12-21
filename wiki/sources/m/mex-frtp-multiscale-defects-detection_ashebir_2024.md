@@ -32,5 +32,10 @@ Ashebir, D.A.; Hendlmeier, A.; Dunn, M.A.; Arablouei, R.; Lomov, S.V.; Di Pietro
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+- [Composite defects](../../topics/defects-by-material-and-process/composite-defects.md)
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: I](../../glossary/i.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

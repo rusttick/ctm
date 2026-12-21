@@ -24,5 +24,6 @@ EN 843-6:2009 Advanced technical ceramics — Mechanical properties of monolithi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glass, ceramic and coating defects](../../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
+- [Glossary: F](../../glossary/f.md)
 <!-- referenced-by:end -->

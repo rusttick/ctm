@@ -52,6 +52,15 @@ STEP's way of attaching qualifiers to a measured value, such as a standard uncer
 
 Main article: [Uncertainty in reports and result formats](../topics/report-formats/uncertainty-in-report-formats.md)
 
+### Quality level
+
+*Also: quality levels; Bewertungsgruppe; 质量分级; stupne kvality; niveau de qualité*
+
+One of the grades B, C and D that set the permitted size of each imperfection in a weld; B is the most stringent.
+The levels describe production quality, not fitness for purpose; the same pattern recurs for aluminium, beam and plastics welds and brazed joints. [ISO 5817:2023](../sources/i/iso-5817-weld-quality-levels_iso_2023.md) [EN 16296:2021](../sources/e/en-16296-thermoplastic-weld-imperfections_cen_2021.md)
+
+Main article: [Welding and brazing imperfections](../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
+
 ### Quality management system
 
 *Also: QMS; quality management systems*

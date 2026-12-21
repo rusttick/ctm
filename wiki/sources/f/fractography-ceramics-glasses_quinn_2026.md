@@ -36,7 +36,13 @@ Quinn, G.D. (2026). NIST Recommended Practice Guide: Fractography of Ceramics an
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [EN 572-2:2012 — Glass in building — Basic soda lime silicate glass products — Part 2: Float glass](../e/en-572-2-float-glass-defects_cen_2012.md)
 - [EN 843-6:2009 — Advanced technical ceramics — Mechanical properties of monolithic ceramics at room temperature — Part 6: Guidance for fractographic investigation](../e/en-843-6-ceramics-fractography_cen_2009.md)
+- [Glass, ceramic and coating defects](../../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
+- [Glossary: F](../../glossary/f.md)
 - [ISO 10110-7:2017 — Optics and photonics — Preparation of drawings for optical elements and systems — Part 7: Surface imperfections](../i/iso-10110-7-18-optical-imperfections_iso_2017.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

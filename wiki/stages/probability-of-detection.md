@@ -142,8 +142,10 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
+- [Defect criticality and fitness for purpose](../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
 - [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
+- [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: D](../glossary/d.md)
@@ -157,6 +159,7 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 - [Glossary: S](../glossary/s.md)
 - [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 - [Scatter physics](../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->

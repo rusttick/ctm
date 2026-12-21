@@ -33,5 +33,7 @@ Chechukha, V.I.; Sadokha, M.A. (2024). Defects in castings during high-pressure 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Glossary: M](../../glossary/m.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

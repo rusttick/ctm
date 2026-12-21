@@ -33,5 +33,11 @@ González-Gutiérrez, J.; Beulke Stringari, G.; Emri, I. (2012). Powder Injectio
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: S](../../glossary/s.md)
+- [Powder metallurgy and sintering defects](../../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

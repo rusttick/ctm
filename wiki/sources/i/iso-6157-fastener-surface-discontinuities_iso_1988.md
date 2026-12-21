@@ -25,5 +25,7 @@ ISO 6157-1:1988 Fasteners — Surface discontinuities — Part 1: Bolts, screws 
 ## Referenced by
 
 - [EN 10228-1:2016 — Non-destructive testing of steel forgings — Part 1: Magnetic particle inspection; EN 10228-3:2016 Part 3: Ultrasonic testing of ferritic or martensitic steel forgings](../e/en-10228-steel-forgings-ndt_cen_2016.md)
+- [Forging, rolling and extrusion defects](../../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
 - [SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/](../g/gbt-other-process-defect-standards_sac.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

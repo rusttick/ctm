@@ -36,5 +36,7 @@ VDI 3822 Blatt 2.1.2:2024-06 Schadensanalyse — Schäden an thermoplastischen K
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
+- [Polymer and elastomer moulding defects](../../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

@@ -36,5 +36,7 @@ Moritoki, H. (1990). Central bursting in drawing and extrusion under plane strai
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Forging, rolling and extrusion defects](../../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
+- [Glossary: C](../../glossary/c.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

@@ -34,5 +34,7 @@ Allaoui, S.; Hivet, G.; Haddad, M.; Agogué, R.; Khellil, K.; Beauchène, P.; Ab
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Composite defects](../../topics/defects-by-material-and-process/composite-defects.md)
+- [Glossary: F](../../glossary/f.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

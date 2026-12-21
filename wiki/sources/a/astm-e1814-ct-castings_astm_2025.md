@@ -22,5 +22,7 @@ ASTM E1814-25 Standard Practice for Computed Tomographic (CT) Examination of Cas
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
 - [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

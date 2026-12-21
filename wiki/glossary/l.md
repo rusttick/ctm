@@ -4,7 +4,7 @@
 
 ### Lack of fusion
 
-*Also: LoF; lack-of-fusion; lack-of-fusion pore; lack-of-fusion pores; lack-of-fusion defect; lack-of-fusion defects; under-melting pore*
+*Also: LoF; lack-of-fusion; lack-of-fusion pore; lack-of-fusion pores; lack-of-fusion defect; lack-of-fusion defects; under-melting pore; Bindefehler; 融合不良*
 
 An irregular void left where melted material did not bond fully to the track or layer beside it. (general definition)
 In laser powder-bed-fused titanium it overlapped with gas pores in every single shape parameter, so classification needed several parameters. [Poudel et al. 2022](../sources/v/volumetric-defect-classification-feature-based-am_poudel_2022.md)
@@ -19,6 +19,15 @@ A scan in which the rotation axis is tilted away from perpendicular to the beam.
 Vector geometries can describe it directly. [van Aarle et al. 2016](../sources/a/astra-toolbox-fast-flexible_vanaarle_2016.md)
 
 Main article: [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
+
+### Lap
+
+*Also: laps; fold; folds; folding; forging lap; かぶりきず; zálupy*
+
+A defect where a surface fold has been pressed into the metal without bonding. (general definition)
+A review classes die-forging folds by the flow that closes them: confluence, bending and local loading. [Wang et al. 2026](../sources/a/al-forging-flow-line-defects-review_wang_2026.md) [Shimoda 1972](../sources/d/defects-cast-forged-steel-products_shimoda_1972.md)
+
+Main article: [Forging, rolling and extrusion defects](../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
 
 ### Laser powder bed fusion
 

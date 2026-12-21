@@ -94,6 +94,16 @@ Dividing an image or volume into regions and giving each pixel or voxel a label,
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 
+### Segregation
+
+*Also: 偏析; V-segregation; A-segregation; feedstock segregation; powder–binder separation*
+
+An uneven distribution of the constituents of a material.
+- In steel ingots: V- and A-shaped segregation and other segregation, carried into forgings. [Shimoda 1972](../sources/d/defects-cast-forged-steel-products_shimoda_1972.md)
+- In powder injection moulding: separation of powder and binder in the feedstock, giving porosity, warpage and cracks after sintering. [González-Gutiérrez et al. 2012](../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md)
+
+Main article: [Forging, rolling and extrusion defects](../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
+
 ### Self-calibration
 
 *Also: auto-calibration; online calibration; on-line calibration*
@@ -164,6 +174,24 @@ A document that goes with an item through production and records the operations 
 Space AM hardware production reports refer to it. [ECSS-Q-ST-70-80C](../sources/e/ecss-q-st-70-80c-metallic-pbf-space_ecss_2021.md)
 
 Main article: [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
+
+### Short shot
+
+*Also: short shots; ショートショット; under-fill*
+
+A moulded part that is incomplete because the material did not fill the cavity. (general definition)
+It is listed in both injection-moulding and rubber-moulding defect tables. [Kato 2024](../sources/i/injection-molding-defects-introduction_kato_2024.md) [Yamaguchi 2017](../sources/r/rubber-forming-troubles-mold-pollution_yamaguchi_2017.md)
+
+Main article: [Polymer and elastomer moulding defects](../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
+
+### Shrinkage cavity
+
+*Also: shrinkage cavities; shrinkage porosity; shrinkage void; shrinkage voids; 引け巣; ヒケ巣; усадочная раковина; staženina; Lunker*
+
+A cavity left where solidifying or cooling material shrank without being fed. (general definition)
+In die castings it is irregular with rough walls, in thick sections; in thick injection mouldings it forms at mid-thickness. [Hangai et al. 2006](../sources/p/pore-defects-die-casting-fractal_hangai_2006.md) [Hamano et al. 2023](../sources/v/void-generation-injection-molded-pom_hamano_2023.md)
+
+Main article: [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
 
 ### Shrinking sphere
 
@@ -273,6 +301,15 @@ A matrix factorisation that, applied to centred points, gives the least-squares 
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
+### Sink mark
+
+*Also: sink marks; ヒケ; утяжина*
+
+A local depression on the surface of a moulded or cast part over a thick section. (general definition)
+In thick injection mouldings it turns into an internal void when the internal pressure drops. [Kato 2024](../sources/i/injection-molding-defects-introduction_kato_2024.md)
+
+Main article: [Polymer and elastomer moulding defects](../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
+
 ### Sinogram
 
 *Also: sinograms; senograma*
@@ -280,6 +317,15 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 The projection data of one detector row arranged by angle, one line per view; a point in the object traces a sine curve in it. (general definition)
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+
+### Sintering
+
+*Also: sintered; 焼結; sintering shrinkage; 焼結収縮*
+
+Heating a powder part below melting so that the particles bond and the part densifies and shrinks. (general definition)
+Its shrinkage causes dimensional deviation and distortion in injection-moulded metal parts. [Nishiyabu 2009](../sources/m/metal-powder-injection-molding-advance_nishiyabu_2009.md)
+
+Main article: [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 
 ### Skin model
 
@@ -297,6 +343,15 @@ A comparison organised by and among at most seven laboratories, organisers inclu
 A European guideline sets when it can serve accreditation. [EA-4/21 INF:2026](../sources/s/small-interlaboratory-comparisons_ea_2026.md)
 
 Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
+
+### Solder void
+
+*Also: solder voids; void in solder joint; macrovoid; macrovoids; through-void*
+
+A gas cavity inside a solder joint. (general definition)
+A space standard rejects joints with cumulative voids over 25 % of the joint area on X-ray images; an IEC standard covers macrovoids from 10 µm upward. [ECSS-Q-ST-70-61C](../sources/e/ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md) [IEC 61191-6:2010](../sources/i/iec-61191-6-bga-lga-void-criteria_iec_2010.md)
+
+Main article: [Electronics assembly defects](../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 
 ### Source inspection
 
@@ -340,6 +395,15 @@ How fine a detail an image can still show separately. (general definition)
 In one CT study it was lower at the edge of the scan field than on the rotation axis. [Shan et al. 2026](../sources/n/non-uniform-spatial-resolution-xct-mtf_shan_2026.md)
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### Spatter
+
+*Also: weld spatter; Schweißspritzer*
+
+Drops of molten metal thrown out during welding that stick to the part. (general definition)
+It is named among weld imperfections, and as typical of electron- and laser-beam keyhole welds. [Meißner 2011](../sources/s/sichtpruefung-schweissverbindungen-bewertung_meissner_2011.md) [ISO 13919](../sources/i/iso-13919-beam-weld-quality-levels_iso_2019.md)
+
+Main article: [Welding and brazing imperfections](../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 
 ### Special process
 
@@ -410,6 +474,15 @@ A comparison in which portions of one sample go to different laboratories, often
 ISO/IEC 17043 describes it as a scheme design, and a European guideline accepts its value only after a risk assessment. [ISO/IEC 17043:2023](../sources/i/iso-iec-17043-proficiency-testing-providers_iso_2023.md) [EA-4/21 INF:2026](../sources/s/small-interlaboratory-comparisons_ea_2026.md)
 
 Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
+
+### Springback
+
+*Also: springback modes; 스프링백; shape defect; 형상불량*
+
+The elastic recovery of formed sheet metal after the tool releases it, which changes its shape. (general definition)
+One study defines six modes on a stamped rail, from angle changes to wall curl and twists, each with its own measured quantity. [Jung et al. 2013](../sources/s/s-rail-springback-mode-classification_jung_2013.md)
+
+Main article: [Sheet forming and machining defects](../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)
 
 ### Staircasing
 
@@ -533,6 +606,15 @@ Bright or dark lines across a reconstruction, often between or around dense part
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 
+### Striae
+
+*Also: stria*
+
+Streaks of slightly different refractive index inside glass. (general definition)
+They are one of the four categories of bulk imperfection that ISO 10110-18 tolerances for optical material. [ISO 10110-18](../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md)
+
+Main article: [Glass, ceramic and coating defects](../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
+
 ### Structural resolution
 
 *Also: metrological structural resolution; interface structural resolution; Strukturauflösung; 構造分解能*
@@ -630,6 +712,15 @@ Finding the surface of a part in a CT volume and turning it into surface points,
 [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### Surface imperfection
+
+*Also: surface imperfections; surface discontinuity; surface discontinuities; irregolarità superficiale*
+
+A local flaw on a surface, such as a scratch, pit or burr, kept apart from roughness and waviness.
+ISO 8785 defines the terms and parameters a drawing can give for them, for any process. [ISO 8785:1998](../sources/i/iso-8785-surface-imperfections_iso_1998.md)
+
+Main article: [Sheet forming and machining defects](../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)
 
 ### Surface nets
 

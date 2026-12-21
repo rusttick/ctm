@@ -119,6 +119,15 @@ The research holds no description of how it works.
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 
+### Encapsulation
+
+*Also: potting; encapsulant*
+
+Embedding electronic parts in a polymer that fills the space around them. (general definition)
+NASA requires complete fill and limits bubbles or pinholes to under 0.635 mm in diameter, and to 0.0254 mm for high voltage. [NASA-STD-8739.1B](../sources/n/nasa-std-87391b-polymeric-application-electronics_nasa_2016.md)
+
+Main article: [Electronics assembly defects](../topics/defects-by-material-and-process/electronics-assembly-defects.md)
+
 ### End item data package
 
 *Also: EIDP; acceptance data package; ADP*

@@ -32,5 +32,7 @@ Rowley, M.T. (ed.) (1974). International Atlas of Casting Defects. American Foun
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
 - [ISO/TR 16078:2013 — Cast irons — Classification and designation of casting imperfections](iso-tr-16078-cast-iron-casting-imperfections_iso_2013.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
 <!-- referenced-by:end -->

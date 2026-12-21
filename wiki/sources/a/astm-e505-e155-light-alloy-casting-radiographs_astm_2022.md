@@ -31,6 +31,7 @@ ASTM E505-22 Standard Reference Radiographs for Inspection of Aluminum and Magne
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
 - [Macro Porosity Formation: A Study in High Pressure Die Casting](../m/macro-porosity-formation-hpdc_blondheim_2021.md)
 - [SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分级 (Radiographic testing for aluminium alloy castings — Defect levels; in force 2018-08-01); GB/T 46654-2025 钛合](../g/gbt-casting-radiographic-visual-defect-levels_sac.md)
 <!-- referenced-by:end -->

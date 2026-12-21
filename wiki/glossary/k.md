@@ -46,6 +46,15 @@ One study classified keyhole pores, gas pores and lack of fusion from CT shape p
 
 Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
 
+### Kissing bond
+
+*Also: kissing bonds; weak bond; weak bonds*
+
+An adhesive joint whose surfaces touch without adhering, mostly from surface contamination.
+A review states that no agreed framework exists for its critical size or for reproducing it. [Dachev et al. 2025](../sources/a/adhesive-bonding-mechanisms-defects-review_dachev_2025.md)
+
+Main article: [Adhesive bonding and joining of plastics](../topics/defects-by-material-and-process/adhesive-bonding-and-plastics-joining.md)
+
 ### Kittler-Illingworth threshold
 
 *Also: Kittler-Illingworth; Kittler-Illingworth thresholding*
@@ -53,6 +62,15 @@ Main article: [Defect detection and segmentation](../stages/defect-detection-and
 A global threshold method named among the segmentation options in the BDG P 203 guideline; the research holds no description of it. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
 
 Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+
+### Knit line
+
+*Also: knit lines; weld line; weld lines; knit-line defect; ウェルドライン; 融合部の不良*
+
+The line in a moulded part where two flow fronts met. (general definition)
+In rubber moulding, cracks or tears there are knit-line defects; in injection moulding, weld lines start in the injection stage. [Mizumoto 2009](../sources/r/rubber-mould-forming-troubles_mizumoto_2009.md) [Kato 2024](../sources/i/injection-molding-defects-introduction_kato_2024.md)
+
+Main article: [Polymer and elastomer moulding defects](../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
 
 ### Knowledge graph
 

@@ -150,6 +150,9 @@ This page sets these practices side by side; automotive approval and process val
 ## Referenced by
 
 - [Authority conformity inspection and government first article testing](authority-and-government-first-article.md)
+- [Casting defects](../defects-by-material-and-process/casting-defects.md)
+- [Defect criticality and fitness for purpose](../defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Electronics assembly defects](../defects-by-material-and-process/electronics-assembly-defects.md)
 - [First article inspection](README.md)
 - [First article records and reports](fai-records-and-reports.md)
 - [Glossary: C](../../glossary/c.md)

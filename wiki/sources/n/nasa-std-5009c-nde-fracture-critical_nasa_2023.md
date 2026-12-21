@@ -39,11 +39,15 @@ NASA (2023). NASA-STD-5009C Nondestructive Evaluation Requirements for Fracture 
 ## Referenced by
 
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: F](../../glossary/f.md)
+- [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: R](../../glossary/r.md)
 - [MSFC-STD-3716 — . Standard for Additively Manufactured Spaceflight Hardware by Laser Powder Bed Fusion in Metals. NASA Marshall Space Flight Center.](../m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

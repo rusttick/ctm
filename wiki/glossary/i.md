@@ -46,9 +46,18 @@ A survey separates general, calibrated indicators from representative ones that 
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
 
+### Imperfection
+
+*Also: imperfections; weld imperfection; weld imperfections; Unregelmäßigkeit; 缺欠; 溶接不完全部*
+
+Any deviation from the intended state of a part or joint, whether acceptable or not.
+In the ISO weld classification an unacceptable imperfection is a defect; Chinese adoptions keep 缺欠 for imperfection, apart from 缺陷 for defect. [ISO 6520-1:2007](../sources/i/iso-6520-1-fusion-weld-imperfections_iso_2007.md) [GB/T weld imperfection standards](../sources/g/gbt-weld-imperfection-standards_sac.md)
+
+Main article: [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+
 ### Inclusion
 
-*Also: inclusions; foreign body; foreign bodies; high-density inclusion*
+*Also: inclusions; foreign body; foreign bodies; high-density inclusion; non-metallic inclusion; non-metallic inclusions; 介在物; 非金属介在物; wtrącenia niemetaliczne*
 
 Foreign material enclosed in a part, such as a ceramic particle in metal. (general definition)
 High-density inclusions in electron-beam-melted titanium are among the CT examples in a NASA survey; the research holds no CT method source for inclusions. [Waller et al. 2014](../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md)
@@ -63,6 +72,15 @@ A short proof that a given entry is in a log, checked against the log's signed r
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
 
+### Incomplete penetration
+
+*Also: lack of penetration; ungenügende Durchschweißung; 溶込不良*
+
+A weld that does not reach through the full depth of the joint. (general definition)
+It shares the fourth of the six ISO main groups with lack of fusion. [Meißner 2011](../sources/s/sichtpruefung-schweissverbindungen-bewertung_meissner_2011.md)
+
+Main article: [Welding and brazing imperfections](../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
+
 ### Independency principle
 
 *Also: independency; principle of independency; Unabhängigkeitsprinzip; 独立の原則; 独立原则; principio de independencia; independence principle*
@@ -71,6 +89,15 @@ The ISO GPS default that each requirement holds on its own; in particular a size
 ASME's default is the opposite, Rule #1. [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md)
 
 Main article: [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+
+### Indication
+
+*Also: indications; NDT indication*
+
+What an NDT method shows in its data, before it is known what in the part caused it.
+NDT terminology standards separate it from the imperfection in the part and from the defect that is rejected. [EN 1330-2:1998](../sources/e/en-1330-2-ndt-common-terms_cen_1998.md)
+
+Main article: [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 
 ### Individual-fibre tracking
 
@@ -211,6 +238,15 @@ Registration that compares the grey values of two images directly, built from a 
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Inter-bead void
+
+*Also: inter-bead voids; intra-bead void; intra-bead voids; inter-layer void; inter-layer voids*
+
+A void between neighbouring beads or layers of a material-extrusion print; an intra-bead void lies inside a bead or fibre bundle.
+Inter-bead voids come from poor flow at a cold interface and low pressure; intra-bead voids from incomplete impregnation. [Ashebir et al. 2024](../sources/m/mex-frtp-multiscale-defects-detection_ashebir_2024.md) [Wickramasinghe et al. 2020](../sources/f/fdm-polymer-composite-defects-review_wickramasinghe_2020.md)
+
+Main article: [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+
 ### Interim check
 
 *Also: interim checks; Zwischenprüfung; 中間点検; 核查*
@@ -253,6 +289,15 @@ An iron–nickel alloy with very low thermal expansion. (general definition)
 It serves as the base of a sphere forest and as etched foils for hole-grid standards, measured below 1e-6 /K. [Fujimoto et al. 2015](../sources/d/dimensional-xct-development_fujimoto_2015.md) [Neuschaefer-Rube et al. 2022](../sources/r/radiographic-scale-calibration-validation_neuschaeferrube_2022.md)
 
 Main article: [Materials and stability of reference objects](../topics/reference-objects/artefact-materials-and-stability.md)
+
+### Investment casting
+
+*Also: investment castings; 熔模铸件*
+
+Casting into a ceramic shell built around a pattern that is melted out. (general definition)
+A Chinese standard of 2024 classifies and names its defects; no readable text on them was found. [GB/T 45164-2024](../sources/g/gbt-casting-defect-classification-standards_sac.md)
+
+Main article: [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
 
 ### Invocation principle
 

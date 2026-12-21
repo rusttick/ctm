@@ -27,5 +27,8 @@ ISO 10042:2018 Welding — Arc-welded joints in aluminium and its alloys — Qua
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
 - [SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied processes](../g/gbt-weld-imperfection-standards_sac.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Welding and brazing imperfections](../../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

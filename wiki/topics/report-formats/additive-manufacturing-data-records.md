@@ -97,6 +97,7 @@ The research records these joint ISO/ASTM and ASTM standards by designation and 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md)
 - [CT and NDT report clauses](ct-and-ndt-report-clauses.md)
 - [CT standards for additive manufacturing](../ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 - [Glossary: B](../../glossary/b.md)

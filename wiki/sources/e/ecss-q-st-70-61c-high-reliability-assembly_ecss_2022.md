@@ -38,7 +38,14 @@ ECSS (2022). ECSS-Q-ST-70-61C Space product assurance — High reliability assem
 ## Referenced by
 
 - [ECSS-Q-ST-70-60C — . Space product assurance — Qualification and procurement of printed circuit boards. ESA Requirements and Standards Section for ECSS.](ecss-q-st-70-60c-pcb-qualification-procurement_ecss_2025.md)
+- [Electronics assembly defects](../../topics/defects-by-material-and-process/electronics-assembly-defects.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: W](../../glossary/w.md)
 - [IEC 61191-6:2010 — Printed board assemblies — Part 6: Evaluation criteria for voids in soldered joints of BGA and LGA and measurement method](../i/iec-61191-6-bga-lga-void-criteria_iec_2010.md)
 - [IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designation and t](../i/ipc-electronics-data-exchange-traceability-standards_ipc.md)
 - [NASA-STD-8739.1B — Change 2](../n/nasa-std-87391b-polymeric-application-electronics_nasa_2016.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

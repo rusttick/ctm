@@ -108,9 +108,11 @@ Two kinds of method exist: texture methods that read an average direction from t
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Composite defects](../topics/defects-by-material-and-process/composite-defects.md)
 - [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: F](../glossary/f.md)
 - [Glossary: H](../glossary/h.md)
 - [Glossary: I](../glossary/i.md)
+- [Polymer and elastomer moulding defects](../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
 <!-- referenced-by:end -->

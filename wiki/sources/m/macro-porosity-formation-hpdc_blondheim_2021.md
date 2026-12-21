@@ -30,5 +30,9 @@ Blondheim, D.; Monroe, A. (2021). Macro Porosity Formation: A Study in High Pres
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Glossary: M](../../glossary/m.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

@@ -138,4 +138,6 @@ The national NDT committee SAC/TC 56 publishes the civil series [GB/T industrial
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md)
 - [Image quality and resolution verification](ct-image-quality-verification.md)
 - [National CT standards and practice](national-ct-standards.md)
+- [Two-dimensional and volumetric acceptance](../defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
+- [Welding and brazing imperfections](../defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

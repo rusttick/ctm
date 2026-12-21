@@ -126,6 +126,7 @@ The research overview records terms that mean different things in different area
 ## Referenced by
 
 - [CT vocabulary standards](../ct-standards-and-verification/ct-vocabulary-standards.md)
+- [Defect, imperfection, flaw and discontinuity](../defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: M](../../glossary/m.md)

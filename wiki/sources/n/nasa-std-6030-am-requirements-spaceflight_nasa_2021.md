@@ -44,13 +44,17 @@ NASA (2021). NASA-STD-6030 Additive Manufacturing Requirements for Spaceflight S
 ## Referenced by
 
 - [Additive manufacturing data and build records](../../topics/report-formats/additive-manufacturing-data-records.md)
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
 - [Glossary: A](../../glossary/a.md)
+- [Glossary: D](../../glossary/d.md)
 - [ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM co-publica](../i/iso-astm-am-part-qualification-data-standards_iso.md)
 - [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
 - [MSFC-STD-3716 — . Standard for Additively Manufactured Spaceflight Hardware by Laser Powder Bed Fusion in Metals. NASA Marshall Space Flight Center.](../m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 - [Process validation and qualification](../../topics/first-article-inspection/process-validation-and-qualification.md)
 - [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 - [VDI 3405 Blatt 2.8:2022-12 — Additive Fertigungsverfahren — Pulverbettbasiertes Schmelzen von Metall mittels Laserstrahl (PBF-LB/M) — Fehlerkatalog — Fehlerbilder beim Laser-Strahlschmelzen (Additive manufacturing processes — Powder bed fusion of metal with laser beam …](../v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md)
 <!-- referenced-by:end -->

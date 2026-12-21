@@ -29,5 +29,9 @@ Series entry of Russian/interstate defect standards (from search snippets; texts
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+- [Forging, rolling and extrusion defects](../../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
+- [Polymer and elastomer moulding defects](../../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
 - [VDI 3822 Blatt 2.1.2:2024-06 — Schadensanalyse — Schäden an thermoplastischen Kunststoffprodukten durch fehlerhafte Verarbeitung (Failure analysis — Defects of thermoplastic products made of plastics caused by faulty processing); German/English; ICS 03.100.40, …](../v/vdi-3822-2-1-2-thermoplastic-processing-damage_vdi_2024.md)
 <!-- referenced-by:end -->

@@ -28,5 +28,8 @@ Hamano, Y.; Aoki, G.; Miyazaki, A.; Amano, Y. (2023). 射出成形品のボイ�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: S](../../glossary/s.md)
+- [Polymer and elastomer moulding defects](../../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 - [VDI 3822 Blatt 2.1.2:2024-06 — Schadensanalyse — Schäden an thermoplastischen Kunststoffprodukten durch fehlerhafte Verarbeitung (Failure analysis — Defects of thermoplastic products made of plastics caused by faulty processing); German/English; ICS 03.100.40, …](vdi-3822-2-1-2-thermoplastic-processing-damage_vdi_2024.md)
 <!-- referenced-by:end -->

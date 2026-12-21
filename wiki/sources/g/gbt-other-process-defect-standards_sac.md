@@ -33,5 +33,12 @@ SAC. Series entry of defect standards for thin processes (all current; catalogue
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Electronics assembly defects](../../topics/defects-by-material-and-process/electronics-assembly-defects.md)
+- [Forging, rolling and extrusion defects](../../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
+- [Glass, ceramic and coating defects](../../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
+- [Polymer and elastomer moulding defects](../../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
+- [Powder metallurgy and sintering defects](../../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 - [SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all published 2011-05-12, in fo](gbt-26492-wrought-aluminium-product-defects_sac.md)
+- [Sheet forming and machining defects](../../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)
 <!-- referenced-by:end -->

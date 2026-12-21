@@ -187,6 +187,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
 - [Glossary: W](../glossary/w.md)
+- [Sheet forming and machining defects](../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)
 - [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 - [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 - [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)

@@ -30,5 +30,7 @@ Yamaguchi, K. (2017). 金型汚染など成形トラブルとその防止技術 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: S](../../glossary/s.md)
+- [Polymer and elastomer moulding defects](../../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
 - [Troubles and Measures in the Rubber Moulding](rubber-mould-forming-troubles_mizumoto_2009.md)
 <!-- referenced-by:end -->

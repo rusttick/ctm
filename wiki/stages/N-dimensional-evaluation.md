@@ -186,6 +186,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md)
+- [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md)
 - [First article inspection](../topics/first-article-inspection/README.md)

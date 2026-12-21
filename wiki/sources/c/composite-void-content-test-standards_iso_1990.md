@@ -27,5 +27,7 @@ ISO 7822:1990 Textile glass reinforced plastics — Determination of void conten
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Composite defects](../../topics/defects-by-material-and-process/composite-defects.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

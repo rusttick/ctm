@@ -102,6 +102,7 @@ At these energies the physics changes: [Compton scattering](../../glossary/c.md#
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Forging, rolling and extrusion defects](../defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: P](../../glossary/p.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)

@@ -32,5 +32,10 @@ SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+- [Glossary: I](../../glossary/i.md)
 - [JIS Z 3001-4:2013 — 溶接用語－第4部：溶接不完全部 (Welding and allied processes — Vocabulary — Part 4: Imperfections in welding); drafted by JWES; revised 2013-07-22](../j/jis-z-3001-4-welding-imperfections_jsa_2013.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Welding and brazing imperfections](../../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

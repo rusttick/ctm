@@ -37,5 +37,7 @@ Jung, D.G.; Kim, S.H.; Kim, M.S.; Lee, T.G.; Kim, H.K. (2013). Investigation of 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Sheet forming and machining defects](../../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

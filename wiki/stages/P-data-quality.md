@@ -147,6 +147,7 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 
 - [Checking the quality of a supplied definition](../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+- [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: R](../glossary/r.md)

@@ -29,6 +29,7 @@ ISO/ASTM 52900:2021 Additive manufacturing — General principles — Fundamenta
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 - [ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM co-publica](iso-astm-am-part-qualification-data-standards_iso.md)
 - [Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн](../g/gost-defect-terminology-series_gost.md)
 <!-- referenced-by:end -->

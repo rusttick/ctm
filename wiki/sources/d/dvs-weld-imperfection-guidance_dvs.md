@@ -33,5 +33,8 @@ DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Adhesive bonding and joining of plastics](../../topics/defects-by-material-and-process/adhesive-bonding-and-plastics-joining.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
 - [Sichtprüfung von Schweißverbindungen und deren fachgerechte Bewertung (Visual testing of welded joints and their proper assessment). 2](../s/sichtpruefung-schweissverbindungen-bewertung_meissner_2011.md)
+- [Welding and brazing imperfections](../../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

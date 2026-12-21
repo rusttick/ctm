@@ -30,5 +30,6 @@ Mehdikhani, M.; Gorbatikh, L.; Verpoest, I.; Lomov, S.V. (2019). Voids in fiber-
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Composite defects](../../topics/defects-by-material-and-process/composite-defects.md)
 - [Detecting Multi-Scale Defects in Material Extrusion Additive Manufacturing of Fiber-Reinforced Thermoplastic Composites: A Review of Challenges and Advanced Non-Destructive Testing Techniques](../m/mex-frtp-multiscale-defects-detection_ashebir_2024.md)
 <!-- referenced-by:end -->

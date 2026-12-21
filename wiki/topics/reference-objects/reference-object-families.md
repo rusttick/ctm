@@ -122,6 +122,7 @@ The research holds no primary description of the following; they appear in revie
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Batteries, mechanical assemblies and foams](../defects-by-material-and-process/batteries-assemblies-and-foams.md)
 - [Design criteria and the choice of artefact](artefact-design-and-choice.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)

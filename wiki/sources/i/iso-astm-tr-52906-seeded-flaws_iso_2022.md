@@ -23,5 +23,5 @@ ISO/ASTM TR 52906:2022 Additive manufacturing — Non-destructive testing — In
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 <!-- referenced-by:end -->

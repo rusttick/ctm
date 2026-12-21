@@ -136,8 +136,10 @@ This page gathers the material properties the sources state and the evidence the
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Adhesive bonding and joining of plastics](../defects-by-material-and-process/adhesive-bonding-and-plastics-joining.md)
 - [Design criteria and the choice of artefact](artefact-design-and-choice.md)
 - [Families of reference objects](reference-object-families.md)
+- [Glass, ceramic and coating defects](../defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: G](../../glossary/g.md)
 - [Glossary: I](../../glossary/i.md)

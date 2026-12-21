@@ -109,6 +109,9 @@ The following are known from abstracts only.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md)
+- [Casting defects](../defects-by-material-and-process/casting-defects.md)
+- [Composite defects](../defects-by-material-and-process/composite-defects.md)
 - [Families of reference objects](reference-object-families.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: E](../../glossary/e.md)

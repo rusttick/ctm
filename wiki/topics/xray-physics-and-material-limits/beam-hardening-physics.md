@@ -113,6 +113,7 @@ Reconstruction assumes proportional growth, so the mismatch shows up as [cupping
 - [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
 - [Metal and multi-material effects](metal-and-multi-material-effects.md)
+- [Powder metallurgy and sintering defects](../defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 - [Scatter physics](scatter-physics.md)
 - [X-ray attenuation and interaction data](xray-attenuation-and-interactions.md)
 - [X-ray physics and material limits](README.md)

@@ -36,5 +36,13 @@ NASA-STD-8739.1B Change 2 (approved 2016-06-30). Workmanship Standard for Polyme
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Adhesive bonding and joining of plastics](../../topics/defects-by-material-and-process/adhesive-bonding-and-plastics-joining.md)
+- [Batteries, mechanical assemblies and foams](../../topics/defects-by-material-and-process/batteries-assemblies-and-foams.md)
+- [Electronics assembly defects](../../topics/defects-by-material-and-process/electronics-assembly-defects.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: E](../../glossary/e.md)
 - [NASA-STD-8739.4A — Change 4](nasa-std-87394a-crimping-cables-harnesses_nasa_2016.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

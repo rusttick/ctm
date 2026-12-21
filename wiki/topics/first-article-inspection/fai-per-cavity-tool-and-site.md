@@ -137,6 +137,7 @@ This page collects those rules and the sample sizes the sources state.
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
 - [Measurement system analysis and capability](../uncertainty-and-conformity/measurement-capability-and-msa.md)
+- [Polymer and elastomer moulding defects](../defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
 - [Process validation and qualification](process-validation-and-qualification.md)
 - [Production part approval and initial-sample approval](production-part-approval.md)
 - [When first article inspection is required](fai-triggers-and-repeats.md)

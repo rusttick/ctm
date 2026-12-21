@@ -34,5 +34,8 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
 - [STN CSN 42 1240 casting defect classification](../s/stn-csn-42-1240-casting-defect-classification_unms_1965.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

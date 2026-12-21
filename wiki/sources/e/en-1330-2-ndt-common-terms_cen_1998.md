@@ -30,5 +30,7 @@ EN 1330-2:1998 Non-destructive testing — Terminology — Part 2: Terms common 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: I](../../glossary/i.md)
 <!-- referenced-by:end -->

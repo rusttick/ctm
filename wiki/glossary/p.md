@@ -305,7 +305,7 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
 ### Pore
 
-*Also: pores; gas pore; gas pores; gas porosity; shrinkage pore*
+*Also: pores; gas pore; gas pores; gas porosity; shrinkage pore; porosità da gas; газовая пористость; Einzelpore*
 
 A small enclosed cavity in a material, from trapped gas or from shrinkage during solidification. (general definition)
 CT guidelines describe each pore by its volume, equivalent diameter, shape factors and distance to the surface. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
@@ -314,7 +314,7 @@ Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
 ### Porosity
 
-*Also: volume porosity; porosities; Porosität; Volumenporosität; void content; void fraction; closed porosity*
+*Also: volume porosity; porosities; Porosität; Volumenporosität; void content; void fraction; closed porosity; 孔隙率; porowatość*
 
 The share of a volume taken by pores or voids, in per cent. (general definition)
 The BDG P 203 guideline defines it for the whole part, a free region or a geometric reference volume. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
@@ -338,6 +338,15 @@ A geometrical tolerance that limits how far a feature, usually an axis or centre
 ISO 1101 defines it with the other location tolerances. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Powder injection moulding
+
+*Also: PIM; metal injection moulding; MIM; ceramic injection moulding; CIM; 金属粉末射出成形*
+
+Moulding a mix of powder and binder like a plastic, then removing the binder and sintering the part. (general definition)
+Its defects are tied to the stages: feedstock, moulding, debinding and sintering. [González-Gutiérrez et al. 2012](../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md) [Nishiyabu 2009](../sources/m/metal-powder-injection-molding-advance_nishiyabu_2009.md)
+
+Main article: [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 
 ### PRC
 

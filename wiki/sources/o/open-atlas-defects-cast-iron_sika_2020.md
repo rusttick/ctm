@@ -39,5 +39,10 @@ Sika, R.; Rogalewicz, M.; Kroma, A.; Ignaszak, Z. (2020). Open Atlas of Defects 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [ISO/TR 16078:2013 — Cast irons — Classification and designation of casting imperfections](../i/iso-tr-16078-cast-iron-casting-imperfections_iso_2013.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

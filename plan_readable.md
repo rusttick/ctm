@@ -289,7 +289,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 17. Topic: CT standards and performance verification (16 pages, 33 glossary entries)
 - [x] 18. Topic: X-ray physics and material limits (16 pages, 39 glossary entries)
 - [x] 19. Topic: reference objects and calibration artefacts (15 pages, 35 glossary entries)
-- [ ] 20–22. The other three topic folders, in the order of the table in § 3.2
+- [x] 20. Topic: defects by material and process (18 pages, 57 glossary entries)
+- [ ] 21–22. The other two topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -383,3 +384,10 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Ruby expansion coefficient: 5.4e-6 /K in the Heřmánek 2017 thesis, 8.7–9.1e-6 /K in the Horvatić Novak 2018 thesis.
   - APMP.L-K6 transit humidity: the digest gives "30–90 %RH"; the Takatsuji entry gives "< 30 % to > 90 %".
   - Sato 2015: the expansion coefficient of the low-expansion ceramic is stated with mixed units.
+- Run 20 (defects by material and process):
+  - Entry count: the digest and `overviews/P0.md` say 93 entries; `areas/P0-10/sources.md` holds 94.
+  - Rule matter for the user: the P0-10 entries for ISO/ASTM TR 52905, TR 52906 and 52900 record preview contents, the ASTM casting-radiograph entry gives
+    categories from catalogue snippets, and the IPC entry states general facts about classes, although `RESEARCH_GUIDELINES.md` § 4.4 limits these publishers
+    to designation, title and edition. The written wiki pages use none of it; the generated source pages mirror the entries as they are.
+  - Polish casting scheme: 64 defects in 5 groups (Jakubec 2015) against four upper groups (Sika 2020).
+  - NASA-STD-6030 volumetric examples belong to a requirement checked on cross-sections, not on CT volumes.

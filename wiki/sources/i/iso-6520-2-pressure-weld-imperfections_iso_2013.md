@@ -29,4 +29,6 @@ ISO 6520-2:2013 Welding and allied processes — Classification of geometric imp
 ## Referenced by
 
 - [DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 0703:2025-03](../d/dvs-weld-imperfection-guidance_dvs.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Welding and brazing imperfections](../../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

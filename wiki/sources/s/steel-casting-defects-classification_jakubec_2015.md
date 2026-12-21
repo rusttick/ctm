@@ -41,5 +41,12 @@ Jakubec, P. (2015). Vady ocelových odlitků (Defects in steel castings). Bachel
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: H](../../glossary/h.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
 - [STN CSN 42 1240 casting defect classification](stn-csn-42-1240-casting-defect-classification_unms_1965.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

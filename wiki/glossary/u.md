@@ -25,6 +25,15 @@ A table of the contributions to a measurement uncertainty, each with its standar
 
 Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
+### Undercut
+
+*Also: undercuts; Einbrandkerbe*
+
+A groove melted into the base metal along the toe of a weld and not filled. (general definition)
+It is among the weld imperfections that visual testing assesses against ISO 5817. [Meißner 2011](../sources/s/sichtpruefung-schweissverbindungen-bewertung_meissner_2011.md)
+
+Main article: [Welding and brazing imperfections](../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
+
 ### Unequally disposed zone
 
 *Also: unequal zone; UZ; unequally disposed profile; unequally disposed*

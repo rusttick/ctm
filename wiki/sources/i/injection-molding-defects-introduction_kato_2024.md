@@ -37,6 +37,11 @@ Kato, H. (2024). プラスチック射出成形における成形不良／総論
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: K](../../glossary/k.md)
+- [Glossary: S](../../glossary/s.md)
+- [Polymer and elastomer moulding defects](../../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
 - [Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн](../g/gost-defect-terminology-series_gost.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 - [VDI 3822 Blatt 2.1.2:2024-06 — Schadensanalyse — Schäden an thermoplastischen Kunststoffprodukten durch fehlerhafte Verarbeitung (Failure analysis — Defects of thermoplastic products made of plastics caused by faulty processing); German/English; ICS 03.100.40, …](../v/vdi-3822-2-1-2-thermoplastic-processing-damage_vdi_2024.md)
 <!-- referenced-by:end -->

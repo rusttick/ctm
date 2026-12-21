@@ -175,6 +175,7 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 - [Chunked array stores: Zarr, OME-Zarr and N5](../topics/ct-data-formats/chunked-array-stores.md)
 - [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
+- [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: G](../glossary/g.md)

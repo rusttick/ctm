@@ -32,5 +32,8 @@ Nishiyabu, K. (2009). 粉末成形の基礎と素材製造プロセス 3. 金属
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: S](../../glossary/s.md)
 - [Powder Injection Molding of Metal and Ceramic Parts](../p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md)
+- [Powder metallurgy and sintering defects](../../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 <!-- referenced-by:end -->

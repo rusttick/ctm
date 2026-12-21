@@ -45,5 +45,13 @@ Chechukha, V.I.; Sadokha, M.A. (2023). Defects in high-pressure die casting and 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [Defects in castings during high-pressure casting and measures to prevent their formation](hpdc-casting-defects-prevention_chechukha_2024.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: H](../../glossary/h.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

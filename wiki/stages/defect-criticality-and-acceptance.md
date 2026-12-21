@@ -118,9 +118,13 @@ This page covers what the research holds on judging defects measured by CT: mode
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
 - [CT and NDT report clauses](../topics/report-formats/ct-and-ndt-report-clauses.md)
 - [CT standards for additive manufacturing](../topics/ct-standards-and-verification/additive-manufacturing-ct-standards.md)
+- [Defect criticality and fitness for purpose](../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
+- [Electronics assembly defects](../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 - [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: E](../glossary/e.md)
@@ -130,5 +134,7 @@ This page covers what the research holds on judging defects measured by CT: mode
 - [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Pore and void measures](pore-and-void-measures.md)
 - [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
+- [Taxonomy and acceptance layers](../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 - [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->

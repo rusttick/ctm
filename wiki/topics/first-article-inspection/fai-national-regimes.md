@@ -146,6 +146,7 @@ Many of these texts could not be read; this page says, country by country, what 
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: Q](../../glossary/q.md)
 - [Glossary: T](../../glossary/t.md)
+- [National defect schemes and crosswalks](../defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
 - [National dialects: Europe and the Americas](../tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 - [National dialects: Japan, China and Korea](../tolerancing-gdt-gps/national-dialects-asia.md)
 - [National practice for model-based definition](../cad-and-pmi-inputs/national-mbd-practice.md)

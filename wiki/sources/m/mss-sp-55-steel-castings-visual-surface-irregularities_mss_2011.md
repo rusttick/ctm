@@ -30,5 +30,8 @@ MSS SP-55-2011 Quality Standard for Steel Castings for Valves, Flanges, Fittings
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Glossary: H](../../glossary/h.md)
 - [Studio e classificazione dei difetti nei getti di fusione di un'azienda produttrice di pompe per il settore navale ed industriale (Study and classification of defects in castings of a company producing pumps for the naval and industrial sector)](../c/casting-defects-classification-pumps_triolo_2022.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

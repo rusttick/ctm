@@ -35,8 +35,14 @@ MSFC-STD-3716 (Baseline, 2017-10-18). Standard for Additively Manufactured Space
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: C](../../glossary/c.md)
 - [Glossary: L](../../glossary/l.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 - [VDI 3405 Blatt 2.8:2022-12 — Additive Fertigungsverfahren — Pulverbettbasiertes Schmelzen von Metall mittels Laserstrahl (PBF-LB/M) — Fehlerkatalog — Fehlerbilder beim Laser-Strahlschmelzen (Additive manufacturing processes — Powder bed fusion of metal with laser beam …](../v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md)
 <!-- referenced-by:end -->

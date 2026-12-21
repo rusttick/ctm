@@ -116,7 +116,9 @@ The sources describe the physics behind these [metal artefacts](../../glossary/m
 
 - [Artefacts for material influence and multi-material parts](../reference-objects/material-influence-artefacts.md)
 - [Beam hardening: physics and artefacts](beam-hardening-physics.md)
+- [Glass, ceramic and coating defects](../defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
 - [Glossary: G](../../glossary/g.md)
+- [Powder metallurgy and sintering defects](../defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 - [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

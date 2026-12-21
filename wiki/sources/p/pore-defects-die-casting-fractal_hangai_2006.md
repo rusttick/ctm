@@ -35,5 +35,9 @@ Hangai, Y.; Yoshida, S.; Kitahara, S.; Amada, S. (2006). Evaluation of Pore Defe
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: S](../../glossary/s.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

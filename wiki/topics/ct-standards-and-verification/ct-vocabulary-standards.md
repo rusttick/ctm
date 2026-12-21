@@ -94,6 +94,7 @@ The record lists terms that change meaning between documents and communities [ov
 ## Referenced by
 
 - [CT standards and performance verification](README.md)
+- [Defect, imperfection, flaw and discontinuity](../defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
 - [The VDI/VDE 2630 guideline series](vdi-vde-2630-series.md)

@@ -97,6 +97,15 @@ A fibre-tracking method separates fibre from matrix voxels by its smallest eigen
 
 Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
 
+### Hidden defect
+
+*Also: hidden defects; explicit defect; apparent defect; скрытый дефект; явный дефект; skrytá vada; zjevná vada*
+
+A defect that cannot be seen without special means, as opposed to an explicit or apparent one.
+Russian and Czech casting practice use this split; many die-casting defects stay hidden until machining or leak testing. [Chechukha & Sadokha 2023](../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md) [Jakubec 2015](../sources/s/steel-casting-defects-classification_jakubec_2015.md)
+
+Main article: [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+
 ### Hierarchical segmentation
 
 *Also: ultrametric watershed; ultrametric watersheds; watershed cut; watershed cuts; segmentation hierarchy*
@@ -148,6 +157,15 @@ Main article: [Reference objects and calibration artefacts](../topics/reference-
 A thin foil with a calibrated grid of holes, imaged in radiographs to measure the magnification and so the voxel size. [Neuschaefer-Rube et al. 2022](../sources/r/radiographic-scale-calibration-validation_neuschaeferrube_2022.md)
 
 Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
+
+### Hot tear
+
+*Also: hot tears; hot crack; strappi a caldo; горячая трещина*
+
+A crack that forms in a casting while it is still hot and weak, as it shrinks against a restraint. (general definition)
+Hot tears and cracks are type I of the twelve surface-irregularity types for steel castings. [MSS SP-55-2011](../sources/m/mss-sp-55-steel-castings-visual-surface-irregularities_mss_2011.md)
+
+Main article: [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
 
 ### Hough transform
 

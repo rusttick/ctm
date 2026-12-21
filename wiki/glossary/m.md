@@ -2,6 +2,16 @@
 
 # Glossary: M
 
+### Macro porosity
+
+*Also: macroporosity; micro porosity; microporosity*
+
+Porosity large enough to be seen; the boundary to micro porosity is set differently by each source.
+- Die casting: the limit of visual detectability, according to one abstract. [Blondheim & Monroe 2021](../sources/m/macro-porosity-formation-hpdc_blondheim_2021.md)
+- German CT casting guideline: pores of 0.5 mm and above. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
+
+Main article: [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
+
 ### Magnification axis
 
 *Also: magnification axes*
@@ -115,6 +125,15 @@ The Alvarez–Macovski model uses two bases; K-edges in the energy range need ex
 
 Main article: [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
 
+### Material extrusion
+
+*Also: fused filament fabrication; FFF; FDM; filament printing*
+
+Additive manufacturing by pushing a heated material, usually a polymer filament, through a nozzle bead by bead. (general definition)
+Its inherent defects include voids in and between beads, distortion from residual stress and a stepped surface. [Wickramasinghe et al. 2020](../sources/f/fdm-polymer-composite-defects-review_wickramasinghe_2020.md)
+
+Main article: [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+
 ### Material fraction field
 
 *Also: fraction field; label field*
@@ -140,6 +159,15 @@ Main article: [Artefacts for material influence and multi-material parts](../top
 A device that reproduces a quantity of known value during use, such as a gauge block or a calibrated artefact. (general definition)
 
 Main article: [Families of reference objects](../topics/reference-objects/reference-object-families.md)
+
+### Material review board
+
+*Also: MRB; disposition; use-as-is*
+
+The body that decides what happens to a nonconforming item. (general definition)
+In NASA practice the dispositions are return, rework, use-as-is and scrap. [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md)
+
+Main article: [Defect criticality and fitness for purpose](../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
 
 ### Maximum detectable steel thickness
 
@@ -512,6 +540,15 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 Guidance on how the definition of an SI unit is realised in practice; for the metre, by the travel time of light, by interferometry, or by the silicon lattice at the nanoscale. [mise en pratique of the metre](../sources/m/mise-en-pratique-metre_bipm_2026.md)
 
 Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
+
+### Misrun
+
+*Also: misruns; недолив; incomplete casting*
+
+A casting that is incomplete because the metal did not fill the mould. (general definition)
+It is among the defects of aluminium die castings that a Belarusian plant lists with causes. [Chechukha & Sadokha 2024](../sources/h/hpdc-casting-defects-prevention_chechukha_2024.md)
+
+Main article: [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
 
 ### Mixed-integer linear programme
 

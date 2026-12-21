@@ -24,5 +24,6 @@ EN 10228-1:2016 Non-destructive testing of steel forgings — Part 1: Magnetic p
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Forging, rolling and extrusion defects](../../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

@@ -31,6 +31,10 @@ EN 10163-1/-2/-3:2004 Delivery requirements for surface condition of hot-rolled 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+- [Forging, rolling and extrusion defects](../../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
 - [SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all published 2011-05-12, in fo](../g/gbt-26492-wrought-aluminium-product-defects_sac.md)
 - [Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн](../g/gost-defect-terminology-series_gost.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

@@ -133,5 +133,6 @@ The sources give radiographic voltage charts, one CT table, a density-based rule
 - [Metal and multi-material effects](metal-and-multi-material-effects.md)
 - [Photon statistics, noise and photon starvation](photon-statistics-and-noise.md)
 - [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)
+- [Two-dimensional and volumetric acceptance](../defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

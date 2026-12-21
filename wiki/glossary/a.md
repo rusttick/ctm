@@ -328,6 +328,15 @@ In US defence technical data packages, data one may build to and inspect to; ref
 
 Main article: [Standards for authoring and delivering model-based definitions](../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
 
+### Automated fibre placement
+
+*Also: AFP; automated fibre placement gap; tow gap; tow overlap; trou; recouvrement*
+
+Laying composite tows onto a tool by robot, which can leave gaps and overlaps between neighbouring tows. (general definition)
+Calibrated gaps and overlaps 30 and 50 mm long were tested in carbon/epoxy laminates to measure their strength loss for acceptance decisions. [Méchin & Clarke 2019](../sources/d/defauts-placement-robot-composites_mechin_2019.md)
+
+Main article: [Composite defects](../topics/defects-by-material-and-process/composite-defects.md)
+
 ### Auxiliary feature indicator
 
 *Also: auxiliary feature indicators; intersection plane; intersection planes; intersection plane indicator; orientation plane; direction feature; collection plane; 辅助要素框格; 相交平面; 方向平面; 方向要素; indicador de plano de intersección*

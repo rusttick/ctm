@@ -35,5 +35,8 @@ Triolo, E.C. (2022). Studio e classificazione dei difetti nei getti di fusione d
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
 - [MSS SP-55-2011 — Quality Standard for Steel Castings for Valves, Flanges, Fittings, and Other Piping Components — Visual Method for Evaluation of Surface Irregularities](../m/mss-sp-55-steel-castings-visual-surface-irregularities_mss_2011.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

@@ -108,6 +108,15 @@ A dismountable object holding single glass fibres between transparent layers, so
 
 Main article: [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
 
+### Fibre-path defect
+
+*Also: fibre-path defects; wrinkle; wrinkles; out-of-plane wrinkle; fibre waviness; in-plane waviness; plis; ondulation dans le plan; 주름*
+
+A defect in which fibres leave their intended path in a composite, as an out-of-plane wrinkle or in-plane waviness.
+Consolidating thick prepreg over curved tools produces wrinkles; defects a few millimetres in size can sharply reduce laminate properties. [Belnoue et al. 2018](../sources/c/consolidation-defect-generation-thick-composites_belnoue_2018.md) [Allaoui et al. 2014](../sources/d/defauts-mesoscopiques-mise-en-forme_allaoui_2014.md)
+
+Main article: [Composite defects](../topics/defects-by-material-and-process/composite-defects.md)
+
 ### Fibre-reinforced polymer
 
 *Also: FRP; fibre composite; fibre composites; CFRP; GFRP; carbon-fibre reinforced polymer; glass-fibre reinforced polymer; short-fibre reinforced polymer; SFRP*
@@ -201,6 +210,15 @@ The astronomy format of ASCII keyword headers and big-endian binary arrays, with
 
 Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 
+### Flash
+
+*Also: バリ; облой; mould flash*
+
+Thin excess material that escapes along the parting line of a mould or die. (general definition)
+It is listed among injection-moulding, rubber-moulding and die-casting defects; flash thickness also changes part thickness in rubber. [Kato 2024](../sources/i/injection-molding-defects-introduction_kato_2024.md) [Mizumoto 2009](../sources/r/rubber-mould-forming-troubles_mizumoto_2009.md)
+
+Main article: [Polymer and elastomer moulding defects](../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
+
 ### Flat-field correction
 
 *Also: flat field; flat fields; flat-field; gain correction; gain-offset correction; two-point flat field; blank scan; white field; Hellfeld- und Dunkelbildkorrektur; correction de champ plat; 增益校正*
@@ -228,6 +246,15 @@ ISO 1101 defines it among the form tolerances. [ISO 1101:2017](../sources/i/iso-
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
+### Flaw
+
+*Also: flaws; flaw type; volume-distributed flaw; surface-distributed flaw; edge-distributed flaw; Griffith flaw*
+
+A local irregularity in a material, named without implying that the part is defective.
+The NIST fractography guide prefers it to "defect", because flaws exist in virtually all brittle materials; it classes them as volume-, surface- or edge-distributed. [Quinn 2026](../sources/f/fractography-ceramics-glasses_quinn_2026.md)
+
+Main article: [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+
 ### Flying edges
 
 *Also: discrete flying edges*
@@ -254,6 +281,15 @@ Optical measurement of surface height from the depth at which each point is shar
 It calibrated features of additive-manufactured reference objects before they were closed or scanned. [Albajez et al. 2021](../sources/r/reference-standard-xct-macro-micro_albajez_2021.md) [Tawfik et al. 2020](../sources/a/am-artifact-unfused-powder-ct_tawfik_2020.md)
 
 Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
+
+### Foreign object debris
+
+*Also: foreign matter; foreign material; foreign object*
+
+Loose or trapped material that does not belong in a product, such as particles under a coating. (general definition)
+A space soldering standard rejects it under conformal coating. [ECSS-Q-ST-70-61C](../sources/e/ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md)
+
+Main article: [Electronics assembly defects](../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 
 ### Form error
 
@@ -290,6 +326,24 @@ The study of how cracks grow and when they cause failure, used to set the larges
 NASA-STD-5009C assumes reliably detectable crack sizes as initial flaws in damage-tolerance analysis; procedures such as BS 7910 and API 579 were not found in open form. [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md)
 
 Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)
+
+### Fracture origin
+
+*Also: fracture origins*
+
+The place, and the flaw at it, where a fracture started.
+The NIST fractography guide uses it as the neutral term for what other documents call a flaw or defect. [Quinn 2026](../sources/f/fractography-ceramics-glasses_quinn_2026.md) [EN 843-6:2009](../sources/e/en-843-6-ceramics-fractography_cen_2009.md)
+
+Main article: [Glass, ceramic and coating defects](../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
+
+### Fractured chill layer
+
+*Also: fractured chill layers; cold flake; cold flakes; 破断チル層*
+
+Flakes of metal that solidified in the shot sleeve of a die-casting machine and were carried into the casting.
+Their straight interfaces often carry oxide films and gas defects; tensile strength is said to fall as their area fraction rises. [Takemura & Matsumuro 2011](../sources/d/die-casting-defect-cases_takemura_2011.md)
+
+Main article: [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
 
 ### Functional gauge
 

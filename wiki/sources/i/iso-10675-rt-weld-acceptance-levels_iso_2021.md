@@ -24,5 +24,6 @@ ISO 10675-1:2021 Non-destructive testing of welds — Acceptance levels for radi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
+- [Welding and brazing imperfections](../../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

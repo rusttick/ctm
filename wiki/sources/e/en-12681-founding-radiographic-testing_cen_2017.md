@@ -25,6 +25,7 @@ EN 12681-1:2017 Founding — Radiographic testing — Part 1: Film techniques (4
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
 - [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
 - [SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分级 (Radiographic testing for aluminium alloy castings — Defect levels; in force 2018-08-01); GB/T 46654-2025 钛合](../g/gbt-casting-radiographic-visual-defect-levels_sac.md)
 <!-- referenced-by:end -->

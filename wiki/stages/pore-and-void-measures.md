@@ -124,6 +124,9 @@ These numbers depend on how each is defined and on the threshold and voxel size 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+- [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
+- [Composite defects](../topics/defects-by-material-and-process/composite-defects.md)
 - [CT standards for additive manufacturing](../topics/ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
@@ -135,4 +138,6 @@ These numbers depend on how each is defined and on the threshold and voxel size 
 - [Glossary: P](../glossary/p.md)
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
+- [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
+- [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

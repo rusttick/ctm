@@ -37,9 +37,12 @@ Waller, J.M.; Parker, B.H.; Hodges, K.L.; Burke, E.R.; Walker, J.L. (2014). Nond
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: I](../../glossary/i.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

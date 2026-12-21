@@ -82,7 +82,9 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Adhesive bonding and joining of plastics](../topics/defects-by-material-and-process/adhesive-bonding-and-plastics-joining.md)
 - [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md)
+- [Batteries, mechanical assemblies and foams](../topics/defects-by-material-and-process/batteries-assemblies-and-foams.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: P](../glossary/p.md)

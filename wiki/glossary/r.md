@@ -116,6 +116,15 @@ The research found no source on it for CT data.
 
 Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
 
+### Reference radiograph
+
+*Also: reference radiographs; graded reference radiograph; graded reference radiographs; digital reference image; digital reference images*
+
+A radiograph of a real defect at a known severity, against which production radiographs are compared. (general definition)
+ASTM publishes families of them for castings by alloy and wall thickness; the research holds their designations and titles only. [ASTM casting reference radiographs](../sources/a/astm-casting-reference-radiograph-family_astm_2020.md)
+
+Main article: [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
+
 ### Reference software
 
 *Also: reference algorithm; reference algorithms; reference implementation*

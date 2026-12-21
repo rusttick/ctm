@@ -10,6 +10,15 @@ The designed geometry of a part, made in computer-aided design (CAD) software; m
 
 Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 
+### Calendering
+
+*Also: Kalandrieren; calendering defect; calendering defects; electrode waviness; Elektrodenwelligkeit*
+
+Compacting a coated sheet, such as a battery electrode, between rolls. (general definition)
+Its defects on lithium-ion electrodes fall into geometric, structural and mechanical classes; acceptance values are cell makers' know-how. [Günther 2023](../sources/c/calendering-li-ion-electrode-defects_guenther_2023.md)
+
+Main article: [Batteries, mechanical assemblies and foams](../topics/defects-by-material-and-process/batteries-assemblies-and-foams.md)
+
 ### Calibrated workpiece
 
 *Also: calibrated workpieces; calibrated test piece; kalibriertes Werkstück*
@@ -90,6 +99,15 @@ In CT surface determination it can supply start points that a sub-voxel step the
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
 
+### Casting duty group
+
+*Also: casting duty groups; casting group; 1Г; 2Г; 3Г*
+
+A class of casting by how critical its service is, which sets the inspections it must pass.
+A Belarusian standard has three: 1Г non-critical, 2Г critical under static load, 3Г especially critical under cyclic load. [Chechukha & Sadokha 2023](../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md)
+
+Main article: [Defect criticality and fitness for purpose](../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+
 ### Casting tolerance grade
 
 *Also: casting tolerance grades; DCTG; GCTG; RMAG; DCTG 15wt; machining allowance grade*
@@ -115,6 +133,15 @@ Main article: [Per-cavity, per-tool and per-site practice](../topics/first-artic
 A forum where CAD vendors test STEP translators and publish recommended practices on how to write data such as PMI into AP242 files. [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md) [Barnard Feeney et al. 2015](../sources/s/step-tolerancing-portrait_feeney_2015.md)
 
 Main article: [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
+
+### Central burst
+
+*Also: central bursts; central bursting; chevron crack; chevron cracks; 中心割れ*
+
+An internal crack on the axis of a drawn or extruded bar, invisible from outside.
+One paper treats it as a loss of uniqueness of the plastic flow and links it to dispersed voids and inclusions. [Moritoki 1990](../sources/c/central-bursting-drawing-extrusion_moritoki_1990.md)
+
+Main article: [Forging, rolling and extrusion defects](../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
 
 ### Centre of rotation
 
@@ -274,6 +301,15 @@ It needs no explicit point pairs, and has rigid, affine and non-rigid forms. [My
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Cold shut
+
+*Also: cold shuts; спай; riprese a freddo; flow-front weld*
+
+A seam in a casting where two metal streams met without fusing. (general definition)
+In one die-casting plant cold shuts made up 24 % of detected scrap and were the main cause of leak-test failures. [Chechukha & Sadokha 2023](../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md)
+
+Main article: [Casting defects](../topics/defects-by-material-and-process/casting-defects.md)
+
 ### Combined zone
 
 *Also: CZ; CZR; SZ; SIM; separate zones; simultaneous requirement*
@@ -370,6 +406,15 @@ Optical measurement of surface height by scanning a focused laser spot and keepi
 It gave the reference values for a battery-electrode reference object. [Yao et al. 2025](../sources/b/battery-electrode-misalignment-reference_yao_2025.md)
 
 Main article: [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
+
+### Conformal coating
+
+*Also: conformal coatings*
+
+A thin polymer layer applied over an electronic assembly to protect it. (general definition)
+Space and NASA standards treat bubbles or voids in it that bridge conductors, and coating in keep-out areas, as defects. [ECSS-Q-ST-70-61C](../sources/e/ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md) [NASA-STD-8739.1B](../sources/n/nasa-std-87391b-polymeric-application-electronics_nasa_2016.md)
+
+Main article: [Electronics assembly defects](../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 
 ### Conformal prediction
 
@@ -596,7 +641,7 @@ Main article: [Uncertainty in reports and result formats](../topics/report-forma
 
 ### Crack
 
-*Also: cracks; crack-like flaw; crack-like flaws; planar defect; planar defects; planar flaw*
+*Also: cracks; crack-like flaw; crack-like flaws; planar defect; planar defects; planar flaw; 割れ*
 
 A thin separation in the material, with little volume but large area. (general definition)
 NASA's flaw sizes for fracture-critical parts are framed around cracks [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md); CT is poor at cracks lying unfavourably to the beam. [Waller et al. 2014](../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md)
@@ -622,6 +667,24 @@ A characteristic singled out because its failure matters most; sectors define it
 - Supplier practice: a class of special characteristic marked on the drawing, beside significant ones. [Endress+Hauser Sicherheitstechnik 2016](../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md)
 
 Main article: [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
+
+### Critical defect
+
+*Also: critical defects; major defect; major defects; minor defect; minor defects; критический дефект; значительный дефект; малозначительный дефект*
+
+A defect classed by its consequence; critical, major and minor are the three classes. (general definition)
+A Belarusian die-casting paper uses this split beside explicit or hidden and correctable or not. [Chechukha & Sadokha 2023](../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md)
+
+Main article: [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+
+### Critical initial flaw size
+
+*Also: CIFS; critical flaw size; critical flaw sizes*
+
+The largest flaw a part may start service with, as found by fracture analysis. (general definition)
+NASA's additive-manufacturing rules expect it from fracture mechanics, with a demonstration part to show that inspection finds it. [Waller et al. 2014](../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md) [MSFC-STD-3716](../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md)
+
+Main article: [Defect criticality and fitness for purpose](../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
 
 ### Critical safety item
 

@@ -94,6 +94,7 @@ A dedicated ASME standard and several studies describe how such parts are define
 ## Referenced by
 
 - [Additive manufacturing data and build records](../report-formats/additive-manufacturing-data-records.md)
+- [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md)
 - [CAD and PMI inputs](README.md)
 - [CT standards for additive manufacturing](../ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 - [Glossary: R](../../glossary/r.md)

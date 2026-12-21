@@ -140,9 +140,11 @@ Learned segmentation in general is on [Learned segmentation](learned-segmentatio
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
 - [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
+- [Electronics assembly defects](../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: D](../glossary/d.md)

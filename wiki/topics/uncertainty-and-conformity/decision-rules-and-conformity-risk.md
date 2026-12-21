@@ -114,6 +114,7 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 ## Referenced by
 
 - [Comparing and combining measurement results](comparing-and-combining-results.md)
+- [Defect criticality and fitness for purpose](../defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: T](../../glossary/t.md)

@@ -36,4 +36,7 @@ ECSS-Q-ST-70-60C Rev.1 (30 April 2025). Space product assurance — Qualificatio
 ## Referenced by
 
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Electronics assembly defects](../../topics/defects-by-material-and-process/electronics-assembly-defects.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

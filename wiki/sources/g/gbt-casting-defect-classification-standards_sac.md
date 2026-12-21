@@ -33,5 +33,7 @@ Standardization Administration of China (SAC). Series entry: GB/T 5611-2017 é“¸é
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Glossary: I](../../glossary/i.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
 <!-- referenced-by:end -->

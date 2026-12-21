@@ -32,5 +32,7 @@ SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (D
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Forging, rolling and extrusion defects](../../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
 - [Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн](gost-defect-terminology-series_gost.md)
 <!-- referenced-by:end -->

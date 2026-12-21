@@ -39,4 +39,6 @@ ISO 17636-2:2022 (corrected version 2023-02) / EN ISO 17636-2:2022 Non-destructi
 - [ISO 17636-1:2022 — EN ISO 17636-1:2022 Non-destructive testing of welds — Radiographic testing — Part 1: X- and gamma-ray techniques with film](iso-17636-1-film-radiography-welds_iso_2022.md)
 - [ISO 19232-5:2018 — EN ISO 19232-5:2018 Non-destructive testing — Image quality of radiographs — Part 5: Determination of the image unsharpness and basic spatial resolution value using duplex wire-type image quality indicators](iso-19232-5-duplex-wire-unsharpness_iso_2018.md)
 - [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
+- [Welding and brazing imperfections](../../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

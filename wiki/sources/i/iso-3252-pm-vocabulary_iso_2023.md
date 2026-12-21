@@ -29,4 +29,6 @@ ISO 3252:2023 Powder metallurgy — Vocabulary (status: current; EN ISO 3252:202
 ## Referenced by
 
 - [Materials Standards for PM Structural Parts](../m/mpif-standard-35-pm-materials_mpif_2024.md)
+- [Powder metallurgy and sintering defects](../../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

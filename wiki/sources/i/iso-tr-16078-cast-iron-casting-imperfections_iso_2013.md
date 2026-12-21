@@ -33,6 +33,9 @@ ISO/TR 16078:2013 Cast irons — Classification and designation of casting imper
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
 - [Standardization Administration of China (SAC). Series entry: GB/T 5611-2017 铸造术语 (Foundry terminology); GB/T 41972-2022 铸铁件 铸造缺陷分类及命名 (Cast irons — Classificati](../g/gbt-casting-defect-classification-standards_sac.md)
 - [STN CSN 42 1240 casting defect classification](../s/stn-csn-42-1240-casting-defect-classification_unms_1965.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

@@ -33,4 +33,9 @@ IEC 61191-6:2010 Printed board assemblies — Part 6: Evaluation criteria for vo
 ## Referenced by
 
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Electronics assembly defects](../../topics/defects-by-material-and-process/electronics-assembly-defects.md)
+- [Glossary: S](../../glossary/s.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

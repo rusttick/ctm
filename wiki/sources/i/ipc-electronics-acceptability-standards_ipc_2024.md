@@ -31,6 +31,7 @@ IPC (Association Connecting Electronics Industries) standards on electronics wor
 
 - [3D X-ray CT for BGA/CGA Workmanship Defect Detection](../0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md)
 - [ECSS-Q-ST-70-60C — . Space product assurance — Qualification and procurement of printed circuit boards. ESA Requirements and Standards Section for ECSS.](../e/ecss-q-st-70-60c-pcb-qualification-procurement_ecss_2025.md)
+- [Electronics assembly defects](../../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 - [IEC 61191-6:2010 — Printed board assemblies — Part 6: Evaluation criteria for voids in soldered joints of BGA and LGA and measurement method](iec-61191-6-bga-lga-void-criteria_iec_2010.md)
 - [IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designation and t](ipc-electronics-data-exchange-traceability-standards_ipc.md)
 <!-- referenced-by:end -->

@@ -32,5 +32,11 @@ Meißner, J. (2011). Sichtprüfung von Schweißverbindungen und deren fachgerech
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: U](../../glossary/u.md)
 - [JIS Z 3001-4:2013 — 溶接用語－第4部：溶接不完全部 (Welding and allied processes — Vocabulary — Part 4: Imperfections in welding); drafted by JWES; revised 2013-07-22](../j/jis-z-3001-4-welding-imperfections_jsa_2013.md)
+- [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Welding and brazing imperfections](../../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

@@ -132,6 +132,15 @@ Slow movement of the focal spot and the manipulator during a scan as the system 
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
+### Thermal spraying
+
+*Also: thermal spray; thermally sprayed coating; sprayed coating*
+
+Making a coating by spraying molten or softened particles onto a surface. (general definition)
+ISO 14917 classes the processes by spray material, kind of operation and energy carrier; no readable defect classification of sprayed coatings was found. [ISO 14917:2017](../sources/i/iso-14917-thermal-spray-terminology_iso_2017.md)
+
+Main article: [Glass, ceramic and coating defects](../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
+
 ### Three-sphere method
 
 *Also: three-sphere self-calibration; 三球法*

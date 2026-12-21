@@ -32,5 +32,9 @@ NASA-STD-8739.4A Change 4 (approved 2016-06-30). Workmanship Standard for Crimpi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Batteries, mechanical assemblies and foams](../../topics/defects-by-material-and-process/batteries-assemblies-and-foams.md)
+- [Electronics assembly defects](../../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 - [NASA-STD-8739.1B — Change 2](nasa-std-87391b-polymeric-application-electronics_nasa_2016.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
+- [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

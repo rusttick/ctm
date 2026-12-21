@@ -30,4 +30,5 @@ ISO 17636-1:2022 / EN ISO 17636-1:2022 Non-destructive testing of welds — Radi
 
 - [ISO 17636-2:2022 — EN ISO 17636-2:2022 Non-destructive testing of welds — Radiographic testing — Part 2: X- and gamma-ray techniques with digital detectors](iso-17636-2-digital-radiography-welds_iso_2022.md)
 - [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Welding and brazing imperfections](../../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

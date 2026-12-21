@@ -31,5 +31,10 @@ Shimoda, H. (1972). 鋳鍛鋼製品の欠陥について (On defects in cast and
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
 - [EN 10228-1:2016 — Non-destructive testing of steel forgings — Part 1: Magnetic particle inspection; EN 10228-3:2016 Part 3: Ultrasonic testing of ferritic or martensitic steel forgings](../e/en-10228-steel-forgings-ndt_cen_2016.md)
+- [Forging, rolling and extrusion defects](../../topics/defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: S](../../glossary/s.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

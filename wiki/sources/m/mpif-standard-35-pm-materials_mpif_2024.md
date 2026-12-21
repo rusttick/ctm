@@ -28,4 +28,5 @@ MPIF Standard 35-SP (2024 edition). Materials Standards for PM Structural Parts.
 ## Referenced by
 
 - [ISO 3252:2023 — Powder metallurgy — Vocabulary](../i/iso-3252-pm-vocabulary_iso_2023.md)
+- [Powder metallurgy and sintering defects](../../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 <!-- referenced-by:end -->

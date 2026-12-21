@@ -25,5 +25,8 @@ ISO 8785:1998 Geometrical Product Specifications (GPS) — Surface imperfections
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: S](../../glossary/s.md)
 - [SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/](../g/gbt-other-process-defect-standards_sac.md)
+- [Sheet forming and machining defects](../../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

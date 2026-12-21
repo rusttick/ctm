@@ -112,6 +112,24 @@ A densitometry report gives corrections for paralysable and non-paralysable dete
 
 Main article: [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 
+### Debinding
+
+*Also: 脱脂; 脱バインダ; thermal debinding; solvent debinding; catalytic debinding; binder removal*
+
+Removing the binder from a moulded powder part before sintering. (general definition)
+It is named as one of the most critical steps of powder injection moulding; removing binder too fast causes cracks, blisters and bloating. [González-Gutiérrez et al. 2012](../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md) [Arakawa & Ohashi 1997](../sources/d/debinding-powder-compacts-xct_arakawa_1997.md)
+
+Main article: [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
+
+### Debonding
+
+*Also: fibre–matrix debonding; interfacial separation; 界面はく離*
+
+Loss of adhesion at an interface, between fibre and matrix or between rubber and metal. (general definition)
+A review counts it among interface-related composite defects; in bonded rubber parts it stems from poor surface treatment of the metal. [Ashebir et al. 2024](../sources/m/mex-frtp-multiscale-defects-detection_ashebir_2024.md) [Mizumoto 2009](../sources/r/rubber-mould-forming-troubles_mizumoto_2009.md)
+
+Main article: [Composite defects](../topics/defects-by-material-and-process/composite-defects.md)
+
 ### Decision rule
 
 *Also: decision rules; regola decisionale; Entscheidungsregel; règle de décision; rozhodovací pravidlo; правило принятия решения; 判定规则; 判定ルール; 의사결정 규칙; zasada podejmowania decyzji; regla de decisión*
@@ -166,6 +184,17 @@ NIST used it with photolithography to make silicon flaw phantoms with holes down
 
 Main article: [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
 
+### Defect
+
+*Also: defects; Fehler; дефект; 缺陷; vada; wada; chyba; défaut; Fehlerbild; defect pattern*
+
+A deviation that matters; sources draw the line in different places.
+- ISO weld classification and its German edition: an imperfection that is not acceptable. [VDI 3405 Blatt 2.8](../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md)
+- Casting practice: any deviation from the applicable documents, then sorted by consequence, visibility and repair. [Jakubec 2015](../sources/s/steel-casting-defects-classification_jakubec_2015.md) [Chechukha & Sadokha 2023](../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md)
+- Battery-electrode thesis: a defect pattern (Fehlerbild), defined against the required quality characteristics. [Günther 2023](../sources/c/calendering-li-ion-electrode-defects_guenther_2023.md)
+
+Main article: [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+
 ### Definitional uncertainty
 
 *Also: incertidumbre definicional*
@@ -202,7 +231,7 @@ Main article: [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-an
 
 ### Delamination
 
-*Also: delaminations; disbond; disbonds*
+*Also: delaminations; disbond; disbonds; Schichtablösung*
 
 Separation between layers of a laminate, coating or layered part. (general definition)
 NASA-STD-5009C counts delaminations and disbonds among simulated induced flaws [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md); a defect catalogue for laser powder-bed fusion lists delamination as a structural defect. [VDI 3405 Blatt 2.8](../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md)
@@ -216,6 +245,15 @@ Main article: [Defects by material and process](../topics/defects-by-material-an
 Reducing random noise in an image or volume while keeping its structures. (general definition)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Density gradient
+
+*Also: density gradients; density distribution; density non-uniformity; 密度分布*
+
+An uneven distribution of density through a part, as in pressed powder compacts. (general definition)
+It was measured by CT in compacts, using the correlation between CT values and density. [Ohashi & Arakawa 1995](../sources/d/density-distribution-powder-compacts-xct_ohashi_1995.md)
+
+Main article: [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 
 ### Density resolution
 
@@ -347,6 +385,15 @@ A rotation of the detector away from its ideal orientation, about any of its thr
 Tilt towards the rotation axis is poorly determined from projections alone. [Graetz (Dittmann) 2021](../sources/c/cone-beam-autocalibration-vector-geometry_graetz_2021.md) [Ferrucci et al. 2015](../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md)
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### Detrimental defect
+
+*Also: detrimental defects*
+
+A defect that NASA's additive-manufacturing standard requires as-built material to be free of, shown on cross-sections.
+A defect may count as detrimental because it shows poor process control, even when its effect on properties cannot be measured. [NASA-STD-6030](../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md)
+
+Main article: [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 
 ### Dice score
 
@@ -501,6 +548,15 @@ An iterative reconstruction algorithm that builds the image pixel by pixel from 
 Combined with a model of cone-beam artefacts, it removed the grey-value fall-off along the axis of a circular scan. [Magkos et al. 2021](../sources/c/cone-beam-artefacts-directt_magkos_2021.md)
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+
+### Discontinuity
+
+*Also: discontinuities; несплошность; nieciągłość; necelistvosti; Ungänze; porušení souvislosti*
+
+An interruption in the material of a part, such as a crack, pore or lap. (general definition)
+NDT terminology standards fix it against indication and defect; their definitions were not visible. [EN 1330-2:1998](../sources/e/en-1330-2-ndt-common-terms_cen_1998.md)
+
+Main article: [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 
 ### Discretisation uncertainty
 

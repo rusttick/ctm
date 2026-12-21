@@ -32,6 +32,9 @@ ASTM reference-radiograph and digital-reference-image family for castings other 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
+- [Glossary: R](../../glossary/r.md)
 - [ISO 4628 — series, Paints and varnishes — Evaluation of degradation of coatings — Designation of quantity and size of defects, and of intensity of uniform changes in appearance: Part 1:2016 general introduction and designation system; Part 2:2016 …](../i/iso-4628-coating-defect-designation_iso_2016.md)
 - [MSS SP-55-2011 — Quality Standard for Steel Castings for Valves, Flanges, Fittings, and Other Piping Components — Visual Method for Evaluation of Surface Irregularities](../m/mss-sp-55-steel-castings-visual-surface-irregularities_mss_2011.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->

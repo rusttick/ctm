@@ -28,5 +28,6 @@ ISO 14923:2003 Thermal spraying — Characterization and testing of thermally sp
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glass, ceramic and coating defects](../../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
 - [ISO 14917:2017 — Thermal spraying — Terminology, classification](iso-14917-thermal-spray-terminology_iso_2017.md)
 <!-- referenced-by:end -->

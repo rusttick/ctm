@@ -114,4 +114,5 @@ Method-specific items follow; for radiography the standard defers to the documen
 - [NDT standards for CT systems](../ct-standards-and-verification/ndt-ct-standards.md)
 - [Record and document requirements by sector](sector-record-requirements.md)
 - [Report and output formats](README.md)
+- [Welding and brazing imperfections](../defects-by-material-and-process/welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

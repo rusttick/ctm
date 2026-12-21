@@ -136,5 +136,6 @@ ISO 1101 is the base grammar, with companion standards for profiles, patterns, m
 - [Glossary: U](../../glossary/u.md)
 - [Glossary: V](../../glossary/v.md)
 - [Legacy editions on old drawings](legacy-tolerancing-editions.md)
+- [Sheet forming and machining defects](../defects-by-material-and-process/sheet-forming-and-machining-defects.md)
 - [Tolerancing: GD&T and GPS](README.md)
 <!-- referenced-by:end -->

@@ -32,5 +32,7 @@ SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
 - [MSS SP-55-2011 — Quality Standard for Steel Castings for Valves, Flanges, Fittings, and Other Piping Components — Visual Method for Evaluation of Surface Irregularities](../m/mss-sp-55-steel-castings-visual-surface-irregularities_mss_2011.md)
+- [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 <!-- referenced-by:end -->
