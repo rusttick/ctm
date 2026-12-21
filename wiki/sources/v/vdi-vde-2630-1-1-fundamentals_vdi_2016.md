@@ -34,5 +34,6 @@ VDI/VDE 2630 Blatt 1.1:2016-11 Computertomografie in der dimensionellen Messtech
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [CT vocabulary standards](../../topics/ct-standards-and-verification/ct-vocabulary-standards.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

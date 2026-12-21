@@ -37,5 +37,7 @@ Guo, Z.; Ni, P.; Cao, Y.; Qi, Z.; Qiao, R. (2015). 工业CT系统空间分辨率
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: L](../../glossary/l.md)
+- [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 <!-- referenced-by:end -->

@@ -22,5 +22,5 @@ ASTM E1935-97(2019) Standard Test Method for Calibrating and Measuring CT Densit
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

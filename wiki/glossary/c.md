@@ -12,7 +12,7 @@ Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 
 ### Calibrated workpiece
 
-*Also: calibrated workpieces; calibrated test piece*
+*Also: calibrated workpieces; calibrated test piece; kalibriertes Werkstück*
 
 A part, or one like it, whose dimensions were measured with a smaller uncertainty on another instrument, so that CT results on it can be compared with known values. (general definition)
 ISO 15530-3 uses calibrated workpieces of similar size and geometry to find the uncertainty of a measuring task. [ISO 15530-3:2011](../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md)
@@ -54,6 +54,15 @@ The sequence of calibrations from a reference, such as the realisation of an SI 
 The VIM defines the traceability chain beside metrological traceability. [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
 
 Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
+
+### Calibration specification
+
+*Also: calibration specifications; JJF; 校准规范*
+
+In China, a national or local metrological technical specification (JJF) for calibrating a kind of instrument. (general definition)
+None was found for dimensional CT; papers state that its absence makes CT results hard to trace. [Zhan & Yao 2024](../sources/i/industrial-ct-dimensional-calibration-method_zhan_2024.md) [Li et al. 2021](../sources/i/industrial-ct-dimensional-uncertainty-evaluation_li_2021.md)
+
+Main article: [National CT standards and practice](../topics/ct-standards-and-verification/national-ct-standards.md)
 
 ### Canny edge detector
 
@@ -390,7 +399,7 @@ Main article: [CT data formats and metadata](../topics/ct-data-formats/README.md
 
 ### Contrast-detail diagram
 
-*Also: CDD; contrast discrimination function*
+*Also: CDD; contrast discrimination function; CDF; диаграмма контраст-детализация*
 
 A curve giving, for each detail size, the smallest contrast at which the detail can still be seen.
 For CT it is computed from the contrast discrimination function and the modulation transfer function; it underlies a numerical detail detection sensitivity. [Obaton et al. 2025](../sources/i/image-quality-ct-standardisation_obaton_2025.md)
@@ -436,6 +445,15 @@ In this wiki such networks reduce artefacts, estimate scatter or act as a prior 
 *Also: CMM*
 
 A machine that measures the coordinates of points on a part, usually by touching it with a probe; CT results are often checked against CMM measurements (general definition).
+
+### Coordinate measuring system
+
+*Also: CMS; CMSs; coordinate measuring systems; 座標測定システム*
+
+A system that measures the coordinates of points on a workpiece and evaluates dimensions from them, whatever its sensor. (general definition)
+The ISO 10360 series tests such systems; its CT draft and the Japanese CT standard treat a CT system used for dimensions as one. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md) [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
+
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 
 ### Copy exactly
 
@@ -541,6 +559,15 @@ Main article: [Authority conformity inspection and government first article test
 Selecting an annotation in a model highlights the faces it applies to, and the other way round. [Cheney & Fischer 2015c](../sources/p/pmi-modeling-capability-ctc-verification_cheney_2015.md)
 
 Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
+
+### CT system qualification
+
+*Also: qualification of a CT system; CT qualification; Qualifizierung; qualification of a CT test procedure*
+
+Showing that a CT system, or a CT test procedure for defects or dimensions, performs well enough for a given task.
+ISO 15708-4 gives guidance with an overall system check and component checks. [ISO 15708-4:2025](../sources/i/iso-15708-4-qualification-preview_iso_2025.md)
+
+Main article: [NDT standards for CT systems](../topics/ct-standards-and-verification/ndt-ct-standards.md)
 
 ### Cupping
 

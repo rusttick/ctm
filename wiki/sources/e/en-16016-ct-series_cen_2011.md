@@ -28,5 +28,7 @@ EN 16016-1/-2/-3/-4:2011 Non destructive testing — Radiation methods — Compu
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [CT vocabulary standards](../../topics/ct-standards-and-verification/ct-vocabulary-standards.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

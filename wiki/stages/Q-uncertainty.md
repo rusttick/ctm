@@ -185,6 +185,7 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 
 - [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md)
+- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md)
@@ -199,8 +200,10 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Results data model (stage S)](S-results-data-model.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Simulation-based uncertainty](simulation-based-uncertainty.md)
+- [Task-specific uncertainty and test-process suitability for CT](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 - [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+- [The VDI/VDE 2630 guideline series](../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Uncertainty in reports and result formats](../topics/report-formats/uncertainty-in-report-formats.md)
 - [Uncertainty of a registration](registration-uncertainty.md)

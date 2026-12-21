@@ -125,6 +125,7 @@ The research overview records terms that mean different things in different area
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CT vocabulary standards](../ct-standards-and-verification/ct-vocabulary-standards.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: M](../../glossary/m.md)
@@ -132,6 +133,7 @@ The research overview records terms that mean different things in different area
 - [Glossary: T](../../glossary/t.md)
 - [Measurement uncertainty and conformity](README.md)
 - [National adoptions and guidance on uncertainty and conformity](national-uncertainty-and-conformity-guidance.md)
+- [Task-specific uncertainty and test-process suitability for CT](../ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [The GUM and measurement models](gum-and-measurement-models.md)
 - [Traceability and the calibration hierarchy](traceability-and-calibration-hierarchy.md)
 - [Uncertainty beyond measured values: detection, examination and learned stages](detection-examination-and-learned-stages.md)

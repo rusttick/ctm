@@ -116,6 +116,7 @@ Metrology has formal rules for this from international [key comparisons](../../g
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CT interlaboratory comparisons](../ct-standards-and-verification/ct-interlaboratory-comparisons.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: K](../../glossary/k.md)
@@ -123,5 +124,6 @@ Metrology has formal rules for this from international [key comparisons](../../g
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)
+- [Proficiency testing and the scoring of comparisons](../ct-standards-and-verification/proficiency-testing-and-scoring.md)
 - [Traceability and the calibration hierarchy](traceability-and-calibration-hierarchy.md)
 <!-- referenced-by:end -->

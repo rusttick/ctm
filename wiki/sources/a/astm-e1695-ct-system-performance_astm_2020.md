@@ -24,5 +24,5 @@ ASTM E1695-20e1 Standard Test Method for Measurement of Computed Tomography (CT)
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

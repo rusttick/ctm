@@ -34,5 +34,7 @@ Xiao, P.; Zhang, Z. (2023). 工业CT无损检测国内外标准对比 [Compariso
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

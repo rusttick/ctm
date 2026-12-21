@@ -95,6 +95,7 @@ A dedicated ASME standard and several studies describe how such parts are define
 
 - [Additive manufacturing data and build records](../report-formats/additive-manufacturing-data-records.md)
 - [CAD and PMI inputs](README.md)
+- [CT standards for additive manufacturing](../ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 - [Glossary: R](../../glossary/r.md)
 - [Standards for authoring and delivering model-based definitions](mbd-practice-standards.md)
 - [Tessellated nominals and tolerances on meshes](tessellated-nominals.md)

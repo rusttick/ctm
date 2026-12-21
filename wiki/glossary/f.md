@@ -20,6 +20,15 @@ A network of CT users works on persistent identifiers and metadata standards to 
 
 Main article: [Archiving CT data](../topics/ct-data-formats/ct-data-archival.md)
 
+### Fan beam
+
+*Also: fan-beam; fan-beam CT; fan beam CT*
+
+A scan geometry in which X-rays form a thin flat fan onto a line detector, so each projection covers one slice. (general definition)
+The ISO CT draft covers axial fan-beam and cone-beam scans and helical scans. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
+
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
+
 ### Fatigue
 
 *Also: fatigue life; fatigue strength; high-cycle fatigue; HCF; cyclic strength*

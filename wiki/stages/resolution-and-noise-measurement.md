@@ -125,6 +125,7 @@ These figures describe the data that surface determination works on, and simulat
 - [Glossary: N](../glossary/n.md)
 - [Glossary: P](../glossary/p.md)
 - [Glossary: S](../glossary/s.md)
+- [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 <!-- referenced-by:end -->

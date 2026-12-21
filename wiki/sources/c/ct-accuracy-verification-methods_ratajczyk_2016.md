@@ -39,5 +39,8 @@ Ratajczyk, E.; Kowaluk, T. (2016). Metody sprawdzania dokładności przemysłowy
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 - [Wzorce do badania dokładności przemysłowych tomografów komputerowych i przykłady ich zastosowania [Gauges for accuracy tests of industrial CT scanners and examples of their application]](ct-accuracy-test-gauges_kowaluk_2015.md)
 <!-- referenced-by:end -->

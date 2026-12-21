@@ -97,6 +97,15 @@ For metallic products EN 10204 defines types 2.1, 2.2, 3.1 and 3.2, from a decla
 
 Main article: [Material certificates and product inspection documents](../topics/report-formats/material-inspection-documents.md)
 
+### Material class
+
+*Also: material classes; material class j*
+
+In CT acceptance tests, a group of materials for which the maker states separate error limits: plastic, aluminium and steel.
+The ISO draft pairs each class with a rated maximum penetration length. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md) [ASME B89.4.23-2020](../sources/a/asme-b89-4-23-xct-performance-evaluation_asme_2020.md)
+
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
+
 ### Material fraction field
 
 *Also: fraction field; label field*
@@ -105,6 +114,15 @@ A way to store a multi-material volume in which each voxel holds the share of ea
 In a label field, by contrast, each voxel names one material. [Fayolle et al. 2021](../sources/m/multi-material-volumes-modeling_fayolle_2021.md)
 
 Main article: [Multi-material interfaces](../stages/multi-material-interfaces.md)
+
+### Maximum detectable steel thickness
+
+*Also: 最大可检测钢厚度; steel-equivalent thickness*
+
+A Chinese CT performance measure: under set resolution conditions, the outer diameter of a phantom disc at a defined threshold. [GB/T CT standards (2011–2021)](../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md)
+Chinese accreditation practice lists it among the regular checks. [Ni et al. 2021](../sources/i/industrial-ct-laboratory-accreditation-cnas_ni_2021.md)
+
+Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 
 ### Maximum entropy principle
 
@@ -273,6 +291,15 @@ A non-negative parameter that describes the spread of the values that can reason
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 
+### Measurement volume
+
+*Also: measuring volume; measurement volumes; V1; V2*
+
+The region in which a CT system can measure in one set-up. (general definition)
+The ISO CT draft lets makers state a minimum and a maximum measurement volume, tied to two magnifications. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
+
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
+
 ### Medial axis
 
 *Also: medial axis transform; medial axis transformation; MAT; skeleton*
@@ -375,6 +402,14 @@ A fast approximation of a slow simulator, fitted to a limited number of its runs
 Polynomial-chaos and kriging metamodels cut the simulator runs needed for model-assisted POD and give confidence bands. [Le Gratiet et al. 2016](../sources/m/model-assisted-pod-metamodel-methodology_le-gratiet_2016.md)
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
+
+### Method performance study
+
+*Also: method performance studies; collaborative study; collaborative studies*
+
+An interlaboratory study in which all participants use one method under validation; it presumes competence and gives no per-laboratory performance. [Eurachem leaflet on ILCs (2024)](../sources/i/ilcs-other-than-pt-leaflet_eurachem_2024.md)
+
+Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 
 ### Method uncertainty
 
@@ -514,7 +549,7 @@ Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing
 
 ### Modulation transfer function
 
-*Also: MTF; MTF-10; MTF-50; MTF10; MTF50*
+*Also: MTF; MTF-10; MTF-50; MTF10; MTF50; ФПМ*
 
 A curve that shows how much contrast an imaging system keeps at each spatial frequency; it is computed as the Fourier transform of the line spread function.
 MTF-10 and MTF-50 are the points where it falls to 10 % and 50 %. [Shan et al. 2026](../sources/n/non-uniform-spatial-resolution-xct-mtf_shan_2026.md)

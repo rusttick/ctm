@@ -167,6 +167,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 ## Referenced by
 
 - [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
+- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: C](../glossary/c.md)
@@ -179,6 +180,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Measuring resolution and noise](resolution-and-noise-measurement.md)
 - [Multi-material interfaces](multi-material-interfaces.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
+- [Operator choices in CT performance tests](../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Surface representation (stage K)](K-surface-representation.md)

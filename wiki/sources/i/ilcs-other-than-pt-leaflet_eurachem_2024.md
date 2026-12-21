@@ -32,5 +32,6 @@ Eurachem EEE-PT working group (2024). Interlaboratory comparisons other than pro
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Proficiency testing and the scoring of comparisons](../../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 <!-- referenced-by:end -->

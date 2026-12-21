@@ -147,5 +147,7 @@ The geometrical product specification (GPS) standards, German and US guidelines 
 - [Measurement uncertainty and conformity](README.md)
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)
 - [Simulation, virtual instruments and software validation](simulation-and-virtual-experiments.md)
+- [Task-specific uncertainty and test-process suitability for CT](../ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [The GUM and measurement models](gum-and-measurement-models.md)
+- [The VDI/VDE 2630 guideline series](../ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

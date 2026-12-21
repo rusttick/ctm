@@ -35,4 +35,6 @@ VDI/VDE 2617 Blatt 7:2008-09 Genauigkeit von Koordinatenmessgeräten — Kenngr�
 
 - [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 - [Simulation, virtual instruments and software validation](../../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
+- [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

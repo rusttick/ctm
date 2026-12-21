@@ -134,6 +134,7 @@ The Italian accreditation body published its reading with anonymised assessment 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accreditation of CT laboratories](../ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: L](../../glossary/l.md)

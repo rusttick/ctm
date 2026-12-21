@@ -41,5 +41,6 @@ NITE IAJapan (2026). URP33-03 IAJapan 技能試験及び/又は技能試験以�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Accreditation of CT laboratories](../../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 <!-- referenced-by:end -->

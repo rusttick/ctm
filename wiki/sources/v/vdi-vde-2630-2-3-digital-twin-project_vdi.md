@@ -32,7 +32,10 @@ VDI/VDE 2630 Blatt 2.3 (project) Bestimmung der Messunsicherheit durch Simulatio
 
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [Glossary: D](../../glossary/d.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
+- [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 - [VDI/VDE 2630 Blatt 2.2 — Entwurf:2026-01 Bestimmung der Messunsicherheit durch Simulation — Basisqualifizierung von Software zur Durchstrahlungssimulation / Determination of measurement uncertainty by simulation — Basic qualification of software for radiation …](vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md)
 <!-- referenced-by:end -->

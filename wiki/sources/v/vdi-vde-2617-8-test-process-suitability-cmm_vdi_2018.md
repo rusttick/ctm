@@ -28,4 +28,6 @@ VDI/VDE 2617 Blatt 8:2018-10 Genauigkeit von Koordinatenmessgeräten — Kenngr�
 ## Referenced by
 
 - [Measurement system analysis and capability](../../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
+- [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

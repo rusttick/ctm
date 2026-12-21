@@ -38,7 +38,7 @@ Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-an
 
 ### Task-specific uncertainty
 
-*Also: task-specific measurement uncertainty; タスク固有の不確かさ*
+*Also: task-specific measurement uncertainty; タスク固有の不確かさ; aufgabenspezifische Messunsicherheit*
 
 The uncertainty of one particular measurement (one feature of one part, measured by one procedure), as opposed to a general accuracy figure for the instrument. (general definition)
 For CT the guideline VDI/VDE 2630-2.1 determines it with calibrated workpieces. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
@@ -99,7 +99,7 @@ Main article: [Statements of conformity and guard bands in practice](../topics/u
 
 ### Test-process suitability
 
-*Also: test process suitability; Prüfprozesseignung; suitability ratio*
+*Also: test process suitability; Prüfprozesseignung; suitability ratio; g_PP; G_PP*
 
 Whether a measurement process is good enough for a given tolerance, judged by comparing its uncertainty with the tolerance.
 The CT guideline VDI/VDE 2630-2.1 states it as a ratio compared with a limit. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)

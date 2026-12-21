@@ -123,6 +123,8 @@ Legal metrology and the GPS equipment standards apply the same ideas to a relate
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acceptance and reverification test documents for CT](../ct-standards-and-verification/ct-acceptance-test-documents.md)
+- [Accreditation of CT laboratories](../ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 - [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: N](../../glossary/n.md)

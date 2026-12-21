@@ -11,6 +11,15 @@ It scores a composite segmentation and, as one minus its value, serves as the di
 
 Main article: [Learned segmentation](../stages/learned-segmentation.md)
 
+### JCSS
+
+*Also: Japan Calibration Service System*
+
+Japan's accreditation scheme for calibration laboratories, run by the accreditation centre of NITE.
+CT measuring systems fall within its coordinate-measuring-machine category. [JCSS guidance JCT20113](../sources/j/jcss-technical-guidance-cmm-jct20113_nite_2026.md)
+
+Main article: [Accreditation of CT laboratories](../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
+
 ### Jet fitting
 
 *Also: weighted jet fitting; jet*
@@ -19,6 +28,14 @@ Fitting a low-order polynomial surface to the neighbours of a point to estimate 
 One method learns a weight per neighbouring point with a network and fits by weighted least squares. [Ben-Shabat & Gould 2020](../sources/d/deepfit-surface-fitting-weighted-least-squares_ben-shabat_2020.md)
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### JIMA chart
+
+*Also: JIMA resolution chart; JIMA-C006-R; JIMA mask*
+
+A plate with line-pair sets of 0.4–15 µm, the common check of spatial resolution; it is a 2D radiographic test. [Zwanenburg et al. 2026](../sources/x/xct-spatial-resolution-verification-objects_zwanenburg_2026.md)
+
+Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 
 ### Joint reconstruction
 

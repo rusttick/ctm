@@ -22,5 +22,5 @@ ASTM E1814-25 Standard Practice for Computed Tomographic (CT) Examination of Cas
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

@@ -38,5 +38,8 @@ Kowaluk, T.; Ratajczyk, E. (2015). Wzorce do badania dokładności przemysłowyc
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: G](../../glossary/g.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

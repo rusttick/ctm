@@ -45,6 +45,7 @@ JCGM (2008). Evaluation of measurement data — Supplement 1 to the GUM — Prop
 - [Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue records seen through sea](../r/russian-interstate-gum-family_rst.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](../../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
+- [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 - [VDI/VDE 2630 Blatt 2.2 — Entwurf:2026-01 Bestimmung der Messunsicherheit durch Simulation — Basisqualifizierung von Software zur Durchstrahlungssimulation / Determination of measurement uncertainty by simulation — Basic qualification of software for radiation …](../v/vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md)
 <!-- referenced-by:end -->

@@ -37,7 +37,11 @@ VDI/VDE 2630 Blatt 1.3:2011-12 = VDI/VDE 2617 Blatt 13:2011-12 Leitfaden zur Anw
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acceptance and reverification test documents for CT](../../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [Metody sprawdzania dokładności przemysłowych tomografów komputerowych [Methods of accuracy verification of industrial CT scanners]](../c/ct-accuracy-verification-methods_ratajczyk_2016.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

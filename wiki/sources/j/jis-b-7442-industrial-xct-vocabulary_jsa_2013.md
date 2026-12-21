@@ -32,5 +32,6 @@ JIS B 7442:2013 産業用X線CT装置－用語 / Industrial X-ray CT systems —
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [CT vocabulary standards](../../topics/ct-standards-and-verification/ct-vocabulary-standards.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 <!-- referenced-by:end -->

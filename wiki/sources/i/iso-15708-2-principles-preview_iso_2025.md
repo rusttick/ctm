@@ -35,4 +35,6 @@ ISO 15708-2:2025 Non-destructive testing — Radiation methods for computed tomo
 ## Referenced by
 
 - [Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样](../g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

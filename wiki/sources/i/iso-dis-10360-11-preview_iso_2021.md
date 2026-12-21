@@ -61,13 +61,20 @@ ISO/DIS 10360-11:2021 Geometrical product specifications (GPS) — Acceptance an
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acceptance and reverification test documents for CT](../../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: H](../../glossary/h.md)
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: O](../../glossary/o.md)
 - [Glossary: P](../../glossary/p.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [JIS B 7440-11:2024 — 製品の幾何特性仕様（GPS）－座標測定システム（CMS）の受入検査及び定期検査－第11部：X線CTの原理を用いた座標測定システム / Geometrical product specifications (GPS) — Acceptance and reverification tests for coordinate measuring systems (CMS) — Part 11: CMSs using the principle of X-ray computed …](../j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
 - [Metody sprawdzania dokładności przemysłowych tomografów komputerowych [Methods of accuracy verification of industrial CT scanners]](../c/ct-accuracy-verification-methods_ratajczyk_2016.md)
+- [Operator choices in CT performance tests](../../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
 - [Registration (stage L)](../../stages/L-registration.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)

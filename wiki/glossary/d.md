@@ -201,6 +201,15 @@ Reducing random noise in an image or volume while keeping its structures. (gener
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Density resolution
+
+*Also: contrast resolution; 密度分辨力; 密度分辨率; 濃度分解能; コントラスト分解能*
+
+The smallest difference in CT value that can still be told from the background, given the noise, as a Japanese vocabulary defines it. [Matsuzaki 2022](../sources/x/xct-measurement-performance_matsuzaki_2022.md)
+ISO 15708-4 and Chinese phantoms test it. [ISO 15708-4:2025](../sources/i/iso-15708-4-qualification-preview_iso_2025.md) [GB/T industrial CT series](../sources/g/gb-t-industrial-ct-series_sac_2012.md)
+
+Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+
 ### Derivative model
 
 *Also: derivative; derivatives; derivative file; derivative files; derivative models; master model; master and derivative*
@@ -277,6 +286,15 @@ Main article: [Probability of detection](../stages/probability-of-detection.md)
 The uncertainty of whether a discontinuity was detected, as against the uncertainty of a measured value; it is expressed by probability of detection and false calls. [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md)
 
 Main article: [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
+
+### Detective quantum efficiency
+
+*Also: DQE*
+
+How well a detector passes on the signal-to-noise ratio of the incoming X-rays, as a function of spatial frequency. (general definition)
+A European project uses it to evaluate detail sensitivity in CT. [SensMonCT II consortium 2026](../sources/s/sensmonct2-publishable-summary_euramet_2026.md)
+
+Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 
 ### Detector lag
 
@@ -408,7 +426,7 @@ Main article: [Digital and model-based first article inspection](../topics/first
 
 ### Digital twin
 
-*Also: digital twins; digital replica; digital replicas; virtual reference sample*
+*Also: digital twins; digital replica; digital replicas; virtual reference sample; digitale Nachbildung*
 
 A simulation model of a specific object or measuring system, detailed enough that its simulated results can stand in for real ones. (general definition)
 A planned CT guideline is to test whether the digital replica of a measurement gives results compatible with the real one. [VDI/VDE 2630-2.3 (project)](../sources/v/vdi-vde-2630-2-3-digital-twin-project_vdi.md)

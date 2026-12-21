@@ -12,7 +12,7 @@ Main article: [Decision rules and the risk of wrong decisions](../topics/uncerta
 
 ### Acceptance test
 
-*Also: acceptance tests; acceptance testing*
+*Also: acceptance tests; acceptance testing; Annahmeprüfung; 受入検査*
 
 A test, made when a measuring system is installed, that checks it meets its maker's stated limits for each tested characteristic.
 The Japanese CT standard pairs it with reverification tests, which the user repeats periodically. [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
@@ -21,7 +21,7 @@ Main article: [CT standards and performance verification](../topics/ct-standards
 
 ### Accreditation
 
-*Also: accredited; accreditation body; accreditation bodies; national accreditation body; accreditation mark; accreditation symbol; marchio ACCREDIA*
+*Also: accredited; accreditation body; accreditation bodies; national accreditation body; accreditation mark; accreditation symbol; marchio ACCREDIA; laboratory accreditation; 实验室认可*
 
 Formal recognition by an authorised body that a laboratory or inspection body is competent to carry out stated tasks. (general definition)
 Accredited reports follow set content rules, and the accreditation body decides when its mark may appear on them. [Scognamiglio 2024](../sources/t/test-report-requirements-findings_accredia_2024.md) [ILAC-P15](../sources/i/ilac-p15-iso17020-application_ilac_2020.md)
@@ -188,6 +188,14 @@ On metal additive samples it disagreed with CT, partly because pores open to the
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
+### Area of technical competence
+
+*Also: areas of technical competence*
+
+In accreditation, at least one measurement process, characteristic and product that belong together; a laboratory plans its proficiency-testing participation by such areas. [EA-4/18 G:2021](../sources/l/level-frequency-pt-participation_ea_2021.md)
+
+Main article: [Accreditation of CT laboratories](../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
+
 ### Area porosity
 
 *Also: Flächenporosität; 2D porosity; pore content in % of area*
@@ -223,6 +231,14 @@ A standard digital description of an industrial asset, made of submodels for dif
 One submodel template holds quality-control data for machining: feature definitions with tolerances and, per measurement, the actual value and an in- or out-of-specification result. [IDTA 02049](../sources/i/idta-02049-quality-control-machining_idta_2025.md)
 
 Main article: [Formats for result records](../stages/result-record-formats.md)
+
+### Assigned value
+
+*Also: assigned values; x_pt*
+
+The value against which participants' results are judged in a proficiency test, for example a certified value, a reference laboratory's value or a robust consensus of participants. [Eurachem PT guide (2021)](../sources/s/selection-use-interpretation-pt-schemes_brookman_2021.md) [ISO/IEC 17043:2023](../sources/i/iso-iec-17043-proficiency-testing-providers_iso_2023.md)
+
+Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 
 ### Attenuation coefficient
 

@@ -53,4 +53,6 @@ Muralikrishnan, B.; Shilling, M.; Lee, V. (2021). ASME B89.4.23 performance eval
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [Development of dimensional X-ray computed tomography](../d/dimensional-xct-development_fujimoto_2015.md)
 - [Glossary: B](../../glossary/b.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 <!-- referenced-by:end -->

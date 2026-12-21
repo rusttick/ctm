@@ -286,7 +286,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 14. Topic: CT data formats and metadata (13 pages, 52 glossary entries)
 - [x] 15. Topic: report and output formats (14 pages, 42 glossary entries)
 - [x] 16. Topic: measurement uncertainty and conformity (15 pages, 43 glossary entries)
-- [ ] 17–22. The other six topic folders, in the order of the table in § 3.2
+- [x] 17. Topic: CT standards and performance verification (16 pages, 33 glossary entries)
+- [ ] 18–22. The other five topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -364,3 +365,10 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - The ISO/IEC 17020:2026 update sits inside the 2012 entry.
 - Run 16 (uncertainty and conformity): the inconsistencies found are ones the entries themselves already flag
   (GUM Amendment 1 DOI, EUROLAB TR 1/2017 example numbers, VDA 5 ratios from earlier editions, MSA thresholds from secondary sources, Stoudt 2021 copyright tag).
+- Run 17 (CT standards and verification):
+  - ISO 10360-11 history is worded four ways across the Obaton 2025, Balsamo 2023, Dewulf 2022 entries and the DIS preview record.
+  - Micro-CT probing size error with the 50 % threshold: 9.9 µm in Moroni 2016, 9.0 µm in Moroni 2018.
+  - The German length-error formula differs between Moroni 2016 (with absolute values) and Zwanenburg 2022.
+  - Polish mode names are read as fan-beam versus cone-beam by Kowaluk 2015 and as stationary versus translational by Ratajczyk 2016.
+  - Obaton 2025 gives older editions for ISO 15708 parts 3 and 4 and for ASTM E1814 than the entries record, and lists VDI/VDE 2630-1.4 as current.
+  - Counts of CT standards differ between Xiao 2023 and Ni 2021; CT Audit size is 16 systems in Carmignato 2011, fifteen participants in Sun 2012.

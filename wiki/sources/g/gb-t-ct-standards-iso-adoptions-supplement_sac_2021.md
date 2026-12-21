@@ -37,5 +37,9 @@ Chinese national CT standards not in [SAC/TC 56](gb-t-industrial-ct-series_sac_2
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [CT vocabulary standards](../../topics/ct-standards-and-verification/ct-vocabulary-standards.md)
+- [Glossary: M](../../glossary/m.md)
+- [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

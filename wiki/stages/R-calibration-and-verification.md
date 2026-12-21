@@ -151,6 +151,9 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
+- [CT interlaboratory comparisons](../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md)
+- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md)
 - [First article inspection](../topics/first-article-inspection/README.md)

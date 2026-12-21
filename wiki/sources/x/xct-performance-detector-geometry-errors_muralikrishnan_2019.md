@@ -41,5 +41,7 @@ Muralikrishnan, B.; Shilling, M.; Phillips, S.; Ren, W.; Lee, V.; Kim, F. (2019)
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Acceptance and reverification test documents for CT](../../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
+- [Glossary: S](../../glossary/s.md)
+- [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 <!-- referenced-by:end -->

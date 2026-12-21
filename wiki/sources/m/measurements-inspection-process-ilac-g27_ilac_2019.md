@@ -37,5 +37,6 @@ ILAC (2019). ILAC-G27:07/2019 Guidance on measurements performed as part of an i
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Accreditation of CT laboratories](../../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
+- [Glossary: I](../../glossary/i.md)
 <!-- referenced-by:end -->

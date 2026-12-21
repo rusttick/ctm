@@ -33,5 +33,6 @@ EA (2021). EA-4/18 G:2021 Guidance on the level and frequency of proficiency tes
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Accreditation of CT laboratories](../../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
+- [Glossary: A](../../glossary/a.md)
 <!-- referenced-by:end -->

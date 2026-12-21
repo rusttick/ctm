@@ -27,5 +27,5 @@ ASTM E3166 Standard Guide for Nondestructive Examination of Metal Additively Man
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [CT standards for additive manufacturing](../../topics/ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 <!-- referenced-by:end -->

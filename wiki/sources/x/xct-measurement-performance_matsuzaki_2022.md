@@ -39,5 +39,11 @@ Matsuzaki, K. (2022). X線CTの計測性能 [Introduction of the measurement per
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [CT vocabulary standards](../../topics/ct-standards-and-verification/ct-vocabulary-standards.md)
+- [Glossary: D](../../glossary/d.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

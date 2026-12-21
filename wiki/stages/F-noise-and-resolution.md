@@ -158,6 +158,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: B](../glossary/b.md)

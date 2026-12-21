@@ -2,6 +2,15 @@
 
 # Glossary: G
 
+### Gauge block
+
+*Also: gauge blocks; Endmaß*
+
+A block with two flat, parallel faces a calibrated distance apart, used as a length standard. (general definition)
+In CT its usable length is limited because the beam crosses the whole block; sphere gauges avoid this. [Kowaluk & Ratajczyk 2015](../sources/c/ct-accuracy-test-gauges_kowaluk_2015.md)
+
+Main article: [How the CT acceptance test designs differ](../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+
 ### Gauging zone
 
 *Also: gauging zones; inflation factor*

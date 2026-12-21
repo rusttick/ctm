@@ -38,5 +38,6 @@ EA (2026). EA-4/21 INF:2026 Guidelines for the assessment of the appropriateness
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Proficiency testing and the scoring of comparisons](../../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 <!-- referenced-by:end -->

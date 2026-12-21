@@ -28,7 +28,7 @@ Main article: [The GUM and measurement models](../topics/uncertainty-and-conform
 
 ### Obstructive body
 
-*Also: obstructing body; obstructive bodies*
+*Also: obstructing body; obstructive bodies; Störkörper*
 
 An uncalibrated piece of the same material class, placed beside a reference standard in a CT test so that X-rays pass through more material, as in a real part. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md) [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md)
 

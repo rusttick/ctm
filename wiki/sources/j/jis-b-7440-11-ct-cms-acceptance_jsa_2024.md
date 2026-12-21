@@ -42,8 +42,13 @@ JIS B 7440-11:2024 製品の幾何特性仕様（GPS）－座標測定システ�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acceptance and reverification test documents for CT](../../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [Glossary: A](../../glossary/a.md)
+- [Glossary: C](../../glossary/c.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: R](../../glossary/r.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 <!-- referenced-by:end -->

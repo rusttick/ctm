@@ -42,5 +42,10 @@ ASME B89.4.23-2020 X-Ray Computed Tomography (CT) Performance Evaluation (ASME B
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acceptance and reverification test documents for CT](../../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Glossary: M](../../glossary/m.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 <!-- referenced-by:end -->

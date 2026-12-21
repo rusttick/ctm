@@ -35,5 +35,5 @@ Jaganmohan, P.; Muralikrishnan, B.; Shilling, M.; Morse, E. (2021). X-ray comput
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 <!-- referenced-by:end -->

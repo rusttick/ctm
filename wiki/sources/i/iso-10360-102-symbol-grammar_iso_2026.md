@@ -29,5 +29,7 @@ ISO 10360-102:2026 GPS — Acceptance and reverification tests for coordinate me
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Acceptance and reverification test documents for CT](../../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
 - [ISO/DIS 10360-11:2021 — Geometrical product specifications (GPS) — Acceptance and reverification tests for coordinate measuring systems (CMS) — Part 11: CMSs using the principle of X-ray computed tomography (CT)](iso-dis-10360-11-preview_iso_2021.md)
 <!-- referenced-by:end -->

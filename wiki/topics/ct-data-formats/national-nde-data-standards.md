@@ -92,6 +92,8 @@ Most were recorded from catalogue data, so the record knows their titles and dat
 
 - [CT data formats and metadata](README.md)
 - [DICONDE and DICOM](diconde-and-dicom.md)
+- [National CT standards and practice](../ct-standards-and-verification/national-ct-standards.md)
 - [National report conventions](../report-formats/national-report-conventions.md)
+- [NDT standards for CT systems](../ct-standards-and-verification/ndt-ct-standards.md)
 - [RAW volumes and volume headers](raw-and-volume-headers.md)
 <!-- referenced-by:end -->

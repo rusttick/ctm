@@ -29,5 +29,5 @@ ISO/IEC 17025:2017 General requirements for the competence of testing and calibr
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Accreditation of CT laboratories](../../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 <!-- referenced-by:end -->

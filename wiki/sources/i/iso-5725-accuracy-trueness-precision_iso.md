@@ -35,4 +35,6 @@ ISO 5725 series — Accuracy (trueness and precision) of measurement methods and
 - [Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res](../j/japanese-national-metrology-standards_jsa.md)
 - [Laboratory uncertainty guides and top-down evaluation](../../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
 - [Metrology vocabulary and basic concepts](../../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+- [Proficiency testing and the scoring of comparisons](../../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
+- [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 <!-- referenced-by:end -->

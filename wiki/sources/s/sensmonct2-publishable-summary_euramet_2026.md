@@ -38,5 +38,7 @@ SensMonCT II consortium (2026). Publishable summary for 23NRM05 SensMonCT II —
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 <!-- referenced-by:end -->

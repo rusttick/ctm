@@ -25,5 +25,6 @@ ISO 14253-5:2015 GPS — Inspection by measurement of workpieces and measuring e
 ## Referenced by
 
 - [Glossary: T](../../glossary/t.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 <!-- referenced-by:end -->

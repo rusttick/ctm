@@ -43,5 +43,8 @@ du Plessis, A.; le Roux, S. G.; Waller, J.; Sperling, P.; Achilles, N.; Beerlink
 ## Referenced by
 
 - [ASTM E3166 — Standard Guide for Nondestructive Examination of Metal Additively Manufactured Aerospace Parts After Build](../a/astm-e3166-nde-metal-am-parts_astm_2020.md)
+- [CT interlaboratory comparisons](../../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md)
+- [CT standards for additive manufacturing](../../topics/ct-standards-and-verification/additive-manufacturing-ct-standards.md)
+- [Operator choices in CT performance tests](../../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
 - [Standard method for microCT-based additive manufacturing quality control 1: Porosity analysis](../m/microct-am-qc-standard-methods-series_duplessis_2018.md)
 <!-- referenced-by:end -->

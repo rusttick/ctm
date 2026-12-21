@@ -146,10 +146,12 @@ These national texts set the words used in accredited reports in each language, 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accreditation of CT laboratories](../ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 - [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)
+- [National CT standards and practice](../ct-standards-and-verification/national-ct-standards.md)
 - [Statements of conformity and guard bands in practice](statements-of-conformity-in-practice.md)
 - [The GUM and measurement models](gum-and-measurement-models.md)
 <!-- referenced-by:end -->

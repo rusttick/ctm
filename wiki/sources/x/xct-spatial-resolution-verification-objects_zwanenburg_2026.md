@@ -34,5 +34,7 @@ Zwanenburg, E. A.; Navarro-Cía, M.; Williams, M. A.; Warnett, J. M. (2026). Mic
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: J](../../glossary/j.md)
+- [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 <!-- referenced-by:end -->

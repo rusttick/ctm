@@ -39,7 +39,7 @@ Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data
 
 ### Image quality indicator
 
-*Also: IQI; IQIs; representative quality indicator; RQI*
+*Also: IQI; IQIs; representative quality indicator; RQI; disc IQI; disk IQI*
 
 A test object scanned with or like the part to show what the image can resolve or detect.
 A survey separates general, calibrated indicators from representative ones that resemble the part in material and thickness. [Sietins et al. 2022](../sources/m/material-evaluation-xct-book-chapter_sietins_2022.md)
@@ -98,6 +98,15 @@ In DICOM and DICONDE, the definition of one kind of stored object, such as a CT 
 
 Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
+### Information value
+
+*Also: информативность; информативность РКТ*
+
+A Russian term for the quality of the results of a CT inspection.
+A 2023 review groups its influences into equipment, environment, data processing, object properties and inspection technique. [Krupnina et al. 2023](../sources/x/xct-information-value-metallic-products_krupnina_2023.md)
+
+Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+
 ### Inspection and test plan
 
 *Also: ITP; ITPs; inspection and test plans*
@@ -106,6 +115,15 @@ A plan that lists the inspections and tests of an item, where in production they
 Oil-and-gas procurement specifications require quality plans and inspection and test plans with stated content. [IOGP JIP33](../sources/i/iogp-jip33-quality-requirements-specifications_iogp_2022.md)
 
 Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
+
+### Inspection body
+
+*Also: inspection bodies; ISO/IEC 17020 body*
+
+An organisation that examines products and decides on their conformity, accredited under ISO/IEC 17020 rather than ISO/IEC 17025. (general definition)
+ILAC guidance sets when its measurements must also meet ISO/IEC 17025. [ILAC-G27:07/2019](../sources/m/measurements-inspection-process-ilac-g27_ilac_2019.md)
+
+Main article: [Accreditation of CT laboratories](../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 
 ### Inspection certificate
 
@@ -168,6 +186,14 @@ The three stages of validating a process: check that the equipment is installed 
 
 Main article: [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
 
+### Instrument uncertainty
+
+*Also: přístrojová nejistota*
+
+In a Czech thesis, an uncertainty for a micro-CT found from ball-bar bias and spread, fitted against pixel size so that it serves any resolution in the calibrated range. [Budiš 2013](../sources/x/xray-microtomography-metrology-comparison_budis_2013.md)
+
+Main article: [Task-specific uncertainty and test-process suitability for CT](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
+
 ### Intensity-based registration
 
 *Also: volume-to-volume registration; image registration; grey-value registration*
@@ -178,7 +204,7 @@ Main article: [Registration (stage L)](../stages/L-registration.md)
 
 ### Interim check
 
-*Also: interim checks*
+*Also: interim checks; Zwischenprüfung; 中間点検; 核查*
 
 A short check, between full tests, that a measuring system still performs as before. (general definition)
 ISO 15530-3 and the Japanese CT standard both include one. [ISO 15530-3:2011](../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md) [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
@@ -187,7 +213,7 @@ Main article: [CT standards and performance verification](../topics/ct-standards
 
 ### Interlaboratory comparison
 
-*Also: interlaboratory comparisons; ILC; ILCs; round robin; round robins*
+*Also: interlaboratory comparisons; ILC; ILCs; round robin; round robins; Ringvergleich; 試験所間比較; 实验室间比对; porównanie międzylaboratoryjne; mezilaboratorní porovnání*
 
 Measuring the same object in several laboratories and comparing the results. (general definition)
 The normalised error of ISO/IEC 17043 is one score used for such comparisons. [Frese et al. 2022](../sources/e/eucom-d3-d4-report_euramet_2022.md)

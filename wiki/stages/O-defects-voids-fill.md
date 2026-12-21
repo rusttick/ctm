@@ -168,6 +168,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 ## Referenced by
 
 - [CT and NDT report clauses](../topics/report-formats/ct-and-ndt-report-clauses.md)
+- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)

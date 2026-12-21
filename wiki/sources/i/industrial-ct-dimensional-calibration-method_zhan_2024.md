@@ -33,5 +33,7 @@ Zhan, G.; Yao, Z. (2024). 尺寸测量型工业CT的校准方法研究 [Research
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 <!-- referenced-by:end -->

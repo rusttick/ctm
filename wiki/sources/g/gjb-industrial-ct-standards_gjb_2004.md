@@ -28,5 +28,6 @@ GJB 5312-2004 工业射线层析成像(CT)检测 [Industrial radiographic comput
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

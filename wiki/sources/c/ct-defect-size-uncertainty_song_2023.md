@@ -42,4 +42,7 @@ Song, F.; Zhang, Y. (2023). 工业CT系统检测过程中缺欠尺寸的测量�
 
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

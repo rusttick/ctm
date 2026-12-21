@@ -256,7 +256,7 @@ Main article: [Electronic records, signatures and data integrity](../topics/repo
 
 ### Reverification test
 
-*Also: reverification tests; reverification*
+*Also: reverification tests; reverification; Bestätigungsprüfung; 定期検査*
 
 A repeat of the acceptance test that the user makes periodically to check that the system still meets its stated limits. [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
 

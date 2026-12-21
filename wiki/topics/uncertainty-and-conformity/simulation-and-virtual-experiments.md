@@ -117,6 +117,7 @@ Standards set requirements for such software, recent work states when its result
 
 - [Measurement uncertainty and conformity](README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)
+- [Task-specific uncertainty and test-process suitability for CT](../ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md)
 - [Uncertainty beyond measured values: detection, examination and learned stages](detection-examination-and-learned-stages.md)
 <!-- referenced-by:end -->

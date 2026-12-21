@@ -38,6 +38,9 @@ ILAC (2024). ILAC-P9:01/2024 ILAC Policy for Proficiency Testing and/or Interlab
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accreditation of CT laboratories](../../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 - [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: P](../../glossary/p.md)
 - [ILAC-G27:07/2019 Guidance on measurements performed as part of an inspection process (2nd edition; 1st endorsed 2017)](../m/measurements-inspection-process-ilac-g27_ilac_2019.md)
 <!-- referenced-by:end -->

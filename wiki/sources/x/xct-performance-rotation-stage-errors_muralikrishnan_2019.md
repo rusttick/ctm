@@ -34,5 +34,6 @@ Muralikrishnan, B.; Shilling, M.; Phillips, S.; Ren, W.; Lee, V.; Kim, F. (2019)
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: E](../../glossary/e.md)
+- [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 <!-- referenced-by:end -->

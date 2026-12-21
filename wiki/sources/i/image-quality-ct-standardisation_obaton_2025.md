@@ -49,6 +49,12 @@ Obaton, A.-F.; Ewert, U.; Roth, H.; Wilbig, J.; Brouczek, D.; Schwentenwein, M.;
 
 - [ASTM E3375-23 — Standard Practice for Cone Beam Computed Tomographic (CT) Examination](../a/astm-e3375-cone-beam-ct-examination_astm_2023.md)
 - [ASTM E3505-25 — Standard Practice for Direct Determination of Computed Tomography (CT) Detail Detection Sensitivity and Calculation of Numerical Detection Limit](../a/astm-e3505-ct-detail-detection-sensitivity_astm_2025.md)
+- [CT standards for additive manufacturing](../../topics/ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Glossary: C](../../glossary/c.md)
+- [Glossary: P](../../glossary/p.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

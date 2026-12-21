@@ -38,6 +38,7 @@ ISO 14253-1:2017 Geometrical product specifications (GPS) — Inspection by meas
 - [Decision rules and the risk of wrong decisions](../../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 - [French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitude de mesure (French](../f/french-afnor-uncertainty-conformity-documents_afnor.md)
 - [Glossary: D](../../glossary/d.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [ISO/IEC 17025:2017 — General requirements for the competence of testing and calibration laboratories](iso-iec-17025_iso_2017.md)
 - [Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res](../j/japanese-national-metrology-standards_jsa.md)
 - [Statistical and population tolerancing](../../topics/tolerancing-gdt-gps/statistical-tolerancing.md)

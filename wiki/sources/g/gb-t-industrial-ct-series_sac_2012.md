@@ -37,5 +37,9 @@ SAC/TC 56 (National NDT Standardization Technical Committee) industrial CT natio
 ## Referenced by
 
 - [Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样](gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md)
+- [Glossary: D](../../glossary/d.md)
+- [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 - [工业CT系统检测过程中缺欠尺寸的测量不确定度 [Measurement uncertainty of defect (missing) dimensions in the detection process of industrial CT systems]](../c/ct-defect-size-uncertainty_song_2023.md)
 <!-- referenced-by:end -->

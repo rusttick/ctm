@@ -23,5 +23,5 @@ ASTM E1441-19 Standard Guide for Computed Tomography (CT) (status: current; a re
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

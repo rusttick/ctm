@@ -26,5 +26,7 @@ ASTM E3505-25 Standard Practice for Direct Determination of Computed Tomography 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

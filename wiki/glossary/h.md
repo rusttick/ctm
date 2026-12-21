@@ -47,6 +47,15 @@ A detached NRRD or MetaImage header can describe an existing RAW file without ch
 
 Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 
+### Helical scan
+
+*Also: helical; helical CT; helical scanning; helical scans*
+
+A scan in which the object moves along the rotation axis while it turns, so the source traces a helix around it. (general definition)
+The ISO CT draft lists it among the scan modes it covers. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
+
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
+
 ### Hermite data
 
 The points where a surface crosses the edges of a grid, each with the surface normal there; dual contouring builds its mesh from them. [Ju et al. 2002](../sources/d/dual-contouring-hermite-data_ju_2002.md)

@@ -141,12 +141,21 @@ Main article: [X-ray physics and material limits](../topics/xray-physics-and-mat
 
 ### Photon-counting detector
 
-*Also: photon-counting detectors; energy-resolving detector; energy-resolving X-ray detectors; spectral detector*
+*Also: photon-counting detectors; energy-resolving detector; energy-resolving X-ray detectors; spectral detector; photon counting detector; photon counting detectors*
 
 A detector that counts single photons and sorts them into energy bins, so one scan gives several energy channels. (general definition)
 Each channel needs its own flat field. [Bangsgaard et al. 2022](../sources/l/low-rank-flat-field-correction-spectral-ct_bangsgaard_2022.md) [Zhu et al. 2024](../sources/d/dual-domain-regularization-ring-artifact-ct_zhu_2024.md)
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+
+### Physiological factor
+
+*Also: physiological factor c*
+
+A factor c in the contrast-detail diagram for how well an observer sees a detail.
+A 2025 paper reports that a 2022 round robin confirmed c = 3 for circular holes. [Obaton et al. 2025](../sources/i/image-quality-ct-standardisation_obaton_2025.md)
+
+Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 
 ### Pinhole plate
 
@@ -302,6 +311,15 @@ A format for exact and tessellated 3D geometry, structure and PMI embedded in PD
 
 Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
 
+### Pre-knowledge qualifier
+
+*Also: pre-knowledge qualifiers; PreK; CAD qualifier; pre-knowledge; prior knowledge qualifier*
+
+A mark in the ISO CT draft on a characteristic found with prior knowledge such as nominal composition, CAD geometry or nominal normals.
+A full set of characteristics must be stated either with or without prior knowledge. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
+
+Main article: [Operator choices in CT performance tests](../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
+
 ### Prefilter
 
 *Also: prefilters; pre-filter; pre-filters; beam filter; Vorfilter*
@@ -391,7 +409,7 @@ Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 ### Probing error
 
-*Also: P_F; P_S; probing form error; probing size error*
+*Also: P_F; P_S; probing form error; probing size error; probing form dispersion error; P_Form; P_Size; プロービング形状誤差; błąd próbkowania*
 
 In CT acceptance tests, the errors found when a calibrated sphere is measured: the form error (P_F) and the size error (P_S).
 The surface-determination threshold affects both. [Moroni & Petrò 2016](../sources/t/threshold-performance-verification-ct_moroni_2016.md)
@@ -458,6 +476,15 @@ A review before first production of whether the design, documents, processes, eq
 European space rules hold one before the qualification model and the first flight-standard product of each batch. [ECSS-Q-ST-20C](../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md) [NPR 8735.2C](../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md)
 
 Main article: [Steps of a first article inspection](../topics/first-article-inspection/fai-process-steps.md)
+
+### Proficiency testing
+
+*Also: PT; proficiency test; proficiency tests; PT scheme; PT schemes; PT provider; proficiency-testing provider; external quality assessment; EQA; Eignungsprüfung; 技能試験; 能力验证*
+
+The evaluation of participants' performance against pre-established criteria by means of an interlaboratory comparison. [ISO/IEC 17043:2023](../sources/i/iso-iec-17043-proficiency-testing-providers_iso_2023.md)
+Accreditation bodies use it to monitor the validity of a laboratory's results. [ILAC-P9:01/2024](../sources/p/policy-proficiency-testing_ilac_2024.md)
+
+Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 
 ### Profile tolerance
 

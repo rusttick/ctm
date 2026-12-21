@@ -138,6 +138,13 @@ A thickness model on triangle meshes that marks every part of an object, or of t
 
 Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 
+### EPTIS
+
+A database of proficiency-testing schemes. (general definition)
+The ILAC policy and the Eurachem guide name it for finding a scheme. [ILAC-P9:01/2024](../sources/p/policy-proficiency-testing_ilac_2024.md) [Eurachem PT guide (2021)](../sources/s/selection-use-interpretation-pt-schemes_brookman_2021.md)
+
+Main article: [Accreditation of CT laboratories](../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
+
 ### Equivalent diameter
 
 *Also: equivalent diameters; Äquivalenzdurchmesser; volume-equivalent diameter; volume-equivalent radius; equivalent radius; equivalent circle diameter*
@@ -146,6 +153,15 @@ The diameter of a sphere with the same volume as a pore; in a 2D section, of a c
 CT porosity guidelines and pore-based fatigue models use it as the size of a pore. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) [Palchoudhary et al. 2024](../sources/m/multiscale-probabilistic-hcf-process-pores_palchoudhary_2024.md)
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
+### Error motion
+
+*Also: error motions; axial error motion; radial error motion; wobble*
+
+An unwanted movement of a rotary axis as it turns: along the axis (axial), across it (radial) or tilting (wobble). (general definition)
+NIST studied the effect of each on CT test results. [Muralikrishnan et al. 2019b](../sources/x/xct-performance-rotation-stage-errors_muralikrishnan_2019.md)
+
+Main article: [Test positions and sensitivity to geometry errors](../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 
 ### Error-function edge model
 

@@ -31,5 +31,6 @@ ISO/TS 23165:2006 GPS — Guidelines for the evaluation of coordinate measuring 
 ## Referenced by
 
 - [Glossary: T](../../glossary/t.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 <!-- referenced-by:end -->

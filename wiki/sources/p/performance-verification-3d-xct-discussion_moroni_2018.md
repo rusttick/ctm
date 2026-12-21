@@ -44,5 +44,5 @@ Moroni, G.; Petrò, S. (2018). A discussion on performance verification of 3D X-
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Operator choices in CT performance tests](../../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
 <!-- referenced-by:end -->

@@ -71,6 +71,14 @@ The configuration that passed the previous first article inspection, against whi
 
 Main article: [When first article inspection is required](../topics/first-article-inspection/fai-triggers-and-repeats.md)
 
+### Basic qualification
+
+*Also: Basisqualifizierung; basic software qualification*
+
+In a draft German guideline, the test of basic functions and physical correctness that X-ray simulation software must pass before it may be used to find CT measurement uncertainty. [VDI/VDE 2630-2.2 (draft)](../sources/v/vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md)
+
+Main article: [Task-specific uncertainty and test-process suitability for CT](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
+
 ### Bayesian inference
 
 *Also: Bayesian approach; Bayesian methods; Bayesian evaluation; Bayesian statistics; Bayes' theorem; prior; prior distribution; posterior; posterior distribution; Bayessche Theorie*

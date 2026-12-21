@@ -61,6 +61,9 @@ Dewulf, W.; Bosse, H.; Carmignato, S.; Leach, R. (2022). Advances in the metrolo
 
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [Glossary: O](../../glossary/o.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [Scale correction (stage G)](../../stages/G-scale-correction.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
+- [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 <!-- referenced-by:end -->

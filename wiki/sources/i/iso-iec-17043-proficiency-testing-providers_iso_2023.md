@@ -35,5 +35,8 @@ ISO/IEC 17043:2023 Conformity assessment — General requirements for the compet
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: S](../../glossary/s.md)
+- [Proficiency testing and the scoring of comparisons](../../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 <!-- referenced-by:end -->

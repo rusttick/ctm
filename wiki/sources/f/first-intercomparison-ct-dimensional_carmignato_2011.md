@@ -43,5 +43,7 @@ Carmignato, S.; Pierobon, A.; Savio, E. (2011). First international intercompari
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CT interlaboratory comparisons](../../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md)
+- [Operator choices in CT performance tests](../../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

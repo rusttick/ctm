@@ -37,4 +37,5 @@ CCL WG-MRA (2024). CCL-GD-3 Guide to preparation of key comparison reports in di
 ## Referenced by
 
 - [Comparing and combining measurement results](../../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+- [Proficiency testing and the scoring of comparisons](../../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 <!-- referenced-by:end -->

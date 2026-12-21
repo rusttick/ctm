@@ -83,7 +83,7 @@ Main article: [Reports of laboratories and inspection bodies](../topics/report-f
 
 ### Length measurement error
 
-*Also: length measurement errors; length error; length errors; volumetric length measurement error; E_Vol; E_L; bidirectional length error; E_Bi*
+*Also: length measurement errors; length error; length errors; volumetric length measurement error; E_Vol; E_L; bidirectional length error; E_Bi; unidirectional length error; E_Uni; 空間長さ測定誤差; błąd pomiaru długości*
 
 In acceptance tests, the error in measuring a calibrated length, such as the distance between two sphere centres, checked against its maximum permissible error. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
 
@@ -149,12 +149,21 @@ Main article: [Measuring resolution and noise](../stages/resolution-and-noise-me
 
 ### Line-pair structure
 
-*Also: line pairs; line-pair; line-pair test; LP/mm; Linienpaarstrukturen*
+*Also: line pairs; line-pair; line-pair test; LP/mm; Linienpaarstrukturen; line-pair gauge; line-pair gauges; 线对卡*
 
 A test body with alternating material and air bars of equal width; the contrast of each bar size gives the resolution in line pairs per millimetre.
 Bars well below 1 mm cannot be made, so it suits large parts. [Staude & Goebbels 2011](../sources/s/spatial-resolution-mtf-line-pairs-ct_staude_2011.md)
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### Linear accelerator
+
+*Also: linear accelerators; linac; linacs*
+
+An X-ray source that accelerates electrons to megavolt energies, used for very thick or dense parts. (general definition)
+A German CT guideline covers tubes and linear accelerators; a Chinese resolution study used two 6 MV systems. [VDI/VDE 2630-1.2](../sources/v/vdi-vde-2630-1-2-influencing-variables_vdi_2018.md) [Guo et al. 2015](../sources/c/ct-spatial-resolution-two-methods_guo_2015.md)
+
+Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 
 ### Local adaptive threshold
 

@@ -42,5 +42,9 @@ NITE IAJapan (2026). JCSS技術的要求事項適用指針 登録に係る区分
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accreditation of CT laboratories](../../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
+- [Glossary: J](../../glossary/j.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 - [URP33-03 IAJapan 技能試験及び/又は技能試験以外の試験所間比較への参加に関する方針（第3版）[IAJapan policy on participation in proficiency testing and/or interlaboratory comparisons other than proficiency testing, 3rd edition], 2026-07-1](../p/pt-ilc-participation-policy-urp33_iajapan_2026.md)
 <!-- referenced-by:end -->

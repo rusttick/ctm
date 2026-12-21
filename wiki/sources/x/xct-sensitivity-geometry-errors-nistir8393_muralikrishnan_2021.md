@@ -36,4 +36,5 @@ Muralikrishnan, B.; Jaganmohan, P.; Shilling, M.; Morse, E. (2021). Sensitivity 
 ## Referenced by
 
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 <!-- referenced-by:end -->

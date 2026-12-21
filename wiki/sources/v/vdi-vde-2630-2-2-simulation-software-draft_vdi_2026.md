@@ -37,6 +37,10 @@ VDI/VDE 2630 Blatt 2.2 Entwurf:2026-01 Bestimmung der Messunsicherheit durch Sim
 ## Referenced by
 
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Glossary: B](../../glossary/b.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
+- [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
+- [The VDI/VDE 2630 guideline series](../../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

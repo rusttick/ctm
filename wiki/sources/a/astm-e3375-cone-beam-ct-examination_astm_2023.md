@@ -27,5 +27,6 @@ ASTM E3375-23 Standard Practice for Cone Beam Computed Tomographic (CT) Examinat
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

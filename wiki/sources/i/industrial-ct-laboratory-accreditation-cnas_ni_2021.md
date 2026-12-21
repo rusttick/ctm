@@ -44,5 +44,11 @@ Ni, P.; Zhang, W.; Guo, M.; Fu, K.; Pan, F. (2021). 工业CT检测的实验室�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Accreditation of CT laboratories](../../topics/ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 - [GJB 5312-2004 — 工业射线层析成像(CT)检测 [Industrial radiographic computed tomography (CT) testing]; GJB 5311-2004 工业CT系统性能测试方法 [Performance test methods for industrial CT systems]](../g/gjb-industrial-ct-standards_gjb_2004.md)
+- [Glossary: M](../../glossary/m.md)
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [Image quality and resolution verification](../../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

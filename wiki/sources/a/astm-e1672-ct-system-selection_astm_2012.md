@@ -22,5 +22,5 @@ ASTM E1672-12(2020) Standard Guide for Computed Tomography (CT) System Selection
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [NDT standards for CT systems](../../topics/ct-standards-and-verification/ndt-ct-standards.md)
 <!-- referenced-by:end -->

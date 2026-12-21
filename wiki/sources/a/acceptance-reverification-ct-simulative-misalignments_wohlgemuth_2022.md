@@ -43,5 +43,7 @@ Wohlgemuth, F.; Hausotte, T.; Schmidt, I.; Kimmig, W.; Imkamp, K. D. (2022). Acc
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
+- [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 <!-- referenced-by:end -->

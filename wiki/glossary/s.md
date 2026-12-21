@@ -232,6 +232,13 @@ NIST reference algorithms for minimum-zone, inscribed and circumscribed fits use
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
 
+### Single-point ray tracing
+
+A fast simulation of CT geometry errors: sphere centres are projected with the faulty geometry, back-projected with the ideal one and intersected by least squares.
+It gave results comparable to full radiograph simulation in minutes instead of hours. [Muralikrishnan et al. 2019a](../sources/x/xct-performance-detector-geometry-errors_muralikrishnan_2019.md)
+
+Main article: [Test positions and sensitivity to geometry errors](../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
+
 ### Singular spectrum analysis
 
 *Also: SSA*
@@ -263,6 +270,15 @@ Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-co
 A model of the real surface of a workpiece, with all its imperfections, on which GPS specifications are defined; a measured point set can stand for it. [Ballu et al. 2015](../sources/f/formal-language-geospelling_ballu_2015.md) [ISO 17450-1:2011](../sources/i/iso-17450-1-model-specification-verification_iso_2011.md)
 
 Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+
+### Small interlaboratory comparison
+
+*Also: small ILC; small ILCs; small comparison; small comparisons; small interlaboratory comparisons*
+
+A comparison organised by and among at most seven laboratories, organisers included, typically where no proficiency-testing scheme exists.
+A European guideline sets when it can serve accreditation. [EA-4/21 INF:2026](../sources/s/small-interlaboratory-comparisons_ea_2026.md)
+
+Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 
 ### Source inspection
 
@@ -300,7 +316,7 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
 ### Spatial resolution
 
-*Also: Ortsauflösung*
+*Also: Ortsauflösung; 空间分辨力; пространственное разрешение*
 
 How fine a detail an image can still show separately. (general definition)
 In one CT study it was lower at the edge of the scan field than on the rotation axis. [Shan et al. 2026](../sources/n/non-uniform-spatial-resolution-xct-mtf_shan_2026.md)
@@ -342,6 +358,15 @@ One paper asks that it be taken into account in conformity decisions; the record
 
 Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 
+### Sphere distance error
+
+*Also: sphere distance errors; SD; SD_MPE; sphere centre-to-centre distance error; centre-to-centre distance error*
+
+The error in the measured distance between the centres of two calibrated spheres, used as the length test of CT acceptance tests. [Muralikrishnan et al. 2019a](../sources/x/xct-performance-detector-geometry-errors_muralikrishnan_2019.md) [Zwanenburg et al. 2022](../sources/p/performance-testing-dimensional-xct-systems_zwanenburg_2022.md)
+Makers state a limit for it, SD_MPE.
+
+Main article: [How the CT acceptance test designs differ](../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+
 ### Sphere forest
 
 *Also: sphere forests*
@@ -359,6 +384,15 @@ It is used to tell gas pores from lack-of-fusion defects, but the BDG P 203 guid
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
+### Split-sample comparison
+
+*Also: split-sample design; split-sample ILC; split sample*
+
+A comparison in which portions of one sample go to different laboratories, often with one higher-level participant supplying the reference. (general definition)
+ISO/IEC 17043 describes it as a scheme design, and a European guideline accepts its value only after a risk assessment. [ISO/IEC 17043:2023](../sources/i/iso-iec-17043-proficiency-testing-providers_iso_2023.md) [EA-4/21 INF:2026](../sources/s/small-interlaboratory-comparisons_ea_2026.md)
+
+Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
+
 ### Staircasing
 
 *Also: staircase effect*
@@ -366,6 +400,15 @@ Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 A known effect of total-variation denoising in which smooth grey-value ramps turn into flat steps. (general definition) [Duran et al. 2013](../sources/t/total-variation-denoising-chambolle-projection_duran_2013.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Standard deviation for proficiency assessment
+
+*Also: SDPA; σ_pt*
+
+The spread used to turn a participant's deviation from the assigned value into a z score.
+It may come from expert judgement, earlier rounds, a general model, a precision study or the round's own data. [Eurachem PT guide (2021)](../sources/s/selection-use-interpretation-pt-schemes_brookman_2021.md)
+
+Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
 
 ### Standard uncertainty
 
@@ -465,7 +508,7 @@ Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact
 
 ### Structural resolution
 
-*Also: metrological structural resolution; interface structural resolution*
+*Also: metrological structural resolution; interface structural resolution; Strukturauflösung; 構造分解能*
 
 How small a structure a CT measurement can still resolve in dimensional terms; one proposal measures how well the whole chain transmits spatial frequencies of a surface.
 [Fleßner et al. 2014b](../sources/s/structural-resolution-frequency-response_flessner_2014.md) The interface variant asks whether two facing surfaces can still be told apart. [Busch & Hausotte 2023](../sources/i/interface-structural-resolution-simulation_busch_2023.md)

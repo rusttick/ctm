@@ -133,7 +133,9 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)
 - [Scale correction (stage G)](G-scale-correction.md)
 - [Scan planning (stage A)](A-scan-planning.md)
+- [Task-specific uncertainty and test-process suitability for CT](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [Task-specific uncertainty in coordinate measurement](../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 - [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
+- [The VDI/VDE 2630 guideline series](../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

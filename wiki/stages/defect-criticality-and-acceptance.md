@@ -119,6 +119,7 @@ This page covers what the research holds on judging defects measured by CT: mode
 ## Referenced by
 
 - [CT and NDT report clauses](../topics/report-formats/ct-and-ndt-report-clauses.md)
+- [CT standards for additive manufacturing](../topics/ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
 - [Glossary: A](../glossary/a.md)

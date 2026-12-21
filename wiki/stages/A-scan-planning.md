@@ -157,6 +157,7 @@ Physics of penetration and material limits is on [X-ray physics and material lim
 ## Referenced by
 
 - [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
+- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: I](../glossary/i.md)

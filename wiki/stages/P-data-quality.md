@@ -146,9 +146,11 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 ## Referenced by
 
 - [Checking the quality of a supplied definition](../topics/cad-and-pmi-inputs/definition-quality-checking.md)
+- [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: R](../glossary/r.md)
+- [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 - [Probability of detection](probability-of-detection.md)
 - [Scan planning (stage A)](A-scan-planning.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
