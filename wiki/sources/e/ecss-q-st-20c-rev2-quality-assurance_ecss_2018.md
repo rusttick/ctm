@@ -47,5 +47,7 @@ ECSS-Q-ST-20C Rev.2 (2018-02-01) Space product assurance — Quality assurance. 
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
 - [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Record and document requirements by sector](../../topics/report-formats/sector-record-requirements.md)
+- [Records, reports and certificates](../../topics/report-formats/inspection-records-reports-and-certificates.md)
 - [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
 <!-- referenced-by:end -->

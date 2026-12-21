@@ -52,6 +52,7 @@ NEMA (2026). DICOM PS3 2026d — Digital Imaging and Communications in Medicine,
 
 - [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
 - [Compression codecs inside CT formats](../../topics/ct-data-formats/compression-codecs.md)
+- [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
 - [Describing projection geometry in files](../../topics/ct-data-formats/projection-geometry-conventions.md)
 - [DICONDE and DICOM](../../topics/ct-data-formats/diconde-and-dicom.md)
 - [Formats for result records](../../stages/result-record-formats.md)

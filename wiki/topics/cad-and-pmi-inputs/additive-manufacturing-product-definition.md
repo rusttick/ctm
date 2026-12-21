@@ -93,6 +93,7 @@ A dedicated ASME standard and several studies describe how such parts are define
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing data and build records](../report-formats/additive-manufacturing-data-records.md)
 - [CAD and PMI inputs](README.md)
 - [Glossary: R](../../glossary/r.md)
 - [Standards for authoring and delivering model-based definitions](mbd-practice-standards.md)

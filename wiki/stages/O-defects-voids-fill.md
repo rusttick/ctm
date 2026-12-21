@@ -167,6 +167,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CT and NDT report clauses](../topics/report-formats/ct-and-ndt-report-clauses.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
@@ -179,6 +180,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Pore and void measures](pore-and-void-measures.md)
 - [Probability of detection](probability-of-detection.md)
 - [Product definition for additive manufacturing](../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
+- [Report and output formats](../topics/report-formats/README.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Tolerancing specific to manufacturing processes](../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)

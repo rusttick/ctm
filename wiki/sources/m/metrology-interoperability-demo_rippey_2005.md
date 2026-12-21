@@ -36,4 +36,6 @@ Rippey, W. (2005). AIAG Demonstrates Metrology Interoperability: To Save You Tim
 ## Referenced by
 
 - [AIAG D-23 — Dimensional Markup Language (DML) specification, version 3.0](../d/dml-d23_aiag_2009.md)
+- [Glossary: D](../../glossary/d.md)
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
 <!-- referenced-by:end -->

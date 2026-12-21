@@ -29,5 +29,5 @@ Radeck, M. (2017). Do our measurement devices speak the same language? 18th Inte
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 <!-- referenced-by:end -->

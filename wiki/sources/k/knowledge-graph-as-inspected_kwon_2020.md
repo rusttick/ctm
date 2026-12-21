@@ -44,4 +44,5 @@ Kwon, S.; Monnier, L.V.; Barbau, R.; Bernstein, W.Z. (2020). Enriching standards
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: K](../../glossary/k.md)
 - [On the potential of the Quality Information Framework (QIF) standard driving the interoperability in variation simulation](../q/qif-interoperability-variation-simulation_roth_2025.md)
+- [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 <!-- referenced-by:end -->

@@ -38,5 +38,7 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: S](../../glossary/s.md)
+- [Reports of laboratories and inspection bodies](../../topics/report-formats/laboratory-and-inspection-body-reports.md)
 - [Towards fully automated metrological traceability in process monitoring: a demonstrator approach highlighting the benefits of Digital Calibration Certificates (DCCs)](../a/automated-traceability-process-monitoring-dcc_brunner_2026.md)
 <!-- referenced-by:end -->

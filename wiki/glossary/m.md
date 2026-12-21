@@ -88,6 +88,15 @@ One automotive customer keeps samples and master samples per cavity, tool and li
 
 Main article: [Production part approval and initial-sample approval](../topics/first-article-inspection/production-part-approval.md)
 
+### Material certificate
+
+*Also: material certificates; mill sheet; mill sheets; ミルシート; inspection document; inspection documents; 検査文書*
+
+A document supplied with a material or product that states its properties and test results and who validated them. (general definition)
+For metallic products EN 10204 defines types 2.1, 2.2, 3.1 and 3.2, from a declaration without results to a certificate also validated by the purchaser. [EN 10204:2004](../sources/e/en-10204_cen_2004.md)
+
+Main article: [Material certificates and product inspection documents](../topics/report-formats/material-inspection-documents.md)
+
 ### Material fraction field
 
 *Also: fraction field; label field*
@@ -149,6 +158,14 @@ The quantity intended to be measured. (general definition)
 One paper argues that ISO GPS does not say how to get a single value from many zone tolerances, and proposes a definition. [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Measurement management system
+
+*Also: measurement management systems; metrological confirmation; ISO 10012*
+
+A management system that controls measurement processes and confirms measuring equipment, so that measurement results can be trusted. [ISO 10012:2026](../sources/i/iso-10012_iso_2026.md)
+
+Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
 
 ### Measurement system analysis
 

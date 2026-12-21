@@ -30,5 +30,8 @@ API Specification Q1, Specification for Quality Management System Requirements f
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Electronic records, signatures and data integrity](../../topics/report-formats/electronic-records-and-data-integrity.md)
 - [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
+- [Glossary: R](../../glossary/r.md)
+- [Record and document requirements by sector](../../topics/report-formats/sector-record-requirements.md)
 <!-- referenced-by:end -->

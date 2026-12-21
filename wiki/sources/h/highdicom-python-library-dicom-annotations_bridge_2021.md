@@ -38,6 +38,7 @@ Bridge, C.P.; Gorman, C.; Pieper, S.; Doyle, S.W.; Lennerz, J.K.; Kalpathy-Crame
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: D](../../glossary/d.md)
 - [highdicom](../../software/highdicom.md)

@@ -32,5 +32,6 @@ BNAE (1977). RG.Aéro 000 16 — Dossier de contrôle (English: Quality control 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [First article and approval report forms](../../topics/report-formats/fai-and-approval-report-forms.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
 <!-- referenced-by:end -->

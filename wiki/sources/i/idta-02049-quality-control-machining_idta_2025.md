@@ -44,5 +44,8 @@ Industrial Digital Twin Association (2025). IDTA 02049 Quality Control for Machi
 
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: A](../../glossary/a.md)
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
+- [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

@@ -38,4 +38,7 @@ US NRC. 10 CFR Part 50 Appendix B — Quality Assurance Criteria for Nuclear Pow
 ## Referenced by
 
 - [ASME NQA-1-2024 — Quality Assurance Requirements for Nuclear Facility Applications](../a/asme-nqa-1-nuclear-qa_asme_2024.md)
+- [Electronic records, signatures and data integrity](../../topics/report-formats/electronic-records-and-data-integrity.md)
+- [Glossary: I](../../glossary/i.md)
+- [Record and document requirements by sector](../../topics/report-formats/sector-record-requirements.md)
 <!-- referenced-by:end -->

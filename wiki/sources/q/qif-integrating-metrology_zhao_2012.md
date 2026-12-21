@@ -44,7 +44,10 @@ Zhao, Y.F.; Kramer, T.; Horst, J.A.; Rippey, W.G.; Brown, R. (2012). Quality Inf
 - [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Closing gaps in the digital thread with the Quality Information Framework (QIF) standard for a seamless geometry assurance process](qif-digital-thread-geometry-assurance_roth_2025.md)
 - [Design and Usage Guide for Version 0.92 of the Quality Information Framework Data Model and XML (Extensible Markup Language) Schemas](qif-092-design-usage-guide_zhao_2012.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: Q](../../glossary/q.md)
 - [ISO 10303-219:2007 — Industrial automation systems and integration — Product data representation and exchange — Part 219: Application protocol: Dimensional inspection information exchange](../i/iso-10303-219_iso_2007.md)
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
 - [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 <!-- referenced-by:end -->

@@ -127,6 +127,15 @@ In aerospace FAI it is recorded on the characteristic form and followed by corre
 
 Main article: [Steps of a first article inspection](../topics/first-article-inspection/fai-process-steps.md)
 
+### Nonconformance report
+
+*Also: NCR; NCRs; nonconformance reports*
+
+A document that records a nonconformance and its disposition. (general definition)
+Space AM production reports refer to nonconformance reports and requests for waiver. [ECSS-Q-ST-70-80C](../sources/e/ecss-q-st-70-80c-metallic-pbf-space_ecss_2021.md)
+
+Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
+
 ### Normal vector
 
 *Also: normal; normals; surface normal; oriented normals; normal estimation*

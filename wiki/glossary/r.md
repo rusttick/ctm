@@ -131,6 +131,15 @@ Finding the transformation that brings two data sets of the same object, or a da
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Registration level
+
+*Also: registration levels; acceptance level; acceptance levels*
+
+In NDT, the indication size above which an indication is recorded; the acceptance level is the size above which it leads to rejection. (general definition)
+The space NDT report lists the indications above each level. [ECSS-Q-ST-70-15C](../sources/e/ecss-q-st-70-15c-non-destructive-testing_ecss_2021.md)
+
+Main article: [CT and NDT report clauses](../topics/report-formats/ct-and-ndt-report-clauses.md)
+
 ### Regularisation
 
 *Also: regularization; regulariser; regularizer; regularisation term*
@@ -184,6 +193,15 @@ A beam-hardening correction that segments a first reconstruction into materials,
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 
+### Request for deviation
+
+*Also: RFD; RFDs; requests for deviation; request for waiver; requests for waiver; RFW; RFWs*
+
+A formal request to accept an item or a plan that departs from a requirement. (general definition)
+Space verification documents and AM production reports refer to such requests. [ECSS-E-ST-10-02C](../sources/e/ecss-e-st-10-02c-rev1-verification_ecss_2018.md) [ECSS-Q-ST-70-80C](../sources/e/ecss-q-st-70-80c-metallic-pbf-space_ecss_2021.md)
+
+Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
+
 ### Rescale slope and intercept
 
 *Also: rescale slope; rescale intercept; Rescale Slope/Intercept; rescale type; value scaling; scl_slope; scl_inter; BSCALE; BZERO*
@@ -201,6 +219,15 @@ Fitting a simple model, often quadratic, of a response to designed trial setting
 One CT study fitted contrast-to-noise ratio over four scan settings this way. [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md)
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
+### Retention period
+
+*Also: retention periods; record retention; Aufbewahrung*
+
+How long a record must be kept. (general definition)
+The oil-and-gas quality standard raised it from 5 years to 10, per secondary sources. [API Spec Q1](../sources/a/api-spec-q1-oil-gas-qms_api_2023.md)
+
+Main article: [Electronic records, signatures and data integrity](../topics/report-formats/electronic-records-and-data-integrity.md)
 
 ### Reverification test
 

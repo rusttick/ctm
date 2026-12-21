@@ -44,6 +44,15 @@ In CT it ranges from one joint reconstruction of scans at several poses to corre
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 
+### Data integrity
+
+*Also: integridad de datos; ALCOA; ALCOA+; dynamic data; datos dinámicos*
+
+The assurance that data are attributable, traceable, accurate and retrievable over their whole life. [G-ENAC-24](../sources/d/data-integrity-guide-g-enac-24_enac_2022.md)
+The Spanish accreditation guide names ALCOA and ALCOA+, and asks inspection bodies to keep the "dynamic data" that let a result be reproduced from the primary data.
+
+Main article: [Electronic records, signatures and data integrity](../topics/report-formats/electronic-records-and-data-integrity.md)
+
 ### Data item description
 
 *Also: DID; data item descriptions; contract data requirements list; CDRL*
@@ -52,6 +61,15 @@ A US defence document that sets the content and format of data a contractor deli
 Defence spare-parts rules use one for first article test reports. [DLAD Subpart 9.3](../sources/d/dlad-subpart-9-3-first-article_dla_2024.md) [DI-NDTI-80809B](../sources/t/test-inspection-report-did_dod_1997.md)
 
 Main article: [Authority conformity inspection and government first article testing](../topics/first-article-inspection/authority-and-government-first-article.md)
+
+### Data pedigree
+
+*Also: material pedigree*
+
+The documented history of a data item or a material: where it came from and which processes and measurements it went through. (general definition)
+The process-agnostic part of a community AM data dictionary became the ASTM practice on data pedigree. [Kuan et al. 2024](../sources/a/am-common-data-dictionary-model_kuan_2024.md)
+
+Main article: [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
 
 ### Datum
 
@@ -82,7 +100,7 @@ Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignm
 
 ### Decision rule
 
-*Also: decision rules*
+*Also: decision rules; regola decisionale*
 
 A documented rule for how measurement uncertainty is taken into account when an item is accepted or rejected against a specification. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
 ISO 14253-1 sets a default rule for geometrical product specifications. [ISO 14253-1:2017](../sources/i/iso-14253-1-decision-rules_iso_2017.md)
@@ -297,6 +315,14 @@ A machine-readable calibration certificate in XML, with administrative data, mea
 
 Main article: [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
 
+### Digital certificate of conformity
+
+*Also: D-CoC; digital certificates of conformity*
+
+A modular machine-readable XML schema for conformity-assessment results under ISO/IEC 17065, with first profiles for legal metrology and explosion protection. [D-CoC (PTB)](../sources/d/digital-certificate-of-conformity_ptb_2026.md)
+
+Main article: [Digital certificates and reports as outputs](../topics/report-formats/digital-certificates-and-reports.md)
+
 ### Digital product definition
 
 *Also: DPD; digital product definitions*
@@ -304,6 +330,22 @@ Main article: [Digital quality infrastructure](../topics/digital-quality-infrast
 Digital files that state product requirements, such as a 3D model with reduced 2D sheets or a model with characteristics as text. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md)
 
 Main article: [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
+
+### Digital quality document
+
+*Also: digital quality documents; DQD; DQDs*
+
+An asset administration shell submodel for a machine-readable certificate or report that states conformity of an asset, such as a calibration or a type approval. [IDTA 02065-1](../sources/i/idta-02065-digital-quality-documents_idta_2026.md)
+
+Main article: [Digital certificates and reports as outputs](../topics/report-formats/digital-certificates-and-reports.md)
+
+### Digital reference material document
+
+*Also: DRMD; digital reference material documents*
+
+An XML form of a reference-material certificate, built on the digital calibration certificate and D-SI, with property values, uncertainties, statements and several signatures. [Prellwitz et al. 2025](../sources/d/digital-reference-material-document_prellwitz_2025.md)
+
+Main article: [Digital certificates and reports as outputs](../topics/report-formats/digital-certificates-and-reports.md)
 
 ### Digital signature
 
@@ -313,6 +355,15 @@ A cryptographic value computed with a private key over data, which anyone with t
 One method embeds such signatures, with metadata on who did what, inside STEP and QIF files. [Hedberg et al. 2016a](../sources/e/embedding-x509-certificates-3d-models_hedberg_2016.md)
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Digital test report
+
+*Also: digital test reports; electronic test report; electronic test reports; digitaler Prüfbericht; 디지털시험성적서; 电子检验检测报告*
+
+A test report issued as a machine-readable or signed electronic file instead of paper. (general definition)
+Korea distributes test reports of seven accredited bodies this way; a German project used the calibration-certificate schema for test reports of AM parts. [MOTIE 2025](../sources/d/digital-test-report-distribution-utradehub_motie_2025.md) [Laquai & Krasniqi 2026](../sources/d/digital-test-report-additive-parts-dcc_laquai_2026.md)
+
+Main article: [Digital certificates and reports as outputs](../topics/report-formats/digital-certificates-and-reports.md)
 
 ### Digital thread
 
@@ -341,6 +392,15 @@ On CAD-versus-CT pairs it lost accuracy because the two volumes' grey values cor
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Dimensional Markup Language
+
+*Also: DML; AIAG D-23*
+
+An XML format for dimensional inspection results of discrete parts, passed from CMMs to analysis, reporting and database applications. [AIAG D-23](../sources/d/dml-d23_aiag_2009.md)
+CMMs of several makers exported results in it at trade-show demonstrations in 2004 and 2005. [Rippey 2005](../sources/m/metrology-interoperability-demo_rippey_2005.md)
+
+Main article: [Lineage of results formats](../topics/report-formats/results-format-lineage.md)
+
 ### Dimensioning completeness
 
 *Also: dimension completeness; completeness check; 完备性检查; 尺寸完备性*
@@ -365,6 +425,14 @@ Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact
 A neutral, human-readable language for dimensional measuring programs, with an input part (features, tolerances, sensors, operations) and an output part for results. [ANSI/DMIS 105.3-2016](../sources/d/dmis-5-3_dmsc_2016.md)
 
 Main article: [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
+
+### Document requirements definition
+
+*Also: DRD; DRDs; document requirements definitions*
+
+A normative annex of a space standard that sets the content of one document, such as a test, inspection or NDT report, but not its layout or file format. [ECSS-E-ST-10-02C](../sources/e/ecss-e-st-10-02c-rev1-verification_ecss_2018.md)
+
+Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
 
 ### Domain adaptation
 

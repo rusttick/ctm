@@ -31,5 +31,6 @@ JIS G 0415:2024 鋼及び鋼製品—検査文書 (English: Steel and steel prod
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Material certificates and product inspection documents](../../topics/report-formats/material-inspection-documents.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
 <!-- referenced-by:end -->

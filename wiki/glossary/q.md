@@ -35,6 +35,23 @@ In Russian and Polish practice, tests that end development or judge the first in
 
 Main article: [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md)
 
+### Qualified electronic signature
+
+*Also: qualified electronic signatures; enhanced qualified electronic signature; усиленная квалифицированная электронная подпись*
+
+An electronic signature based on a qualified certificate, with the strongest legal standing under a signature law. (general definition)
+Russian electronic verification certificates, notices and protocols carry an enhanced qualified electronic signature. [Order No. 2510](../sources/v/verification-procedure-certificate-content-order-2510_minpromtorg_2020.md)
+
+Main article: [Electronic records, signatures and data integrity](../topics/report-formats/electronic-records-and-data-integrity.md)
+
+### Qualified measure
+
+*Also: qualified measures; qualified_measure_schema; uncertainty qualifier; value qualifier; ISO 10303-45*
+
+STEP's way of attaching qualifiers to a measured value, such as a standard uncertainty or a qualitative uncertainty, after the GUM. [Ríos et al. 2020](../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md)
+
+Main article: [Uncertainty in reports and result formats](../topics/report-formats/uncertainty-in-report-formats.md)
+
 ### Quality management system
 
 *Also: QMS; quality management systems*
@@ -43,3 +60,19 @@ An organisation's documented system of policies, processes and records for meeti
 ISO 9001 holds the generic requirements; sector standards for aerospace, automotive, rail, medical devices and the nuclear supply chain build on it. [ISO 9001:2015](../sources/i/iso-9001-qms-requirements_iso_2015.md)
 
 Main article: [What first article inspection is](../topics/first-article-inspection/fai-definition-and-scope.md)
+
+### Quality Measurement Data
+
+*Also: QMD; AIAG D-25*
+
+An export-only XML schema for variable, attribute and binary measurements from measuring devices other than CMMs. [Zhao et al. 2012b](../sources/q/qif-integrating-metrology_zhao_2012.md)
+
+Main article: [Lineage of results formats](../topics/report-formats/results-format-lineage.md)
+
+### Quality requirements specification
+
+*Also: QRS; QRSs; quality requirements specifications; information requirements specification; information requirements specifications*
+
+An oil-and-gas procurement specification per equipment type that sets quality-system, inspection and traceability requirements; an information requirements specification lists the documents to deliver. [IOGP JIP33](../sources/i/iogp-jip33-quality-requirements-specifications_iogp_2022.md)
+
+Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)

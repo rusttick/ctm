@@ -28,5 +28,5 @@ ISO 17635:2025 Non-destructive testing of welds — General rules for metallic m
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
 <!-- referenced-by:end -->

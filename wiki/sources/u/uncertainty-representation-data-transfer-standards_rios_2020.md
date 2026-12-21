@@ -40,6 +40,10 @@ Ríos, J.; Staudter, G.; Weber, M.; Anderl, R. (2020). A Review, Focused on Data
 ## Referenced by
 
 - [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: Q](../../glossary/q.md)
 - [ISO 10303-235:2019 — Industrial automation systems and integration — Product data representation and exchange — Part 235: Application protocol: Engineering properties and materials information](../i/iso-10303-235-engineering-properties_iso_2019.md)
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

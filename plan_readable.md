@@ -284,7 +284,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 12. Topic: tolerancing, GD&T and GPS (16 pages, 39 glossary entries)
 - [x] 13. Topic: CAD and PMI inputs (17 pages, 52 glossary entries)
 - [x] 14. Topic: CT data formats and metadata (13 pages, 52 glossary entries)
-- [ ] 15–22. The other eight topic folders, in the order of the table in § 3.2
+- [x] 15. Topic: report and output formats (14 pages, 42 glossary entries)
+- [ ] 16–22. The other seven topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -355,3 +356,8 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Two facts appear only in the digest's open questions, not in the entries: the RTK detector origin and the CTSimU image origin.
   - Sun 2014: cited as volume 36(2); the page footers print 2013, vol. 35, no. 2.
   - Licence mismatches noted in entries: Zarr v3 (CC-BY-3.0 vs 4.0), the PMDco paper, McGuiness 2026.
+- Run 15 (report formats):
+  - `areas/P0-05/digest.md` attributes "y ± U, k, coverage probability, at most two significant digits" to ILAC-P14; the entry does not record it (the two-digit rule is under NIT-DICLA-021).
+  - Digest attributes the DICOM TID 1500 report content to the DICOM entry of P0-04, which does not record it; the T09 Bridge entry does.
+  - Digest places requirement definitions in ECSS-Q-ST-20C annexes, and report clauses in ISO 17636-2, ISO 17635 and EN 12681, that their entries do not record.
+  - The ISO/IEC 17020:2026 update sits inside the 2012 entry.

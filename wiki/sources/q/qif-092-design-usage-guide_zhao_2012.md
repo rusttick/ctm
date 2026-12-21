@@ -39,5 +39,5 @@ Zhao, Y.F.; Kramer, T.; Rippey, W.G.; Stone, R.; Hoffman, M.; Hoffman, S. (2012)
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
 <!-- referenced-by:end -->

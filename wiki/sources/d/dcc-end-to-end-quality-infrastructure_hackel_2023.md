@@ -29,4 +29,5 @@ Hackel, S.; Schönhals, S.; Doering, L.; Engel, T.; Baumfalk, R. (2023). The Dig
 ## Referenced by
 
 - [DCC — Digital Calibration Certificate XML Schema Definition, version 3.3.0 (dcc.xsd), importing the D-SI schema (https://ptb.de/si/v2.2.1/SI_Format.xsd) and W3C XML Signature](dcc-xsd_ptb_2024.md)
+- [Digital certificates and reports as outputs](../../topics/report-formats/digital-certificates-and-reports.md)
 <!-- referenced-by:end -->

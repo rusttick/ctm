@@ -36,5 +36,6 @@ ANSI/DMIS 105.3-2016 Dimensional Measuring Interface Standard (DMIS) 5.3, Dimens
 - [Characteristic lists and DMIS](../../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: D](../../glossary/d.md)
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
 - [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 <!-- referenced-by:end -->

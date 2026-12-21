@@ -45,7 +45,9 @@ ILAC (2019). ILAC-G8:09/2019 Guidelines on Decision Rules and Statements of Conf
 - [Global ACI-TECH-1-002 (G) Guidelines on Decision Rules and Statements of Conformity, issued and effective 2026-06-26](decision-rules-global-aci-tech-1-002-czech_cia_2026.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: G](../../glossary/g.md)
+- [Glossary: S](../../glossary/s.md)
 - [ISO/IEC 17025 Crosswalk — Reporting the Results (2005 vs 2017)](../i/iso17025-78-crosswalk_nist_2018.md)
 - [KOLAS-G-002 의사결정 규칙 및 적합성 진술에 관한 지침](decision-rules-conformity-kolas-g-002_kats_2020.md)
+- [Reports of laboratories and inspection bodies](../../topics/report-formats/laboratory-and-inspection-body-reports.md)
 - [Statements of conformity provided by laboratories](../s/statements-conformity-laboratories_cop_2023.md)
 <!-- referenced-by:end -->

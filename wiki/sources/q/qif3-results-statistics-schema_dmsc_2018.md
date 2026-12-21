@@ -53,6 +53,7 @@ Dimensional Metrology Standards Consortium (2018). Quality Information Framework
 - [AIAG D-23 — Dimensional Markup Language (DML) specification, version 3.0](../d/dml-d23_aiag_2009.md)
 - [ANSI/DMIS 105.3-2016 — Dimensional Measuring Interface Standard (DMIS) 5.3, Dimensional Metrology Standards Consortium; international counterpart ISO 22093:2011 Industrial automation systems and integration — Physical device control — Dimensional Measuring …](../d/dmis-5-3_dmsc_2016.md)
 - [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: I](../../glossary/i.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: X](../../glossary/x.md)
@@ -60,6 +61,8 @@ Dimensional Metrology Standards Consortium (2018). Quality Information Framework
 - [ISO 23952:2020 — Automation systems and integration — Quality information framework (QIF) — An integrated model for manufacturing quality information](../i/iso-23952_iso_2020.md)
 - [QIF 4.0 (draft revision of ANSI/DMSC QIF 3.0-2018 / ISO 23952:2020), status: draft in working group; ANSI submission intended](qif-4-0-draft_dmsc_2024.md)
 - [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
+- [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 - [Quality Information Framework (QIF) 3.0 — XML schemas for the input side: QIFDocument.xsd, QIFProduct.xsd (MBD), Features.xsd, Characteristics.xsd, IntermediatesPMI.xsd, PrimitivesPMI.xsd, QIFPlan.xsd](qif3-mbd-plan-schema_dmsc_2018.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

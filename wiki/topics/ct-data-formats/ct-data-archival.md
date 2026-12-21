@@ -114,6 +114,7 @@ The record holds archival assessments of some of the formats CT data use and sev
 - [Compression codecs inside CT formats](compression-codecs.md)
 - [CT data formats and metadata](README.md)
 - [DICONDE and DICOM](diconde-and-dicom.md)
+- [Electronic records, signatures and data integrity](../report-formats/electronic-records-and-data-integrity.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: F](../../glossary/f.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)

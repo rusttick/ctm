@@ -27,5 +27,6 @@ IPC (Association Connecting Electronics Industries) data-exchange and traceabili
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
+- [Record and document requirements by sector](../../topics/report-formats/sector-record-requirements.md)
 <!-- referenced-by:end -->

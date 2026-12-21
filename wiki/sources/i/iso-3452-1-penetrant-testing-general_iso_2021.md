@@ -30,5 +30,5 @@ ISO 3452-1:2021 / EN ISO 3452-1:2021 Non-destructive testing — Penetrant testi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
 <!-- referenced-by:end -->

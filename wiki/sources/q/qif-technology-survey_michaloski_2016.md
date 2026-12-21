@@ -40,4 +40,6 @@ Michaloski, J.L.; Hedberg, T.D.; Huang, H.-M.; Kramer, T.R. (2016). End-to-End Q
 
 - [A Review, Focused on Data Transfer Standards, of the Uncertainty Representation in the Digital Twin Context](../u/uncertainty-representation-data-transfer-standards_rios_2020.md)
 - [Design and Usage Guide for Version 0.92 of the Quality Information Framework Data Model and XML (Extensible Markup Language) Schemas](qif-092-design-usage-guide_zhao_2012.md)
+- [Glossary: S](../../glossary/s.md)
+- [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 <!-- referenced-by:end -->

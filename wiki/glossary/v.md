@@ -71,6 +71,23 @@ Light spreading inside the scintillator that adds signal beyond the directly hit
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 
+### Verification control document
+
+*Also: VCD; VCDs; verification matrix*
+
+A space-project document that lists each requirement with its verification method and points to the evidence and the close-out status. [ECSS-E-ST-10-02C](../sources/e/ecss-e-st-10-02c-rev1-verification_ecss_2018.md)
+
+Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
+
+### Verification of measuring instruments
+
+*Also: verification of a measuring instrument; поверка; verification certificate; verification certificates; свидетельство о поверке; constat de vérification; verification report; verification reports; notice of unfitness; извещение о непригодности*
+
+Checking whether a measuring instrument meets its metrological requirements, such as maximum permissible errors, with a conforms-or-not result. (general definition)
+French company metrology records it in a verification report; Russian legal metrology records it first in a federal registry. [NF X07-011](../sources/n/nf-x07-011-verification-report-measuring-means_afnor_1994.md) [Order No. 2510](../sources/v/verification-procedure-certificate-content-order-2510_minpromtorg_2020.md)
+
+Main article: [Records, reports and certificates](../topics/report-formats/inspection-records-reports-and-certificates.md)
+
 ### Verification operator
 
 *Also: verification operators; opérateur de vérification*

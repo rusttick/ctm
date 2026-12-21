@@ -111,6 +111,7 @@ Medical devices, packaging, additive manufacturing and semiconductor fabs descri
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing data and build records](../report-formats/additive-manufacturing-data-records.md)
 - [First article equivalents across sectors](fai-sector-equivalents.md)
 - [First article inspection](README.md)
 - [Glossary: C](../../glossary/c.md)

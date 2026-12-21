@@ -28,5 +28,6 @@ AIAG D-23 Dimensional Markup Language (DML) specification, version 3.0 (later jo
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
 <!-- referenced-by:end -->

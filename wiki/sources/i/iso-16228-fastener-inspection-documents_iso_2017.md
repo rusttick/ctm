@@ -32,4 +32,5 @@ ISO 16228:2017 Fasteners — Types of inspection documents (EN ISO 16228:2018; S
 
 - [Committee NA 147-00-01 AA (NQSZ)](../d/din-55350-18-quality-inspection-certificates_din_1987.md)
 - [JIS G 0415:2024 — 鋼及び鋼製品—検査文書 (English: Steel and steel products — Inspection documents). Editions 1999, 2014](../j/jis-g-0415-steel-inspection-documents_jsa_2024.md)
+- [Material certificates and product inspection documents](../../topics/report-formats/material-inspection-documents.md)
 <!-- referenced-by:end -->

@@ -31,4 +31,7 @@ DIN 55350-18:1987-07 Begriffe der Qualitätssicherung und Statistik; Begriffe zu
 ## Referenced by
 
 - [ISO 16228:2017 — Fasteners — Types of inspection documents](../i/iso-16228-fastener-inspection-documents_iso_2017.md)
+- [Material certificates and product inspection documents](../../topics/report-formats/material-inspection-documents.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
+- [Records, reports and certificates](../../topics/report-formats/inspection-records-reports-and-certificates.md)
 <!-- referenced-by:end -->

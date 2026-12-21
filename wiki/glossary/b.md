@@ -263,6 +263,15 @@ In Go-ICP, a search that splits the space of rotations and translations into eve
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Build record
+
+*Also: build records; hardware production report; hardware production reports; HPR*
+
+The record of how one additively made item was built and checked. (general definition)
+In space powder-bed fusion it is the hardware production report: fabrication procedure, witness-specimen and NDT results, shop traveller, nonconformance and waiver references. [ECSS-Q-ST-70-80C](../sources/e/ecss-q-st-70-80c-metallic-pbf-space_ecss_2021.md)
+
+Main article: [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
+
 ### Bundle adjustment
 
 A calibration in which the geometry of every view and the 3D positions of the markers are optimised together, so that predicted marker images match measured ones.

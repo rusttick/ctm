@@ -72,6 +72,15 @@ For point-based registration it underestimated the error in simulations. [Potier
 
 Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
 
+### Legal metrology
+
+*Also: legally controlled measuring instruments*
+
+The part of metrology regulated by governments, such as type approval and verification of measuring instruments. (general definition)
+Its test reports and verification certificates have fixed forms. [OIML R 49-3:2024](../sources/o/oiml-r49-3-water-meter-test-report-format_oiml_2024.md) [Order No. 2510](../sources/v/verification-procedure-certificate-content-order-2510_minpromtorg_2020.md)
+
+Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
+
 ### Length measurement error
 
 *Also: length measurement errors; length error; length errors; volumetric length measurement error; E_Vol; E_L; bidirectional length error; E_Bi*

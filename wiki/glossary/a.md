@@ -11,6 +11,15 @@ The Japanese CT standard pairs it with reverification tests, which the user repe
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### Accreditation
+
+*Also: accredited; accreditation body; accreditation bodies; national accreditation body; accreditation mark; accreditation symbol; marchio ACCREDIA*
+
+Formal recognition by an authorised body that a laboratory or inspection body is competent to carry out stated tasks. (general definition)
+Accredited reports follow set content rules, and the accreditation body decides when its mark may appear on them. [Scognamiglio 2024](../sources/t/test-report-requirements-findings_accredia_2024.md) [ILAC-P15](../sources/i/ilac-p15-iso17020-application_ilac_2020.md)
+
+Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
+
 ### Accuracy ratio
 
 *Also: accuracy ratios; 精度比*
@@ -135,6 +144,24 @@ A grid of thin absorbing plates in front of the detector that passes rays coming
 One industrial study used a printed tungsten grid at 450 kV; it needs a second scan. [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+
+### AP219
+
+*Also: STEP AP219; ISO 10303-219; application protocol 219*
+
+The STEP application protocol for holding and exchanging dimensional inspection results together with their product data. [ISO 10303-219:2007](../sources/i/iso-10303-219_iso_2007.md)
+Two sources state that its ISO version ended up covering only measurement results. [Zhao et al. 2012b](../sources/q/qif-integrating-metrology_zhao_2012.md) [Pereira 2024](../sources/q/qif-iso23952-elementary-geometries_pereira_2024.md)
+
+Main article: [Lineage of results formats](../topics/report-formats/results-format-lineage.md)
+
+### AP235
+
+*Also: STEP AP235; ISO 10303-235*
+
+The STEP application protocol for engineering property and material data, with the tested sample and the approval that makes measurements valid. [ISO 10303-235:2019](../sources/i/iso-10303-235-engineering-properties_iso_2019.md)
+Per one review it uses all of STEP's uncertainty concepts. [Ríos et al. 2020](../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md)
+
+Main article: [Lineage of results formats](../topics/report-formats/results-format-lineage.md)
 
 ### Application protocol
 

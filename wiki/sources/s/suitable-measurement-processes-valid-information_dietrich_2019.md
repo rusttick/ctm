@@ -28,5 +28,5 @@ Dietrich, E. (2019). Geeignete Messprozesse – Valide Informationen. tm – Tec
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 <!-- referenced-by:end -->

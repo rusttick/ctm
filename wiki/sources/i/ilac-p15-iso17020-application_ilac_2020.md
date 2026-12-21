@@ -35,5 +35,9 @@ ILAC (2020). ILAC-P15:05/2020 Application of ISO/IEC 17020:2012 for the Accredit
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
+- [Electronic records, signatures and data integrity](../../topics/report-formats/electronic-records-and-data-integrity.md)
+- [Glossary: A](../../glossary/a.md)
 - [ISO/IEC 17020:2012 — Conformity assessment — Requirements for the operation of various types of bodies performing inspection](iso-iec-17020_iso_2012.md)
+- [Reports of laboratories and inspection bodies](../../topics/report-formats/laboratory-and-inspection-body-reports.md)
 <!-- referenced-by:end -->

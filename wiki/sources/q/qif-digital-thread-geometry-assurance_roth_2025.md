@@ -33,4 +33,5 @@ Roth, M.; Rezaei Aderiani, A.; Morse, E.P.; Wärmefjord, K.; Söderberg, R. (202
 ## Referenced by
 
 - [On the potential of the Quality Information Framework (QIF) standard driving the interoperability in variation simulation](qif-interoperability-variation-simulation_roth_2025.md)
+- [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 <!-- referenced-by:end -->

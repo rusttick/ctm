@@ -34,8 +34,10 @@ GJB 908—1990 首件鉴定 (English: First article qualification), Chinese nati
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article and approval report forms](../../topics/report-formats/fai-and-approval-report-forms.md)
 - [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
 - [HB 9102-2008 — 航空产品首件检验要求 (English: Requirements for first article inspection of aviation products), Chinese aviation industry standard](../h/hb-9102-aviation-fai_cac_2008.md)
 - [National first article regimes](../../topics/first-article-inspection/fai-national-regimes.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
 - [What first article inspection is](../../topics/first-article-inspection/fai-definition-and-scope.md)
 <!-- referenced-by:end -->

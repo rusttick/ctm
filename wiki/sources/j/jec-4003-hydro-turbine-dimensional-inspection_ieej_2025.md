@@ -32,5 +32,6 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
+- [Record and document requirements by sector](../../topics/report-formats/sector-record-requirements.md)
 <!-- referenced-by:end -->

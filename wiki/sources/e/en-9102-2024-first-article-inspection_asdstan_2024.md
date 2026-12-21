@@ -56,6 +56,7 @@ EN 9102:2024 Aerospace series — First article inspection requirements (prepare
 ## Referenced by
 
 - [Digital and model-based first article inspection](../../topics/first-article-inspection/model-based-fai.md)
+- [First article and approval report forms](../../topics/report-formats/fai-and-approval-report-forms.md)
 - [First article equivalents across sectors](../../topics/first-article-inspection/fai-sector-equivalents.md)
 - [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
 - [Glossary: A](../../glossary/a.md)

@@ -155,6 +155,8 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Reference data and testing of fitting software](fitting-software-reference-data.md)
+- [Report and output formats](../topics/report-formats/README.md)
+- [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
 - [Results data model (stage S)](S-results-data-model.md)
 - [Scale correction (stage G)](G-scale-correction.md)
 - [Simulation-based uncertainty](simulation-based-uncertainty.md)

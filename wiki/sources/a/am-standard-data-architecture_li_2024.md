@@ -34,5 +34,5 @@ Li, S.; Feng, S.C.; Kuan, A.; Lu, Y. (2024). Toward a Standard Data Architecture
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Additive manufacturing data and build records](../../topics/report-formats/additive-manufacturing-data-records.md)
 <!-- referenced-by:end -->

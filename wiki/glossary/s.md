@@ -147,6 +147,15 @@ It is sensitive to the number of rays and behaves unexpectedly near extremities.
 
 Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 
+### Shop traveller
+
+*Also: shop travellers; traveller; travellers; traveler*
+
+A document that goes with an item through production and records the operations done on it. (general definition)
+Space AM hardware production reports refer to it. [ECSS-Q-ST-70-80C](../sources/e/ecss-q-st-70-80c-metallic-pbf-space_ecss_2021.md)
+
+Main article: [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
+
 ### Shrinking sphere
 
 *Also: shrinking-sphere algorithm; shrinking sphere algorithm*
@@ -204,6 +213,15 @@ Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to
 A run made with production tooling, gauges, settings and operators to supply parts for approval; one automotive customer sets one hour to one shift and at least 300 parts. [Astemo Americas 2026](../sources/s/supplier-development-manual-section-02_astemo_2026.md)
 
 Main article: [Per-cavity, per-tool and per-site practice](../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
+
+### Simple acceptance
+
+*Also: shared risk*
+
+A decision rule without a guard band: an item is accepted when its measured value lies inside the tolerance. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
+Citing that guideline, one note gives up to 50 % probability of false accept at the tolerance limit. [Čop 2023](../sources/s/statements-conformity-laboratories_cop_2023.md)
+
+Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 
 ### Simulated annealing
 
@@ -357,6 +375,15 @@ Measurement uncertainty expressed as a standard deviation.
 Standard uncertainties of all inputs combine into a combined standard uncertainty; multiplied by a coverage factor, it gives the expanded uncertainty. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Statistical process control
+
+*Also: SPC; control chart; control charts; control limits; run rules*
+
+Monitoring a production process with statistics of measured characteristics, for example control charts with control limits and run rules. (general definition)
+A NIST survey treats it as the main "quality analysis" across parts, feeding causes and changes back upstream. [Michaloski et al. 2016](../sources/q/qif-technology-survey_michaloski_2016.md)
+
+Main article: [QIF results and statistics](../topics/report-formats/qif-results-and-statistics.md)
 
 ### Statistical tolerancing
 

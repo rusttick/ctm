@@ -35,5 +35,7 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
+- [Reports of laboratories and inspection bodies](../../topics/report-formats/laboratory-and-inspection-body-reports.md)
 - [ГОСТ 3.1502-85 — Единая система технологической документации. Формы и правила оформления документов на технический контроль (English: Unified system for technological documentation (ESTD). Forms and rules of making documents on technical control). In force …](gost-3-1502-technical-control-documents_gosstandart_1985.md)
 <!-- referenced-by:end -->

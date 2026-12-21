@@ -30,5 +30,5 @@ EN 15085-5:2023 Railway applications — Welding of railway vehicles and compone
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Record and document requirements by sector](../../topics/report-formats/sector-record-requirements.md)
 <!-- referenced-by:end -->

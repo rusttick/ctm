@@ -131,6 +131,7 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: L](../../glossary/l.md)
 - [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md)
+- [Lineage of results formats](../report-formats/results-format-lineage.md)
 - [Linking the definition to inspection data](definition-to-inspection-links.md)
 - [Semantic and presentation PMI](semantic-and-presentation-pmi.md)
 - [Tessellated nominals and tolerances on meshes](tessellated-nominals.md)

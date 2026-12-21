@@ -198,6 +198,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)
 - [Reference data and testing of fitting software](fitting-software-reference-data.md)
 - [Registration (stage L)](L-registration.md)
+- [Report and output formats](../topics/report-formats/README.md)
 - [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 - [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)

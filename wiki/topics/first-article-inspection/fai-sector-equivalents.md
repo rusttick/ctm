@@ -158,6 +158,7 @@ This page sets these practices side by side; automotive approval and process val
 - [Glossary: T](../../glossary/t.md)
 - [National first article regimes](fai-national-regimes.md)
 - [Process validation and qualification](process-validation-and-qualification.md)
+- [Record and document requirements by sector](../report-formats/sector-record-requirements.md)
 - [Steps of a first article inspection](fai-process-steps.md)
 - [What first article inspection is](fai-definition-and-scope.md)
 <!-- referenced-by:end -->

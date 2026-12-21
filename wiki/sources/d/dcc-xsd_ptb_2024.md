@@ -48,7 +48,9 @@ Physikalisch-Technische Bundesanstalt (2019–2024). DCC — Digital Calibration
 ## Referenced by
 
 - [Case study on the generation and use of digital calibration certificates](dcc-generation-use-case-study_smith_2024.md)
+- [Digital certificates and reports as outputs](../../topics/report-formats/digital-certificates-and-reports.md)
 - [Document describing a universal and flexible structure for digital calibration certificates (DCC)](dcc-universal-structure_wiedenhoefer_2019.md)
+- [Electronic records, signatures and data integrity](../../topics/report-formats/electronic-records-and-data-integrity.md)
 - [Entwicklung eines digitalen Prüfberichts für additiv gefertigte Bauteile](digital-test-report-additive-parts-dcc_laquai_2026.md)
 - [FD X07-012:1995-11 — Métrologie — Métrologie dans l'entreprise — Certificat d'étalonnage des moyens de mesure (English: Metrology — Company metrology — Calibration certificate of measuring means). Documentation booklet (fascicule de documentation), 21 pp.; …](../f/fd-x07-012-calibration-certificate-measuring-means_afnor_1995.md)
 - [Formats for result records](../../stages/result-record-formats.md)
@@ -58,5 +60,6 @@ Physikalisch-Technische Bundesanstalt (2019–2024). DCC — Digital Calibration
 - [Glossary: X](../../glossary/x.md)
 - [IDTA 02065-1 Submodel Digital Quality Documents — Part 1: Core elements, Version 1.0 (March 2026)](../i/idta-02065-digital-quality-documents_idta_2026.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 - [XML Signature Syntax and Processing Version 1.1](../x/xml-signature-syntax-processing-1-1_w3c_2013.md)
 <!-- referenced-by:end -->

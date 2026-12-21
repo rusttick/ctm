@@ -31,5 +31,7 @@ ISO 10303-235:2019 Industrial automation systems and integration — Product dat
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: A](../../glossary/a.md)
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
+- [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

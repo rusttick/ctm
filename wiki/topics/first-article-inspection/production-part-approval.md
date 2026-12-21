@@ -119,6 +119,7 @@ The same scheme appears as initial-sample approval in German practice and has be
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article and approval report forms](../report-formats/fai-and-approval-report-forms.md)
 - [First article equivalents across sectors](fai-sector-equivalents.md)
 - [First article inspection](README.md)
 - [First article records and reports](fai-records-and-reports.md)

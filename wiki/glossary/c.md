@@ -19,6 +19,15 @@ ISO 15530-3 uses calibrated workpieces of similar size and geometry to find the 
 
 Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
+### Calibration certificate
+
+*Also: calibration certificates; certificat d'étalonnage; certificado de calibração*
+
+A document from a calibration laboratory giving calibration results with their uncertainty, the influencing conditions and evidence of metrological traceability. [NIST 17025 crosswalk](../sources/i/iso17025-78-crosswalk_nist_2018.md)
+French company metrology separates it from the verification report, which states only whether an instrument conforms. [FD X07-012](../sources/f/fd-x07-012-calibration-certificate-measuring-means_afnor_1995.md) [NF X07-011](../sources/n/nf-x07-011-verification-report-measuring-means_afnor_1994.md)
+
+Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
+
 ### Canny edge detector
 
 *Also: Canny*
@@ -74,7 +83,7 @@ Main article: [Registration (stage L)](../stages/L-registration.md)
 
 ### Certificate of conformance
 
-*Also: certificates of conformance; C of C; CoC*
+*Also: certificates of conformance; C of C; CoC; certificate of conformity; certificates of conformity; Osvědčení o jakosti a kompletnosti; 产品合格证*
 
 A supplier's statement that delivered items meet the order's requirements. (general definition)
 Aerospace FAI accepts a detailed one from special-process suppliers; one prime does not accept a plain one in place of material certificates. [EN 9102:2024](../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md) [Textron Systems 2018](../sources/s/supplier-fai-instruction-qa-sp52_textron_2018.md)
@@ -435,6 +444,15 @@ The number by which a combined standard uncertainty is multiplied to give an exp
 CT budgets in the record use k = 2. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Coverage interval
+
+*Also: coverage intervals; coverage probability; coverage region; coverage regions; hyper-ellipsoidal coverage region*
+
+An interval that contains the value of a quantity with a stated probability. (general definition)
+D-SI can state uncertainty as a coverage interval with standard uncertainty, bounds and probability, and as hyper-ellipsoidal coverage regions for vectors. [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md)
+
+Main article: [Uncertainty in reports and result formats](../topics/report-formats/uncertainty-in-report-formats.md)
 
 ### Crack
 

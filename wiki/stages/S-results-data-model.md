@@ -174,6 +174,7 @@ Details are on [Provenance and integrity of result records](result-record-proven
 - [Formats for result records](result-record-formats.md)
 - [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
+- [Report and output formats](../topics/report-formats/README.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

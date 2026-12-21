@@ -30,4 +30,8 @@ IOGP JIP33 (2019–2026). Quality Requirements Specifications (QRS, IOGP S-6xxQ 
 ## Referenced by
 
 - [API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural Gas Industry, 10th](../a/api-spec-q1-oil-gas-qms_api_2023.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: Q](../../glossary/q.md)
+- [Material certificates and product inspection documents](../../topics/report-formats/material-inspection-documents.md)
+- [Record and document requirements by sector](../../topics/report-formats/sector-record-requirements.md)
 <!-- referenced-by:end -->

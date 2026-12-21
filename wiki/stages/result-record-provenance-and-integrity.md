@@ -131,6 +131,7 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
 ## Referenced by
 
 - [Archiving CT data](../topics/ct-data-formats/ct-data-archival.md)
+- [Electronic records, signatures and data integrity](../topics/report-formats/electronic-records-and-data-integrity.md)
 - [Formats for result records](result-record-formats.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: B](../glossary/b.md)
@@ -144,6 +145,7 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
 - [Glossary: T](../glossary/t.md)
 - [Glossary: X](../glossary/x.md)
 - [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
+- [Report and output formats](../topics/report-formats/README.md)
 - [Results data model (stage S)](S-results-data-model.md)
 - [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

@@ -23,5 +23,5 @@ ASTM E1570-19 Standard Practice for Fan Beam Computed Tomographic (CT) Examinati
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
 <!-- referenced-by:end -->

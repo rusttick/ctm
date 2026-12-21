@@ -103,5 +103,6 @@ Such lists can be written by hand, extracted from drawings, generated from a mod
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: F](../../glossary/f.md)
+- [Lineage of results formats](../report-formats/results-format-lineage.md)
 - [QIF on the input side](qif-product-definition-and-plans.md)
 <!-- referenced-by:end -->

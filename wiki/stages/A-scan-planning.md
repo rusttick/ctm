@@ -156,6 +156,7 @@ Physics of penetration and material limits is on [X-ray physics and material lim
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: I](../glossary/i.md)
@@ -165,6 +166,7 @@ Physics of penetration and material limits is on [X-ray physics and material lim
 - [Glossary: R](../glossary/r.md)
 - [Glossary: T](../glossary/t.md)
 - [Projection correction (stage B)](B-projection-correction.md)
+- [Report and output formats](../topics/report-formats/README.md)
 - [Scale correction (stage G)](G-scale-correction.md)
 - [Simulation-based uncertainty](simulation-based-uncertainty.md)
 <!-- referenced-by:end -->

@@ -39,5 +39,12 @@ ECSS-Q-ST-70-80C (2021-07-30) Space product assurance — Processing and quality
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing data and build records](../../topics/report-formats/additive-manufacturing-data-records.md)
+- [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: W](../../glossary/w.md)
 - [ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM co-publica](../i/iso-astm-am-part-qualification-data-standards_iso.md)
 <!-- referenced-by:end -->

@@ -41,8 +41,12 @@ Nummiluikki, J.; Saxholm, S.; Kärkkäinen, A.; Koskinen, S. (2023). Digital Cal
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Digital certificates and reports as outputs](../../topics/report-formats/digital-certificates-and-reports.md)
 - [Digitalisation of metrology for improving trustworthiness and management of measurement data in industrial IoT systems](../m/metrology-digitalisation-iiot-thesis_mustapaa_2022.md)
+- [Electronic records, signatures and data integrity](../../topics/report-formats/electronic-records-and-data-integrity.md)
 - [ETSI EN 319 — 132-1 V1.3.1](../x/xades-baseline-signatures-en-319-132-1_etsi_2024.md)
+- [Glossary: E](../../glossary/e.md)
 - [SmartCom Digital System of Units (D-SI) Guide for the use of the metadata-format used in metrology for the easy-to-use, safe, harmonised and unambiguous digital transfer of metrological data, Version 1.3, Second Edition](dsi-guide_hutzschenreuter_2020.md)
+- [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 - [Validation methods in the preparation of XML-based Digital Calibration Certificates (DCCs)](dcc-xml-validation-methods_soylevoktem_2023.md)
 <!-- referenced-by:end -->

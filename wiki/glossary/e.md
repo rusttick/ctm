@@ -40,6 +40,24 @@ The Russian and CIS design-documentation term for a 3D model that is itself a de
 
 Main article: [National practice for model-based definition](../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 
+### Electronic record
+
+*Also: electronic records; closed system; open system*
+
+A record created, changed, kept and sent in electronic form. (general definition)
+US rules accept electronic records in place of paper if systems are validated, keep audit trails and protect records through their retention period. [21 CFR Part 11](../sources/c/cfr21-part11-electronic-records_fda_2026.md)
+
+Main article: [Electronic records, signatures and data integrity](../topics/report-formats/electronic-records-and-data-integrity.md)
+
+### Electronic seal
+
+*Also: electronic seals; digital seal; digital seals; e-seal; 电子签章*
+
+A cryptographic seal that an organisation, rather than a person, applies to a document to show its origin and integrity. (general definition)
+One certificate trial used organisation-level seals in XAdES form; a Chinese draft embeds a seal in electronic test reports. [Nummiluikki et al. 2023](../sources/d/dcc-industrial-application_nummiluikki_2023.md) [T/CAS draft (CAS 2020)](../sources/e/electronic-test-report-basic-information_cas_2020.md)
+
+Main article: [Electronic records, signatures and data integrity](../topics/report-formats/electronic-records-and-data-integrity.md)
+
 ### Empirical cupping correction
 
 *Also: ECC*

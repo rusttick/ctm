@@ -38,5 +38,8 @@ Pereira, G.C. (2024). Estudo de modelos de informação normalizados da metrolog
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: A](../../glossary/a.md)
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
+- [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 <!-- referenced-by:end -->

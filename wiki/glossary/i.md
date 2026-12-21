@@ -89,6 +89,33 @@ In DICOM and DICONDE, the definition of one kind of stored object, such as a CT 
 
 Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
+### Inspection and test plan
+
+*Also: ITP; ITPs; inspection and test plans*
+
+A plan that lists the inspections and tests of an item, where in production they occur and who performs or witnesses them. (general definition)
+Oil-and-gas procurement specifications require quality plans and inspection and test plans with stated content. [IOGP JIP33](../sources/i/iogp-jip33-quality-requirements-specifications_iogp_2022.md)
+
+Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
+
+### Inspection certificate
+
+*Also: inspection certificates*
+
+- An output of an inspection body under the inspection-body standard, beside the inspection report. [ISO/IEC 17020](../sources/i/iso-iec-17020_iso_2012.md)
+- A material certificate of type 3.1 or 3.2, with specific-inspection results validated by an inspector independent of production, and for 3.2 also by the purchaser's. [EN 10204:2004](../sources/e/en-10204_cen_2004.md)
+
+Main article: [Records, reports and certificates](../topics/report-formats/inspection-records-reports-and-certificates.md)
+
+### Inspection lot
+
+*Also: inspection lots; 检验批; main control item; main control items; 主控项目; general items; 一般项目*
+
+A batch of work accepted or rejected as a unit on the basis of a sampled inspection. (general definition)
+Chinese construction acceptance records each inspection lot in a table of main control items and general items, with sample sizes and results. [Ningbo unified forms 2022](../sources/c/construction-unified-record-forms-ningbo_nbjs_2022.md)
+
+Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
+
 ### Inspection performance map
 
 *Also: inspection performance maps*
@@ -96,6 +123,33 @@ Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md
 A map of how well a CT set-up would reveal defects at each position in a part. One simulation framework maximised it at seeded defect positions to choose pose and distances. [Vidal et al. 2024](../sources/x/xray-simulation-gvxr-ct-setup_vidal_2024.md)
 
 Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
+### Inspection record
+
+*Also: inspection records; inspection and test records; QA records; quality records; 检验记录*
+
+The documented measured data and observations of an inspection, kept as evidence. (general definition)
+US nuclear rules require it to identify the inspector, the type of observation, results, acceptability and action on deficiencies. [10 CFR 50 App. B](../sources/c/cfr10-part50-appb-qa-criteria_nrc_2026.md)
+
+Main article: [Records, reports and certificates](../topics/report-formats/inspection-records-reports-and-certificates.md)
+
+### Inspection report
+
+*Also: inspection reports; 检验报告*
+
+A report that states the results of an inspection and judges conformity against requirements. (general definition)
+Space rules ask it to link each requirement to the verification control document, with expected finding, conformance or deviation, signature and date. [ECSS-E-ST-10-02C](../sources/e/ecss-e-st-10-02c-rev1-verification_ecss_2018.md)
+
+Main article: [Records, reports and certificates](../topics/report-formats/inspection-records-reports-and-certificates.md)
+
+### Inspection traceability
+
+*Also: InspectionTraceability; traceability fields; traceability block*
+
+The block of a QIF results file that records who inspected what, for whom and when: organisations, orders, report number, scope, software, operator, times and plan. [QIF 3.0 schemas](../sources/q/qif3-results-statistics-schema_dmsc_2018.md)
+It is traceability of the record, not metrological traceability.
+
+Main article: [QIF results and statistics](../topics/report-formats/qif-results-and-statistics.md)
 
 ### Installation, operational and performance qualification
 

@@ -34,6 +34,7 @@ AIAG (2006). Production Part Approval Process (PPAP), 4th edition (product code 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article and approval report forms](../../topics/report-formats/fai-and-approval-report-forms.md)
 - [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
 - [Glossary: P](../../glossary/p.md)
 - [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)

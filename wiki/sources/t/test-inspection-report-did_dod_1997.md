@@ -44,6 +44,9 @@ US Department of Defense (1997). DI-NDTI-80809B Data Item Description: Test/Insp
 ## Referenced by
 
 - [Authority conformity inspection and government first article testing](../../topics/first-article-inspection/authority-and-government-first-article.md)
+- [First article and approval report forms](../../topics/report-formats/fai-and-approval-report-forms.md)
 - [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
 - [Glossary: D](../../glossary/d.md)
+- [Record and document requirements by sector](../../topics/report-formats/sector-record-requirements.md)
+- [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

@@ -26,4 +26,6 @@ IEEE Std 1636.1-2018 Software Interface for Maintenance Information Collection a
 ## Referenced by
 
 - [IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designation and t](ipc-electronics-data-exchange-traceability-standards_ipc.md)
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
+- [Record and document requirements by sector](../../topics/report-formats/sector-record-requirements.md)
 <!-- referenced-by:end -->

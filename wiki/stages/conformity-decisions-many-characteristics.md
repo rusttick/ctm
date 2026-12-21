@@ -97,6 +97,7 @@ With hundreds of characteristics on one part, the chance that at least one decis
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
 - [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
+- [Report and output formats](../topics/report-formats/README.md)
 - [Results data model (stage S)](S-results-data-model.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

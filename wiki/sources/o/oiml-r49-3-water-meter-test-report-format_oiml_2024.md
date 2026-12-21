@@ -37,5 +37,8 @@ OIML (2024). OIML R 49-3:2024 (E) Water meters for cold potable water and hot wa
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: T](../../glossary/t.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
+- [Reports of laboratories and inspection bodies](../../topics/report-formats/laboratory-and-inspection-body-reports.md)
 <!-- referenced-by:end -->

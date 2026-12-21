@@ -43,5 +43,7 @@ ECSS-Q-ST-70-15C (2021-05-01) Space product assurance — Non-destructive testin
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
+- [Glossary: R](../../glossary/r.md)
 - [ISO 3452-1:2021 — EN ISO 3452-1:2021 Non-destructive testing — Penetrant testing — Part 1: General principles](../i/iso-3452-1-penetrant-testing-general_iso_2021.md)
 <!-- referenced-by:end -->

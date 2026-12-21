@@ -72,6 +72,15 @@ A generalised form gives a robust inside-or-outside answer for meshes with holes
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### Witness specimen
+
+*Also: witness specimens*
+
+A test specimen built or processed together with a part, so that tests on it stand for the part's material. (general definition)
+Space AM production reports include witness-specimen test results. [ECSS-Q-ST-70-80C](../sources/e/ecss-q-st-70-80c-metallic-pbf-space_ecss_2021.md)
+
+Main article: [Additive manufacturing data and build records](../topics/report-formats/additive-manufacturing-data-records.md)
+
 ### World coordinate system
 
 *Also: WCS; world coordinates; CRPIX; CRVAL; CDELT*

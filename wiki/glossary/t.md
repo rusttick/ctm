@@ -62,6 +62,15 @@ One recommended practice keeps a link from each facet to its exact CAD face so m
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### Test report
+
+*Also: test reports; Prüfbericht; rapporto di prova; RdP; протокол испытаний; 시험성적서*
+
+A document from a testing laboratory that states the test results for the items tested. (general definition)
+ISO/IEC 17025 sets its common content, from identification on every page to the person who authorised it. [NIST 17025 crosswalk](../sources/i/iso17025-78-crosswalk_nist_2018.md)
+
+Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
+
 ### Test-process suitability
 
 *Also: test process suitability; Prüfprozesseignung; suitability ratio*
@@ -308,6 +317,15 @@ Main article: [First article equivalents across sectors](../topics/first-article
 Evaluating a standard uncertainty by means other than statistics of repeated observations, such as certificates, specifications or earlier data. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Type evaluation
+
+*Also: type evaluation report; type evaluation reports*
+
+Testing of a measuring-instrument type against the requirements of its recommendation before approval. (general definition)
+The OIML water-meter recommendation has a part that fixes the report format of every type-evaluation test. [OIML R 49-3:2024](../sources/o/oiml-r49-3-water-meter-test-report-format_oiml_2024.md)
+
+Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
 
 ### Type test
 

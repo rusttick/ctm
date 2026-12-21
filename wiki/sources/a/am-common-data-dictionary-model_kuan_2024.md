@@ -39,6 +39,8 @@ Kuan, A.; Aggour, K.S.; Li, S.; Lu, Y.; Mohr, L.; Kitt, A.; Macdonald, H. (2024)
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Additive manufacturing data and build records](../../topics/report-formats/additive-manufacturing-data-records.md)
+- [Glossary: D](../../glossary/d.md)
 - [ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM co-publica](../i/iso-astm-am-part-qualification-data-standards_iso.md)
 - [Toward a Standard Data Architecture for Additive Manufacturing](am-standard-data-architecture_li_2024.md)
 <!-- referenced-by:end -->

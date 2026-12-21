@@ -138,6 +138,15 @@ ISO50 and Otsu are global thresholds. [Pirillo et al. 2024](../sources/s/surface
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
 
+### Government quality assurance representative
+
+*Also: GQAR; GQARs; government quality assurance representatives*
+
+The customer government's representative who oversees a defence supplier's quality assurance and witnesses inspections. (general definition)
+NATO final-inspection rules require telling the GQAR when an inspection device fails recalibration. [ČOS 051673 (AQAP-2131)](../sources/a/aqap-2131-final-inspection-test-cos-051673_uos_2021.md)
+
+Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
+
 ### GPS matrix
 
 *Also: GPS matrix model; matrix model; chain link; chain links; GPS Masterplan*

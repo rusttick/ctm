@@ -30,5 +30,6 @@ Riaño, C.; Álvares, A.J. (2019). Integrated Inspection System STEP-Compliant f
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Lineage of results formats](../../topics/report-formats/results-format-lineage.md)
 - [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 <!-- referenced-by:end -->

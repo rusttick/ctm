@@ -33,5 +33,7 @@ Yokoyama, T.; Sato, M.; Ozawa, K. (2024). アスファルト混合所の品質�
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Electronic records, signatures and data integrity](../../topics/report-formats/electronic-records-and-data-integrity.md)
 - [Investigation of Digital Calibration Certificate - Digital Test Report Sharing in Metrology Network](../d/dcc-dtr-sharing-metrology-network_danaci_2024.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
 <!-- referenced-by:end -->

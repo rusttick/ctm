@@ -33,5 +33,6 @@ VDA QMC (2026). VDA Band 1 — Dokumentierte Information und Aufbewahrung / Volu
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Electronic records, signatures and data integrity](../../topics/report-formats/electronic-records-and-data-integrity.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
 <!-- referenced-by:end -->

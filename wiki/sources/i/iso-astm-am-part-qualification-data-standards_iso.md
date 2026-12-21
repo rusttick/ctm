@@ -28,5 +28,5 @@ ISO/ASTM joint additive-manufacturing standards that govern part, build and qual
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Additive manufacturing data and build records](../../topics/report-formats/additive-manufacturing-data-records.md)
 <!-- referenced-by:end -->

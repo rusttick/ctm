@@ -115,6 +115,7 @@ It is the one open format in the record that holds a part's geometry, its tolera
 - [CAD and PMI inputs](README.md)
 - [Characteristic lists and DMIS](characteristic-lists-and-dmis.md)
 - [Glossary: D](../../glossary/d.md)
+- [QIF results and statistics](../report-formats/qif-results-and-statistics.md)
 - [Semantic and presentation PMI](semantic-and-presentation-pmi.md)
 - [STEP application protocols](step-application-protocols.md)
 <!-- referenced-by:end -->

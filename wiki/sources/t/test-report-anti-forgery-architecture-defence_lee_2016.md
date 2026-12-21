@@ -37,5 +37,7 @@ Lee, D.; Jeon, S.; Bae, M. (2016). 군수품 시험성적서 위·변조 방지 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Electronic records, signatures and data integrity](../../topics/report-formats/electronic-records-and-data-integrity.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

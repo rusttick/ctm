@@ -33,9 +33,11 @@ VDA Band 2 Sicherung der Qualität von Lieferungen — Produktionsprozess- und P
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [First article and approval report forms](../../topics/report-formats/fai-and-approval-report-forms.md)
 - [First article records and reports](../../topics/first-article-inspection/fai-records-and-reports.md)
 - [Glossary: P](../../glossary/p.md)
 - [IATF 16949:2016 — Quality management system requirements for automotive production and relevant service parts organizations](../i/iatf-16949-automotive-qms_iatf_2016.md)
+- [National report conventions](../../topics/report-formats/national-report-conventions.md)
 - [Production part approval and initial-sample approval](../../topics/first-article-inspection/production-part-approval.md)
 - [VDA Band 1 — Dokumentierte Information und Aufbewahrung / Volume 1 — Documented Information and Retention](vda1-documented-information-retention_vda_2026.md)
 <!-- referenced-by:end -->
