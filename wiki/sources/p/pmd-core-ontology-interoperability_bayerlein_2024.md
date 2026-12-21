@@ -35,5 +35,5 @@ Bayerlein, B.; Schilling, M.; Birkholz, H.; Jung, M.; Waitelonis, J.; Mädler, L
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

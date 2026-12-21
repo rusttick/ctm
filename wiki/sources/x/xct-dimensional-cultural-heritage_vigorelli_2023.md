@@ -45,5 +45,6 @@ Vigorelli, L. (2023). Dimensional measurements with X-ray computed tomography an
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

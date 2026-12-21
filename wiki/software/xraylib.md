@@ -29,5 +29,5 @@ C library with bindings for X-ray interaction data: cross sections (photoelectri
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Scan planning (stage A)](../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

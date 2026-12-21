@@ -29,6 +29,14 @@ High-density inclusions in electron-beam-melted titanium are among the CT exampl
 
 Main article: [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 
+### Inclusion proof
+
+*Also: inclusion proofs; membership proof; membership proofs; audit path*
+
+A short proof that a given entry is in a log, checked against the log's signed root hash. [RFC 9162](../sources/m/merkle-log-certificate-transparency-v2_laurie_2021.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
 ### Individual-fibre tracking
 
 *Also: fibre tracking; individual fibre tracking; single-fibre extraction; fibre tracking algorithm*
@@ -37,6 +45,14 @@ Finding each fibre in a CT volume and following its centre line, which gives its
 It needs finer voxels than texture-based orientation methods; at 3 µm voxels, 76.9 % of glass fibres were extracted correctly in one study. [Salaberger et al. 2015](../sources/f/fibre-orientation-accuracy-xct_salaberger_2015.md) [Martulli et al. 2025](../sources/f/fibre-length-orientation-automated-microct-sfrp_martulli_2025.md)
 
 Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
+
+### Inspection performance map
+
+*Also: inspection performance maps*
+
+A map of how well a CT set-up would reveal defects at each position in a part. One simulation framework maximised it at seeded defect positions to choose pose and distances. [Vidal et al. 2024](../sources/x/xray-simulation-gvxr-ct-setup_vidal_2024.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
 ### Intensity-based registration
 

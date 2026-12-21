@@ -51,7 +51,12 @@ Physikalisch-Technische Bundesanstalt (2019–2024). DCC — Digital Calibration
 - [Document describing a universal and flexible structure for digital calibration certificates (DCC)](dcc-universal-structure_wiedenhoefer_2019.md)
 - [Entwicklung eines digitalen Prüfberichts für additiv gefertigte Bauteile](digital-test-report-additive-parts-dcc_laquai_2026.md)
 - [FD X07-012:1995-11 — Métrologie — Métrologie dans l'entreprise — Certificat d'étalonnage des moyens de mesure (English: Metrology — Company metrology — Calibration certificate of measuring means). Documentation booklet (fascicule de documentation), 21 pp.; …](../f/fd-x07-012-calibration-certificate-measuring-means_afnor_1995.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 - [GEMIMEG-II — How metrology can go digital](../g/gemimeg-ii-metrology-digital_engel_2023.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: X](../../glossary/x.md)
 - [IDTA 02065-1 Submodel Digital Quality Documents — Part 1: Core elements, Version 1.0 (March 2026)](../i/idta-02065-digital-quality-documents_idta_2026.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [XML Signature Syntax and Processing Version 1.1](../x/xml-signature-syntax-processing-1-1_w3c_2013.md)
 <!-- referenced-by:end -->

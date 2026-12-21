@@ -55,6 +55,15 @@ A survey of point-cloud denoising uses it to score results. [Wang et al. 2025](.
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 
+### Characteristic
+
+*Also: characteristics; inspection characteristic; product characteristic; key characteristic*
+
+A feature of a part that has a requirement, such as a dimension with a tolerance, and is checked during inspection. (general definition)
+The first-article forms list each characteristic with its number, requirement and result. [IAQG 2020](../sources/a/as9102-forms_iaqg_2020.md)
+
+Main article: [First article inspection](../topics/first-article-inspection/README.md)
+
 ### Chebyshev fit
 
 *Also: Chebyshev fits; minimax fit; Chebyshev association; Chebyshev best fit; Tschebyscheff-Ausgleich*
@@ -63,6 +72,15 @@ A fit that minimises the largest distance from the points to the ideal element, 
 For form it gives the minimum zone; its cost has corners and hidden local minima, so it is harder to compute than least squares. [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md)
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Coefficient of thermal expansion
+
+*Also: CTE; thermal expansion; thermal expansion coefficient; coefficients of thermal expansion*
+
+The relative change in length of a material per kelvin of temperature change. (general definition)
+A hole grid used to calibrate CT scale was made of Invar foil with a coefficient below 1e-6 /K. [Neuschaefer-Rube et al. 2022](../sources/r/radiographic-scale-calibration-validation_neuschaeferrube_2022.md)
+
+Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 
 ### Coherent point drift
 
@@ -151,6 +169,15 @@ An extension of plug-and-play reconstruction in which several agents, one per da
 For scans at several poses, each pose's data term is written in a common frame through the pose transform. [Yang et al. 2022](../sources/m/multi-pose-fusion-sparse-view-consensus-equilibrium_yang_2022.md)
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Consistency proof
+
+*Also: consistency proofs; incremental proof*
+
+A short proof that a log as seen now is an extension of the log as seen earlier, with nothing removed or changed. [RFC 9162](../sources/m/merkle-log-certificate-transparency-v2_laurie_2021.md)
+Its size grows only with the logarithm of the log length in tree-based logs. [Crosby & Wallach 2009](../sources/t/tamper-evident-logging-data-structures_crosby_2009.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
 
 ### Constrained least-squares datum fit
 

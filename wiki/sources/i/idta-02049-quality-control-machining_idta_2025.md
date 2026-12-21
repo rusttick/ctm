@@ -42,5 +42,7 @@ Industrial Digital Twin Association (2025). IDTA 02049 Quality Control for Machi
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: A](../../glossary/a.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

@@ -39,5 +39,6 @@ Müller, J.; Herold, F.; Schneider, T. (2021). Methode zur Optimierung der Bildq
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: P](../../glossary/p.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

@@ -2,6 +2,14 @@
 
 # Glossary: D
 
+### D-SI
+
+*Also: Digital System of Units; D-SI format; SI format*
+
+An XML format for numbers in metrology: value, SI unit and uncertainty, given as an expanded uncertainty or a coverage interval, with covariance for lists of values. [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md)
+
+Main article: [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
+
 ### Dark field
 
 *Also: dark fields; dark image; dark frame; offset image; offset correction; Dunkelbild*
@@ -10,6 +18,14 @@ An image taken without X-rays, giving each pixel's signal with no radiation; it 
 One practice paper counts this offset correction as part of detector calibration. [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+
+### Data completeness
+
+*Also: Tuy completeness; Tuy-Smith completeness; soft Tuy completeness; completeness criterion; data completeness criterion*
+
+How fully a set of source positions samples the object for exact reconstruction. One paper replaces the yes-or-no Tuy test by a graded score of how well planes through a region are covered. [Schneider & Maier 2026](../sources/s/soft-tuy-completeness-projection-selection_schneider_2026.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
 ### Data fusion
 
@@ -162,6 +178,39 @@ A measure of the overlap between two segmentations, from 0 (none) to 1 (identica
 Several segmentation sources report it; one finds that networks trained with a Dice loss give overconfident probabilities. [Grolig et al. 2025](../sources/h/hmrf-unet-polyurethane-microct-unsupervised_grolig_2025.md) [Mehrtash et al. 2020](../sources/c/confidence-calibration-segmentation_mehrtash_2020.md)
 
 Main article: [Learned segmentation](../stages/learned-segmentation.md)
+
+### DICOM
+
+*Also: Digital Imaging and Communications in Medicine; DICOM PS3*
+
+The medical imaging standard for image files, their metadata and their exchange; its CT modules carry tube voltage, current, filter, distances and voxel geometry. [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md)
+
+Main article: [CT data formats and metadata](../topics/ct-data-formats/README.md)
+
+### DICOM structured report
+
+*Also: DICOM SR; structured reporting; TID 1500; measurement report; DICOM measurement report*
+
+A DICOM document that holds analysis results; its measurement-report template stores coded findings, numbers with coded units and regions of interest, with references to the source images. [Bridge et al. 2022](../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md)
+
+Main article: [Formats for result records](../stages/result-record-formats.md)
+
+### Digital calibration certificate
+
+*Also: DCC; DCCs; digital calibration certificates*
+
+A machine-readable calibration certificate in XML, with administrative data, measurement results with units and uncertainties, statements including conformity, and an optional signature. [Physikalisch-Technische Bundesanstalt 2019](../sources/d/dcc-xsd_ptb_2024.md)
+
+Main article: [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
+
+### Digital signature
+
+*Also: digital signatures; electronic signature; electronic signatures; XML signature; XML-DSig*
+
+A cryptographic value computed with a private key over data, which anyone with the matching certificate can check for origin and integrity. (general definition)
+One method embeds such signatures, with metadata on who did what, inside STEP and QIF files. [Hedberg et al. 2016a](../sources/e/embedding-x509-certificates-3d-models_hedberg_2016.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
 
 ### Digital twin
 

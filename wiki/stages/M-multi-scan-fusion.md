@@ -155,4 +155,5 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
 - [Registration (stage L)](L-registration.md)
+- [Scan planning (stage A)](A-scan-planning.md)
 <!-- referenced-by:end -->

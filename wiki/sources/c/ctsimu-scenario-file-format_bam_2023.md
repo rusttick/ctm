@@ -45,4 +45,7 @@ WIPANO CTSimU Project (2023). CTSimU Scenario Descriptions — a data format spe
 ## Referenced by
 
 - [CTSimU toolbox](../../software/ctsimu-toolbox.md)
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: J](../../glossary/j.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

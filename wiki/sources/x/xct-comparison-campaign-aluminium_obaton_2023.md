@@ -46,5 +46,5 @@ Obaton, A.-F.; Tanich, A.; Fischer, N.; Antona, S.; Montagner, F.; Genot, S.; Br
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

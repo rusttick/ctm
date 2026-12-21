@@ -128,5 +128,7 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - [Glossary: S](../glossary/s.md)
 - [Glossary: U](../glossary/u.md)
 - [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)
+- [Scale correction (stage G)](G-scale-correction.md)
+- [Scan planning (stage A)](A-scan-planning.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

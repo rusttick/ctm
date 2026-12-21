@@ -38,6 +38,7 @@ Poludniowski, G.G.; Omar, A.; Bujila, R.; Andreo, P. (2021). Technical Note: Spe
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [SpekPy](../../software/spekpy.md)
 - [Technical note: SpekPy Web—online x-ray spectrum calculations using an interface to the SpekPy toolkit](spekpy-web-spectrum-calculations_vorbau_2024.md)
 - [XCal](../../software/xcal.md)

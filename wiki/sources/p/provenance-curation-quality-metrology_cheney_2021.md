@@ -38,5 +38,7 @@ Cheney, J.; Chapman, A.; Davidson, J.; Forbes, A. (2021). Data provenance, curat
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: P](../../glossary/p.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

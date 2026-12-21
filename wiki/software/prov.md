@@ -20,5 +20,5 @@ Python implementation of the W3C PROV data model with import and export in PROV-
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Results data model (stage S)](../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

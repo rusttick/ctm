@@ -44,5 +44,6 @@ ETSI EN 319 132-1 V1.3.1 (2024-07). Electronic Signatures and Trust Infrastructu
 - [ETSI EN 319 — 102-1 V1.4.1](../s/signature-validation-procedures-en-319-102-1_etsi_2024.md)
 - [ETSI EN 319 — 142-1 V1.2.1](../p/pades-baseline-signatures-en-319-142-1_etsi_2024.md)
 - [Internet X.509 Public Key Infrastructure Time-Stamp Protocol (TSP)](../t/time-stamp-protocol-rfc3161_adams_2001.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Secure Exchange of Digital Metrological Data in a Smart Overhead Crane](../s/secure-exchange-metrological-data-crane_mustapaa_2022.md)
 <!-- referenced-by:end -->

@@ -34,5 +34,5 @@ ETSI EN 319 142-1 V1.2.1 (2024-01). Electronic Signatures and Infrastructures (E
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

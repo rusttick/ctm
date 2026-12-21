@@ -38,5 +38,6 @@ Dewulf, W. (2013). CT Traceability - Calibration and Accuracy. Workshop presenta
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

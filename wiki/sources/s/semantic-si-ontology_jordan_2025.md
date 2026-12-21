@@ -40,4 +40,5 @@ Jordan, M.; Lanza, G.; Schönhals, S.; Auer, S. (2025). The Semantic SI Ontology
 ## Referenced by
 
 - [Design and Implementation of an Ontology for Measurement Terminology in Digital Calibration Certificates](../d/dcc-measurement-terminology-ontology_wang_2024.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 <!-- referenced-by:end -->

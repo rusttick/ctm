@@ -171,6 +171,15 @@ It has been used for a scatter kernel in projections and for the 3D point spread
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Blockchain
+
+*Also: ledger; ledgers; distributed ledger; permissioned ledger; smart contract; smart contracts*
+
+A shared, append-only record kept by several parties, in which each block is bound to the one before by a hash. (general definition)
+One design keeps inspection records of serial-numbered parts on a permissioned ledger, with the images stored elsewhere and bound by their hash. [Hafez et al. 2026](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
 ### Bootstrap
 
 *Also: bootstrapping; bootstrapped; bootstrap confidence band*

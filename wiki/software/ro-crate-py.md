@@ -20,5 +20,5 @@ Python library to create and read Research Object Crates (RO-Crate 1.2 and 1.3 p
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Results data model (stage S)](../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

@@ -43,5 +43,6 @@ Zanini, F.; Savio, E.; Carmignato, S. (2021). Uncertainty determination of X-ray
 - [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: N](../../glossary/n.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

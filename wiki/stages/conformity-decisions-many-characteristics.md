@@ -94,5 +94,6 @@ With hundreds of characteristics on one part, the chance that at least one decis
 - [Glossary: P](../glossary/p.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
+- [Results data model (stage S)](S-results-data-model.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

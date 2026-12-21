@@ -173,6 +173,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - [Learned segmentation](learned-segmentation.md)
 - [Measuring resolution and noise](resolution-and-noise-measurement.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
+- [Scale correction (stage G)](G-scale-correction.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

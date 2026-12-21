@@ -38,4 +38,5 @@ Hedberg, T.; Lubell, J.; Fischer, L.; Maggiano, L.; Barnard Feeney, A. (2016). T
 
 - [ASME Y14.41-2019 — Digital Product Definition Data Practices](../a/asme-y14-41_asme_2019.md)
 - [ASME Y14.47-2023 — Model Organization Practices](../a/asme-y14-47_asme_2023.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 <!-- referenced-by:end -->

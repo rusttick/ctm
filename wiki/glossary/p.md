@@ -55,6 +55,15 @@ In one high-porosity CoCr sample about 93 % of the pore volume formed one connec
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
+### Persistent identifier
+
+*Also: persistent identifiers; PID; QPId; QPid; QIF persistent identifier*
+
+An identifier that stays the same for an item across files and versions. (general definition)
+QIF links results to their characteristic definitions across files with such identifiers, which QIF 4.0 calls UUIDs. [Dimensional Metrology Standards Consortium 2018b](../sources/q/qif3-results-statistics-schema_dmsc_2018.md) [Dimensional Metrology Standards Consortium 2023](../sources/q/qif-4-0-draft_dmsc_2024.md)
+
+Main article: [Formats for result records](../stages/result-record-formats.md)
+
 ### Phantom
 
 *Also: phantoms; calibration phantom; test phantom; numerical phantom*
@@ -228,6 +237,23 @@ ISO 1101 defines it with the other location tolerances. [ISO 1101:2017](../sourc
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### Prefilter
+
+*Also: prefilters; pre-filter; pre-filters; beam filter; Vorfilter*
+
+A metal plate in front of the tube that removes low-energy X-rays before they reach the part, reducing beam hardening at the cost of signal. [Müller et al. 2021](../sources/p/prefilter-tube-voltage-optimisation-simulation_mueller_2021.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
+### Prescan
+
+*Also: prescans; pre-scan; low-dose prescan*
+
+A quick first scan of a part used to plan the main scan. (general definition)
+One trajectory method can use it in place of a CAD model. [Schneider et al. 2026](../sources/g/gradient-trajectory-optimisation-sparse-view-cbct_schneider_2026.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
 ### Prewitt operator
 
 *Also: Prewitt; 3D Prewitt*
@@ -332,6 +358,15 @@ A score for probabilistic predictions that is best, on average, when the predict
 Deep ensembles are trained with such a score, the negative log-likelihood or the Brier score. [Lakshminarayanan et al. 2017](../sources/d/deep-ensembles-predictive-uncertainty_lakshminarayanan_2016.md)
 
 Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
+
+### Provenance
+
+*Also: data provenance; PROV; W3C PROV; PROV-DM; PROV-O*
+
+A record of where data came from: which activities, using which inputs, by which people or programs, produced them. [PROV-DM](../sources/p/prov-data-model_w3c_2013.md)
+A metrology study notes that traceability chains already express the provenance of a result. [Cheney et al. 2021](../sources/p/provenance-curation-quality-metrology_cheney_2021.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
 
 ### Pseudonormal
 

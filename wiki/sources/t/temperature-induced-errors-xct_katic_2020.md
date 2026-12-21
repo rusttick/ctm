@@ -43,4 +43,5 @@ Katić, M.; Ferdelji, N.; Šestan, D. (2020). Investigation of temperature-induc
 ## Referenced by
 
 - [Charting the course towards dimensional measurement traceability by x-ray computed tomography](traceability-dimensional-xct-review_ferrucci_2021.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

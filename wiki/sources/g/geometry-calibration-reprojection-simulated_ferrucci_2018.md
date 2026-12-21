@@ -38,5 +38,8 @@ Ferrucci, M.; Hermanek, P.; Ametova, E.; Carmignato, S.; Dewulf, W. (2018). Meas
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: N](../../glossary/n.md)
+- [Glossary: R](../../glossary/r.md)
 - [Measurement of the X-ray computed tomography instrument geometry by minimization of reprojection errors - implementation on experimental data](geometry-calibration-reprojection-experimental_ferrucci_2018.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

@@ -28,3 +28,12 @@ One reconstruction computed from several projection data sets at once.
 Examples: scans at several poses with each pose transform inside the forward model, or several energy channels coupled by a shared regulariser. [Kostenko et al. 2018](../sources/r/registration-based-multi-orientation-tomography_kostenko_2018.md) [Cheng et al. 2019](../sources/m/multi-energy-ct-nonlocal-total-nuclear-generalized-variation_cheng_2019.md)
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### JSON
+
+*Also: JavaScript Object Notation; JSON Schema*
+
+A plain-text format for structured data as nested names and values. (general definition)
+One scan-description format for industrial CT is written in it. [WIPANO CTSimU Project 2023](../sources/c/ctsimu-scenario-file-format_bam_2023.md)
+
+Main article: [CT data formats and metadata](../topics/ct-data-formats/README.md)

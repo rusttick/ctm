@@ -39,4 +39,6 @@ Ostrowska, K.; Sładek, J.A.; Wołkanowski, P.; Dominik, I.; Owczarek, D.; Nykie
 ## Referenced by
 
 - [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Glossary: T](../../glossary/t.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

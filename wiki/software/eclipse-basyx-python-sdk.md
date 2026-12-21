@@ -20,5 +20,5 @@ Python implementation of the Asset Administration Shell metamodel with JSON/XML 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Results data model (stage S)](../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

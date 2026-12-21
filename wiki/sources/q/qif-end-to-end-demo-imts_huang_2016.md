@@ -35,5 +35,6 @@ Huang, H.-M.; Michaloski, J.; Campbell, D.; Stone, R.; Kramer, T.; Brown, C.; Br
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

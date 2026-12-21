@@ -29,5 +29,5 @@ MATLAB toolkit (I-STAR lab, Johns Hopkins University) for X-ray spectrum calcula
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Scan planning (stage A)](../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

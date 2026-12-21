@@ -39,4 +39,8 @@ Crosby, S.A.; Wallach, D.S. (2009). Efficient Data Structures for Tamper-Evident
 ## Referenced by
 
 - [Certificate Transparency Version 2.0](../m/merkle-log-certificate-transparency-v2_laurie_2021.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: T](../../glossary/t.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

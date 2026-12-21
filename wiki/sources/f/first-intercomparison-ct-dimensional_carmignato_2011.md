@@ -43,5 +43,5 @@ Carmignato, S.; Pierobon, A.; Savio, E. (2011). First international intercompari
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

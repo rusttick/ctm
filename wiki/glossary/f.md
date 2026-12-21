@@ -99,6 +99,15 @@ An analytical reconstruction: each projection is filtered and then back-projecte
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### First article inspection
+
+*Also: FAI; first-article inspection; first article inspection report; FAIR; first-article report*
+
+A complete check of the first part made by a new or changed process against every requirement of its design, recorded in a report. (general definition)
+In aerospace the report is made of three forms: part identity, materials and processes, and a table of characteristics with results. [IAQG 2020](../sources/a/as9102-forms_iaqg_2020.md)
+
+Main article: [First article inspection](../topics/first-article-inspection/README.md)
+
 ### Flat-field correction
 
 *Also: flat field; flat fields; flat-field; gain correction; gain-offset correction; two-point flat field; blank scan; white field; Hellfeld- und Dunkelbildkorrektur; correction de champ plat*

@@ -192,6 +192,7 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)
 - [Reference data and testing of fitting software](fitting-software-reference-data.md)
+- [Results data model (stage S)](S-results-data-model.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Simulation-based uncertainty](simulation-based-uncertainty.md)
 - [Uncertainty of a registration](registration-uncertainty.md)

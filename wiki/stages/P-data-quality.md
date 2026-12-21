@@ -149,6 +149,7 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 - [Glossary: C](../glossary/c.md)
 - [Glossary: R](../glossary/r.md)
 - [Probability of detection](probability-of-detection.md)
+- [Scan planning (stage A)](A-scan-planning.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 <!-- referenced-by:end -->

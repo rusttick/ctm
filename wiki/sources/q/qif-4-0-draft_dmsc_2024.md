@@ -32,5 +32,6 @@ Dimensional Metrology Standards Consortium (2023–2024). QIF 4.0 (draft revisio
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: P](../../glossary/p.md)
 <!-- referenced-by:end -->

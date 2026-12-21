@@ -50,6 +50,8 @@ NEMA (2026). DICOM PS3 2026d — Digital Imaging and Communications in Medicine,
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: D](../../glossary/d.md)
 - [highdicom](../../software/highdicom.md)
 - [Highdicom: A Python library for standardized encoding of image annotations and machine learning model outputs in pathology and radiology](../h/highdicom-python-library-dicom-annotations_bridge_2021.md)
 <!-- referenced-by:end -->

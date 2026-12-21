@@ -41,7 +41,10 @@ Moreau, L.; Missier, P. (eds.); Belhajjame, K.; B'Far, R.; Cheney, J.; Coppens, 
 ## Referenced by
 
 - [Fusion of computational and experimental provenance in RO-Crate](../r/ro-crate-computational-experimental-provenance_ott_2026.md)
+- [Glossary: P](../../glossary/p.md)
 - [PROV-Overview: An Overview of the PROV Family of Documents](prov-overview_w3c_2013.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [Sharing interoperable workflow provenance: A review of best practices and their practical application in CWLProv](../w/workflow-provenance-cwlprov_khan_2019.md)
 - [Tracking and viewing modifications in digital calibration certificates](../d/dcc-modifications-tracking-viewing_galpin_2023.md)
 - [Why and Where: A Characterization of Data Provenance](../w/why-where-data-provenance_buneman_2001.md)

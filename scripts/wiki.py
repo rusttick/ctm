@@ -998,6 +998,9 @@ def check(only):
             coverage.append('%s: %d of %d cited sources are not cited by the pages built from it' % (rr, len(missing), len(keys)))
             warns[rr] += ['source dropped: ' + k for k in missing]
     uncited = [e.key for e in entries if not cited_by_written.get(e.path)]
+    for e in entries:
+        if not cited_by_written.get(e.path):
+            warns['areas/%s/sources.md' % e.area].append('entry not cited by any written page: ' + e.key)
 
     # report
     def wanted(r):

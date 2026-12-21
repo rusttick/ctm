@@ -39,5 +39,7 @@ Hedberg, T.D., Jr.; Krima, S.; Camelio, J.A. (2016). Embedding X.509 Digital Cer
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: X](../../glossary/x.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

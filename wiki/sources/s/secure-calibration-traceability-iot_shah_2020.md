@@ -37,5 +37,6 @@ Shah, R.; McIntee, M.; Nagaraja, S.; Bhandary, S.; Arote, P.; Kuri, J. (2020). S
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

@@ -35,5 +35,6 @@ EN 9300 series, Aerospace series — LOTAR — LOng Term Archiving and Retrieval
 
 - [GB/T 17678-2025 — CAD电子文件归档与管理规范 / Specification for filing and management of CAD electronic records](../g/gb-t-17678-cad-files-archiving_sac_2025.md)
 - [Metadata for Long Term Preservation of Product Data](../p/product-data-preservation-metadata_lubell_2010.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [STEP-file, ISO 10303-21 (format description fdd000448, last significant update 2026-07-30, draft status preliminary)](loc-step-file-format-description_loc.md)
 <!-- referenced-by:end -->

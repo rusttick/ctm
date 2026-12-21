@@ -25,3 +25,12 @@ A function that gives, at each point in space, the distance to the nearest surfa
 One interface-extraction method derives labelled regions from a learned field of this kind. [Chen et al. 2025](../sources/m/material-interface-generation-udf-non-manifold_chen_2025.md)
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
+### UUID
+
+*Also: UUIDs; universally unique identifier; universally unique identifiers; GUID*
+
+A 128-bit identifier, written as 32 hexadecimal digits in five groups, that is unique without a central registry. (general definition)
+A joint STEP and QIF practice uses UUIDs to link design characteristics to measured results. [CAx Implementor Forum and Digital Metrology… 2026](../sources/r/rp-cross-domain-exchange-downstream_caxif_2026.md)
+
+Main article: [Formats for result records](../stages/result-record-formats.md)

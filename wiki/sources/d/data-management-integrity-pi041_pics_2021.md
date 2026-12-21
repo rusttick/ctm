@@ -37,4 +37,5 @@ PIC/S (2021). Good Practices for Data Management and Integrity in Regulated GMP/
 ## Referenced by
 
 - [Guideline on data integrity](../w/who-data-integrity-guideline_who_2021.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

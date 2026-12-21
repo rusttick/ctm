@@ -110,6 +110,15 @@ It is meant for few views or a limited angular range. [Sidky & Pan 2008](../sour
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Asset administration shell
+
+*Also: AAS; asset administration shells; AAS submodel; submodel template*
+
+A standard digital description of an industrial asset, made of submodels for different kinds of data. (general definition)
+One submodel template holds quality-control data for machining: feature definitions with tolerances and, per measurement, the actual value and an in- or out-of-specification result. [IDTA 02049](../sources/i/idta-02049-quality-control-machining_idta_2025.md)
+
+Main article: [Formats for result records](../stages/result-record-formats.md)
+
 ### Attenuation coefficient
 
 *Also: attenuation coefficients; linear attenuation coefficient; mass attenuation coefficient; mass attenuation coefficients; attenuation values; μ/ρ*
@@ -118,3 +127,12 @@ How strongly a material weakens a narrow X-ray beam per unit path length; divide
 It depends on photon energy and composition, and tables give it for elements and compounds. [Hubbell & Seltzer 2004](../sources/x/xray-mass-attenuation-coefficients_hubbell_2004.md) [Berger et al. 2010](../sources/x/xcom-photon-cross-sections_berger_2010.md)
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
+### Audit trail
+
+*Also: audit trails*
+
+A secure, time-stamped log of who created, changed or deleted a record and when, kept so that earlier entries stay visible. [21 CFR Part 11](../sources/c/cfr21-part11-electronic-records_fda_2026.md)
+An accreditation guide asks that changes to inspection records stay traceable to the originals. [G-ENAC-24](../sources/d/data-integrity-guide-g-enac-24_enac_2022.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)

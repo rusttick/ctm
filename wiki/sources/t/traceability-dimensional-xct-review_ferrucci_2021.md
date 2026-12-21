@@ -38,5 +38,7 @@ Ferrucci, M.; Ametova, E. (2021). Charting the course towards dimensional measur
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: S](../../glossary/s.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

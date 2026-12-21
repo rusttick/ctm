@@ -38,5 +38,8 @@ Bridge, C.P.; Gorman, C.; Pieper, S.; Doyle, S.W.; Lennerz, J.K.; Kalpathy-Crame
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: D](../../glossary/d.md)
 - [highdicom](../../software/highdicom.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

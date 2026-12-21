@@ -39,5 +39,8 @@ Schneider, L.-S.; Wittl, S.; Herl, G.; Maier, A. (2026). Gradient-Based Trajecto
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: T](../../glossary/t.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [TIGRE](../../software/tigre.md)
 <!-- referenced-by:end -->

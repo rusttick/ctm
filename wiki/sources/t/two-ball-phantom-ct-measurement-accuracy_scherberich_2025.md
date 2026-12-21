@@ -42,5 +42,5 @@ Scherberich, J.; Windfelder, A. G.; Steinbart, J.; Krombach, G. A. (2025). Measu
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

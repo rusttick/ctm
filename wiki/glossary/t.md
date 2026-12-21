@@ -10,6 +10,14 @@ Measuring points by touching the part with a probe, as on a coordinate measuring
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 
+### Tamper evidence
+
+*Also: tamper-evident; tamper evident; tamper-evidence; manipulationssicher; tamper resistance; tamper-resistance*
+
+The property that any change to a record can be detected afterwards; tamper resistance, which prevents the change, is a stronger claim. [Nakrani 2026](../sources/a/auditweave-tamper-evident-evidence-layer_nakrani_2026.md) [Crosby & Wallach 2009](../sources/t/tamper-evident-logging-data-structures_crosby_2009.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
 ### Target registration error
 
 *Also: TRE*
@@ -54,6 +62,14 @@ Slow movement of the focal spot and the manipulator during a scan as the system 
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
+### Time stamp
+
+*Also: time stamps; time-stamp; time-stamps; timestamp; timestamps; trusted time stamp; time-stamping authority; TSA*
+
+A signed token from a trusted authority proving that data existed before a given time; the authority sees only a hash of the data. [RFC 3161](../sources/t/time-stamp-protocol-rfc3161_adams_2001.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
 ### Tolerance zone
 
 *Also: tolerance zones*
@@ -97,6 +113,15 @@ The sum of the gradient magnitudes over an image. As a regularisation term it fa
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Trajectory
+
+*Also: trajectories; scan trajectory; source trajectory; acquisition trajectory; orbit*
+
+The path of the source and detector relative to the part during a scan; a circle is the usual one. (general definition)
+Recent methods choose trajectories by data completeness and by penalising rays through long material paths. [Schneider et al. 2026](../sources/g/gradient-trajectory-optimisation-sparse-view-cbct_schneider_2026.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
 ### Transition band
 
 *Also: transition pixels; transition voxels*
@@ -104,6 +129,14 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 The blurred band between two phases, whose grey values can look like a third phase. One workflow removes these pixels first and assigns them at the end. [West et al. 2017](../sources/u/unsupervised-multiphase-segmentation-workflow_west_2017.md)
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
+### Transparency service
+
+*Also: transparency services; SCITT; signed statement; receipt; receipts*
+
+A service that registers signed statements in an append-only log and returns a receipt proving inclusion, so issuers can be held to what they signed. [RFC 9943](../sources/s/scitt-architecture-transparent-supply-chains_birkholz_2026.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
 
 ### Triangle mesh
 
@@ -139,6 +172,24 @@ A least-squares cost in which each residual counts only up to a set bound, so th
 TEASER uses it to estimate scale, rotation and translation from correspondences that are mostly wrong. [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
+
+### Tube current
+
+*Also: anode current; tube currents*
+
+The electron current in the X-ray tube; with the voltage it sets the tube power and the number of photons. (general definition)
+On one scanner it was not a free setting but followed from the voltage. [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
+### Tube voltage
+
+*Also: kV; kVp; X-ray tube voltage; acceleration voltage; Röhrenspannung*
+
+The voltage across the X-ray tube; it sets the highest photon energy and so how far the beam penetrates. (general definition)
+One laboratory fixed the minimum voltage per material density from the grey-value range of the projections. [Ostrowska et al. 2024](../sources/c/ct-voltage-selection-material-density_ostrowska_2024.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
 ### Tuy condition
 

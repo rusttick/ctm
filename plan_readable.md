@@ -279,7 +279,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 7. Stage N (6 pages, 55 glossary entries)
 - [x] 8. Stage O (6 pages, 52 glossary entries)
 - [x] 9. Stages P, Q, R (8 pages, 54 glossary entries)
-- [ ] 10. Stages A, G, S
+- [x] 10. Stages A, G, S (5 pages, 47 glossary entries)
 - [ ] 11–22. Topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
@@ -327,3 +327,7 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Wübbeler 2022: tagged as open licence but blocked for agents, abstract only; `overviews/T12.md` cites it as a framework source without that caveat.
   - EUCoM spreadsheets: `areas/T01/digest.md` says "not fetched"; T11 later recorded them as a tool entry (workbooks not opened).
   - Key year differs from citation year: Thompson (NPL MS 34) key 2022, cite 2021; Kuselman key 2020, cite 2021.
+- Run 10 (stages A, G, S):
+  - Stage G: the stage map in `AREAS.md` tags it D2–D4; `overviews/T12.md` lists options at D0 and D1 as well.
+  - Key year differs from citation year: qif-4-0-draft (2024 vs 2023), dcc-xsd_ptb_2024 (2019), highdicom Bridge (2021 vs 2022), lab CT metadata schema (2024 vs 2025).
+  - The entry for the Ferrucci 2018 experimental paper carries its own note "author list … check".

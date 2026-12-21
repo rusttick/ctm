@@ -48,6 +48,10 @@ Neuschaefer-Rube, U.; Illemann, J.; Sturm, M.; Bircher, B. A.; Meli, F.; Bellon,
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: R](../../glossary/r.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 - [Untersuchung der geometrischen Eigenschaften industrieller CT mit Hilfe eines neuartigen Prüfkörpers und den Methoden der Photogrammetrie [Investigation of the geometric properties of industrial CT with a novel test body and photogrammetric methods]](../c/ct-geometry-test-body-photogrammetry_neukamm_2010.md)
 - [画像測定機によるX線CT装置用検出器画像ひずみ基準器の評価 [Evaluation of a reference for X-ray CT detector distortion using a CMM with an imaging probing system]](../d/detector-distortion-reference-xct_kajima_2014.md)
 <!-- referenced-by:end -->

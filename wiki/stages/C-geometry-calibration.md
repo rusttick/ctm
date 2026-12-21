@@ -175,5 +175,6 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Reconstruction (stage D)](D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
+- [Scale correction (stage G)](G-scale-correction.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

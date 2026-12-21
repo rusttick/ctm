@@ -11,6 +11,15 @@ The orientation method of the EUCoM project finds an average scale error from ca
 
 Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 
+### Scale factor
+
+*Also: scale factors; scale correction factor; correction factor; Maßstabsfaktor; rescaling factor*
+
+The number by which measured lengths or the voxel size are multiplied to correct a scale error. [Ferrucci & Ametova 2021](../sources/t/traceability-dimensional-xct-review_ferrucci_2021.md)
+One study saw it drift from 1.0003 to 0.9931 over four months. [Vigorelli 2023](../sources/x/xct-dimensional-cultural-heritage_vigorelli_2023.md)
+
+Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
+
 ### Scatter
 
 *Also: scattered radiation; X-ray scatter; scattered photons; Compton scatter*
@@ -35,6 +44,15 @@ Main article: [Scatter estimation and correction](../stages/scatter-estimation-a
 The scattered signal divided by the direct (primary) signal at a point of the detector; it varies across a projection and with material and voltage. [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md)
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+
+### Schema
+
+*Also: schemas; XML schema; XSD; XML Schema Definition*
+
+A formal description of the structure a data file must have, against which a file can be checked automatically. (general definition)
+The digital calibration certificate and QIF are defined by XML schemas. [Physikalisch-Technische Bundesanstalt 2019](../sources/d/dcc-xsd_ptb_2024.md) [Dimensional Metrology Standards Consortium 2018b](../sources/q/qif3-results-statistics-schema_dmsc_2018.md)
+
+Main article: [Formats for result records](../stages/result-record-formats.md)
 
 ### Scintillator
 

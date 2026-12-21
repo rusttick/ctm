@@ -33,5 +33,6 @@ ASME Y14.45-2021 Measurement Data Reporting (published 2021-12-31; current, reaf
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

@@ -44,4 +44,5 @@ Li, W.; Mohan, K.A.; Sridhar, V.; Liu, X.; Forien, J.-B.; Bendahan, J.; Singh, S
 - [An indirect transmission measurement-based spectrum estimation method for computed tomography](../s/spectrum-estimation-indirect-transmission_zhao_2015.md)
 - [Glossary: X](../../glossary/x.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

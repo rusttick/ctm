@@ -42,5 +42,7 @@ Bundesamt für Sicherheit in der Informationstechnik (2024). BSI Technische Rich
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: E](../../glossary/e.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [공개포맷에 기반한 전자기록 보존 포맷 재설계 방향 연구](../p/preservation-formats-open-formats_oh_2016.md)
 <!-- referenced-by:end -->

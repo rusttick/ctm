@@ -37,5 +37,8 @@ Laurie, B.; Messeri, E.; Stradling, R. (2021). Certificate Transparency Version 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: M](../../glossary/m.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

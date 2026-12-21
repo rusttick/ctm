@@ -41,4 +41,5 @@ de Oliveira, F.B.; Porath, M.C.; Nardelli, V.C.; Arenhart, F.A.; Donatelli, G.D.
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: T](../../glossary/t.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

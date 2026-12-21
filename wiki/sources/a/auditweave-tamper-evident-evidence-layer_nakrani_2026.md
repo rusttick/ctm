@@ -38,5 +38,7 @@ Nakrani, V. (2026). AuditWeave: A Tamper-Evident, Auditor-Navigable Evidence Lay
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: H](../../glossary/h.md)
+- [Glossary: T](../../glossary/t.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

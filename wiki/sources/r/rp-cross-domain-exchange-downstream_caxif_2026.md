@@ -37,7 +37,9 @@ CAx Implementor Forum and Digital Metrology Standards Consortium (2026). Recomme
 ## Referenced by
 
 - [Defining requirements for integrating information between design, manufacturing, and inspection](requirements-design-manufacturing-inspection_hedberg_2022.md)
+- [Glossary: U](../../glossary/u.md)
 - [ISO 10303-21:2016 — Industrial automation systems and integration — Product data representation and exchange — Part 21: Implementation methods: Clear text encoding of the exchange structure](../i/iso-10303-21_iso_2016.md)
 - [ISO 10303-242:2025 — Industrial automation systems and integration — Product data representation and exchange — Part 242: Application protocol: Managed model-based 3D engineering](../i/iso-10303-242_iso_2025.md)
 - [Quality Information Framework (QIF) 3.0 — XML schemas for the input side: QIFDocument.xsd, QIFProduct.xsd (MBD), Features.xsd, Characteristics.xsd, IntermediatesPMI.xsd, PrimitivesPMI.xsd, QIFPlan.xsd](../q/qif3-mbd-plan-schema_dmsc_2018.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

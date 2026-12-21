@@ -38,5 +38,5 @@ Yang, M.; Wang, X.; Liu, Y.; Men, F.; Li, X.; Liu, W.; Wei, D. (2013). Automatic
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

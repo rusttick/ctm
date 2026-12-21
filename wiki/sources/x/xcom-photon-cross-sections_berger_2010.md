@@ -51,5 +51,6 @@ Berger, M.J.; Hubbell, J.H.; Seltzer, S.M.; Chang, J.; Coursey, J.S.; Sukumar, R
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: M](../../glossary/m.md)
 - [Hubbell, J.H.; Seltzer, S.M. (2004, v1.4; first issued 1995 as NISTIR 5632). Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficien](xray-mass-attenuation-coefficients_hubbell_2004.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [X-ray Transition Energies Database, NIST Standard Reference Database 128 (data last updated September 2005)](xray-transition-energies_deslattes_2005.md)
 <!-- referenced-by:end -->

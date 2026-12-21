@@ -40,4 +40,8 @@ Casaccia, S.; Pandarese, G.; Castorani, V.; Revel, G.M. (2024). Design of an exp
 
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Glossary: D](../../glossary/d.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: T](../../glossary/t.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

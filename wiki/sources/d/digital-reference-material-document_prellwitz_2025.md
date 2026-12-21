@@ -42,6 +42,7 @@ Prellwitz, M.; Koch, C.; Richter, S.; van de Kreeke, J.; Melzer, M.; Monavari, M
 ## Referenced by
 
 - [DIGITAL NIST: An examination of the obstacles and opportunities in the digital transformation of NIST's reference materials](digital-nist-reference-materials_diniscamara_2023.md)
+- [Formats for result records](../../stages/result-record-formats.md)
 - [IDTA 02049 Quality Control for Machining, Version 1.0 (2025-12-02)](../i/idta-02049-quality-control-machining_idta_2025.md)
 - [Verifiable Credentials Data Model v2.0](../v/verifiable-credentials-data-model-2-0_w3c_2025.md)
 <!-- referenced-by:end -->

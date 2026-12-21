@@ -38,5 +38,5 @@ Geiger, K.; Großeheide, J.; Wolfschläger, D.; Schmitt, R.H. (2026). Enabling m
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formats for result records](../../stages/result-record-formats.md)
 <!-- referenced-by:end -->

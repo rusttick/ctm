@@ -2,6 +2,24 @@
 
 # Glossary: H
 
+### Hash
+
+*Also: hash value; hashes; cryptographic hash; content hash; SHA-256; hash function*
+
+A short fixed-length value computed from data, which changes completely if the data change in any way. (general definition)
+One inspection ledger binds stored images to their records by a SHA-256 hash. [Hafez et al. 2026](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Hash chain
+
+*Also: hash chains; hash-chained ledger; hash-chained log*
+
+A log in which each entry includes the hash of the one before, so that any change, insertion or deletion breaks the chain when it is checked. [Nakrani 2026](../sources/a/auditweave-tamper-evident-evidence-layer_nakrani_2026.md)
+Someone able to recompute the whole chain can defeat it, so the newest hash must be anchored elsewhere.
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
 ### Hausdorff distance
 
 *Also: symmetric Hausdorff distance; Hausdorff*
@@ -70,6 +88,14 @@ A plate with an array of holes whose positions and diameters are calibrated, use
 A calibrated aluminium hole plate with 56 holes served to separate physical effects in CT simulations. [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md)
 
 Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+
+### Hole-grid standard
+
+*Also: hole grid; hole grids; hole grid standard; HGS; grid standard*
+
+A thin foil with a calibrated grid of holes, imaged in radiographs to measure the magnification and so the voxel size. [Neuschaefer-Rube et al. 2022](../sources/r/radiographic-scale-calibration-validation_neuschaeferrube_2022.md)
+
+Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 
 ### Hough transform
 

@@ -44,4 +44,5 @@ International Atomic Energy Agency (2015). Guidelines on Training, Examination a
 
 - [A New Methodology for Selecting CT Scanning Parameters Depending on the Density of Materials](../c/ct-voltage-selection-material-density_ostrowska_2024.md)
 - [Methode zur Optimierung der Bildqualität mittels Simulation geeigneter Röntgenparameter](../p/prefilter-tube-voltage-optimisation-simulation_mueller_2021.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

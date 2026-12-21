@@ -20,5 +20,5 @@ XML Schema Definition of the PTB Digital Calibration Certificate with documentat
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Results data model (stage S)](../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

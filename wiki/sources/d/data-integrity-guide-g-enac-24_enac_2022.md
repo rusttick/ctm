@@ -39,5 +39,6 @@ ENAC (Entidad Nacional de Acreditación) (2022). G-ENAC-24 Guía para el asegura
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: A](../../glossary/a.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

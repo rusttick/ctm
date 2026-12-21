@@ -162,6 +162,7 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 - [Glossary: T](../glossary/t.md)
 - [Glossary: W](../glossary/w.md)
 - [Multi-material interfaces](multi-material-interfaces.md)
+- [Scale correction (stage G)](G-scale-correction.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Surface determination (stage I)](I-surface-determination.md)
 - [Surface representation (stage K)](K-surface-representation.md)

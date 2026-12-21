@@ -38,5 +38,6 @@ Torres-Arias, S.; Afzali, H.; Kuppusamy, T.K.; Curtmola, R.; Cappos, J. (2019). 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Supply-chain Levels for Software Artifacts (SLSA) specification v1.2: "Build: Provenance" (predicate type https://slsa.dev/provenance/v1) and "Build: Track Basics" (status: Approved)](../s/slsa-build-provenance-v12_openssf_2025.md)
 <!-- referenced-by:end -->

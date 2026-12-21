@@ -38,5 +38,5 @@ Ferrucci, M.; Ametova, E.; Carmignato, S.; Dewulf, W.; et al. (2018). Measuremen
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

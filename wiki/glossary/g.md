@@ -64,6 +64,15 @@ The system of symbols and rules on drawings or models that limits the size, form
 
 Main article: [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 
+### Geometric magnification
+
+*Also: magnification; geometrical magnification; magnification ratio*
+
+The ratio of source-to-detector distance to source-to-object distance. (general definition)
+The voxel size is the detector pixel size divided by it. [Ferrucci & Ametova 2021](../sources/t/traceability-dimensional-xct-review_ferrucci_2021.md)
+
+Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
+
 ### Geometry calibration
 
 *Also: geometric calibration; geometrical calibration*

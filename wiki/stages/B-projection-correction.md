@@ -189,6 +189,8 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 - [Measuring resolution and noise](resolution-and-noise-measurement.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
 - [Reconstruction (stage D)](D-reconstruction.md)
+- [Scale correction (stage G)](G-scale-correction.md)
+- [Scan planning (stage A)](A-scan-planning.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

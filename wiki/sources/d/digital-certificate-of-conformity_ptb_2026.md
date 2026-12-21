@@ -35,5 +35,5 @@ Physikalisch-Technische Bundesanstalt (accessed 2026-11-08). Digital Certificate
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formats for result records](../../stages/result-record-formats.md)
 <!-- referenced-by:end -->

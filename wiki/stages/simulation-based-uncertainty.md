@@ -123,5 +123,6 @@ Details on what they output per voxel are on [Reconstruction uncertainty and rep
 - [Glossary: D](../glossary/d.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: V](../glossary/v.md)
+- [Scan planning (stage A)](A-scan-planning.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

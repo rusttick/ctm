@@ -2,6 +2,15 @@
 
 # Glossary: M
 
+### Magnification axis
+
+*Also: magnification axes*
+
+The line from source to detector along which the part is moved to change the magnification. (general definition)
+Slides show measured lengths changing by 1–2 µm with the workpiece position along it. [Dewulf 2013](../sources/c/ct-traceability-calibration-accuracy-slides_dewulf_2013.md)
+
+Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
+
 ### Manifold mesh
 
 *Also: manifold; 2-manifold; non-manifold; non-manifold edge; non-manifold junction; quasi-manifold; manifoldness*
@@ -149,6 +158,14 @@ A filter that replaces each value by the median of the values around it. (genera
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Merkle tree
+
+*Also: Merkle trees; Merkle log; hash tree; hash trees; history tree; Merkle-tree log*
+
+A tree of hashes in which each node is the hash of its children, so one root value commits to all entries and short proofs show that an entry is included. [RFC 9162](../sources/m/merkle-log-certificate-transparency-v2_laurie_2021.md) [Crosby & Wallach 2009](../sources/t/tamper-evident-logging-data-structures_crosby_2009.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
 ### Mesh decimation
 
 *Also: decimation; mesh simplification; surface simplification; decimated*
@@ -243,6 +260,15 @@ The narrowest zone of a given shape, such as two parallel planes or two concentr
 It is found by a Chebyshev fit. [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md)
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Mixed-integer linear programme
+
+*Also: MILP; mixed-integer linear program; integer programme*
+
+An optimisation problem with a linear objective and constraints in which some variables must be whole numbers. (general definition)
+One trajectory paper uses one to certify that a fast greedy choice of projections is close to optimal. [Schneider & Maier 2026](../sources/s/soft-tuy-completeness-projection-selection_schneider_2026.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
 ### Mixed-scale dense network
 

@@ -36,3 +36,12 @@ Main article: [Defect detection and segmentation](../stages/defect-detection-and
 A global threshold method named among the segmentation options in the BDG P 203 guideline; the research holds no description of it. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
 
 Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+
+### Knowledge graph
+
+*Also: knowledge graphs*
+
+Data stored as linked statements whose terms are defined in an ontology, so that a program can query and reason over them. (general definition)
+One pipeline joined STEP design data and QIF results in one knowledge graph to find mismatches. [Kwon et al. 2020](../sources/k/knowledge-graph-as-inspected_kwon_2020.md)
+
+Main article: [Formats for result records](../stages/result-record-formats.md)

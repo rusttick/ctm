@@ -39,5 +39,8 @@ Schneider, L.-S.; Maier, A. (2026). Soft Tuy-Completeness for Robust Projection 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: M](../../glossary/m.md)
 - [Gradient-Based Trajectory Optimisation over Continuous Poses for Sparse-View Cone-Beam CT. arXiv:2610.09579 [cs.CV] (v1, 7 Oct 2026)](../g/gradient-trajectory-optimisation-sparse-view-cbct_schneider_2026.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

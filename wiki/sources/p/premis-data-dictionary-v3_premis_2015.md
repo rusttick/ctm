@@ -40,5 +40,6 @@ PREMIS Editorial Committee (2015). PREMIS Data Dictionary for Preservation Metad
 
 - [Metadata for Long Term Preservation of Product Data](product-data-preservation-metadata_lubell_2010.md)
 - [Oxford Common File Layout Specification, version 1.1 (7 October 2022, updated 7 November 2024)](../o/ocfl-specification-v11_ocfl_2024.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [デジタル資料の長期保存のためのOAIS参照モデルによる情報パッケージの作成：東京大学史料編纂所を事例に](../o/oais-information-package-historiographical_kim_2025.md)
 <!-- referenced-by:end -->

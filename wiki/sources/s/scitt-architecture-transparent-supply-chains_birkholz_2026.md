@@ -39,5 +39,6 @@ Birkholz, H.; Delignat-Lavaud, A.; Fournet, C.; Deshpande, Y.; Lasker, S. (2026)
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: T](../../glossary/t.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

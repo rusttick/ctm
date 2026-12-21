@@ -38,5 +38,7 @@ US FDA. 21 CFR Part 11 Electronic Records; Electronic Signatures (eCFR text retr
 ## Referenced by
 
 - [G-ENAC-24 Guía para el aseguramiento de la integridad de datos, Rev. 4, marzo 2022, Serie 0 (English: Guide to assuring data integrity)](../d/data-integrity-guide-g-enac-24_enac_2022.md)
+- [Glossary: A](../../glossary/a.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [VDA Band 1 — Dokumentierte Information und Aufbewahrung / Volume 1 — Documented Information and Retention](../v/vda1-documented-information-retention_vda_2026.md)
 <!-- referenced-by:end -->

@@ -39,5 +39,6 @@ Schnitzer, J.; Sathyanarayana Raju, V.R.; Erdebil, N.E.; Herl, G.; Maier, A. (20
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: R](../../glossary/r.md)
+- [Scan planning (stage A)](../../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

@@ -41,5 +41,6 @@ KIT Data Manager / NFFA-Europe contributors (2025, last commit 2025-09-25). Lab 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

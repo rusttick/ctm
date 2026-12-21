@@ -33,5 +33,5 @@ ANSI/DMIS 105.3-2016 Dimensional Measuring Interface Standard (DMIS) 5.3, Dimens
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formats for result records](../../stages/result-record-formats.md)
 <!-- referenced-by:end -->

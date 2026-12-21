@@ -2,6 +2,14 @@
 
 # Glossary: R
 
+### Radiography in reversal orientation
+
+*Also: RRT; radiography in reversal orientation technique; reversal radiographs*
+
+A scale calibration that images a calibrated hole grid in two radiographs 180° apart; averaging the two magnifications removes the unknown offset of the grid from the axis. [Neuschaefer-Rube et al. 2022](../sources/r/radiographic-scale-calibration-validation_neuschaeferrube_2022.md)
+
+Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
+
 ### Random forest
 
 *Also: random forests; random-forest classifier; random-forest*
@@ -123,6 +131,14 @@ CT uncertainty budgets carry it as a term of its own. [Jiménez et al. 2017](../
 
 Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
+### Reprojection error
+
+*Also: reprojection errors; reprojection error minimisation*
+
+The difference between where a feature appears in a projection and where the assumed geometry predicts it. One geometry calibration minimises it for the sphere centres of a calibrated object. [Ferrucci et al. 2018b](../sources/g/geometry-calibration-reprojection-simulated_ferrucci_2018.md)
+
+Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
+
 ### Reprojection-based beam-hardening correction
 
 *Also: Joseph-Spital method; Joseph-Spital framework; JS method; segmentation-based beam-hardening correction; segmentation-based multi-material linearisation; reprojection correction*
@@ -131,6 +147,15 @@ A beam-hardening correction that segments a first reconstruction into materials,
 [Van Gompel et al. 2011](../sources/i/iterative-beam-hardening-correction-ct_vangompel_2011.md) [Cao et al. 2019](../sources/m/multi-material-beam-hardening-segmentation_cao_2019.md) [Zhao et al. 2018](../sources/m/multi-material-beam-hardening-correction-ct_zhao_2018.md)
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
+### Response surface methodology
+
+*Also: RSM; response surface; response surfaces*
+
+Fitting a simple model, often quadratic, of a response to designed trial settings, then reading the best setting from the model. (general definition)
+One CT study fitted contrast-to-noise ratio over four scan settings this way. [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
 ### Reverification test
 
@@ -174,6 +199,15 @@ Oscillations of grey values next to sharp edges, which sharpening or deconvoluti
 One volume deconvolution source names it as a risk for edges and small objects. [Song et al. 2022](../sources/v/volume-deconvolution-measured-psf-ct-calcification_song_2022.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Robotic CT
+
+*Also: robot CT; robot-based CT; twin-robot CT; robotic computed tomography*
+
+CT in which robots hold the source and detector, or the part, so that large parts can be scanned along free paths. (general definition)
+One planning method finds collision-free, reachable poses from the CAD model. [Schnitzer et al. 2026](../sources/t/twin-robot-ct-maximum-reachability_schnitzer_2026.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
 ### Robust estimator
 

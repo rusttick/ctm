@@ -94,6 +94,14 @@ It is method B2 of the EUCoM project. [EUCoM consortium 2022](../sources/e/eucom
 
 Main article: [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
 
+### Evidence record
+
+*Also: evidence records; RFC 4998; RFC 6283; re-time-stamping*
+
+A structure that keeps proof of a record's integrity over decades by time-stamping hash trees again before the algorithms used become weak. [BSI TR-ESOR](../sources/t/tr-esor-preservation-evidence_bsi_2024.md)
+
+Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
 ### Exchangeability
 
 *Also: exchangeable*
@@ -109,6 +117,15 @@ Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-s
 
 An iterative fitting procedure for probabilistic models; coherent point drift uses it to fit its Gaussian mixture to a point set. [Myronenko & Song 2010](../sources/c/coherent-point-drift-registration_myronenko_2010.md)
 The research holds no description of how it works.
+
+### Exposure time
+
+*Also: integration time; exposure times*
+
+How long the detector collects X-rays for one projection; longer times give less noise per image. (general definition)
+One design-of-experiments study varied it from 2000 to 10000 ms. [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
 ### Extreme value statistics
 

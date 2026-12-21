@@ -37,5 +37,5 @@ Astemo Americas, Inc. (2026). Quality Assurance Supplier Manual, Section 2 — S
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 <!-- referenced-by:end -->

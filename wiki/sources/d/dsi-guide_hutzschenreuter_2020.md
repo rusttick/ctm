@@ -42,6 +42,9 @@ Hutzschenreuter, D.; Härtig, F.; Heeren, W.; Wiedenhöfer, T.; Forbes, A.; Brow
 ## Referenced by
 
 - [Document describing a universal and flexible structure for digital calibration certificates (DCC)](dcc-universal-structure_wiedenhoefer_2019.md)
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: D](../../glossary/d.md)
 - [On non-SI units accepted for use with the SI in a digital system of units](../n/non-si-units-digital-system_valdes_2024.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [The Semantic SI Ontology: Engineering, Alignment, and Validation of a Semantic SI Model](../s/semantic-si-ontology_jordan_2025.md)
 <!-- referenced-by:end -->

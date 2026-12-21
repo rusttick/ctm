@@ -39,5 +39,8 @@ Hafez, M.; Ouda, E.; Eltoum, M.A.M.; Salah, K.; Abdulrahman, Y. (2026). A Blockc
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: H](../../glossary/h.md)
+- [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

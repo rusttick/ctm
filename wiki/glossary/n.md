@@ -11,6 +11,15 @@ One such institute's report sets requirements for uncertainty from machine learn
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 
+### Nelder-Mead method
+
+*Also: Nelder-Mead; Nelder-Mead simplex; downhill simplex*
+
+A search method that finds a minimum or maximum by moving a set of trial points without using derivatives. (general definition)
+One CT planning framework used it over the part's rotations, translations and distance from the source. [Vidal et al. 2024](../sources/x/xray-simulation-gvxr-ct-setup_vidal_2024.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
+
 ### NN-FDK
 
 *Also: neural-network FDK*
@@ -100,6 +109,15 @@ Main article: [Experimental uncertainty routes](../stages/experimental-uncertain
 *Also: NRMSE; RMSE; root-mean-square error*
 
 The square root of the mean squared difference between a result and a reference, divided by a normalising value; lower means closer. (general definition)
+
+### Nuisance parameter
+
+*Also: nuisance parameters*
+
+A quantity that must be estimated along with the wanted ones but is not of interest itself. (general definition)
+In one geometry calibration the unknown pose of the reference object enters as nuisance parameters, so it need not be aligned. [Ferrucci et al. 2018b](../sources/g/geometry-calibration-reprojection-simulated_ferrucci_2018.md)
+
+Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 
 ### Null-space data generation
 

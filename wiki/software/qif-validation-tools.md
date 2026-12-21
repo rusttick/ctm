@@ -19,5 +19,5 @@ XSLT checks beyond the QIF XSD, a schema-validation app and an XSLT-check app fo
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Results data model (stage S)](../stages/S-results-data-model.md)
 <!-- referenced-by:end -->

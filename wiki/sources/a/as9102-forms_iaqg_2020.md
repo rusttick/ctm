@@ -53,5 +53,9 @@ IAQG (2020). 9102 Form 1 (Part Number Accountability), Form 2 (Product Accountab
 
 - [ASME Y14.45-2021 — Measurement Data Reporting](asme-y14-45-measurement-data-reporting_asme_2021.md)
 - [EN 10204:2004 — Metallic products — Types of inspection documents](../e/en-10204_cen_2004.md)
+- [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
+- [Results data model (stage S)](../../stages/S-results-data-model.md)
 - [RG.Aéro 000 16 — Dossier de contrôle (English: Quality control record / inspection file)](../r/rg-aero-00016-dossier-de-controle_bnae_1977.md)
 <!-- referenced-by:end -->
