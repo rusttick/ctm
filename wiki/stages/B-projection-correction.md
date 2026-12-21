@@ -178,6 +178,7 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
 - [Flat fields and ring correction](flat-field-and-ring-correction.md)
 - [Geometry calibration (stage C)](C-geometry-calibration.md)
 - [Glossary: B](../glossary/b.md)
@@ -185,7 +186,9 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 - [Glossary: F](../glossary/f.md)
 - [Glossary: P](../glossary/p.md)
 - [Glossary: T](../glossary/t.md)
+- [Measuring resolution and noise](resolution-and-noise-measurement.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
 - [Reconstruction (stage D)](D-reconstruction.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
+- [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

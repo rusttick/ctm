@@ -29,6 +29,7 @@ Estimates the spectral response of a CT system (source spectrum, filters, detect
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

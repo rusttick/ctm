@@ -38,6 +38,8 @@ Selim, M.; Rashed, E.A.; Atiea, M.A.; Kudo, H. (2022). Sparsity-based method for
 ## Referenced by
 
 - [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
+- [Glossary: W](../../glossary/w.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [tomopy](../../software/tomopy.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

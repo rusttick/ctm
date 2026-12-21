@@ -11,6 +11,14 @@ A voxel that straddles an interface holds a mix of the grey values of the materi
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### Peak signal-to-noise ratio
+
+*Also: PSNR*
+
+A measure, in decibels, of how close an image is to a reference image; higher means closer. (general definition)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
 ### Penalised likelihood
 
 *Also: penalized likelihood; penalised weighted least squares; PWLS*
@@ -63,6 +71,14 @@ Each channel needs its own flat field. [Bangsgaard et al. 2022](../sources/l/low
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 
+### Pinhole plate
+
+*Also: pinhole; pinhole method; beam-stop plate*
+
+A thick absorbing plate with a small hole; its image in a projection approximates the point spread function of source and detector together. [Zhang et al. 2014](../sources/p/psf-modeling-image-restoration-cone-beam-ct_zhang_2014.md)
+
+Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
 ### Plug-and-play prior
 
 *Also: plug-and-play; CNN prior*
@@ -97,6 +113,23 @@ A model of detector readings as Poisson-distributed photon counts plus Gaussian 
 The electronic-noise level is an input. [Ding et al. 2018b](../sources/p/poisson-gaussian-statistical-ct-reconstruction_ding_2018.md) [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md)
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### Polar-coordinate ring removal
+
+*Also: polar ring removal; ring removal in polar coordinates*
+
+Ring removal on a reconstructed slice after converting it to polar coordinates, where rings become straight stripes that can be smoothed.
+One review states that it risks degrading spatial resolution. [Zhu et al. 2024](../sources/d/dual-domain-regularization-ring-artifact-ct_zhu_2024.md)
+
+Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+
+### Polychromatic
+
+*Also: polychromatic beam; polyenergetic beam; polychromatic X-ray beam*
+
+A beam with a spread of photon energies, as from an X-ray tube; it is the cause of beam hardening. [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md)
+
+Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 
 ### Polyenergetic reconstruction
 
@@ -141,6 +174,15 @@ Main article: [CT standards and performance verification](../topics/ct-standards
 One X-ray image of the part taken at one rotation angle; a CT scan records hundreds or thousands of them. (general definition)
 
 Main article: [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
+
+### Projection domain
+
+*Also: projection-domain; projection space; sinogram domain*
+
+Processing that acts on the projections or sinograms before reconstruction, as opposed to the image domain.
+[Amirian et al. 2024](../sources/a/artifact-reduction-3d-4d-cbct-deep-learning-review_amirian_2024.md) [Amirkhanov et al. 2011](../sources/p/projection-based-metal-artifact-reduction-industrial-xct_amirkhanov_2011.md)
+
+Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
 ### Projection matrix
 

@@ -166,6 +166,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: G](../glossary/g.md)
@@ -173,7 +174,9 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Glossary: L](../glossary/l.md)
 - [Glossary: S](../glossary/s.md)
 - [Interpolation and sampling (stage H)](H-interpolation.md)
+- [Measuring resolution and noise](resolution-and-noise-measurement.md)
 - [Multi-material interfaces](multi-material-interfaces.md)
+- [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 <!-- referenced-by:end -->

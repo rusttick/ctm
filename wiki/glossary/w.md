@@ -9,6 +9,15 @@ A region-based segmentation method; applied to the gradient-magnitude image of a
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
 
+### Wavelet-FFT stripe removal
+
+*Also: wavelet-FFT; Waveletfft*
+
+A stripe and ring removal method often used as a comparison in ring-artefact papers. [Wedekind et al. 2023](../sources/r/ring-artifact-correction-feature-sensitive_wedekind_2022.md) [Selim et al. 2022](../sources/s/sparsity-ring-artifact-elimination-ct_selim_2022.md)
+The research holds no description of it; the original paper (Münch 2009) was not read.
+
+Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+
 ### WENO interpolation
 
 *Also: WENO; weighted essentially non-oscillatory interpolation*

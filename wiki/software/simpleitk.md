@@ -30,5 +30,6 @@ Simplified, procedural/object interface to ITK for image filtering, segmentation
 ## Referenced by
 
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+- [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

@@ -29,5 +29,5 @@ Python collection of image-analysis tools for 3D images of porous materials from
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 <!-- referenced-by:end -->

@@ -28,3 +28,12 @@ A reconstruction that minimises the total variation of the volume while its simu
 It is meant for few views or a limited angular range. [Sidky & Pan 2008](../sources/a/asd-pocs-circular-cone-beam-tv-minimisation_sidky_2008.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Attenuation coefficient
+
+*Also: attenuation coefficients; linear attenuation coefficient; mass attenuation coefficient; mass attenuation coefficients; attenuation values; μ/ρ*
+
+How strongly a material weakens a narrow X-ray beam per unit path length; divided by density it is the mass attenuation coefficient.
+It depends on photon energy and composition, and tables give it for elements and compounds. [Hubbell & Seltzer 2004](../sources/x/xray-mass-attenuation-coefficients_hubbell_2004.md) [Berger et al. 2010](../sources/x/xcom-photon-cross-sections_berger_2010.md)
+
+Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)

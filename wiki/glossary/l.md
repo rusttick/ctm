@@ -26,6 +26,23 @@ A scan that covers only part of the full rotation, so some viewing directions ar
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Line spread function
+
+*Also: LSF*
+
+The derivative of the edge spread function; its Fourier transform gives the modulation transfer function. [Shan et al. 2026](../sources/n/non-uniform-spatial-resolution-xct-mtf_shan_2026.md) [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md)
+
+Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### Line-pair structure
+
+*Also: line pairs; line-pair; line-pair test; LP/mm; Linienpaarstrukturen*
+
+A test body with alternating material and air bars of equal width; the contrast of each bar size gives the resolution in line pairs per millimetre.
+Bars well below 1 mm cannot be made, so it suits large parts. [Staude & Goebbels 2011](../sources/s/spatial-resolution-mtf-line-pairs-ct_staude_2011.md)
+
+Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
 ### Local adaptive threshold
 
 *Also: locally adaptive threshold; local threshold; local adaptive thresholding*

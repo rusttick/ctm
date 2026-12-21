@@ -11,6 +11,23 @@ One practice paper counts this offset correction as part of detector calibration
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 
+### Deconvolution
+
+*Also: deconvolve; deconvolved; deconvolving; Entfaltung*
+
+Undoing a blur of an image or volume with the help of a model of the blur, usually a point spread function.
+It sharpens edges but can amplify noise and cause ringing. [Zhang et al. 2014](../sources/p/psf-modeling-image-restoration-cone-beam-ct_zhang_2014.md) [Song et al. 2022](../sources/v/volume-deconvolution-measured-psf-ct-calcification_song_2022.md)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Denoising
+
+*Also: denoise; denoised; denoiser; noise reduction*
+
+Reducing random noise in an image or volume while keeping its structures. (general definition)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
 ### Detector lag
 
 *Also: lag; afterglow; ghosting*
@@ -37,6 +54,15 @@ A rotation of the detector away from its ideal orientation, about any of its thr
 Tilt towards the rotation axis is poorly determined from projections alone. [Graetz (Dittmann) 2021](../sources/c/cone-beam-autocalibration-vector-geometry_graetz_2021.md) [Ferrucci et al. 2015](../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md)
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### DIRECTT
+
+*Also: direct iterative reconstruction of computed tomography trajectories*
+
+An iterative reconstruction algorithm that builds the image pixel by pixel from back-projections. [DIRECTT reconstruction GUI](../software/directt-reconstruction-gui.md)
+Combined with a model of cone-beam artefacts, it removed the grey-value fall-off along the axis of a circular scan. [Magkos et al. 2021](../sources/c/cone-beam-artefacts-directt_magkos_2021.md)
+
+Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 
 ### Dual-energy CT
 

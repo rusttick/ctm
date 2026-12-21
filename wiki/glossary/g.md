@@ -2,6 +2,14 @@
 
 # Glossary: G
 
+### Gaussian filter
+
+*Also: Gaussian smoothing; Gaussian filtering*
+
+A smoothing filter that replaces each value by a weighted mean of its neighbours, with weights that fall off as a Gaussian curve. (general definition)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
 ### Gaussian mixture model
 
 *Also: GMM; blurred interface mixture model; BIMM*
@@ -19,6 +27,15 @@ A probabilistic model of an unknown function, set by a mean and a covariance ker
 Used to interpolate or reconstruct, it gives an estimate (the posterior mean) and a posterior variance at every point. [Dasgupta et al. 2023](../sources/g/gp-tomography-reconstruction-uncertainty_dasgupta_2023.md)
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+
+### Generative adversarial network
+
+*Also: GAN; GANs; adversarial network; EDSRGAN; CycleGAN*
+
+A type of neural network used for super-resolution and artefact reduction. [Amirian et al. 2024](../sources/a/artifact-reduction-3d-4d-cbct-deep-learning-review_amirian_2024.md)
+One source notes that it recovers realistic-looking texture but may add texture that is not in the object. [Wang et al. 2019](../sources/s/super-resolution-micro-ct-deeprock-edsrgan_wang_2019.md) The research holds no description of its structure.
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
 ### Geometry calibration
 

@@ -11,6 +11,29 @@ It is trained on pairs of low- and high-quality reconstructions of similar objec
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Noise power spectrum
+
+*Also: NPS; noise power; noise power spectra*
+
+How the noise in an image is spread over spatial frequencies.
+One micro-CT study measured it in one, two and three dimensions from the difference of two identical scans. [Ghani et al. 2017](../sources/n/noise-power-micro-ct-system_ghani_2017.md)
+
+Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### Noise2Inverse
+
+A self-supervised denoising method for tomography: the projections are split into subsets, each is reconstructed, and a network learns to predict one sub-reconstruction from the others. [Hendriksen et al. 2020](../sources/n/noise2inverse-denoising-tomography_hendriksen_2020.md)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Non-local means
+
+*Also: NLM; non-local-means; NLM filter; non-local means filter*
+
+A patch-based denoising filter that compares small blocks of voxels within a search window and uses a noise estimate and a smoothing parameter. [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
 ### Normalised root-mean-square error
 
 *Also: NRMSE; RMSE; root-mean-square error*

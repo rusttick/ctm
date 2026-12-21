@@ -115,4 +115,5 @@ This [scatter](../glossary/s.md#scatter) lowers contrast, causes cupping and str
 - [Glossary: S](../glossary/s.md)
 - [Glossary: V](../glossary/v.md)
 - [Projection correction (stage B)](B-projection-correction.md)
+- [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

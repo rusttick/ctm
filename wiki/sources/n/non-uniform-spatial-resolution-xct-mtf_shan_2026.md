@@ -37,5 +37,9 @@ Shan, S.; Sun, W.; Chen, X.; Lou, S. (2026). Investigating non-uniformity of spa
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: L](../../glossary/l.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: S](../../glossary/s.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 <!-- referenced-by:end -->

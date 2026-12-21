@@ -37,5 +37,7 @@ Duran, J.; Coll, B.; Sbert, C. (2013). Chambolle's Projection Algorithm for Tota
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: S](../../glossary/s.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 - [scikit-image](../../software/scikit-image.md)
 <!-- referenced-by:end -->

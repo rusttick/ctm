@@ -28,5 +28,6 @@ Reference code of the Noise2Inverse self-supervised denoising method for tomogra
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 <!-- referenced-by:end -->

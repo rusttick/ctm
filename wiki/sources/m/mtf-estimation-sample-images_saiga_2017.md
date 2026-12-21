@@ -37,4 +37,6 @@ Saiga, R.; Takeuchi, A.; Uesugi, K.; Terada, Y.; Suzuki, Y.; Mizutani, R. (2018)
 ## Referenced by
 
 - [CTSimU toolbox](../../software/ctsimu-toolbox.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 <!-- referenced-by:end -->

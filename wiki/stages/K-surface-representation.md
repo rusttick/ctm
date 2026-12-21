@@ -13,5 +13,6 @@ Not yet written.
 - [Glossary: M](../glossary/m.md)
 - [Glossary: P](../glossary/p.md)
 - [Interpolation and sampling (stage H)](H-interpolation.md)
+- [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Surface determination (stage I)](I-surface-determination.md)
 <!-- referenced-by:end -->

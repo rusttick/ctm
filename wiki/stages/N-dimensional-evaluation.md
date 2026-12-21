@@ -8,5 +8,6 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 <!-- referenced-by:end -->

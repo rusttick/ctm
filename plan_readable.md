@@ -273,7 +273,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 1. Script, skeleton of stub pages, generated source and software pages, writing rules
 - [x] 2. Stages H, I (pilot; 5 pages, 48 glossary entries; script and rules adjusted from its feedback)
 - [x] 3. Stages B, C, D (6 pages, 61 glossary entries)
-- [ ] 4. Stages E, F
+- [x] 4. Stages E, F (4 pages, 48 glossary entries)
 - [ ] 5. Stages J, K
 - [ ] 6. Stages L, M
 - [ ] 7. Stage N
@@ -302,3 +302,8 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - The elbakri_2002 entry describes the penalised weighted least-squares variant as "for pre-log data".
   - `areas/T08/digest.md` names Lesaint 2017 although it is excluded; the wiki leaves it out.
   - Wedekind: key says 2022, citation says 2023. de Oliveira 2014: abstract only.
+- Run 4 (stages E, F):
+  - `areas/T03/digest.md` shortens two cross-area keys to "[spekpy..., xcal...]", which cannot be resolved.
+  - Keys whose year differs from the citation: wedekind_2022 (2023), tilley_2017 (2016), saiga_2017 (2018), reiter_2018 (2019).
+  - Zhao 2018: the overview and digest say ±10 % attenuation mismatch was tolerated "in simulation"; the entry says values scaled to 90 % and 110 % were tested and the set-up included measured data.
+  - `overviews/T12.md` § 2.2 lists Tsamos 2023 under both E and F.

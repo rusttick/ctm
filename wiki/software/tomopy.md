@@ -36,4 +36,5 @@ Python toolbox from Argonne National Laboratory (Gürsoy et al.) for parallel-be
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
+- [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

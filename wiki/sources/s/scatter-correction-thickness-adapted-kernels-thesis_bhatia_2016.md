@@ -47,4 +47,5 @@ Bhatia, N. (2016). Scattering correction in cone beam tomography using continuou
 - [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 - [Scattering correction based on regularization de-convolution for Cone-Beam CT. arXiv:1604.01581](scatter-correction-regularized-deconvolution-cbct_xie_2016.md)
 - [Tomographie par rayons X : correction des artefacts liés à la chaîne d'acquisition](../x/xray-ct-acquisition-chain-artefact-correction_wils_2011.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

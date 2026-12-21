@@ -38,5 +38,7 @@ Tsamos, A.; Evsevleev, S.; Bruno, G. (2023). Noise and blur removal from corrupt
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

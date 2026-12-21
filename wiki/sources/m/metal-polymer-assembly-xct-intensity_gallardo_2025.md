@@ -44,4 +44,5 @@ Gallardo, D.; Díaz, L.-C.; Albajez, J.A.; Yagüe-Fabra, J.A. (2025). Metal-Poly
 ## Referenced by
 
 - [On the effect of material density in dimensional evaluations by X-ray computed tomography of metal-polymer multi-material parts](metal-polymer-material-density-xct_gallardo_2024.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

@@ -46,6 +46,15 @@ An iterative least-squares reconstruction method, shown in the CIL framework pap
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Contrast-to-noise ratio
+
+*Also: CNR*
+
+The difference between the mean grey values of a feature and its background, divided by the noise.
+One simulation study uses (mean of object − mean of background) / (standard deviation of object + standard deviation of background). [Reuter et al. 2021](../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md)
+
+Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
 ### Convolutional neural network
 
 *Also: CNN; neural network; neural networks; deep learning; deep network*
@@ -58,6 +67,15 @@ In this wiki such networks reduce artefacts, estimate scatter or act as a prior 
 *Also: CMM*
 
 A machine that measures the coordinates of points on a part, usually by touching it with a probe; CT results are often checked against CMM measurements (general definition).
+
+### Correlated noise
+
+*Also: noise correlation; correlated noise model*
+
+Noise whose values in neighbouring pixels or voxels are not independent of each other.
+Detector blur correlates the noise of projections, and reconstruction correlates the noise between voxels. [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md) [Hendriksen et al. 2020](../sources/n/noise2inverse-denoising-tomography_hendriksen_2020.md)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
 ### Cupping
 

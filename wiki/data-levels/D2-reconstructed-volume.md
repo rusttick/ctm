@@ -10,9 +10,11 @@ Not yet written.
 
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+- [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 - [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
+- [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

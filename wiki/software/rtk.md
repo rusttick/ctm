@@ -35,4 +35,5 @@ ITK-based C++ library and about 60 command-line applications for circular cone-b
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 - [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+- [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

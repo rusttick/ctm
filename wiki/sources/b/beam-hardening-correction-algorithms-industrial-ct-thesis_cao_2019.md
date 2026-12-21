@@ -38,6 +38,10 @@ Cao, W. (2019). Development of Beam Hardening Correction Algorithms for Industri
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Glossary: B](../../glossary/b.md)
+- [Glossary: S](../../glossary/s.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

@@ -38,5 +38,10 @@ Rahman, O.; Venkatakrishnan, S.V.; Scime, L.; Brackman, P.; Frederick, C.; Dehof
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: U](../../glossary/u.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

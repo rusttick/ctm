@@ -176,6 +176,7 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
 - [Geometry calibration (stage C)](C-geometry-calibration.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: B](../glossary/b.md)
@@ -190,7 +191,9 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
+- [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
+- [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

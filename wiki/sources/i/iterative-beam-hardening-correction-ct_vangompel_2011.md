@@ -37,5 +37,8 @@ Van Gompel, G.; Van Slambrouck, K.; Defrise, M.; Batenburg, K.J.; de Mey, J.; Si
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Glossary: R](../../glossary/r.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

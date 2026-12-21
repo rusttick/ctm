@@ -114,6 +114,8 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
 - [Glossary: P](../glossary/p.md)
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
+- [Glossary: W](../glossary/w.md)
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
+- [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

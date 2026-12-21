@@ -40,4 +40,5 @@ Zhu, H.; Lu, X.; Qin, Y.; Yu, X.; Sun, T.; Zhao, Y. (2024). A Dual-domain Regula
 - [Glossary: P](../../glossary/p.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [Ring artifacts removal based on implicit neural representation of sinogram data](../r/ring-artifacts-implicit-neural-representation-sinogram_shi_2024.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

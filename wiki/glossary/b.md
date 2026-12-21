@@ -72,6 +72,24 @@ For a polychromatic beam the relation between this value and thickness is not li
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
+### Bilateral filter
+
+*Also: bilateral; bilateral filtering*
+
+A smoothing filter for images, compared with Gaussian, median and non-local-means filters in one porosity study. [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md)
+The research holds no description of how it works.
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Bimodal energy model
+
+*Also: two-energy model; bimodal-energy model*
+
+A beam-hardening model that represents the polychromatic beam by two energies, with three parameters. [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md)
+One learned workflow estimates these parameters from a projection value and the path length. [Rahman et al. 2023](../sources/d/deep-learning-workflow-accelerated-industrial-xct_rahman_2023.md)
+
+Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
 ### Bitwise reproducibility
 
 *Also: bit-wise reproducibility; bitwise-reproducible; bit-identical*
@@ -80,6 +98,15 @@ Getting exactly the same bits in a result when the same computation runs on anot
 In iterative solvers, rounding and the order of parallel sums usually prevent it. [Mukunoki et al. 2021](../sources/c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md)
 
 Main article: [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+
+### Blind deconvolution
+
+*Also: blind PSF estimation*
+
+Deconvolution in which the blur kernel is not known beforehand and is estimated from the data themselves.
+It has been used for a scatter kernel in projections and for the 3D point spread function of a volume. [Xie & Yan 2016](../sources/s/scatter-correction-regularized-deconvolution-cbct_xie_2016.md) [Song et al. 2022](../sources/v/volume-deconvolution-measured-psf-ct-calcification_song_2022.md)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
 ### Bundle adjustment
 

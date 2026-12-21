@@ -37,5 +37,6 @@ Gallardo, D.; Díaz, L.-C.; Zanini, F.; Albajez, J.A.; Carmignato, S.; Yagüe-Fa
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

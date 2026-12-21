@@ -87,4 +87,5 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 - [Glossary: P](../glossary/p.md)
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
 - [Surface determination (stage I)](I-surface-determination.md)
+- [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

@@ -39,5 +39,7 @@ Hubbell, J.H.; Seltzer, S.M. (2004, v1.4; first issued 1995 as NISTIR 5632). Tab
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: M](../../glossary/m.md)
 <!-- referenced-by:end -->

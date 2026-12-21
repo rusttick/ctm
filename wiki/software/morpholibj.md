@@ -29,5 +29,5 @@ ImageJ/Fiji library and plug-ins (INRAE IJPB lab) for 2D/3D mathematical morphol
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 <!-- referenced-by:end -->

@@ -43,6 +43,15 @@ Geometry calibration from the projections of the scan itself, or from markers of
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 
+### Self-supervised denoising
+
+*Also: self-supervised; self-supervised learning*
+
+Training a denoising network without clean images, by using a second version of the same data with independent noise as the target.
+The second version can come from a split of the projections or from another contrast. [Hendriksen et al. 2020](../sources/n/noise2inverse-denoising-tomography_hendriksen_2020.md) [Wagner et al. 2022](../sources/n/noise2contrast-multi-contrast-denoising_wagner_2022.md)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
 ### Signal-to-noise ratio
 
 *Also: SNR*
@@ -82,6 +91,23 @@ CT from far fewer projections than usual, for example to shorten the scan; recon
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Spatial resolution
+
+*Also: Ortsauflösung*
+
+How fine a detail an image can still show separately. (general definition)
+In one CT study it was lower at the edge of the scan field than on the rotation axis. [Shan et al. 2026](../sources/n/non-uniform-spatial-resolution-xct-mtf_shan_2026.md)
+
+Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### Staircasing
+
+*Also: staircase effect*
+
+A known effect of total-variation denoising in which smooth grey-value ramps turn into flat steps. (general definition) [Duran et al. 2013](../sources/t/total-variation-denoising-chambolle-projection_duran_2013.md)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
 ### Standard uncertainty
 
 *Also: combined standard uncertainty; expanded uncertainty*
@@ -90,6 +116,24 @@ Measurement uncertainty expressed as a standard deviation.
 Standard uncertainties of all inputs combine into a combined standard uncertainty; multiplied by a coverage factor, it gives the expanded uncertainty. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Step wedge
+
+*Also: step wedges; step-wedge*
+
+A block of one material with steps of known thickness, imaged to calibrate attenuation against thickness. (general definition)
+One thesis estimated the X-ray spectrum from step-wedge transmissions. [Cao 2019](../sources/b/beam-hardening-correction-algorithms-industrial-ct-thesis_cao_2019.md)
+
+Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
+### Streak artefact
+
+*Also: streak artefacts; streaks; streak; band artefacts; Streifenartefakte; 带状伪影*
+
+Bright or dark lines across a reconstruction, often between or around dense parts, caused for example by beam hardening or metal.
+[Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md) [Amirkhanov et al. 2011](../sources/p/projection-based-metal-artifact-reduction-industrial-xct_amirkhanov_2011.md)
+
+Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 
 ### Structural resolution
 
@@ -115,6 +159,14 @@ Finer than one voxel: a sub-voxel method places surface points between voxel cen
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
 
+### Super-resolution
+
+*Also: super-resolved; SRCNN; EDSR; single-image super-resolution*
+
+Learned methods that turn a low-resolution image into a higher-resolution one, trained on pairs of low- and high-resolution images. [Wang et al. 2019](../sources/s/super-resolution-micro-ct-deeprock-edsrgan_wang_2019.md)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
 ### Surface determination
 
 *Also: Oberflächenbestimmung; surface extraction*
@@ -129,3 +181,12 @@ Main article: [Surface determination (stage I)](../stages/I-surface-determinatio
 *Also: synchrotron source; synchrotron data*
 
 A large accelerator facility that produces a very intense, nearly parallel X-ray beam. (general definition)
+
+### Synthetic training data
+
+*Also: synthetic data; simulated training data; synthetic volumes*
+
+Training data for a network made by simulation instead of measurement, often because artefact-free real scans do not exist.
+[Tsamos et al. 2023](../sources/n/noise-blur-removal-xct-synthcond_tsamos_2023.md) [Rahman et al. 2023](../sources/d/deep-learning-workflow-accelerated-industrial-xct_rahman_2023.md)
+
+Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)

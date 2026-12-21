@@ -37,5 +37,7 @@ Detwiler, R.S.; McConn, R.J. Jr.; Grimes, T.F.; Upton, S.A.; Engel, E.J. (2021).
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Glossary: M](../../glossary/m.md)
 - [xraylib](../../software/xraylib.md)
 <!-- referenced-by:end -->

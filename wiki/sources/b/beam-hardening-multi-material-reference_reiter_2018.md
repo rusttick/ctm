@@ -49,4 +49,8 @@ Reiter, M.; Borges de Oliveira, F.; Bartscher, M.; Gusenbauer, C.; Kastner, J. (
 ## Referenced by
 
 - [An improved segmentation method for multi-material beam hardening correction in industrial X-ray computed tomography](../m/multi-material-beam-hardening-segmentation_cao_2019.md)
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: M](../../glossary/m.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

@@ -38,5 +38,5 @@ Ostrowska, K.; Sładek, J.A.; Wołkanowski, P.; Dominik, I.; Owczarek, D.; Nykie
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 <!-- referenced-by:end -->

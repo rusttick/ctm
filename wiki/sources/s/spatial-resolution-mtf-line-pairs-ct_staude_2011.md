@@ -43,5 +43,8 @@ Staude, A.; Goebbels, J. (2011). Ortsauflösung in der Computertomographie – V
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: L](../../glossary/l.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 - [工业CT空间分辨力测试卡设计及测试方法研究 [Design and test method of an industrial CT spatial-resolution test card]](../c/ct-spatial-resolution-test-card-6mev_xiao_2024.md)
 <!-- referenced-by:end -->

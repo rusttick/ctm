@@ -29,5 +29,5 @@ Python toolkit for estimating X-ray tube spectra (tungsten and other anodes) fro
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 <!-- referenced-by:end -->

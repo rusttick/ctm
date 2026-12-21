@@ -18,3 +18,11 @@ The sum of the gradient magnitudes over an image. As a regularisation term it fa
 [Sidky & Pan 2008](../sources/a/asd-pocs-circular-cone-beam-tv-minimisation_sidky_2008.md) [Aggrawal et al. 2017](../sources/c/convex-reconstruction-uncertain-flat-fields_aggrawal_2017.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Tuy condition
+
+*Also: Tuy's sufficiency condition; Tuy sufficiency condition; Tuy*
+
+A condition on the source path for cone-beam data to be complete; a circular orbit does not meet it, so FDK volumes lose grey value along the rotation axis as the cone angle grows. [Magkos et al. 2021](../sources/c/cone-beam-artefacts-directt_magkos_2021.md)
+
+Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)

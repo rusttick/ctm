@@ -2,6 +2,15 @@
 
 # Glossary: I
 
+### Image domain
+
+*Also: image-domain; volume domain; volume-domain; image space*
+
+Processing that acts on the reconstructed images or volume, as opposed to the projections.
+One review sorts learned artefact methods by whether they work on projections, on the volume or inside the reconstruction. [Amirian et al. 2024](../sources/a/artifact-reduction-3d-4d-cbct-deep-learning-review_amirian_2024.md)
+
+Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+
 ### Interpolation
 
 *Also: resampling; interpolation kernel; interpolator*

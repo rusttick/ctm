@@ -37,5 +37,7 @@ Park, H.S.; Lee, S.M.; Kim, H.P.; Seo, J.K. (2017). Machine-learning-based nonli
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: U](../../glossary/u.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

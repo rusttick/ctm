@@ -26,6 +26,7 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 ## Stages
 
 - [Processing stages](stages/README.md)
+- [Beam-hardening correction and material data](stages/beam-hardening-reprojection-and-material-data.md)
 - [Calibration and verification workflows (stage R)](stages/R-calibration-and-verification.md)
 - [Data quality and limits (stage P)](stages/P-data-quality.md)
 - [Defects, voids and fill (stage O)](stages/O-defects-voids-fill.md)
@@ -33,6 +34,7 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 - [Flat fields and ring correction](stages/flat-field-and-ring-correction.md)
 - [Geometry calibration (stage C)](stages/C-geometry-calibration.md)
 - [Interpolation and sampling (stage H)](stages/H-interpolation.md)
+- [Measuring resolution and noise](stages/resolution-and-noise-measurement.md)
 - [Multi-material interfaces](stages/multi-material-interfaces.md)
 - [Multi-scan fusion (stage M)](stages/M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](stages/F-noise-and-resolution.md)

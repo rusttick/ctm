@@ -39,5 +39,8 @@ Smith, J.D.; Garcia, C.; Rodriguez, J.; Scharf, T.W. (2023). Quantitative estima
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: N](../../glossary/n.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 - [PoreSpy](../../software/porespy.md)
 <!-- referenced-by:end -->

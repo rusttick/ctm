@@ -36,5 +36,9 @@ Zhang, H.; Huang, K.-D.; Shi, Y.-K.; Xu, Z. (2014). Point spread function modeli
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: R](../../glossary/r.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 <!-- referenced-by:end -->

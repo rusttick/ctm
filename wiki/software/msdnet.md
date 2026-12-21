@@ -29,5 +29,5 @@ Python implementation of the Mixed-Scale Dense convolutional neural network (Pel
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 <!-- referenced-by:end -->

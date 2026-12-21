@@ -42,6 +42,8 @@ Yosifov, M.; Fernandes, T.L.; Zanini, F.; Carmignato, S.; De Beenhouwer, J.; Sij
 ## Referenced by
 
 - [Glossary: P](../../glossary/p.md)
+- [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
+- [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [Simulative Untersuchung des Einflusses von Bildrauschen auf dimensionelle Messungen mit industriellen Computertomografen](../i/image-noise-dimensional-ct-simulation_reuter_2021.md)
 <!-- referenced-by:end -->

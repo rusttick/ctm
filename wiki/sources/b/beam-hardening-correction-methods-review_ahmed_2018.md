@@ -40,8 +40,12 @@ Ahmed, O.M.H.; Song, Y. (2018). A Review of Common Beam Hardening Correction Met
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Glossary: B](../../glossary/b.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: S](../../glossary/s.md)
 - [Introduction to computed tomography](../i/introduction-computed-tomography_cantatore_2011.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [The influence of scatter and beam hardening in X-ray computed tomography for dimensional metrology](../s/scatter-beam-hardening-ct-metrology_lifton_2015.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

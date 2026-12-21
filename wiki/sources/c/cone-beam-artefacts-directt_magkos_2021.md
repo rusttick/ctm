@@ -38,4 +38,7 @@ Magkos, S.; Kupsch, A.; Bruno, G. (2021). Suppression of Cone-Beam Artefacts wit
 ## Referenced by
 
 - [DIRECTT reconstruction GUI](../../software/directt-reconstruction-gui.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: T](../../glossary/t.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

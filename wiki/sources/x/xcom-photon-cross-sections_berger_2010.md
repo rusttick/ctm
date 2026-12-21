@@ -46,7 +46,10 @@ Berger, M.J.; Hubbell, J.H.; Seltzer, S.M.; Chang, J.; Coursey, J.S.; Sukumar, R
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Compendium of Material Composition Data for Radiation Transport Modeling, PNNL-15870 Rev](../m/material-composition-compendium-radiation-transport_detwiler_2021.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: M](../../glossary/m.md)
 - [Hubbell, J.H.; Seltzer, S.M. (2004, v1.4; first issued 1995 as NISTIR 5632). Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficien](xray-mass-attenuation-coefficients_hubbell_2004.md)
 - [X-ray Transition Energies Database, NIST Standard Reference Database 128 (data last updated September 2005)](xray-transition-energies_deslattes_2005.md)
 <!-- referenced-by:end -->

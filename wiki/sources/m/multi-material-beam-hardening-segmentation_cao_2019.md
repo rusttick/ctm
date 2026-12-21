@@ -38,5 +38,8 @@ Cao, W.; Hawker, S.; Fardell, G.; Price, B.; Dewulf, W. (2019). An improved segm
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Development of Beam Hardening Correction Algorithms for Industrial Computed Tomography](../b/beam-hardening-correction-algorithms-industrial-ct-thesis_cao_2019.md)
+- [Glossary: R](../../glossary/r.md)
+- [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->
