@@ -20,6 +20,8 @@ Python library to create and read Research Object Crates (RO-Crate 1.2 and 1.3 p
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [Results data model and records](../threads/results-and-records.md)
 - [Workflow provenance and research objects](../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 <!-- referenced-by:end -->

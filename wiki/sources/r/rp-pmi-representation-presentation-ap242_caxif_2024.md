@@ -53,5 +53,6 @@ CAx Implementor Forum (CAx-IF, now MBx Interoperability Forum) (2024). Recommend
 - [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
 - [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 - [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

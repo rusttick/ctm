@@ -45,4 +45,5 @@ Era, I.Z.; Ahmed, I.; Liu, Z.; Das, S. (2024). An Unsupervised Approach Towards 
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: F](../../glossary/f.md)
 - [Learned segmentation](../../stages/learned-segmentation.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 <!-- referenced-by:end -->

@@ -40,9 +40,11 @@ Poudel, A.; et al. (2022). Feature-based volumetric defect classification in met
 ## Referenced by
 
 - [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: K](../../glossary/k.md)
 - [Glossary: L](../../glossary/l.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

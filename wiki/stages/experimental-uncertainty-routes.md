@@ -127,6 +127,7 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: U](../glossary/u.md)
+- [Known inconsistencies in the research record](../about/record-inconsistencies.md)
 - [Laboratory uncertainty guides and top-down evaluation](../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
@@ -139,5 +140,6 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 - [The VDI/VDE 2630 guideline series](../topics/ct-standards-and-verification/vdi-vde-2630-series.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 - [Workpiece-like reference objects and master samples](../topics/reference-objects/workpiece-like-reference-objects.md)
 <!-- referenced-by:end -->

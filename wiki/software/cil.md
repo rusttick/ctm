@@ -35,6 +35,7 @@ Python framework (CCPi collaboration, UKRI-STFC, University of Manchester and ma
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Glossary: C](../glossary/c.md)
 - [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Phase-contrast edge effects](../stages/phase-contrast-edge-effects.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)

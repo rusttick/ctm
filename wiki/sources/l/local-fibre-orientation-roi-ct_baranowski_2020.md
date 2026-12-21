@@ -40,6 +40,7 @@ Baranowski, T.; Dobrovolskij, D.; Dremel, K.; Hoelzing, A.; Lohfink, G.; Schladi
 - [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: S](../../glossary/s.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 - [structure-tensor](../../software/structure-tensor.md)
 <!-- referenced-by:end -->

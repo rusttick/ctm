@@ -53,5 +53,6 @@ Ferrucci, M.; Ametova, E.; Dewulf, W. (2021). Monte Carlo reconstruction: a conc
 - [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

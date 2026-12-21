@@ -21,5 +21,6 @@ Python library for scripting parametric B-rep models on OCCT (via OCP bindings),
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

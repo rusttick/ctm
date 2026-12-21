@@ -43,4 +43,5 @@ Crosby, S.A.; Wallach, D.S. (2009). Efficient Data Structures for Tamper-Evident
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: T](../../glossary/t.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Results data model and records](../../threads/results-and-records.md)
 <!-- referenced-by:end -->

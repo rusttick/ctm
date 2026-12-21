@@ -47,4 +47,5 @@ Reuter, T.; Plotzki, D.; Borges de Oliveira, F.; Hausotte, T. (2021). Simulative
 - [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 - [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

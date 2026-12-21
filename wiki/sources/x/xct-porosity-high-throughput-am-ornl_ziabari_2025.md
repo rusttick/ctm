@@ -43,5 +43,6 @@ Ziabari, A.; Rahman, O.; Sprayberry, M.; Franklin, R.; Peles, A.; Hyer, H.; Josl
 - [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: A](../../glossary/a.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

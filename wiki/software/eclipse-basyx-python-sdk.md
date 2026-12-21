@@ -21,5 +21,7 @@ Python implementation of the Asset Administration Shell metamodel with JSON/XML 
 ## Referenced by
 
 - [Asset administration shell and digital product passports](../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [Results data model and records](../threads/results-and-records.md)
 <!-- referenced-by:end -->

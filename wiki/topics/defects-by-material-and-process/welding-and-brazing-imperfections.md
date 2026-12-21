@@ -113,6 +113,7 @@ All of them were recorded from catalogue data or free previews, and no CT-specif
 ## Referenced by
 
 - [Adhesive bonding and joining of plastics](adhesive-bonding-and-plastics-joining.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects by material and process](README.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: Q](../../glossary/q.md)

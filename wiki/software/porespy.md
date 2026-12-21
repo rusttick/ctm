@@ -30,8 +30,10 @@ Python collection of image-analysis tools for 3D images of porous materials from
 ## Referenced by
 
 - [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
+- [Defect type coverage](../threads/defect-type-coverage.md)
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Pore and void measures](../stages/pore-and-void-measures.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)

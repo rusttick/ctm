@@ -20,6 +20,7 @@ Python bindings to MeshLab's filter set, so filters run without the GUI.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

@@ -22,6 +22,7 @@ LiDAR odometry pipeline built on point-to-point ICP with adaptive thresholds and
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

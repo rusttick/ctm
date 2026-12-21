@@ -46,5 +46,6 @@ KIT Data Manager / NFFA-Europe contributors (2025, last commit 2025-09-25). Lab 
 - [Formats for result records](../../stages/result-record-formats.md)
 - [RAW volumes and volume headers](../../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

@@ -119,10 +119,12 @@ Mesh formats carry few or no tolerances, and the AP242 practice attaches machine
 ## Referenced by
 
 - [CAD and PMI inputs](README.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: 0-9](../../glossary/0-9.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: S](../../glossary/s.md)
 - [Product definition for additive manufacturing](additive-manufacturing-product-definition.md)
 - [STEP application protocols](step-application-protocols.md)
 - [Surface mesh or point cloud (data level D4)](../../data-levels/D4-surface-mesh.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

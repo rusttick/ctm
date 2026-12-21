@@ -105,7 +105,9 @@ This page lists the causes the record names, what controlling them cost, why GPU
 - [Floating-point results across platforms](floating-point-reproducibility.md)
 - [Glossary: G](../../glossary/g.md)
 - [Glossary: N](../../glossary/n.md)
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
 - [Migration, emulation and virtualisation](migration-and-emulation.md)
 - [Repeatability, reproducibility and replicability](reproducibility-terminology.md)
 - [Reproducibility and archival](README.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

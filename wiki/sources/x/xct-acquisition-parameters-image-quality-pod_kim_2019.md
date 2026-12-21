@@ -38,6 +38,7 @@ Kim, F.H.; Pintar, A.L.; Moylan, S.P.; Garboczi, E.J. (2019). The Influence of X
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: L](../../glossary/l.md)
 - [Probability of detection](../../stages/probability-of-detection.md)

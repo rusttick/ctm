@@ -92,8 +92,11 @@ Source pages use two more codes.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [About this wiki and the research record](../about/README.md)
 - [CT metrology research wiki](../README.md)
+- [How the research was done](../about/research-method.md)
 - [Overview](overview.md)
+- [Reading the research record](../about/reading-the-research-record.md)
 - [Start here](README.md)
 - [Writing rules for wiki pages](../about/writing-rules.md)
 <!-- referenced-by:end -->

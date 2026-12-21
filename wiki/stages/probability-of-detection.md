@@ -144,9 +144,11 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
 - [Defect criticality and fitness for purpose](../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
+- [Defect type coverage](../threads/defect-type-coverage.md)
 - [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
 - [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: H](../glossary/h.md)
@@ -163,4 +165,5 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 - [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

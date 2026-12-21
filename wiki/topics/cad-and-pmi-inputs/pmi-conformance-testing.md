@@ -124,7 +124,9 @@ NIST built a public test system for this, and its results, together with smaller
 - [Glossary: P](../../glossary/p.md)
 - [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md)
 - [National practice for model-based definition](national-mbd-practice.md)
+- [National standards families that parallel ISO](../../threads/national-standards-families.md)
 - [Semantic and presentation PMI](semantic-and-presentation-pmi.md)
 - [STEP application protocols](step-application-protocols.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Validating translations and archiving CAD](cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

@@ -143,6 +143,8 @@ This page covers the taxonomies, the acceptance documents and the defect types t
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: S](../../glossary/s.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [National defect schemes and crosswalks](national-defect-schemes-and-crosswalks.md)
+- [National standards families that parallel ISO](../../threads/national-standards-families.md)
 - [Two-dimensional and volumetric acceptance](two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

@@ -42,5 +42,7 @@ US FDA. 21 CFR Part 11 Electronic Records; Electronic Signatures (eCFR text retr
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: E](../../glossary/e.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [VDA Band 1 — Dokumentierte Information und Aufbewahrung / Volume 1 — Documented Information and Retention](../v/vda1-documented-information-retention_vda_2026.md)
 <!-- referenced-by:end -->

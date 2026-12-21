@@ -42,4 +42,5 @@ JCGM (2020). Guide to the expression of uncertainty in measurement — Part 6: D
 - [Glossary: M](../../glossary/m.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](../../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
 - [The GUM and measurement models](../../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

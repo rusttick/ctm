@@ -49,5 +49,6 @@ Industrial Digital Twin Association (2025). IDTA 02049 Quality Control for Machi
 - [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 - [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

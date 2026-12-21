@@ -40,5 +40,7 @@ Neeluru, V.K.; Ahuja, V. (2019). Void region segmentation in ball grid array usi
 ## Referenced by
 
 - [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 <!-- referenced-by:end -->

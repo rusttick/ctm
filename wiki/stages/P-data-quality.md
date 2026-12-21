@@ -150,6 +150,7 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: R](../glossary/r.md)
 - [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
@@ -166,6 +167,7 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 - [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
 - [The processing pipeline](../start/pipeline.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 - [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 <!-- referenced-by:end -->

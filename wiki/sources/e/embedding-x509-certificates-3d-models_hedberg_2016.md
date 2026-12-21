@@ -41,5 +41,8 @@ Hedberg, T.D., Jr.; Krima, S.; Camelio, J.A. (2016). Embedding X.509 Digital Cer
 
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: X](../../glossary/x.md)
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
+- [Results data model and records](../../threads/results-and-records.md)
 <!-- referenced-by:end -->

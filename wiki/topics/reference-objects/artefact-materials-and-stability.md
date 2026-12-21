@@ -138,6 +138,7 @@ This page gathers the material properties the sources state and the evidence the
 
 - [Adhesive bonding and joining of plastics](../defects-by-material-and-process/adhesive-bonding-and-plastics-joining.md)
 - [Design criteria and the choice of artefact](artefact-design-and-choice.md)
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Families of reference objects](reference-object-families.md)
 - [Glass, ceramic and coating defects](../defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
 - [Glossary: C](../../glossary/c.md)
@@ -147,6 +148,8 @@ This page gathers the material properties the sources state and the evidence the
 - [Glossary: S](../../glossary/s.md)
 - [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md)
 - [Key comparisons of plate and step-gauge artefacts](artefact-key-comparisons.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Reference objects and calibration artefacts](README.md)
 - [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](sphere-based-length-standards.md)
 - [Workpiece-like reference objects and master samples](workpiece-like-reference-objects.md)

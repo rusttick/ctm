@@ -39,6 +39,7 @@ Busch, M.; Hausotte, T. (2022). Application of an edge detection algorithm for s
 ## Referenced by
 
 - [Glossary: P](../../glossary/p.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Multi-material interfaces](../../stages/multi-material-interfaces.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

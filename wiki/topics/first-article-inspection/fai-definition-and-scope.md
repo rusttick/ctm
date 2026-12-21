@@ -133,13 +133,16 @@ The term comes from aerospace and defence; other sectors run a similar gate unde
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [First article inspection](README.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: O](../../glossary/o.md)
 - [Glossary: Q](../../glossary/q.md)
 - [Glossary: S](../../glossary/s.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [National first article regimes](fai-national-regimes.md)
 - [Production part approval and initial-sample approval](production-part-approval.md)
+- [Topics](../README.md)
 - [When first article inspection is required](fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

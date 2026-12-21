@@ -112,6 +112,7 @@ The following are known from abstracts only.
 - [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md)
 - [Casting defects](../defects-by-material-and-process/casting-defects.md)
 - [Composite defects](../defects-by-material-and-process/composite-defects.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Families of reference objects](reference-object-families.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: E](../../glossary/e.md)

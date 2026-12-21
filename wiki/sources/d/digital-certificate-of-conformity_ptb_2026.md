@@ -40,4 +40,5 @@ Physikalisch-Technische Bundesanstalt (accessed 2026-11-08). Digital Certificate
 - [Glossary: D](../../glossary/d.md)
 - [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
 - [Reference-material documents, conformity certificates and test reports](../../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md)
+- [Results data model and records](../../threads/results-and-records.md)
 <!-- referenced-by:end -->

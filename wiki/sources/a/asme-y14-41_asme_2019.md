@@ -36,4 +36,5 @@ ASME Y14.41-2019 Digital Product Definition Data Practices (status: current edit
 - [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
 - [Recommended Practices for Supplemental Geometry](../r/rp-supplemental-geometry_caxif_2025.md)
 - [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

@@ -123,5 +123,6 @@ These formats differ in whether they carry exact geometry and whether their anno
 - [STEP application protocols](step-application-protocols.md)
 - [Tessellated nominals and tolerances on meshes](tessellated-nominals.md)
 - [Testing PMI in CAD software and exchange files](pmi-conformance-testing.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Validating translations and archiving CAD](cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

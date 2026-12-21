@@ -115,6 +115,7 @@ Exchange files can carry check values that let the receiver confirm nothing chan
 - [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md)
 - [Keeping the evidential value of archived records](../reproducibility-and-archival/evidential-value-over-time.md)
 - [National practice for model-based definition](national-mbd-practice.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Reproducibility and archival](../reproducibility-and-archival/README.md)
 - [STEP application protocols](step-application-protocols.md)
 - [Testing PMI in CAD software and exchange files](pmi-conformance-testing.md)

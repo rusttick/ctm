@@ -43,6 +43,8 @@ Kim, F.H.; Pintar, A.L.; Fox, J.; Tarr, J.; Donmez, M.A.; Obaton, A.-F. (2019). 
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: S](../../glossary/s.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

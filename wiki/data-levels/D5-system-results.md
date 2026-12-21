@@ -72,6 +72,7 @@ The stage map therefore treats D5 as usable only for comparison during validatio
 ## Referenced by
 
 - [Data levels](README.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: D](../glossary/d.md)
 - [Overview](../start/overview.md)
 - [Processing stages](../stages/README.md)

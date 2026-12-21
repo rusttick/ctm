@@ -67,6 +67,8 @@ IAQG (2020). 9102 Form 1 (Part Number Accountability), Form 2 (Product Accountab
 - [Material certificates and product inspection documents](../../topics/report-formats/material-inspection-documents.md)
 - [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [RG.Aéro 000 16 — Dossier de contrôle (English: Quality control record / inspection file)](../r/rg-aero-00016-dossier-de-controle_bnae_1977.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

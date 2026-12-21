@@ -33,6 +33,7 @@ ITK-based C++ library and about 60 command-line applications for circular cone-b
 - [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [High-energy (MeV) CT](../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)

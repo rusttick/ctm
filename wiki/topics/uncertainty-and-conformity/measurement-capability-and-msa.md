@@ -121,10 +121,12 @@ These figures sit beside [measurement uncertainty](../../glossary/m.md#measureme
 ## Referenced by
 
 - [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: T](../../glossary/t.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Statements of conformity and guard bands in practice](statements-of-conformity-in-practice.md)
 - [Task-specific uncertainty and test-process suitability for CT](../ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

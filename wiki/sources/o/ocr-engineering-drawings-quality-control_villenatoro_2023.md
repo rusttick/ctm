@@ -48,4 +48,5 @@ Villena Toro, J.; Wiberg, A.; Tarkian, M. (2023). Optical character recognition 
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: T](../../glossary/t.md)
 - [Glossary: V](../../glossary/v.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

@@ -89,4 +89,5 @@ The general metrology record holds two worked treatments of pixel and voxel effe
 - [Measurement uncertainty and conformity](README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)
 - [The GUM and measurement models](gum-and-measurement-models.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

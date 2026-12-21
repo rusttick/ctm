@@ -31,6 +31,7 @@ Large C++ image-analysis toolkit (Insight Software Consortium, now NumFOCUS) wit
 
 - [Data quality and limits (stage P)](../stages/P-data-quality.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Registration (stage L)](../stages/L-registration.md)

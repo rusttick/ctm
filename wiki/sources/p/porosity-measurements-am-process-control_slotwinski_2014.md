@@ -42,6 +42,7 @@ Slotwinski, J.A.; Garboczi, E.J.; Hebenstreit, K.M. (2014). Porosity Measurement
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: P](../../glossary/p.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [PoreSpy](../../software/porespy.md)
 - [Post-processed volume (data level D3)](../../data-levels/D3-post-processed-volume.md)

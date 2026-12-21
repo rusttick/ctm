@@ -124,6 +124,7 @@ Version 1.0.0 was announced as the first stable release in June 2026 [SI Referen
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: Q](../../glossary/q.md)
 - [Glossary: S](../../glossary/s.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Ontologies and semantic approaches for certificates](ontologies-for-certificates.md)
 - [The digital calibration certificate: concept and structure](dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

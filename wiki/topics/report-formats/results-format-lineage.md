@@ -123,4 +123,5 @@ A workshop roadmap for dimensional-metrology interoperability covered four areas
 - [QIF results and statistics](qif-results-and-statistics.md)
 - [Record and document requirements by sector](sector-record-requirements.md)
 - [Report and output formats](README.md)
+- [Results data model and records](../../threads/results-and-records.md)
 <!-- referenced-by:end -->

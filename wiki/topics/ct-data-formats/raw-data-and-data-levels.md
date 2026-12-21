@@ -117,6 +117,7 @@ The word "raw" is used for more than one of them, and each format family can car
 - [Corrected projections (data level D1)](../../data-levels/D1-corrected-projections.md)
 - [CT data formats and metadata](README.md)
 - [Data levels](../../data-levels/README.md)
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: R](../../glossary/r.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)

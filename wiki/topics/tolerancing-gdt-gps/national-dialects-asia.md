@@ -131,5 +131,7 @@ A drawing from these countries must be read against the national edition it cite
 - [National adoptions and guidance on uncertainty and conformity](../uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md)
 - [National dialects: Europe and the Americas](national-dialects-europe-and-americas.md)
 - [National practice for model-based definition](../cad-and-pmi-inputs/national-mbd-practice.md)
+- [National standards families that parallel ISO](../../threads/national-standards-families.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Tolerancing: GD&T and GPS](README.md)
 <!-- referenced-by:end -->

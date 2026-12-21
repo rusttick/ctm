@@ -23,4 +23,5 @@ Python library for surface-texture analysis: field parameters of ISO 25178-2 (RE
 
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [ISO 16610 profile and surface filters](../stages/iso-16610-filters.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 <!-- referenced-by:end -->

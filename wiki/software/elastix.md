@@ -21,5 +21,6 @@ ITK-based toolbox for rigid and non-rigid intensity-based registration of images
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

@@ -43,4 +43,5 @@ Bertoldo, J.P.C.; Decenciere, E.; Ryckelynck, D.; Proudhon, H. (2021, v2 2023). 
 - [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
 - [Glossary: J](../../glossary/j.md)
 - [Learned segmentation](../../stages/learned-segmentation.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 <!-- referenced-by:end -->

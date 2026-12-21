@@ -24,6 +24,8 @@ Excel workbooks from the EMPIR EUCoM project: Method A templates for workpieces 
 
 - [Calibration and verification workflows (stage R)](../stages/R-calibration-and-verification.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
 - [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

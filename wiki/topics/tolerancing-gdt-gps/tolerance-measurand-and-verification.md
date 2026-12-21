@@ -120,6 +120,7 @@ The standards define it fully for some tolerances and leave it to the metrologis
 
 - [ASME Y14.5 and the American standards line](asme-y14-5-system.md)
 - [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: F](../../glossary/f.md)
@@ -131,5 +132,7 @@ The standards define it fully for some tolerances and leave it to the metrologis
 - [Statistical and population tolerancing](statistical-tolerancing.md)
 - [Task-specific uncertainty in coordinate measurement](../uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 - [The ISO GPS system and its concepts](gps-system-and-concepts.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Tolerancing: GD&T and GPS](README.md)
+- [Topics](../README.md)
 <!-- referenced-by:end -->

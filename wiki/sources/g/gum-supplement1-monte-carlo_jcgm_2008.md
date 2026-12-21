@@ -47,5 +47,6 @@ JCGM (2008). Evaluation of measurement data — Supplement 1 to the GUM — Prop
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 - [Task-specific uncertainty and test-process suitability for CT](../../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [VDI/VDE 2630 Blatt 2.2 — Entwurf:2026-01 Bestimmung der Messunsicherheit durch Simulation — Basisqualifizierung von Software zur Durchstrahlungssimulation / Determination of measurement uncertainty by simulation — Basic qualification of software for radiation …](../v/vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md)
 <!-- referenced-by:end -->

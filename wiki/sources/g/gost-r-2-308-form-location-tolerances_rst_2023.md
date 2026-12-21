@@ -35,5 +35,6 @@
 
 - [Glossary: E](../../glossary/e.md)
 - [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [ГОСТ 2.052-2021 — Единая система конструкторской документации. Электронная модель изделия. Общие положения](gost-2-052-electronic-product-model_rst_2021.md)
 <!-- referenced-by:end -->

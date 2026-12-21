@@ -31,6 +31,7 @@ ISO 6520-1:2007 Welding and allied processes — Classification of geometric imp
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [Glossary: I](../../glossary/i.md)
 - [JIS Z 3001-4:2013 — 溶接用語－第4部：溶接不完全部 (Welding and allied processes — Vocabulary — Part 4: Imperfections in welding); drafted by JWES; revised 2013-07-22](../j/jis-z-3001-4-welding-imperfections_jsa_2013.md)

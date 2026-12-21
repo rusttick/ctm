@@ -31,6 +31,7 @@ C++ toolkit (Kitware) for 3D graphics, volume rendering, image processing and ge
 
 - [Glossary: F](../glossary/f.md)
 - [Glossary: S](../glossary/s.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 - [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)

@@ -104,5 +104,7 @@ Such lists can be written by hand, extracted from drawings, generated from a mod
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: F](../../glossary/f.md)
 - [Lineage of results formats](../report-formats/results-format-lineage.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [QIF on the input side](qif-product-definition-and-plans.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

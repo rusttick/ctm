@@ -115,6 +115,7 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 
 - [Comparing and combining measurement results](comparing-and-combining-results.md)
 - [Defect criticality and fitness for purpose](../defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: T](../../glossary/t.md)
@@ -124,4 +125,5 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)
 - [Statements of conformity and guard bands in practice](statements-of-conformity-in-practice.md)
 - [The GUM and measurement models](gum-and-measurement-models.md)
+- [Topics](../README.md)
 <!-- referenced-by:end -->

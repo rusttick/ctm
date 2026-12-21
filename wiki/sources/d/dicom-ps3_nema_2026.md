@@ -64,5 +64,6 @@ NEMA (2026). DICOM PS3 2026d — Digital Imaging and Communications in Medicine,
 - [highdicom](../../software/highdicom.md)
 - [Highdicom: A Python library for standardized encoding of image annotations and machine learning model outputs in pathology and radiology](../h/highdicom-python-library-dicom-annotations_bridge_2021.md)
 - [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

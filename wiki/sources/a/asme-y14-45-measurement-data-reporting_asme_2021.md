@@ -37,6 +37,8 @@ ASME Y14.45-2021 Measurement Data Reporting (published 2021-12-31; current, reaf
 - [First article and approval report forms](../../topics/report-formats/fai-and-approval-report-forms.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

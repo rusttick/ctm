@@ -112,4 +112,5 @@ Research has done this since the early 1990s, from cleaning up scans to recognis
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: O](../../glossary/o.md)
 - [National practice for model-based definition](national-mbd-practice.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

@@ -31,4 +31,5 @@ BS 8888:2020 Technical product documentation and specification (BSI; published 2
 
 - [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
 - [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

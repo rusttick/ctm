@@ -42,6 +42,8 @@ Mukunoki, D.; Ozaki, K.; Ogita, T.; Iakymchuk, R. (2021). Conjugate Gradient Sol
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: R](../../glossary/r.md)
 - [Non-determinism in GPUs and learned components](../../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

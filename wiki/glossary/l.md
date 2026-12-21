@@ -20,6 +20,14 @@ Vector geometries can describe it directly. [van Aarle et al. 2016](../sources/a
 
 Main article: [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 
+### Language sweep
+
+*Also: language sweeps*
+
+A search pass in one language other than English, through that language's catalogues, journals and thesis repositories, with notes written in English. [RESEARCH_GUIDELINES.md](../../RESEARCH_GUIDELINES.md)
+
+Main article: [How the research was done](../about/research-method.md)
+
 ### Lap
 
 *Also: laps; fold; folds; folding; forging lap; かぶりきず; zálupy*

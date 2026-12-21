@@ -128,6 +128,7 @@ This page describes the core method, its 2026 amendment on non-linear models, th
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: M](../../glossary/m.md)
@@ -138,5 +139,6 @@ This page describes the core method, its 2026 amendment on non-linear models, th
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)
 - [The digital SI: values, units and uncertainty for machines](../digital-quality-infrastructure/digital-si-and-units.md)
+- [Topics](../README.md)
 - [Uncertainty from pixels, voxels and quantisation](discretisation-and-quantisation-uncertainty.md)
 <!-- referenced-by:end -->

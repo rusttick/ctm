@@ -34,4 +34,5 @@ ASME Y14.5-2009 Dimensioning and Tolerancing — Engineering Drawing and Related
 
 - [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
 - [Statistical and population tolerancing](../../topics/tolerancing-gdt-gps/statistical-tolerancing.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

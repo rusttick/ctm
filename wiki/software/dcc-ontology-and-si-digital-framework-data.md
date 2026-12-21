@@ -20,7 +20,9 @@ OWL ontology (Turtle) derived from the DCC schema with generated documentation (
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Ontologies and semantic approaches for certificates](../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [Results data model and records](../threads/results-and-records.md)
 - [The digital SI: values, units and uncertainty for machines](../topics/digital-quality-infrastructure/digital-si-and-units.md)
 <!-- referenced-by:end -->

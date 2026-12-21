@@ -140,4 +140,5 @@ Four articles of a 2023 special issue of the Japanese instrument and control soc
 ## Referenced by
 
 - [Digital quality infrastructure](README.md)
+- [National standards families that parallel ISO](../../threads/national-standards-families.md)
 <!-- referenced-by:end -->

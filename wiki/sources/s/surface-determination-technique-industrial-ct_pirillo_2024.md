@@ -47,5 +47,6 @@ Pirillo, F.; Shao, H.; Petrò, S.; Moroni, G. (2024). A Surface Determination Te
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: W](../../glossary/w.md)
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)
 <!-- referenced-by:end -->

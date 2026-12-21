@@ -23,5 +23,6 @@ Python package (C++ accelerated) for digital image and volume correlation of 3D 
 ## Referenced by
 
 - [Glossary: D](../glossary/d.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

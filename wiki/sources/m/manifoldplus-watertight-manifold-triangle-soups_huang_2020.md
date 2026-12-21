@@ -42,5 +42,6 @@ Huang, J.; Zhou, Y.; Guibas, L. (2020). ManifoldPlus: a robust and scalable wate
 - [CGAL](../../software/cgal.md)
 - [Glossary: T](../../glossary/t.md)
 - [Glossary: W](../../glossary/w.md)
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
 - [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

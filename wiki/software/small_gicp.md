@@ -21,5 +21,6 @@ header-only C++17 library with Python bindings: parallel ICP, point-to-plane ICP
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

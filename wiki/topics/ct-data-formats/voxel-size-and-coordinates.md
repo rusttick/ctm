@@ -130,6 +130,7 @@ File formats record each of them differently, and some leave out what a voxel co
 - [CT data formats and metadata](README.md)
 - [Describing projection geometry in files](projection-geometry-conventions.md)
 - [DICONDE and DICOM](diconde-and-dicom.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: H](../../glossary/h.md)
 - [Glossary: I](../../glossary/i.md)

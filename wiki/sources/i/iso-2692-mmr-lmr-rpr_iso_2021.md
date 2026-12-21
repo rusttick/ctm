@@ -32,4 +32,5 @@ ISO 2692:2021 Geometrical product specifications (GPS) — Geometrical toleranci
 - [Geometrical tolerances and their modifiers](../../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: V](../../glossary/v.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

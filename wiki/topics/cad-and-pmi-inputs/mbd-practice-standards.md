@@ -113,4 +113,5 @@ For an inspector they decide where the characteristics are found in a model and 
 - [Model-based definition: concept and evidence](mbd-concept-and-adoption.md)
 - [National practice for model-based definition](national-mbd-practice.md)
 - [Product definition for additive manufacturing](additive-manufacturing-product-definition.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

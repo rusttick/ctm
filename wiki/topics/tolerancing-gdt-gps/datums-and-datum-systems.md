@@ -119,5 +119,6 @@ The standards say how a datum is specified, the literature shows that the fittin
 - [Glossary: D](../../glossary/d.md)
 - [National dialects: Europe and the Americas](national-dialects-europe-and-americas.md)
 - [The measurand and verification of tolerances](tolerance-measurand-and-verification.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Tolerancing: GD&T and GPS](README.md)
 <!-- referenced-by:end -->

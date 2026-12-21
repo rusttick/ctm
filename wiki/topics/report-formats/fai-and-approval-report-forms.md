@@ -126,9 +126,11 @@ Whether a later revision exists was not checked. Older first-article data items 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [National report conventions](national-report-conventions.md)
 - [Record and document requirements by sector](sector-record-requirements.md)
 - [Records, reports and certificates](inspection-records-reports-and-certificates.md)
 - [Reference-material documents, conformity certificates and test reports](../digital-quality-infrastructure/reference-material-and-conformity-documents.md)
 - [Report and output formats](README.md)
+- [Results data model and records](../../threads/results-and-records.md)
 <!-- referenced-by:end -->

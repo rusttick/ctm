@@ -104,4 +104,5 @@ This page covers the Japanese, German and Russian sources that classify these de
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: K](../../glossary/k.md)
 - [Glossary: S](../../glossary/s.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 <!-- referenced-by:end -->

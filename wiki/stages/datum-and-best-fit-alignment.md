@@ -102,11 +102,13 @@ Aligning CT data through these datums, instead of by a [best-fit alignment](../g
 - [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Fitting geometric elements](fitting-geometric-elements.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: R](../glossary/r.md)
 - [Processing stages](README.md)
 - [Registration (stage L)](L-registration.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 <!-- referenced-by:end -->

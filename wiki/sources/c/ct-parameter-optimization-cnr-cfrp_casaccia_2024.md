@@ -43,5 +43,6 @@ Casaccia, S.; Pandarese, G.; Castorani, V.; Revel, G.M. (2024). Design of an exp
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: T](../../glossary/t.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

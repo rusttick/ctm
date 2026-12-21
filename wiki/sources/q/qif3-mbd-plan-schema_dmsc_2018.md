@@ -47,4 +47,5 @@ Dimensional Metrology Standards Consortium (2018). Quality Information Framework
 - [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [QIF on the input side](../../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 - [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

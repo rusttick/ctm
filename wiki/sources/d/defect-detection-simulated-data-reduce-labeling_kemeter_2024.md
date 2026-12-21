@@ -41,4 +41,5 @@ Kemeter, L.M.; Hvingelby, R.; Sierak, P.; Schoen, T.; Gosswami, B. (2024). Towar
 - [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: D](../../glossary/d.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 <!-- referenced-by:end -->

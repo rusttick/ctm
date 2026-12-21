@@ -47,6 +47,7 @@ Obaton, A.-F.; Tanich, A.; Fischer, N.; Antona, S.; Montagner, F.; Genot, S.; Br
 ## Referenced by
 
 - [CT interlaboratory comparisons](../../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [National CT standards and practice](../../topics/ct-standards-and-verification/national-ct-standards.md)
 - [Operator choices in CT performance tests](../../topics/ct-standards-and-verification/operator-choices-in-ct-verification.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)

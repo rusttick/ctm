@@ -33,6 +33,7 @@ Python toolbox from Argonne National Laboratory (Gürsoy et al.) for parallel-be
 - [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Glossary: C](../glossary/c.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Phase-contrast edge effects](../stages/phase-contrast-edge-effects.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)

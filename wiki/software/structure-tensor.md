@@ -29,6 +29,8 @@ Python package for 2D and 3D structure tensor analysis (derivative scale sigma, 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect type coverage](../threads/defect-type-coverage.md)
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 <!-- referenced-by:end -->

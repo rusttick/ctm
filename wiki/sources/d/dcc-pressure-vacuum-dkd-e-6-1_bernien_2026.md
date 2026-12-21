@@ -50,6 +50,7 @@ Bernien, M.; Brzoska, S.; Bundschuh, M.; Denzel, M.; Sabuga, W.; Scheppner, S.; 
 - [Machine-readable statements of conformity](../../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md)
 - [Metrology Database — DKD refType vocabulary (TemaTres 3.6)](dkd-reftype-vocabulary-tematres_dkd_2026.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Statements of conformity and guard bands in practice](../../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 - [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 <!-- referenced-by:end -->

@@ -38,4 +38,5 @@ Bayerlein, B.; Schilling, M.; Birkholz, H.; Jung, M.; Waitelonis, J.; Mädler, L
 - [Acquisition metadata for CT metrology](../../topics/ct-data-formats/ct-acquisition-metadata.md)
 - [Ontologies and semantic approaches for certificates](../../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 <!-- referenced-by:end -->

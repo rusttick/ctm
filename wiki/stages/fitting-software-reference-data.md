@@ -117,4 +117,6 @@ National metrology institutes therefore built [reference software](../glossary/r
 - [Glossary: R](../glossary/r.md)
 - [Processing stages](README.md)
 - [Simulation, virtual instruments and software validation](../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

@@ -128,8 +128,10 @@ Public databases tabulate these interactions for every element and mixture, and 
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: R](../../glossary/r.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
 - [Materials and stability of reference objects](../reference-objects/artefact-materials-and-stability.md)
 - [Simulation tools for X-ray physics](xray-simulation-tools.md)
+- [Topics](../README.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

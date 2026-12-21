@@ -42,5 +42,6 @@ Mossina, L.; Dalmau, J.; Andéol, L. (2024). Conformal semantic image segmentati
 
 - [Glossary: C](../../glossary/c.md)
 - [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

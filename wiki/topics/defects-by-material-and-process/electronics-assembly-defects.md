@@ -113,6 +113,7 @@ This page covers the space and NASA standards that the research read in full, th
 
 - [Adhesive bonding and joining of plastics](adhesive-bonding-and-plastics-joining.md)
 - [Batteries, mechanical assemblies and foams](batteries-assemblies-and-foams.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects by material and process](README.md)
 - [Glass, ceramic and coating defects](glass-ceramic-and-coating-defects.md)
 - [Glossary: C](../../glossary/c.md)
@@ -120,5 +121,6 @@ This page covers the space and NASA standards that the research read in full, th
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: W](../../glossary/w.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Welding and brazing imperfections](welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

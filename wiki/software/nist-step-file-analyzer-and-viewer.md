@@ -25,6 +25,8 @@ Tcl application that reads an ISO 10303-21 STEP file (AP242, AP203, AP214, AP209
 
 - [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
 - [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

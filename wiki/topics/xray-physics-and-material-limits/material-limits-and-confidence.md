@@ -102,7 +102,11 @@ This page collects what the research holds that bears on that request, from pene
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Gaps by subject](../../threads/gaps-by-subject.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Penetration limits and voltage selection](penetration-limits-and-voltage-selection.md)
 - [Photon statistics, noise and photon starvation](photon-statistics-and-noise.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

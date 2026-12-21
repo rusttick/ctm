@@ -40,4 +40,5 @@ Geiger, K.; Großeheide, J.; Wolfschläger, D.; Schmitt, R.H. (2026). Enabling m
 
 - [Formats for result records](../../stages/result-record-formats.md)
 - [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
+- [Results data model and records](../../threads/results-and-records.md)
 <!-- referenced-by:end -->

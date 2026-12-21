@@ -160,6 +160,7 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md)
 - [Families of reference objects](../topics/reference-objects/reference-object-families.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
 - [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
@@ -179,6 +180,7 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 - [The processing pipeline](../start/pipeline.md)
 - [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 - [Using certificates automatically](../topics/digital-quality-infrastructure/automated-use-of-certificates.md)
 - [Virtual reference objects and digital records](../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

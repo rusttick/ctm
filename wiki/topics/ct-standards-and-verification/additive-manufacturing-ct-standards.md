@@ -87,6 +87,7 @@ Most are joint ISO/ASTM or ASTM documents held by designation only, or still in 
 - [Additive manufacturing defects](../defects-by-material-and-process/additive-manufacturing-defects.md)
 - [CT interlaboratory comparisons](ct-interlaboratory-comparisons.md)
 - [CT standards and performance verification](README.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
 - [Workpiece-like reference objects and master samples](../reference-objects/workpiece-like-reference-objects.md)

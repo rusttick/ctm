@@ -108,8 +108,11 @@ CT can measure both over the whole part, but each has several definitions, and t
 ## Referenced by
 
 - [Composite defects](../topics/defects-by-material-and-process/composite-defects.md)
+- [Defect type coverage](../threads/defect-type-coverage.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
+- [Disagreements between sources, and key years](../about/source-disagreements-and-key-years.md)
 - [Fibre orientation and length](fibre-orientation-and-length.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: L](../glossary/l.md)
 - [Glossary: M](../glossary/m.md)
@@ -120,5 +123,6 @@ CT can measure both over the whole part, but each has several definitions, and t
 - [Pore and void measures](pore-and-void-measures.md)
 - [Processing stages](README.md)
 - [Sheet forming and machining defects](../topics/defects-by-material-and-process/sheet-forming-and-machining-defects.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
 - [Tolerancing specific to manufacturing processes](../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

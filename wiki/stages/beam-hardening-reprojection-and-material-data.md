@@ -146,6 +146,8 @@ This page gathers the corrections that model this error with the help of a first
 - [Glossary: P](../glossary/p.md)
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
+- [Known inconsistencies in the research record](../about/record-inconsistencies.md)
+- [Material and defect coverage](../threads/material-and-defect-coverage.md)
 - [Processing stages](README.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 - [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)

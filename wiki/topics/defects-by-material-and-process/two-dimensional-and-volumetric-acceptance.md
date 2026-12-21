@@ -138,7 +138,9 @@ This page lists which criteria are 2D or visual, the few that are volumetric, an
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects by material and process](README.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glass, ceramic and coating defects](glass-ceramic-and-coating-defects.md)
 - [Taxonomy and acceptance layers](taxonomy-and-acceptance-layers.md)
 - [Welding and brazing imperfections](welding-and-brazing-imperfections.md)

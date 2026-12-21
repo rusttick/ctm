@@ -39,5 +39,6 @@ ISO/ASTM TR 52905:2023 Additive manufacturing of metals — Non-destructive test
 - [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 - [CT standards for additive manufacturing](../../topics/ct-standards-and-verification/additive-manufacturing-ct-standards.md)
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [VDI 3405 Blatt 2.8:2022-12 — Additive Fertigungsverfahren — Pulverbettbasiertes Schmelzen von Metall mittels Laserstrahl (PBF-LB/M) — Fehlerkatalog — Fehlerbilder beim Laser-Strahlschmelzen (Additive manufacturing processes — Powder bed fusion of metal with laser beam …](../v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md)
 <!-- referenced-by:end -->

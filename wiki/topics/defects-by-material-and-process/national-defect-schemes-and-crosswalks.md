@@ -132,6 +132,8 @@ A Czech thesis, citing a 1992 monograph, gives the history and counts below [Jak
 - [Casting defects](casting-defects.md)
 - [Defect, imperfection, flaw and discontinuity](defect-imperfection-flaw-vocabulary.md)
 - [Defects by material and process](README.md)
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
+- [National standards families that parallel ISO](../../threads/national-standards-families.md)
 - [Taxonomy and acceptance layers](taxonomy-and-acceptance-layers.md)
 - [Welding and brazing imperfections](welding-and-brazing-imperfections.md)
 <!-- referenced-by:end -->

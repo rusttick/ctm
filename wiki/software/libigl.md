@@ -22,8 +22,10 @@ header-based C++ geometry-processing library (meshes, Eigen matrices); includes 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect type coverage](../threads/defect-type-coverage.md)
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 - [Registration (stage L)](../stages/L-registration.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)

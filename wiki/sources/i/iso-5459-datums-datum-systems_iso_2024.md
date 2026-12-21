@@ -32,4 +32,5 @@ ISO 5459:2024 Geometrical product specifications (GPS) — Geometrical toleranci
 - [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: V](../../glossary/v.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

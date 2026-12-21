@@ -43,5 +43,6 @@ Nourian-Avval, A.; Fatemi, A. (2020). Characterization and Analysis of Porositie
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: H](../../glossary/h.md)
 - [Glossary: S](../../glossary/s.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 <!-- referenced-by:end -->

@@ -44,5 +44,6 @@ Martulli, L.M.; Sordi, M.; Dinosio, A.; Bernasconi, A. (2025). Fully automated m
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: H](../../glossary/h.md)
 - [Glossary: I](../../glossary/i.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [structure-tensor](../../software/structure-tensor.md)
 <!-- referenced-by:end -->

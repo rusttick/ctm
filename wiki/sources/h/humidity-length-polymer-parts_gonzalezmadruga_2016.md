@@ -39,5 +39,6 @@ Gonzalez-Madruga, D.; Alexiou, A.; Dalla Costa, G.; De Chiffre, L.; Neves, L. C.
 
 - [Evaluación de la estabilidad dimensional de esferas calibradas poliméricas para su aplicación en un patrón de referencia para tomografía computarizada (CT) [Evaluation of the dimensional stability of](../p/polymer-spheres-dimensional-stability-ct-standard_gallardo_2022.md)
 - [Glossary: C](../../glossary/c.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Materials and stability of reference objects](../../topics/reference-objects/artefact-materials-and-stability.md)
 <!-- referenced-by:end -->

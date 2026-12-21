@@ -33,4 +33,5 @@ ISO 1660:2017 Geometrical product specifications (GPS) — Geometrical toleranci
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: U](../../glossary/u.md)
 - [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

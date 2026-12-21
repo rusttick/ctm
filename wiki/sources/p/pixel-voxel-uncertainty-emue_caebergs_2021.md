@@ -44,5 +44,6 @@ Caebergs, T.; Cox, M. (2021). Effect of considering a 2D or 3D image as a set of
 - [Reconstructed volume (data level D2)](../../data-levels/D2-reconstructed-volume.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 - [The GUM and measurement models](../../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [Uncertainty from pixels, voxels and quantisation](../../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 <!-- referenced-by:end -->

@@ -44,5 +44,6 @@ Salaberger, D.; Hine, P.J.; Jerabek, M.; Kastner, J. (2015). Assessment of accur
 - [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: I](../../glossary/i.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [structure-tensor](../../software/structure-tensor.md)
 <!-- referenced-by:end -->

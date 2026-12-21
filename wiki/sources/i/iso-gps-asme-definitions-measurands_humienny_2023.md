@@ -54,4 +54,5 @@ Humienny, Z.; Zdrojewski, P. (2023). ISO GPS and ASME GD&T standards – differe
 - [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 - [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 - [The measurand in ISO GPS verification](../m/measurand-iso-gps-verification_frizza_2024.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

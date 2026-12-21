@@ -44,5 +44,6 @@ NeXus International Advisory Committee (2026). NXtomo (X-ray or neutron tomograp
 - [NeXus base classes NXsource, NXattenuator, NXfilter, NXdetector, NXtransformations](nexus-base-classes_niac_2026.md)
 - [NXtomomill](../../software/nxtomomill.md)
 - [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Voxel size, coordinates and grey-value scaling](../../topics/ct-data-formats/voxel-size-and-coordinates.md)
 <!-- referenced-by:end -->

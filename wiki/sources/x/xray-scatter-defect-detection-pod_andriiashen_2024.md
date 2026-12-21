@@ -45,6 +45,7 @@ Andriiashen, V.; van Liere, R.; van Leeuwen, T.; Batenburg, K.J. (2024). Quantif
 ## Referenced by
 
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)

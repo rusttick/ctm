@@ -20,6 +20,8 @@ framework for signed supply-chain metadata: a layout lists steps and authorised 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [Results data model and records](../threads/results-and-records.md)
 - [Software supply-chain attestation](../topics/reproducibility-and-archival/supply-chain-attestation.md)
 <!-- referenced-by:end -->

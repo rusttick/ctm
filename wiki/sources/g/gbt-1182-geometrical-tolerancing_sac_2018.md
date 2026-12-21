@@ -34,5 +34,7 @@ GB/T 1182-2018 产品几何技术规范（GPS） 几何公差 形状、方向、
 
 - [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
 - [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
+- [National standards families that parallel ISO](../../threads/national-standards-families.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [从GB/T 1182-2018辅助要素框格探究几何公差带的方向特征](../t/tolerance-zone-direction-feature-gbt1182_li_2026.md)
 <!-- referenced-by:end -->

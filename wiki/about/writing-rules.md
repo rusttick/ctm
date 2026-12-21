@@ -164,5 +164,8 @@ Main article: [[ct-acceptance-tests]]
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [About this wiki and the research record](README.md)
+- [How the research was done](research-method.md)
+- [Known inconsistencies in the research record](record-inconsistencies.md)
 - [Reading guide](../start/reading-guide.md)
 <!-- referenced-by:end -->

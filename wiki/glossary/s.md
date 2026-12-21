@@ -2,6 +2,14 @@
 
 # Glossary: S
 
+### Saturation
+
+*Also: saturated; research saturation*
+
+The point at which further searching in a research area finds almost nothing new; under the research rules, when the last ten distinct queries or citation steps gave under about 10 % new relevant items. [RESEARCH_GUIDELINES.md](../../RESEARCH_GUIDELINES.md)
+
+Main article: [Coverage and saturation of the research](../about/coverage-and-saturation.md)
+
 ### Saved view
 
 *Also: saved views; model view; model views*
@@ -407,6 +415,14 @@ Standards whose content is machine applicable, readable and transferable, the ai
 
 Main article: [Digital maturity of the quality infrastructure and machine-readable standards](../topics/digital-quality-infrastructure/digital-maturity-and-machine-readable-standards.md)
 
+### Snowballing
+
+*Also: snowball; citation snowballing; backward snowballing; forward snowballing*
+
+Finding more sources by following the reference list of a source already found (backward) and the later works that cite it (forward). [RESEARCH_GUIDELINES.md](../../RESEARCH_GUIDELINES.md)
+
+Main article: [How the research was done](../about/research-method.md)
+
 ### Software bill of materials
 
 *Also: SBOM; SBOMs*
@@ -494,6 +510,15 @@ Drops of molten metal thrown out during welding that stick to the part. (general
 It is named among weld imperfections, and as typical of electron- and laser-beam keyhole welds. [Meißner 2011](../sources/s/sichtpruefung-schweissverbindungen-bewertung_meissner_2011.md) [ISO 13919](../sources/i/iso-13919-beam-weld-quality-levels_iso_2019.md)
 
 Main article: [Welding and brazing imperfections](../topics/defects-by-material-and-process/welding-and-brazing-imperfections.md)
+
+### SPDX identifier
+
+*Also: SPDX identifiers; SPDX; SPDX id*
+
+A short standard name for a licence, such as MIT or GPL-3.0-only, from the licence list of the Software Package Data Exchange project. (general definition)
+The research recorded each tool's licence by its SPDX identifier and the path of its licence file. [RESEARCH_GUIDELINES.md](../../RESEARCH_GUIDELINES.md)
+
+Main article: [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 
 ### Special process
 

@@ -118,4 +118,5 @@ It is the one open format in the record that holds a part's geometry, its tolera
 - [QIF results and statistics](../report-formats/qif-results-and-statistics.md)
 - [Semantic and presentation PMI](semantic-and-presentation-pmi.md)
 - [STEP application protocols](step-application-protocols.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

@@ -105,5 +105,7 @@ This page sets out how the sources name and classify them; how CT measures voids
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: F](../../glossary/f.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
+- [National standards families that parallel ISO](../../threads/national-standards-families.md)
 - [Polymer and elastomer moulding defects](polymer-and-elastomer-moulding-defects.md)
 <!-- referenced-by:end -->

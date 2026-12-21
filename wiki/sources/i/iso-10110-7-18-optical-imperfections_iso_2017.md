@@ -36,5 +36,6 @@ ISO 10110-7:2017 Optics and photonics — Preparation of drawings for optical el
 - [Glass, ceramic and coating defects](../../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: S](../../glossary/s.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

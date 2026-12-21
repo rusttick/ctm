@@ -91,8 +91,10 @@ The research found test bodies for resolution, image quality and geometry at the
 
 - [Artefacts for material influence and multi-material parts](material-influence-artefacts.md)
 - [Families of reference objects](reference-object-families.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: D](../../glossary/d.md)
 - [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Objects for resolution, image quality and the focal spot](resolution-and-image-quality-objects.md)
 - [Reference objects and calibration artefacts](README.md)
 <!-- referenced-by:end -->

@@ -44,5 +44,6 @@ Massey, C.E.; Miers, J.C.; Moore, D.G.; Specht, P.E.; Branch, B.A. (2025). Defec
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: S](../../glossary/s.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

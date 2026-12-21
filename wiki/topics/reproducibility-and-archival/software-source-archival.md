@@ -110,6 +110,8 @@ This page covers a universal archive of public source code, identifiers computed
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: S](../../glossary/s.md)
 - [Identifiers for instruments, artefacts and documents](../digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Repeatability, reproducibility and replicability](reproducibility-terminology.md)
 - [Reproducibility and archival](README.md)
 - [Reproducible builds](reproducible-builds.md)

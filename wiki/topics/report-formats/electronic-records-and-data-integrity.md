@@ -129,9 +129,11 @@ Its annex for inspection bodies asks for:
 - [Glossary: Q](../../glossary/q.md)
 - [Glossary: R](../../glossary/r.md)
 - [National report conventions](national-report-conventions.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Record and document requirements by sector](sector-record-requirements.md)
 - [Report and output formats](README.md)
 - [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md)
 - [Reproducibility and archival](../reproducibility-and-archival/README.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Signatures, seals and time stamps for quality documents](../digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 <!-- referenced-by:end -->

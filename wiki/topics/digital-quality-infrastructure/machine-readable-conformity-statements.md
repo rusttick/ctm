@@ -99,5 +99,7 @@ The full demonstrator is described on [Using certificates automatically](automat
 
 - [Digital quality infrastructure](README.md)
 - [Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md)
+- [National standards families that parallel ISO](../../threads/national-standards-families.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Using certificates automatically](automated-use-of-certificates.md)
 <!-- referenced-by:end -->

@@ -115,6 +115,7 @@ Reconstruction assumes proportional growth, so the mismatch shows up as [cupping
 - [Metal and multi-material effects](metal-and-multi-material-effects.md)
 - [Powder metallurgy and sintering defects](../defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 - [Scatter physics](scatter-physics.md)
+- [Topics](../README.md)
 - [X-ray attenuation and interaction data](xray-attenuation-and-interactions.md)
 - [X-ray physics and material limits](README.md)
 - [X-ray tubes and spectrum models](xray-tubes-and-spectrum-models.md)

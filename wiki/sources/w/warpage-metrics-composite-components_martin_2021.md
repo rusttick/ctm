@@ -38,8 +38,10 @@ Martin, E.J.; Tutunea-Fatan, O.R.; Gergely, R.; Okonski, D.A. (2021). Quantitati
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 - [Glossary: N](../../glossary/n.md)
 - [Glossary: W](../../glossary/w.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Wall thickness and warpage](../../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

@@ -22,6 +22,7 @@ Python library of probabilistic point-set registration algorithms with an Open3D
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

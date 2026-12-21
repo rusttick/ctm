@@ -35,6 +35,7 @@ Ohashi, Y.; Arakawa, H. (1995). X線CTスキャナによる粉末成形体密度
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: G](../../glossary/g.md)
 - [Powder metallurgy and sintering defects](../../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)

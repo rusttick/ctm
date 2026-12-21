@@ -98,6 +98,7 @@ Methods, tools with their licences, and sources are on each stage page.
 - [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Glossary: R](../glossary/r.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
@@ -120,6 +121,7 @@ Methods, tools with their licences, and sources are on each stage page.
 - [Surface representation (stage K)](../stages/K-surface-representation.md)
 - [The processing pipeline](../start/pipeline.md)
 - [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 - [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

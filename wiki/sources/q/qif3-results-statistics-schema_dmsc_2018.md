@@ -64,5 +64,7 @@ Dimensional Metrology Standards Consortium (2018). Quality Information Framework
 - [QIF results and statistics](../../topics/report-formats/qif-results-and-statistics.md)
 - [Quality Information Framework (QIF) 3.0 — XML schemas for the input side: QIFDocument.xsd, QIFProduct.xsd (MBD), Features.xsd, Characteristics.xsd, IntermediatesPMI.xsd, PrimitivesPMI.xsd, QIFPlan.xsd](qif3-mbd-plan-schema_dmsc_2018.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

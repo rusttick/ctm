@@ -41,4 +41,5 @@ Birkholz, H.; Delignat-Lavaud, A.; Fournet, C.; Deshpande, Y.; Lasker, S. (2026)
 
 - [Glossary: T](../../glossary/t.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Results data model and records](../../threads/results-and-records.md)
 <!-- referenced-by:end -->

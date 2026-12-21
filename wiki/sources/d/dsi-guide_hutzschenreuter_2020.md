@@ -48,7 +48,9 @@ Hutzschenreuter, D.; Härtig, F.; Heeren, W.; Wiedenhöfer, T.; Forbes, A.; Brow
 - [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
 - [On non-SI units accepted for use with the SI in a digital system of units](../n/non-si-units-digital-system_valdes_2024.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 - [The Semantic SI Ontology: Engineering, Alignment, and Validation of a Semantic SI Model](../s/semantic-si-ontology_jordan_2025.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

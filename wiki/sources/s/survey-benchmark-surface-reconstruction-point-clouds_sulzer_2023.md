@@ -38,5 +38,6 @@ Sulzer, R.; Marlet, R.; Vallet, B.; Landrieu, L. (2023, v4 2024). A survey and b
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
 - [Mesh and point-cloud processing](../../stages/mesh-and-point-cloud-processing.md)
 <!-- referenced-by:end -->

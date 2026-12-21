@@ -30,10 +30,12 @@ GPU (OpenGL/GLSL) library that simulates X-ray attenuation images of triangle-me
 ## Referenced by
 
 - [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Measuring the focal spot](../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 - [Scan planning (stage A)](../stages/A-scan-planning.md)
 - [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 - [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
 - [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

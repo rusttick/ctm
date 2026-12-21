@@ -147,6 +147,9 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
+- [Disagreements between sources, and key years](../about/source-disagreements-and-key-years.md)
+- [Gaps and open questions](../threads/gaps-and-open-questions.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: J](../glossary/j.md)
@@ -155,6 +158,7 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
+- [Known inconsistencies in the research record](../about/record-inconsistencies.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Pipeline from D2, steps 8 to 14](../data-levels/pipeline-from-d2-steps-8-to-14.md)
 - [Post-processed volume (data level D3)](../data-levels/D3-post-processed-volume.md)
@@ -165,4 +169,5 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - [Scan planning (stage A)](A-scan-planning.md)
 - [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
 - [The processing pipeline](../start/pipeline.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

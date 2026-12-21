@@ -84,9 +84,11 @@ This page records what exists for each, so that the gaps are visible beside the 
 ## Referenced by
 
 - [Adhesive bonding and joining of plastics](adhesive-bonding-and-plastics-joining.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects by material and process](README.md)
 - [Electronics assembly defects](electronics-assembly-defects.md)
 - [Forging, rolling and extrusion defects](forging-rolling-and-extrusion-defects.md)
 - [Glossary: C](../../glossary/c.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Polymer and elastomer moulding defects](polymer-and-elastomer-moulding-defects.md)
 <!-- referenced-by:end -->

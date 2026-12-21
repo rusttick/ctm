@@ -118,6 +118,7 @@ In industrial cone-beam CT of dense parts this [scatter](../../glossary/s.md#sca
 ## Referenced by
 
 - [Beam hardening: physics and artefacts](beam-hardening-physics.md)
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: E](../../glossary/e.md)
 - [High-energy (MeV) CT](high-energy-mev-ct.md)

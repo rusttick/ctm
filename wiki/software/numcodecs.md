@@ -31,4 +31,5 @@ Python buffer-compression and transformation codecs used by Zarr (v2 and v3) chu
 
 - [Chunked array stores: Zarr, OME-Zarr and N5](../topics/ct-data-formats/chunked-array-stores.md)
 - [Compression codecs inside CT formats](../topics/ct-data-formats/compression-codecs.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 <!-- referenced-by:end -->

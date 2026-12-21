@@ -29,6 +29,7 @@ Python wrapper for the supervoxel MBIR C code sv-mbirct (High Performance Imagin
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

@@ -30,6 +30,7 @@ Python/Tk GUI (BAM) for CT reconstruction on top of ASTRA, including the DIRECTT
 ## Referenced by
 
 - [Glossary: D](../glossary/d.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

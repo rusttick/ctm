@@ -33,5 +33,6 @@ EN 572-2:2012 Glass in building — Basic soda lime silicate glass products — 
 - [Glass, ceramic and coating defects](../../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
 - [ISO 10110-7:2017 — Optics and photonics — Preparation of drawings for optical elements and systems — Part 7: Surface imperfections](../i/iso-10110-7-18-optical-imperfections_iso_2017.md)
 - [ISO 12543-6:2021 — Glass in building — Laminated glass and laminated safety glass — Part 6: Appearance](../i/iso-12543-6-laminated-glass-appearance_iso_2021.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

@@ -35,6 +35,7 @@ JIS B 0021:1998 製品の幾何特性仕様（GPS）—幾何公差表示方式�
 - [ISO 14405-1:2025 — Geometrical product specifications (GPS) — Dimensional tolerancing — Part 1: Linear sizes](../i/iso-14405-1-linear-sizes_iso_2025.md)
 - [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
 - [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [幾何公差とその検証. 精密機械 (J. Japan Soc. Precision Eng.) 50(2):430–434. doi:10.2493/jjspe1933.50.430](../g/geometrical-tolerances-verification_yoshimoto_1984.md)
 - [製品の幾何特性仕様（GPS）の国際標準化の動向](../g/gps-international-standardisation-trends_takamasu_2010.md)
 - [間違いが多数散見されるサイズ公差の教育方法を考える](../s/size-tolerance-teaching-errors_hirano_2019.md)

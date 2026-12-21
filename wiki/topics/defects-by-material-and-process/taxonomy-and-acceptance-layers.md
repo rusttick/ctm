@@ -173,6 +173,7 @@ Both layers in one document:
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defect, imperfection, flaw and discontinuity](defect-imperfection-flaw-vocabulary.md)
 - [Defects by material and process](README.md)
 - [Welding and brazing imperfections](welding-and-brazing-imperfections.md)

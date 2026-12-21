@@ -41,5 +41,6 @@ Dietrich, J.; White, T.; Hassanshahi, B.; Krishnan, P. (2025). Levels of Binary 
 - [Accepting a re-run](../../topics/reproducibility-and-archival/accepting-a-re-run.md)
 - [Docker Does Not Guarantee Reproducibility](../d/docker-not-reproducibility_malka_2026.md)
 - [Glossary: L](../../glossary/l.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Reproducible builds](../../topics/reproducibility-and-archival/reproducible-builds.md)
 <!-- referenced-by:end -->

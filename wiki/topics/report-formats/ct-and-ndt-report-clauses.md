@@ -110,6 +110,7 @@ Method-specific items follow; for radiography the standard defers to the documen
 
 - [Additive manufacturing data and build records](additive-manufacturing-data-records.md)
 - [Glossary: R](../../glossary/r.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Lineage of results formats](results-format-lineage.md)
 - [NDT standards for CT systems](../ct-standards-and-verification/ndt-ct-standards.md)
 - [Record and document requirements by sector](sector-record-requirements.md)

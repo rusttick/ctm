@@ -44,6 +44,7 @@ Astemo Americas, Inc. (2026). Quality Assurance Supplier Manual, Section 2 — S
 - [Measuring and recording results in first article inspection](../../topics/first-article-inspection/fai-measurement-and-results.md)
 - [Per-cavity, per-tool and per-site practice](../../topics/first-article-inspection/fai-per-cavity-tool-and-site.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Steps of a first article inspection](../../topics/first-article-inspection/fai-process-steps.md)
 - [When first article inspection is required](../../topics/first-article-inspection/fai-triggers-and-repeats.md)
 <!-- referenced-by:end -->

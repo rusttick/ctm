@@ -23,5 +23,7 @@ C# command-line parser for ISO 10303-21 STEP files; lexer, recursive-descent par
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

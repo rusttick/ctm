@@ -19,5 +19,6 @@ Qt desktop 3D viewer and converter on OCCT; reads STEP (AP203, 214, 242), IGES, 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

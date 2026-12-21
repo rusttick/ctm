@@ -41,5 +41,6 @@ Lagerwerf, M.J.; Pelt, D.M.; Palenstijn, W.J.; Batenburg, K.J. (2020). A computa
 
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: N](../../glossary/n.md)
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
 - [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

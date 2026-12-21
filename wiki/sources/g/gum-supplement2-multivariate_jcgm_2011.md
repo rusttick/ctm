@@ -41,4 +41,5 @@ JCGM (2011). Evaluation of measurement data — Supplement 2 to the GUM — Exte
 - [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 - [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

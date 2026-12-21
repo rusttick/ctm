@@ -116,6 +116,7 @@ A first article of such a part must be checked against those standards, and some
 - [ASME Y14.5 and the American standards line](asme-y14-5-system.md)
 - [Casting defects](../defects-by-material-and-process/casting-defects.md)
 - [Forging, rolling and extrusion defects](../defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [General tolerances](general-tolerances.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: T](../../glossary/t.md)

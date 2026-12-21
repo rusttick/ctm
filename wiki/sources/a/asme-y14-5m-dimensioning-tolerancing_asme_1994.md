@@ -32,4 +32,5 @@ ASME Y14.5M-1994 (R2004) Dimensioning and Tolerancing (revision of ANSI Y14.5M-1
 ## Referenced by
 
 - [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

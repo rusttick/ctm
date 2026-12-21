@@ -33,4 +33,5 @@ ISO 21920-1:2021 Geometrical product specifications (GPS) — Surface texture: P
 - [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
 - [Statistical and population tolerancing](../../topics/tolerancing-gdt-gps/statistical-tolerancing.md)
 - [Surface texture indications](../../topics/tolerancing-gdt-gps/surface-texture-indications.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

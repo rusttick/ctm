@@ -19,6 +19,9 @@ XSLT checks beyond the QIF XSD, a schema-validation app and an XSLT-check app fo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [QIF on the input side](../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [Results data model and records](../threads/results-and-records.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

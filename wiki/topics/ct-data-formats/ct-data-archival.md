@@ -117,6 +117,7 @@ The record holds archival assessments of some of the formats CT data use and sev
 - [DICONDE and DICOM](diconde-and-dicom.md)
 - [Electronic records, signatures and data integrity](../report-formats/electronic-records-and-data-integrity.md)
 - [FAIR principles for data, software and measurements](../reproducibility-and-archival/fair-for-data-and-software.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: F](../../glossary/f.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
@@ -125,6 +126,7 @@ The record holds archival assessments of some of the formats CT data use and sev
 - [Raw data and data levels in CT files](raw-data-and-data-levels.md)
 - [RAW volumes and volume headers](raw-and-volume-headers.md)
 - [Reproducibility and archival](../reproducibility-and-archival/README.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [The OAIS reference model](../reproducibility-and-archival/oais-reference-model.md)
 - [TIFF stacks, BigTIFF and OME-TIFF](tiff-stacks.md)
 <!-- referenced-by:end -->

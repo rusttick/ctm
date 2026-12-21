@@ -31,4 +31,5 @@ ISO 22081:2021 Geometrical product specifications (GPS) — Geometrical toleranc
 - [Glossary: G](../../glossary/g.md)
 - [ISO 13920:2023 — Welding — General tolerances for welded constructions — Dimensions for lengths and angles — Shape and position](iso-13920-welding-general-tolerances_iso_2023.md)
 - [ISO/DIS 2768:2025 — Geometrical product specifications (GPS) — Dimensional tolerancing — Tolerance limits for general specification of linear and angular sizes](iso-dis-2768-general-size-tolerance-limits_iso_2025.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

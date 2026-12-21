@@ -28,6 +28,23 @@ The Japanese CT standard pairs it with reverification tests, which the user repe
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### Access category
+
+*Also: access categories; copyright category; copyright categories; paywalled; registration wall; bot wall*
+
+The tag the research gave each source for how it may be read and reused: public domain, open licence, free to read, paywalled, behind a registration wall, or blocking automated access. [RESEARCH_GUIDELINES.md](../../RESEARCH_GUIDELINES.md)
+Sources in the last three categories were recorded by citation and not read by the research agents.
+
+Main article: [How the research was done](../about/research-method.md)
+
+### Access list
+
+*Also: access lists*
+
+One of the two ranked lists of sources the research could not read: one for items that need payment, registration or an identity, one for free items to be fetched by hand. [PAYWALLED.md](../../PAYWALLED.md) [MANUAL_DOWNLOADS.md](../../MANUAL_DOWNLOADS.md)
+
+Main article: [Gaps and open questions](../threads/gaps-and-open-questions.md)
+
 ### Accountable build
 
 *Also: accountable builds; accountable difference; accountable differences; unaccountable difference*

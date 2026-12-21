@@ -111,6 +111,8 @@ For dimensional CT a handful have been run since 2009; most primary reports coul
 
 - [CT standards and performance verification](README.md)
 - [CT standards for additive manufacturing](additive-manufacturing-ct-standards.md)
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Key comparisons of plate and step-gauge artefacts](../reference-objects/artefact-key-comparisons.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [Operator choices in CT performance tests](operator-choices-in-ct-verification.md)

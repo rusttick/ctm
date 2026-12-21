@@ -42,6 +42,7 @@ Rahman, O.; Venkatakrishnan, S.V.; Scime, L.; Brackman, P.; Frederick, C.; Dehof
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: U](../../glossary/u.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
 - [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

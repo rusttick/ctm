@@ -21,5 +21,7 @@ FreeCAD is a parametric CAD application on OCCT with STEP import/export; the thi
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
 - [Virtual reference objects and digital records](../topics/reference-objects/virtual-reference-objects.md)
 <!-- referenced-by:end -->

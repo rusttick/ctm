@@ -103,6 +103,8 @@ The comparisons are described on [CT interlaboratory comparisons](ct-interlabora
 - [CT interlaboratory comparisons](ct-interlaboratory-comparisons.md)
 - [CT standards and performance verification](README.md)
 - [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md)
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: P](../../glossary/p.md)
 - [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md)
 <!-- referenced-by:end -->

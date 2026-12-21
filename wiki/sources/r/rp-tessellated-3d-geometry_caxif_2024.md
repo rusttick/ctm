@@ -45,5 +45,6 @@ CAx Implementor Forum (CAx-IF) (2019). Recommended Practices for 3D Tessellated 
 - [STEP application protocols](../../topics/cad-and-pmi-inputs/step-application-protocols.md)
 - [Surface representation (stage K)](../../stages/K-surface-representation.md)
 - [Tessellated nominals and tolerances on meshes](../../topics/cad-and-pmi-inputs/tessellated-nominals.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Validating translations and archiving CAD](../../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
 <!-- referenced-by:end -->

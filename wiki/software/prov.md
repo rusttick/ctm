@@ -21,7 +21,9 @@ Python implementation of the W3C PROV data model with import and export in PROV-
 ## Referenced by
 
 - [Generating, validating and revising certificates](../topics/digital-quality-infrastructure/certificate-generation-validation-and-revision.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Provenance models](../topics/reproducibility-and-archival/provenance-models.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [Results data model and records](../threads/results-and-records.md)
 - [Workflow provenance and research objects](../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 <!-- referenced-by:end -->

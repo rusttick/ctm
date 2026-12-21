@@ -126,4 +126,5 @@ Only the machine-readable form lets inspection software find a characteristic an
 - [Standards for authoring and delivering model-based definitions](mbd-practice-standards.md)
 - [STEP application protocols](step-application-protocols.md)
 - [Testing PMI in CAD software and exchange files](pmi-conformance-testing.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

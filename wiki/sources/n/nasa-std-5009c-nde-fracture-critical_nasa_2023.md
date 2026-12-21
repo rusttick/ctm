@@ -40,6 +40,7 @@ NASA (2023). NASA-STD-5009C Nondestructive Evaluation Requirements for Fracture 
 
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
 - [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)

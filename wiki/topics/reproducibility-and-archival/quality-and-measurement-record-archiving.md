@@ -124,5 +124,6 @@ This page gathers those requirements from pharmaceutical data-integrity guidance
 - [Keeping the evidential value of archived records](evidential-value-over-time.md)
 - [Migration, emulation and virtualisation](migration-and-emulation.md)
 - [Reproducibility and archival](README.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Trustworthy repositories and their certification](trustworthy-repositories.md)
 <!-- referenced-by:end -->

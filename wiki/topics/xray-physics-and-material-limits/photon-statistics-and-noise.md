@@ -108,6 +108,7 @@ Behind long paths through dense material so few photons remain that readings bec
 - [Material limits and measurement confidence](material-limits-and-confidence.md)
 - [Penetration limits and voltage selection](penetration-limits-and-voltage-selection.md)
 - [Simulation tools for X-ray physics](xray-simulation-tools.md)
+- [Topics](../README.md)
 - [X-ray detector physics](xray-detector-physics.md)
 - [X-ray physics and material limits](README.md)
 <!-- referenced-by:end -->

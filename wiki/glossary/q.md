@@ -94,6 +94,15 @@ An oil-and-gas procurement specification per equipment type that sets quality-sy
 
 Main article: [Record and document requirements by sector](../topics/report-formats/sector-record-requirements.md)
 
+### Quality tier
+
+*Also: quality tiers; source tier; source tiers*
+
+A grade the research gave each source by its kind, from tier 1 (standards, peer-reviewed journal papers, reports of national metrology institutes) to tier 4 (encyclopaedias, blogs, forums, personal pages). [RESEARCH_GUIDELINES.md](../../RESEARCH_GUIDELINES.md)
+A lower-tier source was replaced when a higher-tier one covered the same content.
+
+Main article: [How the research was done](../about/research-method.md)
+
 ### Quantisation uncertainty
 
 *Also: quantisation contribution; rounding uncertainty; scale uncertainty; Quantisierung*

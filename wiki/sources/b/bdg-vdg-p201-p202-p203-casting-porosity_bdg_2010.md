@@ -37,6 +37,7 @@ BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstüc
 
 - [Casting defects](../../topics/defects-by-material-and-process/casting-defects.md)
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Macro Porosity Formation: A Study in High Pressure Die Casting](../m/macro-porosity-formation-hpdc_blondheim_2021.md)
 - [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

@@ -53,4 +53,5 @@ Yosifov, M.; Fernandes, T.L.; Zanini, F.; Carmignato, S.; De Beenhouwer, J.; Sij
 - [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 - [Simulative Untersuchung des Einflusses von Bildrauschen auf dimensionelle Messungen mit industriellen Computertomografen](../i/image-noise-dimensional-ct-simulation_reuter_2021.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

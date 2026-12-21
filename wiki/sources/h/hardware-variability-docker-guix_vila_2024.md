@@ -46,4 +46,5 @@ Vila, G.; Medernach, E.; Gonzalez Pepe, I.; Bonnet, A.; Chatelain, Y.; Sdika, M.
 - [Emulation & Virtualization as Preservation Strategies](../e/emulation-virtualization-preservation_rosenthal_2015.md)
 - [Floating-point results across platforms](../../topics/reproducibility-and-archival/floating-point-reproducibility.md)
 - [Glossary: F](../../glossary/f.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 <!-- referenced-by:end -->

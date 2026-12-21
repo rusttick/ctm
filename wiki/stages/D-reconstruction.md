@@ -182,6 +182,7 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Geometry calibration (stage C)](C-geometry-calibration.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: B](../glossary/b.md)
@@ -211,5 +212,6 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - [Surface mesh or point cloud (data level D4)](../data-levels/D4-surface-mesh.md)
 - [The processing pipeline](../start/pipeline.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

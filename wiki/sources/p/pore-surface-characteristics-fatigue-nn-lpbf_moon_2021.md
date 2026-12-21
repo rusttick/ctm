@@ -40,8 +40,10 @@ Moon, S.; Ma, R.; Attardo, R.; Tomonto, C.; Nordin, M.; Wheelock, P.; Glavicic, 
 ## Referenced by
 
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: F](../../glossary/f.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

@@ -94,6 +94,7 @@ This page covers pressed powder metallurgy, metal and ceramic [powder injection 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects by material and process](README.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: D](../../glossary/d.md)

@@ -30,6 +30,7 @@ C++ computational-geometry library, header-only since version 5.0. Here only the
 ## Referenced by
 
 - [Build environments, package managers and containers](../topics/reproducibility-and-archival/build-environments-and-containers.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)
 <!-- referenced-by:end -->

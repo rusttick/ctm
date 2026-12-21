@@ -41,6 +41,7 @@ Tisseur, D.; Bhatia, N.; Estre, N.; Berge, L.; Eck, D.; Payan, E. (2018). Evalua
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
 - [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 - [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)

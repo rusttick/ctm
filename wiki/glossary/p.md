@@ -130,6 +130,14 @@ In one high-porosity CoCr sample about 93 % of the pore volume formed one connec
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
+### Permissive licence
+
+*Also: permissive licences; permissive open-source licence*
+
+An open-source licence that allows use, change and redistribution, also inside programs under other licences, usually on condition that the copyright and licence notices are kept; MIT, BSD and Apache-2.0 are examples. (general definition)
+
+Main article: [Licence landscape of the open-source tools](../threads/licence-landscape.md)
+
 ### Persistent identifier
 
 *Also: persistent identifiers; PID; QPId; QPid; QIF persistent identifier; DOI; digital object identifier*
@@ -659,6 +667,14 @@ A metrology study notes that traceability chains already express the provenance 
 Database research separates why-provenance, the source records that caused an output to exist, from where-provenance, the place a value was copied from. [Buneman et al. 2001](../sources/w/why-where-data-provenance_buneman_2001.md) The models are compared on [Provenance models](../topics/reproducibility-and-archival/provenance-models.md).
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Provenance log
+
+*Also: provenance logs; research log; area log*
+
+The permanent, append-only log of a research area: one line per search, citation step or download, with the date, the agent, the service, the query, the number of hits and what was done. [RESEARCH_GUIDELINES.md](../../RESEARCH_GUIDELINES.md)
+
+Main article: [How the research was done](../about/research-method.md)
 
 ### Pseudonormal
 

@@ -29,6 +29,7 @@ Python package (with a GUI) calculating X-ray spectra from tungsten anodes using
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Scan planning (stage A)](../stages/A-scan-planning.md)
 - [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)

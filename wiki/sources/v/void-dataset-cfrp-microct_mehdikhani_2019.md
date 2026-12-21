@@ -43,6 +43,7 @@ Mehdikhani, M.; Straumit, I.; Gorbatikh, L.; Lomov, S.V. (2019). A dataset of vo
 - [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: F](../../glossary/f.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

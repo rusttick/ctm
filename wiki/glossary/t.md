@@ -115,6 +115,14 @@ The CT tetrahedron of four ruby spheres on a carbon-fibre frame circulated in th
 
 Main article: [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../topics/reference-objects/sphere-based-length-standards.md)
 
+### Text and data mining reservation
+
+*Also: TDM reservation; TDM reservations; AI-use reservation*
+
+A statement by a publisher or host, in its terms, its robots.txt or a machine-readable file, that it does not allow automated text and data mining or AI use of its content; the research did not fetch from such hosts. [RESEARCH_GUIDELINES.md](../../RESEARCH_GUIDELINES.md)
+
+Main article: [How the research was done](../about/research-method.md)
+
 ### Theoretically exact dimension
 
 *Also: TED; TEDs; theoretically exact dimensions; basic dimension; basic dimensions; theoretically exact position; TEP; 理論的に正確な寸法; dimensión teóricamente exacta; dimensión básica; теоретически точный размер; 이론적으로 정확한 치수*

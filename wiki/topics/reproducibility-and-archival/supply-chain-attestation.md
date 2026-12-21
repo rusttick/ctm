@@ -100,6 +100,7 @@ For an inspection pipeline built from many open-source parts, such statements ar
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: S](../../glossary/s.md)
 - [Provenance models](provenance-models.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Reproducibility and archival](README.md)
 - [Reproducible builds](reproducible-builds.md)
 <!-- referenced-by:end -->

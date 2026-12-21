@@ -46,7 +46,9 @@ Matsuzaki, K.; Sato, O.; Fujimoto, H.; Abe, M.; Takatsuji, T. (2015). 幾何形�
 - [Design criteria and the choice of artefact](../../topics/reference-objects/artefact-design-and-choice.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [材料对工业CT测量精度影响的实验研究 [Experimental research on the influence of materials on the measurement accuracy of industrial CT]](material-influence-ct-accuracy-experiment_guo_2024.md)
 <!-- referenced-by:end -->

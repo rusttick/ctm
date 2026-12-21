@@ -35,4 +35,5 @@ DIN 2769:2023 Geometrische Produktspezifikation (GPS) — Allgemeintoleranzen (G
 - [Glossary: G](../../glossary/g.md)
 - [ISO/DIS 2768:2025 — Geometrical product specifications (GPS) — Dimensional tolerancing — Tolerance limits for general specification of linear and angular sizes](../i/iso-dis-2768-general-size-tolerance-limits_iso_2025.md)
 - [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

@@ -119,4 +119,5 @@ The form of the drawing decides whether its dimensions and tolerances can be rea
 - [Glossary: V](../../glossary/v.md)
 - [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md)
 - [Standards for authoring and delivering model-based definitions](mbd-practice-standards.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

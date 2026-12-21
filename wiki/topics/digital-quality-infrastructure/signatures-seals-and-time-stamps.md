@@ -143,4 +143,6 @@ The W3C recommendation defines the signature used inside certificate, reference-
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: V](../../glossary/v.md)
 - [Glossary: X](../../glossary/x.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
+- [Topics](../README.md)
 <!-- referenced-by:end -->

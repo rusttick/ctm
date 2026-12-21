@@ -42,6 +42,7 @@ Elkolali, M.; Nogueira, L.P.; Rønning, P.O.; Alcocer, A. (2022). Void Content D
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: V](../../glossary/v.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

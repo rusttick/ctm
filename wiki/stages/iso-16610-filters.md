@@ -93,6 +93,7 @@ In this wiki "filtering" has three other meanings as well, each handled at a dif
 ## Referenced by
 
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: G](../glossary/g.md)
@@ -103,5 +104,6 @@ In this wiki "filtering" has three other meanings as well, each handled at a dif
 - [Surface texture indications](../topics/tolerancing-gdt-gps/surface-texture-indications.md)
 - [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 - [The processing pipeline](../start/pipeline.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../threads/tolerancing-and-cad-inputs.md)
 - [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 <!-- referenced-by:end -->

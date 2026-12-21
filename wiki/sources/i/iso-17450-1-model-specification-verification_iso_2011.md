@@ -31,4 +31,5 @@ ISO 17450-1:2011 Geometrical product specifications (GPS) â€” General concepts â
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: S](../../glossary/s.md)
 - [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

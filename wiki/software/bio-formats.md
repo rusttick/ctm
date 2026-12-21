@@ -29,5 +29,6 @@ Java library (Open Microscopy Environment) that reads and writes many microscopy
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff-stacks.md)
 <!-- referenced-by:end -->

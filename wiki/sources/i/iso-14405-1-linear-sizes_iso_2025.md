@@ -36,4 +36,5 @@ ISO 14405-1:2025 Geometrical product specifications (GPS) — Dimensional tolera
 - [Glossary: T](../../glossary/t.md)
 - [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 - [Statistical and population tolerancing](../../topics/tolerancing-gdt-gps/statistical-tolerancing.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

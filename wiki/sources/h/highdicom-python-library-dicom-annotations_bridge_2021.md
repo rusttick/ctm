@@ -43,5 +43,6 @@ Bridge, C.P.; Gorman, C.; Pieper, S.; Doyle, S.W.; Lennerz, J.K.; Kalpathy-Crame
 - [Glossary: D](../../glossary/d.md)
 - [highdicom](../../software/highdicom.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Results from the system software (data level D5)](../../data-levels/D5-system-results.md)
 <!-- referenced-by:end -->

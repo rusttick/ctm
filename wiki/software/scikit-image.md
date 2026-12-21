@@ -31,9 +31,11 @@ General Python image-processing library (scikit-image team); relevant here for t
 
 - [Data quality and limits (stage P)](../stages/P-data-quality.md)
 - [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+- [Defect type coverage](../threads/defect-type-coverage.md)
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Glossary: O](../glossary/o.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Pore and void measures](../stages/pore-and-void-measures.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)

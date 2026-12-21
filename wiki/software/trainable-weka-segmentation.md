@@ -30,7 +30,9 @@ Fiji plugin and library (Arganda-Carreras et al.) combining Weka machine-learnin
 ## Referenced by
 
 - [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+- [Defect type coverage](../threads/defect-type-coverage.md)
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Learned segmentation](../stages/learned-segmentation.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)
 <!-- referenced-by:end -->

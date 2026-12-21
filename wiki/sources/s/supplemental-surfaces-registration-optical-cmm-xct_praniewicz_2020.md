@@ -33,5 +33,6 @@ Praniewicz, M.; Fox, J.; Ameta, G.; Kim, F.; Witherell, P.; Saldana, C. (2020). 
 - [Glossary: T](../../glossary/t.md)
 - [Product definition for additive manufacturing](../../topics/cad-and-pmi-inputs/additive-manufacturing-product-definition.md)
 - [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

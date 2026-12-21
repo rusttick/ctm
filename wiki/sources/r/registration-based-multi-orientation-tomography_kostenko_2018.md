@@ -41,6 +41,8 @@ Kostenko, A.; Andriiashen, V.; Batenburg, K.J. (2018). Registration-based multi-
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: J](../../glossary/j.md)
 - [Glossary: M](../../glossary/m.md)
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 - [Registration (stage L)](../../stages/L-registration.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)

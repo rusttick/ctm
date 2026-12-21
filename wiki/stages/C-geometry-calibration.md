@@ -170,6 +170,7 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Focal spot, geometric unsharpness and source stability](../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
@@ -191,5 +192,6 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 - [Test positions and sensitivity to geometry errors](../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)
 - [The processing pipeline](../start/pipeline.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 - [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 <!-- referenced-by:end -->

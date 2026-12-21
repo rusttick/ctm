@@ -105,6 +105,7 @@
 
 - [Compression codecs inside CT formats](compression-codecs.md)
 - [CT data formats and metadata](README.md)
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: N](../../glossary/n.md)
 - [Glossary: O](../../glossary/o.md)

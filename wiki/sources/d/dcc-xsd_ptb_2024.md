@@ -62,6 +62,7 @@ Physikalisch-Technische Bundesanstalt (2019–2024). DCC — Digital Calibration
 - [Machine-readable statements of conformity](../../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md)
 - [National programmes for digital certificates](../../topics/digital-quality-infrastructure/national-digital-certificate-programmes.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [The digital calibration certificate: concept and structure](../../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 - [Uncertainty in reports and result formats](../../topics/report-formats/uncertainty-in-report-formats.md)
 - [XML Signature Syntax and Processing Version 1.1](../x/xml-signature-syntax-processing-1-1_w3c_2013.md)

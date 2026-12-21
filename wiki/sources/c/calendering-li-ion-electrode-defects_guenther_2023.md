@@ -47,6 +47,7 @@ Günther, T. (2023). Untersuchungen zu Fehlern beim Kalandrieren von Lithium-Ion
 - [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Taxonomy and acceptance layers](../../topics/defects-by-material-and-process/taxonomy-and-acceptance-layers.md)
 - [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

@@ -41,6 +41,7 @@ Sietins, J.M.; Green, W.H.; Jones, J.S. (2022). Material Evaluation Using X-ray 
 
 - [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
 - [Glossary: I](../../glossary/i.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

@@ -293,7 +293,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 21. Topic: reproducibility and archival (19 pages, 55 glossary entries)
 - [x] 22. Topic: digital quality infrastructure (15 pages, 38 glossary entries)
 - [x] 23. Data-level pages, stages hub, start pages (12 pages, 10 glossary entries)
-- [ ] 24. Threads, gaps page, about pages, topics hub, front page
+- [x] 24. Threads, gaps pages, about pages, topics hub (19 pages, 12 glossary entries); the front page was written after run 5
 - [ ] 25. Glossary consolidation and missing links
 - [ ] 26. Audit by the orchestrator, then repair runs
 

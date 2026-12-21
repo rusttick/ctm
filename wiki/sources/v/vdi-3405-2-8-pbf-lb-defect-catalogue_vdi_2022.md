@@ -42,6 +42,7 @@ VDI 3405 Blatt 2.8:2022-12 Additive Fertigungsverfahren — Pulverbettbasiertes 
 
 - [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [Glossary: D](../../glossary/d.md)
 - [National defect schemes and crosswalks](../../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md)

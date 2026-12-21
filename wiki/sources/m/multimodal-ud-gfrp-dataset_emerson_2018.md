@@ -39,4 +39,5 @@ Emerson, M.J.; Dahl, V.A.; Conradsen, K.; Mikkelsen, L.P.; Dahl, A.B. (2018). A 
 ## Referenced by
 
 - [Fibre orientation and length](../../stages/fibre-orientation-and-length.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 <!-- referenced-by:end -->

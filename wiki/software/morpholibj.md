@@ -30,7 +30,9 @@ ImageJ/Fiji library and plug-ins (INRAE IJPB lab) for 2D/3D mathematical morphol
 ## Referenced by
 
 - [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+- [Defect type coverage](../threads/defect-type-coverage.md)
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Pore and void measures](../stages/pore-and-void-measures.md)
 - [Segmentation (stage J)](../stages/J-segmentation.md)

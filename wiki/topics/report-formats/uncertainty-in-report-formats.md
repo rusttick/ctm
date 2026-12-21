@@ -117,13 +117,17 @@ This page compares what the research records for printed certificates, first-art
 
 - [Decision rules and the risk of wrong decisions](../uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 - [Digital certificates and reports as outputs](digital-certificates-and-reports.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: Q](../../glossary/q.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Lineage of results formats](results-format-lineage.md)
 - [National report conventions](national-report-conventions.md)
 - [QIF results and statistics](qif-results-and-statistics.md)
 - [Report and output formats](README.md)
 - [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 - [The digital SI: values, units and uncertainty for machines](../digital-quality-infrastructure/digital-si-and-units.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

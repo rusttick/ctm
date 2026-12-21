@@ -30,5 +30,7 @@ Python tools and API to convert ESRF beamline acquisition files (BLISS HDF5, SPE
 ## Referenced by
 
 - [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Results data model (stage S)](../stages/S-results-data-model.md)
+- [Results data model and records](../threads/results-and-records.md)
 <!-- referenced-by:end -->

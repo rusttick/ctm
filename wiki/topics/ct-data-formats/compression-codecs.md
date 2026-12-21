@@ -129,6 +129,7 @@ For measurement data the question is whether the codec is [lossless](../../gloss
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: Z](../../glossary/z.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [RAW volumes and volume headers](raw-and-volume-headers.md)
 - [Reproducibility and archival](../reproducibility-and-archival/README.md)
 <!-- referenced-by:end -->

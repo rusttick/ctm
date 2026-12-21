@@ -31,6 +31,7 @@ Python toolkit for estimating X-ray tube spectra (tungsten and other anodes) fro
 
 - [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 - [Estimating the effective spectrum from tube data and transmission measurements](../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Scan planning (stage A)](../stages/A-scan-planning.md)
 - [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)

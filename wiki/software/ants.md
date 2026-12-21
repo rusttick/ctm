@@ -21,5 +21,6 @@ C++ command-line toolkit on ITK for rigid, affine and deformable (symmetric diff
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

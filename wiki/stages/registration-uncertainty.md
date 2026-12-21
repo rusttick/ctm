@@ -85,6 +85,7 @@ In CT metrology this uncertainty enters every deviation measured after alignment
 ## Referenced by
 
 - [Comparing and combining measurement results](../topics/uncertainty-and-conformity/comparing-and-combining-results.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: E](../glossary/e.md)
@@ -97,4 +98,5 @@ In CT metrology this uncertainty enters every deviation measured after alignment
 - [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)
 - [Registration (stage L)](L-registration.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

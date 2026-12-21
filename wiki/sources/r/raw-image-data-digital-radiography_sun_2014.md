@@ -45,5 +45,6 @@ Sun, C. (2014). 数字射线成像中原始图像数据的定义与保存 [Defin
 - [Glossary: R](../../glossary/r.md)
 - [National standards for NDT image data](../../topics/ct-data-formats/national-nde-data-standards.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Raw data and data levels in CT files](../../topics/ct-data-formats/raw-data-and-data-levels.md)
 <!-- referenced-by:end -->

@@ -40,6 +40,8 @@ Fleßner, M.; Müller, A.; Helmecke, E.; Hausotte, T. (2014). Evaluating and vis
 
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Glossary: L](../../glossary/l.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

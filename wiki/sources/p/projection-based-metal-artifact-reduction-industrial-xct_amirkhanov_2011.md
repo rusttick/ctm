@@ -39,5 +39,6 @@ Amirkhanov, A.; Heinzl, C.; Reiter, M.; Kastner, J.; Gröller, M.E. (2011). Proj
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

@@ -37,4 +37,6 @@ GB/T 46849.1~.9-2025 技术产品文件 基于模型的定义要求 (Technical p
 - [Checking the quality of a supplied definition](../../topics/cad-and-pmi-inputs/definition-quality-checking.md)
 - [Linking the definition to inspection data](../../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 - [National practice for model-based definition](../../topics/cad-and-pmi-inputs/national-mbd-practice.md)
+- [National standards families that parallel ISO](../../threads/national-standards-families.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

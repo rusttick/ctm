@@ -122,6 +122,7 @@ For an inspection that must be re-run years later, it is what ties the program t
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: R](../../glossary/r.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Repeatability, reproducibility and replicability](reproducibility-terminology.md)
 - [Reproducibility and archival](README.md)
 - [Software supply-chain attestation](supply-chain-attestation.md)

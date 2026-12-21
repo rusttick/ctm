@@ -114,9 +114,12 @@ This page lists where such differences come from, what they did to imaging pipel
 
 - [Accepting a re-run](accepting-a-re-run.md)
 - [Build environments, package managers and containers](build-environments-and-containers.md)
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: R](../../glossary/r.md)
 - [Non-determinism in GPUs and learned components](gpu-and-machine-learning-non-determinism.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Reproducibility and archival](README.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

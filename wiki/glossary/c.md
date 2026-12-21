@@ -649,6 +649,15 @@ The semiconductor practice of freezing a process recipe, with no changes, for a 
 
 Main article: [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md)
 
+### Copyleft
+
+*Also: copyleft licence; copyleft licences; weak copyleft; strong copyleft*
+
+A licence condition that lets anyone use, change and pass on a program, but requires that copies and derived works be passed on under the same licence. (general definition)
+Weak copyleft licences, such as the LGPL, MPL and EUPL, apply the condition to the licensed files or library; strong copyleft licences, such as the GPL, extend it to the whole program built with them. (general definition)
+
+Main article: [Licence landscape of the open-source tools](../threads/licence-landscape.md)
+
 ### Correct rounding
 
 *Also: correctly rounded; rounding mode; rounding modes; rounding direction; faithful rounding*
@@ -735,6 +744,15 @@ The smallest variance that any unbiased estimate can reach for given data and no
 One study used it to show how much material information MeV dual-energy radiographs contain; measured results tracked the bound. [Gilbert et al. 2025](../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md)
 
 Main article: [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+
+### Creative Commons licence
+
+*Also: Creative Commons licences; CC BY; CC-BY; CC BY-NC; CC-BY-NC; CC BY-ND; non-commercial licence; open licence*
+
+A family of licences for texts, data and other content: the basic form asks for credit, and variants forbid commercial use (NC), forbid derived works (ND) or require the same licence for them (SA). (general definition)
+The research tagged sources under such licences as open licence, and held that NC and ND restrict reuse of the text, not of its ideas. [RESEARCH_GUIDELINES.md](../../RESEARCH_GUIDELINES.md)
+
+Main article: [How the research was done](../about/research-method.md)
 
 ### Critical characteristic
 

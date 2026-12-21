@@ -42,5 +42,6 @@ Frizza, R.; Balsamo, A. (2024). The measurand in ISO GPS verification. CIRP Anna
 - [Glossary: T](../../glossary/t.md)
 - [Statistical and population tolerancing](../../topics/tolerancing-gdt-gps/statistical-tolerancing.md)
 - [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Towards a Definition of "Geometric Verification Specifications" Within the ISO GPS System](../g/geometric-verification-specifications_maltauro_2023.md)
 <!-- referenced-by:end -->

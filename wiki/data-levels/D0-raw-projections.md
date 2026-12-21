@@ -131,6 +131,7 @@ Methods, tools with their licences, and sources are on each stage page.
 - [Glossary: R](../glossary/r.md)
 - [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+- [Known inconsistencies in the research record](../about/record-inconsistencies.md)
 - [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Overview](../start/overview.md)
@@ -152,6 +153,7 @@ Methods, tools with their licences, and sources are on each stage page.
 - [The processing pipeline](../start/pipeline.md)
 - [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff-stacks.md)
 - [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 - [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

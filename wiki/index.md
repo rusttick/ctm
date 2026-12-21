@@ -10,7 +10,10 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 
 - [About this wiki and the research record](about/README.md)
 - [Coverage and saturation of the research](about/coverage-and-saturation.md)
+- [Disagreements between sources, and key years](about/source-disagreements-and-key-years.md)
 - [How the research was done](about/research-method.md)
+- [Known inconsistencies in the research record](about/record-inconsistencies.md)
+- [Reading the research record](about/reading-the-research-record.md)
 - [Writing rules for wiki pages](about/writing-rules.md)
 
 ## Data levels
@@ -88,7 +91,10 @@ Every written page of the wiki by section. Sources, software and glossary terms 
 ## Threads
 
 - [Cross-cutting threads](threads/README.md)
+- [Defect type coverage](threads/defect-type-coverage.md)
 - [Gaps and open questions](threads/gaps-and-open-questions.md)
+- [Gaps by processing stage](threads/gaps-by-stage.md)
+- [Gaps by subject](threads/gaps-by-subject.md)
 - [Licence landscape of the open-source tools](threads/licence-landscape.md)
 - [Material and defect coverage](threads/material-and-defect-coverage.md)
 - [National standards families that parallel ISO](threads/national-standards-families.md)

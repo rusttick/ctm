@@ -50,5 +50,6 @@ Lipman, R.R.; Filliben, J.J. (2020). Testing Implementations of Geometric Dimens
 - [Semantic and presentation PMI](../../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 - [Standards for authoring and delivering model-based definitions](../../topics/cad-and-pmi-inputs/mbd-practice-standards.md)
 - [Testing PMI in CAD software and exchange files](../../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Using semantic Geometric Dimensioning and Tolerancing (GD&T) information from STEP AP242 neutral exchange files for robotic applications](../s/semantic-gdt-step-ap242-robotic_mohammed_2023.md)
 <!-- referenced-by:end -->

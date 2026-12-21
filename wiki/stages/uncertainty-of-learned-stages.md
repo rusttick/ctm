@@ -100,4 +100,5 @@ This page gathers what the research found: requirements from a [national metrolo
 - [Processing stages](README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

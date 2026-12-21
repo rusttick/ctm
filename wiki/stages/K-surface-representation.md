@@ -162,6 +162,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 - [CT data formats and metadata](../topics/ct-data-formats/README.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: F](../glossary/f.md)
@@ -177,6 +178,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 - [ISO 16610 profile and surface filters](iso-16610-filters.md)
 - [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+- [Known inconsistencies in the research record](../about/record-inconsistencies.md)
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Overview](../start/overview.md)
@@ -193,4 +195,5 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 - [The processing pipeline](../start/pipeline.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

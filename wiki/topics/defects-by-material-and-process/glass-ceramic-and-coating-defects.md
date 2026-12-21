@@ -101,6 +101,7 @@ This page covers ceramics, glass in building, optical elements, and coatings inc
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: S](../../glossary/s.md)
 - [Glossary: T](../../glossary/t.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Powder metallurgy and sintering defects](powder-metallurgy-and-sintering-defects.md)
 - [Sheet forming and machining defects](sheet-forming-and-machining-defects.md)
 <!-- referenced-by:end -->

@@ -32,6 +32,7 @@ SAC. GB/T 44524-2024 增材制造 金属制件孔隙率 工业计算机层析成
 ## Referenced by
 
 - [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Glass, ceramic and coating defects](../../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md)
 - [Two-dimensional and volumetric acceptance](../../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)
 <!-- referenced-by:end -->

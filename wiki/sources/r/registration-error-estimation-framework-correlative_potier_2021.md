@@ -40,5 +40,6 @@ Potier, G.; Lavancier, F.; Kunne, S.; Paul-Gilloteaux, P. (2021). A Registration
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: T](../../glossary/t.md)
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
 - [Uncertainty of a registration](../../stages/registration-uncertainty.md)
 <!-- referenced-by:end -->

@@ -116,6 +116,7 @@ This page describes the objects built to reveal that [material influence](../../
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: R](../../glossary/r.md)
 - [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Reference objects and calibration artefacts](README.md)
 - [Reference objects for high-energy CT and dense parts](high-energy-and-dense-part-artefacts.md)
 - [Workpiece-like reference objects and master samples](workpiece-like-reference-objects.md)

@@ -37,5 +37,6 @@ Ogonowski, A.; Mrozowski, M.; Wiecek, D.; Cwiek, A.; Klimaszewski, K.; et al. (2
 ## Referenced by
 
 - [Glossary: R](../../glossary/r.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Registration (stage L)](../../stages/L-registration.md)
 <!-- referenced-by:end -->

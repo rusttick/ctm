@@ -45,5 +45,6 @@ PREMIS Editorial Committee (2015). PREMIS Data Dictionary for Preservation Metad
 - [Preservation metadata, packaging and fixity](../../topics/reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Provenance models](../../topics/reproducibility-and-archival/provenance-models.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [デジタル資料の長期保存のためのOAIS参照モデルによる情報パッケージの作成：東京大学史料編纂所を事例に](../o/oais-information-package-historiographical_kim_2025.md)
 <!-- referenced-by:end -->

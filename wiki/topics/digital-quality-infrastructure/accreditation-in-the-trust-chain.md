@@ -112,6 +112,7 @@ The trust service practice statement defines the policy for these seals and a fi
 - [Glossary: O](../../glossary/o.md)
 - [Glossary: T](../../glossary/t.md)
 - [Identifiers for instruments, artefacts and documents](identifiers-for-instruments-and-documents.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [National programmes for digital certificates](national-digital-certificate-programmes.md)
 - [Signatures, seals and time stamps for quality documents](signatures-seals-and-time-stamps.md)
 - [The digital calibration certificate: concept and structure](dcc-concept-and-structure.md)

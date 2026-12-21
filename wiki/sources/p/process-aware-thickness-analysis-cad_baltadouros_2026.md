@@ -43,6 +43,7 @@ Baltadouros, S.; Duflou, J.R. (2026). Process-Aware Thickness Analysis in CAD Mo
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: W](../../glossary/w.md)
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
 - [Shrinking sphere: A parallel algorithm for computing the thickness of 3D objects](../s/shrinking-sphere-thickness-3d-objects_inui_2016.md)
 - [Wall thickness and warpage](../../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

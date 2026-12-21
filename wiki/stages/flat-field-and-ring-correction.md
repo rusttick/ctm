@@ -121,6 +121,7 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 - [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

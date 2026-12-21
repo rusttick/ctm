@@ -66,7 +66,9 @@ The fringes carry through reconstruction into the volume, right where surface de
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: P](../glossary/p.md)
+- [Known inconsistencies in the research record](../about/record-inconsistencies.md)
 - [Metal and multi-material effects](../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
 - [Multi-material interfaces](multi-material-interfaces.md)
 - [Processing stages](README.md)

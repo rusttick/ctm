@@ -43,5 +43,6 @@ Jordan, M.; Lanza, G.; Schönhals, S.; Auer, S. (2025). The Semantic SI Ontology
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: S](../../glossary/s.md)
 - [Ontologies and semantic approaches for certificates](../../topics/digital-quality-infrastructure/ontologies-for-certificates.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [The digital SI: values, units and uncertainty for machines](../../topics/digital-quality-infrastructure/digital-si-and-units.md)
 <!-- referenced-by:end -->

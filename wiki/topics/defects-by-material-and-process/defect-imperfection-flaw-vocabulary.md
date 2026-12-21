@@ -129,6 +129,7 @@ The record collects these pairs; a full list by language is on the [topic hub](R
 ## Referenced by
 
 - [Defect criticality and fitness for purpose](defect-criticality-and-fitness-for-purpose.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects by material and process](README.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)

@@ -23,6 +23,7 @@ Python implementation of a fast local-thickness algorithm in 2D and 3D (CVPR-W 2
 
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Pore and void measures](../stages/pore-and-void-measures.md)
 - [Wall thickness and warpage](../stages/wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

@@ -97,6 +97,7 @@ This is the raw material for carrying segmentation doubt into later measurements
 
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
+- [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: P](../glossary/p.md)
@@ -105,5 +106,6 @@ This is the raw material for carrying segmentation doubt into later measurements
 - [Processing stages](README.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [Uncertainty from end to end](../threads/uncertainty-end-to-end.md)
 - [Uncertainty of learned stages](uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

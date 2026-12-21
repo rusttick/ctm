@@ -39,6 +39,7 @@ ISO 5817:2023 Welding — Fusion-welded joints in steel, nickel, titanium and th
 ## Referenced by
 
 - [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defect, imperfection, flaw and discontinuity](../../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 - [DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 0703:2025-03](../d/dvs-weld-imperfection-guidance_dvs.md)
 - [EN 16296:2021 — Imperfections in thermoplastics welded joints — Quality levels](../e/en-16296-thermoplastic-weld-imperfections_cen_2021.md)

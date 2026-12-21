@@ -40,5 +40,6 @@ Mizumoto, K. (2009). Troubles and Measures in the Rubber Moulding. Journal of th
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: K](../../glossary/k.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Polymer and elastomer moulding defects](../../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
 <!-- referenced-by:end -->

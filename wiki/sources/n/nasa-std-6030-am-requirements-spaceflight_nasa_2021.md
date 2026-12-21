@@ -47,6 +47,7 @@ NASA (2021). NASA-STD-6030 Additive Manufacturing Requirements for Spaceflight S
 - [Additive manufacturing defects](../../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
 - [Defect criticality and fitness for purpose](../../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: D](../../glossary/d.md)
 - [ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM co-publica](../i/iso-astm-am-part-qualification-data-standards_iso.md)

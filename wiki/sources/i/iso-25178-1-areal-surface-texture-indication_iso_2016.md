@@ -31,4 +31,5 @@ ISO 25178-1:2016 Geometrical product specifications (GPS) — Surface texture: A
 ## Referenced by
 
 - [Surface texture indications](../../topics/tolerancing-gdt-gps/surface-texture-indications.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

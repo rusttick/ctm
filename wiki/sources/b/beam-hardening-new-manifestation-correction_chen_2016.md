@@ -39,5 +39,6 @@ Chen, Y.; Chen, S.; Li, J. (2016). 硬化伪影的新型表现形式及其校正
 
 - [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Glossary: H](../../glossary/h.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

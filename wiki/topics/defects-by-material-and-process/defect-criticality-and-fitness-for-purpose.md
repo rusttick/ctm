@@ -120,6 +120,7 @@ This page describes how the sources separate the two, and the classes, duty grou
 ## Referenced by
 
 - [Additive manufacturing defects](additive-manufacturing-defects.md)
+- [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defect, imperfection, flaw and discontinuity](defect-imperfection-flaw-vocabulary.md)
 - [Defects by material and process](README.md)
 - [Glossary: C](../../glossary/c.md)

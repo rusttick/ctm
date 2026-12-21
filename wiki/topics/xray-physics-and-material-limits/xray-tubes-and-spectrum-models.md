@@ -128,6 +128,7 @@ Knowing that spread, the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum), i
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md)
 - [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md)
 - [Glossary: A](../../glossary/a.md)

@@ -122,5 +122,6 @@ A full-text comparison against Y14.5-2018 adds case-by-case differences [Humienn
 - [Size tolerances and the envelope question](size-tolerancing-and-envelope.md)
 - [The ISO GPS system and its concepts](gps-system-and-concepts.md)
 - [The measurand and verification of tolerances](tolerance-measurand-and-verification.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 - [Tolerancing: GD&T and GPS](README.md)
 <!-- referenced-by:end -->

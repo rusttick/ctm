@@ -39,5 +39,6 @@ Detwiler, R.S.; McConn, R.J. Jr.; Grimes, T.F.; Upton, S.A.; Engel, E.J. (2021).
 
 - [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Glossary: M](../../glossary/m.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [xraylib](../../software/xraylib.md)
 <!-- referenced-by:end -->

@@ -105,6 +105,7 @@ At these energies the physics changes: [Compton scattering](../../glossary/c.md#
 - [Forging, rolling and extrusion defects](../defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: P](../../glossary/p.md)
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
 - [Penetration limits and voltage selection](penetration-limits-and-voltage-selection.md)
 - [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md)

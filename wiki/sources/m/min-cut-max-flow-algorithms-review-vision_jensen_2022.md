@@ -40,5 +40,6 @@ Jensen, P.M.; Jeppesen, N.; Dahl, A.B.; Dahl, V.A. (2022). Review of serial and 
 
 - [Glossary: G](../../glossary/g.md)
 - [Glossary: S](../../glossary/s.md)
+- [Licence landscape of the open-source tools](../../threads/licence-landscape.md)
 - [Segmentation (stage J)](../../stages/J-segmentation.md)
 <!-- referenced-by:end -->

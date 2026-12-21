@@ -41,5 +41,6 @@ Possolo, A.; Bruce, S.S.; Watters, R.L., Jr. (2021). Metrological Traceability: 
 
 - [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Scale correction (stage G)](../../stages/G-scale-correction.md)
 <!-- referenced-by:end -->

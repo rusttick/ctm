@@ -37,6 +37,7 @@ Yang, D.; Kemp, C.A.J.; Majee, S.; Buzzard, G.T.; Bouman, C.A. (2024). Pixel-wei
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Multi-Pose Fusion for Sparse-View CT Reconstruction Using Consensus Equilibrium](../m/multi-pose-fusion-sparse-view-consensus-equilibrium_yang_2022.md)
 - [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
 <!-- referenced-by:end -->

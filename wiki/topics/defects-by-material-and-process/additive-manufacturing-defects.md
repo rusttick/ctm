@@ -132,5 +132,6 @@ Recorded by designation, title and edition only:
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: M](../../glossary/m.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Powder metallurgy and sintering defects](powder-metallurgy-and-sintering-defects.md)
 <!-- referenced-by:end -->

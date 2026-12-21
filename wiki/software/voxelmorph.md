@@ -22,5 +22,6 @@ library for learning-based deformable image registration (neural networks that p
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Licence landscape of the open-source tools](../threads/licence-landscape.md)
 - [Registration (stage L)](../stages/L-registration.md)
 <!-- referenced-by:end -->

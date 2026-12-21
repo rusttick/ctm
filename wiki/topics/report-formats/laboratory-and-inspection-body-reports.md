@@ -140,10 +140,12 @@ The Italian accreditation body published its reading with anonymised assessment 
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: T](../../glossary/t.md)
+- [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Laboratory uncertainty guides and top-down evaluation](../uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md)
 - [National report conventions](national-report-conventions.md)
 - [Records, reports and certificates](inspection-records-reports-and-certificates.md)
 - [Report and output formats](README.md)
+- [Results data model and records](../../threads/results-and-records.md)
 - [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 - [Uncertainty in reports and result formats](uncertainty-in-report-formats.md)
 <!-- referenced-by:end -->

@@ -112,6 +112,7 @@ The disagreement over artefacts is the reason given for abandoning the ISO draft
 
 - [Artefacts for material influence and multi-material parts](material-influence-artefacts.md)
 - [Families of reference objects](reference-object-families.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: P](../../glossary/p.md)
 - [Materials and stability of reference objects](artefact-materials-and-stability.md)
 - [Reference objects and calibration artefacts](README.md)

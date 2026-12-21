@@ -34,4 +34,5 @@ ASME Y14.5.1-2019 Mathematical Definition of Dimensioning and Tolerancing Princi
 - [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 - [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
 - [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [Tolerancing dialects and CAD inputs across the pipeline](../../threads/tolerancing-and-cad-inputs.md)
 <!-- referenced-by:end -->

@@ -95,10 +95,14 @@ The record shows four criteria in use in different communities, from bit-for-bit
 ## Referenced by
 
 - [Floating-point results across platforms](floating-point-reproducibility.md)
+- [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
 - [Non-determinism in GPUs and learned components](gpu-and-machine-learning-non-determinism.md)
+- [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Repeatability, reproducibility and replicability](reproducibility-terminology.md)
 - [Reproducibility and archival](README.md)
 - [Reproducible builds](reproducible-builds.md)
+- [Topics](../README.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 <!-- referenced-by:end -->

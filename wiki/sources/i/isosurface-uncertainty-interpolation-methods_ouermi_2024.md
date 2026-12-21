@@ -41,5 +41,6 @@ Ouermi, T.A.J.; Li, J.; Athawale, T.; Johnson, C.R. (2024). Estimation and Visua
 - [Glossary: W](../../glossary/w.md)
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md)
 - [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->
