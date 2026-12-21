@@ -2,7 +2,7 @@
 
 # Preservation metadata, packaging and fixity
 
-Keeping digital records for decades needs three practical things: metadata that says what was done to each file, a way to package files so they travel and stay complete, and regular checks that the bits have not changed.
+Keeping digital records for decades needs three practical things: [metadata](../../glossary/m.md#metadata) that says what was done to each file, a way to package files so they travel and stay complete, and regular checks that the bits have not changed.
 This page covers the PREMIS dictionary, the BagIt and OCFL layouts, the limits of bit preservation, and a five-area scheme of preservation levels.
 
 ## In brief
@@ -19,13 +19,13 @@ This page covers the PREMIS dictionary, the BagIt and OCFL layouts, the limits o
 
 - The PREMIS Data Dictionary 3.0 (2015) turns the OAIS preservation description information into concrete fields [PREMIS 3.0](../../sources/p/premis-data-dictionary-v3_premis_2015.md).
 - Its data model has four entities:
-  - objects, in the categories intellectual entity, representation, file and bitstream, with fixity, format, size, creating application, significant properties, storage and relationships;
+  - objects, in the categories intellectual entity, representation, file and bitstream, with fixity, format, size, creating application, [significant properties](../../glossary/s.md#significant-properties), storage and relationships;
   - events, such as ingest, fixity check, migration and validation, with date and time, outcome and detail;
   - agents: people, organisations and software, with a version for software agents;
   - rights: statements and granted permissions.
 - Version 3 treats environments, the hardware and software needed to use an object, as objects, so they can be described and preserved too.
 - It is neutral about implementation and does not cover descriptive or format-specific technical metadata in detail.
-- For engineering product data, a NIST paper finds such library standards (Dublin Core, METS, PREMIS) need product-specific descriptive information, and proposes drawing it from technical data package worksheets [Lubell 2010](../../sources/p/product-data-preservation-metadata_lubell_2010.md).
+- For engineering product data, a NIST paper finds such library standards (Dublin Core, METS, PREMIS) need product-specific descriptive information, and proposes drawing it from [technical data package](../../glossary/t.md#technical-data-package) worksheets [Lubell 2010](../../sources/p/product-data-preservation-metadata_lubell_2010.md).
 
 ## Packaging with BagIt
 
@@ -43,7 +43,7 @@ This page covers the PREMIS dictionary, the BagIt and OCFL layouts, the limits o
 - Each object has version directories v1, v2 and so on, immutable once written, and a JSON inventory.
   - The inventory's manifest maps content digests to stored files; each version's state maps digests to logical paths.
   - [Content addressing](../../glossary/c.md#content-addressing) with SHA-512 (preferred) or SHA-256 detects corruption, verifies migrations and stores unchanged files once.
-  - A sidecar file holds the digest of the inventory itself.
+  - A [sidecar file](../../glossary/s.md#sidecar-file) holds the digest of the inventory itself.
 - It does not define what an object is or which metadata it needs; file-system limits such as case sensitivity and path length affect portability.
 - A BagIt bag can be stored inside an OCFL object.
 
@@ -68,7 +68,7 @@ This page covers the PREMIS dictionary, the BagIt and OCFL layouts, the limits o
   - Storage runs from two complete copies in separate places to at least three copies facing different disaster threats.
   - Integrity information is made and checked on receipt, on copying, at fixed intervals and on events, with verification and repair documented.
   - Control defines and logs the people and software allowed to read, write, move or delete.
-  - Content covers documenting and verifying file formats, watching obsolescence, and migration, normalisation or emulation.
+  - Content covers documenting and verifying file formats, watching obsolescence, and migration, normalisation or [emulation](../../glossary/e.md#emulation).
 - It covers technical aspects only, not policy or funding, and is not a certification.
 
 ## Packages in national practice
@@ -82,8 +82,8 @@ This page covers the PREMIS dictionary, the BagIt and OCFL layouts, the limits o
 
 ## Gaps and open questions
 
-- The PREMIS ontology page was blocked; a mapping between PREMIS and PROV is listed as a gap.
-- No source applies these layouts to CT volumes or inspection records.
+- The PREMIS [ontology](../../glossary/o.md#ontology) page was blocked; a mapping between PREMIS and PROV is listed as a gap.
+- No source applies these layouts to CT volumes or [inspection records](../../glossary/i.md#inspection-record).
 
 ## See also
 

@@ -22,8 +22,8 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 
 - [D0 (raw projections)](../data-levels/D0-raw-projections.md): all D2 options on one's own reconstruction.
   In addition, reconstructions that give a distribution per voxel (Gaussian process or [Markov chain Monte Carlo](../glossary/m.md#markov-chain-monte-carlo)); no open code was found for them.
-- [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): all D2 options on one's own reconstruction; Gaussian-process reconstruction works from projections as at D0.
-- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): classical kernels; interpolation order as model uncertainty; probabilistic level crossing; blurred-interface mixture models; voxel discretisation uncertainty.
+- [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): all D2 options on one's own reconstruction; Gaussian-process reconstruction works from [projections](../glossary/p.md#projection) as at D0.
+- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): classical kernels; interpolation order as model uncertainty; probabilistic level crossing; blurred-interface mixture models; voxel [discretisation uncertainty](../glossary/d.md#discretisation-uncertainty).
 - [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2. The noise-based models assume noise that filtering has since changed.
 - [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): no grid is left. A surface with a variance field can be fitted to oriented points; no open code was found.
   The pipeline outline for D4 lists grid interpolation as not applicable.
@@ -55,7 +55,7 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 ### Probabilistic interpolation
 
 - Gaussian-process regression can serve as the reconstruction itself [Dasgupta et al. 2023](../sources/g/gp-tomography-reconstruction-uncertainty_dasgupta_2023.md).
-  The posterior mean is the image; the diagonal of the posterior covariance is an uncertainty per pixel.
+  The posterior mean is the image; the diagonal of the posterior [covariance](../glossary/c.md#covariance) is an uncertainty per pixel.
 - That paper is 2D only; a 3D extension slice by slice is said to be possible, and the cost of the inference is a stated limitation.
 - [Bayesian reconstruction](../glossary/b.md#bayesian-reconstruction) by Markov chain Monte Carlo gives a distribution per voxel, reduced to a central, an upper and a lower volume
   [Khoeiniha et al. (about 2025)](../sources/b/bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md).
@@ -71,7 +71,7 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 
 - The blurred interface mixture model adds Gaussian-blurred interface terms to a [Gaussian mixture model](../glossary/g.md#gaussian-mixture-model) of grey values and gradient magnitudes
   [Brenne et al. 2021](../sources/b/blurred-interface-mixture-model-tomography_brenne_2021.md).
-- Fitted to an unsegmented volume, its parameters give volume fractions, interface areas, blur width and noise level.
+- Fitted to an unsegmented volume, its parameters give [volume fractions](../glossary/v.md#volume-fraction), interface areas, blur width and noise level.
 - On fuel-cell electrode data from X-ray ptychography it gave volume fractions with standard deviations of 0.5–1 %.
   The data did not come from a laboratory cone-beam source.
 - Its interface area avoided the surface-area bias of marching cubes on artificial data.

@@ -2,26 +2,26 @@
 
 # National programmes for digital certificates
 
-Digital certificates are developed mostly by [national metrology institutes](../../glossary/n.md#national-metrology-institute), calibration services and accreditation bodies, each in its own national setting of laws, signature infrastructures and laboratory practice.
+Digital certificates are developed mostly by [national metrology institutes](../../glossary/n.md#national-metrology-institute), calibration services and [accreditation](../../glossary/a.md#accreditation) bodies, each in its own national setting of laws, signature infrastructures and laboratory practice.
 This page lists, country by country, what the research recorded about these programmes; the technical subjects are on the other pages of this folder.
 
 ## In brief
 
-- Germany has the densest record: the schema, good-practice guides, a refType vocabulary, a digital accreditation symbol and a traceability-chain project.
+- Germany has the densest record: the [schema](../../glossary/s.md#schema), good-practice guides, a refType vocabulary, a digital accreditation symbol and a traceability-chain project.
 - China's national institute has a three-layer architecture with separate schemas for calibration, test, verification and reference-material documents.
 - Case studies and demonstrators came from the UK, Finland and elsewhere in Europe; the US contributed a reference-material pilot.
 - Brazil signs XML certificates under its national PKI; Colombia, Mexico, Czechia, Italy and Türkiye report pilots, concepts or positions.
-- Japanese articles of a 2023 special issue were read only from metadata.
+- Japanese articles of a 2023 special issue were read only from [metadata](../../glossary/m.md#metadata).
 - Searches in Russian, Korean, French, Polish and Ukrainian found no new sources on digital certificates.
 
 ## Germany
 
 - PTB publishes the certificate schema and the D-SI [DCC schema (PTB)](../../sources/d/dcc-xsd_ptb_2024.md) [D-SI guide](../../sources/d/dsi-guide_hutzschenreuter_2020.md); see [The digital calibration certificate: concept and structure](dcc-concept-and-structure.md).
-- The German calibration service issues expert reports on good-practice certificates and keeps the [refType](../../glossary/r.md#reftype) vocabulary [DKD-E 0-2](../../sources/m/machine-readable-certificates-iso17000_krah_2024.md) [DKD refType vocabulary](../../sources/d/dkd-reftype-vocabulary-tematres_dkd_2026.md); see [Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md).
+- The German calibration service issues expert reports on [good-practice certificates](../../glossary/g.md#good-practice-certificate) and keeps the [refType](../../glossary/r.md#reftype) vocabulary [DKD-E 0-2](../../sources/m/machine-readable-certificates-iso17000_krah_2024.md) [DKD refType vocabulary](../../sources/d/dkd-reftype-vocabulary-tematres_dkd_2026.md); see [Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md).
 - The accreditation body DAkkS offers a [digital accreditation symbol](../../glossary/d.md#digital-accreditation-symbol) in seal certificates [Deutsche Akkreditierungsstelle 2024](../../sources/d/digital-accreditation-symbol_dakks_2026.md); see [Accreditation in the trust chain](accreditation-in-the-trust-chain.md).
 - A project ran one certificate from PTB through a calibration laboratory to industry [Schönhals et al. 2026](../../sources/d/dcc-traceability-chain-industry-dcc2ind_schoenhals_2026.md).
 - The GEMIMEG-II project put the certificate at the centre of networked measurement systems; its status paper was blocked [Engel 2023](../../sources/g/gemimeg-ii-metrology-digital_engel_2023.md).
-- A PTB project of the QI-Digital initiative built a digital test report for additively made parts [Laquai & Krasniqi 2026](../../sources/d/digital-test-report-additive-parts-dcc_laquai_2026.md).
+- A PTB project of the QI-Digital initiative built a [digital test report](../../glossary/d.md#digital-test-report) for additively made parts [Laquai & Krasniqi 2026](../../sources/d/digital-test-report-additive-parts-dcc_laquai_2026.md).
 - PTB also develops the [digital certificate of conformity](../../glossary/d.md#digital-certificate-of-conformity), piloted in a QI-Digital hydrogen refuelling-station project [D-CoC (PTB)](../../sources/d/digital-certificate-of-conformity_ptb_2026.md).
 - The materials institute BAM leads the [digital reference material document](../../glossary/d.md#digital-reference-material-document) [Prellwitz et al. 2025](../../sources/d/digital-reference-material-document_prellwitz_2025.md) and a process-monitoring demonstrator [Brunner et al. 2026](../../sources/a/automated-traceability-process-monitoring-dcc_brunner_2026.md).
 
@@ -40,21 +40,21 @@ This page lists, country by country, what the research recorded about these prog
 ## China
 
 - NIM describes a three-layer architecture for "metrological digital certificates" built on the SI Digital Framework [Xiong et al. 2025](../../sources/m/metrological-digital-certificate-architecture_xiong_2025.md):
-  - an SI core (SI Reference Point, D-SI), a service layer and an application layer, plus security services;
-  - the service layer holds terminology services (digital VIM and GUM ontologies), data services (digital key comparison database and CMCs, digital UTC) and certificate services;
-  - each certificate type has its own schema: calibration certificate, test report, verification certificate and reference-material certificate;
+  - an SI core ([SI Reference Point](../../glossary/s.md#si-reference-point), D-SI), a service layer and an application layer, plus security services;
+  - the service layer holds terminology services (digital VIM and GUM ontologies), data services (digital [key comparison](../../glossary/k.md#key-comparison) database and CMCs, digital UTC) and certificate services;
+  - each certificate type has its own schema: [calibration certificate](../../glossary/c.md#calibration-certificate), [test report](../../glossary/t.md#test-report), verification certificate and reference-material certificate;
   - design principles include "FAIR+T", with T for traceability, and the rule that every term, quantity and unit traces to the SI core;
   - stated difficulties: changing technology, meta-model versions that change with rules and new certificate types, and coordination among many parties.
 - NIM and a South China centre store certificates on RFID tags [Kan et al. 2024](../../sources/d/dcc-rfid-tag-storage_kan_2024.md).
-- A university and NIM built an ontology of measurement terms for certificates [Wang et al. 2024b](../../sources/d/dcc-measurement-terminology-ontology_wang_2024.md); see [Ontologies and semantic approaches for certificates](ontologies-for-certificates.md).
+- A university and NIM built an [ontology](../../glossary/o.md#ontology) of measurement terms for certificates [Wang et al. 2024b](../../sources/d/dcc-measurement-terminology-ontology_wang_2024.md); see [Ontologies and semantic approaches for certificates](ontologies-for-certificates.md).
 
 ## Japan
 
 Four articles of a 2023 special issue of the Japanese instrument and control society's journal were found; their PDFs could not be fetched, so only metadata and abstracts were read:
 
-- an AIST overview of digital transformation in metrology, with remote calibration, blockchain and digital twins as keywords [Takatsuji 2023](../../sources/m/metrology-dx-thinking_takatsuji_2023.md);
+- an AIST overview of digital transformation in metrology, with remote calibration, [blockchain](../../glossary/b.md#blockchain) and [digital twins](../../glossary/d.md#digital-twin) as keywords [Takatsuji 2023](../../sources/m/metrology-dx-thinking_takatsuji_2023.md);
 - an AIST account of the CIPM digital-SI work, covering quantities, units and scales [Hosaka 2023](../../sources/d/digital-si-representation-quantities-units_hosaka_2023.md);
-- a PTB article on digital calibration certificates and an easy-to-use program for them [Krah & Schönhals 2023](../../sources/d/dcc-in-metrology-sice_krah_2023.md);
+- a PTB article on [digital calibration certificates](../../glossary/d.md#digital-calibration-certificate) and an easy-to-use program for them [Krah & Schönhals 2023](../../sources/d/dcc-in-metrology-sice_krah_2023.md);
 - an AIST proposal of "independence availability": a data set should carry enough about itself, a "passport for measurement data", to be reused elsewhere [Fujimoto et al. 2023](../../sources/m/measurement-data-independence-availability_fujimoto_2023.md).
   - It includes the range over which the data validly apply, and is framed for materials informatics.
 
@@ -65,7 +65,7 @@ Four articles of a 2023 special issue of the Japanese instrument and control soc
 - Colombia: the national institute builds a metrological information management system of R and Shiny web apps [Paredes et al. 2025](../../sources/m/metrological-information-management-system-r-shiny_paredes_2025.md).
   - The aim is to move from spreadsheets fed by hand from paper certificates to digital calibration and reference-material certificates.
 - Mexico: a laboratory built a prototype for issuing about 6000 accredited calibration reports a year as signed electronic documents [Medrano Montoya & González de la Cruz 2022](../../sources/d/digitalizacion-certificados-calibracion_medrano_2022.md).
-  - It is not a machine-readable format; it mentions that the national metrology centre CENAM was moving to digital reports in 2022.
+  - It is not a [machine-readable](../../glossary/m.md#machine-readable) format; it mentions that the national metrology centre CENAM was moving to digital reports in 2022.
 
 ## Europe beyond Germany
 
@@ -74,7 +74,7 @@ Four articles of a 2023 special issue of the Japanese instrument and control soc
   - Certificates were kept compatible with the German tool, including its calibration request and answer messages.
   - It proposes a national instrument identifier; see [Identifiers for instruments, artefacts and documents](identifiers-for-instruments-and-documents.md).
   - Consensus with the national metrology institute and accreditation body is still needed.
-- Italy: the accreditation body ACCREDIA presented digital certificates and an eAttestation with a digital accreditation mark [Manta 2024](../../sources/c/certificato-taratura-digitale_manta_2024.md).
+- Italy: the accreditation body ACCREDIA presented digital certificates and an [eAttestation](../../glossary/e.md#eattestation) with a digital accreditation mark [Manta 2024](../../sources/c/certificato-taratura-digitale_manta_2024.md).
   - An earlier ACCREDIA article and earlier slides found by search no longer opened.
 - Türkiye: TÜBİTAK UME proposes sharing certificates and test reports on a consortium blockchain [Danacı & Aydemir 2024](../../sources/d/dcc-dtr-sharing-metrology-network_danaci_2024.md).
   - It was developing software that writes certificate XML in the PTB schema; blockchain testing had not started.
@@ -90,7 +90,7 @@ Four articles of a 2023 special issue of the Japanese instrument and control soc
 
 - The Japanese special-issue articles and the Russian journal were not read.
 - Chinese and Colombian journal papers and two Inmetro documents on signing could not be read.
-- No national programme names CT, CT reference objects or dimensional inspection reports.
+- No national programme names CT, CT [reference objects](../../glossary/r.md#reference-object) or dimensional [inspection reports](../../glossary/i.md#inspection-report).
 
 ## See also
 

@@ -21,7 +21,7 @@ KS A ISO 1101 제품의 형상 명세(GPS) — 기하 공차 — 형상, 자세,
   The same list carries national product-standard tolerance dialects (P0-18 leads): KS B 0250 castings dimensional tolerances and machining allowances; KS B 0426 / 0427 hot die forgings (hammer/press; upset); KS B 0413 general dimensional tolerances for sheet-metal press work; KS B 0416 shearing; KS B 0428 general tolerances for gas-cut steel plate; KS B 0435 free forgings.
   An older national standard KS B 0608 (geometrical tolerance indication) was named in a search query only; its status was not found.
 - **Governs:** GD&T meaning on Korean drawings citing KS
-- **Related:** ISO 1101; JIS B 0021 (jis-b-0021-geometrical-tolerancing_jisc_1998); [김준호 Kim et al. 2016](../c/composite-multiple-segment-profile_kim_2016.md) (Korean ASME practice)
+- **Related:** ISO 1101; JIS B 0021 (jis-b-0021-geometrical-tolerancing_jisc_1998); [Kim et al. 2016](../c/composite-multiple-segment-profile_kim_2016.md) (Korean ASME practice)
 - **Source of information:** https://www.kssn.net/handbook/ksdetail.do?itemNo=K001070000261 (2023 KS handbook — machine elements, contents list with notification dates; curl, no identity)
 - **Purchase:** KSA (kssn.net); price not checked
 

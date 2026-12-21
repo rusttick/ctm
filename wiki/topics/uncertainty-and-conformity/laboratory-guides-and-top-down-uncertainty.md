@@ -8,7 +8,7 @@ They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-eval
 ## In brief
 
 - EA-4/02 harmonises uncertainty in calibration across European accreditation: a step-by-step procedure, k = 2 at about 95 %, and annexes on capability, correlation and conformity.
-- UKAS M3003 is a 106-page practical guide that adds coverage factors for a dominant contributor, uncertainty over a range of values, and the E_n comparison.
+- UKAS M3003 is a 106-page practical guide that adds [coverage factors](../../glossary/c.md#coverage-factor) for a dominant contributor, uncertainty over a range of values, and the E_n comparison.
 - ILAC-G17 lists the accepted approaches for testing: modelling after the GUM, and top-down routes; it has been renamed under the new global accreditation body.
 - German calibration-service guides cover practical budgets, a checklist to validate budgets, and rounding of reported results.
 - Top-down evaluation rests on ISO 5725 (precision and trueness experiments), ISO 21748 (using them for uncertainty) and the Eurachem/CITAC guide QUAM.
@@ -20,7 +20,7 @@ They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-eval
   - It is consistent with the GUM and with the ILAC policy on uncertainty in calibration.
   - It covers [Type A](../../glossary/t.md#type-a-evaluation) and [Type B](../../glossary/t.md#type-b-evaluation) inputs, combined and expanded uncertainty with k = 2 at about 95 %, and a step-by-step procedure.
   - Annexes treat [calibration and measurement capability](../../glossary/c.md#calibration-and-measurement-capability), sources of uncertainty, [correlated inputs](../../glossary/c.md#correlation), k from the [effective degrees of freedom](../../glossary/e.md#effective-degrees-of-freedom), and conformity with a specification (added in 2022).
-  - Dimensional worked examples include 50 mm gauge blocks, a vernier caliper and a 90 mm setting ring gauge.
+  - Dimensional worked examples include 50 mm [gauge blocks](../../glossary/g.md#gauge-block), a vernier caliper and a 90 mm setting ring gauge.
   - The record read the authorised Czech translation; the English text is the authoritative one.
 - UKAS M3003 (edition 6, 2024) is a practical guide for calibration and testing laboratories [UKAS M3003](../../sources/e/expression-uncertainty-confidence-m3003_ukas_2024.md).
   - Appendices give coverage factors when one Type A or one rectangular Type B input dominates, and measurement equations.
@@ -34,14 +34,14 @@ They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-eval
 - DKD-L 13-1 simplifies GUM budgets for calibration laboratories without leaving the GUM [DKD-L 13-1](../../sources/p/praxisgerechte-messunsicherheit-dkd-l-13-1_dkd_2012.md).
   - Steps: building the model from sub-models, sum and product models, knowledge of the inputs, identifying [influence quantities](../../glossary/i.md#influence-quantity), single- and multi-point calibration budgets, expanded uncertainty.
   - It also covers self-defined specifications and stating one uncertainty for a whole range.
-  - It states that the expanded uncertainty is needed for conformity decisions under ISO 14253 and for test-process suitability under VDA 5.
+  - It states that the expanded uncertainty is needed for conformity decisions under ISO 14253 and for [test-process suitability](../../glossary/t.md#test-process-suitability) under VDA 5.
   - Annexes give analytical and numerical [sensitivity coefficients](../../glossary/s.md#sensitivity-matrix) and ways to simplify a difficult model.
 - DKD-L 13-2 is a checklist for validating an uncertainty evaluation and documenting the validation [DKD-L 13-2](../../sources/v/validation-uncertainty-budgets-dkd-l-13-2_dkd_2020.md).
-  - It checks the measurand, process, equipment, model, sensitivity coefficients, correlations, budget, effective degrees of freedom and presentation, with one checklist per measurand.
+  - It checks the [measurand](../../glossary/m.md#measurand), process, equipment, model, sensitivity coefficients, correlations, budget, effective [degrees of freedom](../../glossary/d.md#degrees-of-freedom) and presentation, with one checklist per measurand.
   - It treats budgets as quality-management documents that need validation before release, like software.
 - DKD-L 13-3 sets rounding rules for certificates [DKD-L 13-3](../../sources/r/rounding-results-uncertainties-dkd-l-13-3_dkd_2021.md).
   - Round the uncertainty to two significant digits, then the value to the digit fixed by the rounded uncertainty, using rule B of ISO 80000-1 Annex B.
-- The DKD expert report on quantisation is on [Uncertainty from pixels, voxels and quantisation](discretisation-and-quantisation-uncertainty.md); the DKD guideline for coordinate measuring machines is on [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md).
+- The DKD expert report on quantisation is on [Uncertainty from pixels, voxels and quantisation](discretisation-and-quantisation-uncertainty.md); the DKD guideline for [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine) is on [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md).
 
 ## Uncertainty in testing
 
@@ -54,7 +54,7 @@ They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-eval
 ## Top-down evaluation
 
 - In a top-down evaluation the uncertainty comes from data on how the whole method performs, rather than from a [measurement model](../../glossary/m.md#measurement-model) of each effect.
-- The ISO 5725 series defines trueness, precision, repeatability and reproducibility conditions, and sets the experiments that estimate them [ISO 5725 series](../../sources/i/iso-5725-accuracy-trueness-precision_iso.md).
+- The ISO 5725 series defines trueness, precision, [repeatability](../../glossary/r.md#repeatability) and [reproducibility](../../glossary/r.md#reproducibility) conditions, and sets the experiments that estimate them [ISO 5725 series](../../sources/i/iso-5725-accuracy-trueness-precision_iso.md).
   - Part 2 (2025 edition) gives the basic method for repeatability and reproducibility from a balanced interlaboratory experiment, for methods giving one result on a continuous scale.
   - Other parts cover intermediate precision, trueness, alternative methods and use in practice; their current editions were not verified.
   - It yields the repeatability and reproducibility standard deviations s_r and s_R and bias estimates.
@@ -73,7 +73,7 @@ They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-eval
 ## Gaps and open questions
 
 - The English original of EA-4/02 was not reached; a Czech translation was read.
-- UKAS LAB 12 (uncertainty in testing) and LAB 48 (decision rules) were not read; Nordtest TR 537 is named but not recorded.
+- UKAS LAB 12 (uncertainty in testing) and LAB 48 ([decision rules](../../glossary/d.md#decision-rule)) were not read; Nordtest TR 537 is named but not recorded.
 - The content of the renamed ILAC-G17 successor was not checked.
 - The current editions of ISO 5725 parts other than Part 2 were not verified; ISO 3534 (statistics vocabulary) was not recorded.
 
@@ -95,7 +95,7 @@ They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-eval
 - [ILAC 2021](../../sources/m/measurement-uncertainty-testing_ilac_2021.md) — ILAC-G17:01/2021 ILAC Guidelines for Measurement Uncertainty in Testing
 - [ISO 21748:2017](../../sources/i/iso-21748-reproducibility-uncertainty_iso_2017.md) — ISO 21748:2017 — Guidance for the use of repeatability, reproducibility and trueness estimates in measurement uncertainty evaluation
 - [ISO 5725](../../sources/i/iso-5725-accuracy-trueness-precision_iso.md) — ISO 5725 — series — Accuracy (trueness and precision) of measurement methods and results: Part 1 general principles and definitions; Part 2 basic method for …
-- [Japanese national metrology standards](../../sources/j/japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res
+- [Japanese metrology standards (series)](../../sources/j/japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res
 - [Possolo 2015](../../sources/s/simple-guide-uncertainty-nist_possolo_2015.md) — Simple Guide for Evaluating and Expressing the Uncertainty of NIST Measurement Results
 - [UKAS 2024](../../sources/e/expression-uncertainty-confidence-m3003_ukas_2024.md) — M3003 The Expression of Uncertainty and Confidence in Measurement
 

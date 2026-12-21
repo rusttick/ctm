@@ -27,7 +27,7 @@ A CT result is stated, checked and argued about in these words, so their exact s
   - resolution, discrimination threshold, instrumental drift, the [maximum permissible error](../../glossary/m.md#maximum-permissible-error) (MPE), measurement standard and reference material.
 - The definitions themselves are on the glossary pages linked above; the record lists the terms and gives a few definitions in its own words.
 - Traceability in the VIM sense is a property of a result: an unbroken chain of calibrations, each with a stated uncertainty [ILAC-P10](../../sources/p/policy-metrological-traceability_ilac_2020.md). See [Traceability and the calibration hierarchy](traceability-and-calibration-hierarchy.md).
-- Accreditation guidance notes that the VIM treats a measurement result as a value together with its uncertainty [ILAC-G17](../../sources/m/measurement-uncertainty-testing_ilac_2021.md).
+- [Accreditation](../../glossary/a.md#accreditation) guidance notes that the VIM treats a measurement result as a value together with its uncertainty [ILAC-G17](../../sources/m/measurement-uncertainty-testing_ilac_2021.md).
 - The NIST guidelines add a terminology appendix: "accuracy" is not to be used as a quantity, and the old split into "random" and "systematic" components is clarified [NIST TN 1297](../../sources/g/guidelines-expressing-uncertainty-nist_taylor_1994.md).
 - Repeatability and reproducibility conditions, trueness and precision are also defined in the ISO 5725 series, which sets the experiments that estimate them [ISO 5725 series](../../sources/i/iso-5725-accuracy-trueness-precision_iso.md). See [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md).
 
@@ -46,7 +46,7 @@ A CT result is stated, checked and argued about in these words, so their exact s
 - New entries include quantities of the same kind, ratio and interval quantities, reference quantity, value of an [ordinal quantity](../../glossary/o.md#ordinal-quantity), operating condition, primary measurement method and certified value of a certified reference material.
 - A family of examination terms is added: examinand, examined value, examination procedure, result, reliability and traceability, nominal scale.
 - Each entry is cross-referenced to the numbers of the earlier editions.
-- The record notes that categorical CT outputs (a defect present or absent, a defect class) might be treated as examinations; this is a transfer noted in the record, not stated by the draft. See [Uncertainty beyond measured values: detection, examination and learned stages](detection-examination-and-learned-stages.md).
+- The record notes that categorical CT outputs (a [defect](../../glossary/d.md#defect) present or absent, a defect class) might be treated as examinations; this is a transfer noted in the record, not stated by the draft. See [Uncertainty beyond measured values: detection, examination and learned stages](detection-examination-and-learned-stages.md).
 
 ## German basic terms: DIN 1319
 
@@ -55,7 +55,7 @@ A CT result is stated, checked and argued about in these words, so their exact s
   - Part 2 (2005) defines terms for measuring equipment;
   - Part 3 (1996) covers value and uncertainty of a single measurand;
   - Part 4 (1999) covers more general cases, such as least-squares adjustment and several measurands evaluated together.
-- It predates the German adoption of the GUM and stands beside it; Part 4 is a basis of the German guideline on uncertainty budgets for coordinate measuring machines (see [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md)).
+- It predates the German adoption of the GUM and stands beside it; Part 4 is a basis of the German guideline on uncertainty budgets for [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine) (see [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md)).
 - The parts are paywalled; the record holds their catalogue descriptions.
 
 ## National vocabularies and translations
@@ -79,9 +79,9 @@ The research overview records terms that mean different things in different area
 - Calibration: calibrating an instrument with a certificate, as against [geometry calibration](../../glossary/g.md#geometry-calibration) of a CT scanner, calibrating an artefact, or correcting the voxel scale.
 - Validation: validating a production process, a product-data set, a model or software, or an [uncertainty budget](../../glossary/u.md#uncertainty-budget).
 - Traceability: [metrological traceability](../../glossary/m.md#metrological-traceability) to the SI, as against record or identifier traceability.
-- Uncertainty: GUM measurement uncertainty, as against the GPS terms such as [specification uncertainty](../../glossary/s.md#specification-uncertainty), and test value uncertainty for instrument checks.
-- Resolution: of a measuring device in GPS and gauge-study terms, as against voxel size or spatial resolution in CT.
-- Conformity: a statement of conformity from a decision rule, as against an authority's conformity inspection.
+- Uncertainty: GUM measurement uncertainty, as against the GPS terms such as [specification uncertainty](../../glossary/s.md#specification-uncertainty), and [test value uncertainty](../../glossary/t.md#test-value-uncertainty) for instrument checks.
+- Resolution: of a measuring device in GPS and gauge-study terms, as against [voxel size](../../glossary/v.md#voxel-size) or [spatial resolution](../../glossary/s.md#spatial-resolution) in CT.
+- Conformity: a statement of conformity from a [decision rule](../../glossary/d.md#decision-rule), as against an authority's [conformity inspection](../../glossary/c.md#conformity-inspection).
   - Czech practice separates a laboratory's statement of conformity from a product declaration of conformity [ČIA MPA 10-01](../../sources/a/application-iso-17025-mpa-10-01_cia_2023.md).
 
 ## Gaps and open questions
@@ -99,20 +99,20 @@ The research overview records terms that mean different things in different area
 
 ## Sources
 
-- [Chinese national GUM family](../../sources/c/chinese-national-gum-family_sac.md) — Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评定和表示 (Guide to the e
+- [CEM Spanish translations of JCGM documents](../../sources/s/spanish-translations-jcgm-cem_series.md) — Centro Español de Metrología CEM — Spanish translations of JCGM documents, published with BIPM authorisation (series entry): Vocabulario Internacional de Metrol
+- [Chinese GUM adoptions (series)](../../sources/c/chinese-national-gum-family_sac.md) — Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评定和表示 (Guide to the e
 - [DIN 1319](../../sources/d/din-1319-series_din.md) — DIN 1319 — Grundlagen der Meßtechnik / Fundamentals of metrology — Teil 1:1995-01 Grundbegriffe (basic terms; 35 pp.); Teil 2:2005-10 Begriffe für Messmittel (terms for …
 - [ILAC 2020b](../../sources/p/policy-metrological-traceability_ilac_2020.md) — ILAC-P10:07/2020 ILAC Policy on Metrological Traceability of Measurement Results
 - [ILAC 2021](../../sources/m/measurement-uncertainty-testing_ilac_2021.md) — ILAC-G17:01/2021 ILAC Guidelines for Measurement Uncertainty in Testing
 - [ISO 5725](../../sources/i/iso-5725-accuracy-trueness-precision_iso.md) — ISO 5725 — series — Accuracy (trueness and precision) of measurement methods and results: Part 1 general principles and definitions; Part 2 basic method for …
-- [Japanese national metrology standards](../../sources/j/japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res
+- [Japanese metrology standards (series)](../../sources/j/japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res
 - [JCGM 2008a](../../sources/g/gum-jcgm100_jcgm_2008.md) — Evaluation of measurement data — Guide to the expression of uncertainty in measurement
 - [JCGM 2012b](../../sources/v/vim3-vocabulary-metrology_jcgm_2012.md) — International vocabulary of metrology — Basic and general concepts and associated terms (VIM)
 - [JCGM 2023](../../sources/g/gum-part1-introduction_jcgm_2023.md) — Guide to the expression of uncertainty in measurement — Part 1: Introduction
 - [JCGM-WG2](../../sources/v/vim4-2cd-vocabulary-metrology_jcgm_2023.md) — JCGM-WG2 — . International Vocabulary of Metrology — Fundamental and general concepts and associated terms (VIM), fourth edition — Second Committee Draft (VIM4 2CD), …
 - [Plant & Hanisch 2018](../../sources/r/reproducibility-metrology-perspective_plant_2018.md) — Reproducibility and Replicability in Science, A Metrology Perspective
 - [Portuguese translations of JCGM documents… 2012](../../sources/p/portuguese-translations-gum-vim-inmetro-ipq_series.md) — Avaliação de dados de medição — Guia para a expressão de incerteza de medição — GUM 2008
-- [Russian interstate GUM family](../../sources/r/russian-interstate-gum-family_rst.md) — Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue records seen through sea
-- [Spanish translations JCGM CEM](../../sources/s/spanish-translations-jcgm-cem_series.md) — Centro Español de Metrología CEM — Spanish translations of JCGM documents, published with BIPM authorisation (series entry): Vocabulario Internacional de Metrol
+- [Russian and interstate GUM adoptions (series)](../../sources/r/russian-interstate-gum-family_rst.md) — Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue records seen through sea
 - [Taylor & Kuyatt 1994](../../sources/g/guidelines-expressing-uncertainty-nist_taylor_1994.md) — Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results
 - [Český institut pro akreditaci ČIA 2023](../../sources/a/application-iso-17025-mpa-10-01_cia_2023.md) — MPA 10-01-23 K aplikaci ČSN EN ISO/IEC 17025:2018 (zkušební a kalibrační laboratoře), file 02_03-MPA-10-01-23-20231016, 19 pp
 

@@ -11,13 +11,13 @@ The sources describe the physics behind these [metal artefacts](../../glossary/m
 - Streaks form between metal inserts; their pattern follows the boundary shape of the metal.
 - Steel near polymer degraded polymer features more than aluminium did; low-density polymers suffered most.
 - At equal [relative transmission](../../glossary/r.md#relative-transmission), steel gave more noise than aluminium, which the authors attribute to scatter.
-- Form error and areal texture parameter Sz were the most sensitive measurands; diameters and distances were more robust.
-- A copper [prefilter](../../glossary/p.md#prefilter) removed most streaks around titanium pins in polymer but clearly lowered contrast-to-noise ratio.
+- [Form error](../../glossary/f.md#form-error) and areal texture parameter Sz were the most sensitive [measurands](../../glossary/m.md#measurand); diameters and distances were more robust.
+- A copper [prefilter](../../glossary/p.md#prefilter) removed most streaks around titanium pins in polymer but clearly lowered [contrast-to-noise ratio](../../glossary/c.md#contrast-to-noise-ratio).
 - [Phase contrast](../../glossary/p.md#phase-contrast) imaging showed the least streaking in one comparison, at lower resolution.
 
 ## Where metal artefacts come from
 
-- With a polychromatic beam the mean energy rises along the path through metal; reconstruction turns the resulting inconsistency into bright and dark streaks and cupping [Glinz et al. 2022](../../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md).
+- With a [polychromatic](../../glossary/p.md#polychromatic) beam the mean energy rises along the path through metal; reconstruction turns the resulting inconsistency into bright and dark streaks and cupping [Glinz et al. 2022](../../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md).
 - When a metal's attenuation varies with energy over a narrow spectrum, the data are no longer the Radon transform of any image; the streaks are fixed by the geometry of the metal's boundary [Park et al. 2014](../../sources/m/metal-artifacts-characterization_park_2014.md).
   - Streaks appear only for some shapes; a sufficient condition for their absence is given.
   - The analysis ignores noise, scatter and starvation.
@@ -67,10 +67,10 @@ The sources describe the physics behind these [metal artefacts](../../glossary/m
 
 ## A reference object for multi-material errors
 
-- A calibrated aluminium–titanium hole cube serves as a benchmark for beam-hardening corrections on dimensional measurands [Reiter et al. 2019](../../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
-  - An empirical cupping correction cut extreme multi-material length errors by more than a factor of 4.
+- A calibrated aluminium–titanium hole cube serves as a benchmark for [beam-hardening corrections](../../glossary/b.md#beam-hardening-correction) on dimensional measurands [Reiter et al. 2019](../../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
+  - An [empirical cupping correction](../../glossary/e.md#empirical-cupping-correction) cut extreme multi-material length errors by more than a factor of 4.
   - Aluminium and titanium are a moderate pair; steel–plastic and tungsten–plastic were not covered.
-- More reference objects are on [Reference objects and calibration artefacts](../reference-objects/README.md).
+- More [reference objects](../../glossary/r.md#reference-object) are on [Reference objects and calibration artefacts](../reference-objects/README.md).
 
 ## Phase contrast in laboratory sources
 
@@ -78,7 +78,7 @@ The sources describe the physics behind these [metal artefacts](../../glossary/m
 - The same study compared [grating interferometry](../../glossary/g.md#grating-interferometry) (Talbot–Lau) phase-contrast CT at 50 kV: it had the least streaking without correction, at lower resolution from a larger source; minimum transmission through titanium was about 7.5 %.
 - A methods primer covers absorption and phase contrast modes; it was not read [Withers et al. 2021](../../sources/x/xray-computed-tomography-primer_withers_2021.md).
 - Further leads (work from VUT and KIT, both 2016, and a study of beam hardening in grating interferometry) are named but were not recorded as sources.
-- What the edge fringes do to surface determination is on [Phase-contrast edge effects](../../stages/phase-contrast-edge-effects.md).
+- What the edge fringes do to [surface determination](../../glossary/s.md#surface-determination) is on [Phase-contrast edge effects](../../stages/phase-contrast-edge-effects.md).
 
 ## Gaps and open questions
 

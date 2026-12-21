@@ -2,7 +2,7 @@
 
 # National adoptions and guidance on uncertainty and conformity
 
-Most countries adopt the GUM, the VIM and the GPS decision-rule standards as national texts, and their [accreditation](../../glossary/a.md#accreditation) bodies issue their own versions of the international guidance on decision rules.
+Most countries adopt the GUM, the VIM and the GPS decision-rule standards as national texts, and their [accreditation](../../glossary/a.md#accreditation) bodies issue their own versions of the international guidance on [decision rules](../../glossary/d.md#decision-rule).
 These national texts set the words used in accredited reports in each language, and several add worked numbers or rules of their own.
 
 ## In brief
@@ -18,14 +18,14 @@ These national texts set the words used in accredited reports in each language, 
 ## China
 
 - CNAS-GL015:2022 adapts ILAC-G8 and replaces a 2018 version [CNAS-GL015](../../sources/d/decision-rules-conformity-cnas-gl015_cnas_2022.md).
-  - It gives the JCGM 106 terms in Chinese and explains [guard bands](../../glossary/g.md#guard-band), simple acceptance, binary and non-binary rules.
-  - Indirect use of uncertainty: limits set with a typical uncertainty, U ≤ MPE/3 in legal metrology, a regulator's fixed guard band.
+  - It gives the JCGM 106 terms in Chinese and explains [guard bands](../../glossary/g.md#guard-band), [simple acceptance](../../glossary/s.md#simple-acceptance), binary and non-binary rules.
+  - Indirect use of uncertainty: limits set with a typical uncertainty, U ≤ MPE/3 in [legal metrology](../../glossary/l.md#legal-metrology), a regulator's fixed guard band.
   - Its table of specific false-accept risk against guard band (one-sided, normal) runs from 3U and 1.5U, through U (ILAC-G8, under 2.5 %) and 0.83U (ISO 14253-1:2017, under 5 %), to simple acceptance (under 50 %).
   - It notes that a global-risk criterion may leave a specific false-accept risk of up to 50 %.
 - CNAS-TRL-010:2019 is the worked statistics behind it [CNAS-TRL-010](../../sources/u/uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md).
   - Simple acceptance under the usual condition U : T/2 ≤ 1 : 3; the "accuracy method", which controls instruments, environment, procedure and staff so that uncertainty need not be considered.
   - Rules on the [measurement capability index](../../glossary/m.md#measurement-capability-index) C_m = T/(4u), with a figure of risk against the position of the measured value for C_m from 1 to 6.
-  - Conformance probability, specific and global risks, acceptance limits for a target risk, with cost examples.
+  - Conformance probability, specific and [global risks](../../glossary/g.md#global-risk), [acceptance limits](../../glossary/a.md#acceptance-limit) for a target risk, with cost examples.
   - For C_m = 3, it gives a rough false-decision risk of about 28 % for a value anywhere in the tolerance, against under 5 % when accepted only inside it by U.
 - National adoptions of the GUM family [Chinese GUM adoptions](../../sources/c/chinese-national-gum-family_sac.md):
   - GB/T 27418-2017 (modified adoption of the GUM) and GB/T 27419-2018 (Supplement 1);
@@ -40,7 +40,7 @@ These national texts set the words used in accredited reports in each language, 
 
 ## Japan
 
-- JCG200 is the calibration service's translation of EA-4/02 with marked additions; it follows the Japanese ISO/IEC 17025 wording for measurement uncertainty [JCG200](../../sources/u/uncertainty-evaluation-calibration-jcg200_nite.md).
+- JCG200 is the calibration service's translation of EA-4/02 with marked additions; it follows the Japanese ISO/IEC 17025 wording for [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) [JCG200](../../sources/u/uncertainty-evaluation-calibration-jcg200_nite.md).
   - A companion introductory guide translates NPL's beginner's guide to uncertainty.
   - The documents page lists length guides, including CMMs; general requirements limit conformity statements to calibration results and point to ILAC-G8.
 - JAB RL340 sets when a testing laboratory must evaluate uncertainty; see [Uncertainty beyond measured values: detection, examination and learned stages](detection-examination-and-learned-stages.md) [JAB RL340](../../sources/m/measurement-uncertainty-testing-jab-rl340_jab_2022.md).
@@ -70,7 +70,7 @@ These national texts set the words used in accredited reports in each language, 
 - DIN 1319 is described on [Metrology vocabulary and basic concepts](metrology-vocabulary.md); the DKD guides on [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md).
 - DAkkS publishes German translations of ILAC-G8 (2021) and EA-4/02 (2022), seen only as search results [Polish and German translations](../../sources/n/national-translations-ilac-g8-ea-4-02_series.md).
 - A planned DKD guideline on decision rules (DKD-L 13-4) was presented in 2023; its publication status was not found [Czaske 2023](../../sources/p/planned-dkd-guideline-decision-rules_czaske_2023.md).
-  - Scope: conformity statements on metrological specifications from GUM uncertainty (k = 2), specific risk only.
+  - Scope: conformity statements on metrological specifications from GUM uncertainty (k = 2), [specific risk](../../glossary/s.md#specific-risk) only.
   - Terms: C_m (Messfähigkeitsindex), TUR (Prüfunsicherheitsverhältnis), guard band g = h·U (Schutzabstand).
   - Four rule variants, each with its effect on specific false-positive and false-negative risk.
   - Examples: pipette volume with w = U (residual risk under 2.5 %) and caliper calibration with simple acceptance (under 50 %).
@@ -78,7 +78,7 @@ These national texts set the words used in accredited reports in each language, 
 ## France
 
 - COFRAC LAB GTA 18 reads ISO/IEC 17025 for dimensional calibration [COFRAC LAB GTA 18](../../sources/d/dimensional-metrology-accreditation-lab-gta-18_cofrac.md).
-  - No uncertainty is required for an instrument's repeatability error, which is not a metrological characteristic under ISO 14978.
+  - No uncertainty is required for an instrument's [repeatability](../../glossary/r.md#repeatability) error, which is not a metrological characteristic under ISO 14978.
   - Separate budgets per characteristic, method and object type; reasons are documented when a component is neglected.
   - Reports name the software, method, positions of measured points and data processing.
   - Conformity: either ISO 14253-1 zones with no statement in the uncertainty zone, or the FD X07-022 approach, which reports the probability of a wrong decision.
@@ -120,23 +120,23 @@ These national texts set the words used in accredited reports in each language, 
 
 - [ACCREDIA Dipartimento Laboratori di Taratura 2021](../../sources/d/decision-rules-calibration-dt-10-dt_accredia_2021.md) — DT-10-DT rev
 - [Accreditation-body translations of… 2020](../../sources/n/national-translations-ilac-g8-ea-4-02_series.md) — ILAC-G8:09/2019 Wytyczne dotyczące zasad podejmowania decyzji i stwierdzeń zgodności, translation 2020-05-05, 21 pp.; PCA Polish translation of EA-4/02 (2021 file); de — …
-- [Chinese GPS uncertainty decision standards](../../sources/c/chinese-gps-uncertainty-decision-standards_sac.md) — Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards information platform, 202
-- [Chinese national GUM family](../../sources/c/chinese-national-gum-family_sac.md) — Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评定和表示 (Guide to the e
+- [AFNOR uncertainty and conformity documents (series)](../../sources/f/french-afnor-uncertainty-conformity-documents_afnor.md) — French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitude de mesure (French
+- [CEM Spanish translations of JCGM documents](../../sources/s/spanish-translations-jcgm-cem_series.md) — Centro Español de Metrología CEM — Spanish translations of JCGM documents, published with BIPM authorisation (series entry): Vocabulario Internacional de Metrol
+- [Chinese GPS uncertainty and decision-rule standards (series)](../../sources/c/chinese-gps-uncertainty-decision-standards_sac.md) — Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards information platform, 202
+- [Chinese GUM adoptions (series)](../../sources/c/chinese-national-gum-family_sac.md) — Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评定和表示 (Guide to the e
+- [CNAS 2019](../../sources/u/uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md) — CNAS-TRL-010:2019 测量不确定度在符合性判定中的应用 (CNAS technical report)
+- [CNAS 2022](../../sources/d/decision-rules-conformity-cnas-gl015_cnas_2022.md) — CNAS-GL015:2022 判定规则和符合性声明指南
 - [Comité français d'accréditation COFRAC 2023](../../sources/d/dimensional-metrology-accreditation-lab-gta-18_cofrac.md) — LAB GTA 18 Métrologie dimensionnelle, révision 03 (applicable from 2024-02-01), 23 pp
 - [Czaske 2023](../../sources/p/planned-dkd-guideline-decision-rules_czaske_2023.md) — Inhalt des geplanten DKD-Leitfadens Entscheidungsregeln und Konformitätsaussagen
-- [French AFNOR uncertainty conformity documents](../../sources/f/french-afnor-uncertainty-conformity-documents_afnor.md) — French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitude de mesure (French
 - [Global Accreditation Cooperation Inc 2026](../../sources/d/decision-rules-global-aci-tech-1-002-czech_cia_2026.md) — Global ACI-TECH-1-002 (G) Guidelines on Decision Rules and Statements of Conformity, issued and effective 2026-06-26
-- [Japanese national metrology standards](../../sources/j/japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res
+- [IAJapan 2026](../../sources/u/uncertainty-evaluation-calibration-jcg200_nite.md) — JCG200 校正における測定不確かさの評価 (第9版, JCG200-09), revised 2026-04-01, 26 pp
+- [JAB 2022](../../sources/m/measurement-uncertainty-testing-jab-rl340_jab_2022.md) — JAB RL340:2022 試験における測定不確かさの評価及び表明に関する指針（試験所）
+- [Japanese metrology standards (series)](../../sources/j/japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res
+- [KATS 2020](../../sources/d/decision-rules-conformity-kolas-g-002_kats_2020.md) — KOLAS-G-002 의사결정 규칙 및 적합성 진술에 관한 지침
 - [Portuguese translations of JCGM documents… 2012](../../sources/p/portuguese-translations-gum-vim-inmetro-ipq_series.md) — Avaliação de dados de medição — Guia para a expressão de incerteza de medição — GUM 2008
-- [Russian interstate GUM family](../../sources/r/russian-interstate-gum-family_rst.md) — Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue records seen through sea
-- [Spanish translations JCGM CEM](../../sources/s/spanish-translations-jcgm-cem_series.md) — Centro Español de Metrología CEM — Spanish translations of JCGM documents, published with BIPM authorisation (series entry): Vocabulario Internacional de Metrol
+- [Russian and interstate GUM adoptions (series)](../../sources/r/russian-interstate-gum-family_rst.md) — Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue records seen through sea
+- [UNIIM 2024](../../sources/c/conformity-decisions-calibration-mi-3682_uniim_2024.md) — МИ 3682-2024 ГСИ
 - [Český institut pro akreditaci ČIA 2023](../../sources/a/application-iso-17025-mpa-10-01_cia_2023.md) — MPA 10-01-23 K aplikaci ČSN EN ISO/IEC 17025:2018 (zkušební a kalibrační laboratoře), file 02_03-MPA-10-01-23-20231016, 19 pp
-- [УНИИМ – филиал ФГУП «ВНИИМ им. Д.И. Менделеева» 2024](../../sources/c/conformity-decisions-calibration-mi-3682_uniim_2024.md) — МИ 3682-2024 ГСИ
-- [中国合格评定国家认可委员会 CNAS 2019](../../sources/u/uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md) — CNAS-TRL-010:2019 测量不确定度在符合性判定中的应用 (CNAS technical report)
-- [中国合格评定国家认可委员会 CNAS 2022](../../sources/d/decision-rules-conformity-cnas-gl015_cnas_2022.md) — CNAS-GL015:2022 判定规则和符合性声明指南
-- [公益財団法人 日本適合性認定協会 JAB 2022](../../sources/m/measurement-uncertainty-testing-jab-rl340_jab_2022.md) — JAB RL340:2022 試験における測定不確かさの評価及び表明に関する指針（試験所）
-- [独立行政法人製品評価技術基盤機構 認定センター IAJapan 2026](../../sources/u/uncertainty-evaluation-calibration-jcg200_nite.md) — JCG200 校正における測定不確かさの評価 (第9版, JCG200-09), revised 2026-04-01, 26 pp
-- [국가기술표준원 KATS 2020](../../sources/d/decision-rules-conformity-kolas-g-002_kats_2020.md) — KOLAS-G-002 의사결정 규칙 및 적합성 진술에 관한 지침
 
 ## Built from
 

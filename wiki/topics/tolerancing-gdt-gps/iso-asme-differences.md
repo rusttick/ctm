@@ -46,9 +46,9 @@ The same-looking callout can therefore ask for a different measured quantity, so
 
 A CIRP review tabulates differences between Y14.5-2009 and the ISO standards of 2018 [Morse et al. 2018b](../../sources/t/tolerancing-managing-uncertainty_morse_2018.md):
 
-- flatness: on one surface (ASME) or on one or two surfaces (ISO);
+- [flatness](../../glossary/f.md#flatness): on one surface (ASME) or on one or two surfaces (ISO);
 - orientation of an axis or median plane: applied to the perfect-form mating envelope (ASME) or to the extracted feature (ISO);
-- maximum or least material modifiers on concentricity and symmetry: not allowed (ASME), allowed (ISO);
+- maximum or least material [modifiers](../../glossary/m.md#modifier) on concentricity and symmetry: not allowed (ASME), allowed (ISO);
 - symmetry and concentricity: on median points (ASME) or on the extracted median line or surface (ISO);
 - position: only on features of size (ASME), also on planes (ISO);
 - run-out zone: always normal to the profile (ASME), normal or not (ISO);
@@ -62,7 +62,7 @@ A full-text comparison against Y14.5-2018 adds case-by-case differences [Humienn
 - Coplanar surfaces: an ASME profile on surfaces drawn in one plane treats them as one plane; ISO needs CZ.
 - Surface profile zone: ISO uses the envelope of spheres centred on the exact surface, rounded at sharp edges; ASME offsets the true profile and keeps sharp edges.
 - Envelope: ISO needs GN (minimum circumscribed) with LS (spherical local size) to reproduce Rule #1; a plain ± size means [two-point size](../../glossary/t.md#two-point-size) in ISO.
-  In ASME a straightness tolerance on the axis cancels Rule #1.
+  In ASME a [straightness](../../glossary/s.md#straightness) tolerance on the axis cancels Rule #1.
 - [Roundness](../../glossary/r.md#roundness): ASME B89.3.1 sets defaults (minimum radial separation, a filter given as 50 UPR, a 0.25 mm tip). ISO has a minimum-zone reference and no default filter or tip; the designer may state them.
 - Perpendicularity of a pin: ISO tolerances the extracted median line by default, ASME the axis of the circumscribed cylinder; ISO needs a minimum-circumscribed modifier to match.
 - Composite position frames were used in an older ISO 5458 but are no longer defined in ISO GPS; combined zones and stacked indications give equivalent control.
@@ -73,12 +73,12 @@ A full-text comparison against Y14.5-2018 adds case-by-case differences [Humienn
   - twelve cases: two size, three form, one orientation, four position (one with MMR on a five-hole pattern) and two surface profile;
   - the obstacles are not only different symbols and defaults but identical symbols with different meanings;
   - per its abstract, most ASME indications can be expressed in ISO with the ISO 1101:2017 tools. The paper was not read.
-- A Chinese paper compares local size in both systems on a feeding mechanism [徐旭松 Xu et al. 2017](../../sources/l/local-size-functional-tolerancing-asme-iso_xu_2017.md):
+- A Chinese paper compares local size in both systems on a feeding mechanism [Xu et al. 2017](../../sources/l/local-size-functional-tolerancing-asme-iso_xu_2017.md):
   - definitions, tolerancing principle and extra symbols differ;
   - where two-point measurement is impossible, as on a shaft with sector-shaped surfaces, it replaces size callouts by geometrical tolerances. Only search summaries were read.
 - A textbook presents ISO rules with a running ASME comparison: envelope checked by a two-point measurement plus a perfect-form gauge, and Ⓔ against (I) [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md).
 - A Spanish study dimensions one aluminium bracket twice: to ASME on three 2D views, then to ISO 1101:2017 mostly on the 3D model [Iglesias & Cazzola Duarte 2026](../../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md).
-  - It contrasts ASME's leaning to functional gauges with ISO's leaning to variables inspection on coordinate measuring machines with explicit uncertainty.
+  - It contrasts ASME's leaning to [functional gauges](../../glossary/f.md#functional-gauge) with ISO's leaning to variables inspection on [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine) with explicit uncertainty.
   - It notes a higher total purchase cost for the many ISO standards.
 
 ## Gaps and open questions
@@ -105,7 +105,7 @@ A full-text comparison against Y14.5-2018 adds case-by-case differences [Humienn
 - [Lemu 2014](../../sources/g/geometric-tolerance-information-intelligent-manufacturing_lemu_2014.md) — Current status and challenges of using geometric tolerance information in intelligent manufacturing systems
 - [Morse et al. 2018b](../../sources/t/tolerancing-managing-uncertainty_morse_2018.md) — Tolerancing: Managing uncertainty from conceptual design to final product
 - [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md) — Technical product documentation using ISO GPS – ASME GD&T standards
-- [徐旭松 Xu et al. 2017](../../sources/l/local-size-functional-tolerancing-asme-iso_xu_2017.md) — 局部尺寸在功能公差设计中的应用和替代标注研究
+- [Xu et al. 2017](../../sources/l/local-size-functional-tolerancing-asme-iso_xu_2017.md) — 局部尺寸在功能公差设计中的应用和替代标注研究
 
 ## Built from
 

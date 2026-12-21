@@ -3,7 +3,7 @@
 # Experimental uncertainty routes
 
 An experimental route finds the [measurement uncertainty](../glossary/m.md#measurement-uncertainty) of a CT measurement by scanning objects whose sizes are known, under the same conditions as the part, and treating the differences statistically.
-It covers the whole chain at once, from scan to fitted value, but it needs calibrated parts or artefacts and data from a reconstructed volume onward.
+It covers the whole chain at once, from scan to fitted value, but it needs calibrated parts or artefacts and data from a [reconstructed volume](../glossary/r.md#reconstructed-volume) onward.
 
 ## In brief
 
@@ -20,7 +20,7 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
   [ISO 15530-3:2011](../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md). The record holds its scope only.
 - The German guideline VDI/VDE 2630-2.1 applies this to CT and adds [test-process suitability](../glossary/t.md#test-process-suitability) [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md).
   - Its worked example (corrigendum tables) repeats each measurement 20 times over three days with three operators, on one calibrated and three uncalibrated workpieces.
-  - [Uncertainty budget](../glossary/u.md#uncertainty-budget) terms: calibration of the workpiece, its drift between recalibrations, the measurement process, and the workpiece itself (form, roughness, thermal expansion).
+  - [Uncertainty budget](../glossary/u.md#uncertainty-budget) terms: calibration of the workpiece, its drift between recalibrations, the measurement process, and the workpiece itself (form, [roughness](../glossary/r.md#roughness), thermal expansion).
   - A [systematic deviation](../glossary/b.md#bias) is not corrected but added to the [expanded uncertainty](../glossary/s.md#standard-uncertainty), with [coverage factor](../glossary/c.md#coverage-factor) k = 2.
   - An annex covers inaccessible features and free-form surfaces.
 - The limit of the route: the reference must resemble the part, and internal or very small features often cannot be calibrated on a more accurate instrument
@@ -54,9 +54,9 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - Method A is a [Type A evaluation](../glossary/t.md#type-a-evaluation) after the measurement:
   - The workpiece is measured in four orientations (home and 90° turns about each axis), 3 to 5 times each.
   - [Analysis of variance](../glossary/a.md#analysis-of-variance) separates the effect of the machine geometry from repeatability.
-  - A calibrated test sphere gives the probing error; a few calibrated length standards give the [scale error](../glossary/s.md#scale-error).
-  - For form measurands it works per point on signed local deviations, or on a maximum-entropy assumption when raw points are hidden.
-- Stated limits: turning a large, heavy part by 90° is impractical; the method does not see probe sampling combined with form error, nor thermal effects that are not synchronised with the turns.
+  - A calibrated test sphere gives the [probing error](../glossary/p.md#probing-error); a few calibrated length standards give the [scale error](../glossary/s.md#scale-error).
+  - For form [measurands](../glossary/m.md#measurand) it works per point on signed local deviations, or on a maximum-entropy assumption when raw points are hidden.
+- Stated limits: turning a large, heavy part by 90° is impractical; the method does not see probe sampling combined with [form error](../glossary/f.md#form-error), nor thermal effects that are not synchronised with the turns.
 - The report states that a slight adaptation was tried on CT with encouraging results, and that ISO/TC 213 took method A as input for ISO 15530-2 (as attributed).
 - The procedure report sets out each step and the spreadsheet calculation [Sato & Balsamo 2021](../sources/e/eucom-d1-report_euramet_2022.md).
   - It names two uses: calibrating workpieces that later serve for substitution, and verifying conformity under ISO 14253-1.
@@ -70,8 +70,8 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 
 ## A budget for defect sizes
 
-- One study built a [GUM](../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) budget for the size of an internal defect, using a calibrated aluminium cylinder with a drilled hole as the "defect" [Song & Zhang 2023](../sources/c/ct-defect-size-uncertainty_song_2023.md).
-  - Terms: measurement process, detector pixel size, spatial and density resolution, dynamic error, calibration of the test piece, temperature and bias.
+- One study built a [GUM](../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) budget for the size of an internal [defect](../glossary/d.md#defect), using a calibrated aluminium cylinder with a drilled hole as the "defect" [Song & Zhang 2023](../sources/c/ct-defect-size-uncertainty_song_2023.md).
+  - Terms: measurement process, detector pixel size, spatial and [density resolution](../glossary/d.md#density-resolution), dynamic error, calibration of the test piece, temperature and bias.
   - The expanded uncertainty of the defect length was about 0.2 mm (k = 2); one test piece and one system.
 
 ## What each route needs
@@ -87,7 +87,7 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - How the calibration uncertainty of an artefact carries over to real parts of other material and size is open.
 - The project spreadsheets are recorded as a tool, but the workbooks were not opened and the data set was not downloaded.
 - No source compares the three routes on the same CT parts.
-- Several CT uncertainty papers behind publisher or bot walls were not read; they are listed in the access lists.
+- Several CT uncertainty papers behind publisher or bot walls were not read; they are listed in the [access lists](../glossary/a.md#access-list).
 
 ## See also
 

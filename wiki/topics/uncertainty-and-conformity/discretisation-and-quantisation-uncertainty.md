@@ -40,11 +40,11 @@ The general metrology record holds two worked treatments of pixel and voxel effe
 - A German expert report analyses the uncertainty contribution of quantisation in digitally indicating instruments [DKD-E 13-1](../../sources/u/uncertainty-quantisation-dkd-e-13-1_dkd_2020.md).
   - It separates "scale uncertainty", the unknown position of the code transitions, from "rounding uncertainty".
   - Under ideal-quantiser assumptions (no missing codes, monotonic, equal steps, negligible hysteresis, offsets corrected) the two rectangular parts convolve into a triangular distribution two steps wide.
-  - Its standard uncertainty is about 0.41·(2a); a normal approximation, 0.5·(2a), slightly overestimates.
+  - Its [standard uncertainty](../../glossary/s.md#standard-uncertainty) is about 0.41·(2a); a normal approximation, 0.5·(2a), slightly overestimates.
   - It is offered as an alternative view, not a binding replacement for the usual ±0.5 digit rectangular term.
   - It is worked on a digital voltmeter; the record notes that relevance to grey-value and voxel quantisation is a transfer, not stated by the source.
   - See [quantisation uncertainty](../../glossary/q.md#quantisation-uncertainty).
-- A French accreditation guide's worked budget for a ring gauge includes the quantisation of vernier and dial instruments [COFRAC LAB GTA 18](../../sources/d/dimensional-metrology-accreditation-lab-gta-18_cofrac.md).
+- A French [accreditation](../../glossary/a.md#accreditation) guide's worked budget for a ring gauge includes the quantisation of vernier and dial instruments [COFRAC LAB GTA 18](../../sources/d/dimensional-metrology-accreditation-lab-gta-18_cofrac.md).
 - The GUM's Type B distributions, rectangular among them, are on [The GUM and measurement models](gum-and-measurement-models.md).
 
 ## What this means for CT
@@ -53,7 +53,7 @@ The general metrology record holds two worked treatments of pixel and voxel effe
 - The pixel-boundary example bears on [stage H (interpolation and sampling)](../../stages/H-interpolation.md), where grey values are interpolated between voxel centres; see [Interpolation and sampling (stage H)](../../stages/H-interpolation.md).
 - The record links this example to stage H and to the surface-determination track; the CT-specific contributors are on [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md).
 - Voxel size itself is a measured, scale-corrected quantity; see [voxel size](../../glossary/v.md#voxel-size) and [Scale correction (stage G)](../../stages/G-scale-correction.md).
-- Grey values are stored with a finite bit depth; how that quantisation propagates to a dimension is not treated by any source here.
+- Grey values are stored with a finite [bit depth](../../glossary/b.md#bit-depth); how that quantisation propagates to a dimension is not treated by any source here.
 
 ## Gaps and open questions
 

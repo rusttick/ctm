@@ -57,12 +57,12 @@ Methods, tools with their licences, and sources are on each stage page.
    - Fitting: [least squares](../glossary/l.md#least-squares-fit); [Chebyshev](../glossary/c.md#chebyshev-fit), [minimum zone](../glossary/m.md#minimum-zone), inscribed and circumscribed fits; tolerance assessment as constrained optimisation; cylinder detection.
    - Other measures: sampling and point-density weighting; [wall thickness](../glossary/w.md#wall-thickness) by rays, spheres or the [medial axis](../glossary/m.md#medial-axis); [warpage](../glossary/w.md#warpage) after alignment.
    - Filters and tests: the [robust Gaussian regression filter](../glossary/r.md#robust-gaussian-regression-filter) and [singular spectrum analysis](../glossary/s.md#singular-spectrum-analysis) for profiles; testing software against reference data.
-   - Missing: open code for minimum zone, datum reference frames, [ISO 16610 profile filters](../stages/iso-16610-filters.md), assigning points to STEP faces, and warpage.
+   - Missing: open code for minimum zone, [datum reference frames](../glossary/d.md#datum-reference-frame), [ISO 16610 profile filters](../stages/iso-16610-filters.md), assigning points to STEP faces, and warpage.
 7. [stage O (defects, voids and fill)](../stages/O-defects-voids-fill.md)
    - Interior defects cannot be analysed.
    - Surface-breaking [flaws](../glossary/f.md#flaw) show up only as deviations in [stage N (dimensional evaluation)](../stages/N-dimensional-evaluation.md); no source treats defect characterisation from a mesh.
 8. [stage Q (uncertainty)](../stages/Q-uncertainty.md)
-   - Options: point-cloud covariance models with spatially correlated errors or essential point sets; [sensitivity matrices](../glossary/s.md#sensitivity-matrix) of fitted features; ICP covariance; multivariate GUM.
+   - Options: point-cloud covariance models with spatially correlated errors or [essential point sets](../glossary/e.md#essential-point-set); [sensitivity matrices](../glossary/s.md#sensitivity-matrix) of fitted features; ICP covariance; multivariate GUM.
    - Lost: every contributor based on grey values (surface determination, segmentation, noise).
    - Missing: the covariance of a CT-derived point cloud (one paper is behind a wall [Senin et al. 2021](../sources/s/statistical-point-cloud-uncertainty_senin_2021.md)); CT uncertainty from a mesh alone.
 9. [stage S (results data model)](../stages/S-results-data-model.md)
@@ -79,7 +79,7 @@ Methods, tools with their licences, and sources are on each stage page.
 
 - No source quantifies CT measurement uncertainty from a mesh or point cloud alone.
 - No source gives the covariance of a CT-derived point cloud in open form.
-- No source gives the dimensional effect of mesh smoothing, decimation or repair.
+- No source gives the dimensional effect of [mesh smoothing](../glossary/m.md#mesh-smoothing), decimation or repair.
 - Scale correction of meshes, and fusion of point sets with uncertainty, have no source and no open code.
 - [stage H (interpolation and sampling)](../stages/H-interpolation.md) at this level (implicit surfaces with a variance, fitted to points) has no open code.
 

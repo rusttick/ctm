@@ -2,7 +2,7 @@
 
 # Defect criticality and fitness for purpose
 
-Whether a defect matters depends on what it does to the part in service, yet most acceptance documents judge how well the part was made instead.
+Whether a [defect](../../glossary/d.md#defect) matters depends on what it does to the part in service, yet most acceptance documents judge how well the part was made instead.
 This page describes how the sources separate the two, and the classes, duty groups and [fracture mechanics](../../glossary/f.md#fracture-mechanics) rules that tie a defect to its consequence.
 
 ## In brief
@@ -22,14 +22,14 @@ This page describes how the sources separate the two, and the classes, duty grou
 - The same statement is in the standards for aluminium welds, beam welds and welded thermoplastics [ISO 10042:2018](../../sources/i/iso-10042-aluminium-weld-quality-levels_iso_2018.md) [ISO 13919-1 and -2](../../sources/i/iso-13919-beam-weld-quality-levels_iso_2019.md) [EN 16296:2021](../../sources/e/en-16296-thermoplastic-weld-imperfections_cen_2021.md).
   - For welded thermoplastics the level is fixed by the application standard or by the parties before production.
 - NDT acceptance levels for welds relate to the overall quality of a batch [ISO 17635:2025](../../sources/i/iso-17635-ndt-welds-general-rules_iso_2025.md).
-- An IEC standard expresses void criteria for grid-array solder joints on the scale of thermal-cycle life [IEC 61191-6:2010](../../sources/i/iec-61191-6-bga-lga-void-criteria_iec_2010.md).
+- An IEC standard [expresses](../../glossary/e.md#express) void criteria for grid-array solder joints on the scale of thermal-cycle life [IEC 61191-6:2010](../../sources/i/iec-61191-6-bga-lga-void-criteria_iec_2010.md).
   - Its annex tables give fatigue-life reduction by voids; the values were not visible.
 
 ## The fracture-mechanics framing
 
 - NASA-STD-5009C sets minimum NDE for fracture-critical metal parts around crack-like flaws rather than a defect catalogue [NASA-STD-5009C](../../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md).
   - "Standard NDE" methods have tabulated [reliably detectable crack sizes](../../glossary/r.md#reliably-detectable-flaw-size), which damage-tolerance analysis assumes as initial flaws.
-  - "Special NDE" must demonstrate its detectable size by a [probability of detection](../../glossary/p.md#probability-of-detection) study; CT, digital and computed radiography need one.
+  - "Special NDE" must demonstrate its detectable size by a [probability of detection](../../glossary/p.md#probability-of-detection) study; CT, digital and [computed radiography](../../glossary/c.md#computed-radiography) need one.
   - The standard sizes come from 1970s Space Shuttle studies on etched fatigue cracks in flat 2219-T87 aluminium panels.
   - They are stated not to fit thick sections, threads, weldments and similar cases.
 - NASA-STD-6030 applies this to additive parts [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md):
@@ -40,7 +40,7 @@ This page describes how the sources separate the two, and the classes, duty grou
 - Its predecessor for laser powder-bed fusion does not accept crack-like indications in Class A parts without fracture-mechanics treatment [MSFC-STD-3716](../../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md).
   - It doubts that NASA-STD-5009 flaw sizes apply to this process and names a demonstration part for the [critical initial flaw size](../../glossary/c.md#critical-initial-flaw-size).
 - A 2014 NASA survey expects critical flaw sizes from fracture analysis, and prefers validating NDE at a stated POD and confidence to defining a critical crack for additive parts [Waller et al. 2014](../../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md).
-  - It states that porosity and lack of fusion spread through additive parts break the single "rogue flaw" assumption of conventional NDE sizing.
+  - It states that [porosity](../../glossary/p.md#porosity) and [lack of fusion](../../glossary/l.md#lack-of-fusion) spread through additive parts break the single "rogue flaw" assumption of conventional NDE sizing.
 - Fitness-for-service procedures and fatigue models in CT terms are on [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md).
 
 ## Detrimental defects and process control
@@ -65,20 +65,20 @@ This page describes how the sources separate the two, and the classes, duty grou
 
 ## Evidence on the effect of defects
 
-- Fibre-path defects only a few millimetres in size can sharply reduce laminate properties [Belnoue et al. 2018](../../sources/c/consolidation-defect-generation-thick-composites_belnoue_2018.md).
-- Gaps and overlaps from automated fibre placement were tested in four-point bending to measure strength loss for acceptance decisions [Méchin & Clarke 2019](../../sources/d/defauts-placement-robot-composites_mechin_2019.md).
+- [Fibre-path defects](../../glossary/f.md#fibre-path-defect) only a few millimetres in size can sharply reduce laminate properties [Belnoue et al. 2018](../../sources/c/consolidation-defect-generation-thick-composites_belnoue_2018.md).
+- Gaps and overlaps from [automated fibre placement](../../glossary/a.md#automated-fibre-placement) were tested in four-point bending to measure strength loss for acceptance decisions [Méchin & Clarke 2019](../../sources/d/defauts-placement-robot-composites_mechin_2019.md).
   - The authors state that mass production needs the distribution of defect effects and their probability of occurrence to set margins.
 - Flow-line shape in forged aluminium bears on anisotropy, notch sensitivity, corrosion and fatigue [Wang et al. 2026](../../sources/a/al-forging-flow-line-defects-review_wang_2026.md).
 - Tensile strength of aluminium die castings is said to fall as the area fraction of [fractured chill layer](../../glossary/f.md#fractured-chill-layer) rises [Takemura & Matsumuro 2011](../../sources/d/die-casting-defect-cases_takemura_2011.md).
 - In brittle materials the flaw type decides whether strength scales with area or with volume [Quinn 2026](../../sources/f/fractography-ceramics-glasses_quinn_2026.md).
-- Macro porosity in die casting appears at random within a controlled process and should be treated statistically, according to one abstract [Blondheim & Monroe 2021](../../sources/m/macro-porosity-formation-hpdc_blondheim_2021.md).
+- [Macro porosity](../../glossary/m.md#macro-porosity) in die casting appears at random within a controlled process and should be treated statistically, according to one abstract [Blondheim & Monroe 2021](../../sources/m/macro-porosity-formation-hpdc_blondheim_2021.md).
 - For adhesive bonds there is no agreed framework for defect interaction or critical defect size [Dachev et al. 2025](../../sources/a/adhesive-bonding-mechanisms-defects-review_dachev_2025.md).
 
 ## Gaps and open questions
 
 - No open source bridges workmanship quality levels and fitness-for-purpose criteria for CT data.
 - The flaw-size tables of NASA-STD-5009C rest on one flaw type; equivalents for pores, inclusions or lack of fusion were not found.
-- Critical sizes for kissing bonds and for battery-electrode defects are stated to be unknown.
+- Critical sizes for [kissing bonds](../../glossary/k.md#kissing-bond) and for battery-electrode defects are stated to be unknown.
 
 ## See also
 

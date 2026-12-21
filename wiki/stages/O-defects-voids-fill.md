@@ -9,22 +9,22 @@ Previous: [stage N (dimensional evaluation)](N-dimensional-evaluation.md) · Nex
 
 ## In brief
 
-- Nearly every defect method works on a reconstructed volume; a surface mesh has no interior to analyse.
+- Nearly every [defect](../glossary/d.md#defect) method works on a [reconstructed volume](../glossary/r.md#reconstructed-volume); a surface mesh has no interior to analyse.
 - Detection is [segmentation](../glossary/s.md#segmentation): thresholds, mixture models, [random forests](../glossary/r.md#random-forest) and neural networks, each checked against a destructive or optical reference.
 - One free casting guideline defines CT porosity measures and a [porosity key](../glossary/p.md#porosity-key); it states that shape measures depend on resolution.
 - [Probability of detection](../glossary/p.md#probability-of-detection) for CT rests on two NIST papers; the general statistics come from NASA guides and one model-assisted method paper.
 - Fibre orientation comes from image texture or from tracking single fibres; stated resolution needs start at about 2–3 voxels per fibre diameter.
 - Criticality sources link CT-measured pores to [fatigue](../glossary/f.md#fatigue) life; [fracture mechanics](../glossary/f.md#fracture-mechanics) procedures were not found in open form.
-- No source and no open code gives the uncertainty of pore volume, diameter or [sphericity](../glossary/s.md#sphericity) as a function of threshold and voxel size.
+- No source and no open code gives the uncertainty of pore volume, diameter or [sphericity](../glossary/s.md#sphericity) as a function of threshold and [voxel size](../glossary/v.md#voxel-size).
 
 ## What is possible at each data level
 
-- [D0 (raw projections)](../data-levels/D0-raw-projections.md): everything listed for D2, on one's own reconstruction; in addition, a pipeline that reconstructs from few or noisy projections with a learned method before it segments flaws [Ziabari et al. 2025](../sources/x/xct-porosity-high-throughput-am-ornl_ziabari_2025.md).
+- [D0 (raw projections)](../data-levels/D0-raw-projections.md): everything listed for D2, on one's own reconstruction; in addition, a pipeline that reconstructs from few or noisy [projections](../glossary/p.md#projection) with a learned method before it segments flaws [Ziabari et al. 2025](../sources/x/xct-porosity-high-throughput-am-ornl_ziabari_2025.md).
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): as D2 on one's own reconstruction, plus defect detection on the projections themselves.
   Sources train detectors on simulated X-ray images [Kemeter et al. 2024](../sources/d/defect-detection-simulated-data-reduce-labeling_kemeter_2024.md) or segment voids in 2D images of solder joints [Neeluru & Ahuja 2019](../sources/v/void-segmentation-bga-unet-synthetic_neeluru_2019.md).
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): all the method families below, including synthetic pore generators [Ogoke et al. 2022](../sources/d/deep-learned-generators-porosity-distributions_ogoke_2022.md).
 - [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2. Size and shape measures depend on resolution [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md), and pore counts depend on voxel size [Slotwinski et al. 2014](../sources/p/porosity-measurements-am-process-control_slotwinski_2014.md).
-- [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): not possible, because the grey values of the interior are gone. Defects that break the surface show up only as deviations in [stage N (dimensional evaluation)](N-dimensional-evaluation.md); no source treats defect characterisation from a mesh.
+- [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): not possible, because the [grey values](../glossary/g.md#grey-value) of the interior are gone. Defects that break the surface show up only as deviations in [stage N (dimensional evaluation)](N-dimensional-evaluation.md); no source treats defect characterisation from a mesh.
 
 ## Method families
 
@@ -82,11 +82,11 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 
 ## Uncertainty
 
-- POD curves with bootstrap confidence bands are what the stage produces about detection [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md) [Le Gratiet et al. 2016](../sources/m/model-assisted-pod-metamodel-methodology_le-gratiet_2016.md).
+- POD curves with [bootstrap](../glossary/b.md#bootstrap) confidence bands are what the stage produces about detection [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md) [Le Gratiet et al. 2016](../sources/m/model-assisted-pod-metamodel-methodology_le-gratiet_2016.md).
   - One study put the uncertainty of the reference volumes, 3–13 % of volume, into the POD regression.
-- A review argues that detecting a flaw gives an indication, not a measured value, so detection uncertainty is the relevant quantity [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md).
-- One uncertainty budget after the GUM (Guide to the expression of uncertainty in measurement) for the size of a drilled-hole "defect" gave an expanded uncertainty of about 0.2 mm (k = 2) on its length [Song & Zhang 2023](../sources/c/ct-defect-size-uncertainty_song_2023.md).
-- A confidence interval on porosity from the pore statistics leaves out the systematic error of denoising and segmentation [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md).
+- A review argues that detecting a flaw gives an indication, not a measured value, so [detection uncertainty](../glossary/d.md#detection-uncertainty) is the relevant quantity [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md).
+- One [uncertainty budget](../glossary/u.md#uncertainty-budget) after the GUM ([Guide to the expression of uncertainty in measurement](../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement)) for the size of a drilled-hole "defect" gave an expanded uncertainty of about 0.2 mm (k = 2) on its length [Song & Zhang 2023](../sources/c/ct-defect-size-uncertainty_song_2023.md).
+- A confidence interval on porosity from the pore statistics leaves out the systematic error of [denoising](../glossary/d.md#denoising) and segmentation [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md).
 - Where the chain breaks: no source gives the uncertainty of pore volume, diameter, sphericity or wall distance against threshold, voxel size and noise.
 - Segmentation uncertainty upstream is on [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md); the whole chain is on [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
 
@@ -96,11 +96,11 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
   NASA's POD study for CT of additive parts exists only as slides; its report (NTRS 20240013267) was not read.
 - Crack and planar-defect detectability: no open source was read; planar limits are only asserted [Waller et al. 2014](../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md) [MSFC-STD-3716](../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md).
   The one thin-gap thresholding method held comes from rock fractures [Deng et al. 2016](../sources/i/iterative-local-thresholding-fracture_deng_2016.md).
-- Fill, potting, impregnation, underfill and encapsulation: nothing beyond solder-joint and composite voids. Foams: standards only. Inclusions, welds, assemblies: no CT method source.
+- Fill, potting, impregnation, underfill and [encapsulation](../glossary/e.md#encapsulation): nothing beyond solder-joint and composite voids. Foams: standards only. Inclusions, welds, assemblies: no CT method source.
 - Ground truth for single short fibres is built by hand or by other measurements; an orientation-algorithm comparison (Pinter 2018) was not read.
 - No source relates CT porosity keys to leak tightness; the guideline states CT cannot give tightness information.
 - Not found in open form: [fracture mechanics](../glossary/f.md#fracture-mechanics) procedures (BS 7910, API 579) and their translation to CT.
-  A study of how image processing changes the √area defect parameter (Gebhardt 2022) and a 2026 segmentation-impact study are metadata only.
+  A study of how image processing changes the √area defect parameter (Gebhardt 2022) and a 2026 segmentation-impact study are [metadata](../glossary/m.md#metadata) only.
 - Mapping between 2D and 3D size distributions (stereological unfolding, Reppel 2019) was not read.
 - Text not read: MIL-HDBK-1823A (no free official copy); ASTM E3505 (designation only); ISO 10110-18 and IEC 61191-6, whose classes stay unmapped to CT measures.
 - The research on this stage is not saturated; German foundry material was searched once, other languages not at all.
@@ -116,7 +116,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 
 ## Sources
 
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [BoneJ](../software/bonej.md)
 - [de Siqueira et al. 2021](../sources/f/fibre-segmentation-unidirectional-beds-fcn_siqueira_2021.md) — A reusable pipeline for large-scale fiber segmentation on unidirectional fiber beds using fully convolutional neural networks
 - [Deng et al. 2016](../sources/i/iterative-local-thresholding-fracture_deng_2016.md) — Quantifying fracture geometry with X-ray tomography: Technique of Iterative Local Thresholding (TILT) for 3D image segmentation

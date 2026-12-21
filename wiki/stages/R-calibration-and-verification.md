@@ -10,7 +10,7 @@ Previous: [stage Q (uncertainty)](Q-uncertainty.md) · Next: [stage S (results d
 ## In brief
 
 - Three documents for CT [acceptance](../glossary/a.md#acceptance-test) and [reverification tests](../glossary/r.md#reverification-test) are in use side by side: a German guideline, an American standard and a Japanese standard. The ISO draft was abandoned.
-- They measure calibrated spheres for [probing errors](../glossary/p.md#probing-error) and calibrated lengths for [length errors](../glossary/l.md#length-measurement-error); the newer documents state limits per material class.
+- They measure calibrated spheres for [probing errors](../glossary/p.md#probing-error) and calibrated lengths for [length errors](../glossary/l.md#length-measurement-error); the newer documents state limits per [material class](../glossary/m.md#material-class).
 - The surface threshold alone can turn a passed test into a failed one.
 - Calibrated workpieces serve the [substitution method](../glossary/s.md#substitution-method); simple calibrated spheres and lengths correct scale in the multiple-orientation route.
 - Virtual reference objects and [digital replicas](../glossary/d.md#digital-twin) of a scanner are emerging; German drafts set tests for them.
@@ -22,7 +22,7 @@ Previous: [stage Q (uncertainty)](Q-uncertainty.md) · Next: [stage S (results d
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): as D0.
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): as D0, but the system geometry can no longer be recalibrated; scale is corrected through [stage G (scale correction)](G-scale-correction.md).
 - [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2.
-- [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): a test of the whole chain, including the system's surface determination; meshes of artefacts can be compared with their calibrated values.
+- [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): a test of the whole chain, including the system's [surface determination](../glossary/s.md#surface-determination); meshes of artefacts can be compared with their calibrated values.
 
 ## Workflows
 
@@ -31,7 +31,7 @@ Previous: [stage Q (uncertainty)](Q-uncertainty.md) · Next: [stage S (results d
 Standards themselves are on [CT standards and performance verification](../topics/ct-standards-and-verification/README.md).
 
 - The ISO draft for CT measuring systems (ISO/DIS 10360-11) defines, per material class (plastic, aluminium, steel), four errors with a [maximum permissible error](../glossary/m.md#maximum-permissible-error) each [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md).
-  - Probing form dispersion error, probing form error, probing size error, and volumetric length measurement error.
+  - Probing form dispersion error, probing [form error](../glossary/f.md#form-error), probing size error, and volumetric length [measurement error](../glossary/m.md#measurement-error).
   - An [obstructive body](../glossary/o.md#obstructive-body) of the same material class raises the [penetration length](../glossary/p.md#penetration-length); limits may depend on measured and penetrated length, for example A + B·L + C·L_p.
   - Results found with prior knowledge such as CAD carry a qualifier. The project was deleted in 2022 without publication.
 - A meeting report states that the draft was abandoned after twelve years, mainly over which test artefacts to use, and that a new ISO technical specification on CT was started [Balsamo 2023](../sources/i/iso-tc213-wg10-ct-artefact-debate_balsamo_2023.md).
@@ -51,7 +51,7 @@ Standards themselves are on [CT standards and performance verification](../topic
 
 Artefact designs are on [Reference objects and calibration artefacts](../topics/reference-objects/README.md).
 
-- A thesis groups CT artefacts by purpose: performance verification and scale, specific properties (resolution, focal spot, drift, porosity), geometry calibration, and uncertainty evaluation with calibrated workpieces [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
+- A thesis groups CT artefacts by purpose: performance verification and scale, specific properties (resolution, [focal spot](../glossary/f.md#focal-spot), drift, [porosity](../glossary/p.md#porosity)), geometry calibration, and uncertainty evaluation with calibrated workpieces [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
   - Its catalogue runs from [ball bars](../glossary/b.md#ball-bar) and ball plates to step cylinders, hole plates and free-form standards.
   - Carbon-fibre frames with ruby spheres recur for stability, stiffness and contrast; polymers are noted as not stable in the long term.
 - A keynote review catalogues artefacts per purpose and their calibration [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
@@ -77,7 +77,7 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 ### Virtual and digital reference objects
 
 - A digital porosity twin modelled a 3.8 mm cylinder with 1 % porosity of spherical pores, simulated it at four levels of physical detail and analysed it like a real scan [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md).
-  - Detected pores fell from 1813 to 1722–1767 across the scenarios; porosity error ranged from −0.1 % to −6.8 %, and −10.4 % after a median filter.
+  - Detected pores fell from 1813 to 1722–1767 across the scenarios; porosity error ranged from −0.1 % to −6.8 %, and −10.4 % after a [median filter](../glossary/m.md#median-filter).
   - The motivation was the similarity a substitution reference must have; only spherical pores were modelled.
 - A research project builds digital replicas of real scanners from characterisation of geometry, detector and focal spot [Reuter et al. 2023](../sources/c/ctsimu2-realistic-simulation_reuter_2023.md).
 - German drafts set a basic test for simulation software and a planned test of a digital replica against the real measurement [VDI/VDE 2630-2.2 (draft)](../sources/v/vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md) [VDI/VDE 2630-2.3 (project)](../sources/v/vdi-vde-2630-2-3-digital-twin-project_vdi.md).
@@ -87,12 +87,12 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 
 - Acceptance tests are evaluated with the fitting tools of [stage N (dimensional evaluation)](N-dimensional-evaluation.md); see [Dimensional evaluation (stage N)](N-dimensional-evaluation.md).
 - [EUCoM open software](../software/eucom-open-software.md) (CC-BY-NC-3.0, non-commercial) holds components of the orientation method.
-- [CTSimU toolbox](../software/ctsimu-toolbox.md) (Apache-2.0) evaluates the simulation qualification tests and a twin test.
+- [CTSimU toolbox](../software/ctsimu-toolbox.md) (Apache-2.0) evaluates the simulation [qualification tests](../glossary/q.md#qualification-test) and a twin test.
 - Not found as open code: evaluation of acceptance tests as such, generation of reference data for fitting-software tests, and scale correction at any level.
 
 ## Uncertainty
 
-- What the stage passes on: maximum permissible errors and test results for the system, calibrated values of artefacts and workpieces with their uncertainty, and scale factors.
+- What the stage passes on: maximum permissible errors and test results for the system, calibrated values of artefacts and workpieces with their uncertainty, and [scale factors](../glossary/s.md#scale-factor).
   The experimental routes of [stage Q (uncertainty)](Q-uncertainty.md) use them.
 - Where the chain breaks:
   - A maximum permissible error is a global figure, valid only inside the calibrated range [Jiménez et al. 2017](../sources/e/experimental-uncertainty-3d-complex-geometry-ct_jimenez_2017.md).
@@ -104,7 +104,7 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 
 - Which document a CT acceptance test should cite while no ISO part is published.
 - How to score [interlaboratory comparisons](../glossary/i.md#interlaboratory-comparison) when task uncertainties are poorly known, and how to run small ones with seven or fewer participants.
-- Whether artefacts with low and high material influence test the same error sources; findings on [step cylinders](../glossary/s.md#step-cylinder), [hole plates](../glossary/h.md#hole-plate) and asymmetric gauges conflict.
+- Whether artefacts with low and high [material influence](../glossary/m.md#material-influence) test the same error sources; findings on [step cylinders](../glossary/s.md#step-cylinder), [hole plates](../glossary/h.md#hole-plate) and asymmetric gauges conflict.
 - How to calibrate internal features without tactile access; artefacts for heavy metals and megavolt sources.
 - Not read: the reports of three CT interlaboratory comparisons, several artefact papers, a national metrology monograph, numerical artefacts with correlated form errors, and a paper on reference data sets for mathematical software.
 - The project's spreadsheets and open data were recorded but not opened.

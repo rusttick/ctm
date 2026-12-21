@@ -26,8 +26,8 @@ For an inspection that must be re-run years later, it is what ties the program t
 
 - Uncontrolled build inputs: time, environment variables, build path, locale and user [Lamb & Zacchiroli 2022](../../sources/r/reproducible-builds-supply-chains_lamb_2022.md).
 - Non-determinism in the build: hash-table iteration order, file-system ordering, randomness, uninitialised memory and parallelism.
-- Remedies in use: a fixed reference timestamp, path-prefix maps, sorted iteration and normalised archive metadata.
-- Reproducibility testing also surfaced ordinary quality bugs and, in one case, a build-time secret shared by all users.
+- Remedies in use: a fixed reference timestamp, path-prefix maps, sorted iteration and normalised archive [metadata](../../glossary/m.md#metadata).
+- [Reproducibility](../../glossary/r.md#reproducibility) testing also surfaced ordinary quality bugs and, in one case, a build-time secret shared by all users.
 - A compressed-file header can carry a modification time and the original file name, one way an archive step brings non-determinism into a build [Library of Congress: GZIP](../../sources/l/loc-gzip-format-description_loc.md).
 
 ## Embedded timestamps
@@ -45,7 +45,7 @@ For an inspection that must be re-run years later, it is what ties the program t
 
 - Debian reached about 95 % reproducible packages out of more than 30 000, as stated for 2021 [Lamb & Zacchiroli 2022](../../sources/r/reproducible-builds-supply-chains_lamb_2022.md).
 - About 709 000 packages were rebuilt from historical snapshots of a cross-ecosystem package collection, 2017–2023, and compared bitwise [Malka et al. 2025](../../sources/f/functional-package-reproducible-scale_malka_2025.md):
-  - bitwise reproducibility was 69–91 % across the period, with an upward trend;
+  - [bitwise reproducibility](../../glossary/b.md#bitwise-reproducibility) was 69–91 % across the period, with an upward trend;
   - rebuildability was above 99 %;
   - rates differed by language ecosystem, one stagnating around 60 %.
   - The rebuilds ran on different hardware from the historical builds.
@@ -54,14 +54,14 @@ For an inspection that must be re-run years later, it is what ties the program t
 
 - Some artefacts cannot be identical by design, for example when they carry signatures made with keys that a re-builder must not have [Pöll & Roland 2021](../../sources/a/aosp-system-image-reproducibility_poll_2021.md).
 - Two builds are accountable when every difference between them has an identified, explainable origin; an unexplained difference breaks accountability.
-  - The authors rebuild, normalise container formats and noise, compare, and classify differences such as signatures, certificates and renamed packages.
+  - The authors rebuild, normalise [container formats](../../glossary/c.md#container-format) and noise, compare, and classify differences such as signatures, certificates and renamed packages.
   - A simple weighted change score, which they call trivial, tracks reproducibility over time.
   - The operating-system images studied were neither fully reproducible nor fully accountable at the time.
 - Another paper grades equivalence of binaries from alternative builds in four levels, modelled on code-clone types [Dietrich et al. 2025](../../sources/l/levels-binary-equivalence_dietrich_2025.md):
   - level 1, identical bytes;
   - level 2, differences only in non-semantic bytes or an isomorphic reordering;
   - level 3, equivalent instruction sequences after a normalising mapping;
-  - level 4, semantic similarity by statistical or learned measures, without transitivity or provenance.
+  - level 4, semantic similarity by statistical or learned measures, without transitivity or [provenance](../../glossary/p.md#provenance).
 - In 14 156 pairs of independently built Java archives, 26.49 % differed in at least one class file; under the proposed relations the share fell to 13.65 % in some configurations.
 - The authors argue a trade-off: agreement between very different build environments is stronger evidence, but can usually be shown only at a weaker level.
 - The same graded idea, statistical acceptance in place of identity, is used for numerical results; see [Accepting a re-run](accepting-a-re-run.md).
@@ -71,7 +71,7 @@ For an inspection that must be re-run years later, it is what ties the program t
 - Reproducibility leaves residual trust in the binaries of the toolchain; bootstrappable builds address it, with a minimal binary seed reported as about 6 KB [Lamb & Zacchiroli 2022](../../sources/r/reproducible-builds-supply-chains_lamb_2022.md).
 - A reproducible build of a compromised toolchain reproduces the compromise [Courtès 2023](../../sources/s/secure-supply-chain-guix_courtes_2023.md).
   - One distribution reduced the opaque binary seed at the root of its dependency graph from about 250 MiB to a program of a few hundred bytes.
-  - This "full-source bootstrap" was reported as reached in 2022.
+  - This "full-source [bootstrap](../../glossary/b.md#bootstrap)" was reported as reached in 2022.
 - In that model, pre-built binaries are accepted only as signed stand-ins for a local build, and anyone can check them by rebuilding and comparing bit for bit.
 - The classic paper on the trusting-trust problem (Thompson 1984) is named in the record but was blocked.
 

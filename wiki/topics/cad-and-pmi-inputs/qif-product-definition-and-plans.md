@@ -7,7 +7,7 @@ It is the one open format in the record that holds a part's geometry, its tolera
 
 ## In brief
 
-- [QIF](../../glossary/q.md#qif) 3.0 is an American standard of the Dimensional Metrology Standards Consortium (DMSC), adopted as ISO 23952:2020; its XML schemas are free under the Boost licence (BSL-1.0).
+- [QIF](../../glossary/q.md#qif) 3.0 is an American standard of the Dimensional Metrology Standards Consortium (DMSC), adopted as ISO 23952:2020; its XML [schemas](../../glossary/s.md#schema) are free under the Boost licence (BSL-1.0).
 - Its parts form a chain: product definition (QIF MBD), plans, rules, resources, results and statistics.
 - Features and characteristics each have four aspects: definition, nominal, item on the part, and actual measured value.
 - A plain characteristic list can be written in QIF without any geometry; full MBD links characteristics to B-rep faces.
@@ -28,7 +28,7 @@ It is the one open format in the record that holds a part's geometry, its tolera
 - A QIF document may hold, in order [Dimensional Metrology Standards Consortium 2018a](../../sources/q/qif3-mbd-plan-schema_dmsc_2018.md):
   - header, version history, validation counts, a product-data-quality section, references to other QIF files;
   - definitions of standards, software and algorithms; pre-inspection traceability; units;
-  - datum and datum-target definitions, transforms, coordinate systems, datum reference frames;
+  - datum and datum-target definitions, transforms, coordinate systems, [datum reference frames](../../glossary/d.md#datum-reference-frame);
   - measurement resources, thread specifications;
   - the product (B-rep geometry and topology, parts, assemblies), features, feature zones, characteristics;
   - plan, results, statistics, manufacturing-process traceability, rules, user XML and a signature.
@@ -41,7 +41,7 @@ It is the one open format in the record that holds a part's geometry, its tolera
 - About 35 feature types are defined, among them plane, cylinder, cone, sphere, torus, circle, line, point, opposite parallel planes, extruded cross-section, threaded feature, point-defined surface and marking.
 - A plain characteristic list can be expressed with characteristic definitions and items alone; full MBD links characteristics to B-rep faces through feature nominals.
 - A NIST paper illustrates the split with a reference dimension: a characteristic definition (type, tolerance, reference flag) and a characteristic nominal (nominal value, linked features), connected by identifiers [Lipman 2019](../../sources/q/qif-pmi-report-software_lipman_2019.md).
-- Characteristic designators and criticality levels are on [Characteristic lists and DMIS](characteristic-lists-and-dmis.md).
+- [Characteristic designators](../../glossary/c.md#characteristic-designator) and criticality levels are on [Characteristic lists and DMIS](characteristic-lists-and-dmis.md).
 
 ## Plans, rules and resources
 
@@ -58,7 +58,7 @@ It is the one open format in the record that holds a part's geometry, its tolera
 ## QIF in demonstrations
 
 - A 2014 demonstration ran a QIF 2.0 chain with several independent tools [Huang et al. 2016](../../sources/q/qif-end-to-end-demo-imts_huang_2016.md):
-  - CAD model, then QIF MBD, a semantic check of the tolerance definitions, a QIF Plan, DMIS execution, QIF Results and QIF Statistics;
+  - [CAD model](../../glossary/c.md#cad-model), then QIF MBD, a semantic check of the tolerance definitions, a QIF Plan, DMIS execution, QIF Results and QIF Statistics;
   - QIF 2.0 had no execution part, so DMIS was used.
 - A NIST experiment translated the CAD model to QIF MBD; inspection software read the PMI, recognised features and characteristics, set datum structures and point strategies, and exported DMIS 5.2 [Hedberg et al. 2022](../../sources/r/requirements-design-manufacturing-inspection_hedberg_2022.md).
   - Results came back as DMIS output and were converted to QIF Results.

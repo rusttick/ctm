@@ -2,7 +2,7 @@
 
 # Measurement system analysis and capability
 
-Production quality systems judge a measuring system by how much of the tolerance or of the process spread its variation uses up, through gauge studies and capability ratios rather than through full uncertainty budgets.
+Production quality systems judge a measuring system by how much of the tolerance or of the process spread its variation uses up, through gauge studies and capability ratios rather than through full [uncertainty budgets](../../glossary/u.md#uncertainty-budget).
 These figures sit beside [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) in first article and production part approval, and how the two map onto each other for complex geometry is an open question.
 
 ## In brief
@@ -36,7 +36,7 @@ These figures sit beside [measurement uncertainty](../../glossary/m.md#measureme
 - ISO 22514-7:2026 validates measuring systems and measurement processes for a specific task [ISO 22514-7:2026](../../sources/i/iso-22514-7-capability-measurement-processes_iso_2026.md).
   - Acceptance criteria are capability figures (C_MS, C_MP) or capability ratios (Q_MS, Q_MP).
   - It uses the GUM with a simplified way of stating and combining uncertainty components.
-  - It is meant mainly for simple one-dimensional processes in which implementation uncertainty outweighs method and specification uncertainty.
+  - It is meant mainly for simple one-dimensional processes in which implementation uncertainty outweighs method and [specification uncertainty](../../glossary/s.md#specification-uncertainty).
   - The 2021 public description states it is not suited to complex geometric characteristics such as surface texture or position.
 - The German practical uncertainty guide states that the expanded uncertainty is needed for test-process suitability under VDA 5 [DKD-L 13-1](../../sources/p/praxisgerechte-messunsicherheit-dkd-l-13-1_dkd_2012.md).
 
@@ -45,7 +45,7 @@ These figures sit beside [measurement uncertainty](../../glossary/m.md#measureme
 - VDI/VDE 2617-8 (2018) shows [test-process suitability](../../glossary/t.md#test-process-suitability) of CMM measurements, tactile and optical, by comparing the uncertainty with the feature tolerance [VDI/VDE 2617-8](../../sources/v/vdi-vde-2617-8-test-process-suitability-cmm_vdi_2018.md).
   - Individual uncertainties and their suitability indices are tabulated and combined into one overall index.
   - It draws on the GUM, ISO 14253-1, ISO 14253-2 and ISO 15530-3, and applies to stable processes and parts from controlled production.
-  - It is explicitly not a basis for accept or reject decisions, and not for CMM acceptance tests.
+  - It is explicitly not a basis for accept or reject decisions, and not for CMM [acceptance tests](../../glossary/a.md#acceptance-test).
   - The preview explains that uncertainty reduces the usable manufacturing tolerance: drawing tolerance minus uncertainty.
   - It names VDA 5 as the related ratio-based approach.
 - The CT guideline with the same approach, VDI/VDE 2630-2.1, is on [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md) and [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md).
@@ -56,13 +56,13 @@ These figures sit beside [measurement uncertainty](../../glossary/m.md#measureme
   - Part 1 (2014): principles; when a capability study is needed; preconditions including traceability of data and measurement uncertainty;
   - Part 2: time-dependent distribution models (eight of them), estimation formulas and quantile methods;
   - Part 4 (2016): the common indices and how they are estimated and reported.
-- These indices are the capability evidence that production part approval and statistical process control reports use; see [Production part approval and initial-sample approval](../first-article-inspection/production-part-approval.md).
+- These indices are the capability evidence that production part approval and [statistical process control](../../glossary/s.md#statistical-process-control) reports use; see [Production part approval and initial-sample approval](../first-article-inspection/production-part-approval.md).
 - Parts 3, 5, 6 and 8 were not checked.
 
 ## Ratios between uncertainty and tolerance
 
-- The test uncertainty ratio in accreditation guidance is TL/U [ILAC-G8](../../sources/d/decision-rules-statements-conformity_ilac_2019.md).
-- In legal metrology the maximum permissible uncertainty is usually one third or one fifth of the MPE [OIML G 19](../../sources/m/measurement-uncertainty-conformity-legal-metrology_oiml_2017.md).
+- The test uncertainty ratio in [accreditation](../../glossary/a.md#accreditation) guidance is TL/U [ILAC-G8](../../sources/d/decision-rules-statements-conformity_ilac_2019.md).
+- In [legal metrology](../../glossary/l.md#legal-metrology) the [maximum permissible uncertainty](../../glossary/m.md#maximum-permissible-uncertainty) is usually one third or one fifth of the MPE [OIML G 19](../../sources/m/measurement-uncertainty-conformity-legal-metrology_oiml_2017.md).
 - JCGM 106 defines the measurement capability index C_m [JCGM 106](../../sources/u/uncertainty-conformity-assessment_jcgm_2012.md); a Chinese technical report writes it as T/(4u) and notes that some documents call it TUR [CNAS-TRL-010](../../sources/u/uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md).
 - A review lists maximum permissible uncertainty, minimum capability and gauge-study ratios as limits on measurement capability [Pendrill 2014](../../sources/u/uncertainty-decision-making-conformity_pendrill_2014.md).
 - First-article rules use other wording:
@@ -73,12 +73,12 @@ These figures sit beside [measurement uncertainty](../../glossary/m.md#measureme
 ## Measurement management systems
 
 - ISO 10012:2026 sets requirements for a [measurement management system](../../glossary/m.md#measurement-management-system) covering measurement processes and metrological confirmation of equipment [ISO 10012:2026](../../sources/i/iso-10012_iso_2026.md).
-  - Secondary summaries name annexes on calibration intervals, measurement uncertainty and decision rules; the text was not read.
+  - Secondary summaries name annexes on calibration intervals, measurement uncertainty and [decision rules](../../glossary/d.md#decision-rule); the text was not read.
 
 ## How capability relates to uncertainty
 
 - The research overview lists the mapping of capability ratios (VDA 5, VDI/VDE 2617-8, ISO 22514-7, MSA) onto expanded uncertainty from a GUM budget as an open question.
-- ISO 22514-7 and VDA 5 express capability through the expanded uncertainty; the MSA manual uses gauge-study variation. The record holds no source that sets the two side by side for geometric characteristics.
+- ISO 22514-7 and VDA 5 [express](../../glossary/e.md#express) capability through the expanded uncertainty; the MSA manual uses gauge-study variation. The record holds no source that sets the two side by side for geometric characteristics.
 
 ## Gaps and open questions
 
@@ -98,6 +98,7 @@ These figures sit beside [measurement uncertainty](../../glossary/m.md#measureme
 
 - [AIAG 2010](../../sources/m/msa-reference-manual_aiag_2010.md) — Measurement Systems Analysis (MSA) Reference Manual, 4th edition (MSA-4), June 2010 (status: current; errata issued)
 - [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md) — Implementación de APQP para el control y validación dimensional de componentes tipo BUSBAR en la industria automotriz
+- [CNAS 2019](../../sources/u/uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md) — CNAS-TRL-010:2019 测量不确定度在符合性判定中的应用 (CNAS technical report)
 - [DKD Fachausschuss Messunsicherheit 2012](../../sources/p/praxisgerechte-messunsicherheit-dkd-l-13-1_dkd_2012.md) — Leitfaden DKD-L 13-1 Praxisgerechte Ermittlung der Messunsicherheit
 - [Endress+Hauser Sicherheitstechnik 2016](../../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md) — Leitfaden für Erstbemusterungen EHS (supplier guideline, 3 pp., PDF created 2016-01-13)
 - [ILAC 2019a](../../sources/d/decision-rules-statements-conformity_ilac_2019.md) — ILAC-G8:09/2019 Guidelines on Decision Rules and Statements of Conformity
@@ -110,7 +111,6 @@ These figures sit beside [measurement uncertainty](../../glossary/m.md#measureme
 - [Society of Japanese Aerospace Companies (SJAC) 2023](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md) — SJAC 9102C Kōkū uchū — shokai seihin kensa yōkyū jikō [Aerospace — First article inspection requirements], public-comment draft V3.1
 - [VDA QMC 2021](../../sources/v/vda5-measurement-test-processes_vda_2021.md) — VDA Band 5: Mess- und Prüfprozesse — Eignung, Planung und Management (Measurement and inspection processes — capability, planning and management)
 - [VDI/VDE 2617 Blatt 8:2018-10](../../sources/v/vdi-vde-2617-8-test-process-suitability-cmm_vdi_2018.md) — VDI/VDE 2617 Blatt 8:2018-10 — Genauigkeit von Koordinatenmessgeräten — Kenngrößen und deren Prüfung — Prüfprozesseignung von Messungen mit Koordinatenmessgeräten / Test …
-- [中国合格评定国家认可委员会 CNAS 2019](../../sources/u/uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md) — CNAS-TRL-010:2019 测量不确定度在符合性判定中的应用 (CNAS technical report)
 
 ## Built from
 

@@ -8,28 +8,28 @@ This folder describes those frameworks themselves, the international guides, sta
 ## In brief
 
 - The [VIM](../../glossary/i.md#international-vocabulary-of-metrology) fixes the words; the [GUM](../../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) suite fixes how uncertainty is evaluated, from a first-order formula to Monte Carlo, several outputs and model building.
-- Laboratory guides and accreditation policies turn the GUM into procedures; top-down routes take uncertainty from validation and interlaboratory data.
+- Laboratory guides and [accreditation](../../glossary/a.md#accreditation) policies turn the GUM into procedures; top-down routes take uncertainty from validation and interlaboratory data.
 - For coordinate measurement the uncertainty is [task-specific](../../glossary/t.md#task-specific-uncertainty): ISO 14253-2, the ISO 15530 series and VDI/VDE 2617 give the routes that CT inherited.
-- [Virtual experiments](../../glossary/v.md#virtual-experiment) agree with the GUM Monte Carlo method only under stated conditions.
+- [Virtual experiments](../../glossary/v.md#virtual-experiment) agree with the GUM [Monte Carlo method](../../glossary/m.md#monte-carlo-method) only under stated conditions.
 - JCGM 106 and ISO 14253-1 set the decision rules; accreditation guidance adds [guard bands](../../glossary/g.md#guard-band), risk levels and the wording of reports.
-- Gauge studies and capability ratios sit beside uncertainty budgets; how they map onto each other for complex geometry is open.
+- Gauge studies and capability ratios sit beside [uncertainty budgets](../../glossary/u.md#uncertainty-budget); how they map onto each other for complex geometry is open.
 - Traceability runs from the definition of the metre through national institutes and accredited laboratories; comparison statistics check that the links agree.
-- Detection results and learned stages have the thinnest record: one review on detection uncertainty, no open source on learned stages.
+- Detection results and learned stages have the thinnest record: one review on [detection uncertainty](../../glossary/d.md#detection-uncertainty), no open source on learned stages.
 
 ## Pages
 
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md) — the VIM, its draft fourth edition, German and national vocabularies, and words with several senses.
-- [The GUM and measurement models](gum-and-measurement-models.md) — the GUM suite, the core method, its 2026 amendment, building measurement models, NIST guides and worked examples.
-- [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md) — Monte Carlo and multivariate propagation, Bayesian methods, and what a coverage interval means.
+- [The GUM and measurement models](gum-and-measurement-models.md) — the GUM suite, the core method, its 2026 amendment, building [measurement models](../../glossary/m.md#measurement-model), NIST guides and worked examples.
+- [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md) — Monte Carlo and multivariate propagation, Bayesian methods, and what a [coverage interval](../../glossary/c.md#coverage-interval) means.
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md) — EA-4/02, UKAS M3003, ILAC-G17, the German DKD guides, and top-down evaluation from ISO 5725, ISO 21748 and QUAM.
 - [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md) — ISO 14253-2 and PUMA, the ISO 15530 series, VDI/VDE 2617, ASME B89.7, DKD-R 4-5 and research on CMM uncertainty.
-- [Simulation, virtual instruments and software validation](simulation-and-virtual-experiments.md) — simulation software requirements, virtual CMMs, virtual experiments and the GUM, and validating measurement software.
+- [Simulation, virtual instruments and software validation](simulation-and-virtual-experiments.md) — simulation software requirements, [virtual CMMs](../../glossary/v.md#virtual-cmm), virtual experiments and the GUM, and validating measurement software.
 - [Uncertainty from pixels, voxels and quantisation](discretisation-and-quantisation-uncertainty.md) — two worked examples on pixel grids, quantised digital readings, and what they mean for CT voxels.
 - [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md) — JCGM 106, the ISO 14253 parts, ASME B89.7.3.1, risks and costs, and many characteristics on one item.
 - [Statements of conformity and guard bands in practice](statements-of-conformity-in-practice.md) — ILAC-G8 and its successor, Eurachem/CITAC and EUROLAB guidance, report wording, and conformity of measuring instruments.
 - [Measurement system analysis and capability](measurement-capability-and-msa.md) — MSA, VDA 5, ISO 22514, VDI/VDE 2617-8, and ratios between uncertainty and tolerance.
-- [Traceability and the calibration hierarchy](traceability-and-calibration-hierarchy.md) — the ILAC policies, calibration and measurement capability, the metre, and dimensional traceability in practice.
-- [Comparing and combining measurement results](comparing-and-combining-results.md) — E_n, key comparisons under the CIPM MRA, model choice, inconsistent data and reconciliation.
+- [Traceability and the calibration hierarchy](traceability-and-calibration-hierarchy.md) — the ILAC policies, [calibration and measurement capability](../../glossary/c.md#calibration-and-measurement-capability), the metre, and dimensional traceability in practice.
+- [Comparing and combining measurement results](comparing-and-combining-results.md) — E_n, [key comparisons](../../glossary/k.md#key-comparison) under the [CIPM MRA](../../glossary/c.md#cipm-mra), model choice, inconsistent data and reconciliation.
 - [Uncertainty beyond measured values: detection, examination and learned stages](detection-examination-and-learned-stages.md) — nominal properties, when a test needs an uncertainty, detection uncertainty, and learned stages.
 - [National adoptions and guidance on uncertainty and conformity](national-uncertainty-and-conformity-guidance.md) — national adoptions and guidance in China, Japan, Korea, Russia, Germany, France, Italy and other countries.
 
@@ -40,7 +40,7 @@ This folder describes those frameworks themselves, the international guides, sta
 - [stage N (dimensional evaluation)](../../stages/N-dimensional-evaluation.md) — task-specific uncertainty of each evaluated characteristic, and the decision rule that turns it into accept or reject.
 - [stage H (interpolation and sampling)](../../stages/H-interpolation.md) — voxel discretisation of boundaries.
 - [stage M (multi-scan fusion)](../../stages/M-multi-scan-fusion.md) — statistics for comparing and combining results, and Bayesian prediction across stages.
-- [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — detection uncertainty and probability of detection for defects.
+- [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — detection uncertainty and [probability of detection](../../glossary/p.md#probability-of-detection) for [defects](../../glossary/d.md#defect).
 - [stage S (results data model)](../../stages/S-results-data-model.md) — statements of conformity, decision rules and uncertainties in the result record.
 - [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md) — the joint decision over all characteristics of a first article.
 

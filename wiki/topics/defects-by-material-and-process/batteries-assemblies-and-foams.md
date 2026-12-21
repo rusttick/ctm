@@ -2,13 +2,13 @@
 
 # Batteries, mechanical assemblies and foams
 
-Three subjects sit at the thin end of the research: battery electrodes, with one thorough dissertation; mechanical assemblies, with no source on their defects; and foams, with standards on cell structure only.
+Three subjects sit at the thin end of the research: battery electrodes, with one thorough dissertation; mechanical assemblies, with no source on their [defects](../../glossary/d.md#defect); and foams, with standards on cell structure only.
 This page records what exists for each, so that the gaps are visible beside the processes that are well covered.
 
 ## In brief
 
 - Calendering defects of lithium-ion electrodes fall into geometric, structural and mechanical classes in one dissertation; acceptance values are cell makers' know-how.
-- Local density variation and coating delamination in electrodes are internal features.
+- Local density variation and coating [delamination](../../glossary/d.md#delamination) in electrodes are internal features.
 - No source classifies defects of mechanical assemblies, such as missing or misplaced parts, fastener seating, gaps or interference.
 - Staking of fasteners and crimped wiring are covered by electronics workmanship standards.
 - Foams have only standards on mean cell size and open or closed cells; no foam defect taxonomy was found.
@@ -17,14 +17,14 @@ This page records what exists for each, so that the gaps are visible beside the 
 
 - A 2023 dissertation identifies and classifies defects that [calendering](../../glossary/c.md#calendering) causes in lithium-ion electrodes, coated metal foils [Günther 2023](../../sources/c/calendering-li-ion-electrode-defects_guenther_2023.md):
   - geometric: electrode waviness, edge waves at the coating border, wrinkles at the uncoated tab, camber, transverse bow;
-  - structural: local thickness and density variation, sealed surface pores, coating delamination, kinks and dents;
+  - structural: [local thickness](../../glossary/l.md#local-thickness) and density variation, sealed surface pores, coating delamination, kinks and dents;
   - mechanical: coating cracks, foil tears, electrode embrittlement.
 - The classes rest on cause and on what the observer perceives; deformations from residual stress are classed by their shape, not their mechanics.
 - Each defect pattern is described by appearance, cause and avoidance, with a sketch, following a terminology for roll and web defects.
 - The author states that quantitative acceptance values are found neither in literature nor in standards and remain cell makers' know-how.
   - A battery standard (IEEE 1725:2011) is cited only for asking for measures against wrinkling, cracking and deformation.
 - Measured descriptors include wave height and wavelength of waviness; defects irrelevant to later processing are not described.
-- A reference object of real electrode sheets with a stepped overhang was built to test CT measurement of electrode misalignment [Yao et al. 2025](../../sources/b/battery-electrode-misalignment-reference_yao_2025.md).
+- A [reference object](../../glossary/r.md#reference-object) of real electrode sheets with a stepped overhang was built to test CT measurement of electrode misalignment [Yao et al. 2025](../../sources/b/battery-electrode-misalignment-reference_yao_2025.md).
   - The mean difference between CT and the optical reference was below 12 µm (1.2 voxels) at 10 µm voxels; see [Workpiece-like reference objects and master samples](../reference-objects/workpiece-like-reference-objects.md).
 - Cell assembly beyond the electrode has no source in the research.
 
@@ -38,7 +38,7 @@ This page records what exists for each, so that the gaps are visible beside the 
   - crimps, cables and harnesses [NASA-STD-8739.4A](../../sources/n/nasa-std-87394a-crimping-cables-harnesses_nasa_2016.md);
   - rework of permanent mechanical joints; see [Adhesive bonding and joining of plastics](adhesive-bonding-and-plastics-joining.md);
   - surface discontinuities of the fasteners themselves; see [Forging, rolling and extrusion defects](forging-rolling-and-extrusion-defects.md).
-- What assembly-defect classes first article inspection programmes use is an open question.
+- What assembly-defect classes [first article inspection](../../glossary/f.md#first-article-inspection) programmes use is an open question.
 
 ## Foams
 

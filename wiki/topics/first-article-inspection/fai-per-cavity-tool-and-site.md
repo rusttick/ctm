@@ -48,7 +48,7 @@ This page collects those rules and the sample sizes the sources state.
 - The aerospace trigger list includes tooling changes, and NC program changes or translation to other media [SJAC 9102C draft](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md).
 - A German buyer requires notice of new, changed or replacement tools, tool rebuilds and major maintenance, and restart after tool failure [Endress+Hauser Sicherheitstechnik 2016](../../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md).
 - A Chinese supplier study counts mould repair among the triggers [Chen & Zhang 2026](../../sources/s/supplier-quality-fai-management_chen_2026.md).
-- Naval shipbuilding applies a first article test to an automatic welding procedure rather than to a part number [NAVSEA S9074-AQ-GIB-010/248](../../sources/w/welding-brazing-qualification-s9074-aq-gib-010-248_navsea_1995.md).
+- Naval shipbuilding applies a [first article test](../../glossary/f.md#first-article-test) to an automatic welding procedure rather than to a part number [NAVSEA S9074-AQ-GIB-010/248](../../sources/w/welding-brazing-qualification-s9074-aq-gib-010-248_navsea_1995.md).
   - Per search snippets, each weld pass is examined visually, and butt welds also by radiography or ultrasound; the text was not read.
 
 ## Per machine and build
@@ -64,17 +64,17 @@ This page collects those rules and the sample sizes the sources state.
 
 - US procurement can require the first article and production at the same facility [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md).
 - Defence spare parts: the report confirms that production will use the same process and facilities; approved units stay at the production facility until all production is accepted [DLAD Subpart 9.3](../../sources/d/dlad-subpart-9-3-first-article_dla_2024.md).
-- Change of location is a trigger in aerospace [SJAC 9102C draft](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md), a new site in Russian civil aviation [Благих 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md), and transfer to another factory in Chinese military practice [NUAA 2018](../../sources/f/first-article-qualification-procedure_nuaa_2018.md).
+- Change of location is a trigger in aerospace [SJAC 9102C draft](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md), a new site in Russian civil aviation [Blagikh 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md), and transfer to another factory in Chinese military practice [NUAA 2018](../../sources/f/first-article-qualification-procedure_nuaa_2018.md).
 - The civil-aviation authority may inspect conformity again when a manufacturer relocates [FAA Order 8120.22B](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md).
 - Relocation made up 0.33 % of submissions at one automotive buyer in the period observed [Bartík 2021](../../sources/p/ppap-process-improvement-automotive_bartik_2021.md).
 - In semiconductor fabs, [copy exactly](../../glossary/c.md#copy-exactly) freezes the process when it is transferred and ramped up, as a policy that delays changes [Terwiesch & Xu 2004](../../sources/c/copy-exactly-ramp-up-strategy_terwiesch_2004.md). Only the abstract was read.
 
 ## Sample sizes as stated
 
-- A significant production run of one hour to one shift and at least 300 parts unless agreed [Astemo Americas 2026](../../sources/s/supplier-development-manual-section-02_astemo_2026.md).
+- A [significant production run](../../glossary/s.md#significant-production-run) of one hour to one shift and at least 300 parts unless agreed [Astemo Americas 2026](../../sources/s/supplier-development-manual-section-02_astemo_2026.md).
 - At least one part per cavity; at least 3 parts for parts not made in a tool; short-term [capability](../../glossary/p.md#process-capability-index) on at least 50 parts with cmk or cpk above 1.67 for marked characteristics [Endress+Hauser Sicherheitstechnik 2016](../../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md).
 - If fewer than 30 samples can be made before production, an interim approval with a dimensional report (a secondary statement) [Cappello 2023](../../sources/i/internal-ppap-e-axle-gears_cappello_2023.md).
-- A medical process validation [Guerra 2020](../../sources/i/injection-moulding-validation-heart-valve-packaging_guerra_2020.md):
+- A medical [process validation](../../glossary/p.md#process-validation) [Guerra 2020](../../sources/i/injection-moulding-validation-heart-valve-packaging_guerra_2020.md):
   - at least 59 parts per component type under a company procedure at 5 % significance, and 8 parts per operational run;
   - three performance lots of 163 parts with 13 sampled per lot (AQL 1 %, lot size 151–280; one reject rejects the lot);
   - acceptance at Cpk and Ppk above 1.33.
@@ -86,7 +86,7 @@ This page collects those rules and the sample sizes the sources state.
 
 - How many first articles are needed is open: the aerospace rules say "one or more".
 - No aerospace source read sets a per-cavity rule.
-- How machine-to-machine differences in additive manufacturing map onto per-part-number FAI is not stated.
+- How machine-to-machine differences in [additive manufacturing](../../glossary/a.md#additive-manufacturing) map onto per-part-number FAI is not stated.
 
 ## See also
 
@@ -99,6 +99,7 @@ This page collects those rules and the sample sizes the sources state.
 
 - [Astemo Americas 2026](../../sources/s/supplier-development-manual-section-02_astemo_2026.md) — Quality Assurance Supplier Manual, Section 2 — Supplier Development (Issue 27, 2026-01-11)
 - [Bartík 2021](../../sources/p/ppap-process-improvement-automotive_bartik_2021.md) — Zefektivnění procesu PPAP v automotive společnosti
+- [Blagikh 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md) — Порядок проведения контроля первого изделия
 - [Braga et al. 2017](../../sources/r/risk-reduction-dimension-inspection-injection-molded_braga_2017.md) — Risk reduction in dimension inspection of the plastic injection-molded parts from mechatronic devices by using optical 3D measuring techniques
 - [Cappello 2023](../../sources/i/internal-ppap-e-axle-gears_cappello_2023.md) — Internal PPAP Analysis for E-axle Gears
 - [Charbauski 2020](../../sources/c/casting-sampling-process_charbauski_2020.md) — The Sampling Process
@@ -106,7 +107,7 @@ This page collects those rules and the sample sizes the sources state.
 - [Defense Logistics Agency 2024](../../sources/d/dlad-subpart-9-3-first-article_dla_2024.md) — Defense Logistics Acquisition Directive (DLAD), Subpart 9.3 — First Article Testing and Approval (change 2024-0906, effective 2024-09-06), incl
 - [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md) — EN 9102:2024 — Aerospace series — First article inspection requirements
 - [Endress+Hauser Sicherheitstechnik 2016](../../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md) — Leitfaden für Erstbemusterungen EHS (supplier guideline, 3 pp., PDF created 2016-01-13)
-- [Far subpart 9 3 first article (2026)](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
+- [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
 - [Guerra 2020](../../sources/i/injection-moulding-validation-heart-valve-packaging_guerra_2020.md) — Validation of the injection molding process to produce the primary packaging of tissue heart valves
 - [Hermans & Liu 2013](../../sources/n/new-product-development-ppap-approach_hermans_2013.md) — Quality Management in the New Product Development: a PPAP Approach
 - [Ireland 2017](../../sources/a/alternative-ppap-weapon-systems-readiness_ireland_2017.md) — Selection of an Alternative Production Part Approval Process to Improve Weapon Systems Production Readiness
@@ -121,7 +122,6 @@ This page collects those rules and the sample sizes the sources state.
 - [US Nuclear Regulatory Commission 2023](../../sources/i/ip-43004-commercial-grade-dedication_nrc_2023.md) — NRC Inspection Manual, Inspection Procedure 43004 — Inspection of Commercial-Grade Dedication Programs (change notice 2023)
 - [Witkin 1976](../../sources/t/transit-vehicle-qa-program-guidelines_witkin_1976.md) — Quality Assurance Program Guidelines for Application to and Use by Manufacturers of Rail/Guideway Vehicles, Buses, Automatic Train Control Systems, and Their Major …
 - [Živković et al. 2026](../../sources/a/am-quality-assurance-framework-defence_zivkovic_2026.md) — A quality assurance framework for metal additive manufacturing
-- [Благих 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md) — Порядок проведения контроля первого изделия
 
 ## Built from
 

@@ -2,30 +2,30 @@
 
 # Reference objects and calibration artefacts
 
-Reference objects are parts with calibrated dimensions or known features that are scanned to test, calibrate or correct a CT system: spheres on bars and plates, plates with holes, stepped cylinders, bodies with hidden pores, and many more.
+[Reference objects](../../glossary/r.md#reference-object) are parts with calibrated dimensions or known features that are scanned to test, calibrate or correct a CT system: spheres on bars and plates, plates with holes, stepped cylinders, bodies with hidden pores, and many more.
 This folder describes the objects themselves, what they are made of, how their reference values are obtained and how stable they are; the tests and workflows that use them are on other pages.
 
 ## In brief
 
-- Each family exposes one kind of error: length and scale, probing, material influence, scanner geometry, resolution, defects, or the errors of one task.
+- Each family exposes one kind of error: length and scale, probing, [material influence](../../glossary/m.md#material-influence), scanner geometry, resolution, [defects](../../glossary/d.md#defect), or the errors of one task.
 - Calibrated spheres on carbon-fibre or ceramic supports carry most length tests, because sphere centres depend little on the surface threshold.
-- Hole plates, step cylinders and multi-material cubes add the influence of the material the X-rays cross; whether they test the same errors as spheres is disputed.
-- Thin hole-grid foils, sphere bodies and multi-sphere standards calibrate scanner geometry and voxel size, some to 1e-5 or 100 nm as stated.
+- [Hole plates](../../glossary/h.md#hole-plate), [step cylinders](../../glossary/s.md#step-cylinder) and multi-material cubes add the influence of the material the X-rays cross; whether they test the same errors as spheres is disputed.
+- Thin hole-grid foils, sphere bodies and [multi-sphere standards](../../glossary/m.md#multi-sphere-standard) calibrate scanner geometry and [voxel size](../../glossary/v.md#voxel-size), some to 1e-5 or 100 nm as stated.
 - Internal features cannot be touched, so pore, fibre and multi-material artefacts are built to come apart for calibration.
-- National institutes calibrate artefacts and spheres by tactile and optical coordinate measurement and interferometry, and compare their results in key comparisons.
-- Glass ceramics shrank by fractions of a ppm a year; polymers moved by micrometres with time and humidity; carbon-fibre frames and adhesives lack data.
-- The ISO draft for CT acceptance tests was abandoned mainly over which artefacts to prescribe.
+- National institutes calibrate artefacts and spheres by tactile and optical coordinate measurement and interferometry, and compare their results in [key comparisons](../../glossary/k.md#key-comparison).
+- [Glass ceramics](../../glossary/g.md#glass-ceramic) shrank by fractions of a ppm a year; polymers moved by micrometres with time and humidity; carbon-fibre frames and adhesives lack data.
+- The ISO draft for CT [acceptance tests](../../glossary/a.md#acceptance-test) was abandoned mainly over which artefacts to prescribe.
 
 ## Pages
 
 - [Families of reference objects](reference-object-families.md) — what counts as a reference object, how the reviews group them, and designs known only through reviews.
-- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](sphere-based-length-standards.md) — single spheres, ball bars, ball plates, sphere forests and tetrahedra.
-- [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md) — hole plates and their sizing, calotte plates and cubes, step gauges.
-- [Artefacts for material influence and multi-material parts](material-influence-artefacts.md) — step cylinders, hole plates as material gauges, the multi-material hole cube, dismountable mixed-material bodies.
-- [Objects for geometry and voxel-size calibration](geometry-calibration-objects.md) — point-marker phantoms, hole-grid foils and plates, multi-sphere standards for geometry.
+- [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](sphere-based-length-standards.md) — single spheres, [ball bars](../../glossary/b.md#ball-bar), [ball plates](../../glossary/b.md#ball-plate), [sphere forests](../../glossary/s.md#sphere-forest) and tetrahedra.
+- [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md) — hole plates and their sizing, [calotte plates](../../glossary/c.md#calotte-plate) and cubes, [step gauges](../../glossary/s.md#step-gauge).
+- [Artefacts for material influence and multi-material parts](material-influence-artefacts.md) — step cylinders, hole plates as material gauges, the [multi-material hole cube](../../glossary/m.md#multi-material-hole-cube), dismountable mixed-material bodies.
+- [Objects for geometry and voxel-size calibration](geometry-calibration-objects.md) — point-marker [phantoms](../../glossary/p.md#phantom), hole-grid foils and plates, multi-sphere standards for geometry.
 - [Objects for resolution, image quality and the focal spot](resolution-and-image-quality-objects.md) — hourglass and frequency-response standards, line pairs, detectability discs, focal-spot and drift objects.
-- [Defect, porosity and fibre reference objects](defect-and-porosity-artefacts.md) — closed calottes, etched and printed pores, unfused powder, test blocks, fibre-length objects.
-- [Workpiece-like reference objects and master samples](workpiece-like-reference-objects.md) — cast and freeform standards, additive-manufacturing and battery artefacts, surface texture, master samples.
+- [Defect, porosity and fibre reference objects](defect-and-porosity-artefacts.md) — closed calottes, etched and printed pores, [unfused powder](../../glossary/u.md#unfused-powder), test blocks, fibre-length objects.
+- [Workpiece-like reference objects and master samples](workpiece-like-reference-objects.md) — cast and freeform standards, additive-manufacturing and battery artefacts, surface texture, [master samples](../../glossary/m.md#master-sample).
 - [Reference objects for high-energy CT and dense parts](high-energy-and-dense-part-artefacts.md) — gauges and test bodies for 450 kV and MeV CT and dense parts.
 - [How reference objects are calibrated](calibrating-reference-objects.md) — tactile, optical and microscopic calibration, internal features, sphere diameters, calibration services.
 - [Key comparisons of plate and step-gauge artefacts](artefact-key-comparisons.md) — national-institute comparisons of ball plates, hole plates and step gauges, and what they show about handling.
@@ -35,15 +35,15 @@ This folder describes the objects themselves, what they are made of, how their r
 
 ## How this bears on the pipeline
 
-- [stage R (calibration and verification workflows)](../../stages/R-calibration-and-verification.md) — acceptance and reverification tests, artefact calibration and interim checks all run on these objects.
+- [stage R (calibration and verification workflows)](../../stages/R-calibration-and-verification.md) — acceptance and [reverification tests](../../glossary/r.md#reverification-test), artefact calibration and [interim checks](../../glossary/i.md#interim-check) all run on these objects.
 - [stage C (geometry calibration)](../../stages/C-geometry-calibration.md) — point-marker phantoms, hole grids and multi-sphere standards give the scanner geometry.
 - [stage G (scale correction)](../../stages/G-scale-correction.md) — ball bars, ball plates and hole foils give the scale correction factor.
-- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — the artefact's calibration uncertainty enters task-specific uncertainty; calibrated workpieces serve substitution.
+- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — the artefact's calibration uncertainty enters [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty); [calibrated workpieces](../../glossary/c.md#calibrated-workpiece) serve substitution.
 - [stage I (surface determination)](../../stages/I-surface-determination.md) — probing spheres and two-sphere artefacts expose the effect of the surface threshold.
 - [stage E (volume artefact correction)](../../stages/E-volume-artefact-correction.md) — multi-material artefacts benchmark beam-hardening and multi-material corrections.
 - [stage F (noise and resolution)](../../stages/F-noise-and-resolution.md) and [stage P (data quality and limits)](../../stages/P-data-quality.md) — resolution, detectability and focal-spot objects measure what the data can resolve.
-- [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — porosity, defect and fibre artefacts check detection and sizing.
-- [stage L (registration)](../../stages/L-registration.md) and [stage M (multi-scan fusion)](../../stages/M-multi-scan-fusion.md) — fiducials and registration features link CT to reference data; hole-plate results depend on pose.
+- [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — [porosity](../../glossary/p.md#porosity), defect and fibre artefacts check detection and sizing.
+- [stage L (registration)](../../stages/L-registration.md) and [stage M (multi-scan fusion)](../../stages/M-multi-scan-fusion.md) — [fiducials](../../glossary/f.md#fiducial) and [registration](../../glossary/r.md#registration) features link CT to reference data; hole-plate results depend on pose.
 - [stage J (segmentation)](../../stages/J-segmentation.md) — multi-material artefacts test separation of materials.
 
 ## Open questions across the subject

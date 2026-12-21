@@ -65,7 +65,7 @@ CT can measure both over the whole part, but each has several definitions, and t
 ## Open-source tools
 
 - Voxel volumes: [localthickness](../software/localthickness.md) (GPL-3.0), [ITK Thickness3D](../software/itk-thickness3d.md) (Apache-2.0; skeleton-based medial thickness, algorithm text not read), [BoneJ](../software/bonej.md) (BSD-2-Clause), [PoreSpy](../software/porespy.md) (MIT).
-- Meshes: the shape diameter function in [libigl](../software/libigl.md) (MPL-2.0, copyleft part GPL-3.0).
+- Meshes: the shape diameter function in [libigl](../software/libigl.md) (MPL-2.0, [copyleft](../glossary/c.md#copyleft) part GPL-3.0).
 - Author code named in a paper, licence not checked: Process-Aware-Thickness-Analyzer.
 - No open warpage or flatness-deviation tool for CT meshes was found.
 
@@ -74,7 +74,7 @@ CT can measure both over the whole part, but each has several definitions, and t
 - An open benchmark of ray, sphere and medial-axis thickness on CT-derived data: none found.
 - An uncertainty model for CT wall thickness: none found; candidate papers (a 2025 paper on additively made hollow lattices; DGZfP and NDT.net items) were blocked.
 - The original local-thickness papers (Hildebrand & Rüegsegger 1997; Dougherty & Kunzelmann 2007) were not read.
-- Warpage on the defect side is covered under [stage O (defects, voids and fill)](O-defects-voids-fill.md).
+- Warpage on the [defect](../glossary/d.md#defect) side is covered under [stage O (defects, voids and fill)](O-defects-voids-fill.md).
 
 ## See also
 

@@ -40,6 +40,6 @@ TK 482 (Technical Committee for Standardisation 482) (2022/2023). Пояснит
 - [Glossary: E](../../glossary/e.md)
 - [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 - [Гармонизация требований к геометрической точности](geometric-accuracy-harmonisation-gost_zimina_2023.md)
-- [ГОСТ Р 2.308-2023 Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Unified system](gost-r-2-308-form-location-tolerances_rst_2023.md)
-- [ГОСТ Р 53442-2015 Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски формы, ориентации, мес](gost-r-53442-geometrical-tolerances_rst_2015.md)
+- [ГОСТ Р 2.308-2023 — Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Unified system for design documentation. Tolerances of form and location of surfaces. Rules of indication](gost-r-2-308-form-location-tolerances_rst_2023.md)
+- [ГОСТ Р 53442-2015 — Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски формы, ориентации, месторасположения и биения / GOST R 53442-2015 Basic norms of interchangeability. Geometrical …](gost-r-53442-geometrical-tolerances_rst_2015.md)
 <!-- referenced-by:end -->

@@ -188,12 +188,73 @@ def parse_record():
     return real
 
 
-CONNECT = {'Blatt', 'Band', 'Part', 'Teil', 'Std', 'R', 'RV', 'Rev.1', 'Rev.2', 'B', 'G', 'Z', 'A', 'Q', 'C', 'K', 'S', 'M', 'E', 'TR', 'TS'}
+CONNECT = {'Р', 'Blatt', 'Band', 'Part', 'Teil', 'Std', 'R', 'RV', 'Rev.1', 'Rev.2', 'B', 'G', 'Z', 'A', 'Q', 'C', 'K', 'S', 'M', 'E', 'TR', 'TS'}
 
 
 UPPER = set('iso astm ipc gb gbt jis gum nasa din vdi vde vda cmm ct xct gps jcgm cem afnor qif dcc am nrrd pmi cad fai ppap '
             'gost ecss asme iec ieee en bs nf uni une ks csn stn dkd ilac ea oiml nist ptb npl dicom diconde hdf5 step mbd '
             'pod mtf ndt nde xml json pdf rfc w3c prov oais fair swh slsa aas idta dod faa fda nrc eu us uk'.split())
+
+
+LABELS = {
+    'far-subpart-9-3-first-article_gsa_2026': 'FAR Subpart 9.3',
+    'qmsr-21cfr820_fda_2026': '21 CFR Part 820 (QMSR)',
+    'cfr21-part11-electronic-records_fda_2026': '21 CFR Part 11',
+    'cfr10-part50-appb-qa-criteria_nrc_2026': '10 CFR Part 50 Appendix B',
+    'csn-01-4401-form-position-tolerances_unm_1981': 'ČSN 01 4401',
+    'nrrd-format-definition_kindlmann_2005': 'Kindlmann, NRRD format definition',
+    'metaio-metaimage-documentation_itk_2012': 'MetaIO documentation',
+    'imagej-tiff-description-convention_rasband_2026': 'ImageJ TIFF description convention',
+    'cen-cr-13935-generic-nde-data-format_cen_2000': 'CEN CR 13935:2000',
+    'api-spec-q1-oil-gas-qms_api_2023': 'API Specification Q1',
+    'ipc-electronics-data-exchange-traceability-standards_ipc': 'IPC data-exchange standards (series)',
+    'ipc-electronics-acceptability-standards_ipc_2024': 'IPC acceptability standards (series)',
+    'nit-dicla-021-uncertainty-expression-calibration_cgcre': 'NIT-DICLA-021',
+    'chinese-national-gum-family_sac': 'Chinese GUM adoptions (series)',
+    'chinese-gps-uncertainty-decision-standards_sac': 'Chinese GPS uncertainty and decision-rule standards (series)',
+    'japanese-national-metrology-standards_jsa': 'Japanese metrology standards (series)',
+    'russian-interstate-gum-family_rst': 'Russian and interstate GUM adoptions (series)',
+    'french-afnor-uncertainty-conformity-documents_afnor': 'AFNOR uncertainty and conformity documents (series)',
+    'spanish-translations-jcgm-cem_series': 'CEM Spanish translations of JCGM documents',
+    'gb-t-ct-standards-iso-adoptions-supplement_sac_2021': 'Chinese CT standards, supplement (series)',
+    'xray-mass-attenuation-coefficients_hubbell_2004': 'Hubbell & Seltzer 2004',
+    'astm-casting-reference-radiograph-family_astm_2020': 'ASTM casting reference radiographs (series)',
+    'bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010': 'BDG P 201, P 202, P 203',
+    'bdg-p203-ct-porosity-guideline_bdg_2019': 'BDG P 203',
+    'bdg-p202-volume-deficits-castings-2d_bdg_2010': 'BDG P 202',
+    'gbt-casting-defect-classification-standards_sac': 'Chinese casting defect standards (series)',
+    'gbt-casting-radiographic-visual-defect-levels_sac': 'Chinese casting defect level standards (series)',
+    'gbt-weld-imperfection-standards_sac': 'Chinese weld imperfection standards (series)',
+    'gbt-26492-wrought-aluminium-product-defects_sac': 'GB/T 26492',
+    'gbt-other-process-defect-standards_sac': 'Chinese defect standards for other processes (series)',
+    'gost-defect-terminology-series_gost': 'GOST defect terminology standards (series)',
+    'dvs-weld-imperfection-guidance_dvs': 'DVS weld imperfection bulletins (series)',
+    'least-squares-best-fit-geometric-elements_forbes_1989': 'Forbes 1991',
+    'one-two-sided-fitting-algorithms-industrial-software_shakarji_2000': 'Shakarji c. 2000',
+    'artifact-calibration-cmm-uncertainty_takamasu_2003': 'Takamasu et al. 2003',
+    'iso-astm-am-part-qualification-data-standards_iso': 'ISO/ASTM additive manufacturing documentation standards (series)',
+}
+NONLATIN = re.compile(r'[\u0400-\u04ff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]')
+
+
+def latin_label(e, label):
+    """Citation labels are in Latin script: mixed names keep their Latin part, others use the author part of the key."""
+    if not NONLATIN.search(label):
+        return label
+    if re.match(r'^ГОСТ(?: Р)? [\d.-]+', label):
+        return label.replace('ГОСТ Р', 'GOST R').replace('ГОСТ', 'GOST')
+    stripped = re.sub(r'[^\x00-\u024f]+', '', label)
+    stripped = re.sub(r'(?<![A-Za-z])(?:[A-Z]?\.)+', '', stripped)          # initials left over from the other script
+    stripped = re.sub(r'\s+', ' ', stripped).strip(' &')
+    if re.search(r'[A-Za-z]{3}', re.sub(r'et al\.', '', stripped)):
+        return re.sub(r'^& |\s&\s(?=\d)', '', stripped)
+    parts = e.key.split('_')
+    year = re.search(r'(1[89]|20)\d\d', label)
+    author = parts[-2] if len(parts) >= 3 else parts[-1]
+    name = ' '.join(w.capitalize() for w in author.split('-'))
+    if len(author) <= 5 and '&' not in label and 'et al.' not in label and len(NONLATIN.findall(label)) >= 5:
+        name = author.upper()                                               # an organisation, keyed by its acronym
+    return name + (' et al.' if 'et al.' in label else '') + (' ' + year.group(0) if year else '')
 
 
 def designation(cite):
@@ -273,6 +334,7 @@ def build_registry():
     pages = {}
     for e in entries:
         e.label, e.title = label_title(e)
+        e.label = LABELS.get(e.key) or latin_label(e, e.label)
         if e.kind == 'software':
             e.path = os.path.join(WIKI, 'software', fname(e.label) + '.md')
         else:

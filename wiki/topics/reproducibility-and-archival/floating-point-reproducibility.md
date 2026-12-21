@@ -27,7 +27,7 @@ This page lists where such differences come from, what they did to imaging pipel
   - decimal-to-binary conversion of literals and input, partly implementation-defined in C.
 - A survey adds systems-level factors [Boldo et al. 2023](../../sources/f/floating-point-arithmetic-survey_boldo_2023.md):
   - the format of implicit intermediates is not fixed by the standard, so compiler choices such as a "preferred width" change results;
-  - languages retreated from guaranteed reproducibility when hardware was non-compliant, making strict modes an opt-in;
+  - languages retreated from guaranteed [reproducibility](../../glossary/r.md#reproducibility) when hardware was non-compliant, making strict modes an opt-in;
   - correct rounding is unique and hence portable, while libraries that are not correctly rounded give implementation-dependent results;
   - vector and GPU maths libraries are limited to simpler, less accurate algorithms;
   - blocking of sums by core count, cache size, vector width or pipeline depth makes even matrix multiplication non-portable.
@@ -43,11 +43,11 @@ This page lists where such differences come from, what they did to imaging pipel
 ## Measured effects in imaging pipelines
 
 - The same open-source volumetric image-analysis packages were run on two Linux distributions with different C-library versions, and with static and dynamic builds [Glatard et al. 2015](../../sources/r/reproducibility-analyses-across-os_glatard_2015.md).
-  - Seeds were fixed; outputs were compared by checksums, then by overlap and local difference maps.
+  - Seeds were fixed; outputs were compared by [checksums](../../glossary/c.md#checksum), then by overlap and local difference maps.
   - Differences were traced to the system maths library, whose single-precision functions change between versions.
   - Short pipelines were barely affected; differences accumulated in long ones.
   - Subcortical classification Dice coefficients were mostly above 0.9 across systems, with a minimum of 0.59; one fMRI analysis differed in about a third of subjects.
-- The authors note the mechanism transfers to any multi-stage 3D image pipeline: segmentation, registration and thickness measures on volumes.
+- The authors note the mechanism transfers to any multi-stage 3D image pipeline: [segmentation](../../glossary/s.md#segmentation), registration and thickness measures on volumes.
 - A linear registration of brain images was run on nine CPU models from two vendors [Vila et al. 2024](../../sources/h/hardware-variability-docker-guix_vila_2024.md).
   - The same packaged executable gave bitwise-identical results on equivalent micro-architectures.
   - Differences across CPUs came from the vector instruction-set generation, FMA being available with AVX2.
@@ -75,14 +75,14 @@ This page lists where such differences come from, what they did to imaging pipel
 
 ## Where this meets CT
 
-- The research overview points reproducible arithmetic at iterative reconstruction ([stage D (reconstruction)](../../stages/D-reconstruction.md)); no tomography source on it was found [overviews/P0.md](../../../overviews/P0.md).
+- The research overview points reproducible arithmetic at [iterative reconstruction](../../glossary/i.md#iterative-reconstruction) ([stage D (reconstruction)](../../stages/D-reconstruction.md)); no tomography source on it was found [overviews/P0.md](../../../overviews/P0.md).
 - Reconstruction tools with GPU-dependent results, and the stage view, are on [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md).
 - When identical bits cannot be had, results may be accepted statistically; see [Accepting a re-run](accepting-a-re-run.md).
 
 ## Gaps and open questions
 
 - Demmel and Nguyen's 2013 paper on fast reproducible summation is paywalled; the IEEE 754 clause on reproducibility was not read.
-- Monte Carlo arithmetic in its original 1997 definition was not read.
+- [Monte Carlo arithmetic](../../glossary/m.md#monte-carlo-arithmetic) in its original 1997 definition was not read.
 - GPU determinism at the hardware level, such as deterministic atomic operations, was not read.
 - Whether hardware-dependent variation should be pinned, emulated, removed by reproducible arithmetic or bounded statistically is open.
 

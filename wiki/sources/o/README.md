@@ -13,7 +13,7 @@
 - [OME-NGFF community 2025](ome-ngff-specification-0-5_ngff_2025.md) — Next-generation file format (NGFF) specifications, version 0.5 (OME-Zarr)
 - [Open Microscopy Environment 2025](ome-tiff-specification_ome_2025.md) — OME-TIFF specification, and OME data model schema 2016-06 (ome.xsd)
 - [Moore et al. 2023](ome-zarr-cloud-optimized_moore_2023.md) — OME-Zarr: a cloud-optimized bioimaging file format with international community support
-- [One two sided fitting algorithms industrial software (2000)](one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md) — Shakarji, C.M. (c. 2000; year not printed, latest reference 1998). Evaluation of one- and two-sided geometric fitting algorithms in industrial softwar
+- [Shakarji c. 2000](one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md) — Shakarji, C.M. (c. 2000; year not printed, latest reference 1998). Evaluation of one- and two-sided geometric fitting algorithms in industrial softwar
 - [Sika et al. 2020](open-atlas-defects-cast-iron_sika_2020.md) — Open Atlas of Defects as a Supporting Knowledge Base for Cast Iron Defects Analysis
 - [White et al. 2020](open-standards-flexible-manufacturing-mbe_white_2020.md) — Open Standards for Flexible Discrete Manufacturing in the Model-Based Enterprise
 - [Forbes 2006](optimized-conformance-assessment_forbes_2006.md) — Measurement uncertainty and optimized conformance assessment

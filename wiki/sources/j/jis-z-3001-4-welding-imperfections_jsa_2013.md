@@ -22,7 +22,7 @@ JIS Z 3001-4:2013 溶接用語－第4部：溶接不完全部 (Welding and allie
   inclusions (介在物); lack of fusion and incomplete penetration (融合不良・溶込不良); shape imperfections (形状不良); other imperfections (その他の不完全部); Annex JA lists deviations from ISO.
   Part of the JIS Z 3001 series (1 general, 2 welding processes, 3 brazing/soldering, 4 imperfections, 5 laser welding, 6 resistance welding).
 - **Governs:** weld imperfection terminology (Japanese).
-- **Related:** [ISO 6520-1:2007](../i/iso-6520-1-fusion-weld-imperfections_iso_2007.md); [GBT weld imperfection standards](../g/gbt-weld-imperfection-standards_sac.md) (Chinese adoption keeps the numbers); [Meißner 2011](../s/sichtpruefung-schweissverbindungen-bewertung_meissner_2011.md) (German group names).
+- **Related:** [ISO 6520-1:2007](../i/iso-6520-1-fusion-weld-imperfections_iso_2007.md); [Chinese weld imperfection standards (series)](../g/gbt-weld-imperfection-standards_sac.md) (Chinese adoption keeps the numbers); [Meißner 2011](../s/sichtpruefung-schweissverbindungen-bewertung_meissner_2011.md) (German group names).
 - **Source of information:** https://webdesk.jsa.or.jp/preview/pre_jis_z_03001_004_000_2013_j_ed10_ch.pdf (5-page preview: committee, contents, foreword, scope)
 - **Found:** 2026-11-11 JSA webdesk preview URL pattern (from P0-07 log)
 - **Importance:** documents a national divergence: number-based classification (ISO, China) vs term-definition practice (Japan).

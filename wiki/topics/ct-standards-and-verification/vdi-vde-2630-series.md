@@ -2,7 +2,7 @@
 
 # The VDI/VDE 2630 guideline series
 
-VDI/VDE 2630 is a German series of guidelines on computed tomography in dimensional measurement: terms, influencing variables and good practice, acceptance tests, and task-specific uncertainty.
+VDI/VDE 2630 is a German series of guidelines on [computed tomography](../../glossary/c.md#computed-tomography) in dimensional measurement: terms, influencing variables and good practice, [acceptance tests](../../glossary/a.md#acceptance-test), and task-specific uncertainty.
 It is the most complete set of CT measuring documents in the record and is cited abroad as the German reference; only its public previews were read.
 
 ## In brief
@@ -10,9 +10,9 @@ It is the most complete set of CT measuring documents in the record and is cited
 - The series is published by VDI/VDE-GMA and sold through DIN Media; most parts are bilingual German and English, with the German text authoritative.
 - Part 1.1 (2016) defines terms; part 1.2 (2018) describes influencing variables and gives a good practice guide; part 1.3 (2011) is the acceptance test.
 - Part 2.1 (2015) determines task-specific uncertainty and test-process suitability with calibrated workpieces; a free 2023 corrigendum holds a worked example.
-- Part 2.2 (draft 2026) sets a basic qualification for X-ray simulation software; part 2.3 (planned 2027) will test digital replicas of real measurements.
+- Part 2.2 (draft 2026) sets a [basic qualification](../../glossary/b.md#basic-qualification) for X-ray simulation software; part 2.3 (planned 2027) will test digital replicas of real measurements.
 - Part 1.4 (2010, on measurement procedure and comparability) is inactive.
-- The series sits beside the VDI/VDE 2617 series for coordinate measuring machines, and part 1.3 carries a number in both.
+- The series sits beside the VDI/VDE 2617 series for [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine), and part 1.3 carries a number in both.
 
 ## The parts
 
@@ -42,15 +42,15 @@ It is the most complete set of CT measuring documents in the record and is cited
 ## Part 1.2: influencing variables and good practice
 
 - Describes typical [influencing variables](../../glossary/i.md#influence-quantity) on dimensional CT results and classifies the dimensional tasks CT can address [VDI/VDE 2630-1.2](../../sources/v/vdi-vde-2630-1-2-influencing-variables_vdi_2018.md).
-- It covers axial CT, where the workpiece turns about a fixed axis at right angles to the beam, with X-ray tubes or [linear accelerators](../../glossary/l.md#linear-accelerator), fan beam and cone beam alike.
+- It covers axial CT, where the workpiece turns about a fixed axis at right angles to the beam, with X-ray tubes or [linear accelerators](../../glossary/l.md#linear-accelerator), [fan beam](../../glossary/f.md#fan-beam) and [cone beam](../../glossary/c.md#cone-beam) alike.
 - It describes a typical industrial CT set-up; an annex is a good practice guide for quality assurance of dimensional CT.
-- It replaces the 2010 edition after a 2016 draft. A revision project, planned for April 2028, describes it as the basis for determining CT measurement uncertainty.
+- It replaces the 2010 edition after a 2016 draft. A revision project, planned for April 2028, describes it as the basis for determining CT [measurement uncertainty](../../glossary/m.md#measurement-uncertainty).
 - The physical influences are on [X-ray physics and material limits](../xray-physics-and-material-limits/README.md); their use in budgets is on [Uncertainty (stage Q)](../../stages/Q-uncertainty.md).
 
 ## Part 1.3: the acceptance test
 
 - The same document as VDI/VDE 2617 Blatt 13; it applies DIN EN ISO 10360 to coordinate measuring machines with CT sensors [VDI/VDE 2630-1.3](../../sources/v/vdi-vde-2630-1-3-iso10360-ct-sensors_vdi_2011.md).
-- Its tests, monitoring, material influence and structural resolution annex are on [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md).
+- Its tests, monitoring, [material influence](../../glossary/m.md#material-influence) and [structural resolution](../../glossary/s.md#structural-resolution) annex are on [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md).
 - A Japanese tutorial noted in 2022 that some makers follow it [Matsuzaki 2022](../../sources/x/xct-measurement-performance_matsuzaki_2022.md).
 
 ## Part 1.4: measurement procedure and comparability
@@ -77,7 +77,7 @@ It is the most complete set of CT measuring documents in the record and is cited
 
 - A Chinese uncertainty study cites the series as the German reference while no international CT standard was published [Song & Zhang 2023](../../sources/c/ct-defect-size-uncertainty_song_2023.md).
 - Polish authors applied the part 1.3 parameters to a laboratory CT [Kowaluk & Ratajczyk 2015](../../sources/c/ct-accuracy-test-gauges_kowaluk_2015.md), and another group applied it uniformly to four systems [Zwanenburg et al. 2022](../../sources/p/performance-testing-dimensional-xct-systems_zwanenburg_2022.md).
-- No DAkkS or DKD accreditation guidance specific to CT was found; see [National CT standards and practice](national-ct-standards.md).
+- No DAkkS or DKD [accreditation](../../glossary/a.md#accreditation) guidance specific to CT was found; see [National CT standards and practice](national-ct-standards.md).
 
 ## Gaps and open questions
 

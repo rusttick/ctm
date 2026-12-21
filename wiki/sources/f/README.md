@@ -3,15 +3,15 @@
 
 # Sources: f
 
-- [张文斌 & 辛明超 2024](fai-aviation-electromechanical-equipment_zhang_2024.md) — 谈航空机电设备的首件鉴定
+- [Zhang 2024](fai-aviation-electromechanical-equipment_zhang_2024.md) — 谈航空机电设备的首件鉴定
 - [Pascu et al. 2018](fai-composite-parts-railway_pascu_2018.md) — Aspects about the Quality Control at First Article Inspection (FAI) for Parts Obtained by Materials Composites
 - [Rusu et al. 2019](fai-in-production-activity_rusu_2019.md) — FAI First Article Inspection in production activity
-- [Благих 2017](fai-procedure-civil-aviation_blagikh_2017.md) — Порядок проведения контроля первого изделия
+- [Blagikh 2017](fai-procedure-civil-aviation_blagikh_2017.md) — Порядок проведения контроля первого изделия
 - [Wilkinson et al. 2016](fair-guiding-principles_wilkinson_2016.md) — The FAIR Guiding Principles for scientific data management and stewardship
 - [Barker et al. 2022](fair-principles-research-software_barker_2022.md) — Introducing the FAIR Principles for research software
 - [Dorst et al. 2023](fair-traceable-data-sets-case-study_dorst_2023.md) — A case study on providing FAIR and metrologically traceable data sets
 - [Kuselman et al. 2021](false-decision-risks-multicomponent-iupac-citac_kuselman_2020.md) — IUPAC/CITAC Guide: Evaluation of risks of false decisions in conformity assessment of a multicomponent material or object due to measurement uncertain
-- [Far subpart 9 3 first article (2026)](far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval 
+- [FAR Subpart 9.3](far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval 
 - [Zhou et al. 2016](fast-global-registration_zhou_2016.md) — Fast Global Registration
 - [Dahl & Dahl 2023](fast-local-thickness_dahl_2023.md) — Fast Local Thickness
 - [Barill et al. 2018](fast-winding-numbers-soups-clouds_barill_2018.md) — Fast Winding Numbers for Soups and Clouds
@@ -37,11 +37,11 @@
 - [Leblanc et al. 2026](focal-spot-shape-tungsten-sphere_leblanc_2026.md) — Focal spot shape estimation of computed X-ray radiography devices using multiple regions of interest on a single image of a tungsten sphere
 - [Ewert et al. 2022b](focal-spot-standard-drafts-nanoxspot_ewert_2022.md) — EMPIR-Projekt NanoXSpot: Neue Normentwürfe für die Brennfleckmessung an Röntgenröhren im Makro-, Mikro- und Nanometerbereich für Hersteller und Anwend
 - [Ewert et al. 2021](focal-spot-structured-targets_ewert_2021.md) — Schnelle Messung und tomographische Rekonstruktion von Brennflecken < 5 µm durch Aufnahmen strukturierter Prüfkörper
-- [高増潔 Takamasu et al. 2003](form-deviation-uncertainty-feature-metrology_takamasu_2003.md) — 形体計測における不確かさの見積り（第2報）円形体の計測における形状偏差の寄与
+- [Takamasu et al. 2003b](form-deviation-uncertainty-feature-metrology_takamasu_2003.md) — 形体計測における不確かさの見積り（第2報）円形体の計測における形状偏差の寄与
 - [Ballu et al. 2015](formal-language-geospelling_ballu_2015.md) — Formal Language for GeoSpelling
 - [Library of Congress 2025a](format-sustainability-factors_loc_2026.md) — Sustainability of Digital Formats: Planning for Library of Congress Collections — Sustainability Factors (web page, last updated 2025-02-14)
 - [Quinn 2026](fractography-ceramics-glasses_quinn_2026.md) — NIST Recommended Practice Guide: Fractography of Ceramics and Glasses, 4th edition
-- [French AFNOR uncertainty conformity documents](french-afnor-uncertainty-conformity-documents_afnor.md) — French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitude de mesu
+- [AFNOR uncertainty and conformity documents (series)](french-afnor-uncertainty-conformity-documents_afnor.md) — French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitude de mesu
 - [Malka et al. 2025](functional-package-reproducible-scale_malka_2025.md) — Does Functional Package Management Enable Reproducible Builds at Scale? Yes
 - [Dolstra 2006](functional-software-deployment-model_dolstra_2006.md) — The Purely Functional Software Deployment Model
 - [Berglund et al. 2020](functional-tolerancing-surface-texture-review_berglund_2020.md) — Functional tolerancing of surface texture – a review of existing methods

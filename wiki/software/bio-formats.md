@@ -19,7 +19,7 @@ Java library (Open Microscopy Environment) that reads and writes many microscopy
 - **Packaging:** Maven Central, Fiji, conda packages (not re-checked)
 - **Reproducibility:** tagged releases; format coverage changes between versions
 - **Input and output formats:** hundreds of formats; for CT: TIFF stacks, ImageJ TIFF, OME-TIFF, DICOM, NRRD, MetaImage and others (list not enumerated here)
-- **Algorithms:** none (format I/O). Corpus: [Open Microscopy Environment 2025](../sources/o/ome-tiff-specification_ome_2025.md), [Imagej tiff description convention (2026)](../sources/i/imagej-tiff-description-convention_rasband_2026.md), [Ferreira & Rasband 2012](../sources/i/imagej-user-guide_ferreira_2012.md) (P0-04).
+- **Algorithms:** none (format I/O). Corpus: [Open Microscopy Environment 2025](../sources/o/ome-tiff-specification_ome_2025.md), [ImageJ TIFF description convention](../sources/i/imagej-tiff-description-convention_rasband_2026.md), [Ferreira & Rasband 2012](../sources/i/imagej-user-guide_ferreira_2012.md) (P0-04).
 - **Training data:** none
 - **Pipeline stages:** I/O for D2–D3 volumes opened in Fiji
 - **Stated constraints:** licence differs by component (GPL-2.0 vs BSD-style) as recorded above

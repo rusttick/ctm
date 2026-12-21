@@ -2,15 +2,15 @@
 
 # Statements of conformity and guard bands in practice
 
-Accreditation guidance turns the decision-rule framework into rules that a laboratory agrees with its customer and names in its report, with [guard bands](../../glossary/g.md#guard-band) set from the expanded uncertainty or from a target risk.
-Legal metrology and the GPS equipment standards apply the same ideas to a related question: does a measuring instrument meet its [maximum permissible error](../../glossary/m.md#maximum-permissible-error)?
+[Accreditation](../../glossary/a.md#accreditation) guidance turns the decision-rule framework into rules that a laboratory agrees with its customer and names in its report, with [guard bands](../../glossary/g.md#guard-band) set from the expanded uncertainty or from a target risk.
+[Legal metrology](../../glossary/l.md#legal-metrology) and the GPS equipment standards apply the same ideas to a related question: does a measuring instrument meet its [maximum permissible error](../../glossary/m.md#maximum-permissible-error)?
 
 ## In brief
 
 - ILAC-G8 (2019) requires the [decision rule](../../glossary/d.md#decision-rule) to be agreed with the customer, documented with its risk and named in the report; it was reissued unchanged in 2026 as Global ACI-TECH-1-002.
 - It describes [simple acceptance](../../glossary/s.md#simple-acceptance), binary statements with a guard band, and [non-binary statements](../../glossary/n.md#non-binary-statement-of-conformity) (pass, conditional pass, conditional fail, fail).
 - Simple acceptance carries up to 50 % [probability of false accept](../../glossary/p.md#probability-of-false-accept) at the limit; a guard band equal to U lowers it to about 2.5 % in the normal case.
-- The Eurachem/CITAC guide lists what a rule must contain and gives guard bands as multiples of the standard uncertainty.
+- The Eurachem/CITAC guide lists what a rule must contain and gives guard bands as multiples of the [standard uncertainty](../../glossary/s.md#standard-uncertainty).
 - A EUROLAB report writes the rules as closed-form Gaussian tests from consumer's and supplier's risk.
 - OIML G 19 sets a [maximum permissible uncertainty](../../glossary/m.md#maximum-permissible-uncertainty) for testing instruments, usually one third or one fifth of the MPE.
 - ISO 14253-5 and ISO/TS 23165 set the [test value uncertainty](../../glossary/t.md#test-value-uncertainty) for verifying instruments; ISO 14978 sets how their characteristics and MPEs are specified.
@@ -26,7 +26,7 @@ Legal metrology and the GPS equipment standards apply the same ideas to a relate
   - non-binary statements with pass, conditional pass, conditional fail and fail;
   - guard bands as multiples of U or from a target probability of false accept;
   - the [test uncertainty ratio](../../glossary/t.md#test-uncertainty-ratio) TUR = TL/U;
-  - specific against global risk, and guard bands fixed by a regulator.
+  - specific against [global risk](../../glossary/g.md#global-risk), and guard bands fixed by a regulator.
 - The expanded uncertainty is taken with k = 2, about 95 %.
 - In 2026 the role of ILAC passed to the Global Accreditation Cooperation (Global ACI), which reissued the text without substantive change as Global ACI-TECH-1-002 (G) [Global ACI-TECH-1-002](../../sources/d/decision-rules-global-aci-tech-1-002-czech_cia_2026.md).
   - The record read the Czech translation, whose notes correct two cross-references of the original.
@@ -37,7 +37,7 @@ Legal metrology and the GPS equipment standards apply the same ideas to a relate
 - A technical note restates the reporting duties: the report names the specification and the decision rule, and the statement says which results it covers and which specifications are met [Čop 2023](../../sources/s/statements-conformity-laboratories_cop_2023.md).
   - Citing ILAC-G8 and a normal distribution, it gives up to 50 % probability of false accept at the limit under simple acceptance, and up to 2.5 % with a guard band w = U.
 - These duties come from ISO/IEC 17025:2017 clause 7.8 [ISO/IEC 17025:2017](../../sources/i/iso-iec-17025_iso_2017.md); report content in full is on [Reports of laboratories and inspection bodies](../report-formats/laboratory-and-inspection-body-reports.md).
-- A German expert report shows a machine-readable form for a calibration certificate: tolerance limits and acceptance limits carried separately, a text decision rule, and pass or fail per point [DKD-E 6-1](../../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md). See [Uncertainty in reports and result formats](../report-formats/uncertainty-in-report-formats.md).
+- A German expert report shows a [machine-readable](../../glossary/m.md#machine-readable) form for a [calibration certificate](../../glossary/c.md#calibration-certificate): tolerance limits and acceptance limits carried separately, a text decision rule, and pass or fail per point [DKD-E 6-1](../../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md). See [Uncertainty in reports and result formats](../report-formats/uncertainty-in-report-formats.md).
 
 ## The Eurachem/CITAC compliance guide
 
@@ -56,19 +56,19 @@ Legal metrology and the GPS equipment standards apply the same ideas to a relate
 
 ## The EUROLAB technical report
 
-- EUROLAB TR 1/2017 frames a conformity decision as a hypothesis test, with supplier's risk α (type I) and consumer's risk β (type II), and a cost view [EUROLAB TR 1/2017](../../sources/d/decision-rules-conformity-eurolab-tr1_eurolab_2017.md).
-- Its steps: measurand, estimate, u(y) and U, tolerance limits, [acceptance and rejection zones](../../glossary/a.md#acceptance-limit) with guard band, decision rule.
+- EUROLAB TR 1/2017 frames a conformity decision as a hypothesis test, with supplier's risk α (type I) and [consumer's risk](../../glossary/c.md#consumers-risk) β (type II), and a cost view [EUROLAB TR 1/2017](../../sources/d/decision-rules-conformity-eurolab-tr1_eurolab_2017.md).
+- Its steps: [measurand](../../glossary/m.md#measurand), estimate, u(y) and U, tolerance limits, [acceptance and rejection zones](../../glossary/a.md#acceptance-limit) with guard band, decision rule.
 - Closed-form Gaussian rules:
   - one limit, no guard band: accept if the [conformance probability](../../glossary/c.md#conformance-probability) is at least 1 − α;
   - one limit with guard band G = T ∓ u(y)·Φ⁻¹(1 − α), and the common shortcut G = T ∓ U95;
-  - two-sided tolerance intervals with and without guard bands.
+  - two-sided [tolerance intervals](../../glossary/t.md#tolerance-interval) with and without guard bands.
 - It recommends guard bands when the uncertainty is fixed, and a per-result probability test when it varies between results.
-- Stated limits: Gaussian distribution of the measurand, and specific risk only, without a prior from the process.
+- Stated limits: Gaussian distribution of the measurand, and [specific risk](../../glossary/s.md#specific-risk) only, without a prior from the process.
 - The record notes that some worked examples have numbers that differ between text and formula, for example a lower limit stated as 20 kN but 22 used in the calculation.
 
 ## Conformity of measuring instruments
 
-- OIML G 19:2017 guides legal-metrology committees on bringing uncertainty into decisions on instruments in type evaluation and verification [OIML G 19](../../sources/m/measurement-uncertainty-conformity-legal-metrology_oiml_2017.md).
+- OIML G 19:2017 guides legal-metrology committees on bringing uncertainty into decisions on instruments in [type evaluation](../../glossary/t.md#type-evaluation) and verification [OIML G 19](../../sources/m/measurement-uncertainty-conformity-legal-metrology_oiml_2017.md).
   - The question is whether an instrument's error of indication lies within its MPE.
   - It covers error against uncertainty, probability of conformity, specific risks, guarded acceptance and shared risk, and decisions that do not use uncertainty explicitly.
   - It defines MPU = f·MPE, with f usually 1/3 or 1/5; 1/f is the test uncertainty ratio.
@@ -78,7 +78,7 @@ Legal metrology and the GPS equipment standards apply the same ideas to a relate
 - ISO 14253-5:2015 sets how to evaluate the uncertainty of test values when indicating instruments are verified against their MPEs, for use with a decision rule [ISO 14253-5:2015](../../sources/i/iso-14253-5-uncertainty-verification-testing_iso_2015.md).
   - The record notes its relevance to CMM and CT performance tests of the ISO 10360 type.
 - ISO/TS 23165:2006 sets the test uncertainty of the CMM acceptance and [reverification test](../../glossary/r.md#reverification-test) [ISO/TS 23165:2006](../../sources/i/iso-ts-23165-cmm-test-uncertainty_iso_2006.md).
-  - Only contributors of the test itself enter; the CMM errors being tested (probing error, error of indication) do not.
+  - Only contributors of the test itself enter; the CMM errors being tested ([probing error](../../glossary/p.md#probing-error), error of indication) do not.
   - The tester carries the test uncertainty, following the ISO 14253-1 principle.
   - CT verification standards follow it; see [CT standards and performance verification](../ct-standards-and-verification/README.md).
 - ISO 14978:2018 sets the concepts for GPS measuring equipment [ISO 14978:2018](../../sources/i/iso-14978-gps-measuring-equipment_iso_2018.md).

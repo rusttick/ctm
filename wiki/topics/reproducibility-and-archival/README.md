@@ -7,42 +7,42 @@ This topic gathers the concepts, models and standards behind that aim: what "rep
 
 ## In brief
 
-- "Reproducible" has a measurement sense (precision under stated conditions) and several computing senses, two of which swap the words reproducibility and replicability.
-- Re-running a program years later needs its source code, its build environment and the same arithmetic; each can drift, and container images alone do not guarantee a rebuild.
+- "Reproducible" has a measurement sense (precision under stated conditions) and several computing senses, two of which swap the words [reproducibility](../../glossary/r.md#reproducibility) and [replicability](../../glossary/r.md#replicability).
+- Re-running a program years later needs its source code, its [build environment](../../glossary/b.md#build-environment) and the same arithmetic; each can drift, and [container images](../../glossary/c.md#container-image) alone do not guarantee a rebuild.
 - Floating-point results change with processor, GPU, compiler and library; reproducible arithmetic exists at a cost, otherwise a re-run must be accepted by explained differences or statistical tests.
-- GPUs and learned components add their own non-determinism, and GPUs are hard to emulate later.
-- Provenance models (W3C PROV, workflow-run packages, build attestations) record what ran, on what, by whom; intrinsic identifiers name source code by its own hash.
+- GPUs and learned components add their own [non-determinism](../../glossary/n.md#non-determinism), and GPUs are hard to emulate later.
+- [Provenance](../../glossary/p.md#provenance) models (W3C PROV, workflow-run packages, build attestations) record what ran, on what, by whom; [intrinsic identifiers](../../glossary/i.md#intrinsic-identifier) name source code by its own hash.
 - Archives follow the OAIS reference model; audits and certifications judge their trustworthiness; PREMIS, BagIt and OCFL describe, package and check the bits.
-- Format assessments, migration and emulation keep content usable; regulated-records rules ask that all processing stay reconstructable and records readable for the retention period.
+- Format assessments, migration and [emulation](../../glossary/e.md#emulation) keep content usable; regulated-records rules ask that all processing stay reconstructable and records readable for the [retention period](../../glossary/r.md#retention-period).
 - No source in any language addresses archiving CT projections or volumes, or reproducing CT software specifically.
 
 ## Pages
 
-- [Repeatability, reproducibility and replicability](reproducibility-terminology.md) — repeatability, reproducibility and replicability in metrology and in computing, with the five properties of a research program.
-- [Reproducible builds](reproducible-builds.md) — bit-for-bit identical builds: definition, causes of failure, rates, accountable builds, graded equivalence and bootstrapping.
-- [Build environments, package managers and containers](build-environments-and-containers.md) — functional package managers, lock files and pinning, container rebuild studies, and the constraints seen in the recorded CT tools.
-- [Floating-point results across platforms](floating-point-reproducibility.md) — why the same code gives different numbers on other platforms, and reproducible summation and solvers.
+- [Repeatability, reproducibility and replicability](reproducibility-terminology.md) — [repeatability](../../glossary/r.md#repeatability), reproducibility and replicability in metrology and in computing, with the five properties of a research program.
+- [Reproducible builds](reproducible-builds.md) — bit-for-bit identical builds: definition, causes of failure, rates, [accountable builds](../../glossary/a.md#accountable-build), graded equivalence and bootstrapping.
+- [Build environments, package managers and containers](build-environments-and-containers.md) — [functional package managers](../../glossary/f.md#functional-package-manager), [lock files](../../glossary/l.md#lock-file) and pinning, container rebuild studies, and the constraints seen in the recorded CT tools.
+- [Floating-point results across platforms](floating-point-reproducibility.md) — why the same code gives different numbers on other platforms, and [reproducible summation](../../glossary/r.md#reproducible-summation) and solvers.
 - [Accepting a re-run](accepting-a-re-run.md) — the four criteria in use, with ensemble consistency tests and voxel-wise stability tests.
 - [Non-determinism in GPUs and learned components](gpu-and-machine-learning-non-determinism.md) — sources of irreproducibility in learned components and GPUs, the cost of determinism, and GPU-dependent CT tools.
 - [Provenance models](provenance-models.md) — the W3C PROV family and why- and where-provenance.
 - [Workflow provenance and research objects](workflow-provenance-and-research-objects.md) — provenance levels, RO-Crate run profiles, and joining laboratory and computational records.
-- [Software supply-chain attestation](supply-chain-attestation.md) — in-toto, SLSA build provenance and source-history authentication.
-- [Archiving and identifying source code](software-source-archival.md) — a universal source archive, intrinsic identifiers (SWHID) and link rot.
-- [The OAIS reference model](oais-reference-model.md) — the OAIS model, information packages, preservation objectives and packages in practice.
+- [Software supply-chain attestation](supply-chain-attestation.md) — in-toto, SLSA [build provenance](../../glossary/b.md#build-provenance) and source-history authentication.
+- [Archiving and identifying source code](software-source-archival.md) — a universal source archive, intrinsic identifiers (SWHID) and [link rot](../../glossary/l.md#link-rot).
+- [The OAIS reference model](oais-reference-model.md) — the OAIS model, information packages, [preservation objectives](../../glossary/p.md#preservation-objective) and packages in practice.
 - [Trustworthy repositories and their certification](trustworthy-repositories.md) — audit criteria, certification bodies, CoreTrustSeal, German and Brazilian criteria, electronic-archiving systems.
 - [Preservation metadata, packaging and fixity](preservation-metadata-packaging-and-fixity.md) — PREMIS, BagIt, OCFL, bit preservation and preservation levels.
 - [Assessing file formats for archiving](archival-format-assessment.md) — sustainability factors, national format policies, and assessments of CAD, point-cloud, image, compressed and report formats.
 - [Migration, emulation and virtualisation](migration-and-emulation.md) — migration types, the case for and against emulation, virtualisation and legacy software.
 - [FAIR principles for data, software and measurements](fair-for-data-and-software.md) — FAIR principles for data, for research software, and for traceable measurement data.
-- [Archiving quality and measurement records](quality-and-measurement-record-archiving.md) — data-integrity rules, archive and backup, true copies, records management and measurement-software identification.
-- [Keeping the evidential value of archived records](evidential-value-over-time.md) — re-time-stamping, evidence records, and evidence inside national archival packages.
+- [Archiving quality and measurement records](quality-and-measurement-record-archiving.md) — data-integrity rules, archive and backup, true copies, [records management](../../glossary/r.md#records-management) and measurement-software identification.
+- [Keeping the evidential value of archived records](evidential-value-over-time.md) — re-time-stamping, [evidence records](../../glossary/e.md#evidence-record), and evidence inside national archival packages.
 
 ## How this bears on the pipeline
 
-- [stage S (results data model)](../../stages/S-results-data-model.md) — the result record: provenance, preservation metadata, packaging, integrity, retention and evidential value. Its own sub-page is [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md).
-- [stage D (reconstruction)](../../stages/D-reconstruction.md) — reproducible arithmetic is pointed at iterative reconstruction; several reconstruction tools have GPU-dependent results. See [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md).
+- [stage S (results data model)](../../stages/S-results-data-model.md) — the result record: provenance, [preservation metadata](../../glossary/p.md#preservation-metadata), packaging, integrity, retention and [evidential value](../../glossary/e.md#evidential-value). Its own sub-page is [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md).
+- [stage D (reconstruction)](../../stages/D-reconstruction.md) — reproducible arithmetic is pointed at [iterative reconstruction](../../glossary/i.md#iterative-reconstruction); several reconstruction tools have GPU-dependent results. See [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md).
 - [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — numerical variability is listed as a contributor to uncertainty; statistical acceptance of a re-run bears on it.
-- [stage J (segmentation)](../../stages/J-segmentation.md) and [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — learned segmentation and detection carry the non-determinism of training and GPUs.
+- [stage J (segmentation)](../../stages/J-segmentation.md) and [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — learned [segmentation](../../glossary/s.md#segmentation) and detection carry the non-determinism of training and GPUs.
 - [stage L (registration)](../../stages/L-registration.md) — a registration step changed with the CPU's instruction set in one study.
 - [stage K (surface representation)](../../stages/K-surface-representation.md) and [D4 (surface mesh or point cloud)](../../data-levels/D4-surface-mesh.md) — archival assessments of point-cloud and mesh formats (PLY, E57, LAS).
 - Every stage — each tool needs its source, build environment and identifiers kept so that the stage can be run again.
@@ -52,7 +52,7 @@ This topic gathers the concepts, models and standards behind that aim: what "rep
 - Which criterion applies to a re-run inspection: bit-for-bit identity, accountable differences, graded equivalence, or statistical consistency.
 - Whether hardware-dependent variation (FMA and AVX2, GPU model, auto-tuned primitives) is to be pinned, emulated, removed by reproducible arithmetic, or bounded statistically.
 - How OAIS preservation objectives relate to re-running an inspection with an archived environment and archived source.
-- How regulatory "dynamic record" and "reconstruction of all processing" expectations map onto CT volumes, analysis parameters and software identifiers.
+- How regulatory "[dynamic record](../../glossary/d.md#dynamic-record)" and "reconstruction of all processing" expectations map onto CT volumes, analysis parameters and software identifiers.
 - How PROV, PREMIS events, RO-Crate run profiles, SLSA and in-toto attestations and experimental provenance combine for one inspection run.
 - How intrinsic identifiers (SWHIDs, content hashes, store paths) and extrinsic ones (DOIs, contextual qualifiers) are combined in one record.
 - How CT projections and volumes should be archived, and what lossy-compression error is acceptable for measurement data: no source in any language.

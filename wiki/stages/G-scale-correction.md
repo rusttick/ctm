@@ -14,7 +14,7 @@ Previous: [stage F (noise and resolution)](F-noise-and-resolution.md) · Next: [
 - Rescaling removes the length-proportional error but not the distortions a wrong geometry leaves.
 - The scale can be measured without a CT scan, from two [radiographs](../glossary/p.md#projection) of a calibrated [hole-grid standard](../glossary/h.md#hole-grid-standard).
 - The scale drifts with tube warm-up, over a series of scans, and over months.
-- No open code was found for scale correction at any data level.
+- No open code was found for scale correction at any [data level](../glossary/d.md#data-level).
 
 ## What is possible at each data level
 
@@ -72,7 +72,7 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
   - The grid is a 50 µm Invar foil with a [coefficient of thermal expansion](../glossary/c.md#coefficient-of-thermal-expansion) below 1e-6 /K.
   - Stated limits: the detector's spectrum-dependent penetration depth, [form errors](../glossary/f.md#form-error) at about 100× magnification, and the need for a precise rotary axis.
 - Another method measures a calibrated 19 mm steel ball in projections at several table positions and fits voxel size as a linear function of position [Yang et al. 2013](../sources/v/voxel-size-automatic-calibration-cbct_yang_2013.md).
-  - Against a coordinate measuring machine, four dimensions of a phantom deviated by 0.14–0.42 %. Linearity was assumed; the method was not assessed for [traceability](../glossary/m.md#metrological-traceability).
+  - Against a coordinate measuring machine, four dimensions of a [phantom](../glossary/p.md#phantom) deviated by 0.14–0.42 %. Linearity was assumed; the method was not assessed for [traceability](../glossary/m.md#metrological-traceability).
 
 ### Drift and temperature
 
@@ -101,10 +101,10 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
 
 ## Gaps and open questions
 
-- No open paper compares scale-correction strategies when only a reconstructed volume and a calibrated voxel size are delivered.
+- No open paper compares scale-correction strategies when only a [reconstructed volume](../glossary/r.md#reconstructed-volume) and a calibrated voxel size are delivered.
 - No paper on scale correction of [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md) meshes.
 - Which spacing counts as "the calibrated voxel size" when the system has rescaled the grid.
-- Not read (walled or blocked): voxel-size correction with a reference workpiece (Lifton); small-field voxel calibration (Zemek); grid methods (Illemann); a multi-sphere standard.
+- Not read (walled or blocked): voxel-size correction with a reference workpiece (Lifton); small-field voxel calibration (Zemek); grid methods (Illemann); a [multi-sphere standard](../glossary/m.md#multi-sphere-standard).
 - Also not read: focal-spot source tracking; tube target displacement with temperature; flat-panel geometry correction.
 - A national institute's good-practice guide on CT was not fetched (its host reserves AI use).
 - The search ran in English only; scale correction was not judged saturated.

@@ -3,7 +3,7 @@
 # Simulation-based uncertainty
 
 A simulation route evaluates [measurement uncertainty](../glossary/m.md#measurement-uncertainty) by repeating the measurement in a computer many times, each time with the scanner's uncertain inputs drawn from their distributions, and looking at the spread of the results.
-For CT this needs a model of the scan and the uncertainties of its inputs, so most of these methods start from projections and a described scanner geometry.
+For CT this needs a model of the scan and the uncertainties of its inputs, so most of these methods start from [projections](../glossary/p.md#projection) and a described scanner geometry.
 
 ## In brief
 
@@ -12,14 +12,14 @@ For CT this needs a model of the scan and the uncertainties of its inputs, so mo
 - [Bayesian reconstruction](../glossary/b.md#bayesian-reconstruction) gives a spread per [voxel](../glossary/v.md#voxel) directly, at a high memory cost.
 - German guideline drafts set tests for simulation software and for the [digital replica](../glossary/d.md#digital-twin) of a specific scanner before simulation may be used for uncertainty.
 - Simulation also isolates single physical effects: on one hole plate, gain correction and focal-spot blur caused the largest deviations.
-- No open program for task-specific uncertainty by virtual CT was found.
+- No open program for [task-specific uncertainty](../glossary/t.md#task-specific-uncertainty) by virtual CT was found.
 
 ## Framework
 
 - GUM Supplement 1 (JCGM 101) propagates whole distributions by Monte Carlo [GUM Supplement 1 (JCGM 101)](../sources/g/gum-supplement1-monte-carlo_jcgm_2008.md).
-  - It gives rules for assigning input distributions, the number of trials, an adaptive stopping rule and coverage intervals.
+  - It gives rules for assigning input distributions, the number of trials, an adaptive stopping rule and [coverage intervals](../glossary/c.md#coverage-interval).
   - It also validates the [law of propagation of uncertainty](../glossary/l.md#law-of-propagation-of-uncertainty) against the Monte Carlo result. It handles one output; Supplement 2 handles several [GUM Supplement 2 (JCGM 102)](../sources/g/gum-supplement2-multivariate_jcgm_2011.md).
-- ISO/TS 15530-4 sets requirements for simulation software that evaluates task-specific uncertainty on coordinate measuring machines, and ways to test it [ISO/TS 15530-4:2008](../sources/i/iso-ts-15530-4-simulation_iso_2008.md).
+- ISO/TS 15530-4 sets requirements for simulation software that evaluates task-specific uncertainty on [coordinate measuring machines](../glossary/c.md#coordinate-measuring-machine), and ways to test it [ISO/TS 15530-4:2008](../sources/i/iso-ts-15530-4-simulation_iso_2008.md).
   The record notes that this [virtual CMM](../glossary/v.md#virtual-cmm) idea is transferred to virtual CT.
 - A virtual experiment plus Monte Carlo is consistent with Supplement 1 only under specific assumptions on model structure and data variance; in general it is not [Wübbeler et al. 2022](../sources/g/gum-compliant-virtual-experiments_wubbeler_2022.md).
   Only the abstract of this paper was read.
@@ -33,7 +33,7 @@ Details on what they output per voxel are on [Reconstruction uncertainty and rep
 
 - Monte Carlo reconstruction draws the geometry parameters (source, axis, detector position and tilt) for each trial and reconstructs the same projections again [Ferrucci et al. 2021](../sources/m/monte-carlo-reconstruction-uncertainty-ct_ferrucci_2021.md).
   - The grey-value distribution per voxel is reduced to a central, a lower and an upper volume; [surface determination](../glossary/s.md#surface-determination) and a length measurement on each give an interval.
-  - Simulated only: a 10 mm cube and a 50 mm impeller, monochromatic, without scatter or noise; 50 trials, limited by storage.
+  - Simulated only: a 10 mm cube and a 50 mm impeller, [monochromatic](../glossary/m.md#monochromatic), without scatter or noise; 50 trials, limited by storage.
   - For the tilted cube the intervals agreed with full scan simulation to about 0.01 mm (for example about 9.98 to 10.02 mm).
   - Only geometry is varied; scatter and detector-correction uncertainty are sketched as an extension.
 - A surrogate model projects CAD surface points with the nominal geometry and back-projects them with a misaligned one, giving the edge shift caused by each geometry error [Ametova et al. 2018](../sources/g/geometry-misalignment-uncertainty-model-ct_ametova_2018.md).
@@ -41,7 +41,7 @@ Details on what they output per voxel are on [Reconstruction uncertainty and rep
   - Predicted errors agreed with simulated and real scans of a sphere object (as attributed); other parameters and objects are future work.
 - [Variational Bayesian](../glossary/v.md#variational-bayes) reconstruction returns the posterior mean and a variance per voxel together with the volume [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md).
   - Memory limits the variance to a small region of interest; the author states the estimate needs improvement and real-data use remains to be done.
-- [Markov chain Monte Carlo](../glossary/m.md#markov-chain-monte-carlo) reconstruction gave length intervals on real scans of a step gauge block and a manifold part; it includes reconstruction noise only [Khoeiniha et al. 2025](../sources/b/bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md).
+- [Markov chain Monte Carlo](../glossary/m.md#markov-chain-monte-carlo) reconstruction gave length intervals on real scans of a step [gauge block](../glossary/g.md#gauge-block) and a manifold part; it includes reconstruction noise only [Khoeiniha et al. 2025](../sources/b/bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md).
 
 ### How many trials
 
@@ -50,8 +50,8 @@ Details on what they output per voxel are on [Reconstruction uncertainty and rep
 
 ## Qualifying the simulation
 
-- The draft VDI/VDE 2630-2.2 sets a "basic qualification" for radiographic simulation software [VDI/VDE 2630-2.2 (draft)](../sources/v/vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md).
-  - Its tests include a free beam, a hole foil, an edge, a double-wire bridge, a step wedge and one 3D test.
+- The draft VDI/VDE 2630-2.2 sets a "[basic qualification](../glossary/b.md#basic-qualification)" for radiographic simulation software [VDI/VDE 2630-2.2 (draft)](../sources/v/vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md).
+  - Its tests include a free beam, a hole foil, an edge, a double-wire bridge, a [step wedge](../glossary/s.md#step-wedge) and one 3D test.
   - Passing it is stated as a precondition for simulation-based task-specific uncertainty.
 - A planned part 2.3 is to test whether a digital replica of a specific CT measurement gives results compatible with the real one [VDI/VDE 2630-2.3 (project)](../sources/v/vdi-vde-2630-2-3-digital-twin-project_vdi.md).
 - A research project builds a toolbox to characterise a real scanner (geometry, detector unsharpness, [focal spot](../glossary/f.md#focal-spot)) and to build and test its digital replica [Reuter et al. 2023](../sources/c/ctsimu2-realistic-simulation_reuter_2023.md).
@@ -62,7 +62,7 @@ Details on what they output per voxel are on [Reconstruction uncertainty and rep
 - Real and simulated scans of a calibrated aluminium [hole plate](../glossary/h.md#hole-plate) with 56 holes were compared, switching one physical effect on at a time [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
   - Largest deviations: gain correction about 0.018 mm, focal-spot blur about 0.016 mm, detector [transfer function](../glossary/m.md#modulation-transfer-function) about 0.010 mm, noise about 0.008 mm.
   - Conditions: 110 kV, 20.5 µm voxels; [beam hardening](../glossary/b.md#beam-hardening) and [scatter](../glossary/s.md#scatter) were not in the set.
-- Image noise alone was varied on a simulated test body with 52 measurands, 20 repeat simulations per level [Reuter et al. 2021](../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
+- Image noise alone was varied on a simulated test body with 52 [measurands](../glossary/m.md#measurand), 20 repeat simulations per level [Reuter et al. 2021](../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
   - As the [signal-to-noise ratio](../glossary/s.md#signal-to-noise-ratio) fell, form deviations grew in mean, while sizes and distances mainly grew in spread.
   - The simulation was idealised: monochromatic, without scatter or blur.
 - Treating an image as pixels or voxels adds its own uncertainty; one example gives boundary pixels a rectangular ±1/2-pixel uncertainty and computes the area uncertainty from a fitted boundary [Caebergs & Cox 2021](../sources/p/pixel-voxel-uncertainty-emue_caebergs_2021.md).
@@ -70,8 +70,8 @@ Details on what they output per voxel are on [Reconstruction uncertainty and rep
 
 ## Open-source tools
 
-- Simulation back ends recorded: [gVXR](../software/gvxr.md) (BSD-3-Clause, from package metadata; no photon scatter), [GATE / OpenGATE](../software/gate-opengate.md) (LGPL-3.0) on [Geant4](../software/geant4.md) (Geant4 Software License 1.0, a custom licence).
-- [CTSimU toolbox](../software/ctsimu-toolbox.md) (Apache-2.0) holds evaluation scripts for the qualification tests and a twin test.
+- Simulation back ends recorded: [gVXR](../software/gvxr.md) (BSD-3-Clause, from package [metadata](../glossary/m.md#metadata); no photon scatter), [GATE / OpenGATE](../software/gate-opengate.md) (LGPL-3.0) on [Geant4](../software/geant4.md) (Geant4 Software License 1.0, a custom licence).
+- [CTSimU toolbox](../software/ctsimu-toolbox.md) (Apache-2.0) holds evaluation scripts for the [qualification tests](../glossary/q.md#qualification-test) and a twin test.
 - Not found as open code: a virtual CT or virtual coordinate-measuring-machine program for task-specific uncertainty (one known program sits behind a login), and the variance-producing reconstructions.
 
 ## Gaps and open questions

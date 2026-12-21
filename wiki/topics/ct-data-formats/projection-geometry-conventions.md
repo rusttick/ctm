@@ -9,7 +9,7 @@ Tools and formats write this down in four different ways, with different frames,
 
 - The shortest description of a circular scan is a few numbers: detector size and pixel size, two distances and the list of angles.
 - A middle form gives named parameters per projection (RTK: nine; TIGRE: every parameter except volume and detector size).
-- The [vector geometry](../../glossary/v.md#vector-geometry) form gives source, detector centre and two detector axes per projection: 12 numbers that express any tilt, shift or [trajectory](../../glossary/t.md#trajectory).
+- The [vector geometry](../../glossary/v.md#vector-geometry) form gives source, detector centre and two detector axes per projection: 12 numbers that [express](../../glossary/e.md#express) any tilt, shift or [trajectory](../../glossary/t.md#trajectory).
 - A [projection matrix](../../glossary/p.md#projection-matrix) per view (3×4) is a fourth form; it can be converted exactly into vectors, but not its absolute scale.
 - Frames, angle orders and detector origins differ between tools; no container standard requires cone-beam distances or per-projection vectors.
 - How the geometry is measured is [stage C (geometry calibration)](../../stages/C-geometry-calibration.md); this page covers how it is written down.
@@ -20,8 +20,8 @@ Tools and formats write this down in four different ways, with different frames,
   - detector pixel count, detector pixel size, [source-to-rotation-centre](../../glossary/s.md#source-to-object-distance) and rotation-centre-to-detector distances, and the projection angles;
   - the detector is assumed perpendicular to, and centred on, the line from source to rotation centre.
   - This form cannot express non-circular trajectories or [detector tilt](../../glossary/d.md#detector-tilt) and shift without interpolating the projections, which the authors say introduces inaccuracies.
-- The tomography minimum in NeXus (NXtomo) has per-frame rotation angles and the pixel position of the rotation axis, but no cone-beam distances [NXtomo definition](../../sources/n/nxtomo-application-definition_niac_2026.md).
-- Data Exchange stores the angles of projections, dark and flat fields, with optional per-angle shifts [De Carlo et al. 2014](../../sources/s/scientific-data-exchange-hdf5_decarlo_2014.md).
+- The tomography minimum in NeXus ([NXtomo](../../glossary/n.md#nxtomo)) has per-frame rotation angles and the pixel position of the rotation axis, but no cone-beam distances [NXtomo definition](../../sources/n/nxtomo-application-definition_niac_2026.md).
+- [Data Exchange](../../glossary/d.md#data-exchange) stores the angles of projections, dark and flat fields, with optional per-angle shifts [De Carlo et al. 2014](../../sources/s/scientific-data-exchange-hdf5_decarlo_2014.md).
 - DICOM's X-ray 3D acquisition records scan arc, start angle, angle increment and the detector field-of-view offset [DICOM PS3](../../sources/d/dicom-ps3_nema_2026.md).
 - An open reconstruction library holds an acquisition geometry (beam type, detector, angles, positions and directions of source, detector and rotation axis) and a separate image geometry for the volume [Jørgensen et al. 2021a](../../sources/c/core-imaging-library-part1_jorgensen_2021.md).
   - It notes that the rotation axis can rarely be aligned perfectly with the detector, and supports a [centre of rotation](../../glossary/c.md#centre-of-rotation) offset and tilted-axis [laminography](../../glossary/l.md#laminography).
@@ -69,7 +69,7 @@ Tools and formats write this down in four different ways, with different frames,
 
 - RTK: fixed frame from IEC 61217 with the isocentre at the origin; the detector origin is at (0,0) of its own frame [RTK Consortium 2026](../../sources/r/rtk-3d-circular-geometry_rtk_2026.md).
 - TIGRE: Euler ZYZ angles; detector uv origin at the bottom-left [Biguri et al. 2025](../../sources/t/tigre-v3-iterative-toolbox_biguri_2025.md).
-- CTSimU: right-handed world frame; the image origin at the top-left; RAW data in row-first order [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md).
+- CTSimU: right-handed world frame; the image origin at the top-left; [RAW data](../../glossary/r.md#raw-data) in row-first order [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md).
 - NeXus: component poses as ordered chains of translations and rotations [NeXus base classes](../../sources/n/nexus-base-classes_niac_2026.md).
 - DICOM: a patient-based frame [DICOM PS3](../../sources/d/dicom-ps3_nema_2026.md).
 
@@ -77,7 +77,7 @@ Tools and formats write this down in four different ways, with different frames,
 
 - Geometry in a file may be nominal (from motor positions) or corrected; the walnut data set gives both [Der Sarkissian et al. 2019](../../sources/c/cone-beam-ct-walnut-data-collection_dersarkissian_2019.md).
 - A 2D data set states that its distances are motor readings, not independently calibrated [Kiss et al. 2023](../../sources/0-9/2detect-ct-dataset-machine-learning_kiss_2023.md).
-- The lab_CT schema records stage positions with drift and shift [lab_CT schema](../../sources/l/lab-ct-metadata-schema_kit_2024.md).
+- The lab_CT [schema](../../glossary/s.md#schema) records stage positions with drift and shift [lab_CT schema](../../sources/l/lab-ct-metadata-schema_kit_2024.md).
 
 ## Open-source tools
 
@@ -86,7 +86,7 @@ Tools and formats write this down in four different ways, with different frames,
 - [TIGRE](../../software/tigre.md) (BSD-3-Clause; the README asks for citation): per-projection parameters.
 - [RTK](../../software/rtk.md) (Apache-2.0): nine-parameter geometry and XML files.
 - [CIL](../../software/cil.md) (Apache-2.0): acquisition and image geometries, with ASTRA and TIGRE back-ends.
-- [CTSimU toolbox](../../software/ctsimu-toolbox.md) (Apache-2.0): reads and writes CTSimU scenario and metadata files.
+- [CTSimU toolbox](../../software/ctsimu-toolbox.md) (Apache-2.0): reads and writes CTSimU scenario and [metadata](../../glossary/m.md#metadata) files.
 
 ## Gaps and open questions
 

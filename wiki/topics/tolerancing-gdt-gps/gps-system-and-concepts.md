@@ -16,7 +16,7 @@ Its concepts (features, operations, operators, characteristics) are the vocabula
 
 ## The committee and the size of the system
 
-- ISO/TC 213 was formed in 1996 by merging ISO/TC 3 (limits and fits), ISO/TC 10/SC 5 (drawing and geometrical tolerancing) and ISO/TC 57 (surface texture) [高増潔 Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md).
+- ISO/TC 213 was formed in 1996 by merging ISO/TC 3 (limits and fits), ISO/TC 10/SC 5 (drawing and geometrical tolerancing) and ISO/TC 57 (surface texture) [Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md).
 - The Polish standards committee gives the background: national practices of the late 1980s in Germany, France, the UK, Japan and the USA had become trade barriers [Polski Komitet Normalizacyjny 2022](../../sources/p/pkn-kt48-business-plan_pkn_2022.md).
   - It counts over 150 committee documents in about 20 years, more than 20 in preparation, and 26 participating and 27 observer members.
 - A Spanish comparison states that the committee was set up to bring specification and verification together, and that ISO GPS has more than 100 standards, each narrow [Iglesias & Cazzola Duarte 2026](../../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md).
@@ -31,7 +31,7 @@ Its concepts (features, operations, operators, characteristics) are the vocabula
   - It classes standards as fundamental, general or complementary. A process-specific standard such as the castings standard calls itself complementary [ISO 8062-3:2023](../../sources/i/iso-8062-3-castings-general-tolerances_iso_2023.md).
   - GPS (ISO/TC 213) and technical product documentation (ISO/TC 10) together form "technical product specifications".
   - It replaced the 1995 technical report known as the GPS Masterplan.
-- A CIRP review lists the nine geometrical properties of the matrix: size, distance, form, orientation, location, run-out, profile texture, areal texture and surface imperfections [Morse et al. 2018b](../../sources/t/tolerancing-managing-uncertainty_morse_2018.md).
+- A CIRP review lists the nine geometrical properties of the matrix: size, distance, form, orientation, location, run-out, profile texture, areal texture and [surface imperfections](../../glossary/s.md#surface-imperfection) [Morse et al. 2018b](../../sources/t/tolerancing-managing-uncertainty_morse_2018.md).
 
 ## Fundamental principles
 
@@ -42,7 +42,7 @@ Its concepts (features, operations, operators, characteristics) are the vocabula
   - invocation, [independency](../../glossary/i.md#independency-principle) and default [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md);
   - invocation, independency, duality, operators and partition [Zupan & Kunc 2024](../../sources/i/iso-gps-principles-rules-overview_zupan_2024.md).
 - [Invocation principle](../../glossary/i.md#invocation-principle): citing any ISO GPS standard on a drawing invokes the whole system, unless a regional, national or company standard is named [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md).
-- Independency: by default a size tolerance, checked as a two-point size, does not limit form [平野重雄 Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md) [高増潔 Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md).
+- Independency: by default a size tolerance, checked as a [two-point size](../../glossary/t.md#two-point-size), does not limit form [Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md) [Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md).
   Its contrast with the American default is on [Size tolerances and the envelope question](size-tolerancing-and-envelope.md).
 - [Duality principle](../../glossary/d.md#duality-principle): verification mirrors specification [Maltauro & Morse 2023](../../sources/g/geometric-verification-specifications_maltauro_2023.md).
 
@@ -73,13 +73,13 @@ Its concepts (features, operations, operators, characteristics) are the vocabula
 - GeoSpelling sorts characteristics into five families [Ballu et al. 2015](../../sources/f/formal-language-geospelling_ballu_2015.md):
   - intrinsic characteristics of one feature;
   - situation characteristics between ideal and ideal, ideal and limited, ideal and non-ideal, and non-ideal and non-ideal features;
-  - they use minimum, maximum, mean or quadratic signed distances, with a sign convention by material side.
+  - they use minimum, maximum, mean or quadratic [signed distances](../../glossary/s.md#signed-distance), with a sign convention by material side.
 
 ## Gaps and open questions
 
 - None of the fundamental standards (ISO 8015, 14638, 17450-1 to -4, 22432, 25378) was read in full; several previews did not download.
 - ISO 1101 states that detailed partitioning rules and a default filter are not yet defined in GPS standards [ISO 1101:2017](../../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md).
-- A tutorial notes that point-cloud measurement (optical and laser scanning) is pushing verification standards forward [Zupan & Kunc 2024](../../sources/i/iso-gps-principles-rules-overview_zupan_2024.md); the research holds no GPS standard written for CT point clouds.
+- A tutorial notes that point-cloud measurement (optical and laser scanning) is pushing verification standards forward [Zupan & Kunc 2024](../../sources/i/iso-gps-principles-rules-overview_zupan_2024.md); the research holds no GPS standard written for CT [point clouds](../../glossary/p.md#point-cloud).
 
 ## See also
 
@@ -92,6 +92,7 @@ Its concepts (features, operations, operators, characteristics) are the vocabula
 ## Sources
 
 - [Ballu et al. 2015](../../sources/f/formal-language-geospelling_ballu_2015.md) — Formal Language for GeoSpelling
+- [Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md) — 間違いが多数散見されるサイズ公差の教育方法を考える
 - [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md) — Język specyfikacji geometrii wyrobów – tajemniczy i nieznany czy drugi język ojczysty każdego inżyniera? Mechanik 93(7):18–23
 - [Iglesias & Cazzola Duarte 2026](../../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md) — Estudio comparado de los paradigmas de GD&T y GPS&V [Comparative study of the GD&T and GPS&V paradigms]
 - [ISO 1101:2017](../../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md) — ISO 1101:2017 — Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, location and run-out
@@ -108,10 +109,9 @@ Its concepts (features, operations, operators, characteristics) are the vocabula
 - [Morse et al. 2018a](../../sources/r/recent-iso-tolerancing-standards-digitization_morse_2018.md) — A Brief Analysis of Recent ISO Tolerancing Standards and Their Potential Impact on Digitization of Manufacturing
 - [Morse et al. 2018b](../../sources/t/tolerancing-managing-uncertainty_morse_2018.md) — Tolerancing: Managing uncertainty from conceptual design to final product
 - [Polski Komitet Normalizacyjny 2022](../../sources/p/pkn-kt48-business-plan_pkn_2022.md) — Plan działania KT 48 (wersja 3, 2022-02-16)
+- [Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md) — 製品の幾何特性仕様（GPS）の国際標準化の動向
 - [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md) — Technical product documentation using ISO GPS – ASME GD&T standards
 - [Zupan & Kunc 2024](../../sources/i/iso-gps-principles-rules-overview_zupan_2024.md) — Overview of Principles and Rules of Geometrical Product Specifications According to the Current ISO Standards
-- [平野重雄 Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md) — 間違いが多数散見されるサイズ公差の教育方法を考える
-- [高増潔 Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md) — 製品の幾何特性仕様（GPS）の国際標準化の動向
 
 ## Built from
 

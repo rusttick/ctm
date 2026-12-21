@@ -25,10 +25,10 @@ Which size is meant, and whether the [envelope requirement](../../glossary/e.md#
   - a between symbol for fixed restricted portions;
   - separate specifications when the upper and lower limits use different operators;
   - "rank-order size" renamed "statistical size" (see [Statistical and population tolerancing](statistical-tolerancing.md)).
-- The research lists the ISO size modifiers LP, LS, GG, GX, GN, GC, CC, CA, CV, SX, SN, SA, SM, SD, SR, SQ, ACS and SCS; only ACS, SCS and SR were visible in the preview read.
+- The research lists the ISO size [modifiers](../../glossary/m.md#modifier) LP, LS, GG, GX, GN, GC, CC, CA, CV, SX, SN, SA, SM, SD, SR, SQ, ACS and SCS; only ACS, SCS and SR were visible in the preview read.
 - ISO 14405-3:2016 does the same for angular sizes; its scope text was not exposed [ISO 14405-3:2016](../../sources/i/iso-14405-3-angular-sizes_iso_2016.md).
 - A tutorial review stresses that ISO needs Ⓔ written explicitly, because the envelope is not implicit [Zupan & Kunc 2024](../../sources/i/iso-gps-principles-rules-overview_zupan_2024.md).
-- ISO 286 (limits and fits) sits beside these standards; Korea and Japan list national adoptions of it [KS A ISO 1101](../../sources/k/ks-a-iso-1101-geometrical-tolerancing_kats_2021.md) [平野重雄 Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md).
+- ISO 286 (limits and fits) sits beside these standards; Korea and Japan list national adoptions of it [KS A ISO 1101](../../sources/k/ks-a-iso-1101-geometrical-tolerancing_kats_2021.md) [Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md).
 
 ## Envelope or independency
 
@@ -36,17 +36,17 @@ Which size is meant, and whether the [envelope requirement](../../glossary/e.md#
 - ISO's default is independency; ASME's is Rule #1 [Humienny & Zdrojewski 2023](../../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md):
   - to reproduce Rule #1 in ISO needs GN (minimum circumscribed) with LS (spherical local size);
   - identical-looking ± callouts mean two-point size in ISO;
-  - in ASME a straightness tolerance on the axis cancels Rule #1.
+  - in ASME a [straightness](../../glossary/s.md#straightness) tolerance on the axis cancels Rule #1.
 - A 2014 paper states that ASME rests on the envelope principle and ISO on both principles [Lemu 2014](../../sources/g/geometric-tolerance-information-intelligent-manufacturing_lemu_2014.md).
 - A textbook shows envelope checking by a two-point measurement plus a perfect-form gauge [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md).
-- Japanese drafting educators restate the three ideas, which they say the ISO source text mixes up [平野重雄 Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md):
+- Japanese drafting educators restate the three ideas, which they say the ISO source text mixes up [Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md):
   - the default two-point size does not control form;
   - Taylor's rule (from a 1971 ISO recommendation) is for go/no-go gauging;
   - Ⓔ is equivalent to zero straightness of the axis at maximum material.
-- In "old JIS" and old ISO practice the size tolerance also limited geometrical deviations [高増潔 Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md).
+- In "old JIS" and old ISO practice the size tolerance also limited geometrical deviations [Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md).
   - The author says the old rule made large parts unmanufacturable or costly, and could not be checked with one instrument.
   - The article explains size as a two-point measurement giving a set of values, and a geometrical tolerance as a zone.
-- In 1984 the envelope principle was explained to Japanese readers but was not yet in JIS; size was normally judged by two-point measurement [吉本勇 Yoshimoto 1984](../../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md).
+- In 1984 the envelope principle was explained to Japanese readers but was not yet in JIS; size was normally judged by two-point measurement [Yoshimoto 1984](../../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md).
 - The German rule DIN 7167 made the envelope the default without any drawing mark, on drawings that do not cite ISO 8015 or its German predecessor [DIN 7167:1987-01](../../sources/d/din-7167-envelope-requirement-without-indication_din_1987.md).
   - It is withdrawn; its applicability rule comes from a search summary. See [Legacy editions on old drawings](legacy-tolerancing-editions.md).
 - ASME's own size definitions in Y14.5.1 rest on a sweeping ball; two non-mandatory local-size definitions were added in 2019 [ASME Y14.5.1-2019](../../sources/a/asme-y14-5-1-mathematical-definition_asme_2019.md).
@@ -55,29 +55,29 @@ Which size is meant, and whether the [envelope requirement](../../glossary/e.md#
 
 - ISO 14405-2:2018 explains the ambiguity when ± tolerances, individual or general, control steps, distances, radii and the like, and shows geometrical specifications instead [ISO 14405-2:2018](../../sources/i/iso-14405-2-dimensions-other-than-size_iso_2018.md).
 - ± is unambiguous only for internal and external linear and angular sizes [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md).
-- A Japanese tutorial says ± should not locate hole centres or virtual points [鈴木伸哉 Suzuki & 小池忠男 Koike 2018](../../sources/m/mmr-explanation_suzuki_2018.md).
-- A review of a Japanese drawing standard lists four ways to locate a hole centre [平野重雄 Hirano et al. 2020](../../sources/r/revised-jis-b0001-2019-review_hirano_2020.md):
+- A Japanese tutorial says ± should not locate hole centres or virtual points [Suzuki & Koike 2018](../../sources/m/mmr-explanation_suzuki_2018.md).
+- A review of a Japanese drawing standard lists four ways to locate a hole centre [Hirano et al. 2020](../../sources/r/revised-jis-b0001-2019-review_hirano_2020.md):
   - a [general tolerance](../../glossary/g.md#general-tolerance);
   - ± on the location dimension;
-  - ± plus a position tolerance, a double specification the authors call contradictory;
+  - ± plus a [position tolerance](../../glossary/p.md#position-tolerance), a double specification the authors call contradictory;
   - a [theoretically exact dimension](../../glossary/t.md#theoretically-exact-dimension) plus a position tolerance, where only the position tolerance sets the zone.
 - Broad ± tolerancing of step dimensions in an aluminium-profile product standard gives no unique CMM verification [Humienny & Błaszczyk 2021](../../sources/a/aluminium-extruded-profiles-tolerances-iso-gps_humienny_2021.md); see [Tolerancing specific to manufacturing processes](process-specific-tolerancing.md).
 
 ## Words: size and dimension
 
-- The Japanese adoption of ISO 14405-1 (JIS B 0420-1:2016) introduced サイズ公差, "size tolerance", applied only to [features of size](../../glossary/f.md#feature-of-size) [鈴木伸哉 Suzuki & 小池忠男 Koike 2018](../../sources/m/mmr-explanation_suzuki_2018.md) [JIS B 0021:1998](../../sources/j/jis-b-0021-geometrical-tolerancing_jisc_1998.md).
-- Educators criticise the translation [平野重雄 Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md):
+- The Japanese adoption of ISO 14405-1 (JIS B 0420-1:2016) introduced サイズ公差, "size tolerance", applied only to [features of size](../../glossary/f.md#feature-of-size) [Suzuki & Koike 2018](../../sources/m/mmr-explanation_suzuki_2018.md) [JIS B 0021:1998](../../sources/j/jis-b-0021-geometrical-tolerancing_jisc_1998.md).
+- Educators criticise the translation [Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md):
   - replacing 寸法 ("dimension") with サイズ conflicts with the national drafting vocabulary, where サイズ is a set of dimensions;
-  - 公差域 was renamed サイズ許容区間 ("size tolerance interval");
-  - industry absorbs the size standards into company standards, so the defects matter mostly in teaching.
+  - 公差域 was renamed サイズ許容区間 ("size [tolerance interval](../../glossary/t.md#tolerance-interval)");
+  - industry absorbs the size standards into company standards, so the [defects](../../glossary/d.md#defect) matter mostly in teaching.
 
 ## Local size questioned
 
 - A French paper of 1995 argues that standard tolerancing inherits the semantics of hand gauges [Pairel 1995a](../../sources/n/new-semantics-standardized-tolerancing_pairel_1995.md):
   - local size is ambiguous, undefined in the standards, possibly unmeasurable (a shaft with a flat), infinite in number and ill-suited to CMMs;
   - it proposes a single association rule for every feature instead (see [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md)).
-- A Chinese paper notes that ISO two-point local size is ambiguous on some features and replaces it by geometrical tolerances where two-point measurement is impossible [徐旭松 Xu et al. 2017](../../sources/l/local-size-functional-tolerancing-asme-iso_xu_2017.md). Only summaries were read.
-- A Russian school defines two sizes for every feature [Глухов В.И. Glukhov & Варепо Л.Г. Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md):
+- A Chinese paper notes that ISO two-point local size is ambiguous on some features and replaces it by geometrical tolerances where two-point measurement is impossible [Xu et al. 2017](../../sources/l/local-size-functional-tolerancing-asme-iso_xu_2017.md). Only summaries were read.
+- A Russian school defines two sizes for every feature [Glukhov & Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md):
   - the maximum-material size, from the mating ideal feature outside the material;
   - the minimum-material size, the extreme two-point distance;
   - it argues that form deviations take 20–60 % of the size tolerance.
@@ -85,7 +85,7 @@ Which size is meant, and whether the [envelope requirement](../../glossary/e.md#
 ## Gaps and open questions
 
 - The full list and definitions of ISO size modifiers were not seen; the Chinese counterpart of ISO 14405-1 was not verified.
-- How a CT point cloud should be sampled for a two-point or statistical size is not addressed by the standards read here; see [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md).
+- How a CT [point cloud](../../glossary/p.md#point-cloud) should be sampled for a two-point or statistical size is not addressed by the standards read here; see [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md).
 
 ## See also
 
@@ -98,6 +98,9 @@ Which size is meant, and whether the [envelope requirement](../../glossary/e.md#
 - [ASME Y14.5.1-2019](../../sources/a/asme-y14-5-1-mathematical-definition_asme_2019.md) — ASME Y14.5.1-2019 — Mathematical Definition of Dimensioning and Tolerancing Principles
 - [DIN 7167:1987-01](../../sources/d/din-7167-envelope-requirement-without-indication_din_1987.md) — DIN 7167:1987-01 — Zusammenhang zwischen Maß-, Form- und Parallelitätstoleranzen; Hüllbedingung ohne Zeichnungseintragung (Relationship between tolerances of size, form …
 - [Feng & Hopp 1991b](../../sources/r/review-tolerancing-theories-inspection-algorithms_feng_1991.md) — A Review of Current Geometric Tolerancing Theories and Inspection Data Analysis Algorithms
+- [Glukhov & Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
+- [Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md) — 間違いが多数散見されるサイズ公差の教育方法を考える
+- [Hirano et al. 2020](../../sources/r/revised-jis-b0001-2019-review_hirano_2020.md) — 設計・製図教育に及ぼす改正JIS B 0001:2019を俯瞰する
 - [Humienny & Błaszczyk 2021](../../sources/a/aluminium-extruded-profiles-tolerances-iso-gps_humienny_2021.md) — Tolerances for aluminium alloy-extruded profiles according to EN 755-9 and EN 12020-2 versus definitions of tolerances according to the ISO GPS system
 - [Humienny & Zdrojewski 2023](../../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md) — ISO GPS and ASME GD&T standards – differences and similarities in definitions of measurands
 - [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md) — Język specyfikacji geometrii wyrobów – tajemniczy i nieznany czy drugi język ojczysty każdego inżyniera? Mechanik 93(7):18–23
@@ -108,15 +111,12 @@ Which size is meant, and whether the [envelope requirement](../../glossary/e.md#
 - [KS A ISO 1101](../../sources/k/ks-a-iso-1101-geometrical-tolerancing_kats_2021.md) — KS A ISO 1101 — 제품의 형상 명세(GPS) — 기하 공차 — 형상, 자세, 위치 및 흔들림 공차 / Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, …
 - [Lemu 2014](../../sources/g/geometric-tolerance-information-intelligent-manufacturing_lemu_2014.md) — Current status and challenges of using geometric tolerance information in intelligent manufacturing systems
 - [Pairel 1995a](../../sources/n/new-semantics-standardized-tolerancing_pairel_1995.md) — Proposition d'une nouvelle sémantique pour le tolérancement normalisé — principe de son contrôle sur machine à mesurer tridimensionnelle / Proposition of a new semantics …
+- [Suzuki & Koike 2018](../../sources/m/mmr-explanation_suzuki_2018.md) — 最大実体公差方式 解説（前編）―機械製図のⓂとは何か？―
+- [Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md) — 製品の幾何特性仕様（GPS）の国際標準化の動向
 - [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md) — Technical product documentation using ISO GPS – ASME GD&T standards
+- [Xu et al. 2017](../../sources/l/local-size-functional-tolerancing-asme-iso_xu_2017.md) — 局部尺寸在功能公差设计中的应用和替代标注研究
+- [Yoshimoto 1984](../../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md) — 幾何公差とその検証. 精密機械 (J. Japan Soc. Precision Eng.) 50(2):430–434. doi:10.2493/jjspe1933.50.430
 - [Zupan & Kunc 2024](../../sources/i/iso-gps-principles-rules-overview_zupan_2024.md) — Overview of Principles and Rules of Geometrical Product Specifications According to the Current ISO Standards
-- [Глухов В.И. Glukhov & Варепо Л.Г. Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
-- [吉本勇 Yoshimoto 1984](../../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md) — 幾何公差とその検証. 精密機械 (J. Japan Soc. Precision Eng.) 50(2):430–434. doi:10.2493/jjspe1933.50.430
-- [平野重雄 Hirano et al. 2019](../../sources/s/size-tolerance-teaching-errors_hirano_2019.md) — 間違いが多数散見されるサイズ公差の教育方法を考える
-- [平野重雄 Hirano et al. 2020](../../sources/r/revised-jis-b0001-2019-review_hirano_2020.md) — 設計・製図教育に及ぼす改正JIS B 0001:2019を俯瞰する
-- [徐旭松 Xu et al. 2017](../../sources/l/local-size-functional-tolerancing-asme-iso_xu_2017.md) — 局部尺寸在功能公差设计中的应用和替代标注研究
-- [鈴木伸哉 Suzuki & 小池忠男 Koike 2018](../../sources/m/mmr-explanation_suzuki_2018.md) — 最大実体公差方式 解説（前編）―機械製図のⓂとは何か？―
-- [高増潔 Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md) — 製品の幾何特性仕様（GPS）の国際標準化の動向
 
 ## Built from
 

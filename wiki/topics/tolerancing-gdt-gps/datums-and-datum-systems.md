@@ -9,19 +9,19 @@ The standards say how a datum is specified, the literature shows that the fittin
 
 - ISO 5459:2024 sets how datums and datum systems are specified; how they are verified is outside its scope.
 - Its 2024 edition extends datums to all classes of surfaces and adds an annex on association and one on building a datum coordinate system.
-- ASME Y14.5-2018 frames datums by [degrees of freedom](../../glossary/d.md#degrees-of-freedom); Y14.5.1 makes a constrained least-squares fit the default datum.
+- ASME Y14.5-2018 frames datums by [degrees of freedom](../../glossary/d.md#degrees-of-freedom); Y14.5.1 makes a constrained [least-squares fit](../../glossary/l.md#least-squares-fit) the default datum.
 - One comparison reports that the fitting criterion moves feature positions by about the form error of the datum features.
-- Data models of datum systems exist (EXPRESS, point–line–plane construction); a Russian school argues for coordinate systems as the base of all characteristics.
+- Data models of datum systems exist ([EXPRESS](../../glossary/e.md#express), point–line–plane construction); a Russian school argues for coordinate systems as the base of all characteristics.
 - Older national practice differs: implicit datums, common datums on a shared axis and missing association criteria.
 
 ## The standards
 
 - ISO 5459:2024 (third edition) gives terms, rules and method for indicating and understanding datums and datum systems [ISO 5459:2024](../../sources/i/iso-5459-datums-datum-systems_iso_2024.md):
-  - it defines the [specification operator](../../glossary/s.md#specification-operator) for establishing a datum; the verification operator, physical or mathematical, is out of scope;
+  - it defines the [specification operator](../../glossary/s.md#specification-operator) for establishing a datum; the [verification operator](../../glossary/v.md#verification-operator), physical or mathematical, is out of scope;
   - maximum and least material requirements on datums are left to ISO 2692;
   - the 2024 edition extends datums beyond planes, cylinders and spheres to all classes of surfaces, with an annex of surface and invariance classes;
   - new symbols: single and moveable [datum target](../../glossary/d.md#datum) indicators, restricted datum feature, situation-feature indication, datum coordinate system indicator;
-  - new modifiers [SV], [SF] and [SFxx], and a clause on default, special and drawing-default operators for datums;
+  - new [modifiers](../../glossary/m.md#modifier) [SV], [SF] and [SFxx], and a clause on default, special and drawing-default operators for datums;
   - new annexes on association for datums (normative), on building a datum coordinate system (normative), on filter symbols and nesting index, and on filtration of nominally planar datum features (normative).
   - Only the preview was read.
 - ASME Y14.5-2018 reworked datum references and degrees of freedom [ASME Y14.5-2018](../../sources/a/asme-y14-5-dimensioning-tolerancing_asme_2018.md).
@@ -31,14 +31,14 @@ The standards say how a datum is specified, the literature shows that the fittin
 
 ## Indication rules that changed
 
-- In ISO, indicating a datum places no form or orientation requirement on the datum feature, so a flatness tolerance is added where needed [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md).
+- In ISO, indicating a datum places no form or orientation requirement on the datum feature, so a [flatness](../../glossary/f.md#flatness) tolerance is added where needed [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md).
 - ISO writes a common datum as A-A; ASME uses a single letter [Humienny & Zdrojewski 2023](../../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md).
 - ISO 1101:1983 practices dropped in 2004 include a datum triangle placed on a common axis [Lemu 2014](../../sources/g/geometric-tolerance-information-intelligent-manufacturing_lemu_2014.md).
 - The new Russian drawing standard dropped as obsolete [TK 482 2022](../../sources/g/gost-r-2-308-explanatory-note_tk482_2022.md):
   - implicit datum indication;
   - orientation and location tolerances without a datum;
   - a common datum placed directly on a shared axis.
-- A 1984 Japanese article describes a JIS clause on "datum setting" with the datum feature and the simulated (practical) datum feature, such as a mandrel fitted to a bore [吉本勇 Yoshimoto 1984](../../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md).
+- A 1984 Japanese article describes a JIS clause on "datum setting" with the datum feature and the simulated (practical) datum feature, such as a mandrel fitted to a bore [Yoshimoto 1984](../../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md).
   The NIST data model below names a [datum feature simulator](../../glossary/d.md#datum-feature-simulator) among its datum concepts [McCaleb 1999](../../sources/c/conceptual-data-model-datum-systems_mccaleb_1999.md).
 - A Spanish course cites the legacy Spanish datum standard, with three, two and one targets for the primary, secondary and tertiary datums [Fadón Salazar 2015](../../sources/g/geometric-tolerances-course_fadon_2015.md).
 - A French thesis of 1995 reports that the then-current French datum standard gave no precise criterion for associating a datum plane (its previous edition had one), and that common datums were drawn inconsistently [Pairel 1995b](../../sources/v/virtual-gauge-functional-metrology_pairel_1995.md).
@@ -65,7 +65,7 @@ The standards say how a datum is specified, the literature shows that the fittin
 
 ## A coordinate-system view
 
-- A Russian school argues that every geometrical characteristic should be stated in a part coordinate system made concrete by datums [Глухов В.И. Glukhov & Варепо Л.Г. Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md):
+- A Russian school argues that every geometrical characteristic should be stated in a part coordinate system made concrete by datums [Glukhov & Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md):
   - it builds on a Soviet standard on locating and datums in mechanical engineering;
   - it criticises ISO GPS, and the international metrology vocabulary, for working without coordinate systems, and notes that ASME admits them;
   - it defines the "informativeness" of a feature as the number of degrees of freedom it constrains: 4, 2 or 0 for coordinate axes and 3, 2 or 1 for design planes.
@@ -91,6 +91,7 @@ The standards say how a datum is specified, the literature shows that the fittin
 - [ASME Y14.5.1-2019](../../sources/a/asme-y14-5-1-mathematical-definition_asme_2019.md) — ASME Y14.5.1-2019 — Mathematical Definition of Dimensioning and Tolerancing Principles
 - [Berez 2026](../../sources/d/drf-computational-methods-comparison_berez_2026.md) — Comparison of computational methods for establishing datum reference frames
 - [Fadón Salazar 2015](../../sources/g/geometric-tolerances-course_fadon_2015.md) — Tema 2.4: Tolerancias geométricas (course "Expresión Gráfica / Dibujo Industrial", OpenCourseWare)
+- [Glukhov & Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
 - [Humienny & Zdrojewski 2023](../../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md) — ISO GPS and ASME GD&T standards – differences and similarities in definitions of measurands
 - [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md) — Język specyfikacji geometrii wyrobów – tajemniczy i nieznany czy drugi język ojczysty każdego inżyniera? Mechanik 93(7):18–23
 - [Iglesias & Cazzola Duarte 2026](../../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md) — Estudio comparado de los paradigmas de GD&T y GPS&V [Comparative study of the GD&T and GPS&V paradigms]
@@ -101,8 +102,7 @@ The standards say how a datum is specified, the literature shows that the fittin
 - [TK 482 2022](../../sources/g/gost-r-2-308-explanatory-note_tk482_2022.md) — Пояснительная записка к окончательной редакции национального стандарта ГОСТ Р «ЕСКД
 - [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md) — Technical product documentation using ISO GPS – ASME GD&T standards
 - [Wu & Gu 2016](../../sources/d/drf-composition-principle_wu_2016.md) — The Composition Principle of the Datum Reference Frame
-- [Глухов В.И. Glukhov & Варепо Л.Г. Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
-- [吉本勇 Yoshimoto 1984](../../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md) — 幾何公差とその検証. 精密機械 (J. Japan Soc. Precision Eng.) 50(2):430–434. doi:10.2493/jjspe1933.50.430
+- [Yoshimoto 1984](../../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md) — 幾何公差とその検証. 精密機械 (J. Japan Soc. Precision Eng.) 50(2):430–434. doi:10.2493/jjspe1933.50.430
 
 ## Built from
 

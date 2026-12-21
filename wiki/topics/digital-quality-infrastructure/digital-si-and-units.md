@@ -8,11 +8,11 @@ The metrology community is therefore building a digital form of the Internationa
 ## In brief
 
 - [D-SI](../../glossary/d.md#d-si) writes every number as value, SI unit and uncertainty; certificates use it for all results.
-- It grades units by how machine-readable they are, from platinum to bronze; non-SI units are allowed only for transition.
+- It grades units by how [machine-readable](../../glossary/m.md#machine-readable) they are, from platinum to bronze; non-SI units are allowed only for transition.
 - In use, the D-SI lost numeric resolution (1.00 stored as 1); a 2026 paper on this was blocked.
 - The General Conference on Weights and Measures asked in 2022 for an SI Digital Framework, and in 2026 for its extension.
 - The [SI Reference Point](../../glossary/s.md#si-reference-point) publishes the SI Brochure as linked knowledge graphs, with a web address for every unit, prefix, constant and decision.
-- A proposed [metrology information layer](../../glossary/m.md#metrology-information-layer) adds a quantity-kind identifier to value and unit; an ontology mirrors D-SI for reasoning.
+- A proposed [metrology information layer](../../glossary/m.md#metrology-information-layer) adds a quantity-kind identifier to value and unit; an [ontology](../../glossary/o.md#ontology) mirrors D-SI for reasoning.
 - One unit can serve several scales, as kelvin does for ITS-90 and thermodynamic temperature, so certificates must name the scale.
 
 ## The D-SI format
@@ -44,8 +44,8 @@ NIST reports that users of its reference materials ask for non-SI units, such as
 - In 2022 the General Conference asked the CIPM to develop an SI Digital Framework [CGPM 2022 Resolution 2](../../sources/c/cgpm-2022-resolution2-digital-transformation_bipm_2022.md):
   - a globally accepted digital SI usable in data-exchange standards and compatible with non-digital practice;
   - digital certificates within the existing recognition arrangement for calibration capabilities, the [CIPM MRA](../../glossary/c.md#cipm-mra);
-  - [FAIR](../../glossary/f.md#fair-data-principles) principles for metrological data, and recognition of metrological traceability of data by other communities.
-  - It invited standards, accreditation, conformity-assessment and market-surveillance bodies to join.
+  - [FAIR](../../glossary/f.md#fair-data-principles) principles for metrological data, and recognition of [metrological traceability](../../glossary/m.md#metrological-traceability) of data by other communities.
+  - It invited standards, [accreditation](../../glossary/a.md#accreditation), conformity-assessment and market-surveillance bodies to join.
 - In 2026 the Conference noted progress on the SI Reference Point, FAIR data and digital certificates [CGPM 2026 Resolution 3](../../sources/c/cgpm-2026-resolution3-digital-transformation_bipm_2026.md):
   - it encouraged extending the SI Reference Point into an authoritative framework for machine-actionable unit conversion;
   - and invited institutes to implement machine-actionable information and advanced digital certificates.
@@ -62,7 +62,7 @@ Version 1.0.0 was announced as the first stable release in June 2026 [SI Referen
 - Each definition carries its resolution, constant, equation, validity dates and the previous and next definition, so historical definitions are kept.
 - Every entity has a resolvable web address used as a [persistent identifier](../../glossary/p.md#persistent-identifier), for example one for the metre.
 - Access is by web pages, a REST interface returning JSON, XML or [RDF](../../glossary/r.md#resource-description-framework) Turtle, a [SPARQL](../../glossary/s.md#sparql) endpoint and a tool that parses units such as µm or m s-1.
-- Further graphs classify calibration services of the key comparison database by field; for length they include CMMs, CMM artefacts, form and complex geometry.
+- Further graphs classify calibration services of the [key comparison](../../glossary/k.md#key-comparison) database by field; for length they include CMMs, CMM artefacts, form and complex geometry.
 - Stated purposes include digital traceability and harmonising digital calibration and reference-material certificates.
 - Parts are still labelled beta; the quantity list is to be extended.
 - Its data are recorded as part of [DCC ontology and SI Digital Framework data](../../software/dcc-ontology-and-si-digital-framework-data.md) (CC-BY-3.0-IGO for the BIPM repository).
@@ -75,15 +75,15 @@ Version 1.0.0 was announced as the first stable release in June 2026 [SI Referen
   - the author argues that measurand-level terms, such as a taxonomy entry for an outside diameter, are still needed to match results to specifications;
   - the model is stated to be still fluid, with a prototype in progress.
 - The temperature guide makes certificates name the scale with a [refType](../../glossary/r.md#reftype), because ITS-90, PLTS-2000 and thermodynamic temperature share the kelvin [DKD-E 5-3](../../sources/d/dcc-temperature-humidity-dkd-e-5-3_bunger_2026.md).
-- A Japanese article on digital representations of quantities, units and scales was read only from its metadata and reference list [Hosaka 2023](../../sources/d/digital-si-representation-quantities-units_hosaka_2023.md).
+- A Japanese article on digital representations of quantities, units and scales was read only from its [metadata](../../glossary/m.md#metadata) and reference list [Hosaka 2023](../../sources/d/digital-si-representation-quantities-units_hosaka_2023.md).
   - Its references place it among unit vocabularies and ontologies such as UCUM and QUDT, and include a note on ITS-90.
 - An ontology that mirrors D-SI for reasoning, the Semantic SI ontology, is described on [Ontologies and semantic approaches for certificates](ontologies-for-certificates.md) [Jordan et al. 2025](../../sources/s/semantic-si-ontology_jordan_2025.md).
 
 ## Gaps and open questions
 
 - The paper on numeric-resolution loss was not read; whether later D-SI versions keep trailing zeros is not stated in the record.
-- How QIF's combined uncertainty maps to D-SI and to STEP qualified measures is open; see [Uncertainty in reports and result formats](../report-formats/uncertainty-in-report-formats.md).
-  - A review of exchange standards concludes that uncertainty semantics across STEP, QIF, MTConnect and OPC UA need harmonising [Ríos et al. 2020](../../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md).
+- How QIF's combined uncertainty maps to D-SI and to STEP [qualified measures](../../glossary/q.md#qualified-measure) is open; see [Uncertainty in reports and result formats](../report-formats/uncertainty-in-report-formats.md).
+  - A review of exchange standards concludes that uncertainty semantics across STEP, QIF, [MTConnect](../../glossary/m.md#mtconnect) and [OPC UA](../../glossary/o.md#opc-ua) need harmonising [Ríos et al. 2020](../../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md).
 - The quantity list of the SI Reference Point does not yet cover all quantities, and links to other vocabularies are planned.
 
 ## See also

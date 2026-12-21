@@ -22,9 +22,9 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 
 - [ANSI/DMIS 105.3-2016](sources/d/dmis-5-3_dmsc_2016.md) — ANSI/DMIS 105.3-2016 — Dimensional Measuring Interface Standard (DMIS) 5.3, Dimensional Metrology Standards Consortium; international counte
 
-## Api
+## API
 
-- [Api spec q1 oil gas qms (2023)](sources/a/api-spec-q1-oil-gas-qms_api_2023.md) — API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural
+- [API Specification Q1](sources/a/api-spec-q1-oil-gas-qms_api_2023.md) — API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural
 
 ## ASME
 
@@ -68,11 +68,11 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 - [ASTM E3505-25](sources/a/astm-e3505-ct-detail-detection-sensitivity_astm_2025.md) — ASTM E3505-25 — Standard Practice for Direct Determination of Computed Tomography (CT) Detail Detection Sensitivity and Calculation of Numer
 - [ASTM E505-22](sources/a/astm-e505-e155-light-alloy-casting-radiographs_astm_2022.md) — ASTM E505-22 — Standard Reference Radiographs for Inspection of Aluminum and Magnesium Die Castings
 
-## Bdg
+## BDG
 
-- [Bdg p202 volume deficits castings 2d (2010)](sources/b/bdg-p202-volume-deficits-castings-2d_bdg_2010.md) — BDG Reference Sheet P 202 (version September 2010, BDG layout August 2015): Volume Deficits of Castings Made from Aluminium, Magnesium, and 
-- [Bdg p203 CT porosity guideline (2019)](sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bu
-- [Bdg vdg p201 p202 p203 casting porosity (2010)](sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (Engli
+- [BDG P 201, P 202, P 203](sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (Engli
+- [BDG P 202](sources/b/bdg-p202-volume-deficits-castings-2d_bdg_2010.md) — BDG Reference Sheet P 202 (version September 2010, BDG layout August 2015): Volume Deficits of Castings Made from Aluminium, Magnesium, and 
+- [BDG P 203](sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bu
 
 ## BS
 
@@ -82,9 +82,9 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 
 - [CAN/CSA-B78.2-M91](sources/c/csa-b78-2-dimensioning-tolerancing_csa_1991.md) — CAN/CSA-B78.2-M91 — Dimensioning and Tolerancing of Technical Drawings
 
-## Cen
+## CEN
 
-- [Cen cr 13935 generic NDE data format (2000)](sources/c/cen-cr-13935-generic-nde-data-format_cen_2000.md) — CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format model; German edition DIN-Fachbericht 89:2000 Zerstörungsfreie Pr
+- [CEN CR 13935:2000](sources/c/cen-cr-13935-generic-nde-data-format_cen_2000.md) — CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format model; German edition DIN-Fachbericht 89:2000 Zerstörungsfreie Pr
 
 ## DIN
 
@@ -135,9 +135,9 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 - [ETSI EN 319b](sources/s/signature-validation-procedures-en-319-102-1_etsi_2024.md) — ETSI EN 319 — 102-1 V1.4.1
 - [ETSI EN 319c](sources/x/xades-baseline-signatures-en-319-132-1_etsi_2024.md) — ETSI EN 319 — 132-1 V1.3.1
 
-## Far
+## FAR
 
-- [Far subpart 9 3 first article (2026)](sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article
+- [FAR Subpart 9.3](sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article
 
 ## FD
 
@@ -151,11 +151,11 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 - [GB/T 1958-2017](sources/g/gbt-1958-geometrical-tolerance-verification_sac_2017.md) — GB/T 1958-2017 — 产品几何技术规范（GPS） 几何公差 检测与验证 / Geometrical product specifications (GPS) — Geometrical tolerances — Detection and verification
 - [GB/T 23283-2026](sources/g/gb-t-23283-long-term-preservation-electronic-documents_sac_2026.md) — GB/T 23283-2026 — 电子文档信息的长期保存 / Long-term preservation of electronic document-based information
 - [GB/T 24734.1~.11-2009](sources/g/gbt-24734_sac_2009.md) — GB/T 24734.1~.11-2009 — 技术产品文件 数字化产品定义数据通则 (Technical product documentation — Digital product definition data practices), Parts 1–11
+- [GB/T 26492](sources/g/gbt-26492-wrought-aluminium-product-defects_sac.md) — SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all publish
 - [GB/T 30821-2014](sources/g/gbt-30821-ndt-digital-imaging-communication_sac_2014.md) — GB/T 30821-2014 — 无损检测 数字图像处理与通信 (Non-destructive testing — Practice for digital imaging and communication)
 - [GB/T 4249-2018](sources/g/gbt-4249-gps-fundamentals_sac_2018.md) — GB/T 4249-2018 — 产品几何技术规范（GPS） 基础 概念、原则和规则 / Geometrical product specifications (GPS) — Fundamentals — Concepts, principles and rules
 - [GB/T 43613-2023](sources/g/gbt-43613-dr-image-processing-communication_sac_2023.md) — GB/T 43613-2023 — 无损检测 数字射线检测图像处理与通信 (Non-destructive testing — Image processing and communication of digital radiographic testing)
 - [GB/T 46849.1~.9-2025](sources/g/gbt-46849-mbd-requirements_sac_2025.md) — GB/T 46849.1~.9-2025 — 技术产品文件 基于模型的定义要求 (Technical product documentation — Requirements for model based definition), Parts 1–9. SAMR / SAC, 
-- [GBT 26492 wrought aluminium product defects](sources/g/gbt-26492-wrought-aluminium-product-defects_sac.md) — SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all publish
 
 ## GJB
 
@@ -164,16 +164,16 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 
 ## GOST
 
+- [GOST 15.309-98](sources/g/gost-15-309-testing-acceptance-produced-goods_mgs_1998.md) — ГОСТ 15.309-98 — Система разработки и постановки продукции на производство. Испытания и приемка выпускаемой продукции. Основные положения
+- [GOST 19200-80](sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); inte
+- [GOST 2.052-2021](sources/g/gost-2-052-electronic-product-model_rst_2021.md) — ГОСТ 2.052-2021 — Единая система конструкторской документации. Электронная модель изделия. Общие положения
+- [GOST 24642-81](sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md) — ГОСТ 24642-81 — Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms o
+- [GOST 3.1502-85](sources/g/gost-3-1502-technical-control-documents_gosstandart_1985.md) — ГОСТ 3.1502-85 — Единая система технологической документации. Формы и правила оформления документов на технический контроль (English: Unifie
 - [GOST R 15.301-2016](sources/g/gost-r-15-301-product-development-production_rosstandart_2016.md) — GOST R 15.301-2016 — Sistema razrabotki i postanovki produktsii na proizvodstvo. Produktsiya proizvodstvenno-tekhnicheskogo naznacheniya. Po
-- [GOST r 2 308 form location tolerances (2023)](sources/g/gost-r-2-308-form-location-tolerances_rst_2023.md) — ГОСТ Р 2.308-2023 Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-
-- [GOST r 53442 geometrical tolerances (2015)](sources/g/gost-r-53442-geometrical-tolerances_rst_2015.md) — ГОСТ Р 53442-2015 Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски фо
-- [GOST r 56173 first article inspection aerospace (2014)](sources/g/gost-r-56173-first-article-inspection-aerospace_rosstandart_2014.md) — ГОСТ Р 56173-2014 Системы менеджмента качества организаций авиационной, космической и оборонных отраслей промышленности. Требования к контро
-- [GOST r 58973 test report rules (2020)](sources/g/gost-r-58973-test-report-rules_rosstandart_2020.md) — ГОСТ Р 58973-2020 Оценка соответствия. Правила к оформлению протоколов испытаний (English: Conformity assessment. Rules for drawing up test 
-- [ГОСТ 15.309-98](sources/g/gost-15-309-testing-acceptance-produced-goods_mgs_1998.md) — ГОСТ 15.309-98 — Система разработки и постановки продукции на производство. Испытания и приемка выпускаемой продукции. Основные положения
-- [ГОСТ 19200-80](sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); inte
-- [ГОСТ 2.052-2021](sources/g/gost-2-052-electronic-product-model_rst_2021.md) — ГОСТ 2.052-2021 — Единая система конструкторской документации. Электронная модель изделия. Общие положения
-- [ГОСТ 24642-81](sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md) — ГОСТ 24642-81 — Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms o
-- [ГОСТ 3.1502-85](sources/g/gost-3-1502-technical-control-documents_gosstandart_1985.md) — ГОСТ 3.1502-85 — Единая система технологической документации. Формы и правила оформления документов на технический контроль (English: Unifie
+- [GOST R 2.308-2023](sources/g/gost-r-2-308-form-location-tolerances_rst_2023.md) — ГОСТ Р 2.308-2023 — Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.30
+- [GOST R 53442-2015](sources/g/gost-r-53442-geometrical-tolerances_rst_2015.md) — ГОСТ Р 53442-2015 — Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски 
+- [GOST R 56173-2014](sources/g/gost-r-56173-first-article-inspection-aerospace_rosstandart_2014.md) — ГОСТ Р 56173-2014 — Системы менеджмента качества организаций авиационной, космической и оборонных отраслей промышленности. Требования к конт
+- [GOST R 58973-2020](sources/g/gost-r-58973-test-report-rules_rosstandart_2020.md) — ГОСТ Р 58973-2020 — Оценка соответствия. Правила к оформлению протоколов испытаний (English: Conformity assessment. Rules for drawing up tes
 
 ## HB
 
@@ -355,17 +355,13 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 
 - [NF X07-011:1994-12](sources/n/nf-x07-011-verification-report-measuring-means_afnor_1994.md) — NF X07-011:1994-12 — Métrologie — Essais — Métrologie dans l'entreprise — Constat de vérification des moyens de mesure (English: Metrology —
 
-## Nit
+## NIT
 
-- [Nit dicla 021 uncertainty expression calibration](sources/n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md) — Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertaint
+- [NIT-DICLA-021](sources/n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md) — Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertaint
 
 ## PN
 
 - [PN-78/M-02137](sources/p/pn-78-m-02137-form-location-tolerances_pkn_1978.md) — PN-78/M-02137 — Tolerancje kształtu i położenia. Nazwy i określenia / Tolerances of form and location — names and definitions
-
-## Qmsr
-
-- [Qmsr 21cfr820 (2026)](sources/q/qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effectiv
 
 ## SAC
 
@@ -381,11 +377,6 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 ## UNI
 
 - [UNI 7226-1:1986](sources/u/uni-7226-geometrical-tolerances-legacy_uni_1986.md) — UNI 7226-1:1986 — and UNI 7226-2 (maximum material principle) — legacy Italian national standards
-
-## US
-
-- [US FDA. 21](sources/c/cfr21-part11-electronic-records_fda_2026.md) — US FDA. 21 — CFR Part 11 Electronic Records; Electronic Signatures
-- [US NRC. 10](sources/c/cfr10-part50-appb-qa-criteria_nrc_2026.md) — US NRC. 10 — CFR Part 50 Appendix B — Quality Assurance Criteria for Nuclear Power Plants and Fuel Reprocessing Plants
 
 ## VDA
 
@@ -410,12 +401,16 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 
 ## ČSN
 
-- [ČSN 01](sources/c/csn-01-4401-form-position-tolerances_unm_1981.md) — ČSN 01 — 4401 Základní ustanovení zaměnitelnosti. Tolerance tvaru a polohy. Základní pojmy a definice / Basic principles of exchangeability.
+- [ČSN 01 4401](sources/c/csn-01-4401-form-position-tolerances_unm_1981.md) — ČSN 01 — 4401 Základní ustanovení zaměnitelnosti. Tolerance tvaru a polohy. Základní pojmy a definice / Basic principles of exchangeability.
 
 ## Other documents and series entries
 
+- [10 CFR Part 50 Appendix B](sources/c/cfr10-part50-appb-qa-criteria_nrc_2026.md) — US NRC. 10 — CFR Part 50 Appendix B — Quality Assurance Criteria for Nuclear Power Plants and Fuel Reprocessing Plants
+- [21 CFR Part 11](sources/c/cfr21-part11-electronic-records_fda_2026.md) — US FDA. 21 — CFR Part 11 Electronic Records; Electronic Signatures
+- [21 CFR Part 820 (QMSR)](sources/q/qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effectiv
 - [3MF Consortium 2025](sources/0-9/3mf-core-specification_3mfc_2025.md) — 3D Manufacturing Format — Core Specification & Reference Guide
-- [ASTM casting reference radiograph family (2020)](sources/a/astm-casting-reference-radiograph-family_astm_2020.md) — ASTM reference-radiograph and digital-reference-image family for castings other than light-alloy die castings: E446-20(2026) steel castings 
+- [AFNOR uncertainty and conformity documents (series)](sources/f/french-afnor-uncertainty-conformity-documents_afnor.md) — French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitu
+- [ASTM casting reference radiographs (series)](sources/a/astm-casting-reference-radiograph-family_astm_2020.md) — ASTM reference-radiograph and digital-reference-image family for castings other than light-alloy die castings: E446-20(2026) steel castings 
 - [Adams et al. 2001](sources/t/time-stamp-protocol-rfc3161_adams_2001.md) — Internet X.509 Public Key Infrastructure Time-Stamp Protocol (TSP)
 - [BIPM / CIPM Forum on Metrology and… 2024](sources/s/si-reference-point_bipm_2026.md) — SI Reference Point, version 1.0.0 (first stable release announced 2026-06-18): knowledge graphs (TTL) of the SI Brochure, documentation and 
 - [Birkholz et al. 2026](sources/s/scitt-architecture-transparent-supply-chains_birkholz_2026.md) — An Architecture for Trustworthy and Transparent Digital Supply Chains (SCITT)
@@ -431,36 +426,36 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 - [CCSDS 2024a](sources/a/audit-bodies-trustworthy-repositories_ccsds_2024.md) — Requirements for Bodies Providing Audit and Certification of Candidate Trustworthy Digital Repositories
 - [CCSDS 2024b](sources/o/oais-reference-model_ccsds_2024.md) — Reference Model for an Open Archival Information System (OAIS)
 - [CCSDS 2024c](sources/t/trustworthy-digital-repositories-audit_ccsds_2024.md) — Audit and Certification of Trustworthy Digital Repositories
+- [CEM Spanish translations of JCGM documents](sources/s/spanish-translations-jcgm-cem_series.md) — Centro Español de Metrología CEM — Spanish translations of JCGM documents, published with BIPM authorisation (series entry): Vocabulario Int
 - [CGPM 2022](sources/c/cgpm-2022-resolution2-digital-transformation_bipm_2022.md) — Resolution 2 of the 27th meeting of the General Conference on Weights and Measures: On the global digital transformation and the Internation
 - [CGPM 2026](sources/c/cgpm-2026-resolution3-digital-transformation_bipm_2026.md) — Resolution 3 of the 28th meeting of the General Conference on Weights and Measures: On the further digital transformation of the global metr
 - [CIPM / JCRB 2025](sources/m/measurement-comparisons-cipm-mra-g-11_bipm_2025.md) — CIPM MRA-G-11 Measurement comparisons in the CIPM MRA: Guidelines for organizing, participating and reporting
 - [Cheney et al. 2013](sources/p/prov-constraints_w3c_2013.md) — Constraints of the PROV Data Model
-- [Chinese GPS uncertainty decision standards](sources/c/chinese-gps-uncertainty-decision-standards_sac.md) — Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards infor
-- [Chinese national GUM family](sources/c/chinese-national-gum-family_sac.md) — Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评
+- [Chinese CT standards, supplement (series)](sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算
+- [Chinese GPS uncertainty and decision-rule standards (series)](sources/c/chinese-gps-uncertainty-decision-standards_sac.md) — Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards infor
+- [Chinese GUM adoptions (series)](sources/c/chinese-national-gum-family_sac.md) — Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评
+- [Chinese casting defect level standards (series)](sources/g/gbt-casting-radiographic-visual-defect-levels_sac.md) — SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分级 (Radiographic testing for aluminium alloy castings — Defect levels; in force 2018-08-01)
+- [Chinese casting defect standards (series)](sources/g/gbt-casting-defect-classification-standards_sac.md) — Standardization Administration of China (SAC). Series entry: GB/T 5611-2017 铸造术语 (Foundry terminology); GB/T 41972-2022 铸铁件 铸造缺陷分类及命名 (Cast 
+- [Chinese defect standards for other processes (series)](sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stamp
+- [Chinese weld imperfection standards (series)](sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding a
 - [Collet & Kucherawy 2021](sources/z/zstandard-compression-rfc8878_collet_2021.md) — Zstandard Compression and the 'application/zstd' Media Type
 - [CoreTrustSeal Standards and Certification Board 2025](sources/c/coretrustseal-requirements-2026-2028_coretrustseal_2025.md) — CoreTrustSeal Trustworthy Data Repositories Requirements 2026–2028, v01.00 (with separate Extended Guidance and Glossary)
+- [DVS weld imperfection bulletins (series)](sources/d/dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts onl
 - [Deutsch 1996](sources/d/deflate-compressed-data-format_deutsch_1996.md) — DEFLATE Compressed Data Format Specification version 1.3
 - [Dimensional Metrology Standards Consortium 2018a](sources/q/qif3-mbd-plan-schema_dmsc_2018.md) — Quality Information Framework (QIF) 3.0 — XML schemas for the input side: QIFDocument.xsd, QIFProduct.xsd (MBD), Features.xsd, Characteristi
 - [Dimensional Metrology Standards Consortium 2018b](sources/q/qif3-results-statistics-schema_dmsc_2018.md) — Quality Information Framework (QIF) 3.0 — XML schemas QIFResults.xsd, QIFStatistics.xsd, Statistics.xsd, Traceability.xsd, Characteristics.x
-- [Dvs weld imperfection guidance](sources/d/dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts onl
 - [ECSS 2022](sources/e/ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md) — ECSS-Q-ST-70-61C Space product assurance — High reliability assembly for surface mount and through hole connections
 - [Eastlake et al. 2013](sources/x/xml-signature-syntax-processing-1-1_w3c_2013.md) — XML Signature Syntax and Processing Version 1.1
 - [Ecma International 2007](sources/u/u3d-universal-3d-file-format_ecma_2007.md) — ECMA-363 Universal 3D File Format
 - [European Commission 2011](sources/g/gmp-annex11-computerised-systems_ec_2011.md) — EudraLex Volume 4, Good Manufacturing Practice, Annex 11: Computerised Systems (revision 1, in force since 30 June 2011)
-- [French AFNOR uncertainty conformity documents](sources/f/french-afnor-uncertainty-conformity-documents_afnor.md) — French national documents on uncertainty and conformity (AFNOR; series entry): NF ENV 13005 (1999-08) Guide pour l'expression de l'incertitu
-- [GB t CT standards ISO adoptions supplement (2021)](sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算
-- [GBT casting defect classification standards](sources/g/gbt-casting-defect-classification-standards_sac.md) — Standardization Administration of China (SAC). Series entry: GB/T 5611-2017 铸造术语 (Foundry terminology); GB/T 41972-2022 铸铁件 铸造缺陷分类及命名 (Cast 
-- [GBT casting radiographic visual defect levels](sources/g/gbt-casting-radiographic-visual-defect-levels_sac.md) — SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分级 (Radiographic testing for aluminium alloy castings — Defect levels; in force 2018-08-01)
-- [GBT other process defect standards](sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stamp
-- [GBT weld imperfection standards](sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding a
-- [GOST defect terminology series](sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и спла
+- [GOST defect terminology standards (series)](sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и спла
 - [Groth & Moreau 2013](sources/p/prov-overview_w3c_2013.md) — PROV-Overview: An Overview of the PROV Family of Documents
 - [IAQG 2020](sources/a/as9102-forms_iaqg_2020.md) — 9102 Form 1 (Part Number Accountability), Form 2 (Product Accountability — Materials, Special Processes, and Functional Testing), Form 3 (Ch
 - [IAU FITS Working Group 2016](sources/f/fits-standard-4-0_iau_2018.md) — Definition of the Flexible Image Transport System (FITS), The FITS Standard, Version 4.0 (updated 2016-07-22; language-edited 2018-08-13)
 - [ILAC 2020a](sources/i/ilac-p15-iso17020-application_ilac_2020.md) — ILAC-P15:05/2020 Application of ISO/IEC 17020:2012 for the Accreditation of Inspection Bodies
-- [IPC electronics acceptability standards (2024)](sources/i/ipc-electronics-acceptability-standards_ipc_2024.md) — IPC (Association Connecting Electronics Industries) standards on electronics workmanship defects and acceptance, recorded by citation only: 
-- [IPC electronics data exchange traceability standards](sources/i/ipc-electronics-data-exchange-traceability-standards_ipc.md) — IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded 
-- [ISO ASTM AM part qualification data standards](sources/i/iso-astm-am-part-qualification-data-standards_iso.md) — ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title o
+- [IPC acceptability standards (series)](sources/i/ipc-electronics-acceptability-standards_ipc_2024.md) — IPC (Association Connecting Electronics Industries) standards on electronics workmanship defects and acceptance, recorded by citation only: 
+- [IPC data-exchange standards (series)](sources/i/ipc-electronics-data-exchange-traceability-standards_ipc.md) — IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded 
+- [ISO/ASTM additive manufacturing documentation standards (series)](sources/i/iso-astm-am-part-qualification-data-standards_iso.md) — ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title o
 - [Industrial Digital Twin Association 2025a](sources/a/aas-metamodel-idta-01001_idta_2026.md) — Specification of the Asset Administration Shell — Part 1: Metamodel, IDTA-01001, version 3.2 (Antora source in repository admin-shell-io/aas
 - [Industrial Digital Twin Association 2025b](sources/i/idta-02032-inspection-documents-steel_idta_2025.md) — IDTA 02032 Inspection Documents of Steel Products, Version 1.0 (May 2025)
 - [Industrial Digital Twin Association 2025c](sources/i/idta-02049-quality-control-machining_idta_2025.md) — IDTA 02049 Quality Control for Machining, Version 1.0 (2025-12-02)
@@ -475,9 +470,10 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 - [JCGM 2023](sources/g/gum-part1-introduction_jcgm_2023.md) — Guide to the expression of uncertainty in measurement — Part 1: Introduction
 - [JCGM 2026a](sources/g/gum-amendment1-nonlinearity_jcgm_2026.md) — Evaluation of measurement data — Guide to the expression of uncertainty in measurement
 - [JCGM 2026b](sources/g/gum-part5-examples_jcgm_2026.md) — Guide to the expression of uncertainty in measurement — Part 5: Examples
-- [Japanese national metrology standards](sources/j/japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records see
+- [Japanese metrology standards (series)](sources/j/japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records see
 - [Jefferies et al. 2024](sources/o/ocfl-specification-v11_ocfl_2024.md) — Oxford Common File Layout Specification, version 1.1 (7 October 2022, updated 7 November 2024)
 - [KIT Data Manager / NFFA-Europe contributors 2025](sources/l/lab-ct-metadata-schema_kit_2024.md) — Lab CT metadata schema (JSON Schema draft 2020-12): "lab_CT.json"
+- [Kindlmann, NRRD format definition](sources/n/nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005).
 - [Kuch et al. 2026](sources/d/dakks-trust-service-practice-statement_dakks_2026.md) — Trust Service Practice Statement (TSPS) of DAkkS — Policy for attribute confirmations in seal certificates entailing the digital accreditati
 - [Kunze et al. 2018](sources/b/bagit-packaging-format_kunze_2018.md) — The BagIt File Packaging Format (V1.0)
 - [Lamb & Luo 2017](sources/s/source-date-epoch-spec_reproduciblebuilds_2017.md) — SOURCE_DATE_EPOCH specification, revision 1.1 (27 November 2017; revision 1.0 of 1 September 2015)
@@ -486,11 +482,11 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 - [Medicines and Healthcare products Regulatory… 2018](sources/g/gxp-data-integrity-guidance_mhra_2018.md) — 'GXP' Data Integrity Guidance and Definitions, Revision 1, March 2018
 - [Miles et al. 2023](sources/z/zarr-v3-core-specification_zarr_2023.md) — Zarr core specification, version 3
 - [Moreau et al. 2013](sources/p/prov-data-model_w3c_2013.md) — PROV-DM: The PROV Data Model
+- [NAK 2025](sources/p/preservation-format-selection-criteria_nak_2025.md) — NAK 37:2025(v2.0) 전자기록물 보존포맷 선정기준 / Selection criteria for preservation format of digital records, version 2.0 (first issued 2022-10-17 as v
 - [NASA 2021b](sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md) — NASA-STD-6030 Additive Manufacturing Requirements for Spaceflight Systems
 - [NASA 2023](sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md) — NASA-STD-5009C Nondestructive Evaluation Requirements for Fracture Critical Metallic Components
 - [NEMA 2026](sources/d/dicom-ps3_nema_2026.md) — DICOM PS3 2026d — Digital Imaging and Communications in Medicine, Parts 1–22 (notably PS3.3 Information Object Definitions, PS3.5 Data Struc
 - [NIfTI Data Format Working Group 2011](sources/n/nifti-2-format_nifti_2011.md) — NIfTI-2 format — a 64-bit update to the NIfTI format (approved 2011-03-16)
-- [NRRD format definition (2005)](sources/n/nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005).
 - [NeXus International Advisory Committee 2026a](sources/n/nexus-base-classes_niac_2026.md) — NeXus base classes NXsource, NXattenuator, NXfilter, NXdetector, NXtransformations
 - [NeXus International Advisory Committee 2026b](sources/n/nxtomo-application-definition_niac_2026.md) — NXtomo (X-ray or neutron tomography raw data) and NXtomoproc (tomography reconstruction result) application definitions
 - [OIML 2017](sources/m/measurement-uncertainty-conformity-legal-metrology_oiml_2017.md) — OIML G 19:2017 (E) The role of measurement uncertainty in conformity assessment decisions in legal metrology
@@ -503,11 +499,10 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 - [PREMIS Editorial Committee 2015](sources/p/premis-data-dictionary-v3_premis_2015.md) — PREMIS Data Dictionary for Preservation Metadata, version 3.0 (June 2015, revised November 2015)
 - [Physikalisch-Technische Bundesanstalt 2019](sources/d/dcc-xsd_ptb_2024.md) — DCC — Digital Calibration Certificate XML Schema Definition, version 3.3.0 (dcc.xsd), importing the D-SI schema (https://ptb.de/si/v2.2.1/SI
 - [Portuguese translations of JCGM documents… 2012](sources/p/portuguese-translations-gum-vim-inmetro-ipq_series.md) — Avaliação de dados de medição — Guia para a expressão de incerteza de medição — GUM 2008
-- [Russian interstate GUM family](sources/r/russian-interstate-gum-family_rst.md) — Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue reco
+- [Russian and interstate GUM adoptions (series)](sources/r/russian-interstate-gum-family_rst.md) — Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue reco
 - [SWHID.org 2025](sources/s/swhid-specification-v12_swhid_2025.md) — SoftWare Hash IDentifier (SWHID) Specification, version 1.2 (Publicly Available Specification used as the starting point of ISO/IEC 18670:20
 - [Secretaría de Estado de Administraciones… 2012](sources/n/nti-politica-gestion-documentos_boe_2012.md) — Resolución de 28 de junio de 2012, por la que se aprueba la Norma Técnica de Interoperabilidad de Política de gestión de documentos electrón
 - [Society of Japanese Aerospace Companies (SJAC) 2023](sources/s/sjac-9102c-public-comment-draft_sjac_2023.md) — SJAC 9102C Kōkū uchū — shokai seihin kensa yōkyū jikō [Aerospace — First article inspection requirements], public-comment draft V3.1
-- [Spanish translations JCGM CEM](sources/s/spanish-translations-jcgm-cem_series.md) — Centro Español de Metrología CEM — Spanish translations of JCGM documents, published with BIPM authorisation (series entry): Vocabulario Int
 - [Sporny et al. 2022](sources/d/decentralized-identifiers-did-core_w3c_2022.md) — Decentralized Identifiers (DIDs) v1.0: Core architecture, data model, and representations
 - [Sporny et al. 2025](sources/v/verifiable-credentials-data-model-2-0_w3c_2025.md) — Verifiable Credentials Data Model v2.0
 - [The HDF Group 2026a](sources/h/hdf5-file-format-specification-4_hdfgroup_2026.md) — HDF5 File Format Specification Version 4.0 (for HDF5 library 2.0; earlier versions 1.0–3.0 cover library 1.x)
@@ -519,4 +514,3 @@ Most are paywalled; their pages hold what the public abstract, preview or catalo
 - [Zarr Developers 2016](sources/z/zarr-v2-storage-specification_zarr_2016.md) — Zarr Storage Specification Version 2 (status: superseded by v3)
 - [Úřad pro obrannou standardizaci 2021a](sources/a/aectp-100-environmental-guidelines-cos-999937_uos_2021.md) — ČOS 999937, 1
 - [Úřad pro obrannou standardizaci 2021b](sources/a/aqap-2131-final-inspection-test-cos-051673_uos_2021.md) — ČOS 051673, 1. vydání, Změna 1: Požadavky NATO na ověřování kvality při výstupní kontrole a zkoušení (implements NATO AQAP-2131(C) NATO Qual
-- [국가기록원 2025](sources/p/preservation-format-selection-criteria_nak_2025.md) — NAK 37:2025(v2.0) 전자기록물 보존포맷 선정기준 / Selection criteria for preservation format of digital records, version 2.0 (first issued 2022-10-17 as v

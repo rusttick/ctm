@@ -2,15 +2,15 @@
 
 # Digital certificates and reports as outputs
 
-Certificates and test reports are moving from paper and PDF to machine-readable files that software can check, sign and import.
-This page covers what the research records about such files as outputs of a measurement or inspection; the wider digital quality infrastructure (identifiers, signing services, data spaces) has its own folder, [Digital quality infrastructure](../digital-quality-infrastructure/README.md).
+Certificates and [test reports](../../glossary/t.md#test-report) are moving from paper and PDF to [machine-readable](../../glossary/m.md#machine-readable) files that software can check, sign and import.
+This page covers what the research records about such files as outputs of a measurement or inspection; the wider digital [quality infrastructure](../../glossary/q.md#quality-infrastructure) (identifiers, signing services, data spaces) has its own folder, [Digital quality infrastructure](../digital-quality-infrastructure/README.md).
 
 ## In brief
 
-- The [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) is an XML schema with administrative data, results, optional comment and document parts, and an optional signature.
+- The [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) is an XML [schema](../../glossary/s.md#schema) with [administrative data](../../glossary/a.md#administrative-data), results, optional comment and document parts, and an optional signature.
 - In an industrial trial two certificates valid against the schema still failed automated import, because their structures differed.
 - The same pattern has been applied to reference-material documents, certificates of conformity and test reports for additively made parts.
-- An [asset administration shell](../../glossary/a.md#asset-administration-shell) submodel holds "quality documents" for the ISO/IEC 17000 family of certificates and reports.
+- An [asset administration shell](../../glossary/a.md#asset-administration-shell) [submodel](../../glossary/s.md#submodel) holds "quality documents" for the ISO/IEC 17000 family of certificates and reports.
 - Korea now distributes test reports from seven accredited bodies as signed electronic documents; China has a draft information model for electronic test reports.
 - No source makes a first article report or a CT result into one of these formats.
 
@@ -18,9 +18,9 @@ This page covers what the research records about such files as outputs of a meas
 
 The schema (version 3.3.0, LGPL-3.0) has four parts, which it calls rings [DCC schema (PTB)](../../sources/d/dcc-xsd_ptb_2024.md):
 
-- Administrative data: the software that made the certificate, a unique identifier, dates of issue, receipt and calibration, country and language codes.
+- Administrative data: the software that made the certificate, a [unique identifier](../../glossary/u.md#unique-identifier), dates of issue, receipt and calibration, country and language codes.
   - It also holds links to a previous or amended certificate, the laboratory, responsible persons and main signer, the customer, and the items with maker, model and owner.
-- Measurement results: methods, software, measuring equipment, influence conditions, and results as [D-SI](../../glossary/d.md#d-si) quantities with metadata.
+- Measurement results: methods, software, measuring equipment, influence conditions, and results as [D-SI](../../glossary/d.md#d-si) quantities with [metadata](../../glossary/m.md#metadata).
 - An optional free comment, and an optional document part, for example an embedded human-readable PDF.
 - An optional XML [digital signature](../../glossary/d.md#digital-signature).
 
@@ -46,11 +46,11 @@ Two more papers were recorded but blocked: an overview of the certificate for an
   - Containers: administrative data, materials, property values with units and uncertainties, statements, comment, embedded documents and several XML signatures.
   - The toolkit has a schema at version 0.2.0, an XSLT view and an online authoring prototype; integrity, issuer identity and sovereign sharing are open.
 - The [digital certificate of conformity](../../glossary/d.md#digital-certificate-of-conformity) is a modular XML schema for conformity-assessment results under ISO/IEC 17065 [D-CoC (PTB)](../../sources/d/digital-certificate-of-conformity_ptb_2026.md).
-  - First profiles cover legal metrology and explosion protection, focused on EU-type examination certificates; schema version and licence are not stated.
+  - First profiles cover [legal metrology](../../glossary/l.md#legal-metrology) and explosion protection, focused on EU-type examination certificates; schema version and licence are not stated.
 - An asset administration shell submodel holds [digital quality documents](../../glossary/d.md#digital-quality-document): certificates and reports stating conformity of an asset [IDTA 02065-1](../../sources/i/idta-02065-digital-quality-documents_idta_2026.md).
   - One submodel instance per document; part 1 has the core elements common to the ISO/IEC 170xx family and reuses the calibration-certificate namespace.
-  - Later parts are planned for conformity assessment, reference materials, testing and verification.
-- Machine-readable steel material certificates are on [Material certificates and product inspection documents](material-inspection-documents.md).
+  - Later parts are planned for [conformity assessment](../../glossary/c.md#conformity-assessment), reference materials, testing and verification.
+- Machine-readable steel [material certificates](../../glossary/m.md#material-certificate) are on [Material certificates and product inspection documents](material-inspection-documents.md).
 
 ## Digital test reports
 
@@ -62,13 +62,13 @@ Two more papers were recorded but blocked: an overview of the certificate for an
   - An electronic seal is embedded when the report is generated, against tampering. The text was seen only through search extracts.
 - Korea moved test reports of seven accredited bodies from paper to electronic documents on a national e-trade platform [MOTIE 2025](../../sources/d/digital-test-report-distribution-utradehub_motie_2025.md).
   - Receivers are the national power utility, five generating companies and the energy agency; about 2 million reports a year.
-  - Reports go into an electronic document wallet with real-time authenticity checks; encryption, blockchain and electronic signatures are named.
+  - Reports go into an electronic document wallet with real-time [authenticity](../../glossary/a.md#authenticity) checks; encryption, [blockchain](../../glossary/b.md#blockchain) and electronic signatures are named.
   - No data format or schema is named.
 
 ## Gaps and open questions
 
-- Which certificate type, if any, carries a first article or inspection report.
-- No link from machine-readable certificates to CT reference objects or CT results was found.
+- Which certificate type, if any, carries a first article or [inspection report](../../glossary/i.md#inspection-report).
+- No link from machine-readable certificates to CT [reference objects](../../glossary/r.md#reference-object) or CT results was found.
 - The D-CoC specification and the PDF/A-3 container paper were not read.
 - How certificate statuses (conditional pass and fail) map onto QIF characteristic statuses.
 
@@ -82,15 +82,15 @@ Two more papers were recorded but blocked: an overview of the certificate for an
 ## Sources
 
 - [Boschung et al. 2021](../../sources/p/pdfa3-dcc_boschung_2021.md) — PDF/A-3 solution for digital calibration certificates
+- [CAS 2020](../../sources/e/electronic-test-report-basic-information_cas_2020.md) — T/CAS XXXX—2020 电子检验检测报告基础信息规范 (征求意见稿) (English: Specification of basic information for electronic inspection and testing reports, public-comment draft)
 - [Hackel et al. 2023](../../sources/d/dcc-end-to-end-quality-infrastructure_hackel_2023.md) — The Digital Calibration Certificate (DCC) for an End-to-End Digital Quality Infrastructure for Industry 4.0
 - [Industrial Digital Twin Association 2026a](../../sources/i/idta-02065-digital-quality-documents_idta_2026.md) — IDTA 02065-1 Submodel Digital Quality Documents — Part 1: Core elements, Version 1.0 (March 2026)
 - [Laquai & Krasniqi 2026](../../sources/d/digital-test-report-additive-parts-dcc_laquai_2026.md) — Entwicklung eines digitalen Prüfberichts für additiv gefertigte Bauteile
+- [MOTIE 2025](../../sources/d/digital-test-report-distribution-utradehub_motie_2025.md) — 시험인증서도 디지털 유통 개시한다 — 디지털시험성적서 유통 업무협약식 개최 (English: Digital distribution of test certificates begins — MOU on distribution of digital test reports)
 - [Nummiluikki et al. 2023](../../sources/d/dcc-industrial-application_nummiluikki_2023.md) — Digital Calibration Certificate in an industrial application
 - [Physikalisch-Technische Bundesanstalt 2019](../../sources/d/dcc-xsd_ptb_2024.md) — DCC — Digital Calibration Certificate XML Schema Definition, version 3.3.0 (dcc.xsd), importing the D-SI schema (https://ptb.de/si/v2.2.1/SI_Format.xsd) and W3C XML …
 - [Physikalisch-Technische Bundesanstalt 2026](../../sources/d/digital-certificate-of-conformity_ptb_2026.md) — Digital Certificate of Conformity (D-CoC)
 - [Prellwitz et al. 2025](../../sources/d/digital-reference-material-document_prellwitz_2025.md) — The Digital Reference Material Document: From Paper Certificates to Interoperable Data Objects in Digital Quality Infrastructure
-- [中国标准化协会 2020](../../sources/e/electronic-test-report-basic-information_cas_2020.md) — T/CAS XXXX—2020 电子检验检测报告基础信息规范 (征求意见稿) (English: Specification of basic information for electronic inspection and testing reports, public-comment draft)
-- [산업통상자원부 2025](../../sources/d/digital-test-report-distribution-utradehub_motie_2025.md) — 시험인증서도 디지털 유통 개시한다 — 디지털시험성적서 유통 업무협약식 개최 (English: Digital distribution of test certificates begins — MOU on distribution of digital test reports)
 
 ## Built from
 

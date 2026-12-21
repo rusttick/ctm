@@ -18,7 +18,7 @@ Department of Defense (2026). Defense Federal Acquisition Regulation Supplement 
 
 - **Copy read:** https://www.acquisition.gov/dfars/part-209-contractor-qualifications)
 - **Found:** 2026-11-10 curl acquisition.gov (B3 scope addition "DFARS 209.3")
-- **Summary:** DFARS Subpart 209.3 (first article testing and approval) is "Reserved": the DoD supplement adds nothing to FAR 9.3 for first article testing (FAR 9.3 and DLAD 9.3 are in [Far subpart 9 3 first article (2026)](../f/far-subpart-9-3-first-article_gsa_2026.md) and [Defense Logistics Agency 2024](dlad-subpart-9-3-first-article_dla_2024.md)).
+- **Summary:** DFARS Subpart 209.3 (first article testing and approval) is "Reserved": the DoD supplement adds nothing to FAR 9.3 for first article testing (FAR 9.3 and DLAD 9.3 are in [FAR Subpart 9.3](../f/far-subpart-9-3-first-article_gsa_2026.md) and [Defense Logistics Agency 2024](dlad-subpart-9-3-first-article_dla_2024.md)).
   The related DoD-specific gate is 209.270 aviation and ship critical safety items (CSI): items whose characteristic's failure, malfunction or absence could cause catastrophic/critical failure, unacceptable risk of injury or death,
   or (aviation) an uncommanded engine shutdown; such items may be bought, modified, repaired or overhauled only from sources approved by the design control activity (the responsible systems command),
   which identifies CSIs, approves qualification requirements and qualifies suppliers and products; quality-assurance requirements are referenced to DFARS 246.407 (S-70) and 246.504; contract clause 252.209-7010.

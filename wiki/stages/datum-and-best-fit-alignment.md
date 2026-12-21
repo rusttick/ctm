@@ -9,7 +9,7 @@ Aligning CT data through these datums, instead of by a [best-fit alignment](../g
 
 - A [datum reference frame](../glossary/d.md#datum-reference-frame) (DRF) is built from up to three datums in order of precedence.
 - How a datum is fitted to measured points differs between the ISO and ASME dialects of [geometric dimensioning and tolerancing](../glossary/g.md#geometric-dimensioning-and-tolerancing).
-- The record holds algorithm sources only for planar datums: [constrained least-squares](../glossary/c.md#constrained-least-squares-datum-fit) fits from one national metrology institute.
+- The record holds algorithm sources only for planar datums: [constrained least-squares](../glossary/c.md#constrained-least-squares-datum-fit) fits from one [national metrology institute](../glossary/n.md#national-metrology-institute).
 - No open source compares datum-based with best-fit alignment on CT data, or ISO association with the ASME default.
 - No source and no open code were found for [reference point system](../glossary/r.md#reference-point-system) (RPS) or "3-2-1" alignment.
 - All methods here work on points at [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md), whatever their origin, including CT surfaces.
@@ -27,10 +27,10 @@ Aligning CT data through these datums, instead of by a [best-fit alignment](../g
 
 - A constrained least-squares (L₂) datum plane minimises the squared distances to the points while staying entirely outside the material [Shakarji & Srinivasan 2015](../sources/c/constrained-l2-planar-datum-establishment_shakarji_2015.md).
   - It makes contact like a physical surface plate, as the constrained L₁ definition does.
-  - When the surface has a central high point or edge and would rock, it balances itself like an ordinary least-squares fit.
+  - When the surface has a central high point or edge and would rock, it balances itself like an ordinary [least-squares fit](../glossary/l.md#least-squares-fit).
   - The cost splits into a mix of the constrained L₁ and ordinary least-squares costs; the paper gives 2D MATLAB code.
   - Planar case only; the sampling density affects the weights.
-- A second paper fits the same kind of plane over the convex hull of the sampled points [Shakarji & Srinivasan 2016](../sources/c/constrained-total-least-squares-planar-datum_shakarji_2016.md).
+- A second paper fits the same kind of plane over the [convex hull](../glossary/c.md#convex-hull) of the sampled points [Shakarji & Srinivasan 2016](../sources/c/constrained-total-least-squares-planar-datum_shakarji_2016.md).
   - Using Gauss maps, it shows the global minimum lies near the minimising facet of the hull, so the search can be confined there.
   - It argues for full contact in stable cases and automatic balancing in rocking cases.
 - A third paper treats systems of planar datums and pairs of parallel planes [Shakarji & Srinivasan 2017](../sources/c/constrained-least-squares-planes-parallel-planes-datums_shakarji_2017.md).
@@ -44,18 +44,18 @@ Aligning CT data through these datums, instead of by a [best-fit alignment](../g
 
 - One paper builds a DRF from three elements: a point, a line through it, and a plane containing the line [Wu & Gu 2016](../sources/d/drf-composition-principle_wu_2016.md).
   - Rules derive these elements from the datum features and check whether a datum system is valid and complete.
-  - It was not read; its summary comes from abstract metadata.
+  - It was not read; its summary comes from abstract [metadata](../glossary/m.md#metadata).
 - One paper compares fitting rules for a DRF made of three nearly orthogonal planar datums [Berez 2026](../sources/d/drf-computational-methods-comparison_berez_2026.md).
   - Each datum was fitted by unconstrained least squares, constrained least squares (L₂) and constrained L₁.
-  - Per its abstract, the choice shifted feature positions by amounts of the order of the datum features' form error. It was not read.
+  - Per its abstract, the choice shifted feature positions by amounts of the order of the datum features' [form error](../glossary/f.md#form-error). It was not read.
 
 ## Best fit, RPS and pose
 
 - One CT source contrasts aligning matched point sets with best-fit alignment, and registers by ICP [Malik et al. 2008](../sources/v/variance-comparison-volumetric-industrial-ct_malik_2008.md).
 - The research found no open source on RPS alignment and none comparing best-fit with datum alignment on CT data.
   Search results on this topic were mostly vendor and forum pages, which were not used.
-- Pose dependence of CT results is recorded for a hole plate ([Multi-scan fusion (stage M)](M-multi-scan-fusion.md)); no method source follows up on how pose affects DRF construction.
-- A datum-constrained fine registration that keeps datum features fixed was found only as a blocked lead.
+- Pose dependence of CT results is recorded for a [hole plate](../glossary/h.md#hole-plate) ([Multi-scan fusion (stage M)](M-multi-scan-fusion.md)); no method source follows up on how pose affects DRF construction.
+- A datum-constrained fine [registration](../glossary/r.md#registration) that keeps datum features fixed was found only as a blocked lead.
 
 ## Open-source tools
 

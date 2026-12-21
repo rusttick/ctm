@@ -32,7 +32,7 @@ This page covers a universal archive of public source code, identifiers computed
 - A 2018 paper separates two kinds of identifier [Di Cosmo et al. 2018](../../sources/i/identifiers-software-source-preservation_dicosmo_2018.md):
   - digital identifiers of objects (DOI, ARK, handles): registry-based, extrinsic and resolvable;
   - identifiers for digital objects: intrinsic, computed from the object, and verifiable without third parties, guaranteeing that the identified content never changes.
-- It argues that both are needed: extrinsic ones for citation and metadata, intrinsic ones for integrity and reproducibility.
+- It argues that both are needed: extrinsic ones for citation and [metadata](../../glossary/m.md#metadata), intrinsic ones for integrity and [reproducibility](../../glossary/r.md#reproducibility).
 - It notes concerns about collisions of the SHA-1 hash, and that resolving an identifier needs an archive holding the object.
 
 ## The SWHID
@@ -52,7 +52,7 @@ This page covers a universal archive of public source code, identifiers computed
   - Research software is usually a thin layer over many external dependencies, so archiving only an institution's own code misses what reproducibility needs.
 - The archive covers bulk harvesting of public repositories, on-demand archiving of a given repository, and deposit.
 - Qualifiers can point to the exact lines of a code fragment printed in a paper.
-- A machine-readable metadata file (CodeMeta JSON-LD or a citation file) can sit at the repository root.
+- A [machine-readable](../../glossary/m.md#machine-readable) metadata file (CodeMeta JSON-LD or a citation file) can sit at the repository root.
 - Only publicly available code is harvested.
 
 ## When upstream sources vanish
@@ -69,14 +69,14 @@ This page covers a universal archive of public source code, identifiers computed
 
 ## Version identifiers in FAIR software
 
-- The FAIR principles for research software ask for identifiers at several levels of granularity and for each version [Barker et al. 2022](../../sources/f/fair-principles-research-software_barker_2022.md); see [FAIR principles for data, software and measurements](fair-for-data-and-software.md).
+- The [FAIR principles for research software](../../glossary/f.md#fair-principles-for-research-software) ask for identifiers at several levels of granularity and for each version [Barker et al. 2022](../../sources/f/fair-principles-research-software_barker_2022.md); see [FAIR principles for data, software and measurements](fair-for-data-and-software.md).
 - Tracing a result to the exact revision that produced it is also one of the properties of a reproducible program [Benureau & Rougier 2018](../../sources/r/rerun-repeat-reproduce-reuse-replicate_benureau_2018.md).
 
 ## Gaps and open questions
 
 - A 2016 paper on software citation principles was blocked.
 - Tooling for the source archive was named but not surveyed.
-- How intrinsic identifiers (SWHIDs, content hashes, store paths) and extrinsic ones (DOIs, contextual qualifiers) are combined in one record is open; identifiers in quality infrastructure are on [Digital quality infrastructure](../digital-quality-infrastructure/README.md).
+- How intrinsic identifiers (SWHIDs, content hashes, store paths) and extrinsic ones (DOIs, contextual qualifiers) are combined in one record is open; identifiers in [quality infrastructure](../../glossary/q.md#quality-infrastructure) are on [Digital quality infrastructure](../digital-quality-infrastructure/README.md).
 
 ## See also
 

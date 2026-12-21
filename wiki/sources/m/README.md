@@ -32,16 +32,16 @@
 - [Radeck 2017](measurement-devices-same-language_radeck_2017.md) — Do our measurement devices speak the same language? 18th International Congress of Metrology (CIM 2017), paper 09004
 - [Kraemer & Lanza 2016](measurement-procedure-dimensional-ct_kraemer_2016.md) — Assessment of the Measurement Procedure for Dimensional Metrology with X-ray Computed Tomography
 - [OIML 2017](measurement-uncertainty-conformity-legal-metrology_oiml_2017.md) — OIML G 19:2017 (E) The role of measurement uncertainty in conformity assessment decisions in legal metrology
-- [公益財団法人 日本適合性認定協会 JAB 2022](measurement-uncertainty-testing-jab-rl340_jab_2022.md) — JAB RL340:2022 試験における測定不確かさの評価及び表明に関する指針（試験所）
+- [JAB 2022](measurement-uncertainty-testing-jab-rl340_jab_2022.md) — JAB RL340:2022 試験における測定不確かさの評価及び表明に関する指針（試験所）
 - [ILAC 2021](measurement-uncertainty-testing_ilac_2021.md) — ILAC-G17:01/2021 ILAC Guidelines for Measurement Uncertainty in Testing
 - [ILAC 2019b](measurements-inspection-process-ilac-g27_ilac_2019.md) — ILAC-G27:07/2019 Guidance on measurements performed as part of an inspection process (2nd edition; 1st endorsed 2017)
 - [Ota et al. 1994](mechanical-drawing-recognition-blackboard_ota_1994.md) — 機械図面自動認識システム
 - [Shakarji et al. 2025](median-lines-planes-coordinate-metrology_shakarji_2025.md) — Theory and Computation of Median Straight Lines and Planes in Coordinate Metrology
-- [国家药品监督管理局 2021](medical-device-self-test-report-framework_nmpa_2021.md) — 医疗器械注册自检管理规定 (English: Provisions on self-testing for medical device registration), Announcement 2021 No. 126 of 2021-10-21; read copy: public-comment
+- [NMPA 2021](medical-device-self-test-report-framework_nmpa_2021.md) — 医疗器械注册自检管理规定 (English: Provisions on self-testing for medical device registration), Announcement 2021 No. 126 of 2021-10-21; read copy: public-comment
 - [Laurie et al. 2021](merkle-log-certificate-transparency-v2_laurie_2021.md) — Certificate Transparency Version 2.0
 - [Chen et al. 2022](mesh-denoising-geometric-learning-survey_chen_2022.md) — Geometric and learning-based mesh denoising: a comprehensive survey
 - [Zscherpel et al. 2022](mesofocus-450kv-ct-geometric-calibration_zscherpel_2022.md) — Neue Möglichkeiten für die CT durch Mesofocus-Röhren mit 450 kV [New possibilities for CT with 450 kV mesofocus tubes]
-- [Metaio metaimage documentation (2012)](metaio-metaimage-documentation_itk_2012.md) — Insight Software Consortium (n.d., archived ITK wiki). ITK/MetaIO/Documentation — MetaIO and the MetaImage header format (.mha/.mhd). https://insights
+- [MetaIO documentation](metaio-metaimage-documentation_itk_2012.md) — Insight Software Consortium (n.d., archived ITK wiki). ITK/MetaIO/Documentation — MetaIO and the MetaImage header format (.mha/.mhd). https://insights
 - [Glinz et al. 2022](metal-artifacts-attenuation-phase-microct_glinz_2022.md) — Metal Artifacts in Attenuation and Phase Contrast X-Ray Microcomputed Tomography: A Comparative Study
 - [Park et al. 2014](metal-artifacts-characterization_park_2014.md) — Characterization of Metal Artifacts in X-ray Computed Tomography
 - [Osipov et al. 2023](metal-artifacts-transparency-adc-depth_osipov_2023.md) — The Nature of Metal Artifacts in X-ray Computed Tomography and Their Reduction by Optimization of Tomography Systems Parameters
@@ -74,7 +74,7 @@
 - [CCL 2026](mise-en-pratique-metre_bipm_2026.md) — Mise en pratique for the definition of the metre in the SI. SI Brochure 9th edition (2019), Appendix 2, v1.2, 2026-06-19
 - [Pelt & Sethian 2018](mixed-scale-dense-cnn-image-analysis_pelt_2018.md) — A mixed-scale dense convolutional neural network for image analysis
 - [Gawdzińska et al. 2018](mmc-casting-quality-material-factors_gawdzinska_2018.md) — Material factors affecting quality of castings made of metal-ceramic composites
-- [鈴木伸哉 Suzuki & 小池忠男 Koike 2018](mmr-explanation_suzuki_2018.md) — 最大実体公差方式 解説（前編）―機械製図のⓂとは何か？―
+- [Suzuki & Koike 2018](mmr-explanation_suzuki_2018.md) — 最大実体公差方式 解説（前編）―機械製図のⓂとは何か？―
 - [Le Gratiet et al. 2016](model-assisted-pod-metamodel-methodology_le-gratiet_2016.md) — Model Assisted Probability of Detection curves: new statistical tools and progressive methodology
 - [Sandia National Laboratories & Kansas City… 2018](model-authorized-product-realization_snl_2018.md) — Model Authorized Product Realization (MAP-R) Analysis
 - [Ismailov & Lewis 2024](model-based-first-article-inspection_ndia_2024.md) — Strategic Standardization: Model-Based First Article Inspection

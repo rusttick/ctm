@@ -9,10 +9,10 @@ Exchange files can carry check values that let the receiver confirm nothing chan
 
 - [Validation properties](../../glossary/v.md#validation-property) are values such as volume, surface area and centroid, written into a STEP file so a receiver can recompute and compare them.
 - A cloud of sample points on each face (COPS) lets the receiver check that every translated face stays within an accepted deviation.
-- Tessellated geometry and PMI have their own validation properties.
+- [Tessellated geometry](../../glossary/t.md#tessellated-geometry) and PMI have their own validation properties.
 - When the 3D model is the authority, its geometry can deform in translation, archiving or CAD upgrade; a Japanese paper reports that the US aviation regulator asks industry to define a check against this.
 - [LOTAR](../../glossary/l.md#lotar) (EN 9300) is the aerospace series for long-term archiving and retrieval of CAD and PMI, typically in STEP AP242 with validation properties.
-- An aerospace thesis kept exact geometry in 3D PDF with PRC, but annotations and assemblies needed other routes.
+- An aerospace thesis kept exact geometry in [3D PDF](../../glossary/0-9.md#3d-pdf) with PRC, but annotations and assemblies needed other routes.
 - Aerospace life cycles beyond 50 and 70 years are cited as the reason for archiving rules.
 
 ## Validation properties
@@ -25,7 +25,7 @@ Exchange files can carry check values that let the receiver confirm nothing chan
 - Tessellated validation properties cover bounding box, number of facets, surface area, centre point and curve length, at part and geometry level [CAx Implementor Forum 2019](../../sources/r/rp-tessellated-3d-geometry_caxif_2024.md).
 - PMI validation properties give counts and checks for semantic and graphic PMI so a receiver can verify completeness [CAx Implementor Forum 2024](../../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md).
 - A NIST tool reports validation properties found in a STEP file [Lipman 2017](../../sources/s/step-file-analyzer_lipman_2017.md).
-- A NIST paper on additive manufacturing also names validation properties and archiving among the STEP features relevant there [Lipman & McFarlane 2015](../../sources/m/mbe-concepts-additive-manufacturing_lipman_2015.md).
+- A NIST paper on [additive manufacturing](../../glossary/a.md#additive-manufacturing) also names validation properties and archiving among the STEP features relevant there [Lipman & McFarlane 2015](../../sources/m/mbe-concepts-additive-manufacturing_lipman_2015.md).
 - How much PMI the translators of 2013 kept is on [Testing PMI in CAD software and exchange files](pmi-conformance-testing.md) [Cheney & Fischer 2015a](../../sources/p/pmi-ctc-validation-report2_cheney_2015.md).
 
 ## When the authority model changes
@@ -44,11 +44,11 @@ Exchange files can carry check values that let the receiver confirm nothing chan
   - part 003 sets fundamentals and refers to the OAIS reference model; part 005 covers authentication and verifying integrity during archiving and retrieval;
   - the reference-process parts follow the OAIS functions: ingest, archival storage, retrieval and removal.
 - The parts are known from catalogue abstracts and free previews of two parts; NAS 9300 is the US designation.
-- The PMI Unicode string practice was first developed at the request of the LOTAR project [CAx Implementor Forum 2023b](../../sources/r/rp-pmi-unicode-strings_caxif_2023.md).
+- The [PMI Unicode string](../../glossary/p.md#pmi-unicode-string) practice was first developed at the request of the LOTAR project [CAx Implementor Forum 2023b](../../sources/r/rp-pmi-unicode-strings_caxif_2023.md).
 - A preservation report on CAD [Ball 2013](../../sources/p/preserving-cad_ball_2013.md):
   - surveys exchange and viewing formats and which of them carry exact geometry, meshes and PMI; see [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md);
   - describes VDA 4958, which applies the OAIS model to industrial archives with a "requirements model" of the information needed to specify a product or prove compliance;
-  - names other approaches: lightweight formats from the KIM project, the FACADE and SHAMAN projects, and emulation.
+  - names other approaches: lightweight formats from the KIM project, the FACADE and SHAMAN projects, and [emulation](../../glossary/e.md#emulation).
 - The Library of Congress lists STEP as acceptable for 2D and 3D CAD and assesses its Part 21 file for archiving; see [STEP application protocols](step-application-protocols.md) [Library of Congress 2026b](../../sources/l/loc-step-file-format-description_loc.md).
 - China has a 2025 standard on filing and managing CAD records, drafted with aircraft, space and power-construction groups; it was not read [GB/T 17678-2025](../../sources/g/gb-t-17678-cad-files-archiving_sac_2025.md).
 - An archive format for 3D PDF engineering documents, PDF/A-4e, is on [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md).
@@ -61,7 +61,7 @@ Exchange files can carry check values that let the receiver confirm nothing chan
   - exact geometry was kept in direct conversion, but the display of 3D annotations degraded; converting native to STEP and then to PDF resolved it;
   - assemblies were not satisfactory, so 2D drawings were kept for assemblies in the short term.
 - A related thesis names long-term storage among the seven processes that still depend on drawings, and notes aerospace life cycles beyond 50 years [Quintana 2011](../../sources/e/elimination-dessins-modification-ingenierie_quintana_2011.md).
-- Archiving of measurement records and provenance is on [Reproducibility and archival](../reproducibility-and-archival/README.md).
+- Archiving of measurement records and [provenance](../../glossary/p.md#provenance) is on [Reproducibility and archival](../reproducibility-and-archival/README.md).
 
 ## Gaps and open questions
 

@@ -17,7 +17,7 @@ Defense Logistics Agency (2024). Defense Logistics Acquisition Directive (DLAD),
 ## Notes
 
 - **Copy read:** URL above)
-- **Found:** 2026-11-09 WebSearch "acquisition.gov DLAD 9.3 first article testing and approval ..." (follow-up of [Far subpart 9 3 first article (2026)](../f/far-subpart-9-3-first-article_gsa_2026.md): DFARS/DLAD provisions)
+- **Found:** 2026-11-09 WebSearch "acquisition.gov DLAD 9.3 first article testing and approval ..." (follow-up of [FAR Subpart 9.3](../f/far-subpart-9-3-first-article_gsa_2026.md): DFARS/DLAD provisions)
 - **Summary:** Agency supplement to FAR 9.3 for spare-parts procurement. A first article test (FAT) in a technical data package must be justified against cheaper assurance methods;
   no FAT for reverse-engineering items, qualified-product codes, commercial items or items lacking technical data. Additional first-article samples may be ordered after a major
   technical-data change, a production lapse over 90 days, or a change of facility, manufacturing process, material, drawing, specification or source (contractor must notify).

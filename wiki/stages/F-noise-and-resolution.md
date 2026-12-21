@@ -2,7 +2,7 @@
 
 # Noise and resolution (stage F)
 
-Every CT volume is blurred and noisy: blur widens edges and hides small details, and noise scatters the grey values of homogeneous material.
+Every CT volume is blurred and noisy: blur widens edges and hides small details, and noise [scatters](../glossary/s.md#scatter) the [grey values](../glossary/g.md#grey-value) of homogeneous material.
 This stage measures both and reduces them by [denoising](../glossary/d.md#denoising) and [deconvolution](../glossary/d.md#deconvolution), which changes the grey values that later stages use to place surfaces.
 
 Previous: [stage E (volume artefact correction)](E-volume-artefact-correction.md) · Next: [stage G (scale correction)](G-scale-correction.md) · Works on: [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md) (as the stage map tags it); some methods need [D0 (raw projections)](../data-levels/D0-raw-projections.md) or [D1 (corrected projections)](../data-levels/D1-corrected-projections.md)
@@ -47,7 +47,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - Total-variation denoising (the Rudin-Osher-Fatemi model with Chambolle's algorithm) is described for reproducible implementation [Duran et al. 2013](../sources/t/total-variation-denoising-chambolle-projection_duran_2013.md).
   - The smoothing weight is set so that the removed part matches the noise standard deviation.
   - It assumes white Gaussian noise, which CT noise after [filtered back-projection](../glossary/f.md#filtered-back-projection) is not. [Staircasing](../glossary/s.md#staircasing) is a known effect.
-- A porosity pipeline for low-density ceramics uses 3D non-local means, then [CNN](../glossary/c.md#convolutional-neural-network) segmentation [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md).
+- A [porosity](../glossary/p.md#porosity) pipeline for low-density ceramics uses 3D non-local means, then [CNN](../glossary/c.md#convolutional-neural-network) [segmentation](../glossary/s.md#segmentation) [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md).
   - Gaussian, median, bilateral and non-local-means filters were compared on grey-value histograms; patch 9 × 9 × 9 [voxels](../glossary/v.md#voxel) in the example.
   - Fewer pores were mis-segmented than with thresholding. The confidence interval excludes the systematic error of denoising.
 
@@ -64,7 +64,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 
 - A denoising network, a deblurring network and a light non-local-means pass condition volumes [Tsamos et al. 2023](../sources/n/noise-blur-removal-xct-synthcond_tsamos_2023.md).
   - Trained on [synthetic training data](../glossary/s.md#synthetic-training-data) of an aluminium-silicon composite, since artefact-free real volumes do not exist.
-  - Stated efficiencies on the authors' metrics: 92 % combined, 99 % denoising, 95 % sharpening. Trained for one material class.
+  - Stated efficiencies on the authors' metrics: 92 % combined, 99 % denoising, 95 % sharpening. Trained for one [material class](../glossary/m.md#material-class).
 - [Super-resolution](../glossary/s.md#super-resolution) networks were trained on 12000 pairs of rock slices [Wang et al. 2019](../sources/s/super-resolution-micro-ct-deeprock-edsrgan_wang_2019.md).
   - The plain network gave 3–5 dB better pixel accuracy than bicubic [interpolation](../glossary/i.md#interpolation).
   - The [generative adversarial network](../glossary/g.md#generative-adversarial-network) version recovered realistic texture but scored lower per pixel, and may regenerate noise-like texture.
@@ -86,7 +86,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - [ITK](../software/itk.md) (Apache-2.0): anisotropic diffusion, bilateral, total variation, patch-based denoising, and Richardson-Lucy, Wiener and Tikhonov deconvolution; [SimpleITK](../software/simpleitk.md) (Apache-2.0) wraps them.
 - [TIGRE](../software/tigre.md) (BSD-3-Clause; the README asks that the authors be cited): 3D total-variation denoising.
 - [noise2inverse](../software/noise2inverse.md) (GPL-3.0): reference code. It calls the GPL-3.0 [ASTRA Toolbox](../software/astra-toolbox.md); its README warns that another ASTRA version changes pixel intensities.
-- [msdnet](../software/msdnet.md) (MIT; citation requested): a mixed-scale dense network for denoising. [PoreSpy](../software/porespy.md) (MIT): non-local means. [MorphoLibJ](../software/morpholibj.md) (LGPL-3.0): morphological filters.
+- [msdnet](../software/msdnet.md) (MIT; citation requested): a [mixed-scale dense network](../glossary/m.md#mixed-scale-dense-network) for denoising. [PoreSpy](../software/porespy.md) (MIT): non-local means. [MorphoLibJ](../software/morpholibj.md) (LGPL-3.0): morphological filters.
 - [LEAP](../software/leap.md) (MIT; NOTICE with a US-government sponsorship disclaimer): detector deblur on projections and 3D denoising.
 - [CTSimU toolbox](../software/ctsimu-toolbox.md) (Apache-2.0): MTF from an edge or [line spread function](../glossary/l.md#line-spread-function), and noise measurement.
 - No open code was found for noise power from repeat scans, or for MTF and noise [phantom](../glossary/p.md#phantom) evaluation beyond the CTSimU routine.
@@ -95,7 +95,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 
 - No source attaches an [uncertainty](../glossary/m.md#measurement-uncertainty) to a denoising or deconvolution step; which uncertainty belongs to a learned step is open. See [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
 - What the stage can pass on: MTF and noise figures that describe the data, and in simulation the share of dimensional deviation each effect causes.
-  - On an aluminium hole plate, detector MTF caused about 0.010 mm and noise about 0.008 mm [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md); details on [Measuring resolution and noise](resolution-and-noise-measurement.md).
+  - On an aluminium [hole plate](../glossary/h.md#hole-plate), detector MTF caused about 0.010 mm and noise about 0.008 mm [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md); details on [Measuring resolution and noise](resolution-and-noise-measurement.md).
 - The resolution study plans to turn the centre-to-edge difference into an uncertainty contribution [Shan et al. 2026](../sources/n/non-uniform-spatial-resolution-xct-mtf_shan_2026.md).
 - Where the chain breaks: filtering changes the noise statistics that later noise-based methods assume, and no source quantifies how filters move the surface (see [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md)).
 
@@ -106,7 +106,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - Not read: 3D position-dependent PSF mapping (Chen & Ning 2004) and sphere-based 3D MTF papers; local 3D noise power for [FDK](../glossary/f.md#fdk-algorithm) (Baek & Pelc 2011).
 - No noise power source for [polychromatic](../glossary/p.md#polychromatic) industrial systems with metal parts.
 - Learned methods rely on synthetic or domain-specific training data; one source flags invented texture from adversarial networks.
-- A 3D learned deblurring paper (2026) was walled. Language sweeps were not run, and the subject is not saturated.
+- A 3D learned deblurring paper (2026) was walled. [Language sweeps](../glossary/l.md#language-sweep) were not run, and the subject is not saturated.
 
 ## See also
 

@@ -9,15 +9,15 @@ This page gathers the identifiers the research recorded for certificates, physic
 
 - A laboratory's certificate number is not globally unique, so one guide recommends a random [UUID](../../glossary/u.md#uuid) beside it.
 - The [identification link](../../glossary/i.md#identification-link) standard makes a physical object's identifier also a web link to its digital information.
-- The asset administration shell carries a global asset identifier and specific identifiers such as serial numbers.
+- The [asset administration shell](../../glossary/a.md#asset-administration-shell) carries a global asset identifier and specific identifiers such as serial numbers.
 - Passport identifiers work at three levels: model, batch and single item.
 - A Czech proposal gives measuring instruments an open national identifier with a [check character](../../glossary/c.md#check-character), carried in a DataMatrix code.
 - A research-data group defined [persistent identifiers for instrument instances](../../glossary/p.md#pidinst).
-- Units, constants and quantity kinds get web addresses as identifiers; [decentralised identifiers](../../glossary/d.md#decentralised-identifier) need no central registry.
+- Units, constants and [quantity kinds](../../glossary/q.md#quantity-kind) get web addresses as identifiers; [decentralised identifiers](../../glossary/d.md#decentralised-identifier) need no central registry.
 
 ## Identifiers of certificates
 
-- The pressure guide recommends a random UUID in 8-4-4-4-12 form as the certificate's unique identifier [DKD-E 6-1](../../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md).
+- The pressure guide recommends a random UUID in 8-4-4-4-12 form as the certificate's [unique identifier](../../glossary/u.md#unique-identifier) [DKD-E 6-1](../../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md).
   - It adds tagged identifications for the certificate identifier, the certificate number required by ISO/IEC 17025 and the order number.
 - The common administrative core has a certificate number, an optional revision number and the number of the first certificate issued [DKD-E 0-2](../../sources/m/machine-readable-certificates-iso17000_krah_2024.md).
 - A revision database stores identifier, certificate number, issue date and a [hash](../../glossary/h.md#hash) of the order number for each certificate [Schönhals et al. 2026](../../sources/d/dcc-traceability-chain-industry-dcc2ind_schoenhals_2026.md).
@@ -31,7 +31,7 @@ This page gathers the identifiers the research recorded for certificates, physic
   - It applies to objects supplied as individual units by a manufacturer with a unique identity; it does not regulate nameplate content.
   - Only the scope was seen; the standard is paywalled. A second part for types, lots and batches exists but was not searched.
 - The asset administration shell carries a [global asset identifier](../../glossary/g.md#global-asset-identifier) in the identification-link format, and specific identifiers such as serial and part numbers [AAS metamodel (IDTA-01001)](../../sources/a/aas-metamodel-idta-01001_idta_2026.md).
-  - Shells, submodels and concept descriptions are identified by web addresses, registration data identifiers or UUIDs.
+  - Shells, [submodels](../../glossary/s.md#submodel) and concept descriptions are identified by web addresses, registration data identifiers or UUIDs.
 - The European passport identifier standard covers products, economic operators and facilities [EN 18219](../../sources/e/en-18219-dpp-unique-identifiers_cen_2026.md):
   - product identifiers at three levels: model, batch and individual item;
   - schemes with issuing agencies, self-issuing systems or both.
@@ -41,8 +41,8 @@ This page gathers the identifiers the research recorded for certificates, physic
 ## Identifiers of measuring instruments
 
 - A research-data working group defined persistent, resolvable identifiers for instrument instances [Stocker et al. 2020](../../sources/p/persistent-identification-instruments_stocker_2020.md):
-  - from 10 use cases it collected 43 metadata properties; common ones are identifier, name, description, type, owner, manufacturer and date;
-  - its schema adds model, related identifiers, alternate identifiers such as the serial number, and measured variables;
+  - from 10 use cases it collected 43 [metadata](../../glossary/m.md#metadata) properties; common ones are identifier, name, description, type, owner, manufacturer and date;
+  - its [schema](../../glossary/s.md#schema) adds model, related identifiers, alternate identifiers such as the serial number, and measured variables;
   - it was prototyped on DOIs and on Handles; DOI metadata lacked an "instrument" type and a "was used in" relation;
   - calibration and configuration metadata are outside the core schema.
 - A Czech pilot proposes an open national identifier for measuring instruments, assigned to existing instruments rather than by makers [ÚNMZ pilot (Korčák 2025)](../../sources/d/digitalni-kalibracni-list-prm-vii-9-25_unmz_2025.md):
@@ -59,7 +59,7 @@ This page gathers the identifiers the research recorded for certificates, physic
 - Colombia's national institute plans to link outputs to SI Reference Point identifiers for units and for the capabilities behind each service [Paredes et al. 2025](../../sources/m/metrological-information-management-system-r-shiny_paredes_2025.md).
 - A decentralised identifier resolves to a document with the controller's keys and service endpoints, without a central registry [DID Core (W3C)](../../sources/d/decentralized-identifiers-did-core_w3c_2022.md).
   - Resolution returns version metadata, so earlier versions can be retrieved.
-- The German accreditation number is encoded in a fixed pattern in the seal certificate; see [Accreditation in the trust chain](accreditation-in-the-trust-chain.md) [DAkkS TSPS](../../sources/d/dakks-trust-service-practice-statement_dakks_2026.md).
+- The German [accreditation](../../glossary/a.md#accreditation) number is encoded in a fixed pattern in the seal certificate; see [Accreditation in the trust chain](accreditation-in-the-trust-chain.md) [DAkkS TSPS](../../sources/d/dakks-trust-service-practice-statement_dakks_2026.md).
 - Identifiers for software source code are on [Archiving and identifying source code](../reproducibility-and-archival/software-source-archival.md) [SWHID.org 2025](../../sources/s/swhid-specification-v12_swhid_2025.md).
 
 ## Carriers
@@ -70,7 +70,7 @@ This page gathers the identifiers the research recorded for certificates, physic
 ## Gaps and open questions
 
 - GS1 Digital Link, ISO/IEC 15459 and the second part of IEC 61406 were not searched; GS1 was skipped until its IP terms are checked.
-- No source gives identifiers to CT reference objects, CT systems or CT data sets.
+- No source gives identifiers to CT [reference objects](../../glossary/r.md#reference-object), CT systems or CT data sets.
 - How an identifier on a scanned part would link to its CT result and the certificates behind it is not described in the record.
 
 ## See also

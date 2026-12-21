@@ -12,13 +12,13 @@ In industrial cone-beam CT of dense parts this [scatter](../../glossary/s.md#sca
 - The [scatter-to-primary ratio](../../glossary/s.md#scatter-to-primary-ratio) grows with object size and transmission length and with voltage; it is far higher than in medical CT.
 - Above 1.022 MeV, [pair production](../../glossary/p.md#pair-production) adds 511 keV annihilation photons to the scatter.
 - In the Compton range, scatter depends on [electron density](../../glossary/e.md#electron-density) rather than on [atomic number](../../glossary/a.md#atomic-number).
-- Scatter and beam hardening interact; removing one makes the other more visible.
+- Scatter and [beam hardening](../../glossary/b.md#beam-hardening) interact; removing one makes the other more visible.
 - No tabulated set of scatter-to-primary ratios by material, thickness and voltage was found.
 
 ## Where scatter comes from
 
 - Object scatter, cabinet or environmental scatter, and detector-internal scatter are distinguished [Lifton et al. 2025](../../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md) [Bhatia 2016](../../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md).
-- Inside the detector, backscatter from material behind the scintillator and light spread in the scintillator ([veiling glare](../../glossary/v.md#veiling-glare)) both add signal [Bhatia 2016](../../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md).
+- Inside the detector, backscatter from material behind the [scintillator](../../glossary/s.md#scintillator) and light spread in the scintillator ([veiling glare](../../glossary/v.md#veiling-glare)) both add signal [Bhatia 2016](../../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md).
 - Radiation scattered in material next to the detector layer (panel casings, cassettes) adds unsharpness [Zscherpel et al. 2003](../../sources/d/detector-unsharpness-two-component_zscherpel_2003.md). Only the abstract was read.
 - A composite-CT thesis found a backscatter signal generated inside the detector that its simulator had not modelled; it was measured behind a lead-blocked strip [Uhry 2016](../../sources/x/xray-ct-optimisation-composite-defects_uhry_2016.md).
 - Air scatter was modelled separately in a Monte Carlo thesis [Chyba 2009](../../sources/m/monte-carlo-xray-interactions-sample-detector-ct_chyba_2009.md).
@@ -35,10 +35,10 @@ In industrial cone-beam CT of dense parts this [scatter](../../glossary/s.md#sca
 
 ### Simulations by material and voltage
 
-- Monte Carlo simulation of PMMA, aluminium and iron cylinders from 90 to 450 kV gave primary and scatter images [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md):
+- [Monte Carlo simulation](../../glossary/m.md#monte-carlo-simulation) of PMMA, aluminium and iron cylinders from 90 to 450 kV gave primary and scatter images [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md):
   - scattered photons rose with voltage and with lower atomic number;
   - for low atomic number the scatter was nearly uniform; for iron it followed the object's shape;
-  - with an ideal detector, scatter changed defect detectability by under 5 % in most cases, and by about 15 % where the ratio lay between 1 and 5.
+  - with an ideal detector, scatter changed [defect](../../glossary/d.md#defect) detectability by under 5 % in most cases, and by about 15 % where the ratio lay between 1 and 5.
 
 ### Measured and simulated cases
 
@@ -53,7 +53,7 @@ In industrial cone-beam CT of dense parts this [scatter](../../glossary/s.md#sca
 ### Scatter and noise
 
 - Steel produced more noise than aluminium at the same transmission, attributed to scatter [Gallardo et al. 2025](../../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md); scatter from metal also degraded polymer features [Gallardo et al. 2024](../../sources/m/metal-polymer-material-density-xct_gallardo_2024.md).
-- In composites, object scatter lowered contrast-to-noise ratio more than changing the voltage did [Uhry 2016](../../sources/x/xray-ct-optimisation-composite-defects_uhry_2016.md).
+- In composites, object scatter lowered [contrast-to-noise ratio](../../glossary/c.md#contrast-to-noise-ratio) more than changing the voltage did [Uhry 2016](../../sources/x/xray-ct-optimisation-composite-defects_uhry_2016.md).
 
 ## How geometry and hardware change it
 
@@ -65,7 +65,7 @@ In industrial cone-beam CT of dense parts this [scatter](../../glossary/s.md#sca
 
 ## What scatter does to results
 
-- Scatter is not removed by beam-hardening correction [Deshmukh 2025](../../sources/b/beam-hardening-correction-accuracies_deshmukh_2025.md).
+- Scatter is not removed by [beam-hardening correction](../../glossary/b.md#beam-hardening-correction) [Deshmukh 2025](../../sources/b/beam-hardening-correction-accuracies_deshmukh_2025.md).
 - Scatter explained the differences between simulated and measured beam-hardening ratios in a filter-selection study [Müller et al. 2021](../../sources/p/prefilter-tube-voltage-optimisation-simulation_mueller_2021.md).
 - In MeV dual-energy radiography, inaccurate scatter models biased material discrimination strongly; known scatter restored it [Gilbert et al. 2025](../../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md).
 - Three theses on scatter could not be read:

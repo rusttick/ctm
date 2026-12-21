@@ -3,12 +3,12 @@
 # Glass, ceramic and coating defects
 
 Brittle materials such as ceramics and glass fail from small [flaws](../../glossary/f.md#flaw), so their sources classify flaws by where they sit and what they are; glass products also have standards on visible faults.
-This page covers ceramics, glass in building, optical elements, and coatings including thermal spray, for which the research holds vocabularies and rating scales but little on defects.
+This page covers ceramics, glass in building, optical elements, and coatings including thermal spray, for which the research holds vocabularies and rating scales but little on [defects](../../glossary/d.md#defect).
 
 ## In brief
 
 - The NIST fractography guide holds the most detailed public flaw taxonomy for ceramics and glasses: volume-, surface- and edge-distributed flaws.
-- Glass for building has standards on optical and visual faults; optical elements have drawing indications for surface imperfections and tolerances for [bubbles](../../glossary/b.md#bubble), [inclusions](../../glossary/i.md#inclusion), [striae](../../glossary/s.md#striae) and homogeneity.
+- Glass for building has standards on optical and visual faults; optical elements have drawing indications for [surface imperfections](../../glossary/s.md#surface-imperfection) and tolerances for [bubbles](../../glossary/b.md#bubble), [inclusions](../../glossary/i.md#inclusion), [striae](../../glossary/s.md#striae) and homogeneity.
 - ISO 10110-18 is one of the few volumetric acceptance schemes in the research.
 - Ceramic defect terms also exist for domestic ware and for macro-heterogeneity in fine ceramics, held from catalogue entries.
 - [Thermal-spray](../../glossary/t.md#thermal-spraying) and paint coatings have vocabularies and rating scales, but no readable defect classification of sprayed coatings was found.
@@ -35,7 +35,7 @@ This page covers ceramics, glass in building, optical elements, and coatings inc
 
 ## Optical elements
 
-- ISO 10110-7:2017 states how to give the acceptance level of surface imperfections on drawings of optical elements and assemblies [ISO 10110-7 and -18](../../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md):
+- ISO 10110-7:2017 states how to give the acceptance level of surface [imperfections](../../glossary/i.md#imperfection) on drawings of optical elements and assemblies [ISO 10110-7 and -18](../../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md):
   - localised imperfections (pits, digs), edge chips and long scratches, on coated or uncoated surfaces;
   - acceptance considers function (image forming, durability) and appearance;
   - permissible imperfections are given either by affected area (dimensional method) or by visibility (visibility method).
@@ -50,18 +50,18 @@ This page covers ceramics, glass in building, optical elements, and coatings inc
 - ISO 14917:2017 defines thermal-spray processes and terms and classes processes by spray material, kind of operation and energy carrier [ISO 14917:2017](../../sources/i/iso-14917-thermal-spray-terminology_iso_2017.md).
 - ISO 14923:2003 covers characterisation and testing of sprayed coatings; only its title is recorded [ISO 14923:2003](../../sources/i/iso-14923-thermal-spray-coating-characterization_iso_2003.md).
 - The ISO 4628 series designates the quantity and size of coating defects and the intensity of uniform changes, with pictorial reference scales [ISO 4628 series](../../sources/i/iso-4628-coating-defect-designation_iso_2016.md).
-  - Its parts cover blistering, rusting, cracking, flaking, chalking, filiform corrosion and others.
+  - Its parts cover [blistering](../../glossary/b.md#blistering), rusting, cracking, flaking, chalking, filiform corrosion and others.
   - The defects are mainly from ageing and weathering, not from manufacture.
-- Chinese catalogue entries name a guidance document on porosity of thermal-sprayed coatings (GB/Z 45463-2025) and a standard on porosity definitions for coatings (GB/T 43101-2023) [GB/T 44524-2024 entry](../../sources/g/gbt-44524-am-metal-porosity-ct_sac.md).
+- Chinese catalogue entries name a guidance document on [porosity](../../glossary/p.md#porosity) of thermal-sprayed coatings (GB/Z 45463-2025) and a standard on porosity definitions for coatings (GB/T 43101-2023) [GB/T 44524-2024 entry](../../sources/g/gbt-44524-am-metal-porosity-ct_sac.md).
 - GB/T 26296-2010 names defects of anodic oxide and organic coatings on aluminium [GB/T 26296-2010](../../sources/g/gbt-other-process-defect-standards_sac.md).
 - An ASTM method for area-percent porosity in thermal-spray coatings is held by designation only.
-- Laser cladding is on [Additive manufacturing defects](additive-manufacturing-defects.md); conformal coatings on electronics are on [Electronics assembly defects](electronics-assembly-defects.md).
+- Laser cladding is on [Additive manufacturing defects](additive-manufacturing-defects.md); [conformal coatings](../../glossary/c.md#conformal-coating) on electronics are on [Electronics assembly defects](electronics-assembly-defects.md).
 
 ## What CT would have to see
 
 - Bubbles, inclusions and striae in glass, and pores, agglomerates and inclusions in ceramics.
 - Cracks and chips at surfaces and edges.
-- Porosity and delamination in coatings, which no source here describes for CT.
+- Porosity and [delamination](../../glossary/d.md#delamination) in coatings, which no source here describes for CT.
 
 ## Gaps and open questions
 
@@ -77,9 +77,9 @@ This page covers ceramics, glass in building, optical elements, and coatings inc
 
 ## Sources
 
+- [Chinese defect standards for other processes (series)](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
 - [EN 572-2:2012](../../sources/e/en-572-2-float-glass-defects_cen_2012.md) — EN 572-2:2012 — Glass in building — Basic soda lime silicate glass products — Part 2: Float glass
 - [EN 843-6:2009](../../sources/e/en-843-6-ceramics-fractography_cen_2009.md) — EN 843-6:2009 — Advanced technical ceramics — Mechanical properties of monolithic ceramics at room temperature — Part 6: Guidance for fractographic investigation
-- [GBT other process defect standards](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
 - [ISO 10110-7:2017](../../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md) — ISO 10110-7:2017 — Optics and photonics — Preparation of drawings for optical elements and systems — Part 7: Surface imperfections
 - [ISO 12543-6:2021](../../sources/i/iso-12543-6-laminated-glass-appearance_iso_2021.md) — ISO 12543-6:2021 — Glass in building — Laminated glass and laminated safety glass — Part 6: Appearance
 - [ISO 14917:2017](../../sources/i/iso-14917-thermal-spray-terminology_iso_2017.md) — ISO 14917:2017 — Thermal spraying — Terminology, classification

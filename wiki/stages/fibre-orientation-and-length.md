@@ -3,7 +3,7 @@
 # Fibre orientation and length
 
 In a [fibre-reinforced polymer](../glossary/f.md#fibre-reinforced-polymer) the direction and length of the fibres set stiffness and strength, so CT is used to measure them inside moulded parts.
-Two kinds of method exist: texture methods that read an average direction from the grey values, and tracking methods that find each fibre and so also give its length.
+Two kinds of method exist: texture methods that read an average direction from the [grey values](../glossary/g.md#grey-value), and tracking methods that find each fibre and so also give its length.
 
 ## In brief
 
@@ -29,7 +29,7 @@ Two kinds of method exist: texture methods that read an average direction from t
   - Ground truth: cylinders fitted by hand to every fibre in small cut-outs.
   - The share of correctly extracted fibres was 97.2, 93.7 and 76.9 %.
   - Error types: one fibre split in two, two fibres wrongly joined, short fibres lost.
-  - The diagonal values of the orientation tensor barely changed across these voxel sizes.
+  - The diagonal values of the orientation tensor barely changed across these [voxel sizes](../glossary/v.md#voxel-size).
 - Through a 2 mm moulded sheet, tensors at 21 depths were compared with polishing, plasma etching and optical ellipse fitting.
   - Mean tensor values from CT and sectioning differed by less than 0.007.
 - Stated limits: the length distribution is more sensitive to resolution than orientation; at 3 µm touching fibres blur; one material only.
@@ -58,7 +58,7 @@ Two kinds of method exist: texture methods that read an average direction from t
   - Training data: slices of two samples with reference labels made by a semi-supervised method published with the data; the scans came from a synchrotron.
   - [Dice](../glossary/d.md#dice-score) and Matthews coefficients were above 92.28 ± 9.65 % and up to 98.42 ± 0.03 %, measured against that reference.
   - The networks sometimes separated fibres that the reference missed; separating single fibres afterwards is not covered.
-  - The authors released their pipeline under a stated permissive licence; the repository was not read.
+  - The authors released their pipeline under a stated [permissive licence](../glossary/p.md#permissive-licence); the repository was not read.
 
 ## Reference data and reference objects
 
@@ -77,7 +77,7 @@ Two kinds of method exist: texture methods that read an average direction from t
 ## Gaps and open questions
 
 - Ground truth for single short fibres is built by hand or from other measurements in every source; synthetic ground truth is named as future work.
-- Not read: a comparison of orientation algorithms (Pinter et al. 2018), single-fibre segmentation for unidirectional composites (Emerson et al. 2017) and fibre length from CT (Teszmann et al. 2010).
+- Not read: a comparison of orientation algorithms (Pinter et al. 2018), single-fibre [segmentation](../glossary/s.md#segmentation) for unidirectional composites (Emerson et al. 2017) and fibre length from CT (Teszmann et al. 2010).
 - No source propagates the uncertainty of measured orientation or length into property predictions.
 
 ## See also

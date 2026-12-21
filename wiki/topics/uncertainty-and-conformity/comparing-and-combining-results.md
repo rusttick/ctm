@@ -8,10 +8,10 @@ Metrology has formal rules for this from international [key comparisons](../../g
 ## In brief
 
 - Two results with expanded uncertainties are compared by the [normalised error](../../glossary/n.md#normalised-error) E_n; a magnitude up to 1 counts as agreement.
-- Under the CIPM MRA only key comparisons of the international committees produce a [key comparison reference value](../../glossary/k.md#key-comparison-reference-value) (KCRV).
+- Under the [CIPM MRA](../../glossary/c.md#cipm-mra) only key comparisons of the international committees produce a [key comparison reference value](../../glossary/k.md#key-comparison-reference-value) (KCRV).
 - Each participant's [degree of equivalence](../../glossary/d.md#degree-of-equivalence) is its deviation from the KCRV with an expanded uncertainty at 95 %.
 - Statisticians advising the comparisons ask that the statistical model be chosen after the data are in, and that [dark uncertainty](../../glossary/d.md#dark-uncertainty) be accounted for.
-- A NIST decision tree picks among weighted averages, a weighted median and Bayesian hierarchical models.
+- A NIST [decision tree](../../glossary/d.md#decision-tree) picks among weighted averages, a weighted median and Bayesian hierarchical models.
 - Inconsistent data need extra assumptions: largest consistent subset, laboratory-effect models, model averaging or enlarged uncertainties.
 - Redundant measurements can also be reconciled under process constraints into one value with smaller uncertainty.
 - In CT, combining scans is the subject of [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md); interlaboratory CT practice is in [CT standards and performance verification](../ct-standards-and-verification/README.md).
@@ -31,7 +31,7 @@ Metrology has formal rules for this from international [key comparisons](../../g
   - Types: CIPM key and supplementary comparisons, regional key and supplementary comparisons, and pilot studies.
   - It covers organisation, technical protocol, registration in the KCDB, participation, outcomes, reports (Draft A, Draft B, Final Report), disagreements and monitoring.
 - Outcomes:
-  - only CIPM key comparisons generate a KCRV with its standard uncertainty, by a method fixed in the protocol;
+  - only CIPM key comparisons generate a KCRV with its [standard uncertainty](../../glossary/s.md#standard-uncertainty), by a method fixed in the protocol;
   - regional comparisons link to it through participants common to both;
   - a degree of equivalence is the deviation from the KCRV with its expanded uncertainty at 95 % (often k = 2), shown in a graph of equivalence.
 - Rules:
@@ -40,8 +40,8 @@ Metrology has formal rules for this from international [key comparisons](../../g
   - discrepant results cannot be withdrawn except for reasons not attributable to the participant;
   - results inconsistent with a laboratory's CMCs lead to a review of the CMCs.
 - The European guide on comparisons repeats these rules and adds hybrid comparisons; it is held as a note on the same record.
-- The length committee's guide for dimensional key-comparison reports gives a test for comparisons with many measurands per participant [CCL-GD-3](../../sources/c/ccl-key-comparison-guidelines-gd3_bipm_2024.md).
-  - Accept if every |E_n,i| ≤ 1; otherwise compare the sum of squared normalised deviations with the 95th percentile of χ² with M degrees of freedom; otherwise investigate.
+- The length committee's guide for dimensional key-comparison reports gives a test for comparisons with many [measurands](../../glossary/m.md#measurand) per participant [CCL-GD-3](../../sources/c/ccl-key-comparison-guidelines-gd3_bipm_2024.md).
+  - Accept if every |E_n,i| ≤ 1; otherwise compare the sum of squared normalised deviations with the 95th percentile of χ² with M [degrees of freedom](../../glossary/d.md#degrees-of-freedom); otherwise investigate.
 
 ## Choosing a statistical model
 
@@ -69,13 +69,13 @@ Metrology has formal rules for this from international [key comparisons](../../g
 
 ## Reconciling redundant measurements
 
-- A Brazilian thesis reconciles redundant measurements from several laboratories under process constraints, which gives a value with smaller uncertainty, and then sets guard-banded acceptance limits [Matos 2023](../../sources/d/data-reconciliation-guard-bands-sulfur_matos_2023.md). See [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md).
+- A Brazilian thesis reconciles redundant measurements from several laboratories under process constraints, which gives a value with smaller uncertainty, and then sets guard-banded [acceptance limits](../../glossary/a.md#acceptance-limit) [Matos 2023](../../sources/d/data-reconciliation-guard-bands-sulfur_matos_2023.md). See [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md).
 - A Bayesian regression links measurements from several stages of a manufacturing line to predict the final-inspection result with its uncertainty [Papananias et al. 2019](../../sources/b/bayesian-part-quality-multistage_papananias_2019.md). See [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md).
 
 ## Precision experiments and proficiency testing
 
-- Interlaboratory experiments that estimate repeatability and reproducibility follow ISO 5725-2 [ISO 5725 series](../../sources/i/iso-5725-accuracy-trueness-precision_iso.md).
-- Accreditation uses proficiency testing and other [interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison) to monitor the validity of results [ILAC-P9](../../sources/p/policy-proficiency-testing_ilac_2024.md); scoring statistics, E_n among them, are set in ISO 13528 [ISO 13528:2022](../../sources/i/iso-13528-statistics-proficiency-testing_iso_2022.md).
+- Interlaboratory experiments that estimate [repeatability](../../glossary/r.md#repeatability) and [reproducibility](../../glossary/r.md#reproducibility) follow ISO 5725-2 [ISO 5725 series](../../sources/i/iso-5725-accuracy-trueness-precision_iso.md).
+- [Accreditation](../../glossary/a.md#accreditation) uses [proficiency testing](../../glossary/p.md#proficiency-testing) and other [interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison) to monitor the validity of results [ILAC-P9](../../sources/p/policy-proficiency-testing_ilac_2024.md); scoring statistics, E_n among them, are set in ISO 13528 [ISO 13528:2022](../../sources/i/iso-13528-statistics-proficiency-testing_iso_2022.md).
 - CT interlaboratory comparisons are described in [CT standards and performance verification](../ct-standards-and-verification/README.md).
 
 ## Gaps and open questions

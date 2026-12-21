@@ -11,7 +11,7 @@ This page describes the forms and report outlines themselves: how their fields a
 - Form 3 instructions govern units, repeated [characteristics](../../glossary/c.md#characteristic), attached automated results and positional values.
 - The automotive approval package ends in a [part submission warrant](../../glossary/p.md#part-submission-warrant); the German approval volume has its own report with a cover sheet.
 - An American standard defines three methods for reporting actual values against ASME tolerances; it was not read.
-- A US defence [data item description](../../glossary/d.md#data-item-description) gives a full test and inspection report outline, including first article tests.
+- A US defence [data item description](../../glossary/d.md#data-item-description) gives a full test and [inspection report](../../glossary/i.md#inspection-report) outline, including [first article tests](../../glossary/f.md#first-article-test).
 - Chinese, French and Russian practice add record sets, inspection files and inspection operation cards.
 
 What each record must hold, field by field, and how long it is kept, is on [First article records and reports](../first-article-inspection/fai-records-and-reports.md); how results are entered is on [Measuring and recording results in first article inspection](../first-article-inspection/fai-measurement-and-results.md).
@@ -35,7 +35,7 @@ The instructions state these rules [9102 forms (IAQG 2020)](../../sources/a/as91
 - Identical characteristics may be listed one by one or as the minimum and maximum of the measured values.
   - A nonconforming one is always listed separately with its value.
 - Automated inspection results may be referenced as pass or fail and attached.
-  - Characteristic numbers must be clearly linked, and results must trace to them and compare directly with the design characteristic.
+  - Characteristic numbers must be clearly linked, and results must trace to them and compare directly with the [design characteristic](../../glossary/d.md#design-characteristic).
 - Coordinate-measuring data alone is not accepted for a positional tolerance; the actual positional value must be shown.
 - Laboratory reports or test certificates may be entered as pass or fail with a reference, if they show specific values.
 - Electronic identification and signature are accepted.
@@ -63,11 +63,11 @@ The instructions state these rules [9102 forms (IAQG 2020)](../../sources/a/as91
 ## Defence test and inspection report outline
 
 The US defence data item DI-NDTI-80809B (1997) sets content and format for a contractor test or inspection report [DI-NDTI-80809B](../../sources/t/test-inspection-report-did_dod_1997.md).
-It covers developmental, qualification and acceptance testing, explicitly including first article acceptance tests, and a contractor's own format is acceptable.
+It covers developmental, qualification and acceptance testing, explicitly including first article [acceptance tests](../../glossary/a.md#acceptance-test), and a contractor's own format is acceptable.
 
 - Cover data: date, report number, contractor, contract line, type of test, item, period, requiring activity, security class.
 - Item identity: nomenclature, stock number, model, part and serial numbers, lot, engineering changes, specification, date of manufacture.
-- Requirements tied to the contract, with acceptance limits and environmental criteria.
+- Requirements tied to the contract, with [acceptance limits](../../glossary/a.md#acceptance-limit) and environmental criteria.
 - A summary with deviations and corrective actions, and the documents referenced, including where records are kept.
 - A test equipment list with maker, model, serial number, calibration status and accuracy.
 - Set-up, procedure, raw recorded data, and results matrices against requirements with worked calculations and discussion of anomalies.
@@ -80,7 +80,7 @@ Whether a later revision exists was not checked. Older first-article data items 
 
 - Chinese military first article qualification names a record set: an FAI list, original production records, the FAI inspection report and a review report [GJB 908](../../sources/g/gjb-908-first-article-qualification_cmc_1990.md).
   - The standard is not public; the list comes from a university procedure that cites it. Details are on [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
-- A Chinese aviation standard, HB 9102-2008, is listed beside AS9102 and EN 9102 in a catalogue; its content and forms were not seen [HB 9102-2008](../../sources/h/hb-9102-aviation-fai_cac_2008.md).
+- A Chinese aviation standard, HB 9102-2008, is listed beside [AS9102](../../glossary/a.md#as9102) and EN 9102 in a catalogue; its content and forms were not seen [HB 9102-2008](../../sources/h/hb-9102-aviation-fai_cac_2008.md).
 - A French aerospace recommendation of 1977 sets how the inspection file (dossier de contrôle) of a supplied item is built [RG.Aéro 000 16](../../sources/r/rg-aero-00016-dossier-de-controle_bnae_1977.md).
   - It lists general and supply-specific documents, nonconformity handling instructions and follow-up documents, and rules for changes and distribution.
   - Its base documents come from the definition file; whether a first-article record belongs to it is not stated in the abstract.
@@ -111,12 +111,12 @@ Whether a later revision exists was not checked. Older first-article data items 
 - [BNAE 1977](../../sources/r/rg-aero-00016-dossier-de-controle_bnae_1977.md) — RG.Aéro 000 16 — Dossier de contrôle (English: Quality control record / inspection file)
 - [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md) — EN 9102:2024 — Aerospace series — First article inspection requirements
 - [GJB 908—1990](../../sources/g/gjb-908-first-article-qualification_cmc_1990.md) — GJB 908—1990 — 首件鉴定 (English: First article qualification), Chinese national military standard; a revision GJB 908A-2008 is believed current (not verified on an official …
+- [GOST 3.1502-85](../../sources/g/gost-3-1502-technical-control-documents_gosstandart_1985.md) — ГОСТ 3.1502-85 — Единая система технологической документации. Формы и правила оформления документов на технический контроль (English: Unified system for technological …
 - [HB 9102-2008](../../sources/h/hb-9102-aviation-fai_cac_2008.md) — HB 9102-2008 — 航空产品首件检验要求 (English: Requirements for first article inspection of aviation products), Chinese aviation industry standard
 - [IAQG 2020](../../sources/a/as9102-forms_iaqg_2020.md) — 9102 Form 1 (Part Number Accountability), Form 2 (Product Accountability — Materials, Special Processes, and Functional Testing), Form 3 (Characteristic Accountability, …
 - [SAE AS9102C:2023](../../sources/a/as9102c-first-article-inspection_sae_2023.md) — SAE AS9102C:2023 — Aerospace Series — First Article Inspection Requirements
 - [US Department of Defense 1997](../../sources/t/test-inspection-report-did_dod_1997.md) — DI-NDTI-80809B Data Item Description: Test/Inspection Report
 - [VDA Band 2](../../sources/v/vda2-ppf_vda_2026.md) — VDA Band 2 — Sicherung der Qualität von Lieferungen — Produktionsprozess- und Produktfreigabe (PPF)
-- [ГОСТ 3.1502-85](../../sources/g/gost-3-1502-technical-control-documents_gosstandart_1985.md) — ГОСТ 3.1502-85 — Единая система технологической документации. Формы и правила оформления документов на технический контроль (English: Unified system for technological …
 
 ## Built from
 

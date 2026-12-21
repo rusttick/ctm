@@ -3,7 +3,7 @@
 # Defect type coverage
 
 Each kind of [defect](../glossary/d.md#defect) reaches a CT inspection in three forms: a taxonomy that names it, an acceptance document that limits it, and methods that find and measure it in CT data.
-This page goes through the defect types and says, for each, which of the three the research holds and whether open code exists; the material classes are on [Material and defect coverage](material-and-defect-coverage.md).
+This page goes through the defect types and says, for each, which of the three the research holds and whether open code exists; the [material classes](../glossary/m.md#material-class) are on [Material and defect coverage](material-and-defect-coverage.md).
 
 ## In brief
 
@@ -87,7 +87,7 @@ This page goes through the defect types and says, for each, which of the three t
 ## Acceptance and criticality
 
 - Two layers recur: a taxonomy and an acceptance document; acceptance is mostly 2D or visual, and CT-native criteria are rare [BDG P 201–P 203](../sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md). See [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md).
-- The casting guideline states that 2D [area porosity](../glossary/a.md#area-porosity) and volume porosity are not comparable, and that CT gives no information on leak-tightness.
+- The casting guideline states that 2D [area porosity](../glossary/a.md#area-porosity) and volume [porosity](../glossary/p.md#porosity) are not comparable, and that CT gives no information on leak-tightness.
 - Optical-glass, solder-void and space-standard classes remain unmapped to volumetric quantities.
 - Criticality: fatigue models from CT pore fields [Moon et al. 2021](../sources/p/pore-surface-characteristics-fatigue-nn-lpbf_moon_2021.md) [Palchoudhary et al. 2024](../sources/m/multiscale-probabilistic-hcf-process-pores_palchoudhary_2024.md); detectable flaw sizes for fracture-critical parts [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md).
 - BS 7910 and API 579 were not found in open form. See [Defect criticality and fitness for purpose](../topics/defects-by-material-and-process/defect-criticality-and-fitness-for-purpose.md).
@@ -96,7 +96,7 @@ This page goes through the defect types and says, for each, which of the three t
 ## Detection and size uncertainty
 
 - [Probability of detection](../glossary/p.md#probability-of-detection) for CT rests on two NIST papers; [detection uncertainty](../glossary/d.md#detection-uncertainty) is a kind of its own [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md).
-- Scatter changed detectability in simulation [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md); digital twins of porosity give traceable references [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md).
+- [Scatter](../glossary/s.md#scatter) changed detectability in simulation [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md); [digital twins](../glossary/d.md#digital-twin) of porosity give traceable references [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md).
 - No source gives the uncertainty of pore volume, diameter or [sphericity](../glossary/s.md#sphericity) against threshold and voxel size. See [Uncertainty from end to end](uncertainty-end-to-end.md).
 
 ## Gaps and open questions
@@ -117,8 +117,8 @@ This page goes through the defect types and says, for each, which of the three t
 ## Sources
 
 - [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md) — Quantifying the effect of X-ray scattering for data generation in real-time defect detection
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
-- [Bdg vdg p201 p202 p203 casting porosity (2010)](../sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (English: Volume deficits 
+- [BDG P 201, P 202, P 203](../sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (English: Volume deficits 
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md) — High-resolution X-ray computed tomography for additive manufacturing: towards traceable porosity defect measurements using digital twins
 - [Bonato et al. 2025](../sources/c/ct-porosity-reference-object-pbf_bonato_2025.md) — Improving X-ray CT porosity analysis towards enhanced in-situ monitoring and real-time defect prediction in metal laser powder bed fusion
 - [BoneJ](../software/bonej.md)

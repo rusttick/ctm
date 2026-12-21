@@ -17,7 +17,7 @@ For the stages as one chain, with a diagram, read [The processing pipeline](../s
 | [stage E (volume artefact correction)](E-volume-artefact-correction.md) | removes beam-hardening, metal, ring and [cone-beam](../glossary/c.md#cone-beam) artefacts | D2, D3; most methods also need D0 or D1 |
 | [stage F (noise and resolution)](F-noise-and-resolution.md) | measures and reduces blur and noise | D0 to D3 |
 | [stage G (scale correction)](G-scale-correction.md) | corrects the [voxel size](../glossary/v.md#voxel-size) from objects of known size | D0 to D4 |
-| [stage H (interpolation and sampling)](H-interpolation.md) | estimates grey values between voxel centres | D2, D3; D0, D1 through one's own volume; partly D4 |
+| [stage H (interpolation and sampling)](H-interpolation.md) | estimates [grey values](../glossary/g.md#grey-value) between voxel centres | D2, D3; D0, D1 through one's own volume; partly D4 |
 | [stage I (surface determination)](I-surface-determination.md) | places the part's surface in the volume | D2, D3; D0, D1 through one's own volume |
 | [stage J (segmentation)](J-segmentation.md) | divides the volume into materials or phases | D2, D3; D0, D1 through one's own volume |
 | [stage K (surface representation)](K-surface-representation.md) | turns the volume or points into a mesh or point cloud, and processes it | D2, D3 (extraction); D4 (mesh operations) |

@@ -56,11 +56,11 @@
 - [AIAG 2006](ppap-4th-edition_aiag_2006.md) — Production Part Approval Process (PPAP), 4th edition (product code PPAP-4; 2nd printing incorporates the July 2006 errata and is stated to be technica
 - [Bartík 2021](ppap-process-improvement-automotive_bartik_2021.md) — Zefektivnění procesu PPAP v automotive společnosti
 - [Rudolf & Roszak 2022](ppap-quality-planning-tools_rudolf_2022.md) — Tools of product quality planning in the production part approval process
-- [Ибрагимов et al. 2025](ppap-russian-practice_ibragimov_2025.md) — Процедура одобрения производственных деталей (PPAP) в автомобильной промышленности
+- [Ibragimov et al. 2025](ppap-russian-practice_ibragimov_2025.md) — Процедура одобрения производственных деталей (PPAP) в автомобильной промышленности
 - [DKD Fachausschuss Messunsicherheit 2012](praxisgerechte-messunsicherheit-dkd-l-13-1_dkd_2012.md) — Leitfaden DKD-L 13-1 Praxisgerechte Ermittlung der Messunsicherheit
 - [Müller et al. 2021](prefilter-tube-voltage-optimisation-simulation_mueller_2021.md) — Methode zur Optimierung der Bildqualität mittels Simulation geeigneter Röntgenparameter
 - [PREMIS Editorial Committee 2015](premis-data-dictionary-v3_premis_2015.md) — PREMIS Data Dictionary for Preservation Metadata, version 3.0 (June 2015, revised November 2015)
-- [국가기록원 2025](preservation-format-selection-criteria_nak_2025.md) — NAK 37:2025(v2.0) 전자기록물 보존포맷 선정기준 / Selection criteria for preservation format of digital records, version 2.0 (first issued 2022-10-17 as v1.0, NAK n
+- [NAK 2025](preservation-format-selection-criteria_nak_2025.md) — NAK 37:2025(v2.0) 전자기록물 보존포맷 선정기준 / Selection criteria for preservation format of digital records, version 2.0 (first issued 2022-10-17 as v1.0, NAK n
 - [Oh et al. 2016](preservation-formats-open-formats_oh_2016.md) — 공개포맷에 기반한 전자기록 보존 포맷 재설계 방향 연구
 - [Ball 2013](preserving-cad_ball_2013.md) — Preserving Computer-Aided Design (CAD)
 - [Athawale et al. 2024](probabilistic-marching-cubes-data-driven_athawale_2024.md) — Data-Driven Computation of Probabilistic Marching Cubes for Efficient Visualization of Level-Set Uncertainty

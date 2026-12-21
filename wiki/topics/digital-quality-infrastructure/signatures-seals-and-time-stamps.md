@@ -2,7 +2,7 @@
 
 # Signatures, seals and time stamps for quality documents
 
-A machine-readable certificate is useful as evidence only if a receiver can check who issued it and that nobody changed it, and can still check this years later.
+A [machine-readable](../../glossary/m.md#machine-readable) certificate is useful as evidence only if a receiver can check who issued it and that nobody changed it, and can still check this years later.
 This page describes the signature formats, validation procedures and time stamps the research recorded for quality documents, how national programmes use them, and an alternative trust model based on credentials.
 
 ## In brief
@@ -47,7 +47,7 @@ The W3C recommendation defines the signature used inside certificate, reference-
   - signature classes run from a basic signature, valid while certificates are neither revoked nor expired, to signatures with [long-term validation](../../glossary/l.md#long-term-validation) material and archival data;
   - a validation report gives TOTAL-PASSED, TOTAL-FAILED or INDETERMINATE, with sub-indications such as revoked, expired or no proof of existence;
   - key generation, choice of algorithms and legal interpretation are out of scope.
-- The German accreditation body's five-step check of a seal is on [Accreditation in the trust chain](accreditation-in-the-trust-chain.md).
+- The German [accreditation](../../glossary/a.md#accreditation) body's five-step check of a seal is on [Accreditation in the trust chain](accreditation-in-the-trust-chain.md).
 
 ## Time stamps
 
@@ -56,7 +56,7 @@ The W3C recommendation defines the signature used inside certificate, reference-
   - the authority returns a signed token with the same hash, a serial number, the time and optional accuracy.
   - A 2010 update lets the authority's certificate be identified with SHA-2 hashes.
 - Token validity depends on the authority's certificate and algorithms over time; re-time-stamping, as in B-LTA, addresses this.
-- How evidential value is kept over decades is on [Keeping the evidential value of archived records](../reproducibility-and-archival/evidential-value-over-time.md).
+- How [evidential value](../../glossary/e.md#evidential-value) is kept over decades is on [Keeping the evidential value of archived records](../reproducibility-and-archival/evidential-value-over-time.md).
 
 ## Seals, signatures and the law
 
@@ -82,7 +82,7 @@ The W3C recommendation defines the signature used inside certificate, reference-
 
 - The W3C data model for [verifiable credentials](../../glossary/v.md#verifiable-credential) describes tamper-evident claims in a three-party setting [VC Data Model 2.0 (W3C)](../../sources/v/verifiable-credentials-data-model-2-0_w3c_2025.md):
   - an issuer issues a credential about a subject, a holder keeps it and presents it, and a verifier checks it;
-  - properties include issuer, subject, validity period, a status entry for revocation or suspension, a schema, and digests of linked files;
+  - properties include issuer, subject, validity period, a status entry for revocation or suspension, a [schema](../../glossary/s.md#schema), and digests of linked files;
   - securing is defined in companion specifications, either embedded proofs or enveloping JOSE or COSE proofs;
   - the model does not decide whom to trust; the verifier does.
 - [Decentralised identifiers](../../glossary/d.md#decentralised-identifier) let a controller prove control of an identifier without a central registry or certificate authority [DID Core (W3C)](../../sources/d/decentralized-identifiers-did-core_w3c_2022.md).

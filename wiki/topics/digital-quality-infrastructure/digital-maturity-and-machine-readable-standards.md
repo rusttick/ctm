@@ -2,13 +2,13 @@
 
 # Digital maturity of the quality infrastructure and machine-readable standards
 
-The [quality infrastructure](../../glossary/q.md#quality-infrastructure) is the system of metrology, standards, accreditation, conformity assessment and market surveillance that makes measurements and products trusted, and each of these pillars is moving its documents from paper towards content that machines can apply.
-Standards bodies describe this as a scale of [digital maturity levels](../../glossary/d.md#digital-maturity-levels); this page describes the scale, where certificates sit on it, and work on making the text of standards itself machine-readable.
+The [quality infrastructure](../../glossary/q.md#quality-infrastructure) is the system of metrology, standards, [accreditation](../../glossary/a.md#accreditation), [conformity assessment](../../glossary/c.md#conformity-assessment) and market surveillance that makes measurements and products trusted, and each of these pillars is moving its documents from paper towards content that machines can apply.
+Standards bodies describe this as a scale of [digital maturity levels](../../glossary/d.md#digital-maturity-levels); this page describes the scale, where certificates sit on it, and work on making the text of standards itself [machine-readable](../../glossary/m.md#machine-readable).
 
 ## In brief
 
 - A six-level scale runs from paper (level 0) through PDF and XML to tagged, machine-executable and machine-interpretable content, and a visionary machine-controllable level 5.
-- PTB authors place the digital calibration certificate and D-SI at level 3; level 4 needs shared context metadata.
+- PTB authors place the digital [calibration certificate](../../glossary/c.md#calibration-certificate) and D-SI at level 3; level 4 needs shared context [metadata](../../glossary/m.md#metadata).
 - They argue that context metadata must work across all pillars and over a product's life; tolerances in standards must fit digital measurement data.
 - [SMART standards](../../glossary/s.md#smart-standards) are the standards bodies' programme for machine-applicable, readable and transferable standards.
 - One case study extracted requirements from a single standard and found vague wording and implicit knowledge blocking automatic use.
@@ -32,24 +32,24 @@ For each level the paper gives scenarios for creating, managing, delivering and 
 PTB authors map these levels onto all pillars of the quality infrastructure [Eichstädt et al. 2022](../../sources/q/quality-infrastructure-digital-age_eichstaedt_2022.md):
 
 - D-SI quantities and the [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) are at level 3, granular tagged content.
-- Level 4 needs [refType](../../glossary/r.md#reftype)-style context metadata from shared terminologies or ontologies, and good-practice forms per measurand.
+- Level 4 needs [refType](../../glossary/r.md#reftype)-style context metadata from shared terminologies or ontologies, and good-practice forms per [measurand](../../glossary/m.md#measurand).
 - Context metadata must be interoperable between pillars and over the product life; tolerances taken from standards must be compatible with digital measurement data.
 - Automated and remote calibration may shift accreditation towards software; level 5 could mean automated compliance checks in market surveillance.
 - The paper is a conceptual outlook, without implementation.
 
-Italy's accreditation body repeats a PTB version of the levels: paper, digital, machine-readable, readable and executable (validated against a schema), readable and interpretable, and machine-controllable [Manta 2024](../../sources/c/certificato-taratura-digitale_manta_2024.md).
+Italy's accreditation body repeats a PTB version of the levels: paper, digital, machine-readable, readable and executable (validated against a [schema](../../glossary/s.md#schema)), readable and interpretable, and machine-controllable [Manta 2024](../../sources/c/certificato-taratura-digitale_manta_2024.md).
 
 ## Machine-readable standards
 
 - The white paper's level 3 makes requirements, recommendations and permissions in a standard identifiable and exportable to requirements-management systems [Czarny et al. 2021](../../sources/d/digitizing-standardization-scenarios-idis_din-dke_2021.md).
 - A case study funded by a grid operator turned the requirements of one standard, IEC 60376 on technical-grade SF6, into machine-processable form [de Ribaupierre et al. 2021](../../sources/r/requirements-extraction-industrial-standards_deribaupierre_2021.md):
-  - it analysed sentence structure and the vocabulary of provisions, and built a concept dictionary and ontology by hand and semi-automatically;
+  - it analysed sentence structure and the vocabulary of provisions, and built a concept dictionary and [ontology](../../glossary/o.md#ontology) by hand and semi-automatically;
   - requirement sentences were extracted and indexed separately from requirements held in tables;
   - vague qualifiers ("carefully", "certain") and implicit professional knowledge blocked automatic interpretation;
   - the authors conclude that drafting rules for requirements would need aligning with the ISO/IEC Directives for machine use.
   - It treats a single standard and leaves references to other standards aside.
-- The DICONDE standards for NDE data exist only as static PDF documents, with no official schema, JSON model or ontology [Leinenbach et al. 2026](../../sources/d/diconde-asset-administration-shell_leinenbach_2026.md).
-  - A German group extracted their tag tables from the PDFs into asset administration shell submodels; see [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md).
+- The [DICONDE](../../glossary/d.md#diconde) standards for NDE data exist only as static PDF documents, with no official schema, JSON model or ontology [Leinenbach et al. 2026](../../sources/d/diconde-asset-administration-shell_leinenbach_2026.md).
+  - A German group extracted their tag tables from the PDFs into [asset administration shell](../../glossary/a.md#asset-administration-shell) [submodels](../../glossary/s.md#submodel); see [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md).
 - Tolerance standards in machine-readable form and their link to measurement data are discussed on [Formal semantics and proposed tolerancing languages](../tolerancing-gdt-gps/tolerance-semantics-and-languages.md).
 
 ## International commitments

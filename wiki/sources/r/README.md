@@ -26,7 +26,7 @@
 - [Feng & Hopp 1991a](review-geometric-tolerancing-theories-algorithms_feng_1991.md) — A Review of Current Geometric Tolerancing Theories and Inspection Data Analysis Algorithms
 - [Qin et al. 2018](review-tolerance-information-representation-models_qin_2017.md) — A review of representation models of tolerance information
 - [Feng & Hopp 1991b](review-tolerancing-theories-inspection-algorithms_feng_1991.md) — A Review of Current Geometric Tolerancing Theories and Inspection Data Analysis Algorithms
-- [平野重雄 Hirano et al. 2020](revised-jis-b0001-2019-review_hirano_2020.md) — 設計・製図教育に及ぼす改正JIS B 0001:2019を俯瞰する
+- [Hirano et al. 2020](revised-jis-b0001-2019-review_hirano_2020.md) — 設計・製図教育に及ぼす改正JIS B 0001:2019を俯瞰する
 - [US Nuclear Regulatory Commission 2024](rg-1-164-dedication-commercial-grade-items_nrc_2024.md) — Regulatory Guide 1.164, Revision 1 — Dedication of Commercial-Grade Items for Use in Nuclear Power Plants
 - [BNAE 1977](rg-aero-00016-dossier-de-controle_bnae_1977.md) — RG.Aéro 000 16 — Dossier de contrôle (English: Quality control record / inspection file)
 - [Wedekind et al. 2023](ring-artifact-correction-feature-sensitive_wedekind_2022.md) — Feature-Sensitive Ring Artifact Correction for Computed Tomography
@@ -37,7 +37,7 @@
 - [Schromm et al. 2024](riveted-joints-xct-challenges_schromm_2024.md) — Challenges in non-destructive X-ray CT testing of riveted joints in the automotive industry
 - [Ott et al. 2026](ro-crate-computational-experimental-provenance_ott_2026.md) — Fusion of computational and experimental provenance in RO-Crate
 - [Soiland-Reyes et al. 2022](ro-crate-research-artefacts_soilandreyes_2022.md) — Packaging research artefacts with RO-Crate
-- [蓮沼 美宣 2004](rolling-stock-manufacturing-reliability_hasunuma_2004.md) — JR東日本新津車両製作所の車両製造と信頼性の取組み (特集 製造現場における信頼性)
+- [Hasunuma 2004](rolling-stock-manufacturing-reliability_hasunuma_2004.md) — JR東日本新津車両製作所の車両製造と信頼性の取組み (特集 製造現場における信頼性)
 - [DKD Technical Committee Measurement Uncertainty 2021](rounding-results-uncertainties-dkd-l-13-3_dkd_2021.md) — Guide DKD-L 13-3 Rounding of Results and Measurement Uncertainties in Calibration Certificates
 - [Kusojin et al. 1984](roundness-uncertainty-number-of-points_kusojin_1984.md) — Relation between the number of measured points and the uncertainty of the estimated roundness
 - [CAx Implementor Forum 2025a](rp-alternative-shapes_caxif_2025.md) — Recommended Practices for Alternative Shapes
@@ -50,4 +50,4 @@
 - [RTK Consortium 2026](rtk-3d-circular-geometry_rtk_2026.md) — 3D projection geometry (ThreeDCircularProjectionGeometry)
 - [Yamaguchi 2017](rubber-forming-troubles-mold-pollution_yamaguchi_2017.md) — 金型汚染など成形トラブルとその防止技術 (Forming Troubles Such as Mold Pollution and Preventable Techniques)
 - [Mizumoto 2009](rubber-mould-forming-troubles_mizumoto_2009.md) — Troubles and Measures in the Rubber Moulding
-- [Russian interstate GUM family](russian-interstate-gum-family_rst.md) — Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue records seen t
+- [Russian and interstate GUM adoptions (series)](russian-interstate-gum-family_rst.md) — Interstate (CIS, МГС) and Russian national adoptions of the GUM suite and the metrology vocabulary (series entry; status from catalogue records seen t

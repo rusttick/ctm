@@ -2,15 +2,15 @@
 
 # Defect criticality and acceptance
 
-Whether a defect matters depends on what it does to the part, for example how much it shortens [fatigue](../glossary/f.md#fatigue) life, and on the limits that a specification sets for it.
+Whether a [defect](../glossary/d.md#defect) matters depends on what it does to the part, for example how much it shortens [fatigue](../glossary/f.md#fatigue) life, and on the limits that a specification sets for it.
 This page covers what the research holds on judging defects measured by CT: models that link pores to fatigue, and acceptance rules written for volumes rather than for 2D sections.
 
 ## In brief
 
 - The criticality sources found are about fatigue: pore descriptors as predictors, [weakest-link](../glossary/w.md#weakest-link-model) probability models and [extreme value statistics](../glossary/e.md#extreme-value-statistics) of the largest defect.
 - [Fracture mechanics](../glossary/f.md#fracture-mechanics) procedures (BS 7910, API 579) were not found in open form.
-- Most acceptance limits are 2D: [area porosity](../glossary/a.md#area-porosity) in sections, projected areas in radiographs.
-- BDG P 203 is the one free CT-native acceptance scheme found; it states that 2D and volume porosity are not comparable.
+- Most [acceptance limits](../glossary/a.md#acceptance-limit) are 2D: [area porosity](../glossary/a.md#area-porosity) in sections, projected areas in radiographs.
+- BDG P 203 is the one free CT-native acceptance scheme found; it states that 2D and volume [porosity](../glossary/p.md#porosity) are not comparable.
 - NASA standards give example limits for additive parts and require demonstrated detectability.
 - CT cannot give leak-tightness information, according to the casting guideline.
 
@@ -31,7 +31,7 @@ This page covers what the research holds on judging defects measured by CT: mode
 ## Largest defect by extreme value statistics
 
 - [High-pressure die-cast](../glossary/h.md#high-pressure-die-casting) A356 fatigue specimens were sorted by radiography, then examined by metallography and by CT at 12 µm voxels [Nourian-Avval & Fatemi 2020](../sources/p/porosity-hpdc-metallography-radiography-microct_nourian-avval_2020.md).
-  - The voxel size was well below the 50–100 µm critical defect size for fatigue stated in the paper.
+  - The [voxel size](../glossary/v.md#voxel-size) was well below the 50–100 µm [critical defect](../glossary/c.md#critical-defect) size for fatigue stated in the paper.
   - Gumbel and generalised extreme value distributions were fitted to 2D and 3D defect data to estimate the largest defect per specimen.
   - The estimates were checked against the largest defect found on the fatigue fracture surfaces.
 - Findings as stated: sorting by radiography was not reliable; pores on micrographs were smaller than in CT; more sections improved the 2D estimates.
@@ -40,7 +40,7 @@ This page covers what the research holds on judging defects measured by CT: mode
 
 - BDG P 202 relates porosity to strength in castings [BDG P 202](../sources/b/bdg-p202-volume-deficits-castings-2d_bdg_2010.md).
   - Static strength: the cross-section is weakened by the area fraction of pores.
-  - Cyclic strength: the notch effect rises with area porosity and falls with roundness, larger radius and distance from the surface.
+  - Cyclic strength: the notch effect rises with area porosity and falls with [roundness](../glossary/r.md#roundness), larger radius and distance from the surface.
 
 ## 2D and volumetric acceptance
 
@@ -54,7 +54,7 @@ This page covers what the research holds on judging defects measured by CT: mode
   - Porosity values depend on the size and place of the reference volume.
   - Applying 2D criteria to CT data can tighten requirements with no functional basis.
   - CT cannot provide tightness (leak) information.
-- An earlier record of these guidelines lists them as paywalled and says no free text exists [Bdg vdg p201 p202 p203 casting porosity (2010)](../sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md); free texts of P 202 (English) and P 203 (German) were later found.
+- An earlier record of these guidelines lists them as paywalled and says no free text exists [BDG P 201, P 202, P 203](../sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md); free texts of P 202 (English) and P 203 (German) were later found.
 - For [additive](../glossary/a.md#additive-manufacturing) parts, NASA-STD-6030 gives examples of detrimental features for laser powder-bed fusion [NASA-STD-6030](../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md).
   - Examples include porosity above 0.25 % by volume and single pores above 100 µm; these are commentary examples, not universal limits.
   - Weld and casting acceptance criteria are said not to apply in general.
@@ -76,11 +76,11 @@ This page covers what the research holds on judging defects measured by CT: mode
 ## Gaps and open questions
 
 - BS 7910 and API 579 (fitness-for-service) and any CT-specific translation of them: not found in open form.
-- Not read: a study of how CT image processing changes the √area defect parameter (Gebhardt 2022) and a 2026 study of segmentation effects on it.
+- Not read: a study of how CT image processing changes the √area defect parameter (Gebhardt 2022) and a 2026 study of [segmentation](../glossary/s.md#segmentation) effects on it.
 - Translation between 2D and 3D size distributions by stereological unfolding (Reppel 2019) was not read.
 - ISO/ASTM TR 52905 was read as a preview only; IEC 61191-6 limit values were not visible in its preview.
 - No source relates CT porosity keys to leak tightness.
-- Several sources state that workmanship quality levels are not fitness-for-purpose criteria; no open source bridges the two for CT.
+- Several sources state that workmanship [quality levels](../glossary/q.md#quality-level) are not fitness-for-purpose criteria; no open source bridges the two for CT.
 
 ## See also
 
@@ -91,9 +91,9 @@ This page covers what the research holds on judging defects measured by CT: mode
 
 ## Sources
 
-- [Bdg p202 volume deficits castings 2d (2010)](../sources/b/bdg-p202-volume-deficits-castings-2d_bdg_2010.md) — BDG Reference Sheet P 202 (version September 2010, BDG layout August 2015): Volume Deficits of Castings Made from Aluminium, Magnesium, and Zinc Casting Alloys.
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
-- [Bdg vdg p201 p202 p203 casting porosity (2010)](../sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (English: Volume deficits 
+- [BDG P 201, P 202, P 203](../sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (English: Volume deficits 
+- [BDG P 202](../sources/b/bdg-p202-volume-deficits-castings-2d_bdg_2010.md) — BDG Reference Sheet P 202 (version September 2010, BDG layout August 2015): Volume Deficits of Castings Made from Aluminium, Magnesium, and Zinc Casting Alloys.
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [ECSS-Q-ST-70-60C](../sources/e/ecss-q-st-70-60c-pcb-qualification-procurement_ecss_2025.md) — ECSS-Q-ST-70-60C — . Space product assurance — Qualification and procurement of printed circuit boards. ESA Requirements and Standards Section for ECSS.
 - [Ghaffarian 2012](../sources/0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md) — 3D X-ray CT for BGA/CGA Workmanship Defect Detection
 - [IEC 61191-6:2010](../sources/i/iec-61191-6-bga-lga-void-criteria_iec_2010.md) — IEC 61191-6:2010 — Printed board assemblies — Part 6: Evaluation criteria for voids in soldered joints of BGA and LGA and measurement method

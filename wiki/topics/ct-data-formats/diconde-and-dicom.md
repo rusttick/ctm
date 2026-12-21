@@ -2,26 +2,26 @@
 
 # DICONDE and DICOM
 
-[DICONDE](../../glossary/d.md#diconde) is the non-destructive testing version of [DICOM](../../glossary/d.md#dicom), the medical imaging standard: the same tagged file structure, with the patient replaced by the inspected component.
+[DICONDE](../../glossary/d.md#diconde) is the [non-destructive testing](../../glossary/n.md#non-destructive-testing) version of [DICOM](../../glossary/d.md#dicom), the medical imaging standard: the same tagged file structure, with the patient replaced by the inspected component.
 It is the data standard the NDT community built for radiographs and CT, and the DICOM acquisition fields show what a mature format writes down about a scan.
 
 ## In brief
 
 - DICONDE is a family of ASTM practices built on DICOM. The record holds their designations, titles and editions only; the texts were not read.
-- DICOM itself is free to read. Its CT and X-ray modules carry tube settings, filters, distances, pixel spacings and a link from a volume to its projections.
+- DICOM itself is free to read. Its CT and X-ray modules carry tube settings, filters, distances, pixel spacings and a link from a volume to its [projections](../../glossary/p.md#projection).
 - A file is a header of tagged attributes followed by pixel data; each attribute has a tag, a [value representation](../../glossary/v.md#value-representation) and a requiredness type.
 - Projection objects hold single radiographs ([D0 (raw projections)](../../data-levels/D0-raw-projections.md) or [D1 (corrected projections)](../../data-levels/D1-corrected-projections.md)); CT and X-ray 3D objects hold volumes ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md)); a [DICOM structured report](../../glossary/d.md#dicom-structured-report) holds results.
 - In practice, DICONDE files reuse patient fields for the component, and few open tools read the NDT-specific attributes.
-- DICONDE exists only as PDF tables; one group transcribed them into [asset administration shell](../../glossary/a.md#asset-administration-shell) submodels.
+- DICONDE exists only as PDF tables; one group transcribed them into [asset administration shell](../../glossary/a.md#asset-administration-shell) [submodels](../../glossary/s.md#submodel).
 
 ## The DICONDE family
 
 The publisher prohibits the use of AI on ASTM standards, so the record lists these documents by designation, title and edition only:
 
 - [ASTM E2339-21](../../sources/a/astm-e2339-diconde_astm_2021.md): Standard Practice for Digital Imaging and Communication in Nondestructive Evaluation (DICONDE); the base practice.
-- [ASTM E2767-24e1](../../sources/a/astm-e2767-diconde-ct_astm_2024.md): DICONDE for X-ray Computed Tomography (CT) Test Methods.
+- [ASTM E2767-24e1](../../sources/a/astm-e2767-diconde-ct_astm_2024.md): DICONDE for X-ray [Computed Tomography](../../glossary/c.md#computed-tomography) (CT) Test Methods.
 - [ASTM E2699-23](../../sources/a/astm-e2699-diconde-dr_astm_2023.md): DICONDE for Digital Radiographic (DR) Test Methods.
-- [ASTM E2738](../../sources/a/astm-e2738-diconde-cr_astm.md): DICONDE for Computed Radiography (CR) Test Methods (current edition year not confirmed).
+- [ASTM E2738](../../sources/a/astm-e2738-diconde-cr_astm.md): DICONDE for [Computed Radiography](../../glossary/c.md#computed-radiography) (CR) Test Methods (current edition year not confirmed).
 - [ASTM E3147-25](../../sources/a/astm-e3147-diconde-interoperability_astm_2025.md): Standard Practice for Evaluating DICONDE Interoperability of Nondestructive Testing and Inspection Systems.
 - [ASTM E3169](../../sources/a/astm-e3169-diconde-guide_astm.md): Standard Guide for DICONDE (E3169-18; a 2026 edition is listed).
 - [ASTM E3267-21](../../sources/a/astm-e3267-diconde-bim-archiving-guide_astm_2021.md): Standard Guide for Building Information Models and Archiving for DICONDE.
@@ -52,11 +52,11 @@ National adoptions and counterparts are on [National standards for NDT image dat
 
 DICOM's modules are medical, but DICONDE reuses them, and they show which acquisition facts a mature format carries [DICOM PS3](../../sources/d/dicom-ps3_nema_2026.md).
 
-- CT Image module: [tube voltage](../../glossary/t.md#tube-voltage), tube current, exposure time, generator power, [focal spots](../../glossary/f.md#focal-spot), filter type, [source-to-detector](../../glossary/s.md#source-to-detector-distance) and source-to-isocentre distances, rotation direction, reconstruction kernel, and [rescale slope and intercept](../../glossary/r.md#rescale-slope-and-intercept).
+- CT Image module: [tube voltage](../../glossary/t.md#tube-voltage), [tube current](../../glossary/t.md#tube-current), [exposure time](../../glossary/e.md#exposure-time), generator power, [focal spots](../../glossary/f.md#focal-spot), filter type, [source-to-detector](../../glossary/s.md#source-to-detector-distance) and source-to-isocentre distances, rotation direction, reconstruction kernel, and [rescale slope and intercept](../../glossary/r.md#rescale-slope-and-intercept).
 - Enhanced CT puts these values into functional groups that are either shared or per frame, so each frame of one multi-frame object can carry its own acquisition, geometry, reconstruction, exposure and scaling values.
 - X-ray filtration macro: filter material as a coded term, minimum and maximum filter thickness in mm, and beam path length in the filter.
   - The coded list holds molybdenum, aluminium, copper, rhodium, niobium, europium, lead, tantalum, silver and tin; industrial filters such as brass or stainless steel are not in it.
-- DX detector module: detector type, binning, temperature, active area, and date of last calibration.
+- DX detector module: detector type, [binning](../../glossary/b.md#binning), temperature, active area, and date of last calibration.
   It separates three spacings, compared on [Voxel size, coordinates and grey-value scaling](voxel-size-and-coordinates.md); it states that tiled multi-panel detectors cannot be described accurately.
 - Image plane module: pixel spacing, image position and [image orientation](../../glossary/i.md#image-orientation) as direction cosines, in a patient-based frame that replaced an earlier, ambiguous equipment-based one.
   The standard leaves industrial adaptation of this patient-based model to DICONDE.
@@ -77,18 +77,18 @@ DICOM's modules are medical, but DICONDE reuses them, and they show which acquis
   - It covers DX storage only: no CT object, geometry or acquisition fields.
 - A heritage-science pipeline stored non-medical CT slices as standard DICOM CT objects [Song 2026](../../sources/h/heritage-ct-dicom-pipeline_song_2026.md).
   - Context it could not place in DICOM or DICONDE fields went into a private group with a published dictionary.
-  - Files had to pass the dciodvfy validator with zero errors; its treatment of grey values is on [Voxel size, coordinates and grey-value scaling](voxel-size-and-coordinates.md).
+  - Files had to pass the dciodvfy validator with zero errors; its treatment of [grey values](../../glossary/g.md#grey-value) is on [Voxel size, coordinates and grey-value scaling](voxel-size-and-coordinates.md).
 - A national-laboratory library found that radiographers had repurposed medical fields in a DICONDE-like way: weapon system in Patient ID, part serial number in Patient Name [McGuiness 2026](../../sources/d/dicom-to-tiff-archival-nuclear-stockpile_mcguiness_2026.md).
-- A German NDT committee paper proposes [OPC UA](../../glossary/o.md#opc-ua) for orders, status and results, and DICONDE for large raw data, with a translator between them [Vrana & DGZfP Subcommittee Interfaces 2020](../../sources/n/nde-4-0-digital-twin-interfaces_vrana_2020.md).
+- A German NDT committee paper proposes [OPC UA](../../glossary/o.md#opc-ua) for orders, status and results, and DICONDE for large [raw data](../../glossary/r.md#raw-data), with a translator between them [Vrana & DGZfP Subcommittee Interfaces 2020](../../sources/n/nde-4-0-digital-twin-interfaces_vrana_2020.md).
   - It states that DICONDE fits radiography well and is established in CT, while device makers did not then support its ultrasonic and eddy-current parts.
   - It names [HDF5](../../glossary/h.md#hdf5) as an open alternative with less standardised information models.
-- A 2026 paper states that DICONDE exists only as static PDF documents, with no official XML schema, JSON model or ontology [Leinenbach et al. 2026](../../sources/d/diconde-asset-administration-shell_leinenbach_2026.md).
+- A 2026 paper states that DICONDE exists only as static PDF documents, with no official XML [schema](../../glossary/s.md#schema), JSON model or [ontology](../../glossary/o.md#ontology) [Leinenbach et al. 2026](../../sources/d/diconde-asset-administration-shell_leinenbach_2026.md).
   - Its authors extracted the tag tables from the PDFs into asset administration shell submodels, one per method document.
   - It notes that ISO and EN NDT standards demand digital documentation and traceability but define no modality-independent exchange format.
 
 ## Open-source tools
 
-- [highdicom](../../software/highdicom.md) (MIT) writes DICOM images, segmentations and structured reports.
+- [highdicom](../../software/highdicom.md) (MIT) writes DICOM images, [segmentations](../../glossary/s.md#segmentation) and structured reports.
 - DCMTK and pydicom are named as the open toolkits used in the practice papers; the dciodvfy validator is named in one.
 
 ## Gaps and open questions

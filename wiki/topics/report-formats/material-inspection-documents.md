@@ -9,7 +9,7 @@ A first article record refers to them as material evidence, so their types and c
 
 - The European standard for metallic products defines four types of inspection document, from a plain declaration to a certificate validated by the purchaser's inspector.
 - A companion standard lists the information a steel inspection document may carry; it defines content, not a file format.
-- An asset administration shell submodel makes steel inspection documents machine-readable.
+- An asset administration shell [submodel](../../glossary/s.md#submodel) makes steel inspection documents [machine-readable](../../glossary/m.md#machine-readable).
 - Japan and the fastener sector have their own standards for document types; a German vocabulary standard on inspection certificates was withdrawn.
 - None of the standards was read beyond catalogue data, except the submodel.
 
@@ -20,7 +20,7 @@ EN 10204:2004 defines the types of [inspection document](../../glossary/m.md#mat
 | type | name | content and validation |
 |------|------|------------------------|
 | 2.1 | declaration of compliance with the order | no test results |
-| 2.2 | test report | results of non-specific inspection |
+| 2.2 | [test report](../../glossary/t.md#test-report) | results of non-specific inspection |
 | 3.1 | [inspection certificate](../../glossary/i.md#inspection-certificate) | specific-inspection results, validated by the maker's inspector, independent of production |
 | 3.2 | inspection certificate | as 3.1, also validated by the purchaser's inspector or one named in regulations |
 
@@ -47,7 +47,7 @@ EN 10204:2004 defines the types of [inspection document](../../glossary/m.md#mat
 
 ## How they enter a first article record
 
-- The aerospace product-accountability form lists materials and special processes with specification, supplier, certificate of conformance number and acceptance report number [9102 forms (IAQG 2020)](../../sources/a/as9102-forms_iaqg_2020.md).
+- The aerospace product-accountability form lists materials and [special processes](../../glossary/s.md#special-process) with specification, supplier, certificate of conformance number and acceptance report number [9102 forms (IAQG 2020)](../../sources/a/as9102-forms_iaqg_2020.md).
   - EN 10204 types decide what validation stands behind such a certificate, as the entry for the standard notes [EN 10204:2004](../../sources/e/en-10204_cen_2004.md).
 - One defence prime does not accept a plain [certificate of conformance](../../glossary/c.md#certificate-of-conformance) in place of material certificates; see [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
 - Oil-and-gas procurement specifications are related to the same document types [IOGP JIP33](../../sources/i/iogp-jip33-quality-requirements-specifications_iogp_2022.md); see [Record and document requirements by sector](sector-record-requirements.md).

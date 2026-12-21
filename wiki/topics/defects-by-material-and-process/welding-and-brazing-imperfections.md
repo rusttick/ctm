@@ -11,7 +11,7 @@ All of them were recorded from catalogue data or free previews, and no CT-specif
 - ISO 5817 (steel, nickel, titanium), ISO 10042 (aluminium) and ISO 13919 (electron and laser beam) set [quality levels](../../glossary/q.md#quality-level) B, C and D.
 - ISO 17635 links the quality levels to NDT [acceptance levels](../../glossary/r.md#registration-level), which it says are not a direct interpretation of them.
 - ISO 10675 sets acceptance levels for radiographic indications, which are projected 2D sizes.
-- ISO 5817 expresses [porosity](../../glossary/p.md#porosity) as a percentage of projected area.
+- ISO 5817 [expresses](../../glossary/e.md#express) [porosity](../../glossary/p.md#porosity) as a percentage of projected area.
 - Brazed joints have ISO 18279; resistance spot welds a German guidance bulletin; laser-arc hybrid welds a Chinese adoption of ISO 12932.
 
 ## Fusion and pressure welds: the classification
@@ -27,7 +27,7 @@ All of them were recorded from catalogue data or free previews, and no CT-specif
   6. miscellaneous imperfections.
 - Cracks are named by place: longitudinal, transverse, radiating, crater cracks and crack clusters.
 - Other imperfections it names include [undercut](../../glossary/u.md#undercut), root concavity, burn-through, [shrinkage cavities](../../glossary/s.md#shrinkage-cavity), restarts, stray arc strikes, [spatter](../../glossary/s.md#spatter) and excess weld metal.
-- The lecture treats faulty joint preparation and fit-up before welding as a defect class of its own, and names typical causes per group.
+- The lecture treats faulty joint preparation and fit-up before welding as a [defect](../../glossary/d.md#defect) class of its own, and names typical causes per group.
 - ISO 6520-2:2013 classifies geometric imperfections of welds made with pressure: resistance, friction and other pressure processes [ISO 6520-2:2013](../../sources/i/iso-6520-2-pressure-weld-imperfections_iso_2013.md).
 - A German bulletin (DVS 2960:2015-08) deals with imperfections of resistance spot welds in steel, the joint of sheet-metal assemblies [DVS bulletins](../../sources/d/dvs-weld-imperfection-guidance_dvs.md).
 
@@ -89,8 +89,8 @@ All of them were recorded from catalogue data or free previews, and no CT-specif
 
 ## Sources
 
-- [Dvs weld imperfection guidance](../../sources/d/dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 0703:2025-03
-- [GBT weld imperfection standards](../../sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied processes 
+- [Chinese weld imperfection standards (series)](../../sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied processes 
+- [DVS weld imperfection bulletins (series)](../../sources/d/dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 0703:2025-03
 - [ISO 10042:2018](../../sources/i/iso-10042-aluminium-weld-quality-levels_iso_2018.md) — ISO 10042:2018 — Welding — Arc-welded joints in aluminium and its alloys — Quality levels for imperfections
 - [ISO 10675-1:2021](../../sources/i/iso-10675-rt-weld-acceptance-levels_iso_2021.md) — ISO 10675-1:2021 — Non-destructive testing of welds — Acceptance levels for radiographic testing — Part 1: Steel, nickel, titanium and their alloys; ISO 10675-2:2021
 - [ISO 13919-1:2019](../../sources/i/iso-13919-beam-weld-quality-levels_iso_2019.md) — ISO 13919-1:2019 — Electron and laser-beam welded joints — Requirements and recommendations on quality levels for imperfections — Part 1: Steel, nickel, titanium and …

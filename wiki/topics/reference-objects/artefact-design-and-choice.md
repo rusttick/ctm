@@ -3,13 +3,13 @@
 # Design criteria and the choice of artefact
 
 What an artefact can reveal depends on its features, materials, size and layout, so the sources state rules for designing one and argue about which kind a standard should require.
-The disagreement over artefacts is the reason given for abandoning the ISO draft for CT acceptance tests after twelve years.
+The disagreement over artefacts is the reason given for abandoning the ISO draft for CT [acceptance tests](../../glossary/a.md#acceptance-test) after twelve years.
 
 ## In brief
 
-- Stated design rules: match the measurands to the application, prefer continuous features and simple shapes, prefer features whose position does not depend on the surface threshold, and plan for transport.
+- Stated design rules: match the [measurands](../../glossary/m.md#measurand) to the application, prefer continuous features and simple shapes, prefer features whose position does not depend on the surface threshold, and plan for transport.
 - Size must follow the scanner: an object filling the measuring volume was far more sensitive to geometry errors than a smaller centred one.
-- Material-neutral artefacts (spheres) and material-sensitive ones (hole plates, step cylinders) expose different errors, and sources disagree whether one kind suffices.
+- Material-neutral artefacts (spheres) and material-sensitive ones ([hole plates](../../glossary/h.md#hole-plate), [step cylinders](../../glossary/s.md#step-cylinder)) expose different errors, and sources disagree whether one kind suffices.
 - Same-material artefacts were built to match real parts, against the use of standard ruby or ceramic spheres.
 - An ISO working group compared artefact types in a decision matrix and left open whether to prescribe one type or only design criteria.
 - Japanese test proposals paired four provisional tests with four kinds of gauge.
@@ -23,18 +23,18 @@ The disagreement over artefacts is the reason given for abandoning the ISO draft
 - A Croatian thesis adds rules beyond the German guideline [Horvatić Novak 2018](../../sources/c/ct-traceability-dimensional-metrology-thesis_horvaticnovak_2018.md):
   - features independent of the grey-value threshold; material penetrable at the available power; material stable in time;
   - the whole object visible at high magnification; low-attenuation fixtures that leave the grey-value histogram undisturbed.
-  - It states that no existing reference object removes all systematic errors in general.
-- A Zaragoza design derives rules from the reference instruments' access and from CT penetration, with polymer wall thickness tied to tube voltage [Albajez et al. 2021](../../sources/r/reference-standard-xct-macro-micro_albajez_2021.md).
+  - It states that no existing [reference object](../../glossary/r.md#reference-object) removes all systematic errors in general.
+- A Zaragoza design derives rules from the reference instruments' access and from CT penetration, with polymer [wall thickness](../../glossary/w.md#wall-thickness) tied to [tube voltage](../../glossary/t.md#tube-voltage) [Albajez et al. 2021](../../sources/r/reference-standard-xct-macro-micro_albajez_2021.md).
 - PTB scales hole-plate size and hole diameter to tube voltage and material [Bartscher et al. 2013](../../sources/c/ct-coordinate-metrology-ptb-overview_bartscher_2013.md); see [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md).
-- A geometry test body places spheres so that no two overlap in any projection [Neukamm et al. 2010](../../sources/c/ct-geometry-test-body-photogrammetry_neukamm_2010.md).
-- A Chinese step ball plate found its sphere layout by simulation, response surfaces and clustering [Tan et al. 2025](../../sources/s/step-ball-plate-xray-3d-measuring-machine_tan_2025.md).
+- A geometry test body places spheres so that no two overlap in any [projection](../../glossary/p.md#projection) [Neukamm et al. 2010](../../sources/c/ct-geometry-test-body-photogrammetry_neukamm_2010.md).
+- A Chinese step [ball plate](../../glossary/b.md#ball-plate) found its sphere layout by simulation, response surfaces and clustering [Tan et al. 2025](../../sources/s/step-ball-plate-xray-3d-measuring-machine_tan_2025.md).
 - Since scan time does not grow with the number of features, redundant features cost nothing [Sato et al. 2015](../../sources/i/interim-check-xct-performance_sato_2015.md).
 
 ## Size and layout
 
 - In a NIST simulation, only an object filling the volume reached a sensitivity ratio of at least 0.9 to all 55 geometry errors; a 66 % centred one caught about a tenth [Muralikrishnan et al. 2021a](../../sources/b/b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021.md).
 - Magnification alone does not fix sensitivity; both source–object and source–detector distances must be stated [Jaganmohan et al. 2021](../../sources/x/xct-performance-magnifications_jaganmohan_2021.md).
-- Near-planar sphere forests gain from several heights [Fujimoto et al. 2015](../../sources/d/dimensional-xct-development_fujimoto_2015.md).
+- Near-planar [sphere forests](../../glossary/s.md#sphere-forest) gain from several heights [Fujimoto et al. 2015](../../sources/d/dimensional-xct-development_fujimoto_2015.md).
 - Several artefacts of different sizes may be needed to see stage errors at all magnifications [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
 - One test object was made at two scales to fill a small and a 200 mm volume [Zwanenburg et al. 2022](../../sources/p/performance-testing-dimensional-xct-systems_zwanenburg_2022.md).
   - It notes the ISO draft conditions: longest length at least 85 % of the volume diagonal, shortest at most 20 %, object at least a third of the volume diameter.
@@ -43,8 +43,8 @@ The disagreement over artefacts is the reason given for abandoning the ISO draft
 
 ## Material-neutral or material-specific
 
-- PTB groups length artefacts into those with material influence (hole plates, calotte standards, internal features) and those with almost none (sphere forests, stylus stars) [Bartscher et al. 2013](../../sources/c/ct-coordinate-metrology-ptb-overview_bartscher_2013.md).
-- Japanese tests found the hole plate blind to material in one set-up [Matsuzaki et al. 2015](../../sources/m/material-dependent-xct-errors_matsuzaki_2015.md), but sensitive through hole form errors in another [Matsuzaki et al. 2017](../../sources/b/bidirectional-measurement-material-xct_matsuzaki_2017.md).
+- PTB groups length artefacts into those with [material influence](../../glossary/m.md#material-influence) (hole plates, calotte standards, internal features) and those with almost none (sphere forests, stylus stars) [Bartscher et al. 2013](../../sources/c/ct-coordinate-metrology-ptb-overview_bartscher_2013.md).
+- Japanese tests found the hole plate blind to material in one set-up [Matsuzaki et al. 2015](../../sources/m/material-dependent-xct-errors_matsuzaki_2015.md), but sensitive through hole [form errors](../../glossary/f.md#form-error) in another [Matsuzaki et al. 2017](../../sources/b/bidirectional-measurement-material-xct_matsuzaki_2017.md).
 - Two other studies saw hole-plate results change with pose [Zanini 2017](../../sources/x/xct-coordinate-metrology-industrial_zanini_2017.md) [Corcoran et al. 2016](../../sources/x/xct-performance-observations-holeplate_corcoran_2016.md).
 - A Nanjing group notes that commercial ruby or alumina spheres differ in material from real parts, and builds titanium plates instead [Su et al. 2019](../../sources/l/lattice-dimension-traceable-holeplate_su_2019.md).
 - A modular AlSi10Mg artefact likewise matches the alloy of the parts it serves [Holgado et al. 2025](../../sources/p/porosity-evaluation-classification-am-xct_holgado_2025.md).
@@ -55,7 +55,7 @@ The disagreement over artefacts is the reason given for abandoning the ISO draft
 - An Italian meeting report on ISO/TC 213 WG 10 states that ISO/DIS 10360-11 was abandoned after twelve years for lack of consensus, mainly over the test artefacts [Balsamo 2023](../../sources/i/iso-tc213-wg10-ct-artefact-debate_balsamo_2023.md).
   - Two reasons are given: CT error sources were not settled enough to agree which tests reveal them, and countries pushed their own approaches.
   - A new ISO technical specification on CT was started, led by NMIJ and PTB.
-- The group then rated proposed artefact types in a Pugh matrix, among them a sphere forest, a ball plate and a cylinder with spheres [Balsamo 2023](../../sources/i/iso-tc213-wg10-ct-artefact-debate_balsamo_2023.md).
+- The group then rated proposed artefact types in a [Pugh matrix](../../glossary/p.md#pugh-matrix), among them a sphere forest, a ball plate and a cylinder with spheres [Balsamo 2023](../../sources/i/iso-tc213-wg10-ct-artefact-debate_balsamo_2023.md).
   - Open: prescribe one type for comparability, or set design criteria and leave the choice free.
   - An experimental comparison of artefacts on the same CT was proposed; it needs shared artefacts and many systems.
 - Japanese provisional tests and their gauges [Fujimoto et al. 2016](../../sources/x/xct-accuracy-evaluation-standardization_fujimoto_2016.md):
@@ -68,7 +68,7 @@ The disagreement over artefacts is the reason given for abandoning the ISO draft
 ## Gaps and open questions
 
 - Whether artefacts with low and with high material influence test the same error sources is not settled.
-- Whether step cylinders, hole plates or rotationally asymmetric gauges best serve the material-influence test is open; findings conflict.
+- Whether step cylinders, hole plates or [rotationally asymmetric gauges](../../glossary/r.md#rotationally-asymmetric-gauge) best serve the material-influence test is open; findings conflict.
 - Whether same-material or material-neutral artefacts better support traceability for real parts is open.
 - Whether a standard should prescribe one artefact type or design criteria remained undecided in 2023.
 

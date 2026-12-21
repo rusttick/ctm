@@ -24,7 +24,7 @@
 - [VDI/VDE 2630 Blatt 2.2](vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md) — VDI/VDE 2630 Blatt 2.2 — Entwurf:2026-01 Bestimmung der Messunsicherheit durch Simulation — Basisqualifizierung von Software zur Durchstrahlungssimula
 - [VDI/VDE 2630 Blatt 2.3](vdi-vde-2630-2-3-digital-twin-project_vdi.md) — VDI/VDE 2630 Blatt 2.3 — Bestimmung der Messunsicherheit durch Simulation — Qualifizierung von digitalen Nachbildungen von CT-Simulationen / Qualifica
 - [Sporny et al. 2025](verifiable-credentials-data-model-2-0_w3c_2025.md) — Verifiable Credentials Data Model v2.0
-- [Минпромторг России 2020](verification-procedure-certificate-content-order-2510_minpromtorg_2020.md) — Приказ от 31.07.2020 № 2510 «Об утверждении порядка проведения поверки средств измерений, требований к знаку поверки и содержанию свидетельства о пове
+- [Minpromtorg 2020](verification-procedure-certificate-content-order-2510_minpromtorg_2020.md) — Приказ от 31.07.2020 № 2510 «Об утверждении порядка проведения поверки средств измерений, требований к знаку поверки и содержанию свидетельства о пове
 - [JCGM 2012b](vim3-vocabulary-metrology_jcgm_2012.md) — International vocabulary of metrology — Basic and general concepts and associated terms (VIM)
 - [JCGM-WG2](vim4-2cd-vocabulary-metrology_jcgm_2023.md) — JCGM-WG2 — . International Vocabulary of Metrology — Fundamental and general concepts and associated terms (VIM), fourth edition — Second Committee Dr
 - [Hu 2010](virtual-cmm-advanced_hu_2010.md) — Investigation and development of an advanced virtual coordinate measuring machine

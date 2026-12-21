@@ -7,9 +7,9 @@ This page covers levels of [workflow provenance](../../glossary/w.md#workflow-pr
 
 ## In brief
 
-- Prospective provenance is the plan (a workflow definition or protocol); retrospective provenance is the record of what actually ran.
+- Prospective [provenance](../../glossary/p.md#provenance) is the plan (a workflow definition or protocol); retrospective provenance is the record of what actually ran.
 - A review condensed 19 recommendations for sharing workflows and defined four provenance levels, 0 to 3.
-- RO-Crate packages artefacts with a single JSON-LD metadata file, independently of the archive format that stores them.
+- RO-Crate packages artefacts with a single JSON-LD [metadata](../../glossary/m.md#metadata) file, independently of the archive format that stores them.
 - Three nested RO-Crate profiles record a tool run, a workflow run, and a workflow run with its steps and parameter values.
 - One profile treats a workflow as a laboratory protocol, so samples, measurements and analysis sit in one queryable graph.
 - Capturing provenance with performance data let a climate run be regenerated bit for bit on the same machine.
@@ -26,7 +26,7 @@ This page covers levels of [workflow provenance](../../glossary/w.md#workflow-pr
 - A review condensed published advice on sharing computational workflows into 19 recommendations [Khan et al. 2019](../../sources/w/workflow-provenance-cwlprov_khan_2019.md). Among them:
   - all parameters including defaults, no manual steps, intermediate results kept;
   - exact versions of software and reference data, stable identifiers, details of the environment;
-  - the workflow specification, packaged software, raw data, attribution and a provenance trace;
+  - the workflow specification, packaged software, [raw data](../../glossary/r.md#raw-data), attribution and a provenance trace;
   - open licensing, system-neutral formats, easy re-execution, resource usage, and example input and output.
 - It defines four levels of provenance:
   - level 0: the specification, parameters, raw logs and outputs (prospective only);
@@ -38,7 +38,7 @@ This page covers levels of [workflow provenance](../../glossary/w.md#workflow-pr
 
 ## Research objects and RO-Crate
 
-- RO-Crate packages research artefacts (data, software, workflows) with machine-readable metadata in one JSON-LD file using Schema.org terms [Soiland-Reyes et al. 2022](../../sources/r/ro-crate-research-artefacts_soilandreyes_2022.md).
+- RO-Crate packages research artefacts (data, software, workflows) with [machine-readable](../../glossary/m.md#machine-readable) metadata in one JSON-LD file using [Schema](../../glossary/s.md#schema).org terms [Soiland-Reyes et al. 2022](../../sources/r/ro-crate-research-artefacts_soilandreyes_2022.md).
   - It realises the earlier "research object" idea with a small technology stack.
   - A crate describes everything that contributed to a result, with identifiers, provenance, relations and annotations.
   - The crate does not depend on the archive format that stores it: BagIt, OCFL, git or ZIP.

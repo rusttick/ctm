@@ -7,11 +7,11 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 
 ## In brief
 
-- JCGM 106 treats what is known about the measurand as a probability distribution and computes the [conformance probability](../../glossary/c.md#conformance-probability) of an item.
+- JCGM 106 treats what is known about the [measurand](../../glossary/m.md#measurand) as a probability distribution and computes the [conformance probability](../../glossary/c.md#conformance-probability) of an item.
 - It defines [acceptance limits](../../glossary/a.md#acceptance-limit), [simple acceptance](../../glossary/s.md#simple-acceptance) and [guard bands](../../glossary/g.md#guard-band), [specific](../../glossary/s.md#specific-risk) and [global risk](../../glossary/g.md#global-risk), and the [measurement capability index](../../glossary/m.md#measurement-capability-index).
 - ISO 14253-1 sets the default rule for GPS: separate rules for proving conformity and nonconformity, with the uncertainty counting against whoever makes the claim.
 - Other GPS parts explain that default (ISO/TS 14253-4), give other rules by agreement (ISO/TR 14253-6), and help settle disputes over budgets (ISO 14253-3).
-- The US guideline ASME B89.7.3.1 defines the terms and zones that later accreditation guidance uses.
+- The US guideline ASME B89.7.3.1 defines the terms and zones that later [accreditation](../../glossary/a.md#accreditation) guidance uses.
 - Costs of measuring and of wrong decisions can set the uncertainty and the acceptance limits.
 - Risk over many characteristics of one item grows with their number; see [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md).
 - How JCGM 106 and ISO 14253-1 relate in one contract is an open question.
@@ -24,9 +24,9 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 - It defines:
   - acceptance limits and acceptance intervals, which may differ from the tolerance limits;
   - binary decision rules by simple acceptance and by guard bands, as guarded acceptance or guarded rejection;
-  - the measurement capability index C_m, which relates the tolerance to the measurement uncertainty;
+  - the measurement capability index C_m, which relates the tolerance to the [measurement uncertainty](../../glossary/m.md#measurement-uncertainty);
   - specific risk (for one measured item) and global [consumer's](../../glossary/c.md#consumers-risk) and [producer's risk](../../glossary/p.md#producers-risk) (over the population), from the joint distribution of production process and measuring system.
-- Annexes give formulas for normal distributions and examples: statistical process control, a random item from a sample, and a positive quantity near a physical limit.
+- Annexes give formulas for normal distributions and examples: [statistical process control](../../glossary/s.md#statistical-process-control), a random item from a sample, and a positive quantity near a physical limit.
 - GUM-5 includes a worked conformity example with a decision rule [GUM-5](../../sources/g/gum-part5-examples_jcgm_2026.md).
 
 ## The GPS rules (ISO 14253)
@@ -56,8 +56,8 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 
 ## Risks, costs and the process prior
 
-- A review in Metrologia sets out how uncertainty enters conformity assessment [Pendrill 2014](../../sources/u/uncertainty-decision-making-conformity_pendrill_2014.md).
-  - It separates production variation from measurement variation, and treats limits on measurement capability: maximum permissible uncertainty, minimum capability, and ratios of the gauge-study kind.
+- A review in Metrologia sets out how uncertainty enters [conformity assessment](../../glossary/c.md#conformity-assessment) [Pendrill 2014](../../sources/u/uncertainty-decision-making-conformity_pendrill_2014.md).
+  - It separates production variation from measurement variation, and treats limits on measurement capability: [maximum permissible uncertainty](../../glossary/m.md#maximum-permissible-uncertainty), minimum capability, and ratios of the gauge-study kind.
   - It computes specific and global risks of wrong decisions, and extends them to comparative, ordinal and categorical outcomes.
   - It adds costs to find an optimised, fit-for-purpose uncertainty: the trade-off between the cost of measuring and the cost of wrong decisions.
   - It uses process data as the Bayesian prior.
@@ -80,7 +80,7 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 - How JCGM 106 (probabilistic, using a prior) and ISO 14253-1 (default rule with the uncertainty burden on the prover) relate in a given contract; ISO/TR 14253-6, ISO/TS 14253-4 and ILAC-G8 describe alternatives.
 - How decisions on hundreds of characteristics of one first article combine; no GPS source.
 - The cost-based papers were not read; ISO 14253-3 and ISO/TS 14253-4 were read only in preview.
-- How specification uncertainty from the GPS standards enters a decision rule; see [The measurand and verification of tolerances](../tolerancing-gdt-gps/tolerance-measurand-and-verification.md).
+- How [specification uncertainty](../../glossary/s.md#specification-uncertainty) from the GPS standards enters a decision rule; see [The measurand and verification of tolerances](../tolerancing-gdt-gps/tolerance-measurand-and-verification.md).
 
 ## See also
 

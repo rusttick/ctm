@@ -12,7 +12,7 @@
 - [ECSS-Q-ST-70-80C](ecss-q-st-70-80c-metallic-pbf-space_ecss_2021.md) — ECSS-Q-ST-70-80C — Space product assurance — Processing and quality assurance requirements for metallic powder bed fusion technologies for space appli
 - [Busch & Hausotte 2022](edge-detection-surface-determination-ct_busch_2022.md) — Application of an edge detection algorithm for surface determination in industrial X-ray computed tomography
 - [Niu et al. 2019](electron-beam-transmission-target-microfocus_niu_2019.md) — 聚焦电子束对透射式微焦点X射线源的影响
-- [中国标准化协会 2020](electronic-test-report-basic-information_cas_2020.md) — T/CAS XXXX—2020 电子检验检测报告基础信息规范 (征求意见稿) (English: Specification of basic information for electronic inspection and testing reports, public-comment draf
+- [CAS 2020](electronic-test-report-basic-information_cas_2020.md) — T/CAS XXXX—2020 电子检验检测报告基础信息规范 (征求意见稿) (English: Specification of basic information for electronic inspection and testing reports, public-comment draf
 - [Quintana 2011](elimination-dessins-modification-ingenierie_quintana_2011.md) — Vers l'élimination des dessins d'ingénierie des processus de modification d'ingénierie en aéronautique
 - [Hedberg et al. 2016a](embedding-x509-certificates-3d-models_hedberg_2016.md) — Embedding X.509 Digital Certificates in Three-Dimensional Models for Authentication, Authorization, and Traceability of Product Data
 - [Granger 2000](emulation-preservation-strategy_granger_2000.md) — Emulation as a Digital Preservation Strategy

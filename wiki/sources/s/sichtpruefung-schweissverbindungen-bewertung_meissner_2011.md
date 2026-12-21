@@ -27,7 +27,7 @@ Meißner, J. (2011). Sichtprüfung von Schweißverbindungen und deren fachgerech
   WEZ (HAZ); Einbrandkerbe (undercut); Wurzelrückfall (root concavity); Durchbrand (burn-through); Lunker (shrinkage cavity); Ansatzstelle (restart); Lichtbogenzündstelle (stray arc); Schweißspritzer (spatter); Nahtüberhöhung (excess weld metal);
   Bewertungsgruppe (quality level); Nahtvorbereitung (joint preparation).
 - **Materials and conditions:** fusion welds in steel and aluminium (visual testing).
-- **Follow up:** DVS 0703 (see [Dvs weld imperfection guidance](../d/dvs-weld-imperfection-guidance_dvs.md)).
+- **Follow up:** DVS 0703 (see [DVS weld imperfection bulletins (series)](../d/dvs-weld-imperfection-guidance_dvs.md)).
 
 <!-- referenced-by:start -->
 ## Referenced by

@@ -18,7 +18,7 @@ Read it once; every other page follows the same pattern.
 | kind | where | what it holds |
 |------|-------|---------------|
 | Stage | [Processing stages](../stages/README.md) | one step of the processing chain, A to S: methods, tools, gaps |
-| Data level | [Data levels](../data-levels/README.md) | one form of scanner output, D0 to D5, and the pipeline that starts from it |
+| [Data level](../glossary/d.md#data-level) | [Data levels](../data-levels/README.md) | one form of scanner output, D0 to D5, and the pipeline that starts from it |
 | Topic | [Topics](../topics/README.md) | one subject from the background research: standards, physics, formats, practice |
 | Thread | [Cross-cutting threads](../threads/README.md) | a subject that runs across many stages, such as uncertainty |
 | Glossary | [Glossary](../glossary/README.md) | short definitions |
@@ -38,7 +38,7 @@ Read it once; every other page follows the same pattern.
 - Stage pages link to the previous and next stage.
 - "Referenced by", at the foot of a page, lists every page that links to it.
 - GitHub adds an outline button to every page; it lists the page's headings.
-- Pressing `t` on GitHub opens a file finder. Page file names are plain words, so typing "surface" finds the surface determination page.
+- Pressing `t` on GitHub opens a file finder. Page file names are plain words, so typing "surface" finds the [surface determination](../glossary/s.md#surface-determination) page.
 - The [Index of articles](../index.md) lists every article.
 
 ## Parts of an article
@@ -52,13 +52,13 @@ Read it once; every other page follows the same pattern.
 
 ## Codes you will meet
 
-Stages and data levels are always written with their names, for example "stage I (surface determination)" and "D2 (reconstructed volume)".
+Stages and data levels are always written with their names, for example "stage I (surface determination)" and "D2 ([reconstructed volume](../glossary/r.md#reconstructed-volume))".
 
 Source pages use two more codes.
 
 | code | meaning |
 |------|---------|
-| tier 1 | standard, peer-reviewed journal article, or national metrology institute report |
+| tier 1 | standard, peer-reviewed journal article, or [national metrology institute](../glossary/n.md#national-metrology-institute) report |
 | tier 2 | peer-reviewed conference paper, doctoral thesis, government report, book |
 | tier 3 | preprint, master's thesis, course material, slides |
 | tier 4 | web page, blog, forum |
@@ -69,7 +69,7 @@ Source pages use two more codes.
 | open licence | free to read and reuse under the licence named |
 | free to read | readable by anyone, all rights reserved |
 | paywalled | must be bought; the research used only the public abstract, preview or catalogue record |
-| behind a registration wall | needs an account; not read |
+| behind a [registration](../glossary/r.md#registration) wall | needs an account; not read |
 | blocks automated access | free for a person with a browser, but not read by the research agents |
 
 ## What the notes are

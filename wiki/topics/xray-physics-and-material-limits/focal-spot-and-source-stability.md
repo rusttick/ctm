@@ -2,7 +2,7 @@
 
 # Focal spot, geometric unsharpness and source stability
 
-X-rays come from a small area of the tube target, the [focal spot](../../glossary/f.md#focal-spot), and because it is not a point every edge in a projection is blurred by a [penumbra](../../glossary/g.md#geometric-unsharpness) that grows with magnification.
+X-rays come from a small area of the tube target, the [focal spot](../../glossary/f.md#focal-spot), and because it is not a point every edge in a [projection](../../glossary/p.md#projection) is blurred by a [penumbra](../../glossary/g.md#geometric-unsharpness) that grows with magnification.
 The spot's size grows with tube power, it can carry a faint halo of [off-focal radiation](../../glossary/o.md#off-focal-radiation), and it moves as the tube warms up, so the source sets limits on both sharpness and geometric stability.
 
 ## In brief
@@ -35,21 +35,21 @@ The spot's size grows with tube power, it can carry a faint halo of [off-focal r
 - Radiography standards limit total image unsharpness measured with [duplex-wire indicators](../../glossary/d.md#duplex-wire-iqi), which is why spot size matters to users [Ewert et al. 2022b](../../sources/f/focal-spot-standard-drafts-nanoxspot_ewert_2022.md).
 - The focal-spot standards state that image quality depends on the size and two-dimensional intensity distribution of the spot as seen from the detector [ISO 32543](../../sources/i/iso-32543-focal-spot-series_iso_2026.md).
 - Irregular spots blur anisotropically [Bircher et al. 2022](../../sources/f/focal-spot-circular-edge-traceable_bircher_2022.md).
-- On a 450 kV system with a flat panel, changing the spot from 0.4 to 1.0 mm changed the MTF by only about 5 %, because detector cross-talk dominated [Karimi et al. 2022](../../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md).
+- On a 450 kV system with a flat panel, changing the spot from 0.4 to 1.0 mm changed the MTF by only about 5 %, because [detector cross-talk](../../glossary/d.md#detector-cross-talk) dominated [Karimi et al. 2022](../../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md).
 - On a 150 kV micro-CT, minimum projection unsharpness was 78 µm at magnification 2.8 [Batranin 2016](../../sources/m/micro-ct-parameters-characteristics-autoabstract_batranin_2016.md). Only the author's abstract was read.
 
 ## Off-focal radiation
 
 - Off-focal (extra-focal) radiation is produced outside the primary spot of micro-focus tubes [Flay et al. 2020](../../sources/o/off-focal-radiation-dimensional-ct_flay_2020.md).
 - Edge profiles of a micro-focus reflection-target system were fitted by a small Gaussian spot plus a larger uniform spot [Kueh et al. 2016](../../sources/p/penumbra-focal-spot-mixture-model_kueh_2016.md):
-  - the uniform part did not scale with power, and a thin copper prefilter suppressed it;
+  - the uniform part did not scale with power, and a thin copper [prefilter](../../glossary/p.md#prefilter) suppressed it;
   - it was attributed to low-energy X-rays scattered inside the source housing and emitted through the window.
 - That paper, on the effect of off-focal radiation on dimensional measurements, was not readable, nor was the thesis behind it [Flay 2016](../../sources/x/xray-tube-factors-dimensional-ct_flay_2016.md).
 
 ## Effect on dimensional results
 
-- In simulation of an aluminium hole plate, focal-spot blur (as a Gaussian kernel) caused about 16 µm of deviation, after gain correction at about 18 µm [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
-- Knowing the spot shape allows deblurring: after deconvolution with an estimated spot, duplex-wire dips rose by 4 to 23 percentage points [Leblanc et al. 2026](../../sources/f/focal-spot-shape-tungsten-sphere_leblanc_2026.md).
+- In simulation of an aluminium [hole plate](../../glossary/h.md#hole-plate), focal-spot blur (as a Gaussian kernel) caused about 16 µm of deviation, after gain correction at about 18 µm [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
+- Knowing the spot shape allows deblurring: after [deconvolution](../../glossary/d.md#deconvolution) with an estimated spot, duplex-wire dips rose by 4 to 23 percentage points [Leblanc et al. 2026](../../sources/f/focal-spot-shape-tungsten-sphere_leblanc_2026.md).
 - Combined focal-spot and detector unsharpness is one of the effects to characterise when building a simulated replica of a real system [Reuter et al. 2023](../../sources/c/ctsimu2-realistic-simulation_reuter_2023.md).
 
 ## Drift and warm-up
@@ -58,7 +58,7 @@ The spot's size grows with tube power, it can carry a faint halo of [off-focal r
 - A CIRP review covers spot drift after warm-up and the [heel effect](../../glossary/h.md#heel-effect) [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
 - Drift also comes from target wear and electron optics [Bircher et al. 2022](../../sources/f/focal-spot-circular-edge-traceable_bircher_2022.md).
 - Spot size, shape and drift depend on target current and voltage; drift is one of the radiation-class error sources in a four-class scheme (radiation, mechanical, detection, software) [Batranin 2016](../../sources/m/micro-ct-parameters-characteristics-autoabstract_batranin_2016.md).
-- Spot drift between two scans can misalign projections in a two-scan scatter method [Lifton et al. 2025](../../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md).
+- Spot drift between two scans can misalign projections in a two-scan [scatter](../../glossary/s.md#scatter) method [Lifton et al. 2025](../../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md).
 - The thesis on tube factors simulated spot drift and its effect on a reconstructed sphere; it was not read [Flay 2016](../../sources/x/xray-tube-factors-dimensional-ct_flay_2016.md).
 - Correcting drift is on [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md) and [Projection correction (stage B)](../../stages/B-projection-correction.md).
 

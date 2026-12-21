@@ -2,15 +2,15 @@
 
 # Tessellated nominals and tolerances on meshes
 
-Sometimes the nominal part exists only as a triangle mesh, for example an STL or 3MF file for additive manufacturing, with no exact CAD surfaces.
-Mesh formats carry few or no tolerances, and the AP242 practice attaches machine-readable tolerances only to exact geometry, so how tolerances reach a mesh-only nominal is an open question.
+Sometimes the nominal part exists only as a [triangle mesh](../../glossary/t.md#triangle-mesh), for example an STL or 3MF file for [additive manufacturing](../../glossary/a.md#additive-manufacturing), with no exact CAD surfaces.
+Mesh formats carry few or no tolerances, and the AP242 practice attaches [machine-readable](../../glossary/m.md#machine-readable) tolerances only to exact geometry, so how tolerances reach a mesh-only nominal is an open question.
 
 ## In brief
 
-- [STL](../../glossary/s.md#stl) stores triangles and their normals only: no units, no colour standard, no metadata, no tolerances.
+- [STL](../../glossary/s.md#stl) stores triangles and their normals only: no units, no colour standard, no [metadata](../../glossary/m.md#metadata), no tolerances.
 - [3MF](../../glossary/0-9.md#3mf) adds an explicit unit, manifold meshes, components, materials and named triangle sets, but its core carries no PMI.
 - [AMF](../../glossary/a.md#amf) is described as carrying curved triangles and a single tolerance value for the whole part.
-- AP242 can carry tessellated geometry; "structured" tessellation keeps a link from each facet to its exact face.
+- AP242 can carry [tessellated geometry](../../glossary/t.md#tessellated-geometry); "structured" tessellation keeps a link from each facet to its exact face.
 - The AP242 PMI practice uses semantic PMI only with exact geometry; tolerances on tessellated geometry are out of its scope.
 - Two papers on tolerances for STL data were recorded but not read.
 - A query-based view holds that a mesh can stand in for exact geometry when the needed queries are answered within a stated accuracy.
@@ -55,17 +55,17 @@ Mesh formats carry few or no tolerances, and the AP242 practice attaches machine
 - The AP242 PMI practice states that semantic PMI shall only be used when exchanging exact geometry; applying it to tessellated geometry is out of scope [CAx Implementor Forum 2024](../../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md).
 - The NIST AM paper argues that because AP242 triangulated faces can reference exact surfaces, and tolerances attach to exact geometry, tessellated faces can be inspected against the tolerances associated with them [Lipman & McFarlane 2015](../../sources/m/mbe-concepts-additive-manufacturing_lipman_2015.md).
 - One AP242 file may carry a precise B-rep plus tessellated [levels of detail](../../glossary/l.md#level-of-detail) of the same part [CAx Implementor Forum 2025a](../../sources/r/rp-alternative-shapes_caxif_2025.md).
-- U3D, a mesh stream for 3D PDF, defines no PMI entities; see [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md) [Ecma International 2007](../../sources/u/u3d-universal-3d-file-format_ecma_2007.md).
+- U3D, a mesh stream for [3D PDF](../../glossary/0-9.md#3d-pdf), defines no PMI entities; see [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md) [Ecma International 2007](../../sources/u/u3d-universal-3d-file-format_ecma_2007.md).
 
 ## Tolerances when only a mesh exists
 
-- A 2019 paper maps PMI and GD&T from STEP models onto STL models of the same part, including feature recognition on tessellated surface models; it was not read (paywalled) [Hallmann et al. 2019](../../sources/g/gdt-pmi-mapping-step-stl_hallmann_2019.md).
+- A 2019 paper maps PMI and GD&T from STEP models onto STL models of the same part, including [feature recognition](../../glossary/f.md#feature-recognition) on tessellated surface models; it was not read (paywalled) [Hallmann et al. 2019](../../sources/g/gdt-pmi-mapping-step-stl_hallmann_2019.md).
 - A 2020 paper on tolerancing from STL data as a legacy problem was not read (bot wall) [Leirmo et al. 2020](../../sources/t/tolerancing-from-stl-data_leirmo_2020.md).
-- ASME Y14.46 adds region indicators that carry tolerances on regions of an AM part; see [Product definition for additive manufacturing](additive-manufacturing-product-definition.md) [ASME Y14.46-2022](../../sources/a/asme-y14-46_asme_2022.md).
+- ASME Y14.46 adds [region indicators](../../glossary/r.md#region-indicator) that carry tolerances on regions of an AM part; see [Product definition for additive manufacturing](additive-manufacturing-product-definition.md) [ASME Y14.46-2022](../../sources/a/asme-y14-46_asme_2022.md).
 - The AM survey links the subject to [skin-model](../../glossary/s.md#skin-model) shapes for representing deviations on mesh or point-cloud geometry, and proposes a combined STEP-AM exchange concept [Xiao et al. 2016](../../sources/g/geometric-models-standards-am-survey_xiao_2016.md).
 - A query-based paper argues that two models are interchangeable for a task if they answer the needed geometric queries within a stated accuracy [Hoffmann et al. 2014](../../sources/g/geometric-interoperability-queries_hoffmann_2014.md):
   - for example a polyhedral model can stand in for a NURBS model if the query tolerance is coarse enough;
-  - it phrases conformance of a measured part to GD&T as queries against tolerance zones, and sketches "virtual metrology";
+  - it phrases conformance of a measured part to GD&T as queries against [tolerance zones](../../glossary/t.md#tolerance-zone), and sketches "virtual metrology";
   - it is a conceptual framework; implementing the query semantics across systems is left open.
 - Voxel-based nominals go further; see [Product definition for additive manufacturing](additive-manufacturing-product-definition.md) and [Linking the definition to inspection data](definition-to-inspection-links.md):
   - one paper proposes a voxel model with tolerance voxel sets [Moroni et al. 2017](../../sources/g/gps-verification-additive-manufacturing_moroni_2017.md);

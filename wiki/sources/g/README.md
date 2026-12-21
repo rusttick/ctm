@@ -8,23 +8,23 @@
 - [GB/T 17678-2025](gb-t-17678-cad-files-archiving_sac_2025.md) — GB/T 17678-2025 — CAD电子文件归档与管理规范 / Specification for filing and management of CAD electronic records
 - [GB/T 18894-2016](gb-t-18894-electronic-records-archiving_sac_2016.md) — GB/T 18894-2016 — 电子文件归档与电子档案管理规范 / Specification on electronic documents archiving and electronic records management
 - [GB/T 23283-2026](gb-t-23283-long-term-preservation-electronic-documents_sac_2026.md) — GB/T 23283-2026 — 电子文档信息的长期保存 / Long-term preservation of electronic document-based information
-- [GB t CT standards ISO adoptions supplement (2021)](gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1
+- [Chinese CT standards, supplement (series)](gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1
 - [SAC/TC 56](gb-t-industrial-ct-series_sac_2012.md) — SAC/TC 56 — industrial CT national standards: GB/T 29034-2012 无损检测 工业计算机层析成像（CT）指南 (guide for industrial CT imaging); GB/T 29067-2012 工业CT图像测量方法 (CT i
 - [GB/T 1182-2018](gbt-1182-geometrical-tolerancing_sac_2018.md) — GB/T 1182-2018 — 产品几何技术规范（GPS） 几何公差 形状、方向、位置和跳动公差标注 / Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orienta
 - [GB/T 1958-2017](gbt-1958-geometrical-tolerance-verification_sac_2017.md) — GB/T 1958-2017 — 产品几何技术规范（GPS） 几何公差 检测与验证 / Geometrical product specifications (GPS) — Geometrical tolerances — Detection and verification
 - [GB/T 24734.1~.11-2009](gbt-24734_sac_2009.md) — GB/T 24734.1~.11-2009 — 技术产品文件 数字化产品定义数据通则 (Technical product documentation — Digital product definition data practices), Parts 1–11
-- [GBT 26492 wrought aluminium product defects](gbt-26492-wrought-aluminium-product-defects_sac.md) — SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all published 2011-05
+- [GB/T 26492](gbt-26492-wrought-aluminium-product-defects_sac.md) — SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all published 2011-05
 - [GB/T 30821-2014](gbt-30821-ndt-digital-imaging-communication_sac_2014.md) — GB/T 30821-2014 — 无损检测 数字图像处理与通信 (Non-destructive testing — Practice for digital imaging and communication)
 - [SAC. GB/T 42401-2023](gbt-42401-laser-cladding-imperfection-quality-levels_sac.md) — SAC. GB/T 42401-2023 — 激光熔覆修复 缺陷质量分级 (Laser cladding repairing — Quality levels for imperfections), published and in force 2023-03-17, CCS J39, curren
 - [GB/T 4249-2018](gbt-4249-gps-fundamentals_sac_2018.md) — GB/T 4249-2018 — 产品几何技术规范（GPS） 基础 概念、原则和规则 / Geometrical product specifications (GPS) — Fundamentals — Concepts, principles and rules
 - [GB/T 43613-2023](gbt-43613-dr-image-processing-communication_sac_2023.md) — GB/T 43613-2023 — 无损检测 数字射线检测图像处理与通信 (Non-destructive testing — Image processing and communication of digital radiographic testing)
 - [SAC. GB/T 44524-2024](gbt-44524-am-metal-porosity-ct_sac.md) — SAC. GB/T 44524-2024 — 增材制造 金属制件孔隙率 工业计算机层析成像（CT）检测方法 (Additive manufacturing — Porosity of metal parts — Industrial computed tomography (CT) testing 
 - [GB/T 46849.1~.9-2025](gbt-46849-mbd-requirements_sac_2025.md) — GB/T 46849.1~.9-2025 — 技术产品文件 基于模型的定义要求 (Technical product documentation — Requirements for model based definition), Parts 1–9. SAMR / SAC, issued 202
-- [GBT casting defect classification standards](gbt-casting-defect-classification-standards_sac.md) — Standardization Administration of China (SAC). Series entry: GB/T 5611-2017 铸造术语 (Foundry terminology); GB/T 41972-2022 铸铁件 铸造缺陷分类及命名 (Cast irons — Cl
-- [GBT casting radiographic visual defect levels](gbt-casting-radiographic-visual-defect-levels_sac.md) — SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分级 (Radiographic testing for aluminium alloy castings — Defect levels; in force 2018-08-01); GB/T 466
-- [GBT other process defect standards](gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; nati
+- [Chinese casting defect standards (series)](gbt-casting-defect-classification-standards_sac.md) — Standardization Administration of China (SAC). Series entry: GB/T 5611-2017 铸造术语 (Foundry terminology); GB/T 41972-2022 铸铁件 铸造缺陷分类及命名 (Cast irons — Cl
+- [Chinese casting defect level standards (series)](gbt-casting-radiographic-visual-defect-levels_sac.md) — SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分级 (Radiographic testing for aluminium alloy castings — Defect levels; in force 2018-08-01); GB/T 466
+- [Chinese defect standards for other processes (series)](gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; nati
 - [SAC. GB/T 12811-2025](gbt-rigid-foam-cell-structure-standards_sac.md) — SAC. GB/T 12811-2025 — 硬质泡沫塑料平均泡孔尺寸试验方法
-- [GBT weld imperfection standards](gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied 
+- [Chinese weld imperfection standards (series)](gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied 
 - [Pei et al. 2022](gdt-am-pbf-lattices-review_pei_2022.md) — A review of geometric dimensioning and tolerancing (GD&T) of additive manufacturing and powder bed fusion lattices
 - [Frechette et al. 2013](gdt-conformance-testing-strategy_frechette_2013.md) — Strategy for Testing Conformance to Geometric Dimensioning & Tolerancing Standards
 - [Iglesias & Cazzola Duarte 2026](gdt-gpsv-paradigmas-comparado_iglesias_2026.md) — Estudio comparado de los paradigmas de GD&T y GPS&V [Comparative study of the GD&T and GPS&V paradigms]
@@ -32,7 +32,7 @@
 - [US Army Armament Research 1994](gdt-standards-evolution-1946-1982_arccb_1994.md) — [Comparison of dimensioning and tolerancing standards 1946–1982]
 - [Engel 2023](gemimeg-ii-metrology-digital_engel_2023.md) — GEMIMEG-II — How metrology can go digital 
 - [Segal et al. 2009](generalized-icp_segal_2009.md) — Generalized-ICP. Robotics: Science and Systems V (proceedings)
-- [Зимина Е.В. Zimina & Кутяйкин В.Г. Kutyaykin 2023](geometric-accuracy-harmonisation-gost_zimina_2023.md) — Гармонизация требований к геометрической точности
+- [Zimina & Kutyaykin 2023](geometric-accuracy-harmonisation-gost_zimina_2023.md) — Гармонизация требований к геометрической точности
 - [Ladikos & Wein 2012](geometric-calibration-bundle-adjustment-cbct_ladikos_2012.md) — Geometric calibration using bundle adjustment for cone-beam computed tomography devices
 - [Hoffmann et al. 2014](geometric-interoperability-queries_hoffmann_2014.md) — Geometric interoperability via queries
 - [Xiao et al. 2016](geometric-models-standards-am-survey_xiao_2016.md) — Geometric Models and Standards for Additive Manufacturing: A Preliminary Survey
@@ -44,7 +44,7 @@
 - [Ferrucci et al. 2015](geometrical-calibration-xct-review_ferrucci_2015.md) — Towards geometrical calibration of x-ray computed tomography systems — a review
 - [Beer 2022](geometrical-operations-nurbs-surfaces_beer_2022.md) — Algorithms for geometrical operations with NURBS surfaces
 - [Humienny 2007](geometrical-tolerances-measure-new-iso_humienny_2007.md) — Tolerancje geometryczne – jak mierzyć zgodnie z nowymi normami ISO. Pomiary Automatyka Kontrola (PAK) 53(9 bis):497–498
-- [吉本勇 Yoshimoto 1984](geometrical-tolerances-verification_yoshimoto_1984.md) — 幾何公差とその検証. 精密機械 (J. Japan Soc. Precision Eng.) 50(2):430–434. doi:10.2493/jjspe1933.50.430
+- [Yoshimoto 1984](geometrical-tolerances-verification_yoshimoto_1984.md) — 幾何公差とその検証. 精密機械 (J. Japan Soc. Precision Eng.) 50(2):430–434. doi:10.2493/jjspe1933.50.430
 - [Ferrucci et al. 2018a](geometry-calibration-reprojection-experimental_ferrucci_2018.md) — Measurement of the X-ray computed tomography instrument geometry by minimization of reprojection errors - implementation on experimental data
 - [Ferrucci et al. 2018b](geometry-calibration-reprojection-simulated_ferrucci_2018.md) — Measurement of the X-ray computed tomography instrument geometry by minimization of reprojection errors - implementation on simulated data
 - [Ametova et al. 2018](geometry-misalignment-uncertainty-model-ct_ametova_2018.md) — A computationally inexpensive model for estimating dimensional measurement uncertainty due to X-ray computed tomography instrument misalignments
@@ -53,21 +53,21 @@
 - [GJB 5312-2004](gjb-industrial-ct-standards_gjb_2004.md) — GJB 5312-2004 — 工业射线层析成像(CT)检测 [Industrial radiographic computed tomography (CT) testing]; GJB 5311-2004 工业CT系统性能测试方法 [Performance test methods for in
 - [European Commission 2011](gmp-annex11-computerised-systems_ec_2011.md) — EudraLex Volume 4, Good Manufacturing Practice, Annex 11: Computerised Systems (revision 1, in force since 30 June 2011)
 - [Yang et al. 2016](go-icp-global-optimal-registration_yang_2016.md) — Go-ICP: A Globally Optimal Solution to 3D ICP Point-Set Registration
-- [ГОСТ 15.309-98](gost-15-309-testing-acceptance-produced-goods_mgs_1998.md) — ГОСТ 15.309-98 — Система разработки и постановки продукции на производство. Испытания и приемка выпускаемой продукции. Основные положения
-- [ГОСТ 19200-80](gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); interstate sta
-- [ГОСТ 2.052-2021](gost-2-052-electronic-product-model_rst_2021.md) — ГОСТ 2.052-2021 — Единая система конструкторской документации. Электронная модель изделия. Общие положения
-- [ГОСТ 24642-81](gost-24642-form-location-tolerances-terms_gosstandart_1981.md) — ГОСТ 24642-81 — Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms of intercha
-- [ГОСТ 3.1502-85](gost-3-1502-technical-control-documents_gosstandart_1985.md) — ГОСТ 3.1502-85 — Единая система технологической документации. Формы и правила оформления документов на технический контроль (English: Unified system f
-- [GOST defect terminology series](gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефек
+- [GOST 15.309-98](gost-15-309-testing-acceptance-produced-goods_mgs_1998.md) — ГОСТ 15.309-98 — Система разработки и постановки продукции на производство. Испытания и приемка выпускаемой продукции. Основные положения
+- [GOST 19200-80](gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); interstate sta
+- [GOST 2.052-2021](gost-2-052-electronic-product-model_rst_2021.md) — ГОСТ 2.052-2021 — Единая система конструкторской документации. Электронная модель изделия. Общие положения
+- [GOST 24642-81](gost-24642-form-location-tolerances-terms_gosstandart_1981.md) — ГОСТ 24642-81 — Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms of intercha
+- [GOST 3.1502-85](gost-3-1502-technical-control-documents_gosstandart_1985.md) — ГОСТ 3.1502-85 — Единая система технологической документации. Формы и правила оформления документов на технический контроль (English: Unified system f
+- [GOST defect terminology standards (series)](gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефек
 - [GOST R 15.301-2016](gost-r-15-301-product-development-production_rosstandart_2016.md) — GOST R 15.301-2016 — Sistema razrabotki i postanovki produktsii na proizvodstvo. Produktsiya proizvodstvenno-tekhnicheskogo naznacheniya. Poryadok raz
 - [TK 482 2022](gost-r-2-308-explanatory-note_tk482_2022.md) — Пояснительная записка к окончательной редакции национального стандарта ГОСТ Р «ЕСКД
-- [GOST r 2 308 form location tolerances (2023)](gost-r-2-308-form-location-tolerances_rst_2023.md) — ГОСТ Р 2.308-2023 Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Unifi
-- [GOST r 53442 geometrical tolerances (2015)](gost-r-53442-geometrical-tolerances_rst_2015.md) — ГОСТ Р 53442-2015 Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски формы, ориен
-- [GOST r 56173 first article inspection aerospace (2014)](gost-r-56173-first-article-inspection-aerospace_rosstandart_2014.md) — ГОСТ Р 56173-2014 Системы менеджмента качества организаций авиационной, космической и оборонных отраслей промышленности. Требования к контролю первого
-- [GOST r 58973 test report rules (2020)](gost-r-58973-test-report-rules_rosstandart_2020.md) — ГОСТ Р 58973-2020 Оценка соответствия. Правила к оформлению протоколов испытаний (English: Conformity assessment. Rules for drawing up test reports). 
+- [GOST R 2.308-2023](gost-r-2-308-form-location-tolerances_rst_2023.md) — ГОСТ Р 2.308-2023 — Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Uni
+- [GOST R 53442-2015](gost-r-53442-geometrical-tolerances_rst_2015.md) — ГОСТ Р 53442-2015 — Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски формы, ори
+- [GOST R 56173-2014](gost-r-56173-first-article-inspection-aerospace_rosstandart_2014.md) — ГОСТ Р 56173-2014 — Системы менеджмента качества организаций авиационной, космической и оборонных отраслей промышленности. Требования к контролю перво
+- [GOST R 58973-2020](gost-r-58973-test-report-rules_rosstandart_2020.md) — ГОСТ Р 58973-2020 — Оценка соответствия. Правила к оформлению протоколов испытаний (English: Conformity assessment. Rules for drawing up test reports)
 - [Ding et al. 2020](gp-multisensor-fusion-complex-surfaces_ding_2020.md) — A Multisensor Data Fusion Method Based on Gaussian Process Model for Precision Measurement of Complex Surfaces
 - [Dasgupta et al. 2023](gp-tomography-reconstruction-uncertainty_dasgupta_2023.md) — Simultaneous Reconstruction and Uncertainty Quantification for Tomography
-- [高増潔 Takamasu 2010](gps-international-standardisation-trends_takamasu_2010.md) — 製品の幾何特性仕様（GPS）の国際標準化の動向
+- [Takamasu 2010](gps-international-standardisation-trends_takamasu_2010.md) — 製品の幾何特性仕様（GPS）の国際標準化の動向
 - [Humienny 2020](gps-language-second-native-language_humienny_2020.md) — Język specyfikacji geometrii wyrobów – tajemniczy i nieznany czy drugi język ojczysty każdego inżyniera? Mechanik 93(7):18–23
 - [Moroni et al. 2017](gps-verification-additive-manufacturing_moroni_2017.md) — Geometrical product specification and verification in additive manufacturing
 - [Schneider et al. 2026](gradient-trajectory-optimisation-sparse-view-cbct_schneider_2026.md) — Gradient-Based Trajectory Optimisation over Continuous Poses for Sparse-View Cone-Beam CT. arXiv:2610.09579 [cs.CV] (v1, 7 Oct 2026)

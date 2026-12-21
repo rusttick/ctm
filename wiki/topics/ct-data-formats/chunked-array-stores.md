@@ -3,17 +3,17 @@
 # Chunked array stores: Zarr, OME-Zarr and N5
 
 [Zarr](../../glossary/z.md#zarr) and [N5](../../glossary/n.md#n5) store a large array as many small, separately compressed pieces ([chunks](../../glossary/c.md#chunk)) plus short [JSON](../../glossary/j.md#json) descriptions, so a program can read one region of a volume without reading the whole file, also over a network.
-[OME-Zarr](../../glossary/o.md#ome-zarr) adds rules for images: physical units, voxel size, several resolution levels and label images stored beside the raw data.
+[OME-Zarr](../../glossary/o.md#ome-zarr) adds rules for images: physical units, voxel size, several resolution levels and label images stored beside the [raw data](../../glossary/r.md#raw-data).
 
 ## In brief
 
-- A Zarr store is a tree of groups and arrays; each array's JSON metadata gives shape, data type, chunk grid, fill value and the [codec](../../glossary/c.md#codec) chain.
+- A Zarr store is a tree of groups and arrays; each array's JSON [metadata](../../glossary/m.md#metadata) gives shape, data type, chunk grid, fill value and the [codec](../../glossary/c.md#codec) chain.
 - Zarr version 3 supersedes version 2, adds a sharding codec that packs many chunks into one stored object, and allows named dimensions.
 - The same store works on a local disk, over HTTP or in object storage.
 - OME-Zarr version 0.5 gives each resolution level exactly one scale (the [voxel size](../../glossary/v.md#voxel-size)) and at most one translation; rotations are not allowed.
 - Neither OME-Zarr 0.5 nor N5 states whether coordinates refer to voxel centres or corners.
 - N5 keeps each chunk as a file with a small big-endian header; edge chunks may be smaller, while Zarr version 2 pads them.
-- The record describes these formats for image volumes and label images ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md) and segmentations); it holds no CT projection example.
+- The record describes these formats for image volumes and label images ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md) and [segmentations](../../glossary/s.md#segmentation)); it holds no CT [projection](../../glossary/p.md#projection) example.
 
 ## Zarr version 3
 
@@ -46,7 +46,7 @@
   - No statement was found on whether coordinates refer to voxel centres or corners.
 - A 2021 paper introduced the format for bioimaging; its format discussion is domain-neutral [Moore et al. 2021](../../sources/o/ome-ngff-next-generation_moore_2021.md).
   - It contrasts translating a proprietary format on every read with converting it once to an open format.
-  - It stores [multiresolution ("pyramidal")](../../glossary/m.md#multi-resolution-pyramid) chunked arrays, and derived label images with the raw data for provenance.
+  - It stores [multiresolution ("pyramidal")](../../glossary/m.md#multi-resolution-pyramid) chunked arrays, and derived label images with the raw data for [provenance](../../glossary/p.md#provenance).
   - The authors report a benchmark of random chunk reads (synthetic 1024³ × 100 volume, 32³ chunks):
     - on local storage, Zarr chunk access was similar to HDF5, and both were well ahead of TIFF;
     - over cloud storage, Zarr was at least an order of magnitude faster than HDF5; the 3D TIFF case exceeded memory and failed;
@@ -54,14 +54,14 @@
 - A 2023 community survey adds [Moore et al. 2023](../../sources/o/ome-zarr-cloud-optimized_moore_2023.md):
   - each chunk is compressed on its own (for example with gzip or [Blosc](../../glossary/b.md#blosc)), and each group carries JSON metadata;
   - raw, processed and segmented data can sit together with their provenance;
-  - unlike OME-TIFF, which has one metadata slot per file, several metadata standards can be stored side by side;
+  - unlike [OME-TIFF](../../glossary/o.md#ome-tiff), which has one metadata slot per file, several metadata standards can be stored side by side;
   - a JSON-schema validator for the metadata exists;
-  - named future work: more general coordinate transformations, point clouds, versioning of data and metadata, and mapping the model onto HDF5.
+  - named future work: more general coordinate transformations, [point clouds](../../glossary/p.md#point-cloud), versioning of data and metadata, and mapping the model onto HDF5.
 
 ## N5
 
 - N5 is a chunked N-dimensional array container in which each group is a directory with an optional "attributes.json" [N5 specification](../../sources/n/n5-specification_saalfeld_2026.md).
-  - A dataset must state its dimensions, block size, data type and compression (raw, gzip, zlib, bzip2, xz, lz4; add-ons such as Blosc and Zstandard).
+  - A dataset must state its dimensions, block size, data type and compression (raw, gzip, zlib, bzip2, xz, lz4; add-ons such as Blosc and [Zstandard](../../glossary/z.md#zstandard)).
   - Chunks are files in a directory tree named by grid position (for example 0/4/1/7); they may be missing, may not exceed 2 GB, and end chunks may be smaller.
   - Each chunk starts with a small big-endian header (mode, number of dimensions, size per dimension), followed by big-endian data.
   - The specification version is the "n5" attribute of the root group; separate back-ends store the same model in HDF5, Zarr or cloud object stores.
@@ -75,7 +75,7 @@
 ## Gaps and open questions
 
 - Voxel coordinate reference (centre or corner) is not stated in OME-Zarr 0.5 or N5; see [Voxel size, coordinates and grey-value scaling](voxel-size-and-coordinates.md).
-- OME-Zarr 0.5 cannot express rotation or a general affine mapping; richer transformations were still under discussion.
+- OME-Zarr 0.5 cannot [express](../../glossary/e.md#express) rotation or a general affine mapping; richer transformations were still under discussion.
 - The record holds no use of these formats for CT projections or for industrial CT volumes.
 
 ## See also

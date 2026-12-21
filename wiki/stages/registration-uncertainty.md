@@ -25,7 +25,7 @@ In CT metrology this uncertainty enters every deviation measured after alignment
   - It aims at the overconfident covariances of closed-form formulas.
   - Against a reference distribution from many ICP runs with perturbed starts, its posterior was closer than the compared estimators.
   - 2000–3000 samples were near-optimal; 6000 were used. Data: household objects and LiDAR scans.
-- A learned method predicts the ICP error covariance from the pair of point clouds [De Maio & Lacroix 2022](../sources/d/deep-bayesian-icp-covariance_demaio_2022.md).
+- A learned method predicts the ICP error covariance from the pair of [point clouds](../glossary/p.md#point-cloud) [De Maio & Lacroix 2022](../sources/d/deep-bayesian-icp-covariance_demaio_2022.md).
   - It separates [aleatoric uncertainty](../glossary/a.md#aleatoric-uncertainty) from the data from [epistemic uncertainty](../glossary/e.md#epistemic-uncertainty) of the network.
   - Training data: LiDAR data sets with ground-truth poses; ICP runs on scan pairs give the error labels.
   - It must be trained per sensor and domain.
@@ -38,7 +38,7 @@ In CT metrology this uncertainty enters every deviation measured after alignment
   - In simulation the ellipses covered close to 95 %; [leave-one-out cross-validation](../glossary/l.md#leave-one-out-cross-validation) underestimated the error.
   - The source comes from correlative microscopy; the record keeps it because the mathematics does not depend on the imaging method.
   - The noise model must be known or estimated. Code: ec-clem (licence not checked).
-- Multi-sphere standards are named in the record as fiducials for registering scans; see [Reference objects and calibration artefacts](../topics/reference-objects/README.md).
+- [Multi-sphere standards](../glossary/m.md#multi-sphere-standard) are named in the record as fiducials for registering scans; see [Reference objects and calibration artefacts](../topics/reference-objects/README.md).
 
 ## Registration error reported in CT
 
@@ -57,7 +57,7 @@ In CT metrology this uncertainty enters every deviation measured after alignment
 
 ## Gaps and open questions
 
-- No CT-specific registration uncertainty budget was found.
+- No CT-specific registration [uncertainty budget](../glossary/u.md#uncertainty-budget) was found.
 - Not yet covered by the research: further registration-uncertainty work it names as follow-up, such as Censi (2007), Landry (2019, CELLO-3D) and arXiv:2412.20612.
 
 ## See also

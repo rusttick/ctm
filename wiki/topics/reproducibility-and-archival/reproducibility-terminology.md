@@ -16,7 +16,7 @@ This page sets the computing senses beside the measurement sense, so that a clai
 
 ## The measurement sense
 
-- The [VIM](../../glossary/i.md#international-vocabulary-of-metrology) defines measurement precision under repeatability, intermediate and reproducibility conditions [VIM 3](../../sources/v/vim3-vocabulary-metrology_jcgm_2012.md).
+- The [VIM](../../glossary/i.md#international-vocabulary-of-metrology) defines [measurement precision](../../glossary/m.md#measurement-precision) under repeatability, intermediate and reproducibility conditions [VIM 3](../../sources/v/vim3-vocabulary-metrology_jcgm_2012.md).
 - Under the conditions of ISO 5725-2, the reproducibility variance is the repeatability variance plus a between-laboratory part, s_R² = s_r² + s_L² [Plesser 2018](../../sources/r/reproducibility-replicability-terminology_plesser_2018.md).
 - ISO 21748 uses repeatability, reproducibility and trueness estimates from collaborative studies to evaluate [measurement uncertainty](../../glossary/m.md#measurement-uncertainty); the record holds its scope from a catalogue page [ISO 21748:2017](../../sources/i/iso-21748-reproducibility-uncertainty_iso_2017.md).
 - The measurement senses are set out on [Metrology vocabulary and basic concepts](../uncertainty-and-conformity/metrology-vocabulary.md); this page adds the computing senses.
@@ -65,7 +65,7 @@ This page sets the computing senses beside the measurement sense, so that a clai
 ## Reproducibility of builds
 
 - In software engineering, a build is reproducible when the same source and build inputs always give bit-for-bit identical programs [Lamb & Zacchiroli 2022](../../sources/r/reproducible-builds-supply-chains_lamb_2022.md); see [Reproducible builds](reproducible-builds.md).
-- A build environment is reproducible "in space" if it can be obtained on another machine and "in time" if that property does not decay [Malka et al. 2024](../../sources/b/build-environments-space-time_malka_2024.md); see [Build environments, package managers and containers](build-environments-and-containers.md).
+- A [build environment](../../glossary/b.md#build-environment) is reproducible "in space" if it can be obtained on another machine and "in time" if that property does not decay [Malka et al. 2024](../../sources/b/build-environments-space-time_malka_2024.md); see [Build environments, package managers and containers](build-environments-and-containers.md).
 
 ## The metrology view
 
@@ -79,7 +79,7 @@ This page sets the computing senses beside the measurement sense, so that a clai
   - minimise bias in data reduction, including testing algorithms and software against reference datasets;
   - minimise confusion in reporting, releasing data, code and [metadata](../../glossary/m.md#metadata) archived with the numbers.
 - On software, they note known reliability problems of numerical software; running the same code on other machines and operating systems shows generality beyond one environment.
-- On provenance, they note that [persistent identifiers](../../glossary/p.md#persistent-identifier) for instruments would trace data to an instrument and its calibration.
+- On [provenance](../../glossary/p.md#provenance), they note that [persistent identifiers](../../glossary/p.md#persistent-identifier) for instruments would trace data to an instrument and its calibration.
 - They list "metrological caveats": results that are identities rather than numbers, complex multi-step measurement systems, absence of ground truth, and one-time events.
 - The opinions are the authors', not the committee's; their examples come mainly from biology and genomics.
 

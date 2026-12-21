@@ -45,7 +45,7 @@ These figures describe the data that surface determination works on, and simulat
 
 - Projection PSF through a [pinhole plate](../glossary/p.md#pinhole-plate) [Zhang et al. 2014](../sources/p/psf-modeling-image-restoration-cone-beam-ct_zhang_2014.md):
   - A 20 mm lead plate with a 2.5 mm pinhole (the nominal focal-spot size) was imaged with a 450 kV tube and a flat panel.
-  - A 2D Gaussian was fitted; its height and width were modelled as polynomials of tube voltage and [grey level](../glossary/g.md#grey-value) over 16 settings from 100 to 400 kV.
+  - A 2D Gaussian was fitted; its height and width were modelled as polynomials of [tube voltage](../glossary/t.md#tube-voltage) and [grey level](../glossary/g.md#grey-value) over 16 settings from 100 to 400 kV.
   - The fitted widths were about 3.7–4.2 pixels and grew with voltage. The model gives the PSF for other settings without new measurements.
   - It assumes a Gaussian blur that is the same everywhere in the image.
   - The paper also compares other routes: grating, slit and step edge.
@@ -70,10 +70,10 @@ These figures describe the data that surface determination works on, and simulat
 
 ## Effect on dimensions in simulation
 
-- Single effects were switched on and off in simulated scans of a calibrated aluminium hole plate with 56 holes [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
+- Single effects were switched on and off in simulated scans of a calibrated aluminium [hole plate](../glossary/h.md#hole-plate) with 56 holes [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
   - Largest deviations: [gain correction](../glossary/f.md#flat-field-correction) about 0.018 mm, focal-spot blur about 0.016 mm, detector MTF about 0.010 mm, [Poisson-Gaussian noise](../glossary/p.md#poisson-gaussian-noise-model) about 0.008 mm.
   - Set-up: 110 kV, 20.5 µm voxels. [Beam hardening](../glossary/b.md#beam-hardening) and scatter were not part of the set; one material and geometry.
-- Projection noise alone was varied in simulated scans of a titanium and an aluminium test body with 52 measurands [Reuter et al. 2021](../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
+- Projection noise alone was varied in simulated scans of a titanium and an aluminium test body with 52 [measurands](../glossary/m.md#measurand) [Reuter et al. 2021](../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
   - As the [signal-to-noise ratio](../glossary/s.md#signal-to-noise-ratio) fell, form deviations grew in mean, while sizes and distances mainly grew in spread.
   - Titanium gave a higher [contrast-to-noise ratio](../glossary/c.md#contrast-to-noise-ratio) than aluminium at the same signal-to-noise ratio. The simulation was idealised: one energy, no scatter, no blur.
 

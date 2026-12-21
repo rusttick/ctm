@@ -10,7 +10,7 @@ For CT inspection this matters when a drawing carries such a callout, and becaus
 - ISO 18391 sets how population specifications are written: conditions on statistics of one characteristic value per part, across a population.
 - ASME has a statistical tolerance symbol; around 2014 it was listed as an ASME-only symbol.
 - ISO 14405-1:2025 renamed "rank-order size" to "statistical size", a size taken within one feature.
-- Committee members propose quartile and percentile tolerance zones, partly to handle outliers from optical scanning and CT.
+- Committee members propose quartile and percentile [tolerance zones](../../glossary/t.md#tolerance-zone), partly to handle outliers from optical scanning and CT.
 - How ISO statistical size relates to the ASME statistical tolerance is an open gap.
 
 ## Population specifications in ISO
@@ -20,7 +20,7 @@ For CT inspection this matters when a drawing carries such a callout, and becaus
   - the population specification complements the individual, per-workpiece specification;
   - the standard states the statistical hypotheses on the population and does not prescribe a tolerancing method.
 - The surface-texture indication standard leaves population (batch) specifications to ISO 18391 [ISO 21920-1:2021](../../sources/i/iso-21920-1-surface-texture-indication_iso_2021.md).
-- ISO 14253-1 decision rules apply to a workpiece characteristic or to a population of workpieces [ISO 14253-1:2017](../../sources/i/iso-14253-1-decision-rules_iso_2017.md).
+- ISO 14253-1 [decision rules](../../glossary/d.md#decision-rule) apply to a workpiece characteristic or to a population of workpieces [ISO 14253-1:2017](../../sources/i/iso-14253-1-decision-rules_iso_2017.md).
 
 ## Statistical tolerancing in ASME
 
@@ -32,12 +32,12 @@ For CT inspection this matters when a drawing carries such a callout, and becaus
 
 - ISO 14405-1:2025 renamed "rank-order size" as "statistical size" [ISO 14405-1:2025](../../sources/i/iso-14405-1-linear-sizes_iso_2025.md).
   - It is one of the size kinds a drawing can call for; the research holds no description of how it is computed.
-- A NIST report defines median (L1-type, rank-order) lines and planes for point clouds, beside the usual least-squares elements [Shakarji et al. 2025](../../sources/m/median-lines-planes-coordinate-metrology_shakarji_2025.md):
+- A NIST report defines median (L1-type, rank-order) lines and planes for [point clouds](../../glossary/p.md#point-cloud), beside the usual least-squares elements [Shakarji et al. 2025](../../sources/m/median-lines-planes-coordinate-metrology_shakarji_2025.md):
   - the authors, active in ASME and ISO committees, propose quartile and percentile tolerance zones, a new kind of tolerance meaning based on rank-order statistics;
   - they want a standardised way to treat outliers;
   - motivating cases are one-sided anomalies such as spurious points from optical scanning or X-ray CT artefacts, and protrusions on additive parts;
   - the problems are solvable with free general-purpose solvers; only lines and planes are covered so far.
-- For tolerance zones of variable width, a paper on the measurand proposes an inflation factor times a conventional statistic of the width function, which it says should be standardised [Frizza & Balsamo 2024](../../sources/m/measurand-iso-gps-verification_frizza_2024.md); see [The measurand and verification of tolerances](tolerance-measurand-and-verification.md).
+- For tolerance zones of variable width, a paper on the [measurand](../../glossary/m.md#measurand) proposes an inflation factor times a conventional statistic of the width function, which it says should be standardised [Frizza & Balsamo 2024](../../sources/m/measurand-iso-gps-verification_frizza_2024.md); see [The measurand and verification of tolerances](tolerance-measurand-and-verification.md).
 
 ## Tolerance analysis and allocation
 

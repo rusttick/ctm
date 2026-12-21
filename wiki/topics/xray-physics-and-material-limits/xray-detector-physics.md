@@ -2,7 +2,7 @@
 
 # X-ray detector physics
 
-Most industrial CT systems record projections with a [flat-panel detector](../../glossary/f.md#flat-panel-detector), in which a [scintillator](../../glossary/s.md#scintillator) turns X-rays into light that an array of photodiodes reads out.
+Most industrial CT systems record [projections](../../glossary/p.md#projection) with a [flat-panel detector](../../glossary/f.md#flat-panel-detector), in which a [scintillator](../../glossary/s.md#scintillator) turns X-rays into light that an array of photodiodes reads out.
 How efficiently it absorbs each energy, how far signal spreads between pixels, how it lags and how much noise it adds all set limits on contrast, sharpness and the validity of the attenuation law.
 
 ## In brief
@@ -10,7 +10,7 @@ How efficiently it absorbs each energy, how far signal spreads between pixels, h
 - A flat panel absorbs only part of the X-rays; its [quantum detection efficiency](../../glossary/q.md#quantum-detection-efficiency) falls with energy, and panels become increasingly transparent above about 200 kV.
 - Light and X-rays spread inside the detector: a short-range blur sets resolution, a long-range component ([veiling glare](../../glossary/v.md#veiling-glare)) adds a smooth background.
 - Glare violates the [Beer-Lambert law](../../glossary/b.md#beer-lambert-law) in the data; in one study it caused errors of up to 14 % in projected mass.
-- Pixel-to-pixel [detector cross-talk](../../glossary/d.md#detector-cross-talk) dominated the measured resolution of a 450 kV system, more than the focal spot.
+- Pixel-to-pixel [detector cross-talk](../../glossary/d.md#detector-cross-talk) dominated the measured resolution of a 450 kV system, more than the [focal spot](../../glossary/f.md#focal-spot).
 - Detector quality is described by a chain of measures: signal transfer, [modulation transfer function](../../glossary/m.md#modulation-transfer-function), [noise power spectrum](../../glossary/n.md#noise-power-spectrum) and [detective quantum efficiency](../../glossary/d.md#detective-quantum-efficiency).
 - [Detector lag](../../glossary/d.md#detector-lag) of a few percent causes ghosting; lag, afterglow and burn-in at high voltage are not covered by readable industrial sources.
 - Radiography standards rate detectors by [basic spatial resolution](../../glossary/b.md#basic-spatial-resolution) and [normalised signal-to-noise ratio](../../glossary/n.md#normalised-signal-to-noise-ratio).
@@ -37,8 +37,8 @@ How efficiently it absorbs each energy, how far signal spreads between pixels, h
 - Edge responses of imaging plates and flat panels show two components: a short-range one that sets line-pair and duplex-wire resolution, and a long-range one that lowers the MTF at low frequencies [Zscherpel et al. 2003](../../sources/d/detector-unsharpness-two-component_zscherpel_2003.md).
   - The long-range component is stated to be a major cause of distortion in 3D CT. Only the abstract was read.
 - In a scintillator screen viewed by a camera, a diffuse background ("Hinterleuchten", distinct from afterglow) broke the Beer–Lambert law [Lange et al. 2011](../../sources/d/detector-glare-correction-ct-projections_lange_2011.md):
-  - the projected mass of a zirconia bar varied by up to 14 % with angle in a monochromatic beam;
-  - attenuation coefficients were off by several tens of percent; a uniform glare fraction of 10.5 % corrected errors of up to 20 %;
+  - the projected mass of a zirconia bar varied by up to 14 % with angle in a [monochromatic](../../glossary/m.md#monochromatic) beam;
+  - [attenuation coefficients](../../glossary/a.md#attenuation-coefficient) were off by several tens of percent; a uniform glare fraction of 10.5 % corrected errors of up to 20 %;
   - the effect grew with smaller shadowed area and stronger attenuation.
 - Behind a 30 mm tungsten grid frame the signal was not zero; it was attributed to glare and found linear in the unblocked signal [Lifton et al. 2025](../../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md).
 - In a 450 kV system with a Gd2O2S panel, a resolution model matched measurements only after adding cross-talk between pixels [Karimi et al. 2022](../../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md):
@@ -51,7 +51,7 @@ How efficiently it absorbs each energy, how far signal spreads between pixels, h
 
 - An IEC-based chain was applied to an industrial sensor: signal transfer (linearity, gain), MTF by the edge method, normalised noise power spectrum and DQE = MTF²/(q·NNPS) [Linardatos et al. 2021](../../sources/c/cmos-ndt-detector-dqe-mtf-nnps_linardatos_2021.md):
   - linearity R² = 0.9978, DQE peak 33 %, at a medical beam quality of 70 kV; not high-voltage industrial conditions.
-- Radiography rates detectors by basic spatial resolution (effective pixel size), signal-to-noise ratio normalised to that resolution, and efficiency [Ewert & Zscherpel 2014](../../sources/d/digital-radiography-minimum-requirements_ewert_2014.md):
+- Radiography rates detectors by basic [spatial resolution](../../glossary/s.md#spatial-resolution) (effective pixel size), [signal-to-noise ratio](../../glossary/s.md#signal-to-noise-ratio) normalised to that resolution, and efficiency [Ewert & Zscherpel 2014](../../sources/d/digital-radiography-minimum-requirements_ewert_2014.md):
   - only three parameters are stated as essential for contrast sensitivity: basic spatial resolution, signal-to-noise ratio and specific contrast;
   - basic spatial resolution of imaging plates 40–160 µm, of flat panels 80–400 µm (as of about 2014).
 - Total unsharpness and basic spatial resolution are measured with [duplex-wire indicators](../../glossary/d.md#duplex-wire-iqi); up to 13 wire pairs work to 600 kV, and results may be unsatisfactory at megavolt energies [ISO 19232-5:2018](../../sources/i/iso-19232-5-duplex-wire-unsharpness_iso_2018.md). The standard was not read.
@@ -67,13 +67,13 @@ How efficiently it absorbs each energy, how far signal spreads between pixels, h
 ## Digitisation
 
 - "Resolution" sometimes means this bit depth in detector sources, not spatial resolution.
-- The [bit depth](../../glossary/b.md#bit-depth) of the analogue-to-digital converter sets the dynamic range; it appears as a limit in metal artefacts [Osipov et al. 2023](../../sources/m/metal-artifacts-transparency-adc-depth_osipov_2023.md) and as a quantisation term in a signal model [Trinh 2019](../../sources/c/ct-fuel-element-inspection-autoabstract_trinh_2019.md).
+- The [bit depth](../../glossary/b.md#bit-depth) of the analogue-to-digital converter sets the dynamic range; it appears as a limit in [metal artefacts](../../glossary/m.md#metal-artefact) [Osipov et al. 2023](../../sources/m/metal-artifacts-transparency-adc-depth_osipov_2023.md) and as a quantisation term in a signal model [Trinh 2019](../../sources/c/ct-fuel-element-inspection-autoabstract_trinh_2019.md).
 - Raw-count corrections (dark and flat fields) are on [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md).
 
 ## Gaps and open questions
 
 - Noise models of industrial flat panels (electronic noise floor, lag, afterglow, burn-in at high voltage).
-- How large detector scatter and glare are beside object scatter at 200–450 kV for typical panels.
+- How large detector [scatter](../../glossary/s.md#scatter) and glare are beside object scatter at 200–450 kV for typical panels.
 - Efficiency data for high-energy detectors beyond simulation.
 
 ## See also

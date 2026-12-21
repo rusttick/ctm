@@ -8,7 +8,7 @@ This page describes the core method, its 2026 amendment on non-linear models, th
 ## In brief
 
 - The suite (list of 2026): JCGM 100 with Amendment 1, JCGM 101, 102 and 106, and the parts GUM-1, GUM-5 and GUM-6.
-- An evaluation has three stages: formulate (measurand, model, knowledge of inputs), propagate, report.
+- An evaluation has three stages: formulate ([measurand](../../glossary/m.md#measurand), model, knowledge of inputs), propagate, report.
 - The core method combines standard uncertainties of the inputs through a first-order model, with their [covariances](../../glossary/c.md#covariance), and multiplies by a [coverage factor](../../glossary/c.md#coverage-factor).
 - That relies on linearisation; Amendment 1 says to use Monte Carlo or second-order terms when a model is significantly non-linear.
 - GUM-6 is about building the model: multi-stage models, model choice and model uncertainty, statistical and Bayesian models.
@@ -23,7 +23,7 @@ This page describes the core method, its 2026 amendment on non-linear models, th
   - A one-page JCGM list dated 2026-08-12 names the current members: JCGM 100:2008 (English and French) with Amendment 1:2026, JCGM 101:2008, JCGM 102:2011, JCGM 106:2012, GUM-1:2023, GUM-5:2026 and GUM-6:2020.
   - Supplement 3 (modelling) and a document on concepts and basic principles were announced in 2009; their status was not checked.
 - All JCGM documents are free to download; their terms forbid rewriting and republishing the text.
-- Monte Carlo and multivariate propagation (JCGM 101 and 102) are on [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md); conformity assessment (JCGM 106) is on [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md).
+- Monte Carlo and multivariate propagation (JCGM 101 and 102) are on [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md); [conformity assessment](../../glossary/c.md#conformity-assessment) (JCGM 106) is on [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md).
 
 ## The core method (JCGM 100)
 
@@ -67,7 +67,7 @@ This page describes the core method, its 2026 amendment on non-linear models, th
   - An observation equation is a statistical model of the data, estimated by maximum likelihood, Bayesian or other statistical methods.
   - Both bottom-up evaluation (a budget) and [top-down evaluation](../../glossary/t.md#top-down-uncertainty-evaluation) (for example from proficiency tests) are allowed.
   - A result may be reported as a standard uncertainty, a coverage region or a full distribution.
-  - Its 35 worked examples include gauge blocks, a load-cell calibration, a Weibull strength, random-effects consensus values and model selection.
+  - Its 35 worked examples include [gauge blocks](../../glossary/g.md#gauge-block), a load-cell calibration, a Weibull strength, random-effects consensus values and model selection.
   - It names the NIST Uncertainty Machine, a web application; the status of its code was not checked.
 - An IUPAC technical report gives a compact tutorial on classical and Bayesian evaluation, with annotated code for every example [IUPAC brief guide](../../sources/b/brief-guide-measurement-uncertainty-iupac_possolo_2024.md).
   - It covers measurement models, Gauss's formula (first-order propagation), maximum likelihood, Monte Carlo, non-parametric and Bayesian methods, and reporting.
@@ -75,8 +75,8 @@ This page describes the core method, its 2026 amendment on non-linear models, th
 ## Worked examples (GUM-5)
 
 - GUM-5 is a 145-page compendium; each example states measurand, model, propagation and interpretation [GUM-5](../../sources/g/gum-part5-examples_jcgm_2026.md).
-- Examples include linear interpolation, simple linear models with normal and rectangular inputs, second-order effects in a mass calibration, gauge-block calibration, and least squares against Bayesian evaluation for a torque calibration.
-- Others treat conformity assessment with a decision rule, homogeneity of reference materials and a multivariate temperature measurement.
+- Examples include linear [interpolation](../../glossary/i.md#interpolation), simple linear models with normal and rectangular inputs, second-order effects in a mass calibration, gauge-block calibration, and least squares against Bayesian evaluation for a torque calibration.
+- Others treat conformity assessment with a [decision rule](../../glossary/d.md#decision-rule), homogeneity of reference materials and a multivariate temperature measurement.
 - Example 11 computes the uncertainty of an area outlined on a pixel image; see [Uncertainty from pixels, voxels and quantisation](discretisation-and-quantisation-uncertainty.md).
 - Several examples came from the European project "Examples of Measurement Uncertainty Evaluation" (EMUE), which published its examples with data and code [EMUE pixel and voxel example](../../sources/p/pixel-voxel-uncertainty-emue_caebergs_2021.md).
 
@@ -85,7 +85,7 @@ This page describes the core method, its 2026 amendment on non-linear models, th
 - DIN 1319 Part 3 evaluates value and uncertainty of a single measurand, measured directly or computed by a known function [DIN 1319](../../sources/d/din-1319-series_din.md).
   - A secondary source states that it applies also to computer-simulated measurements.
 - Part 4 treats more general cases, such as least-squares adjustment and several measurands evaluated together.
-- Part 4, with the GUM, is the basis of the VDI/VDE guideline on analytical budgets for coordinate measuring machines; see [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md).
+- Part 4, with the GUM, is the basis of the VDI/VDE guideline on analytical budgets for [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine); see [Task-specific uncertainty in coordinate measurement](task-specific-dimensional-uncertainty.md).
 - The Bayesian theory said to underlie Part 4 is on [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md).
 
 ## How the GUM reaches CT

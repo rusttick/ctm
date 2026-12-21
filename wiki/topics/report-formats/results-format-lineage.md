@@ -9,7 +9,7 @@ This page traces that line and lists the neighbouring results formats of other i
 
 - In 2006 a roadmap counted many results formats in use and listed what reporting lacked: attribute data, statistics, links to traceability.
 - An automotive industry group demonstrated CMMs exporting results in an XML markup (DML) to other companies' databases in 2004–2005.
-- NIST's QIF work began with a single-part results schema (QMResults) in 2011, designed to carry all first-article report content.
+- NIST's QIF work began with a single-part results [schema](../../glossary/s.md#schema) (QMResults) in 2011, designed to carry all first-article report content.
 - [STEP](../../glossary/s.md#step) has an [application protocol](../../glossary/a.md#application-protocol) for dimensional inspection results and one for engineering properties with approval and uncertainty.
 - [DMIS](../../glossary/d.md#dmis) output files serve both as a log of the measuring program and as a results report.
 - Electronics test, electronics assembly and machining quality data have their own results formats.
@@ -21,7 +21,7 @@ A workshop roadmap for dimensional-metrology interoperability covered four areas
 - For analysis and reporting it listed: no attribute data, large data sets, non-uniform implementation of standards, weak links between traceability and inspection data, no statistical standardisation, no link to business systems.
 - Results formats in use then: AIMS, a vendor SPC ASCII format, AP219, DMIS, DML and I++.
 - Workshop notes asked for complete quality data, down to which machine made a feature (a "birth certificate").
-- They named four data types: characteristics, feature data, raw data and data streams, and asked for data reduction that keeps critical information.
+- They named four data types: characteristics, feature data, [raw data](../../glossary/r.md#raw-data) and data streams, and asked for data reduction that keeps critical information.
 - The roadmap was unfinished: actions, readiness levels, timeframes and costs were not completed.
 
 ## DML and the automotive demonstrations
@@ -40,12 +40,12 @@ A workshop roadmap for dimensional-metrology interoperability covered four areas
   - Version 0.9 of the single-part results schema (QMResults) was released in 2011 and tested with sample files.
 - The design guide for QIF 0.92 states the requirements for results [Zhao et al. 2012a](../../sources/q/qif-092-design-usage-guide_zhao_2012.md):
   - carry all information defined for AS9102a first-article reports;
-  - trace results to devices, operators, software and CAD models;
+  - trace results to devices, operators, software and [CAD models](../../glossary/c.md#cad-model);
   - allow re-analysis of measured points after the file is written, and results without nominals (reverse engineering).
 - It introduced the definition, nominal, instance and actual aspects of features and characteristics.
   - A part instance carries an inspection status of pass, fail or rework; recursive assembly types map to the first-article Form 1 blocks for assemblies.
   - Version 0.92 was limited to dimensional characteristics per ASME Y14.5-1994; statistics were deferred.
-- Its list of future needs: key characteristics, measuring-equipment management, attribute data such as scratches and dents, and references to point clouds.
+- Its list of future needs: key characteristics, measuring-equipment management, attribute data such as scratches and dents, and references to [point clouds](../../glossary/p.md#point-cloud).
 - The line continues in QIF 3.0 and the 4.0 draft; see [QIF results and statistics](qif-results-and-statistics.md).
 
 ## STEP protocols for results
@@ -63,21 +63,21 @@ A workshop roadmap for dimensional-metrology interoperability covered four areas
 
 - DMIS 5.3 (ANSI/DMIS 105.3-2016; international counterpart ISO 22093:2011) has an input language and an output language [DMIS 5.3](../../sources/d/dmis-5-3_dmsc_2016.md).
   - The output serves as a log of commands and settings and as a results report with actual and nominal points, features and tolerances, per one QIF paper.
-  - It does not define complete measuring-equipment resources. Version 5.3 adds QIF persistent identifiers.
+  - It does not define complete measuring-equipment resources. Version 5.3 adds QIF [persistent identifiers](../../glossary/p.md#persistent-identifier).
   - The standard is behind a registration wall and a price; it was not read.
 - The program side of DMIS is on [Characteristic lists and DMIS](../cad-and-pmi-inputs/characteristic-lists-and-dmis.md).
 
 ## Neighbouring results formats
 
-- Electronics test: IEEE 1636.1 exchanges the results of running a unit through an automatic test program as XML, with an OWL ontology added in 2018 [IEEE 1636.1](../../sources/i/ieee-1636-1-simica-test-results_ieee_2018.md).
+- Electronics test: IEEE 1636.1 exchanges the results of running a unit through an automatic test program as XML, with an OWL [ontology](../../glossary/o.md#ontology) added in 2018 [IEEE 1636.1](../../sources/i/ieee-1636-1-simica-test-results_ieee_2018.md).
   - It belongs to the ATML family of test standards and is adopted as IEC 61636-1. Only previews were read.
 - Electronics assembly: the research records four IPC data-exchange and traceability standards by designation and title only [IPC data standards](../../sources/i/ipc-electronics-data-exchange-traceability-standards_ipc.md).
   - IPC-2591 Connected Factory Exchange, IPC-1782 traceability, IPC-2547 shop-floor messages for test and inspection, IPC-2581 assembly description data.
-- Machining quality data: an [asset administration shell](../../glossary/a.md#asset-administration-shell) submodel defines quality features and metrology job results [IDTA 02049](../../sources/i/idta-02049-quality-control-machining_idta_2025.md).
-  - Linear features carry nominal, limits and tolerance norm; attributive features carry OK and NOK lists; geometric features carry a GPS tolerance zone.
+- Machining quality data: an [asset administration shell](../../glossary/a.md#asset-administration-shell) [submodel](../../glossary/s.md#submodel) defines quality features and metrology job results [IDTA 02049](../../sources/i/idta-02049-quality-control-machining_idta_2025.md).
+  - Linear features carry nominal, limits and tolerance norm; attributive features carry OK and NOK lists; geometric features carry a GPS [tolerance zone](../../glossary/t.md#tolerance-zone).
   - Each result references the feature, the testing device and the part, with the value or attribute and an in- or out-of-specification result.
   - Properties are meant to come from ECLASS or IEC dictionaries and align with an [OPC UA](../../glossary/o.md#opc-ua) machinery companion specification.
-- Medical imaging: the DICOM measurement report template links measurements to regions and segmentations; see [CT and NDT report clauses](ct-and-ndt-report-clauses.md).
+- Medical imaging: the DICOM measurement report template links measurements to regions and [segmentations](../../glossary/s.md#segmentation); see [CT and NDT report clauses](ct-and-ndt-report-clauses.md).
 
 ## Gaps and open questions
 
@@ -99,7 +99,7 @@ A workshop roadmap for dimensional-metrology interoperability covered four areas
 - [IEEE Std 1636.1-2018](../../sources/i/ieee-1636-1-simica-test-results_ieee_2018.md) — IEEE Std 1636.1-2018 — Software Interface for Maintenance Information Collection and Analysis (SIMICA): Exchanging Test Results and Session Information via XML and OWL
 - [IMTI 2006](../../sources/m/metrology-interoperability-roadmap_nist_2006.md) — A Roadmap for Metrology Interoperability
 - [Industrial Digital Twin Association 2025c](../../sources/i/idta-02049-quality-control-machining_idta_2025.md) — IDTA 02049 Quality Control for Machining, Version 1.0 (2025-12-02)
-- [IPC electronics data exchange traceability standards](../../sources/i/ipc-electronics-data-exchange-traceability-standards_ipc.md) — IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designation and t
+- [IPC data-exchange standards (series)](../../sources/i/ipc-electronics-data-exchange-traceability-standards_ipc.md) — IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designation and t
 - [ISO 10303-219:2007](../../sources/i/iso-10303-219_iso_2007.md) — ISO 10303-219:2007 — Industrial automation systems and integration — Product data representation and exchange — Part 219: Application protocol: Dimensional inspection …
 - [ISO 10303-235:2019](../../sources/i/iso-10303-235-engineering-properties_iso_2019.md) — ISO 10303-235:2019 — Industrial automation systems and integration — Product data representation and exchange — Part 235: Application protocol: Engineering properties …
 - [Pereira 2024](../../sources/q/qif-iso23952-elementary-geometries_pereira_2024.md) — Estudo de modelos de informação normalizados da metrologia de geometrias elementares segundo a ISO 23952: Quality Information Framework (QIF)

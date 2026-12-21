@@ -119,7 +119,7 @@ Main article: [Simulation-based uncertainty](../stages/simulation-based-uncertai
 *Also: virtual size; virtual sizes; maximum material virtual size; least material virtual size; MMVS; MMVC; virtual boundary; 最大実体実効状態*
 
 The fixed boundary formed by a feature's maximum (or least) material size combined with its geometrical tolerance; material requirements are read against it. (general definition)
-ISO 2692:2021 allows this virtual size to be indicated directly. [ISO 2692:2021](../sources/i/iso-2692-mmr-lmr-rpr_iso_2021.md) [鈴木伸哉 Suzuki & 小池忠男 Koike 2018](../sources/m/mmr-explanation_suzuki_2018.md)
+ISO 2692:2021 allows this virtual size to be indicated directly. [ISO 2692:2021](../sources/i/iso-2692-mmr-lmr-rpr_iso_2021.md) [Suzuki & Koike 2018](../sources/m/mmr-explanation_suzuki_2018.md)
 
 Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 

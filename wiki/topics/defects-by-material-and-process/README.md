@@ -10,8 +10,8 @@ This topic gathers those documents for each process, as the background to the CT
 - Two layers recur in every process: a taxonomy that names the defects, and an acceptance document that limits them; some documents hold both.
 - Words differ: an [imperfection](../../glossary/i.md#imperfection) is any deviation, a [defect](../../glossary/d.md#defect) an unacceptable one in ISO usage; other sources call every deviation a defect.
 - Welding has the fullest chain, from an ISO classification through [quality levels](../../glossary/q.md#quality-level) B, C and D to radiographic acceptance levels.
-- Castings have the oldest atlases and several national schemes; the only free CT porosity guideline in the research is for light-alloy castings.
-- Most acceptance limits are 2D or visual; volumetric criteria appear for light-alloy castings, additive parts (as examples), optical glass and potting.
+- Castings have the oldest atlases and several national schemes; the only free CT [porosity](../../glossary/p.md#porosity) guideline in the research is for light-alloy castings.
+- Most [acceptance limits](../../glossary/a.md#acceptance-limit) are 2D or visual; volumetric criteria appear for light-alloy castings, additive parts (as examples), optical glass and potting.
 - Many governing documents are paywalled; ASTM, IPC and joint ISO/ASTM standards are held by designation, title and edition only.
 - Mechanical assemblies, foams, machining damage and sprayed coatings have little or no source.
 
@@ -19,7 +19,7 @@ This topic gathers those documents for each process, as the background to the CT
 
 Across processes:
 
-- [Defect, imperfection, flaw and discontinuity](defect-imperfection-flaw-vocabulary.md) — defect, imperfection, flaw, discontinuity and indication, with their counterparts in other languages.
+- [Defect, imperfection, flaw and discontinuity](defect-imperfection-flaw-vocabulary.md) — defect, imperfection, flaw, [discontinuity](../../glossary/d.md#discontinuity) and indication, with their counterparts in other languages.
 - [Taxonomy and acceptance layers](taxonomy-and-acceptance-layers.md) — how documents classify defects and the three forms acceptance takes.
 - [Two-dimensional and volumetric acceptance](two-dimensional-and-volumetric-acceptance.md) — which limits are 2D or visual, which are volumetric, and the quantities CT would have to measure.
 - [Defect criticality and fitness for purpose](defect-criticality-and-fitness-for-purpose.md) — production quality against fitness for purpose, fracture-mechanics rules, duty groups and disposition.
@@ -28,13 +28,13 @@ Across processes:
 Process by process:
 
 - [Welding and brazing imperfections](welding-and-brazing-imperfections.md) — fusion, pressure, beam, hybrid and spot welds, and brazed joints.
-- [Casting defects](casting-defects.md) — sand, die and investment castings, metal-matrix composite castings, atlases, graded images and porosity guidelines.
-- [Additive manufacturing defects](additive-manufacturing-defects.md) — metal powder-bed fusion, cladding, polymer material extrusion and feedstock.
-- [Composite defects](composite-defects.md) — voids, fibre-path defects, preforming defects and fibre-placement gaps and overlaps.
+- [Casting defects](casting-defects.md) — sand, die and [investment castings](../../glossary/i.md#investment-casting), metal-matrix composite castings, atlases, graded images and porosity guidelines.
+- [Additive manufacturing defects](additive-manufacturing-defects.md) — metal powder-bed fusion, cladding, polymer [material extrusion](../../glossary/m.md#material-extrusion) and feedstock.
+- [Composite defects](composite-defects.md) — voids, [fibre-path defects](../../glossary/f.md#fibre-path-defect), preforming defects and fibre-placement gaps and overlaps.
 - [Polymer and elastomer moulding defects](polymer-and-elastomer-moulding-defects.md) — injection moulding of thermoplastics, moulding of rubber, moulded seals.
-- [Powder metallurgy and sintering defects](powder-metallurgy-and-sintering-defects.md) — pressed compacts, metal and ceramic injection moulding, debinding, sintered cores.
+- [Powder metallurgy and sintering defects](powder-metallurgy-and-sintering-defects.md) — pressed compacts, metal and ceramic injection moulding, [debinding](../../glossary/d.md#debinding), sintered cores.
 - [Forging, rolling and extrusion defects](forging-rolling-and-extrusion-defects.md) — forgings, rolled and drawn products, aluminium extrusions and fasteners.
-- [Sheet forming and machining defects](sheet-forming-and-machining-defects.md) — springback modes, burrs, surface integrity and surface imperfections.
+- [Sheet forming and machining defects](sheet-forming-and-machining-defects.md) — [springback](../../glossary/s.md#springback) modes, burrs, surface integrity and [surface imperfections](../../glossary/s.md#surface-imperfection).
 - [Glass, ceramic and coating defects](glass-ceramic-and-coating-defects.md) — ceramic flaws, glass in building, optical elements, paint and thermal-spray coatings.
 - [Adhesive bonding and joining of plastics](adhesive-bonding-and-plastics-joining.md) — adhesive-bond defects, welded thermoplastics and mechanical joints.
 - [Electronics assembly defects](electronics-assembly-defects.md) — solder joints, grid arrays, printed boards, potting, crimps and harnesses.
@@ -43,9 +43,9 @@ Process by process:
 ## How this bears on the pipeline
 
 - [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — the process-by-process taxonomies say which defect types each part may hold and which quantities an acceptance document asks for.
-- [stage J (segmentation)](../../stages/J-segmentation.md) — what segmentation has to separate: voids, inclusions, material phases, fibres and interfaces.
-- [stage P (data quality and limits)](../../stages/P-data-quality.md) — defect detectability limits, such as planar flaws that CT finds poorly.
-- [stage N (dimensional evaluation)](../../stages/N-dimensional-evaluation.md) — geometric defects such as warpage, springback and distortion are dimensional deviations.
+- [stage J (segmentation)](../../stages/J-segmentation.md) — what [segmentation](../../glossary/s.md#segmentation) has to separate: voids, inclusions, material phases, fibres and interfaces.
+- [stage P (data quality and limits)](../../stages/P-data-quality.md) — defect [detectability limits](../../glossary/d.md#detectability-limit), such as planar flaws that CT finds poorly.
+- [stage N (dimensional evaluation)](../../stages/N-dimensional-evaluation.md) — geometric defects such as [warpage](../../glossary/w.md#warpage), springback and distortion are dimensional deviations.
 - [stage S (results data model)](../../stages/S-results-data-model.md) — results must carry the defect names and classes of the governing document.
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md) — how CT-measured defects are judged against acceptance limits.
 - [Probability of detection](../../stages/probability-of-detection.md) — NASA rules make acceptance depend on demonstrated detection.
@@ -55,7 +55,7 @@ Process by process:
 - How 2D or visual limits translate into volumetric criteria that CT can test, in every process.
 - No term-by-term crosswalk between national casting schemes; whether ISO/TR 16078 reuses the international atlas grouping.
 - Whether the bulk-imperfection grades of ISO 10110-18 map to a quantity CT can measure.
-- Whether IEC 61191-6 limits solder voids by area per cent or by diameter.
+- Whether IEC 61191-6 limits [solder voids](../../glossary/s.md#solder-void) by area per cent or by diameter.
 - How forging quality classes and rolled-surface depth limits relate to volumetric indications.
 - What defect classes first article programmes use for mechanical assemblies; none were found.
 - How workmanship quality levels relate to fitness for purpose for CT-measured defects.

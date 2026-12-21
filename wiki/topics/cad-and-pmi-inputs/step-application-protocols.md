@@ -3,7 +3,7 @@
 # STEP application protocols
 
 STEP (ISO 10303) is the international family of standards for exchanging product data between computer systems; its application protocols say which data a field of use exchanges.
-This project's stated input is a CAD STEP file, and only one protocol, AP242, carries machine-readable tolerances, so this page sets out what the family holds and what implementers have agreed.
+This project's stated input is a CAD STEP file, and only one protocol, AP242, carries [machine-readable](../../glossary/m.md#machine-readable) tolerances, so this page sets out what the family holds and what implementers have agreed.
 
 ## In brief
 
@@ -18,10 +18,10 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
 
 - AP242, "Managed model-based 3D engineering", per its catalogue summaries [ISO 10303-242:2025](../../sources/i/iso-10303-242_iso_2025.md):
   - exchange and archiving of managed 3D engineering data for automotive, aerospace and mechanical products and their suppliers;
-  - product data management, long-term archiving, assembly mating constraints, kinematics, composites, materials, additive manufacturing and requirements management;
+  - product data management, long-term archiving, assembly mating constraints, kinematics, composites, materials, [additive manufacturing](../../glossary/a.md#additive-manufacturing) and requirements management;
   - geometry as wireframe, surface, faceted, constructive solid, parametric and 3D [tessellated geometry](../../glossary/t.md#tessellated-geometry).
 - A NIST overview adds 3D PMI, 2D draughting, presentation, form features and shape data quality to the list [Barnard Feeney et al. 2015](../../sources/s/step-tolerancing-portrait_feeney_2015.md).
-  - It describes STEP's modular architecture with EXPRESS and XML schemas, and AP242 as formed by merging AP203 and AP214.
+  - It describes STEP's modular architecture with EXPRESS and XML [schemas](../../glossary/s.md#schema), and AP242 as formed by merging AP203 and AP214.
 - Editions: 2014, 2020, 2022 and 2025 (edition 4); a revision was at committee-draft stage with comments closing April 2026 [ISO 10303-242:2025](../../sources/i/iso-10303-242_iso_2025.md).
 - Edition 4 adds persistent [UUIDs](../../glossary/u.md#uuid) for traceability to downstream QIF systems; see [Linking the definition to inspection data](definition-to-inspection-links.md) [CAx Implementor Forum and Digital Metrology… 2026](../../sources/r/rp-cross-domain-exchange-downstream_caxif_2026.md).
 - AP203 and AP214 have no entries of their own in the record; they are known through AP242 sources.
@@ -34,10 +34,10 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
 ## The Part 21 file
 
 - Part 21 is the clear-text file format (.stp, .step) for product data described in EXPRESS [ISO 10303-21:2016](../../sources/i/iso-10303-21_iso_2016.md).
-  - Edition 3 (2016) adds anchor, reference and signature sections, compressed exchange structures in an archive, digital signatures and UTF-8; it replaced the 2002 edition.
+  - Edition 3 (2016) adds anchor, reference and signature sections, compressed exchange structures in an archive, [digital signatures](../../glossary/d.md#digital-signature) and UTF-8; it replaced the 2002 edition.
 - A Library of Congress assessment of the format, for archiving [Library of Congress 2026b](../../sources/l/loc-step-file-format-description_loc.md):
   - it is maintained by ISO TC 184/SC 4 and is the usual carrier of STEP protocols; the clear-text encoding is used more than the XML one;
-  - the file carries the metadata needed to load it against its EXPRESS schema, but full validation needs software that relates the file to that schema;
+  - the file carries the [metadata](../../glossary/m.md#metadata) needed to load it against its EXPRESS schema, but full validation needs software that relates the file to that schema;
   - the 2016 edition allows signatures after the end of the file to verify content and signer;
   - the 1996 and 2002 editions were more widely supported than 2016 at the time of the note;
   - the Library's recommended-formats statement lists STEP as acceptable for 2D and 3D CAD.
@@ -52,7 +52,7 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
   - dimensional location and size entities, values with plus and minus bounds, ranges, limits and fits;
   - association of a tolerance to a feature, to a dimension, to several features, or to the whole part as an all-over or default tolerance;
   - datums, datum systems and datum targets; feature control frames and the supported tolerance types;
-  - saved views and [annotation planes](../../glossary/a.md#annotation-plane);
+  - [saved views](../../glossary/s.md#saved-view) and [annotation planes](../../glossary/a.md#annotation-plane);
   - PMI [validation properties](../../glossary/v.md#validation-property): counts and checks that let a receiver verify completeness.
 - It states that semantic PMI is supported only by AP242 and is meant only for exact B-rep geometry, not tessellated geometry.
 - The name 'nominal model' on a shape marks the geometry intended to be manufactured, as opposed to simplified or offset models.
@@ -81,7 +81,7 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
 ## Gaps and open questions
 
 - AP203 and AP214, and the XML encodings (Parts 28 and 3001), have no entries of their own.
-- How general tolerances and "unless otherwise specified" notes are written semantically, and how the ASME and ISO rounding rules are handled between systems.
+- How [general tolerances](../../glossary/g.md#general-tolerance) and "unless otherwise specified" notes are written semantically, and how the ASME and ISO rounding rules are handled between systems.
 - How the governing tolerancing standard and its edition are declared; the PMI practice has a declaration of ASME or ISO, but the record holds no rule for the edition.
 - Tolerances on tessellated-only geometry are outside the practice.
 - The text of the AP242 revision in progress.

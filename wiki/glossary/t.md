@@ -49,7 +49,7 @@ Main article: [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 
 *Also: Taylor's principle; Taylor rule; Taylor's rule; правило Тейлора; テーラーの原理*
 
-The gauging rule behind the envelope requirement: at maximum material the feature must fit a full-form mating gauge, while at least material only local two-point sizes are checked. [Glukhov & Varepo 2023](../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) [平野重雄 Hirano et al. 2019](../sources/s/size-tolerance-teaching-errors_hirano_2019.md) [Feng & Hopp 1991b](../sources/r/review-tolerancing-theories-inspection-algorithms_feng_1991.md)
+The gauging rule behind the envelope requirement: at maximum material the feature must fit a full-form mating gauge, while at least material only local two-point sizes are checked. [Glukhov & Varepo 2023](../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) [Hirano et al. 2019](../sources/s/size-tolerance-teaching-errors_hirano_2019.md) [Feng & Hopp 1991b](../sources/r/review-tolerancing-theories-inspection-algorithms_feng_1991.md)
 
 Main article: [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 
@@ -128,7 +128,7 @@ Main article: [How the research was done](../about/research-method.md)
 *Also: TED; TEDs; theoretically exact dimensions; basic dimension; basic dimensions; theoretically exact position; TEP; 理論的に正確な寸法; dimensión teóricamente exacta; dimensión básica; теоретически точный размер; 이론적으로 정확한 치수*
 
 A dimension without a tolerance, shown in a frame, that fixes the exact nominal from which a geometrical tolerance zone is placed; ASME calls it a basic dimension. (general definition) [Morse et al. 2018b](../sources/t/tolerancing-managing-uncertainty_morse_2018.md)
-It has meaning only together with a geometrical tolerance such as position or profile. [平野重雄 Hirano et al. 2020](../sources/r/revised-jis-b0001-2019-review_hirano_2020.md)
+It has meaning only together with a geometrical tolerance such as position or profile. [Hirano et al. 2020](../sources/r/revised-jis-b0001-2019-review_hirano_2020.md)
 
 Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
@@ -450,6 +450,6 @@ Main article: [Reports of laboratories and inspection bodies](../topics/report-f
 
 *Also: type tests; типовые испытания; типові випробування*
 
-In post-Soviet practice, tests run on series items that include a proposed change to design or manufacturing technology, to judge whether the change works. [Ukrainian MoD 2024](../sources/t/type-tests-serial-weapons-changes_mou_2024.md) [ГОСТ 15.309-98](../sources/g/gost-15-309-testing-acceptance-produced-goods_mgs_1998.md)
+In post-Soviet practice, tests run on series items that include a proposed change to design or manufacturing technology, to judge whether the change works. [Ukrainian MoD 2024](../sources/t/type-tests-serial-weapons-changes_mou_2024.md) [GOST 15.309-98](../sources/g/gost-15-309-testing-acceptance-produced-goods_mgs_1998.md)
 
 Main article: [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md)

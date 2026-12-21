@@ -2,7 +2,7 @@
 
 # Monte Carlo, multivariate and Bayesian evaluation
 
-When a measurement model is strongly non-linear, its output far from normal, or its result made of several correlated numbers, the first-order GUM formula is not enough.
+When a [measurement model](../../glossary/m.md#measurement-model) is strongly non-linear, its output far from normal, or its result made of several correlated numbers, the first-order GUM formula is not enough.
 The GUM supplements propagate whole distributions by Monte Carlo and extend the method to several outputs; Bayesian methods add prior knowledge to the data; and the meaning of the resulting intervals has been examined in its own right.
 
 ## In brief
@@ -38,18 +38,18 @@ The GUM supplements propagate whole distributions by Monte Carlo and extend the 
 
 ## Bayesian evaluation
 
-- In Bayesian inference a prior distribution of the measurand is updated by the data into a posterior distribution, from which estimate and uncertainty are read.
+- In Bayesian inference a prior distribution of the [measurand](../../glossary/m.md#measurand) is updated by the data into a posterior distribution, from which estimate and uncertainty are read.
 - Within the GUM suite:
   - GUM-6 lists Bayesian statistical models among the model types [GUM-6](../../sources/g/gum-part6-measurement-models_jcgm_2020.md);
   - GUM-5 compares least squares with a Bayesian evaluation for a torque calibration [GUM-5](../../sources/g/gum-part5-examples_jcgm_2026.md);
   - Supplement 1 uses Bayes' theorem to assign input distributions.
 - NIST TN 1900 lists maximum likelihood, Bayesian estimation and Markov chain Monte Carlo among its tools [NIST TN 1900](../../sources/s/simple-guide-uncertainty-nist_possolo_2015.md). See [Markov chain Monte Carlo](../../glossary/m.md#markov-chain-monte-carlo).
 - An IUPAC technical report teaches classical and Bayesian methods side by side, with code [IUPAC brief guide](../../sources/b/brief-guide-measurement-uncertainty-iupac_possolo_2024.md).
-- A PTB report of 1992, published in English in 1993, set out a Bayesian theory of measurement uncertainty [Weise & Wöger 1992](../../sources/b/bayesian-theory-measurement-uncertainty_weise_1992.md).
+- A PTB report of 1992, published in English in 1993, set out a Bayesian theory of [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) [Weise & Wöger 1992](../../sources/b/bayesian-theory-measurement-uncertainty_weise_1992.md).
   - Related papers apply it to comparing two results, to model–data inconsistency, and to coverage probability in a simple model.
   - Secondary literature states that, with the maximum entropy principle, it underlies DIN 1319-4 and later the propagation-of-distributions view of Supplement 1; the record did not verify this.
   - These texts are paywalled and were not read.
-- In conformity assessment, process data can serve as the prior; see [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md).
+- In [conformity assessment](../../glossary/c.md#conformity-assessment), process data can serve as the prior; see [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md).
 - A Bayesian inversion of a pixel-size effect is on [Uncertainty from pixels, voxels and quantisation](discretisation-and-quantisation-uncertainty.md).
 
 ## Bayesian prediction from in-process data
@@ -57,7 +57,7 @@ The GUM supplements propagate whole distributions by Monte Carlo and extend the 
 - A Bayesian linear regression predicts final-inspection results and their uncertainty from coordinates measured during a multistage manufacturing process [Papananias et al. 2019](../../sources/b/bayesian-part-quality-multistage_papananias_2019.md).
   - The posterior predictive distribution gives the uncertainty of the predicted characteristic.
   - It was compared with an analysis-of-variance approach and a neural-network model.
-  - Two case studies evaluated flatness of machined metal parts against a comparator system as reference.
+  - Two case studies evaluated [flatness](../../glossary/f.md#flatness) of machined metal parts against a comparator system as reference.
   - Predictions "compared well" with the comparator, and the Bayesian and neural-network models gave similar results (as stated).
   - Stated limits: flatness only, and part of a larger system still to be built.
 
@@ -78,7 +78,7 @@ The GUM supplements propagate whole distributions by Monte Carlo and extend the 
   - The posterior is a prior times a normal likelihood; four priors are compared, including a two-sided power family.
   - The criterion for choosing a prior: it should not move the posterior mean far from x, nor the posterior standard deviation far from u.
   - The authors' software gives posterior mean, mode, standard deviation, shortest coverage interval and the actual coverage of the usual interval.
-- The record notes possible dimensional analogues, such as non-negative form deviations or a porosity fraction; the authors do not state this transfer.
+- The record notes possible dimensional analogues, such as non-negative form deviations or a [porosity](../../glossary/p.md#porosity) fraction; the authors do not state this transfer.
 
 ## Gaps and open questions
 
@@ -103,9 +103,9 @@ The GUM supplements propagate whole distributions by Monte Carlo and extend the 
 - [Papananias et al. 2019](../../sources/b/bayesian-part-quality-multistage_papananias_2019.md) — A Bayesian framework to estimate part quality and associated uncertainties in multistage manufacturing
 - [Possolo 2015](../../sources/s/simple-guide-uncertainty-nist_possolo_2015.md) — Simple Guide for Evaluating and Expressing the Uncertainty of NIST Measurement Results
 - [Possolo et al. 2024](../../sources/b/brief-guide-measurement-uncertainty-iupac_possolo_2024.md) — A brief guide to measurement uncertainty (IUPAC Technical Report)
+- [Stepanov 2024](../../sources/b/bayesian-coverage-interval-bounded-measurand_stepanov_2024.md) — О применении Байесовского подхода к построению интервала охвата при ограничениях на значения измеряемой величины
 - [Stoudt et al. 2021](../../sources/c/coverage-intervals_stoudt_2021.md) — Coverage Intervals
 - [Weise & Wöger 1992](../../sources/b/bayesian-theory-measurement-uncertainty_weise_1992.md) — Eine Bayessche Theorie der Messunsicherheit
-- [Степанов & Чуновкина 2024](../../sources/b/bayesian-coverage-interval-bounded-measurand_stepanov_2024.md) — О применении Байесовского подхода к построению интервала охвата при ограничениях на значения измеряемой величины
 
 ## Built from
 

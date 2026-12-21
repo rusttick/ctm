@@ -6,15 +6,15 @@
 - [Muralikrishnan et al. 2021a](b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021.md) — ASME B89.4.23 performance evaluation tests and geometry errors in X-ray computed tomography systems
 - [Kunze et al. 2018](bagit-packaging-format_kunze_2018.md) — The BagIt File Packaging Format (V1.0)
 - [Yao et al. 2025](battery-electrode-misalignment-reference_yao_2025.md) — Development of reference standards for metrological evaluation of battery electrode misalignment using X-ray computed tomography
-- [Степанов & Чуновкина 2024](bayesian-coverage-interval-bounded-measurand_stepanov_2024.md) — О применении Байесовского подхода к построению интервала охвата при ограничениях на значения измеряемой величины
+- [Stepanov 2024](bayesian-coverage-interval-bounded-measurand_stepanov_2024.md) — О применении Байесовского подхода к построению интервала охвата при ограничениях на значения измеряемой величины
 - [Khoeiniha et al. 2025](bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md) — Bayesian Uncertainty Quantification and Regularized Reconstruction for CT-Based Dimensional Metrology
 - [Maken et al. 2020](bayesian-icp-motion-uncertainty_maken_2020.md) — Estimating Motion Uncertainty with Bayesian ICP. arXiv:2004.07973 (ICRA 2020)
 - [Chapdelaine 2019](bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md) — Bayesian iterative reconstruction methods for 3D X-ray computed tomography
 - [Papananias et al. 2019](bayesian-part-quality-multistage_papananias_2019.md) — A Bayesian framework to estimate part quality and associated uncertainties in multistage manufacturing
 - [Weise & Wöger 1992](bayesian-theory-measurement-uncertainty_weise_1992.md) — Eine Bayessche Theorie der Messunsicherheit
-- [Bdg p202 volume deficits castings 2d (2010)](bdg-p202-volume-deficits-castings-2d_bdg_2010.md) — BDG Reference Sheet P 202 (version September 2010, BDG layout August 2015): Volume Deficits of Castings Made from Aluminium, Magnesium, and Zinc Casti
-- [Bdg p203 CT porosity guideline (2019)](bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverban
-- [Bdg vdg p201 p202 p203 casting porosity (2010)](bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (English: Volume
+- [BDG P 202](bdg-p202-volume-deficits-castings-2d_bdg_2010.md) — BDG Reference Sheet P 202 (version September 2010, BDG layout August 2015): Volume Deficits of Castings Made from Aluminium, Magnesium, and Zinc Casti
+- [BDG P 203](bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverban
+- [BDG P 201, P 202, P 203](bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (English: Volume
 - [Deshmukh 2025](beam-hardening-correction-accuracies_deshmukh_2025.md) — Beam hardening correction of Bremsstrahlung X-ray computed tomography measurements and required measurement accuracies
 - [Cao 2019](beam-hardening-correction-algorithms-industrial-ct-thesis_cao_2019.md) — Development of Beam Hardening Correction Algorithms for Industrial Computed Tomography
 - [Ahmed & Song 2018](beam-hardening-correction-methods-review_ahmed_2018.md) — A Review of Common Beam Hardening Correction Methods for Industrial X-ray Computed Tomography

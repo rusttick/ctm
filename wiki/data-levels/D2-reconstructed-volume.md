@@ -72,7 +72,7 @@ Steps 8 to 14, from [stage J (segmentation)](../stages/J-segmentation.md) to [st
 ## What cannot be done from this level
 
 - Correct the projections ([stage B (projection correction)](../stages/B-projection-correction.md)), recalibrate the geometry ([stage C (geometry calibration)](../stages/C-geometry-calibration.md)) or reconstruct again ([stage D (reconstruction)](../stages/D-reconstruction.md)).
-- Correct beam hardening, scatter or [metal artefacts](../glossary/m.md#metal-artefact) in the projections, or by a full reprojection loop from the raw data.
+- Correct [beam hardening](../glossary/b.md#beam-hardening), scatter or [metal artefacts](../glossary/m.md#metal-artefact) in the projections, or by a full reprojection loop from the [raw data](../glossary/r.md#raw-data).
 - Reconstruct several scans of one part jointly, or register the [CAD model](../glossary/c.md#cad-model) to the projections.
 - Derive the scale from [radiographs](../glossary/p.md#projection), or adjust the geometry and reconstruct again.
 - Propagate the uncertainty of the geometry through a [Monte Carlo reconstruction](../glossary/m.md#monte-carlo-reconstruction).
@@ -101,7 +101,7 @@ Steps 8 to 14, from [stage J (segmentation)](../stages/J-segmentation.md) to [st
 
 ## Sources
 
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [Caebergs & Cox 2021](../sources/p/pixel-voxel-uncertainty-emue_caebergs_2021.md) — Effect of considering a 2D or 3D image as a set of pixels or voxels on a computed quantity (EMUE-D5-1-PixelVoxelUncertainty, EMUE activity A2.3.1)
 - [Tsamos et al. 2023](../sources/n/noise-blur-removal-xct-synthcond_tsamos_2023.md) — Noise and blur removal from corrupted X-ray computed tomography scans: A multilevel and multiscale deep convolutional framework approach with synthetic training data …
 - [Zhao et al. 2018](../sources/m/multi-material-beam-hardening-correction-ct_zhao_2018.md) — Multi-materials beam hardening artifacts correction for computed tomography (CT) based on X-ray spectrum estimation

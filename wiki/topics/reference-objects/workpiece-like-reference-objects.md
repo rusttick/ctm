@@ -3,7 +3,7 @@
 # Workpiece-like reference objects and master samples
 
 Generic artefacts show how a CT system performs in general, but the uncertainty of a real measuring task needs a reference that looks like the part: same material, similar size, similar features.
-This page covers such workpiece-like objects, artefacts for additive manufacturing and surface texture, and the master samples that serve as references in production.
+This page covers such workpiece-like objects, artefacts for [additive manufacturing](../../glossary/a.md#additive-manufacturing) and surface texture, and the master samples that serve as references in production.
 
 ## In brief
 
@@ -18,15 +18,15 @@ This page covers such workpiece-like objects, artefacts for additive manufacturi
 
 - ISO 15530-3 uses [calibrated workpieces](../../glossary/c.md#calibrated-workpiece) of similar size and geometry for the uncertainty of a task [ISO 15530-3:2011](../../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md).
 - A fibre-length object was built to meet the similarity conditions of attenuation, transmission length, geometry and procedure [Zanini & Carmignato 2019](../../sources/f/fibre-length-measurement-xct-composites_zanini_2019.md).
-- A review's design guide asks that measurands match the final application [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
+- A review's design guide asks that [measurands](../../glossary/m.md#measurand) match the final application [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
 - The routes themselves are on [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md).
 
 ## Cast and freeform standards
 
 - PTB and BAM split a miniaturised sand-cast aluminium single-cylinder head into four segments [Bartscher et al. 2011](../../sources/c/cast-freeform-reference-standard_bartscher_2011.md).
-  - Each segment carries registration features (spheres on carbon-fibre rods, cylinders) so CT and tactile data can be aligned.
-  - CT patches of 1 mm were compared with single tactile points on surfaces with roughness Rz 2–135 µm.
-  - Sub-voxel accuracy claims held only for smooth, single-material surfaces; rough surfaces gave deviations of the order of a voxel.
+  - Each segment carries [registration](../../glossary/r.md#registration) features (spheres on carbon-fibre rods, cylinders) so CT and tactile data can be aligned.
+  - CT patches of 1 mm were compared with single tactile points on surfaces with [roughness](../../glossary/r.md#roughness) Rz 2–135 µm.
+  - [Sub-voxel](../../glossary/s.md#sub-voxel) accuracy claims held only for smooth, single-material surfaces; rough surfaces gave deviations of the order of a voxel.
   - Tactile surface normals from the probe force deviated up to 25° from the true normal in a cited study.
 - A European project made hyperbolic-paraboloid freeforms in titanium, with fitted steel spheres, and in polymer, with empty calottes [Neuschaefer-Rube 2022](../../sources/a/advanct-final-publishable-report_euramet_2021.md).
   - Scale correction by hole-foil substitution cut the freeform grid-point failure rate from 82 % to 17.2 %.
@@ -38,9 +38,9 @@ This page covers such workpiece-like objects, artefacts for additive manufacturi
 - A Zaragoza multi-feature standard has four corner spheres as datum, stairs, leaning walls, hollow cylinders and sinusoidal and rough profiles [Albajez et al. 2021](../../sources/r/reference-standard-xct-macro-micro_albajez_2021.md).
   - Some features sit under detachable covers, so a CMM and a focus-variation microscope can calibrate them before CT.
   - Spheres are Ø12 mm at 57 and 40 mm spacing; the prototype is printed in polymer.
-  - For a 2.00 mm feature: CMM 1.915 mm, U = 49.81 µm; microscope 1.897 mm, U = 9.91 µm; normalised error 0.354.
+  - For a 2.00 mm feature: CMM 1.915 mm, U = 49.81 µm; microscope 1.897 mm, U = 9.91 µm; [normalised error](../../glossary/n.md#normalised-error) 0.354.
 - PTB built an AlSi10Mg test artefact after the ISO/ASTM 52902 test-artefact standard (designation only here) [Krasniqi et al. 2025](../../sources/a/am-alsi10mg-test-artifact-ct-cmm_krasniqi_2025.md).
-  - It has pins, holes, spheres, length specimens and inclined surfaces, measured by CMM and CT beside a calibrated hole plate.
+  - It has pins, holes, spheres, length specimens and inclined surfaces, measured by CMM and CT beside a calibrated [hole plate](../../glossary/h.md#hole-plate).
   - Between-wall distances showed an offset of about 40 µm; their expanded uncertainty was 41.0 µm.
   - Roughness (13.6 µm) and systematic errors (15 µm) were the largest contributions.
 - A Nanjing group made hole plates of the same titanium alloy as its lattice parts [Su et al. 2019](../../sources/l/lattice-dimension-traceable-holeplate_su_2019.md); see [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md).
@@ -50,7 +50,7 @@ This page covers such workpiece-like objects, artefacts for additive manufacturi
 ## Surface texture
 
 - NPL made a 3D roughness sample by electron-beam melting, with spheres, one-sided steps and four faces of Ra 10–40 µm [Neuschaefer-Rube 2022](../../sources/a/advanct-final-publishable-report_euramet_2021.md).
-- A keynote names surface-texture material measures of the ISO 25178-70 kind used for CT [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
+- A keynote names surface-texture [material measures](../../glossary/m.md#material-measure) of the ISO 25178-70 kind used for CT [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
 - A review names artificial-roughness specimens [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
 
 ## Battery cells
@@ -69,7 +69,7 @@ This page covers such workpiece-like objects, artefacts for additive manufacturi
 
 ## Assemblies
 
-- No reference object for assemblies, electronics or wall thickness was found.
+- No [reference object](../../glossary/r.md#reference-object) for assemblies, electronics or [wall thickness](../../glossary/w.md#wall-thickness) was found.
 - The closest are metal–polymer test objects; see [Artefacts for material influence and multi-material parts](material-influence-artefacts.md).
 
 ## Gaps and open questions

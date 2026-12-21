@@ -10,19 +10,19 @@ For measurement data the question is whether the codec is [lossless](../../gloss
 - [DEFLATE](../../glossary/d.md#deflate), [Zstandard](../../glossary/z.md#zstandard) and [LZ4](../../glossary/l.md#lz4) are lossless general-purpose formats with open descriptions; the record found no statement restricting their use.
 - [Blosc](../../glossary/b.md#blosc) is a meta-compressor: it splits a chunk into blocks, applies filters such as byte [shuffle](../../glossary/s.md#shuffle-filter), and passes each block to an inner codec.
 - An HDF5 file stores only a numeric filter id; a registry maps ids to codecs, several of which are [lossy](../../glossary/l.md#lossy-compression) and whose licences range from BSD to proprietary.
-- DICOM lists JPEG, JPEG-LS, JPEG 2000, JPEG XL, deflate and video codecs as transfer syntaxes, and leaves the acceptability of lossy compression out of scope.
-- One thesis argues that CT projections must be stored losslessly, because any loss propagates into the reconstruction.
+- DICOM lists JPEG, JPEG-LS, JPEG 2000, JPEG XL, deflate and video codecs as [transfer syntaxes](../../glossary/t.md#transfer-syntax), and leaves the acceptability of lossy compression out of scope.
+- One thesis argues that CT [projections](../../glossary/p.md#projection) must be stored losslessly, because any loss propagates into the reconstruction.
 - No source gives metrology guidance on acceptable error bounds for lossy compression.
 
 ## The general-purpose lossless formats
 
-- DEFLATE, defined in RFC 1951, is the bit stream inside zlib, gzip, PNG, ZIP, TIFF deflate compression, the HDF5 deflate filter, netCDF-4, the Zarr zlib and gzip codecs, NRRD "gzip", MetaImage and VTK compressed data, and DICOM's deflated transfer syntaxes [RFC 1951](../../sources/d/deflate-compressed-data-format_deutsch_1996.md).
+- DEFLATE, defined in RFC 1951, is the bit stream inside zlib, gzip, PNG, ZIP, TIFF deflate compression, the HDF5 deflate filter, netCDF-4, the Zarr zlib and gzip codecs, NRRD "gzip", [MetaImage](../../glossary/m.md#metaimage) and VTK compressed data, and DICOM's deflated transfer syntaxes [RFC 1951](../../sources/d/deflate-compressed-data-format_deutsch_1996.md).
   - A stream is a series of blocks: stored (up to 65,535 bytes), or compressed with fixed or dynamic Huffman codes.
   - The content mixes literal bytes and back-references of length 3–258 at distances up to 32 KiB.
   - It has no container and no checksum; the RFC recommends an integrity check in the carrying format, since corruption tends to spread.
   - Worst-case expansion is about 0.015 % for large inputs; the RFC states that the format can be implemented and used freely.
 - Zstandard, described in RFC 8878 (informational), is a lossless format specified independently of any library [RFC 8878](../../sources/z/zstandard-compression-rfc8878_collet_2021.md).
-  - Data are independent frames, each with an optional 32-bit content [checksum](../../glossary/c.md#checksum), plus skippable frames for user metadata.
+  - Data are independent frames, each with an optional 32-bit content [checksum](../../glossary/c.md#checksum), plus skippable frames for user [metadata](../../glossary/m.md#metadata).
   - Decoders are recommended to support windows of at least 8 MB for interoperability.
 - LZ4 is defined by two short documents, a block format and a frame format [LZ4 format description](../../sources/l/lz4-frame-format_collet_2020.md).
   - Blocks are literals plus match copies, with no entropy coder; frames add a descriptor, optional block and content checksums, and skippable frames.
@@ -53,7 +53,7 @@ For measurement data the question is whether the codec is [lossless](../../gloss
 
 ## Lossless and lossy compression of CT data
 
-- A Brazilian master's thesis argues that sinograms must be stored losslessly, because any loss propagates into the reconstruction [Sanches 2001](../../sources/l/lossless-compression-ct-projections-wavelet_sanches_2001.md).
+- A Brazilian master's thesis argues that [sinograms](../../glossary/s.md#sinogram) must be stored losslessly, because any loss propagates into the reconstruction [Sanches 2001](../../sources/l/lossless-compression-ct-projections-wavelet_sanches_2001.md).
   - It tested reversible integer wavelet transforms followed by arithmetic or Huffman coding on ten 16-bit sinograms from a laboratory tomograph (for example 768 detector columns × 90 angles).
   - As reported, the S+P transform gave the lowest coefficient entropy on all ten (mean 5.56 bits per pixel, against 5.63–6.19 for the other transforms; raw first-order entropy 6.19–7.13 bits).
   - Mean compressed sizes: 96,691 bytes (S+P with arithmetic coding) and 96,954 (with Huffman), against 120,820 for gzip.
@@ -78,7 +78,7 @@ For measurement data the question is whether the codec is [lossless](../../gloss
 
 - Acceptable error bounds for lossy compression of CT measurement data: none found.
 - Codec licences in the HDF5 registry vary and must be checked one by one.
-- Whether codec and library versions need to be recorded for reproducibility is taken up on [Reproducibility and archival](../reproducibility-and-archival/README.md).
+- Whether codec and library versions need to be recorded for [reproducibility](../../glossary/r.md#reproducibility) is taken up on [Reproducibility and archival](../reproducibility-and-archival/README.md).
 
 ## See also
 
@@ -96,11 +96,11 @@ For measurement data the question is whether the codec is [lossless](../../gloss
 - [hdf5plugin](../../software/hdf5plugin.md)
 - [IAU FITS Working Group 2016](../../sources/f/fits-standard-4-0_iau_2018.md) — Definition of the Flexible Image Transport System (FITS), The FITS Standard, Version 4.0 (updated 2016-07-22; language-edited 2018-08-13)
 - [Keklikoglou et al. 2019](../../sources/m/micro-ct-natural-history-best-practice_keklikoglou_2019.md) — Micro-computed tomography for natural history specimens: a handbook of best practice protocols
+- [Kindlmann, NRRD format definition](../../sources/n/nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005). Definition of NRRD 
 - [Library of Congress 2025d](../../sources/r/recommended-formats-statement_loc_2025.md) — Recommended Formats Statement 2025–2026
 - [Miles et al. 2023](../../sources/z/zarr-v3-core-specification_zarr_2023.md) — Zarr core specification, version 3
 - [Moore et al. 2023](../../sources/o/ome-zarr-cloud-optimized_moore_2023.md) — OME-Zarr: a cloud-optimized bioimaging file format with international community support
 - [NEMA 2026](../../sources/d/dicom-ps3_nema_2026.md) — DICOM PS3 2026d — Digital Imaging and Communications in Medicine, Parts 1–22 (notably PS3.3 Information Object Definitions, PS3.5 Data Structures and Encoding, PS3.6 …
-- [NRRD format definition (2005)](../../sources/n/nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005). Definition of NRRD 
 - [numcodecs](../../software/numcodecs.md)
 - [Saalfeld 2017](../../sources/n/n5-specification_saalfeld_2026.md) — N5 — file-system specification version 4.0.0 (README of the N5 API repository)
 - [Sanches 2001](../../sources/l/lossless-compression-ct-projections-wavelet_sanches_2001.md) — Compressão sem perdas de projeções de tomografia computadorizada usando a transformada Wavelet [Lossless compression of computed tomography projections using the wavelet …

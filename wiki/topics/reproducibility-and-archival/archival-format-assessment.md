@@ -20,21 +20,21 @@ This page sets out the criteria used by a national library and by French and Kor
   - disclosure: complete specifications and validation tools exist and are accessible;
   - adoption: creators, distributors and users use the format as master, delivery or exchange format;
   - transparency: the content is open to analysis with basic tools; encryption is incompatible and compression inhibiting, except for transmission;
-  - self-documentation: the metadata needed to render and understand the content is embedded in the file;
+  - self-documentation: the [metadata](../../glossary/m.md#metadata) needed to render and understand the content is embedded in the file;
   - external dependencies: on particular hardware, operating system or software;
   - technical protection mechanisms: formats bound to a device or restricting copying or migration are unsuitable.
 - Separate "quality and functionality" factors depend on the content category.
 
 ## National format policies
 
-- The French national centre for long-term preservation of higher-education and research data admits a format only if it can be fully used for an unlimited period [CINES format selection](../../sources/c/cines-format-selection_cines.md).
+- The French national centre for [long-term preservation](../../glossary/l.md#long-term-preservation) of higher-education and research data admits a format only if it can be fully used for an unlimited period [CINES format selection](../../sources/c/cines-format-selection_cines.md).
   - Criteria: published (a proprietary format is allowed if published), widely used, and standardised where possible.
   - Few formats are accepted, to keep logical migration and monitoring manageable; formats are validated at ingest.
   - A format watch runs five lists: under review, potentially acceptable, accepted, threatened by obsolescence, and obsolete (holdings to be migrated).
 - The Korean national standard NAK 37:2025 lets each public body choose its preservation formats [NAK 37:2025](../../sources/p/preservation-format-selection-criteria_nak_2025.md).
   - Common criteria: openness, interoperability, adoption and functionality, in 11 sub-criteria scored as yes-or-no questions.
   - Openness asks, among other things, whether the format is analysable with basic tools and whether a standard or open-source code exists.
-  - Type-specific criteria list significant properties for documents, audiovisual records and datasets; for databases they include encoding, queries, metadata, schema, routines and links.
+  - Type-specific criteria list significant properties for documents, audiovisual records and datasets; for databases they include encoding, queries, metadata, [schema](../../glossary/s.md#schema), routines and links.
   - Formats above a threshold become recommended formats, split into preservation formats (internationally standardised) and acceptable formats (not standardised).
   - Thresholds are left to each body; US National Archives transfer tables are cited as a model.
 - A German survey found that almost every research discipline has its own metadata and many data formats, often vendor-specific [Neuroth et al. 2012](../../sources/l/lza-forschungsdaten-bestandsaufnahme_neuroth_2012.md).
@@ -42,12 +42,12 @@ This page sets out the criteria used by a national library and by French and Kor
 ## Assessed formats for inspection data
 
 - STEP Part 21 file (editions 1994/96, 2002, 2016) [Library of Congress: STEP-file](../../sources/l/loc-step-file-format-description_loc.md):
-  - disclosed as an ISO standard; the usual carrier of [STEP](../../glossary/s.md#step) application protocols, the clear-text encoding used more than the XML one;
-  - full interpretation depends on software that relates the file to its EXPRESS schema;
+  - disclosed as an ISO standard; the usual carrier of [STEP](../../glossary/s.md#step) [application protocols](../../glossary/a.md#application-protocol), the clear-text encoding used more than the XML one;
+  - full interpretation depends on software that relates the file to its [EXPRESS](../../glossary/e.md#express) schema;
   - the 2016 edition allows [digital signatures](../../glossary/d.md#digital-signature) after the end of the data; STEP is listed as acceptable for 2D and 3D CAD.
 - LAS 1.4, a binary [point cloud](../../glossary/p.md#point-cloud) format maintained by the American Society for Photogrammetry and Remote Sensing [Library of Congress: LAS 1.4](../../sources/l/loc-las-1-4-format-description_loc.md):
   - public and intended for use without licence; endorsed as an OGC community standard (2018);
-  - coordinates are scaled integers with a per-file scale and offset; richer metadata and provenance go in variable-length records.
+  - coordinates are scaled integers with a per-file scale and offset; richer metadata and [provenance](../../glossary/p.md#provenance) go in variable-length records.
 - E57, defined by ASTM E2807 (recorded by designation only) [Library of Congress: E57](../../sources/l/loc-e57-format-description_loc.md):
   - per the Library of Congress, one file combines binary point data and 2D images with an extensible XML section for metadata, rigid-body transforms and a coordinate reference;
   - per the same page, an open-source reference library implements it; the specification text is for purchase and was not read.
@@ -56,7 +56,7 @@ This page sets out the criteria used by a national library and by French and Kor
   - a header describes elements and properties, so it can hold point clouds without faces; comments can carry informal provenance;
   - listed as acceptable for scanned 3D objects.
 - JPEG XL (ISO/IEC 18181 series) [Library of Congress: JPEG XL](../../sources/l/loc-jpeg-xl-format-description_loc.md):
-  - lossless and lossy modes, high bit depth, image data separated from metadata;
+  - lossless and lossy modes, high [bit depth](../../glossary/b.md#bit-depth), image data separated from metadata;
   - limited adoption at the time; the reference implementation is under Apache-2.0, and no restriction is stated for the coding system.
 - GZIP (RFC 1952, a [DEFLATE](../../glossary/d.md#deflate) stream in a wrapper) [Library of Congress: GZIP](../../sources/l/loc-gzip-format-description_loc.md):
   - each member has a header with a modification time and an 8-byte footer with a CRC-32 of the uncompressed data and its length;
@@ -65,7 +65,7 @@ This page sets out the criteria used by a national library and by French and Kor
   - chunks each carry a CRC; samples up to 16 bits, which the record notes is relevant to storing CT slices or projections as 2D images;
   - text chunks such as Software, Creation Time and Source can carry provenance, but metadata practice is inconsistent;
   - preferred for photographs and 2D and 3D CAD raster images; 2D only.
-- Codec specifications and their open status are on [Compression codecs inside CT formats](../ct-data-formats/compression-codecs.md); HDF5, FITS, netCDF-4 and BigTIFF assessments are on [Archiving CT data](../ct-data-formats/ct-data-archival.md).
+- Codec specifications and their open status are on [Compression codecs inside CT formats](../ct-data-formats/compression-codecs.md); HDF5, FITS, netCDF-4 and [BigTIFF](../../glossary/b.md#bigtiff) assessments are on [Archiving CT data](../ct-data-formats/ct-data-archival.md).
 
 ## Reports and documents
 
@@ -73,13 +73,13 @@ This page sets out the criteria used by a national library and by French and Kor
   - Part 3 allows embedded files of any type; Part 4:2020 builds on PDF 2.0 and also allows other content as embedded files or attachments.
   - Search-result summaries, not verified, say Part 4 adds a level for engineering documents with interactive 3D content.
   - Conversion, rendering, storage media and hardware are out of scope; the standard is paywalled.
-- An approach that embeds a machine-readable certificate in a PDF/A-3 file is on [Digital certificates and reports as outputs](../report-formats/digital-certificates-and-reports.md).
+- An approach that embeds a [machine-readable](../../glossary/m.md#machine-readable) certificate in a PDF/A-3 file is on [Digital certificates and reports as outputs](../report-formats/digital-certificates-and-reports.md).
 - A Korean paper reports problems with converting documents to a PDF/A-1-based preservation format, and proposes keeping open office formats with records metadata instead [Oh et al. 2016](../../sources/p/preservation-formats-open-formats_oh_2016.md).
 
 ## Gaps and open questions
 
 - No Library of Congress description of DICOM, NIfTI, NRRD or Zarr was found.
-- No metrology guidance on error bounds for lossy compression of archived measurement data was found in any language.
+- No metrology guidance on error bounds for [lossy compression](../../glossary/l.md#lossy-compression) of archived measurement data was found in any language.
 - PDF/A and the E57 standard were not read; LoC assessments are the only archival view of point-cloud and mesh formats.
 
 ## See also
@@ -101,9 +101,9 @@ This page sets out the criteria used by a national library and by French and Kor
 - [Library of Congress 2025b](../../sources/l/loc-ply-format-description_loc.md) — Polygon File Format (PLY) Family (format description fdd000501, last significant update 2025-02-20, draft status preliminary)
 - [Library of Congress 2025c](../../sources/l/loc-png-format-description_loc.md) — PNG (Portable Network Graphics) (format description fdd000153, last significant update 2025-07-14, draft status full)
 - [Library of Congress 2026b](../../sources/l/loc-step-file-format-description_loc.md) — STEP-file, ISO 10303-21 (format description fdd000448, last significant update 2026-07-30, draft status preliminary)
+- [NAK 2025](../../sources/p/preservation-format-selection-criteria_nak_2025.md) — NAK 37:2025(v2.0) 전자기록물 보존포맷 선정기준 / Selection criteria for preservation format of digital records, version 2.0 (first issued 2022-10-17 as v1.0, NAK notice 2022-5; …
 - [Neuroth et al. 2012](../../sources/l/lza-forschungsdaten-bestandsaufnahme_neuroth_2012.md) — Langzeitarchivierung von Forschungsdaten: Eine Bestandsaufnahme
 - [Oh et al. 2016](../../sources/p/preservation-formats-open-formats_oh_2016.md) — 공개포맷에 기반한 전자기록 보존 포맷 재설계 방향 연구
-- [국가기록원 2025](../../sources/p/preservation-format-selection-criteria_nak_2025.md) — NAK 37:2025(v2.0) 전자기록물 보존포맷 선정기준 / Selection criteria for preservation format of digital records, version 2.0 (first issued 2022-10-17 as v1.0, NAK notice 2022-5; …
 
 ## Built from
 

@@ -8,9 +8,9 @@ Since the 1980s researchers have proposed such formal meanings, data structures 
 ## In brief
 
 - Two layers are kept apart: an interpretation model gives the mathematical meaning of a callout, a representation model the data structure that carries it.
-- The first formal theory (1983) defines tolerance zones as offsets of the nominal boundary.
-- GeoSpelling, adopted into ISO, has a proposed syntax for writing [specification operators](../../glossary/s.md#specification-operator) without ambiguity.
-- Ontologies and description logic have been used to write the meaning of a composite position tolerance.
+- The first formal theory (1983) defines [tolerance zones](../../glossary/t.md#tolerance-zone) as offsets of the nominal boundary.
+- [GeoSpelling](../../glossary/g.md#geospelling), adopted into ISO, has a proposed syntax for writing [specification operators](../../glossary/s.md#specification-operator) without ambiguity.
+- Ontologies and description logic have been used to write the meaning of a composite [position tolerance](../../glossary/p.md#position-tolerance).
 - French, Japanese and Russian groups have proposed alternative semantics; their authors state that drawings using them are not ISO.
 - In 2013, no uniform set of requirements existed to test software against ISO 1101 or ASME Y14.5.
 
@@ -18,7 +18,7 @@ Since the 1980s researchers have proposed such formal meanings, data structures 
 
 - A 2018 review separates interpretation models from representation models [Qin et al. 2018](../../sources/r/review-tolerance-information-representation-models_qin_2017.md):
   - interpretation models listed: [offset zone](../../glossary/o.md#offset-zone), parametric, vector-equation, variational surface, kinematic, generalised interval, degree-of-freedom and T-map;
-  - representation models reviewed: EXPRESS (STEP), surface graph, representational primitives, TTRS, UML, XML, category theory, GeoSpelling, relationship model and ontology;
+  - representation models reviewed: [EXPRESS](../../glossary/e.md#express) (STEP), surface graph, representational primitives, TTRS, UML, XML, category theory, GeoSpelling, relationship model and [ontology](../../glossary/o.md#ontology);
   - it rates them against desired capabilities in three levels, from unambiguous syntax up to reasoning and conformance checking;
   - only EXPRESS is standardised, and the STEP AP203/AP214 models carry tolerance syntax but not explicit semantics.
 - The American line has its own standardised mathematics in ASME Y14.5.1 [ASME Y14.5.1-2019](../../sources/a/asme-y14-5-1-mathematical-definition_asme_2019.md); ISO's counterparts are the operator definitions (see [The ISO GPS system and its concepts](gps-system-and-concepts.md)).
@@ -63,14 +63,14 @@ Since the 1980s researchers have proposed such formal meanings, data structures 
   - deviations limited by different tolerances are independent;
   - every indication the language allows has a meaning on any surface. Only the abstract was read.
 - EASY GPS (France, 2016), a 285-page working document, is a complete proposed language that keeps most ISO graphics but redefines them for model-based use [Anselmetti 2016](../../sources/e/easy-gps-new-tolerancing-standard_anselmetti_2016.md):
-  - every geometric element of a specification (datums, zones, annotation plane, measurement points) is defined in the nominal CAD model, which is associated to the real part through the datum system;
+  - every geometric element of a specification (datums, zones, [annotation plane](../../glossary/a.md#annotation-plane), measurement points) is defined in the nominal [CAD model](../../glossary/c.md#cad-model), which is associated to the real part through the datum system;
   - each specification must be readable on its own, a strict [independency principle](../../glossary/i.md#independency-principle);
   - a count indicator replaces most uses of UF and CZ, and an inclination specification serves complex lines and surfaces;
   - new symbol families: association criteria, situation features named after kinematic joints, contact features, variable-distance datums, partial zones;
   - material requirements on complex surfaces are left open. The author states that drawings using its new functions are not ISO-conformant and recommends standard symbols until it is standardised.
-- Multi-face features (Japan, 1994): JIS tolerances only primitives, so a feature made of several faces is represented as a parameterised form feature whose correct geometry varies with its size [乾正知 Inui et al. 1994](../../sources/t/tolerancing-multi-face-features_inui_1994.md).
+- Multi-face features (Japan, 1994): JIS tolerances only primitives, so a feature made of several faces is represented as a parameterised form feature whose correct geometry varies with its size [Inui et al. 1994](../../sources/t/tolerancing-multi-face-features_inui_1994.md).
   - Position and orientation are a zone in which a correct-form instance must fit, measured from the datum; the method keeps independency and is aimed at tolerance models inside CAD.
-- Coordinate-system semantics (Russia, 2023): every characteristic is stated in a part coordinate system made concrete by datums [Глухов В.И. Glukhov & Варепо Л.Г. Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md); see [Datums and datum systems](datums-and-datum-systems.md).
+- Coordinate-system semantics (Russia, 2023): every characteristic is stated in a part coordinate system made concrete by datums [Glukhov & Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md); see [Datums and datum systems](datums-and-datum-systems.md).
 - Rank-order tolerance zones (USA, 2025) are on [Statistical and population tolerancing](statistical-tolerancing.md) [Shakarji et al. 2025](../../sources/m/median-lines-planes-coordinate-metrology_shakarji_2025.md).
 
 ## Gaps and open questions
@@ -93,6 +93,8 @@ Since the 1980s researchers have proposed such formal meanings, data structures 
 - [Ballu et al. 2015](../../sources/f/formal-language-geospelling_ballu_2015.md) — Formal Language for GeoSpelling
 - [Feng & Hopp 1991b](../../sources/r/review-tolerancing-theories-inspection-algorithms_feng_1991.md) — A Review of Current Geometric Tolerancing Theories and Inspection Data Analysis Algorithms
 - [Frechette et al. 2013](../../sources/g/gdt-conformance-testing-strategy_frechette_2013.md) — Strategy for Testing Conformance to Geometric Dimensioning & Tolerancing Standards
+- [Glukhov & Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
+- [Inui et al. 1994](../../sources/t/tolerancing-multi-face-features_inui_1994.md) — 複数の面分からなる形体へ適用可能な幾何公差方式の提案
 - [Leonard et al. 2013](../../sources/s/simpler-formal-tolerancing-model_leonard_2013.md) — A Simpler and More Formal Geometric Tolerancing Model
 - [McCaleb 1999](../../sources/c/conceptual-data-model-datum-systems_mccaleb_1999.md) — A Conceptual Data Model of Datum Systems
 - [Pairel 1995a](../../sources/n/new-semantics-standardized-tolerancing_pairel_1995.md) — Proposition d'une nouvelle sémantique pour le tolérancement normalisé — principe de son contrôle sur machine à mesurer tridimensionnelle / Proposition of a new semantics …
@@ -102,8 +104,6 @@ Since the 1980s researchers have proposed such formal meanings, data structures 
 - [Roy & Li 1998](../../sources/p/polyhedral-form-tolerances-representation_roy_1998.md) — Representation and interpretation of geometric tolerances for polyhedral objects — I. Form tolerances
 - [Schleich & Anwer 2021](../../sources/t/tolerancing-informatics_schleich_2020.md) — Tolerancing Informatics: Towards Automatic Tolerancing Information Processing in Geometrical Variations Management
 - [Shakarji et al. 2025](../../sources/m/median-lines-planes-coordinate-metrology_shakarji_2025.md) — Theory and Computation of Median Straight Lines and Planes in Coordinate Metrology
-- [Глухов В.И. Glukhov & Варепо Л.Г. Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
-- [乾正知 Inui et al. 1994](../../sources/t/tolerancing-multi-face-features_inui_1994.md) — 複数の面分からなる形体へ適用可能な幾何公差方式の提案
 
 ## Built from
 

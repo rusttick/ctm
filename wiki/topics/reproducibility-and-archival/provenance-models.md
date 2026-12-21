@@ -10,7 +10,7 @@ This page describes the W3C PROV family and the database notion of why- and wher
 - PROV defines provenance as information about the entities, activities and people involved in producing data, used to judge its quality, reliability or trustworthiness.
 - Its data model has entities, activities and agents, linked by generation, use, derivation, attribution and association with a plan.
 - Bundles make provenance itself an entity, so provenance can have provenance.
-- PROV-O encodes the model as an ontology for linked data; PROV-CONSTRAINTS defines when a set of statements is valid.
+- PROV-O encodes the model as an [ontology](../../glossary/o.md#ontology) for linked data; PROV-CONSTRAINTS defines when a set of statements is valid.
 - Database research separates why an output exists from where its values were copied from.
 - How PROV, preservation events, workflow runs, build attestations and laboratory records combine for one inspection is an open question.
 
@@ -18,8 +18,8 @@ This page describes the W3C PROV family and the database notion of why- and wher
 
 - The W3C Provenance Working Group published 12 documents in 2013 [PROV-Overview](../../sources/p/prov-overview_w3c_2013.md).
   - Recommendations: PROV-DM (the conceptual data model), PROV-O (an OWL2 ontology), PROV-N (a human-readable notation) and PROV-CONSTRAINTS (validity).
-  - Notes: a primer, an XML schema, access and query over the Web, dictionaries, a Dublin Core mapping, formal semantics and links across bundles.
-- The design follows eight recommendations of an earlier incubator group, which include reproducibility, versioning, representing procedures, derivation and provenance of provenance.
+  - Notes: a primer, an XML [schema](../../glossary/s.md#schema), access and query over the Web, dictionaries, a Dublin Core mapping, formal semantics and links across bundles.
+- The design follows eight recommendations of an earlier incubator group, which include [reproducibility](../../glossary/r.md#reproducibility), versioning, representing procedures, derivation and provenance of provenance.
 
 ## The data model
 
@@ -35,7 +35,7 @@ This page describes the W3C PROV family and the database notion of why- and wher
 
 ## Ontology and validity
 
-- PROV-O expresses the model in OWL2 for RDF and linked data [PROV-O](../../sources/p/prov-ontology_w3c_2013.md).
+- PROV-O [expresses](../../glossary/e.md#express) the model in OWL2 for RDF and linked data [PROV-O](../../sources/p/prov-ontology_w3c_2013.md).
   - Starting-point terms cover entity, activity, agent and their direct relations; expanded terms add software agents, plans, bundles and times.
   - Qualified terms turn a relation into an object, so that a role, a time or a plan can be attached to it.
   - Domain models extend it by subclassing; workflow extensions are on [Workflow provenance and research objects](workflow-provenance-and-research-objects.md).
@@ -58,7 +58,7 @@ This page describes the W3C PROV family and the database notion of why- and wher
 - The OAIS archive model carries provenance as part of the preservation description information of each package [OAIS (CCSDS 650.0-M-3)](../../sources/o/oais-reference-model_ccsds_2024.md); see [The OAIS reference model](oais-reference-model.md).
 - The PREMIS dictionary records events and agents, including software versions [PREMIS 3.0](../../sources/p/premis-data-dictionary-v3_premis_2015.md); see [Preservation metadata, packaging and fixity](preservation-metadata-packaging-and-fixity.md).
 - The FAIR principles ask for detailed provenance as a condition of reuse [Wilkinson et al. 2016](../../sources/f/fair-guiding-principles_wilkinson_2016.md); see [FAIR principles for data, software and measurements](fair-for-data-and-software.md).
-- Build provenance for software, in SLSA and in-toto, is on [Software supply-chain attestation](supply-chain-attestation.md).
+- [Build provenance](../../glossary/b.md#build-provenance) for software, in SLSA and in-toto, is on [Software supply-chain attestation](supply-chain-attestation.md).
 - "Provenance" has further senses in the record: processing provenance in CT data containers (see [HDF5, NeXus and Data Exchange](../ct-data-formats/hdf5-nexus-and-data-exchange.md)) and the provenance of material in certificates [overviews/P0.md](../../../overviews/P0.md).
 - Provenance of measurement results, including a metrology scoping study, is on [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md).
 

@@ -112,7 +112,7 @@ Main article: [Focal spot, geometric unsharpness and source stability](../topics
 
 *Also: GPS; ISO GPS; GPS&V; Geometrische Produktspezifikation; 产品几何技术规范; 製品の幾何特性仕様; 제품의 형상 명세; Specyfikacje Geometrii Wyrobów; Geometrické špecifikácie výrobkov; Especificación Geométrica de Producto y Verificación*
 
-The ISO system of standards, from ISO/TC 213, for stating and verifying the size, form, orientation, location and surface texture of workpieces. [ISO 14638:2015](../sources/i/iso-14638-gps-matrix-model_iso_2015.md) [高増潔 Takamasu 2010](../sources/g/gps-international-standardisation-trends_takamasu_2010.md)
+The ISO system of standards, from ISO/TC 213, for stating and verifying the size, form, orientation, location and surface texture of workpieces. [ISO 14638:2015](../sources/i/iso-14638-gps-matrix-model_iso_2015.md) [Takamasu 2010](../sources/g/gps-international-standardisation-trends_takamasu_2010.md)
 Its American counterpart is ASME Y14.5 GD&T.
 
 Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)

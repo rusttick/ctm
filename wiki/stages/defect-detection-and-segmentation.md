@@ -2,14 +2,14 @@
 
 # Defect detection and segmentation
 
-Detecting a defect in a CT volume means deciding which [voxels](../glossary/v.md#voxel) belong to a [pore](../glossary/p.md#pore), [void](../glossary/v.md#void) or other flaw rather than to material or air.
+Detecting a [defect](../glossary/d.md#defect) in a CT volume means deciding which [voxels](../glossary/v.md#voxel) belong to a [pore](../glossary/p.md#pore), [void](../glossary/v.md#void) or other flaw rather than to material or air.
 The research holds threshold, statistical and learned methods for this, each checked against a reference that is itself imperfect, such as sections cut through the part.
 
 ## In brief
 
-- Defect detection is [segmentation](../glossary/s.md#segmentation) of a reconstructed volume ([D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md) or [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md)); two methods work on 2D X-ray images ([D1 (corrected projections)](../data-levels/D1-corrected-projections.md)).
+- Defect detection is [segmentation](../glossary/s.md#segmentation) of a [reconstructed volume](../glossary/r.md#reconstructed-volume) ([D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md) or [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md)); two methods work on 2D X-ray images ([D1 (corrected projections)](../data-levels/D1-corrected-projections.md)).
 - A casting guideline lists five threshold routes, one of which calibrates the threshold with a body of known inner volume scanned with the part.
-- Global thresholds fail where [beam hardening](../glossary/b.md#beam-hardening) makes grey values drift across the part.
+- [Global thresholds](../glossary/g.md#global-threshold) fail where [beam hardening](../glossary/b.md#beam-hardening) makes [grey values](../glossary/g.md#grey-value) drift across the part.
 - In one comparison with a [serial-section](../glossary/s.md#serial-sectioning) reference, every method missed pores near 8 connected voxels.
 - Learned segmenters were trained on threshold labels, on expert-corrected labels, on hand-labelled defects, or not trained at all.
 - The type of an additive-manufacturing defect can be classified from shape parameters, but single-parameter rules do not separate the types.
@@ -47,7 +47,7 @@ The research holds threshold, statistical and learned methods for this, each che
 Learned segmentation in general is on [Learned segmentation](learned-segmentation.md); the methods below are specific to defects.
 
 - Three 3D [U-Net](../glossary/u.md#u-net) variants labelled defect voxels in [additively made](../glossary/a.md#additive-manufacturing) cylinders, working on 128³ patches [Wong et al. 2021](../sources/v/volumetric-segmentation-am-defects-3d-unet_wong_2021.md).
-  - Training data: three labelled volumes (about 6.5e8 voxels each), one more for validation; the specimens had 0.37–19.28 % porosity.
+  - Training data: three labelled volumes (about 6.5e8 voxels each), one more for validation; the specimens had 0.37–19.28 % [porosity](../glossary/p.md#porosity).
   - The labels came from Bernsen local thresholding of filtered volumes, so they carry thresholding errors.
   - Mean [IoU](../glossary/j.md#jaccard-index) was 0.863, 0.881 and 0.884; training took 6.6, 14.0 and 20.0 hours on one GPU.
   - Errors concentrated on regions of very few voxels.
@@ -56,11 +56,11 @@ Learned segmentation in general is on [Learned segmentation](learned-segmentatio
   - With prompts reused from the previous slice the [Dice score](../glossary/d.md#dice-score) was about 0.83 ± 0.09; one sample fluctuated strongly.
   - It works slice by slice, and its reference masks were thresholded.
 - At Oak Ridge National Laboratory, an [active learning](../glossary/a.md#active-learning) loop labelled flaw, material and air voxels in thousands of additively made coupons [Ziabari et al. 2025](../sources/x/xct-porosity-high-throughput-am-ornl_ziabari_2025.md).
-  - Training data: a heuristic segmentation, corrected by experts in 3D Slicer, then retraining on new scans; labels are needed for each material class.
+  - Training data: a heuristic segmentation, corrected by experts in 3D Slicer, then retraining on new scans; labels are needed for each [material class](../glossary/m.md#material-class).
   - The segmented volume is aligned to the [CAD model](../glossary/c.md#cad-model) by a two-stage [iterative closest point](../glossary/i.md#iterative-closest-point) fit, to assign flaws to regions such as thin walls and overhangs.
   - The alignment is not voxel-accurate and is used only for region-level results.
-- For low-density ceramics, [non-local means](../glossary/n.md#non-local-means) denoising came first, then a network trained on hand-labelled 2D slices [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md).
-- In glass-fibre polyamide, pores were one of three phases segmented by a modular U-Net from 10 annotated layers of synchrotron data [Bertoldo et al. 2021](../sources/m/modular-unet-xct-composites-pa66gf_bertoldo_2023.md).
+- For low-density ceramics, [non-local means](../glossary/n.md#non-local-means) [denoising](../glossary/d.md#denoising) came first, then a network trained on hand-labelled 2D slices [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md).
+- In glass-fibre polyamide, pores were one of three phases segmented by a modular U-Net from 10 annotated layers of [synchrotron](../glossary/s.md#synchrotron) data [Bertoldo et al. 2021](../sources/m/modular-unet-xct-composites-pa66gf_bertoldo_2023.md).
 
 ## Detection on X-ray images
 
@@ -110,7 +110,7 @@ Learned segmentation in general is on [Learned segmentation](learned-segmentatio
 
 ## Sources
 
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [Bertoldo et al. 2021](../sources/m/modular-unet-xct-composites-pa66gf_bertoldo_2023.md) — A modular U-Net for automated segmentation of X-ray tomography images in composite materials
 - [Deng et al. 2016](../sources/i/iterative-local-thresholding-fracture_deng_2016.md) — Quantifying fracture geometry with X-ray tomography: Technique of Iterative Local Thresholding (TILT) for 3D image segmentation
 - [Elkolali et al. 2022](../sources/v/void-content-cfrp-destructive-nondestructive_elkolali_2022.md) — Void Content Determination of Carbon Fiber Reinforced Polymers: A Comparison between Destructive and Non-Destructive Methods

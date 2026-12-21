@@ -33,13 +33,13 @@ This page lists what each holds of the record's parts (value, uncertainty, decis
 - STEP's measure schemas qualify a value with a [standard uncertainty](../glossary/s.md#standard-uncertainty) or a qualitative uncertainty, after the [GUM](../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) [Ríos et al. 2020](../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md).
   - The protocol for engineering properties and testing uses them all; the design protocol AP242 is limited to design and manufacturing planning.
 - [STEP](../glossary/s.md#step) part 219 defines entities for dimensional inspection results with their product data [ISO 10303-219](../sources/i/iso-10303-219_iso_2007.md). The research holds its scope only.
-- DMIS is a language for measurement programs whose output also serves as a results report [DMIS 5.3](../sources/d/dmis-5-3_dmsc_2016.md). It sits behind a registration wall.
+- DMIS is a language for measurement programs whose output also serves as a results report [DMIS 5.3](../sources/d/dmis-5-3_dmsc_2016.md). It sits behind a [registration](../glossary/r.md#registration) wall.
 - A pipeline turned STEP design data and QIF results into one [knowledge graph](../glossary/k.md#knowledge-graph) and queried it [Kwon et al. 2020](../sources/k/knowledge-graph-as-inspected_kwon_2020.md).
   - It reached measured results from STEP tolerances and found real mismatches between design and inspection data on a NIST test case.
   - It is the only STEP-to-QIF mapping paper the research found.
-- A pilot study of model-based against drawing-based definition separates presentation from machine-readable [PMI](../glossary/p.md#pmi) [Hedberg et al. 2016b](../sources/t/testing-digital-thread_hedberg_2016.md).
+- A pilot study of model-based against drawing-based definition separates presentation from [machine-readable](../glossary/m.md#machine-readable) [PMI](../glossary/p.md#pmi) [Hedberg et al. 2016b](../sources/t/testing-digital-thread_hedberg_2016.md).
   - The authors report a 74.8 % average cut in total cycle time for the model-based process in three test cases.
-- [Mesh](../glossary/t.md#triangle-mesh) and point formats (PLY, OBJ, E57, STL) carry the data but no metadata about the measuring system or process [Geiger et al. 2026](../sources/q/qif-3d-measurement-metadata_geiger_2026.md).
+- [Mesh](../glossary/t.md#triangle-mesh) and point formats (PLY, OBJ, E57, STL) carry the data but no [metadata](../glossary/m.md#metadata) about the measuring system or process [Geiger et al. 2026](../sources/q/qif-3d-measurement-metadata_geiger_2026.md).
   - The paper stores such data in a database structured on QIF; export to QIF is one-way.
 
 ## Image-based result formats
@@ -53,16 +53,16 @@ This page lists what each holds of the record's parts (value, uncertainty, decis
 
 ## Certificates and quality data
 
-- The digital calibration certificate is an [XML](../glossary/x.md#xml) [schema](../glossary/s.md#schema) with administrative data, measurement results, an optional comment and an optional embedded document, plus an optional [XML signature](../glossary/d.md#digital-signature) [Physikalisch-Technische Bundesanstalt 2019](../sources/d/dcc-xsd_ptb_2024.md).
+- The digital [calibration certificate](../glossary/c.md#calibration-certificate) is an [XML](../glossary/x.md#xml) [schema](../glossary/s.md#schema) with [administrative data](../glossary/a.md#administrative-data), measurement results, an optional comment and an optional embedded document, plus an optional [XML signature](../glossary/d.md#digital-signature) [Physikalisch-Technische Bundesanstalt 2019](../sources/d/dcc-xsd_ptb_2024.md).
   - Results are D-SI quantities; statements carry a reference, a [traceability](../glossary/m.md#metrological-traceability) flag, validity and a conformity value.
 - D-SI models any number as value, SI unit and uncertainty, with covariance and coverage regions for vectors and matrices [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
-- An ontology mirrors D-SI so that values, units and uncertainties can be linked and reasoned over [Jordan et al. 2025](../sources/s/semantic-si-ontology_jordan_2025.md).
+- An [ontology](../glossary/o.md#ontology) mirrors D-SI so that values, units and uncertainties can be linked and reasoned over [Jordan et al. 2025](../sources/s/semantic-si-ontology_jordan_2025.md).
   - Turning the schema into the ontology loses the order of lists, which must be modelled explicitly.
 - A guide for pressure certificates advises a random UUID as the certificate's identifier, because a laboratory's own number is not globally unique [Bernien et al. 2026](../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md).
   - It lets each result carry its own methods, software and equipment, accepting duplication, so the result stands alone when read again.
 - A reference-material document follows the same pattern, with several XML signatures [Prellwitz et al. 2025](../sources/d/digital-reference-material-document_prellwitz_2025.md); integrity and issuer identity are stated as open.
-- A digital certificate of conformity is under development for conformity assessment of products [Physikalisch-Technische Bundesanstalt 2026](../sources/d/digital-certificate-of-conformity_ptb_2026.md). Its specification was not opened.
-- An [asset administration shell](../glossary/a.md#asset-administration-shell) submodel for quality control in machining holds feature definitions with tolerances, and per measurement the actual value and an in- or out-of-specification result [IDTA 02049](../sources/i/idta-02049-quality-control-machining_idta_2025.md).
+- A [digital certificate of conformity](../glossary/d.md#digital-certificate-of-conformity) is under development for conformity assessment of products [Physikalisch-Technische Bundesanstalt 2026](../sources/d/digital-certificate-of-conformity_ptb_2026.md). Its specification was not opened.
+- An [asset administration shell](../glossary/a.md#asset-administration-shell) [submodel](../glossary/s.md#submodel) for quality control in machining holds feature definitions with tolerances, and per measurement the actual value and an in- or out-of-specification result [IDTA 02049](../sources/i/idta-02049-quality-control-machining_idta_2025.md).
   - It can link to raw values or an external file; no uncertainty element per result was found in the text read.
 
 ## Forms for people
@@ -82,7 +82,7 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 ## Where the formats stop short
 
 - Uncertainty: optional in QIF, absent from the reporting standard and from the machining submodel's results.
-- Decisions: QIF and the certificate use different status lists; only the certificate guide keeps acceptance limits beside tolerance limits.
+- Decisions: QIF and the certificate use different status lists; only the certificate guide keeps [acceptance limits](../glossary/a.md#acceptance-limit) beside tolerance limits.
 - Mapping: no source or code maps QIF results to certificates or to DICOM reports.
 - Numbers: D-SI, as used then, lost numeric resolution such as trailing zeros [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
 - CT: no profile of the DICOM measurement report for industrial CT, and no QIF results writer for CT results.
@@ -91,7 +91,7 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 ## Gaps and open questions
 
 - Overlaps and conflicts among the first-article forms, the reporting standard, QIF results, space-agency report formats and DICOM reports.
-- Stable identifiers from CAD through AP242 and QIF to the results; how authoritative data are marked.
+- Stable identifiers from CAD through AP242 and QIF to the results; how [authoritative data](../glossary/a.md#authoritative-data) are marked.
 - Not read (walled): the main paper on digital representation of [measurement uncertainty](../glossary/m.md#measurement-uncertainty) (Hall and White 2021).
 
 ## See also

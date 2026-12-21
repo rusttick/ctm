@@ -2,7 +2,7 @@
 
 # Operator choices in CT performance tests
 
-A CT acceptance test is meant to check the system, but its result also depends on choices the operator makes: the surface threshold, the scan settings, the fitting method and filters, and the design of the test object.
+A CT [acceptance test](../../glossary/a.md#acceptance-test) is meant to check the system, but its result also depends on choices the operator makes: the surface threshold, the scan settings, the fitting method and filters, and the design of the test object.
 Several studies show these choices can decide whether a system passes, and how to separate them from system performance is an open question in the record.
 
 ## In brief
@@ -10,7 +10,7 @@ Several studies show these choices can decide whether a system passes, and how t
 - On a micro-CT system the threshold alone turned a failed length test into a passed one.
 - Setting the threshold on one calibrated sphere and evaluating a second one has been proposed for verification; its authors state it does not apply to normal measurement.
 - In a uniform test of four systems, none met its maker's own sphere-distance limit, and the maker's own settings did no better than a fixed protocol.
-- Interlaboratory comparisons show the same pattern: inner and outer diameters deviate with opposite signs, and the measurement strategy moved most results.
+- [Interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison) show the same pattern: inner and outer diameters deviate with opposite signs, and the measurement strategy moved most results.
 - The ISO draft marks results found with prior knowledge, such as CAD geometry, with a qualifier.
 
 ## The surface threshold
@@ -18,7 +18,7 @@ Several studies show these choices can decide whether a system passes, and how t
 The threshold step itself is on [Surface determination (stage I)](../../stages/I-surface-determination.md).
 
 - A study applied the German guideline's tests to a 225 kV NDT-oriented system and a 160 kV micro-CT [Moroni & Petrò 2016](../../sources/t/threshold-performance-verification-ct_moroni_2016.md).
-  - Test objects: ceramic spheres of 25 mm and 5 mm diameter, and ball plates.
+  - Test objects: ceramic spheres of 25 mm and 5 mm diameter, and [ball plates](../../glossary/b.md#ball-plate).
   - With the usual 50 % threshold between histogram peaks ([ISO50 threshold](../../glossary/i.md#iso50-threshold)), the micro-CT's probing size error P_S was 9.9 µm and the length test failed.
   - With the threshold set so that one calibrated sphere had its calibrated diameter, a second sphere gave P_F = 3.0 µm and P_S = 2.2 µm (U = 0.8 µm), and the length test passed.
   - The large system gave P_F = 68.1 µm and P_S = −104.9 µm; its length results fitted an MPE of L/10 + 200 µm, or L/5 + 90 µm with P_S set to zero.
@@ -50,21 +50,21 @@ The comparisons are described on [CT interlaboratory comparisons](ct-interlabora
 - In the first international CT comparison, outer and inner tube diameters deviated with opposite signs for all participants, attributed to threshold errors [Carmignato et al. 2011](../../sources/f/first-intercomparison-ct-dimensional_carmignato_2011.md).
   - A review called it a "mirror distribution": inner diameters mostly too small, outer mostly too large [Sun et al. 2012](../../sources/o/overview-industrial-xct-npl-eng32_sun_2012.md).
 - In a French comparison, three successive protocols were needed [Obaton et al. 2023](../../sources/x/xct-comparison-campaign-aluminium_obaton_2023.md):
-  - measurement strategy had a medium-to-high influence on every measurand except distance;
-  - the operator mattered only for cylindricity and coaxiality, the software only for coaxiality and position;
+  - measurement strategy had a medium-to-high influence on every [measurand](../../glossary/m.md#measurand) except distance;
+  - the operator mattered only for [cylindricity](../../glossary/c.md#cylindricity) and coaxiality, the software only for coaxiality and position;
   - the authors stress that dimensional CT needs both CT and dimensional-metrology skills.
-- In a metal additive-manufacturing round robin, the authors split deviations into scanning errors and image-analysis errors, including threshold and segmentation choices [du Plessis et al. 2019](../../sources/l/lab-xct-metal-am-round-robin_duplessis_2019.md).
+- In a metal additive-manufacturing round robin, the authors split deviations into scanning errors and image-analysis errors, including threshold and [segmentation](../../glossary/s.md#segmentation) choices [du Plessis et al. 2019](../../sources/l/lab-xct-metal-am-round-robin_duplessis_2019.md).
 
 ## Effects in uncertainty budgets
 
 - A Chinese study on an NDT-oriented CT found a systematic deviation of about −29 to −30 µm, about 90 % of its budget [Li et al. 2021](../../sources/i/industrial-ct-dimensional-uncertainty-evaluation_li_2021.md).
-  - It was attributed to threshold segmentation, scale error from ordinary-grade axes and limited spatial resolution. See [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md).
+  - It was attributed to threshold segmentation, [scale error](../../glossary/s.md#scale-error) from ordinary-grade axes and limited [spatial resolution](../../glossary/s.md#spatial-resolution). See [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md).
 
 ## Prior knowledge as a qualifier
 
 - The ISO draft lets a maker state characteristics found with prior knowledge (nominal composition, CAD geometry, nominal normals). Such results carry a [pre-knowledge qualifier](../../glossary/p.md#pre-knowledge-qualifier), PreK or CAD [ISO/DIS 10360-11](../../sources/i/iso-dis-10360-11-preview_iso_2021.md).
 - A full set of mandatory characteristics must be stated either with or without prior knowledge, so test results with and without it are kept apart.
-- How these qualifiers relate to CAD-based surface determination in a measuring pipeline is an open question.
+- How these qualifiers relate to CAD-based [surface determination](../../glossary/s.md#surface-determination) in a measuring pipeline is an open question.
 
 ## Gaps and open questions
 

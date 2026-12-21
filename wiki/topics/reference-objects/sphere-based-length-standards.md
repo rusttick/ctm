@@ -18,7 +18,7 @@ This page describes those objects: what they are made of, how they are laid out,
 
 - Sphere-to-sphere distances avoid edge effects that change with source power, which diameters suffer [Katić et al. 2020](../../sources/t/temperature-induced-errors-xct_katic_2020.md).
 - Centre-to-centre distances are threshold-independent; diameters and lengths on real objects are not [Vigorelli 2023](../../sources/x/xct-dimensional-cultural-heritage_vigorelli_2023.md).
-- Sphere arrangements have negligible material influence, unlike hole plates [Bartscher et al. 2013](../../sources/c/ct-coordinate-metrology-ptb-overview_bartscher_2013.md).
+- Sphere arrangements have negligible [material influence](../../glossary/m.md#material-influence), unlike [hole plates](../../glossary/h.md#hole-plate) [Bartscher et al. 2013](../../sources/c/ct-coordinate-metrology-ptb-overview_bartscher_2013.md).
 - How the spheres themselves are calibrated is on [How reference objects are calibrated](calibrating-reference-objects.md).
 
 ## Single spheres for probing tests

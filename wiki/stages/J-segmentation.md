@@ -19,7 +19,7 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 ## What is possible at each data level
 
 - [D0 (raw projections)](../data-levels/D0-raw-projections.md): all D2 options on one's own reconstruction.
-  In addition, joint reconstruction and segmentation with a Bayesian prior, and reconstruction on a mask made from the CAD model.
+  In addition, [joint reconstruction](../glossary/j.md#joint-reconstruction) and segmentation with a Bayesian prior, and reconstruction on a mask made from the [CAD model](../glossary/c.md#cad-model).
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): all D2 options on one's own reconstruction.
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): mixture models with blurred interfaces; transition-band workflows; noise-aware [random walker](../glossary/r.md#random-walker); [graph cuts](../glossary/g.md#graph-cut); watershed hierarchies;
   [Markov random field](../glossary/m.md#markov-random-field) losses; learned networks; calibrated or conformal per-voxel probabilities; image-domain dual-energy decomposition.
@@ -79,24 +79,24 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
   [Ding et al. 2018a](../sources/i/image-domain-multi-material-decomposition-dect_ding_2017.md).
   - At most three materials per voxel are assumed, through sparsity; a regulariser couples the edges of the material images; fractions sum to one.
   - The output is a soft fraction map per material, not a hard label.
-  - Error fell by 84.5 %, 99.5 % and 99.6 % against one baseline on three data sets, and noise by 52 % in the phantom study.
+  - Error fell by 84.5 %, 99.5 % and 99.6 % against one baseline on three data sets, and noise by 52 % in the [phantom](../glossary/p.md#phantom) study.
   - Data were a digital phantom, a CT quality phantom and a patient pelvis. It needs the attenuation of each candidate material at both energies.
-  - Beam hardening and [scatter](../glossary/s.md#scatter) in the input volumes are not treated.
+  - [Beam hardening](../glossary/b.md#beam-hardening) and [scatter](../glossary/s.md#scatter) in the input volumes are not treated.
 - How far materials can be told apart is limited by physics:
-  - In MeV [dual-energy](../glossary/d.md#dual-energy-ct) radiography, [Compton scattering](../glossary/s.md#scatter) dominates; only a broad split between high and low atomic number is feasible
+  - In MeV [dual-energy](../glossary/d.md#dual-energy-ct) radiography, [Compton scattering](../glossary/s.md#scatter) dominates; only a broad split between high and low [atomic number](../glossary/a.md#atomic-number) is feasible
     [Gilbert et al. 2025](../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md).
-  - With a [photon-counting detector](../glossary/p.md#photon-counting-detector) and two energy thresholds, the overlap of iron and copper fell by about an order of magnitude against one threshold
+  - With a [photon-counting detector](../glossary/p.md#photon-counting-detector) and two [energy thresholds](../glossary/e.md#energy-threshold), the overlap of iron and copper fell by about an order of magnitude against one threshold
     [Shibuya et al. 2025](../sources/p/photon-counting-ct-element-discrimination-cdte_shibuya_2025.md).
 
 ### Segmentation inside other stages
 
-- A Gauss-Markov-Potts prior reconstructs and segments piecewise-constant parts together from projections [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md).
+- A Gauss-Markov-Potts prior reconstructs and segments piecewise-constant parts together from [projections](../glossary/p.md#projection) [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md).
 - A voxelised CAD model can serve as a mask for [sparse-view](../glossary/s.md#sparse-view-ct) reconstruction; the CAD is only an approximate prior [Bussy 2024](../sources/c/cad-prior-sparse-view-xray-tomography-thesis_bussy_2024.md).
-- Multi-material beam-hardening correction segments an initial reconstruction, and its quality matters [Cao et al. 2019](../sources/m/multi-material-beam-hardening-segmentation_cao_2019.md); see [Volume artefact correction (stage E)](E-volume-artefact-correction.md).
+- Multi-material [beam-hardening correction](../glossary/b.md#beam-hardening-correction) segments an initial reconstruction, and its quality matters [Cao et al. 2019](../sources/m/multi-material-beam-hardening-segmentation_cao_2019.md); see [Volume artefact correction (stage E)](E-volume-artefact-correction.md).
 
 ### Storing labels
 
-- Label volumes can be stored in OME-Zarr [Moore et al. 2023](../sources/o/ome-zarr-cloud-optimized_moore_2023.md), as DICOM segmentation objects through [highdicom](../software/highdicom.md), or in the FAV voxel format,
+- Label volumes can be stored in [OME-Zarr](../glossary/o.md#ome-zarr) [Moore et al. 2023](../sources/o/ome-zarr-cloud-optimized_moore_2023.md), as DICOM segmentation objects through [highdicom](../software/highdicom.md), or in the FAV voxel format,
   which holds material per voxel [JIS B 9442](../sources/j/jis-b-9442-fav-format_jsa_2019.md). Formats are on [CT data formats and metadata](../topics/ct-data-formats/README.md).
 
 ## Open-source tools

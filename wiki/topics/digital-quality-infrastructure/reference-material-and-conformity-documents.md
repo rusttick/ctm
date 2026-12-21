@@ -2,17 +2,17 @@
 
 # Reference-material documents, conformity certificates and test reports
 
-The calibration certificate was the first quality document to get a machine-readable form, and the same approach is being extended to certificates of reference materials, certificates of conformity, verification certificates and test reports.
-This page describes those document types as the research recorded them, and the open question of which of them, if any, would carry a first article or inspection report.
+The [calibration certificate](../../glossary/c.md#calibration-certificate) was the first quality document to get a [machine-readable](../../glossary/m.md#machine-readable) form, and the same approach is being extended to certificates of reference materials, certificates of conformity, verification certificates and [test reports](../../glossary/t.md#test-report).
+This page describes those document types as the research recorded them, and the open question of which of them, if any, would carry a first article or [inspection report](../../glossary/i.md#inspection-report).
 
 ## In brief
 
 - A German expert report fixes administrative fields shared by all machine-readable certificates of the ISO/IEC 17000 family.
-- NIST found the calibration certificate unsuitable for reference-material certificates and called for a separate schema.
+- NIST found the calibration certificate unsuitable for reference-material certificates and called for a separate [schema](../../glossary/s.md#schema).
 - The [digital reference material document](../../glossary/d.md#digital-reference-material-document) and the [digital certificate of conformity](../../glossary/d.md#digital-certificate-of-conformity) follow the calibration-certificate pattern; the conformity specification was not read.
 - China's national institute plans separate schemas for test reports, verification certificates and reference-material certificates.
 - A machine-readable [digital test report](../../glossary/d.md#digital-test-report) format is not yet internationally agreed; one German project used the calibration schema for additively made parts.
-- Only part 1 of the asset administration shell submodel for [digital quality documents](../../glossary/d.md#digital-quality-document) exists.
+- Only part 1 of the [asset administration shell](../../glossary/a.md#asset-administration-shell) [submodel](../../glossary/s.md#submodel) for [digital quality documents](../../glossary/d.md#digital-quality-document) exists.
 - Which document type would carry a first article or inspection report is an open question in the record, not a conclusion.
 
 ## A shared administrative core
@@ -36,16 +36,16 @@ This page describes those document types as the research recorded them, and the 
   - 150–200 revised certificates a year, with links to history; figures and photos; human-readable versions still needed.
 - Germany's materials institute turns reference-material certificates into XML documents on the calibration-certificate and D-SI approach [Prellwitz et al. 2025](../../sources/d/digital-reference-material-document_prellwitz_2025.md).
   - Its containers, toolkit and open issues are on [Digital certificates and reports as outputs](../report-formats/digital-certificates-and-reports.md).
-- Colombia's national institute aims to produce digital certificates of reference materials from its web apps, linked to SI Reference Point identifiers [Paredes et al. 2025](../../sources/m/metrological-information-management-system-r-shiny_paredes_2025.md).
-  - Most parts were still in development, and the national standards and accreditation bodies were not yet involved.
+- Colombia's national institute aims to produce digital certificates of reference materials from its web apps, linked to [SI Reference Point](../../glossary/s.md#si-reference-point) identifiers [Paredes et al. 2025](../../sources/m/metrological-information-management-system-r-shiny_paredes_2025.md).
+  - Most parts were still in development, and the national standards and [accreditation](../../glossary/a.md#accreditation) bodies were not yet involved.
 
 ## Certificates of conformity
 
 - PTB's [digital certificate of conformity](../../glossary/d.md#digital-certificate-of-conformity) is a modular XML schema for conformity-assessment results under ISO/IEC 17065 [D-CoC (PTB)](../../sources/d/digital-certificate-of-conformity_ptb_2026.md).
-  - First profiles are for legal metrology and explosion protection, focused on EU-type examination certificates.
+  - First profiles are for [legal metrology](../../glossary/l.md#legal-metrology) and explosion protection, focused on EU-type examination certificates.
   - The specification is hosted on an EU platform that needs a login; it was not read.
 - The asset administration shell submodel for digital quality documents covers certificates and reports stating conformity of an asset [IDTA 02065-1](../../sources/i/idta-02065-digital-quality-documents_idta_2026.md).
-  - Part 1 holds the core common to the ISO/IEC 170xx family; parts for testing, verification and conformity assessment are planned but not published.
+  - Part 1 holds the core common to the ISO/IEC 170xx family; parts for testing, verification and [conformity assessment](../../glossary/c.md#conformity-assessment) are planned but not published.
   - See [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md).
 
 ## Test and verification documents
@@ -58,7 +58,7 @@ This page describes those document types as the research recorded them, and the 
   - The pilot used calibration request and answer messages of the German tool's data structure.
 - A German project built a test report for additively made parts in the calibration-certificate schema; only the abstract was read [Laquai & Krasniqi 2026](../../sources/d/digital-test-report-additive-parts-dcc_laquai_2026.md).
 - Korean digital test reports, which are signed electronic documents with no named schema, are on [Digital certificates and reports as outputs](../report-formats/digital-certificates-and-reports.md).
-- Machine-readable steel material certificates are on [Material certificates and product inspection documents](../report-formats/material-inspection-documents.md).
+- Machine-readable steel [material certificates](../../glossary/m.md#material-certificate) are on [Material certificates and product inspection documents](../report-formats/material-inspection-documents.md).
 
 ## Which document would carry an inspection report
 

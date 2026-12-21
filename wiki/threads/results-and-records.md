@@ -8,7 +8,7 @@ This page follows that record through the pipeline and the background topics, fr
 ## In brief
 
 - A [traceable](../glossary/m.md#metrological-traceability) result names the measured property, the measuring system, a value with a documented uncertainty and the references used.
-- Machine-readable formats each cover part of a record: [QIF](../glossary/q.md#qif) for dimensional results, the [DICOM structured report](../glossary/d.md#dicom-structured-report) for image-based measurements, the [digital calibration certificate](../glossary/d.md#digital-calibration-certificate) with [D-SI](../glossary/d.md#d-si) for calibration data.
+- [Machine-readable](../glossary/m.md#machine-readable) formats each cover part of a record: [QIF](../glossary/q.md#qif) for dimensional results, the [DICOM structured report](../glossary/d.md#dicom-structured-report) for image-based measurements, the [digital calibration certificate](../glossary/d.md#digital-calibration-certificate) with [D-SI](../glossary/d.md#d-si) for calibration data.
 - First-article and approval forms are made for people and have no place for uncertainty.
 - No source maps a result from one format to another, and no open code writes QIF results for CT.
 - Signatures, [time stamps](../glossary/t.md#time-stamp) and append-only logs give [tamper evidence](../glossary/t.md#tamper-evidence), not tamper resistance; none of the sources is about CT data.
@@ -32,7 +32,7 @@ An American standard sets three methods for reporting actual values against ASME
 - STEP has a protocol for inspection results [ISO 10303-219 (AP219)](../sources/i/iso-10303-219_iso_2007.md); [DMIS](../glossary/d.md#dmis) has an output part [DMIS 5.3](../sources/d/dmis-5-3_dmsc_2016.md), behind a registration wall.
 - The DICOM measurement report ties measurements to image regions, with coded units [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md) [Bridge et al. 2022](../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md).
 - STEP and QIF data have been joined in a [knowledge graph](../glossary/k.md#knowledge-graph) of the inspected part [Kwon et al. 2020](../sources/k/knowledge-graph-as-inspected_kwon_2020.md).
-- Mesh and point formats carry no process metadata [Geiger et al. 2026](../sources/q/qif-3d-measurement-metadata_geiger_2026.md).
+- Mesh and point formats carry no process [metadata](../glossary/m.md#metadata) [Geiger et al. 2026](../sources/q/qif-3d-measurement-metadata_geiger_2026.md).
 
 [stage S (results data model)](../stages/S-results-data-model.md) and its sub-page [Formats for result records](../stages/result-record-formats.md) place these side by side; [Uncertainty from end to end](uncertainty-end-to-end.md) follows the uncertainty field.
 
@@ -84,7 +84,7 @@ An [accreditation](../glossary/a.md#accreditation) guide asks [inspection bodies
 - D-SI lost numeric resolution in use; the paper on this was blocked.
 - No source on signing or archiving CT volumes or projections, or on error bounds for [lossy compression](../glossary/l.md#lossy-compression) of measurement data.
 - Which certificate type, if any, carries a first article report; how uncertainty is stated in first article records.
-- How the human-readable forms, QIF results, space-sector document definitions and DICOM reports overlap or conflict.
+- How the [human-readable forms](../glossary/h.md#human-readable-form), QIF results, space-sector document definitions and DICOM reports overlap or conflict.
 - Signing and time-stamping tools were not searched in depth.
 
 ## See also
@@ -96,6 +96,7 @@ An [accreditation](../glossary/a.md#accreditation) guide asks [inspection bodies
 
 ## Sources
 
+- [21 CFR Part 11](../sources/c/cfr21-part11-electronic-records_fda_2026.md) — US FDA. 21 — CFR Part 11 Electronic Records; Electronic Signatures
 - [Adams et al. 2001](../sources/t/time-stamp-protocol-rfc3161_adams_2001.md) — Internet X.509 Public Key Infrastructure Time-Stamp Protocol (TSP)
 - [ANSI/DMIS 105.3-2016](../sources/d/dmis-5-3_dmsc_2016.md) — ANSI/DMIS 105.3-2016 — Dimensional Measuring Interface Standard (DMIS) 5.3, Dimensional Metrology Standards Consortium; international counterpart ISO 22093:2011 …
 - [ASME Y14.45-2021](../sources/a/asme-y14-45-measurement-data-reporting_asme_2021.md) — ASME Y14.45-2021 — Measurement Data Reporting
@@ -140,7 +141,6 @@ An [accreditation](../glossary/a.md#accreditation) guide asks [inspection bodies
 - [QIF bindings and samples](../software/qif-bindings-and-samples.md)
 - [qif-validation-tools](../software/qif-validation-tools.md)
 - [ro-crate-py](../software/ro-crate-py.md)
-- [US FDA. 21](../sources/c/cfr21-part11-electronic-records_fda_2026.md) — US FDA. 21 — CFR Part 11 Electronic Records; Electronic Signatures
 - [WIPANO CTSimU Project 2023](../sources/c/ctsimu-scenario-file-format_bam_2023.md) — CTSimU Scenario Descriptions — a data format specification in JSON, version 1.2 (2023-09-05)
 
 ## Built from

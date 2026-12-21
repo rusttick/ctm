@@ -3,12 +3,12 @@
 # Semantic and presentation PMI
 
 Product and manufacturing information (PMI) is the set of dimensions, tolerances, datums and notes attached to a 3D model; it can be stored as pictures for people, as data for machines, or both.
-Only the machine-readable form lets inspection software find a characteristic and its tolerance without a person reading it, so the difference decides what an automated pipeline can use.
+Only the [machine-readable](../../glossary/m.md#machine-readable) form lets inspection software find a characteristic and its tolerance without a person reading it, so the difference decides what an automated pipeline can use.
 
 ## In brief
 
 - Presentation (graphic) [PMI](../../glossary/p.md#pmi) is drawn for people: polylines, tessellated text or characters placed in 3D.
-- Semantic (representation) PMI is machine-readable: tolerance type, value, modifiers, datum system and the faces it applies to.
+- Semantic (representation) PMI is machine-readable: tolerance type, value, [modifiers](../../glossary/m.md#modifier), datum system and the faces it applies to.
 - A model may hold one or both, linked; an annotation that looks right can still lack its semantics.
 - An annotated model also holds coordinate systems, [supplemental geometry](../../glossary/s.md#supplemental-geometry), [saved views](../../glossary/s.md#saved-view) and [annotation planes](../../glossary/a.md#annotation-plane).
 - Three standards bodies share the work: tolerance meaning, how it is shown, and how it is exchanged; implementers then test in forums.
@@ -17,21 +17,21 @@ Only the machine-readable form lets inspection software find a characteristic an
 
 ## Syntax and semantics
 
-- A NIST paper separates the syntax of a GD&T symbol (its symbolic presentation) from its semantics (the meaning of the tolerance zone) [Lipman & Filliben 2020](../../sources/t/testing-gdt-implementations-cad_lipman_2020.md).
+- A NIST paper separates the syntax of a GD&T symbol (its symbolic presentation) from its semantics (the meaning of the [tolerance zone](../../glossary/t.md#tolerance-zone)) [Lipman & Filliben 2020](../../sources/t/testing-gdt-implementations-cad_lipman_2020.md).
   - A CAD system may store GD&T as plain graphic text, or as a semantic object holding type, zone magnitude, modifiers, datum system and associated faces, from which the graphic is generated.
 - The NIST pilot defines presentation PMI as human-readable, on a drawing or in 3D, and representation PMI as semantic and machine-readable [Hedberg et al. 2016b](../../sources/t/testing-digital-thread_hedberg_2016.md).
   - At the time, ASME Y14.41-2012 and MIL-STD-31000A Appendix B governed presentation and model organisation, but no standard governed how CAD systems structure representation PMI.
-- A NIST overview places presentation PMI in viewing formats such as 3D PDF and JT, and representation PMI where CAM and CMM planning query it [Barnard Feeney et al. 2015](../../sources/s/step-tolerancing-portrait_feeney_2015.md).
+- A NIST overview places presentation PMI in viewing formats such as [3D PDF](../../glossary/0-9.md#3d-pdf) and JT, and representation PMI where CAM and CMM planning query it [Barnard Feeney et al. 2015](../../sources/s/step-tolerancing-portrait_feeney_2015.md).
 - The AP242 practice allows presentation as polylines, as tessellated graphics, or as characters, and defines how a presentation is linked to its representation [CAx Implementor Forum 2024](../../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md).
 - In CAD, GD&T is stored as attributes on [B-rep](../../glossary/b.md#b-rep) faces that designate datums and toleranced features [Hoffmann et al. 2014](../../sources/g/geometric-interoperability-queries_hoffmann_2014.md).
 - A NIST strategy paper notes that GD&T standards still rely heavily on presentation to convey meaning [Frechette et al. 2013](../../sources/g/gdt-conformance-testing-strategy_frechette_2013.md).
-- Japanese standards separate displayed requirements ([annotations](../../glossary/a.md#annotation)) from non-displayed requirements ([attributes](../../glossary/m.md#model-attribute)) that are held in the model without being shown [金田徹 Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md) [JAMA/JAPIA 2026](../../sources/c/cad-requirements-guideline-v4_jama_2026.md).
+- Japanese standards separate displayed requirements ([annotations](../../glossary/a.md#annotation)) from non-displayed requirements ([attributes](../../glossary/m.md#model-attribute)) that are held in the model without being shown [Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md) [JAMA/JAPIA 2026](../../sources/c/cad-requirements-guideline-v4_jama_2026.md).
 - What the tolerance symbols mean is on [Tolerancing: GD&T and GPS](../tolerancing-gdt-gps/README.md); this page is about how they are carried.
 
 ## The parts of an annotated model
 
 - A NIST contractor report describes each part of an MBD and what good representation and presentation look like [Cheney & Fischer 2015c](../../sources/p/pmi-modeling-capability-ctc-verification_cheney_2015.md):
-  - product geometry: a solid or shell with defect-free topology and metadata;
+  - product geometry: a solid or shell with defect-free topology and [metadata](../../glossary/m.md#metadata);
   - annotations: typed, with named parameters, associated with exactly the affected faces;
   - coordinate systems: named, and associated with the [datum reference frames](../../glossary/d.md#datum-reference-frame) they realise;
   - supplemental geometry, such as datum-target areas and hole centrelines;
@@ -77,7 +77,7 @@ Only the machine-readable form lets inspection software find a characteristic an
 
 ## Gaps and open questions
 
-- How default and general tolerances, all-over profile notes and "unless otherwise specified" notes are represented semantically.
+- How default and [general tolerances](../../glossary/g.md#general-tolerance), all-over profile notes and "unless otherwise specified" notes are represented semantically.
   - The AP242 practice covers all-over and default tolerances [CAx Implementor Forum 2024](../../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md); in the NIST pilot a default profile note covered an omitted callout [Hedberg et al. 2016b](../../sources/t/testing-digital-thread_hedberg_2016.md).
 - The MIL-STD-31000A annotation-quality criteria do not cover an annotation that is presented correctly but lacks its semantics [Lipman & Filliben 2020](../../sources/t/testing-gdt-implementations-cad_lipman_2020.md).
 - How reliable recovery of semantics from graphics can be; the research holds abstracts only.
@@ -100,12 +100,12 @@ Only the machine-readable form lets inspection software find a characteristic an
 - [Hedberg et al. 2016b](../../sources/t/testing-digital-thread_hedberg_2016.md) — Testing the Digital Thread in Support of Model-Based Manufacturing and Inspection
 - [Hoffmann et al. 2014](../../sources/g/geometric-interoperability-queries_hoffmann_2014.md) — Geometric interoperability via queries
 - [JAMA/JAPIA 2026](../../sources/c/cad-requirements-guideline-v4_jama_2026.md) — JAMA/JAPIA CAD機能要求ガイドライン for 3D Annotated Model, JAMAEIC061 V4.0 (January 2026; V1.0 2009, V2.0 2021, V3.0 2024)
+- [Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md) — DTPD（3D製図）規格（その現状と今後）
 - [Lipman & Filliben 2020](../../sources/t/testing-gdt-implementations-cad_lipman_2020.md) — Testing Implementations of Geometric Dimensioning and Tolerancing in CAD Software
 - [Lipman 2019](../../sources/q/qif-pmi-report-software_lipman_2019.md) — Software to Report Product and Manufacturing Information in QIF Files
 - [Mohammed et al. 2024](../../sources/s/semantic-gdt-step-ap242-robotic_mohammed_2023.md) — Using semantic Geometric Dimensioning and Tolerancing (GD&T) information from STEP AP242 neutral exchange files for robotic applications
 - [Murakami et al. 2026](../../sources/g/graphic-to-semantic-pmi-generation_murakami_2026.md) — モデルベース定義のためのグラフィックPMI国際標準データからセマンティックPMI情報の生成
 - [Srinivasan 2008](../../sources/s/standardizing-specification-verification-exchange_srinivasan_2008.md) — Standardizing the specification, verification, and exchange of product geometry: Research, status and trends
-- [金田徹 Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md) — DTPD（3D製図）規格（その現状と今後）
 
 ## Built from
 

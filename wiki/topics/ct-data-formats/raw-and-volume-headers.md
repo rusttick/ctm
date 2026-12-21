@@ -21,14 +21,14 @@ Many volume formats from medicine, astronomy and electron microscopy are such he
   - image type (fourteen choices), width, height, offset to the first image, number of images and the gap between them;
   - white-is-zero, little-endian byte order, open all files in a folder, and virtual stack.
   - 16-bit signed data are converted to unsigned by adding 32768.
-- A lab CT metadata schema records the file format, header name, location and size, that is, RAW plus header [lab_CT schema](../../sources/l/lab-ct-metadata-schema_kit_2024.md).
+- A lab CT [metadata](../../glossary/m.md#metadata) [schema](../../glossary/s.md#schema) records the file format, header name, location and size, that is, RAW plus header [lab_CT schema](../../sources/l/lab-ct-metadata-schema_kit_2024.md).
 - A CT scan-description format refers to 2D and 3D data as TIFF or RAW; a RAW file is described by type, dimensions, endianness and header size, with row-first index order stated [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md).
 
 ## NRRD
 
 - NRRD ("nearly raw raster data") is a plain-text header of "field: value" lines followed by raw or encoded data [NRRD definition (Kindlmann)](../../sources/n/nrrd-format-definition_kindlmann_2005.md):
   - the data may follow in the same file (.nrrd) or sit in separate files named by a [detached header](../../glossary/h.md#header) (.nhdr), including numbered slice lists;
-  - required fields are type, dimension, sizes and encoding (raw, ascii, hex, gzip, bzip2); endian is needed for multi-byte raw data;
+  - required fields are type, dimension, sizes and encoding (raw, ascii, hex, gzip, bzip2); endian is needed for multi-byte [raw data](../../glossary/r.md#raw-data);
   - "byte skip" and "line skip" let a header describe a foreign raw file with a preamble, without touching it.
 - Orientation is given by a named space, the "space origin" (the position of the centre of the first sample) and "space directions" (one vector per axis that combines direction and spacing).
   The text contrasts this with DICOM's direction cosines.
@@ -70,7 +70,7 @@ Many volume formats from medicine, astronomy and electron microscopy are such he
 ## MRC2014
 
 - The MRC format of electron microscopy has a fixed 1024-byte header and an optional extended header [Cheng et al. 2015b](../../sources/m/mrc2014-format-extensions_cheng_2015.md).
-  - Voxel size per axis is the cell length (in ångström) divided by the number of sampling intervals.
+  - [Voxel size](../../glossary/v.md#voxel-size) per axis is the cell length (in ångström) divided by the number of sampling intervals.
   - The origin is defined as the outer corner of the first pixel, not the centre of the first sample; two software packages used opposite sign conventions.
   - Some tools stored unsigned 16-bit data in a signed mode by subtracting 32768, which a reader must undo.
   - Undetermined statistics are flagged by impossible values (maximum below minimum, negative RMS).
@@ -81,7 +81,7 @@ Many volume formats from medicine, astronomy and electron microscopy are such he
   - 2880-byte blocks; a header of 80-character ASCII keyword records, then big-endian binary data; several header–data units per file;
   - BITPIX sets the type (8- to 64-bit integers, 32- and 64-bit floats); physical value = BZERO + BSCALE × stored value;
   - the [world coordinate system](../../glossary/w.md#world-coordinate-system) keywords map pixel indices to physical axes through a reference pixel, its value and a scale or matrix;
-  - a tiled compression convention and a checksum convention exist; see [Compression codecs inside CT formats](compression-codecs.md).
+  - a tiled compression convention and a [checksum](../../glossary/c.md#checksum) convention exist; see [Compression codecs inside CT formats](compression-codecs.md).
 - Its permanence rule and archival assessment are on [Archiving CT data](ct-data-archival.md).
 
 ## A voxel format with materials
@@ -113,10 +113,10 @@ Many volume formats from medicine, astronomy and electron microscopy are such he
 - [IAU FITS Working Group 2016](../../sources/f/fits-standard-4-0_iau_2018.md) — Definition of the Flexible Image Transport System (FITS), The FITS Standard, Version 4.0 (updated 2016-07-22; language-edited 2018-08-13)
 - [ITK](../../software/itk.md)
 - [JIS B 9442:2019](../../sources/j/jis-b-9442-fav-format_jsa_2019.md) — JIS B 9442:2019 — 3Dモデル用FAVフォーマットの仕様 (Specification of FAV format for 3D models)
+- [Kindlmann, NRRD format definition](../../sources/n/nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005). Definition of NRRD 
 - [KIT Data Manager / NFFA-Europe contributors 2025](../../sources/l/lab-ct-metadata-schema_kit_2024.md) — Lab CT metadata schema (JSON Schema draft 2020-12): "lab_CT.json"
-- [Metaio metaimage documentation (2012)](../../sources/m/metaio-metaimage-documentation_itk_2012.md) — Insight Software Consortium (n.d., archived ITK wiki). ITK/MetaIO/Documentation — MetaIO and the MetaImage header format (.mha/.mhd). https://insightsoftwarecon
+- [MetaIO documentation](../../sources/m/metaio-metaimage-documentation_itk_2012.md) — Insight Software Consortium (n.d., archived ITK wiki). ITK/MetaIO/Documentation — MetaIO and the MetaImage header format (.mha/.mhd). https://insightsoftwarecon
 - [NIfTI Data Format Working Group 2011](../../sources/n/nifti-2-format_nifti_2011.md) — NIfTI-2 format — a 64-bit update to the NIfTI format (approved 2011-03-16)
-- [NRRD format definition (2005)](../../sources/n/nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005). Definition of NRRD 
 - [RTK](../../software/rtk.md)
 - [SimpleITK](../../software/simpleitk.md)
 - [TIGRE](../../software/tigre.md)

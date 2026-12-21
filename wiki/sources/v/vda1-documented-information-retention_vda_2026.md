@@ -21,7 +21,7 @@ VDA QMC (2026). VDA Band 1 — Dokumentierte Information und Aufbewahrung / Volu
   archiving is limited to what legal requirements demand; special characteristics are handled by reference to the VDA product-development volume.
   A contract clause seen in search results cites a 15-year retention duty for proof documents referring to VDA 1 (not verified).
 - **Governs:** classification and retention periods of inspection and test records (incl. first-sample and PPF records) in the German automotive supply chain.
-- **Related:** [VDA Band 2](vda2-ppf_vda_2026.md) (VDA 2 has its own chapter on retention periods, not read); [AIAG 2006](../p/ppap-4th-edition_aiag_2006.md) (P0-01); [US FDA. 21](../c/cfr21-part11-electronic-records_fda_2026.md).
+- **Related:** [VDA Band 2](vda2-ppf_vda_2026.md) (VDA 2 has its own chapter on retention periods, not read); [AIAG 2006](../p/ppap-4th-edition_aiag_2006.md) (P0-01); [21 CFR Part 11](../c/cfr21-part11-electronic-records_fda_2026.md).
 - **Source of information:** https://webshop.vda.de/QMC/en/volume-01-docinfo-and-retention_2026 ; https://webshop.vda.de/QMC/en/volume-1-docinfo-and-retention (2018)
 - **Purchase:** VDA QMC webshop, 35.00 EUR excl. VAT (checked 2026-11-10).
 - **Found:** 2026-11-10 WebSearch "VDA Band 1 \"Dokumentierte Information und Aufbewahrung\" 4. Auflage Aufbewahrungsfristen ..."

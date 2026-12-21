@@ -24,7 +24,7 @@ The term comes from aerospace and defence; other sectors run a similar gate unde
 - The Japanese draft of the same revision carries the same definition and the full requirement text [SJAC 9102C draft](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md).
 - The American edition, [AS9102](../../glossary/a.md#as9102) Rev C, was not read; public descriptions call FAI a complete, independent, documented physical and functional inspection [SAE AS9102C:2023](../../sources/a/as9102c-first-article-inspection_sae_2023.md).
 - FAI is "not a product-acceptance record": it verifies processes via the product, and a missing FAI does not make a part nonconforming [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md).
-- Independence is explained as a way to limit measurement error [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md).
+- Independence is explained as a way to limit [measurement error](../../glossary/m.md#measurement-error) [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md).
   - The verifier differs from the producer; [operator self-verification](../../glossary/o.md#operator-self-verification) is not independent.
   - Verification equipment should differ from production equipment.
   - A separate aerospace standard sets out operator self-verification programmes; only its scope was read [EN 9162:2018](../../sources/e/en-9162-operator-self-verification_asdstan_2018.md).
@@ -49,8 +49,8 @@ The term comes from aerospace and defence; other sectors run a similar gate unde
 - Automotive series production: [layout inspection](../../glossary/l.md#layout-inspection) is only the complete dimensional measurement against the design record, with no performance or material tests [IATF 16949 FAQs](../../sources/i/iatf-16949-faqs_iatf_2026.md).
 - US government procurement: first article approval shows that the contractor can supply product meeting all acceptance requirements [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md).
 - A French aerospace supplier clause gives FAI two aims: conformity to the order's requirements, and producibility [Aviatec Global Aviation 2021](../../sources/s/supplier-quality-requirements-iav011_aviatec_2021.md).
-- Korean defence: quality assurance of the initial-production item judges whether mass production is feasible and conforms to the specification fixed after development [류지선 et al. 2021](../../sources/i/initial-product-software-qa-weapon-system_yu_2021.md).
-- Japanese automotive: [early-stage control](../../glossary/e.md#early-stage-control) is a period of special management from new-product development until production is stable [高梨 千賀子 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md).
+- Korean defence: quality assurance of the initial-production item judges whether mass production is feasible and conforms to the specification fixed after development [Yu et al. 2021](../../sources/i/initial-product-software-qa-weapon-system_yu_2021.md).
+- Japanese automotive: [early-stage control](../../glossary/e.md#early-stage-control) is a period of special management from new-product development until production is stable [Takanashi 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md).
 - An encyclopaedia article describes FAI as production validation of a new or modified process, done by the supplier and reviewed by the purchaser, usually as a purchase-order requirement [Wikipedia 2025](../../sources/f/first-article-inspection_wikipedia_2026.md).
   - It lists its purposes: drawings reflect design changes, every process parameter is verified, tooling is verified, and production capability is shown.
   - The article carries "needs more citations" and "essay-like" warnings.
@@ -91,6 +91,7 @@ The term comes from aerospace and defence; other sectors run a similar gate unde
 
 ## Sources
 
+- [21 CFR Part 820 (QMSR)](../../sources/q/qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effective 2026-02-02); eCFR 
 - [AIAG 2006](../../sources/p/ppap-4th-edition_aiag_2006.md) — Production Part Approval Process (PPAP), 4th edition (product code PPAP-4; 2nd printing incorporates the July 2006 errata and is stated to be technically equivalent; …
 - [Aviatec Global Aviation 2021](../../sources/s/supplier-quality-requirements-iav011_aviatec_2021.md) — IAV 011 indice F — Exigences qualité applicables aux fournisseurs d'Aviatec Global Aviation / Quality requirements applicable to Aviatec Global Aviation suppliers (work …
 - [Chen & Zhang 2026](../../sources/s/supplier-quality-fai-management_chen_2026.md) — Jiyu FAI guanli de gongyingshang zhiliang youhua celüe yanjiu [Research on Supplier Quality Optimization Strategy Based on FAI Management]
@@ -99,11 +100,11 @@ The term comes from aerospace and defence; other sectors run a similar gate unde
 - [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md) — EN 9102:2024 — Aerospace series — First article inspection requirements
 - [EN 9145:2018](../../sources/e/en-9145-apqp-ppap-aerospace_asdstan_2018.md) — EN 9145:2018 — BS EN 9145:2018 / SAE AS9145
 - [EN 9162:2018](../../sources/e/en-9162-operator-self-verification_asdstan_2018.md) — EN 9162:2018 — Aerospace series — Aerospace operator self-verification programs
-- [Far subpart 9 3 first article (2026)](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
+- [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
 - [Gaiser 1997](../../sources/e/erstbemusterung-legal-problems-automotive_gaiser_1997.md) — Die rechtliche Problematik der Erstbemusterungspraxis in der Automobilindustrie
 - [GJB 908—1990](../../sources/g/gjb-908-first-article-qualification_cmc_1990.md) — GJB 908—1990 — 首件鉴定 (English: First article qualification), Chinese national military standard; a revision GJB 908A-2008 is believed current (not verified on an official …
 - [GOST R 15.301-2016](../../sources/g/gost-r-15-301-product-development-production_rosstandart_2016.md) — GOST R 15.301-2016 — Sistema razrabotki i postanovki produktsii na proizvodstvo. Produktsiya proizvodstvenno-tekhnicheskogo naznacheniya. Poryadok razrabotki i …
-- [GOST r 56173 first article inspection aerospace (2014)](../../sources/g/gost-r-56173-first-article-inspection-aerospace_rosstandart_2014.md) — ГОСТ Р 56173-2014 Системы менеджмента качества организаций авиационной, космической и оборонных отраслей промышленности. Требования к контролю первого изделия п
+- [GOST R 56173-2014](../../sources/g/gost-r-56173-first-article-inspection-aerospace_rosstandart_2014.md) — ГОСТ Р 56173-2014 — Системы менеджмента качества организаций авиационной, космической и оборонных отраслей промышленности. Требования к контролю первого изделия …
 - [Hermans & Liu 2013](../../sources/n/new-product-development-ppap-approach_hermans_2013.md) — Quality Management in the New Product Development: a PPAP Approach
 - [IATF 16949:2016](../../sources/i/iatf-16949-automotive-qms_iatf_2016.md) — IATF 16949:2016 — Quality management system requirements for automotive production and relevant service parts organizations
 - [International Automotive Task Force 2026](../../sources/i/iatf-16949-faqs_iatf_2026.md) — IATF 16949:2016 — Frequently Asked Questions (FAQs 1–31, FAQ 31 revised June 2026)
@@ -115,14 +116,13 @@ The term comes from aerospace and defence; other sectors run a similar gate unde
 - [Nanjing University of Aeronautics and… 2018a](../../sources/f/first-article-qualification-procedure_nuaa_2018.md) — Shoujian jianding kongzhi chengxu [First article qualification control procedure]
 - [NATO AQAP-2110](../../sources/a/aqap-2110-quality-design-development-production_nato_2016.md) — NATO AQAP-2110 — Edition D Version 1
 - [NAVSEA S9074-AQ-GIB-010/248](../../sources/w/welding-brazing-qualification-s9074-aq-gib-010-248_navsea_1995.md) — NAVSEA S9074-AQ-GIB-010/248 — Requirements for Welding and Brazing Procedure and Performance Qualification
-- [Qmsr 21cfr820 (2026)](../../sources/q/qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effective 2026-02-02); eCFR 
 - [Rusu et al. 2019](../../sources/f/fai-in-production-activity_rusu_2019.md) — FAI First Article Inspection in production activity
 - [SAE AS9102C:2023](../../sources/a/as9102c-first-article-inspection_sae_2023.md) — SAE AS9102C:2023 — Aerospace Series — First Article Inspection Requirements
 - [Society of Japanese Aerospace Companies (SJAC) 2023](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md) — SJAC 9102C Kōkū uchū — shokai seihin kensa yōkyū jikō [Aerospace — First article inspection requirements], public-comment draft V3.1
+- [Takanashi 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md) — 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―. 赤門マネジメント・レビュー 15(6):309–330
 - [Wikipedia contributors 2025](../../sources/f/first-article-inspection_wikipedia_2026.md) — First article inspection
 - [Witkin 1976](../../sources/t/transit-vehicle-qa-program-guidelines_witkin_1976.md) — Quality Assurance Program Guidelines for Application to and Use by Manufacturers of Rail/Guideway Vehicles, Buses, Automatic Train Control Systems, and Their Major …
-- [高梨 千賀子 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md) — 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―. 赤門マネジメント・レビュー 15(6):309–330
-- [류지선 et al. 2021](../../sources/i/initial-product-software-qa-weapon-system_yu_2021.md) — 무기체계 최초양산품 소프트웨어 품질보증 프로세스 연구
+- [Yu et al. 2021](../../sources/i/initial-product-software-qa-weapon-system_yu_2021.md) — 무기체계 최초양산품 소프트웨어 품질보증 프로세스 연구
 
 ## Built from
 

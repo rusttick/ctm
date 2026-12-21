@@ -7,8 +7,8 @@ This page compares what the research records for printed certificates, first-art
 
 ## In brief
 
-- Calibration certificates from accredited laboratories must state uncertainty in the unit of the measurand.
-- A Brazilian accreditation rule allows at most two significant digits for the [expanded uncertainty](../../glossary/s.md#standard-uncertainty) and rounds the result to match.
+- [Calibration certificates](../../glossary/c.md#calibration-certificate) from accredited laboratories must state uncertainty in the unit of the [measurand](../../glossary/m.md#measurand).
+- A Brazilian [accreditation](../../glossary/a.md#accreditation) rule allows at most two significant digits for the [expanded uncertainty](../../glossary/s.md#standard-uncertainty) and rounds the result to match.
 - First-article forms and the American measurement-reporting standard have no place for uncertainty.
 - QIF allows a combined uncertainty and a mean error per value, both optional, with no stated [coverage factor](../../glossary/c.md#coverage-factor).
 - STEP and D-SI model uncertainty explicitly after the [GUM](../../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement); D-SI adds [covariance](../../glossary/c.md#covariance) for vectors.
@@ -24,7 +24,7 @@ This page compares what the research records for printed certificates, first-art
   - the expanded uncertainty has at most two significant digits;
   - the result is rounded to the last significant digit of the expanded uncertainty, by the usual rules;
   - a technical committee asked whether a result may show more decimals than the instrument resolution, e.g. 50,1 °C ± 0,05 °C against 50,10 °C ± 0,05 °C.
-- A Chinese medical-device self-test report lists each test instrument with its expanded uncertainty and coverage factor, maximum permissible error, accuracy class and traceability route [NMPA 2021](../../sources/m/medical-device-self-test-report-framework_nmpa_2021.md).
+- A Chinese medical-device self-test report lists each test instrument with its expanded uncertainty and coverage factor, [maximum permissible error](../../glossary/m.md#maximum-permissible-error), accuracy class and traceability route [NMPA 2021](../../sources/m/medical-device-self-test-report-framework_nmpa_2021.md).
 - A US defence report outline asks for calibration status and accuracy of each test instrument, not for the uncertainty of results [DI-NDTI-80809B](../../sources/t/test-inspection-report-did_dod_1997.md).
 
 ## Forms for people
@@ -35,7 +35,7 @@ This page compares what the research records for printed certificates, first-art
 ## QIF
 
 - Measured numbers (MeasuredDecimalType) extend the specified-number type, which already has decimal places and significant figures, with optional `combinedUncertainty` and `meanError` [Ríos et al. 2020](../../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md).
-  - The schema says to give both or neither; measured points carry them per group or per axis [QIF 3.0 schemas](../../sources/q/qif3-results-statistics-schema_dmsc_2018.md).
+  - The [schema](../../glossary/s.md#schema) says to give both or neither; measured points carry them per group or per axis [QIF 3.0 schemas](../../sources/q/qif3-results-statistics-schema_dmsc_2018.md).
   - No coverage factor or confidence level is stated in the type documentation read.
 - Units can be set once for a whole file.
 - QIF adopts GUM definitions, but because uncertainty is optional the review notes that implementations can diverge [Ríos et al. 2020](../../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md).
@@ -48,7 +48,7 @@ This page compares what the research records for printed certificates, first-art
 
 ## D-SI and the calibration certificate
 
-- [D-SI](../../glossary/d.md#d-si) writes any number as value, SI unit in a machine-readable syntax, and optional time [Hutzschenreuter et al. 2020](../../sources/d/dsi-guide_hutzschenreuter_2020.md).
+- [D-SI](../../glossary/d.md#d-si) writes any number as value, SI unit in a [machine-readable](../../glossary/m.md#machine-readable) syntax, and optional time [Hutzschenreuter et al. 2020](../../sources/d/dsi-guide_hutzschenreuter_2020.md).
 - Uncertainty is either an expanded uncertainty (half-width, coverage factor, coverage probability, distribution) or a [coverage interval](../../glossary/c.md#coverage-interval) (standard uncertainty, bounds, probability).
 - Lists of values (vectors, matrices) carry hyper-ellipsoidal coverage regions and covariance matrices for dependent components.
 - Constants, complex quantities and non-SI "hybrid" quantities beside an SI equivalent are also modelled.
@@ -58,8 +58,8 @@ This page compares what the research records for printed certificates, first-art
 
 ## Other formats
 
-- The machining quality submodel mentions uncertainty only for the measuring device's range; no per-result element was found in the text read [IDTA 02049](../../sources/i/idta-02049-quality-control-machining_idta_2025.md).
-- The review also covers [MTConnect](../../glossary/m.md#mtconnect) and [OPC UA](../../glossary/o.md#opc-ua), and an uncertainty ontology for data fusion [Ríos et al. 2020](../../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md).
+- The machining quality [submodel](../../glossary/s.md#submodel) mentions uncertainty only for the measuring device's range; no per-result element was found in the text read [IDTA 02049](../../sources/i/idta-02049-quality-control-machining_idta_2025.md).
+- The review also covers [MTConnect](../../glossary/m.md#mtconnect) and [OPC UA](../../glossary/o.md#opc-ua), and an uncertainty [ontology](../../glossary/o.md#ontology) for [data fusion](../../glossary/d.md#data-fusion) [Ríos et al. 2020](../../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md).
   - It concludes that STEP, QIF, MTConnect and OPC UA need harmonised uncertainty semantics.
 
 ## Side by side
@@ -99,13 +99,13 @@ This page compares what the research records for printed certificates, first-art
 - [ISO 10303-235:2019](../../sources/i/iso-10303-235-engineering-properties_iso_2019.md) — ISO 10303-235:2019 — Industrial automation systems and integration — Product data representation and exchange — Part 235: Application protocol: Engineering properties …
 - [ISO/IEC 17025:2017b](../../sources/i/iso-iec-17025_iso_2017.md) — ISO/IEC 17025:2017 — General requirements for the competence of testing and calibration laboratories
 - [NIST Office of Weights and Measures 2018](../../sources/i/iso17025-78-crosswalk_nist_2018.md) — ISO/IEC 17025 Crosswalk — Reporting the Results (2005 vs 2017)
-- [Nit dicla 021 uncertainty expression calibration](../../sources/n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md) — Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertainty by calibration lab
+- [NIT-DICLA-021](../../sources/n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md) — Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertainty by calibration lab
+- [NMPA 2021](../../sources/m/medical-device-self-test-report-framework_nmpa_2021.md) — 医疗器械注册自检管理规定 (English: Provisions on self-testing for medical device registration), Announcement 2021 No. 126 of 2021-10-21; read copy: public-comment draft …
 - [Nummiluikki et al. 2023](../../sources/d/dcc-industrial-application_nummiluikki_2023.md) — Digital Calibration Certificate in an industrial application
 - [Physikalisch-Technische Bundesanstalt 2019](../../sources/d/dcc-xsd_ptb_2024.md) — DCC — Digital Calibration Certificate XML Schema Definition, version 3.3.0 (dcc.xsd), importing the D-SI schema (https://ptb.de/si/v2.2.1/SI_Format.xsd) and W3C XML …
 - [Ríos et al. 2020](../../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md) — A Review, Focused on Data Transfer Standards, of the Uncertainty Representation in the Digital Twin Context
 - [Scognamiglio 2024](../../sources/t/test-report-requirements-findings_accredia_2024.md) — Rapporto di prova: requisiti e criticità (English: Test report: requirements and critical points)
 - [US Department of Defense 1997](../../sources/t/test-inspection-report-did_dod_1997.md) — DI-NDTI-80809B Data Item Description: Test/Inspection Report
-- [国家药品监督管理局 2021](../../sources/m/medical-device-self-test-report-framework_nmpa_2021.md) — 医疗器械注册自检管理规定 (English: Provisions on self-testing for medical device registration), Announcement 2021 No. 126 of 2021-10-21; read copy: public-comment draft …
 
 ## Built from
 

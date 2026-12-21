@@ -2,7 +2,7 @@
 
 # Topics
 
-The topic folders hold the background to the processing stages: what [first article inspection](../glossary/f.md#first-article-inspection) asks for, how tolerances are written and read, how [uncertainty](../glossary/m.md#measurement-uncertainty) is evaluated, which standards test a CT system, the physics that limits it, the defects it looks for, and the formats and records it produces.
+The topic folders hold the background to the [processing stages](../glossary/p.md#processing-stage): what [first article inspection](../glossary/f.md#first-article-inspection) asks for, how tolerances are written and read, how [uncertainty](../glossary/m.md#measurement-uncertainty) is evaluated, which standards test a CT system, the physics that limits it, the [defects](../glossary/d.md#defect) it looks for, and the formats and records it produces.
 Each folder has an overview page and articles on single subjects; the methods themselves are on the [stage pages](../stages/README.md), and the [Cross-cutting threads](../threads/README.md) follow subjects across both.
 
 ## The twelve folders
@@ -15,23 +15,23 @@ The order runs from what the inspection must deliver, through the measurement an
    15 articles.
 3. [CAD and PMI inputs](cad-and-pmi-inputs/README.md) — how the nominal part and its requirements arrive: STEP, QIF, meshes, drawings, characteristic lists.
    16 articles.
-4. [Measurement uncertainty and conformity](uncertainty-and-conformity/README.md) — the GUM suite, task-specific uncertainty, traceability and the rules for accepting a part.
+4. [Measurement uncertainty and conformity](uncertainty-and-conformity/README.md) — the GUM suite, [task-specific uncertainty](../glossary/t.md#task-specific-uncertainty), traceability and the rules for accepting a part.
    14 articles.
-5. [CT standards and performance verification](ct-standards-and-verification/README.md) — acceptance tests, task-specific uncertainty for CT, comparisons between laboratories and NDT standards.
+5. [CT standards and performance verification](ct-standards-and-verification/README.md) — [acceptance tests](../glossary/a.md#acceptance-test), task-specific uncertainty for CT, comparisons between laboratories and NDT standards.
    15 articles.
 6. [Reference objects and calibration artefacts](reference-objects/README.md) — the calibrated objects scanned to test, calibrate or correct a CT system, and their materials and stability.
    14 articles.
-7. [X-ray physics and material limits](xray-physics-and-material-limits/README.md) — attenuation, [beam hardening](../glossary/b.md#beam-hardening), [scatter](../glossary/s.md#scatter), noise, focal spot and detectors, and where measurement stops.
+7. [X-ray physics and material limits](xray-physics-and-material-limits/README.md) — attenuation, [beam hardening](../glossary/b.md#beam-hardening), [scatter](../glossary/s.md#scatter), noise, [focal spot](../glossary/f.md#focal-spot) and detectors, and where measurement stops.
    15 articles.
 8. [Defects by material and process](defects-by-material-and-process/README.md) — defect taxonomies and acceptance documents, process by process.
    17 articles.
-9. [CT data formats and metadata](ct-data-formats/README.md) — how projections and volumes are stored, with geometry, voxel size and grey-value scaling.
+9. [CT data formats and metadata](ct-data-formats/README.md) — how projections and volumes are stored, with geometry, [voxel size](../glossary/v.md#voxel-size) and grey-value scaling.
    12 articles.
 10. [Report and output formats](report-formats/README.md) — first article forms, QIF results, laboratory reports, certificates and record rules.
     13 articles.
 11. [Digital quality infrastructure](digital-quality-infrastructure/README.md) — [digital calibration certificates](../glossary/d.md#digital-calibration-certificate), units for machines, identifiers, conformity statements and signatures.
     14 articles.
-12. [Reproducibility and archival](reproducibility-and-archival/README.md) — what "reproducible" means, why results drift between machines, provenance, and keeping records readable and credible.
+12. [Reproducibility and archival](reproducibility-and-archival/README.md) — what "reproducible" means, why results drift between machines, [provenance](../glossary/p.md#provenance), and keeping records readable and credible.
     18 articles.
 
 ## Where to start

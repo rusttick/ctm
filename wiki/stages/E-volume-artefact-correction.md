@@ -3,7 +3,7 @@
 # Volume artefact correction (stage E)
 
 Volume artefact correction removes errors in a CT volume that come from the physics of the scan rather than from the part: beam hardening, metal streaks, rings and cone-beam artefacts.
-These errors bend [grey values](../glossary/g.md#grey-value) and shift edges, so they move measured dimensions; most corrections the research found need the projections, not only the finished volume.
+These errors bend [grey values](../glossary/g.md#grey-value) and shift edges, so they move measured dimensions; most corrections the research found need the [projections](../glossary/p.md#projection), not only the finished volume.
 
 Previous: [stage D (reconstruction)](D-reconstruction.md) · Next: [stage F (noise and resolution)](F-noise-and-resolution.md) · Works on: [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md) (as the stage map tags it); most methods found also need [D0 (raw projections)](../data-levels/D0-raw-projections.md) or [D1 (corrected projections)](../data-levels/D1-corrected-projections.md)
 
@@ -47,15 +47,15 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 - Projection-based reduction for plastic parts with metal inlays [Amirkhanov et al. 2011](../sources/p/projection-based-metal-artifact-reduction-industrial-xct_amirkhanov_2011.md):
   - Metal segmented in a first reconstruction is [forward-projected](../glossary/f.md#forward-projection); the resulting [metal trace](../glossary/m.md#metal-trace) is filled by interpolation in each projection.
   - A metal-free volume is reconstructed with [FDK](../glossary/f.md#fdk-algorithm) and the metal is put back. Streaks fell visibly (qualitative); no dimensional figures were recorded.
-  - Segmentation needs user input; large voids lose data inside and near the metal.
+  - [Segmentation](../glossary/s.md#segmentation) needs user input; large voids lose data inside and near the metal.
 - Learned extraction from the volume alone, on medical data [Park et al. 2017](../sources/n/nonlinear-decomposition-ct-metal-artifact-reduction_park_2017.md):
   - In a water-like background the artefact is close to the image of the metal alone; a [U-Net](../glossary/u.md#u-net)-type network learns it from metal-only simulations and it is subtracted.
   - On four pelvis test images the normalised deviation was 13.6–16.9 against 46.7–65.8 uncorrected (the paper's units).
   - The network is trained per metal geometry and needs the metal mask.
-- In metal–polymer assemblies, relative transmission I/I0 indicated expected quality [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md).
+- In metal–polymer assemblies, [relative transmission](../glossary/r.md#relative-transmission) I/I0 indicated expected quality [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md).
   - At I/I0 about 0.16, polymer features deviated up to about 3 times more than with about 33 % more transmission.
   - Steel gave more noise than aluminium at equal I/I0, which the authors attribute to [scatter](../glossary/s.md#scatter).
-- Steel covering plates on a polymer base caused strong noise and artefacts; lower-density polymers and form measurands suffered most [Gallardo et al. 2024](../sources/m/metal-polymer-material-density-xct_gallardo_2024.md).
+- Steel covering plates on a polymer base caused strong noise and artefacts; lower-density polymers and form [measurands](../glossary/m.md#measurand) suffered most [Gallardo et al. 2024](../sources/m/metal-polymer-material-density-xct_gallardo_2024.md).
 
 ### Rings on the volume
 
@@ -113,7 +113,7 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 - No open composition or attenuation data for several engineering materials (see the sub-page).
 - Not read (walled, mostly NDT.net): industrial metal artefact reduction with prior images (Zemek 2022) and multi-position fusion (Herl); learned scatter and beam-hardening correction (Pauwels).
 - Also not read: the wavelet-FFT ring paper (Münch 2009); orientation planning by the Tuy condition (Ametova 2017); Chinese-language industrial artefact reviews.
-- Language sweeps beyond one Chinese query were not run, and the subject is not saturated.
+- [Language sweeps](../glossary/l.md#language-sweep) beyond one Chinese query were not run, and the subject is not saturated.
 
 ## See also
 

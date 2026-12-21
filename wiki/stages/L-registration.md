@@ -11,8 +11,8 @@ Previous: [stage K (surface representation)](K-surface-representation.md) · Nex
 
 - Most registration methods work on points or surfaces and come from robotics and computer graphics; almost none was written for CT.
 - Local methods ([iterative closest point](../glossary/i.md#iterative-closest-point), ICP, and its variants) need a rough start; [global methods](../glossary/g.md#global-registration) find the alignment without one.
-- CT-specific sources register a CAD model to the grey-value volume, to the raw projections, or to a surface extracted from the volume.
-- Datum alignment is covered only by planar datum fits from one national metrology institute; no open source compares it with [best-fit alignment](../glossary/b.md#best-fit-alignment) on CT data.
+- CT-specific sources register a CAD model to the grey-value volume, to the raw [projections](../glossary/p.md#projection), or to a surface extracted from the volume.
+- Datum alignment is covered only by planar datum fits from one [national metrology institute](../glossary/n.md#national-metrology-institute); no open source compares it with [best-fit alignment](../glossary/b.md#best-fit-alignment) on CT data.
 - The uncertainty of a registration can be estimated as a [covariance](../glossary/c.md#covariance), but no source carries it into CT dimensional results.
 - Open code exists for many point-based and volume-based methods; none was found for datum or [reference point system](../glossary/r.md#reference-point-system) alignment.
 
@@ -45,7 +45,7 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 - At [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), for turned parts: the rotation axis is found from ellipses fitted per slice, and the voxelised CAD model is then shifted to maximise overlap [Ogonowski et al. 2026](../sources/c/cad-to-ct-registration-cylinders-ellipse-axis_ogonowski_2026.md).
   - [RANSAC](../glossary/r.md#ransac) removes wrong ellipse centres; a principal component fit through the centres gives the axis.
   - The authors argue that intensity metrics fail on uncalibrated grey values, and that ICP needs a thresholded surface with its edge shifts.
-  - Simulated scans: tilt and orientation errors below 0.1° and sub-voxel translation.
+  - Simulated scans: tilt and orientation errors below 0.1° and [sub-voxel](../glossary/s.md#sub-voxel) translation.
   - Real scans of ionisation chambers at about 0.1 mm voxels: interior volume +0.04 % (standard deviation 0.17 %) against a [coordinate measuring machine](../glossary/c.md#coordinate-measuring-machine).
 - At D2, non-rigid: a VoxelMorph-type network maps a voxelised CAD model onto the CT volume of metal lattice structures from laser powder-bed fusion [Chand et al. 2025](../sources/d/dl-3d-volume-correlation-am-xct_chand_2025.md).
   - Training was unsupervised, on pairs from the same structure family; volumes were binarised; voxels of about 10 µm or finer.
@@ -72,15 +72,15 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 
 ### Datum and best-fit alignment
 
-- Constrained least-squares fits of datum planes, the standards that define datums, and the missing comparisons are on [Datum and best-fit alignment](datum-and-best-fit-alignment.md).
+- Constrained [least-squares fits](../glossary/l.md#least-squares-fit) of datum planes, the standards that define datums, and the missing comparisons are on [Datum and best-fit alignment](datum-and-best-fit-alignment.md).
 
 ## Open-source tools
 
 - Points and meshes: [PCL](../software/pcl.md) (BSD-3-Clause), [Open3D](../software/open3d.md) (MIT), [TEASER++](../software/teaser.md) (MIT; asks for a citation), [probreg](../software/probreg.md) (MIT), [KISS-ICP](../software/kiss-icp.md) (MIT), [small\_gicp](../software/small_gicp.md) (MIT; bundled parts under their own licences).
-- Small registration helpers and graphical programs: [libigl](../software/libigl.md) (MPL-2.0, copyleft part GPL-3.0), [trimesh](../software/trimesh.md) (MIT), [CloudCompare](../software/cloudcompare.md) (GPL version 2 or later), [VCGlib and MeshLab](../software/vcglib-and-meshlab.md) and [PyMeshLab](../software/pymeshlab.md) (GPL-3.0).
+- Small registration helpers and graphical programs: [libigl](../software/libigl.md) (MPL-2.0, [copyleft](../glossary/c.md#copyleft) part GPL-3.0), [trimesh](../software/trimesh.md) (MIT), [CloudCompare](../software/cloudcompare.md) (GPL version 2 or later), [VCGlib and MeshLab](../software/vcglib-and-meshlab.md) and [PyMeshLab](../software/pymeshlab.md) (GPL-3.0).
 - Volumes: [ITK](../software/itk.md) and [SimpleITK](../software/simpleitk.md) (Apache-2.0), [elastix](../software/elastix.md) (Apache-2.0), [ANTs](../software/ants.md) (Apache-2.0), [VoxelMorph](../software/voxelmorph.md) (Apache-2.0; pretrained-weight licences not read).
-- [SPAM](../software/spam.md) (volume correlation): GPL-3.0-or-later on PyPI, CC-BY-4.0 on the archived release; its source repository was not read.
-- [scan2cad-deviation](../software/scan2cad-deviation.md) aligns a point cloud to a CAD mesh but has no licence (all rights reserved).
+- [SPAM](../software/spam.md) (volume [correlation](../glossary/c.md#correlation)): GPL-3.0-or-later on PyPI, CC-BY-4.0 on the archived release; its source repository was not read.
+- [scan2cad-deviation](../software/scan2cad-deviation.md) aligns a [point cloud](../glossary/p.md#point-cloud) to a CAD mesh but has no licence (all rights reserved).
 - Author code named in papers, licence not checked: Go-ICP; code for the ICP covariance paper; ec-clem for fiducial registration error.
 - No open code was found for datum or reference-point alignment, ISO 5459 association, CAD registration to projections, or alignment to a CAD-derived volume.
 
@@ -94,7 +94,7 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 ## Gaps and open questions
 
 - ISO 5459 association against the ASME constrained least-squares default on CT points; reference-point and "3-2-1" alignment on CT data: no source.
-- How the "pre-knowledge" and CAD qualifiers of the draft acceptance test [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md) interact with CAD-based alignment is open.
+- How the "pre-knowledge" and CAD qualifiers of the draft [acceptance test](../glossary/a.md#acceptance-test) [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md) interact with CAD-based alignment is open.
 - Registration uncertainty carried into dimensions; registration on post-processed or 8-bit volumes; non-rigid or thermal change between scans: no source.
 - Not covered by the research: robust ICP variants such as sparse or trimmed ICP, normal distributions transform registration, and German and Chinese literature.
 - Most CT-specific papers were blocked; registration coverage is not saturated.

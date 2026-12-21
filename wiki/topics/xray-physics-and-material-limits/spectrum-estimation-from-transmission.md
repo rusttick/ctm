@@ -11,12 +11,12 @@ It can be computed from tube and filter settings, fitted to transmission measure
 - Recovering it directly from transmission data is an ill-conditioned inverse problem: small errors in the data give large errors in the spectrum.
 - The sources reduce the unknowns: a smooth curve with eight parameters, a mix of a few model spectra, or a physical model with a handful of unknowns.
 - Known settings such as voltage and filter can enter directly, so one calibration covers later setting changes.
-- Stated accuracies: within 5 % on a held-out material; mean energy within 0.5 keV; filter and scintillator materials identified in over 93 % of simulated cases.
+- Stated accuracies: within 5 % on a held-out material; mean energy within 0.5 keV; filter and [scintillator](../../glossary/s.md#scintillator) materials identified in over 93 % of simulated cases.
 - One simulation sets the accuracy needed: transmission known to about ±0.8×10⁻³ and sheet thickness to about ±1 µm for a ±2.5 % corrected reconstruction.
 
 ## Why the effective spectrum matters
 
-- Polychromatic transmission is −ln(I/I0) = −ln ∫ W(E) exp(−μ(E)t) dE, where W(E) is the tube spectrum S(E) times the detector's quantum detection efficiency η(E) [Lifton & Malcolm 2021](../../sources/x/xray-spectrum-qde-bezier-estimation_lifton_2021.md).
+- [Polychromatic](../../glossary/p.md#polychromatic) transmission is −ln(I/I0) = −ln ∫ W(E) exp(−μ(E)t) dE, where W(E) is the tube spectrum S(E) times the detector's quantum detection efficiency η(E) [Lifton & Malcolm 2021](../../sources/x/xray-spectrum-qde-bezier-estimation_lifton_2021.md).
 - For a scintillator of thickness t_d a simple model is η(E) = 1 − exp(−μ_d(E)·t_d) [Lifton & Malcolm 2021](../../sources/x/xray-spectrum-qde-bezier-estimation_lifton_2021.md).
 - The effective spectrum of source, filters and detector is needed for quantitative reconstruction [Li et al. 2025](../../sources/x/xcal-model-based-spectral-calibration_li_2025.md).
 - Measuring the spectrum directly with an energy-resolving detector at CT flux is limited by [pile-up](../../glossary/p.md#pile-up) [Zhao et al. 2015b](../../sources/s/spectrum-estimation-indirect-transmission_zhao_2015.md).
@@ -35,13 +35,13 @@ It can be computed from tube and filter settings, fitted to transmission measure
 
 - W(E) is written as a rational Bézier curve with 6 control points and 8 free parameters, fitted to attenuation through known thicknesses of two materials [Lifton & Malcolm 2021](../../sources/x/xray-spectrum-qde-bezier-estimation_lifton_2021.md).
 - Measured and predicted attenuation agreed within 5 % for aluminium, steel and a held-out titanium.
-- Used for beam-hardening correction of an aluminium part, it removed [cupping](../../glossary/c.md#cupping) and raised the [contrast-to-noise ratio](../../glossary/c.md#contrast-to-noise-ratio) from 6.8 to 9.6.
+- Used for [beam-hardening correction](../../glossary/b.md#beam-hardening-correction) of an aluminium part, it removed [cupping](../../glossary/c.md#cupping) and raised the [contrast-to-noise ratio](../../glossary/c.md#contrast-to-noise-ratio) from 6.8 to 9.6.
 - The object's composition must be known.
 
 ### A mixture of model spectra
 
-- The spectrum is a weighted sum of a few simulated tungsten spectra with different aluminium filtration; the weights are fitted to ordinary projections of a phantom of known materials [Zhao et al. 2015b](../../sources/s/spectrum-estimation-indirect-transmission_zhao_2015.md).
-- Path lengths come from a segmented first reconstruction, so no dedicated step wedge is needed.
+- The spectrum is a weighted sum of a few simulated tungsten spectra with different aluminium filtration; the weights are fitted to ordinary [projections](../../glossary/p.md#projection) of a [phantom](../../glossary/p.md#phantom) of known materials [Zhao et al. 2015b](../../sources/s/spectrum-estimation-indirect-transmission_zhao_2015.md).
+- Path lengths come from a segmented first reconstruction, so no dedicated [step wedge](../../glossary/s.md#step-wedge) is needed.
 - Mean energy differed by under 0.5 keV from the reference in simulation and experiment, in a medical cone-beam setting at 70 kV.
 - The detector response is folded into the estimate; no measured ground-truth spectrum was available.
 
@@ -63,7 +63,7 @@ It can be computed from tube and filter settings, fitted to transmission measure
 - To keep the corrected reconstruction within ±2.5 %, the spectrum error had to stay below about 5 %. That required, one error source at a time:
   - transmission-fraction uncertainty better than about ±0.8×10⁻³;
   - sheet-thickness uncertainty better than about ±1 µm.
-- Combined errors would tighten these limits; scatter was left out.
+- Combined errors would tighten these limits; [scatter](../../glossary/s.md#scatter) was left out.
 - The step-wedge procedure follows earlier work by Lifton and co-authors, whose thesis on scatter and beam hardening could not be read [Lifton 2015](../../sources/s/scatter-beam-hardening-ct-metrology_lifton_2015.md).
 
 ## Spectrum and filter metadata

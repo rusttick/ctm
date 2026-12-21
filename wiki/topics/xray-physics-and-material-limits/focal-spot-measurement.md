@@ -3,7 +3,7 @@
 # Measuring the focal spot
 
 The [focal spot](../../glossary/f.md#focal-spot)'s size and shape are measured by imaging a small hole, an edge, a line pattern or a sphere at high magnification and working back from the blur.
-Older standards cover spots down to a few micrometres; newer drafts, a European project and national metrology institutes extend this to sub-micrometre spots and to the megavolt sources of [linear accelerators](../../glossary/l.md#linear-accelerator).
+Older standards cover spots down to a few micrometres; newer drafts, a European project and [national metrology institutes](../../glossary/n.md#national-metrology-institute) extend this to sub-micrometre spots and to the megavolt sources of [linear accelerators](../../glossary/l.md#linear-accelerator).
 
 ## In brief
 
@@ -40,11 +40,11 @@ Older standards cover spots down to a few micrometres; newer drafts, a European 
 - A European project, NanoXSpot, submitted draft standards in 2022 for spots from 100 nm to 10 mm [Ewert et al. 2022b](../../sources/f/focal-spot-standard-drafts-nanoxspot_ewert_2022.md):
   - EN 12543-4 rewritten for 1 µm–10 mm using hole or disc images;
   - a new line-group method for 0.1–100 µm, with a "user" reading at 20 % dip and a "manufacturer" fit of the line profile;
-  - a new reconstruction of the 2D spot by filtered back projection of hole-edge profiles, 0.3–100 µm, as an alternative to pinholes;
+  - a new reconstruction of the 2D spot by filtered back [projection](../../glossary/p.md#projection) of hole-edge profiles, 0.3–100 µm, as an alternative to pinholes;
   - spot classes FS 24 to FS 34 for nominal sizes from 20 µm down to 2 µm; the larger of the horizontal and vertical sizes is reported.
 - The detector's unsharpness is removed with a correction of the form s = M/(M−1)·√(iU² − (2·iSRb/M)²), with iSRb the detector's [basic spatial resolution](../../glossary/b.md#basic-spatial-resolution) [Ewert et al. 2022b](../../sources/f/focal-spot-standard-drafts-nanoxspot_ewert_2022.md) [Costin & Touron 2022](../../sources/f/focal-spot-characterisation-micro-nano-en12543_costin_2022.md).
 - The project's test target carries gold structures on thin silicon: line groups of 3–12 µm in 8 orientations, star patterns and holes of 10 µm–1 mm [Costin & Touron 2022](../../sources/f/focal-spot-characterisation-micro-nano-en12543_costin_2022.md).
-  - Target imperfections changed results by under 5 %, except at extremes and for 0.5 µm sources outside the recommended pixel size and magnification.
+  - Target [imperfections](../../glossary/i.md#imperfection) changed results by under 5 %, except at extremes and for 0.5 µm sources outside the recommended pixel size and magnification.
   - Five evaluation methods were implemented in an analysis tool (NxS Tool) and validated on simulated images; uncertainties were still in progress.
 - The 2D spot can also be reconstructed from the direction-dependent edge blur of a pinhole image or the stripe blur of a [Siemens star](../../glossary/s.md#siemens-star) image [Ewert et al. 2021](../../sources/f/focal-spot-structured-targets_ewert_2021.md).
   - Example: a 1.2 µm spot reconstructed from a 240 µm Siemens star image.
@@ -62,7 +62,7 @@ Older standards cover spots down to a few micrometres; newer drafts, a European 
 ### One image of a sphere
 
 - The 2D spot shape of a micro-focus tube was estimated from one radiograph of a 1 mm tungsten sphere at magnification about 70 [Leblanc et al. 2026](../../sources/f/focal-spot-shape-tungsten-sphere_leblanc_2026.md):
-  - a sharp simulated image from the open simulator [gVXR](../../software/gvxr.md) is compared with the measured one, and the spot is recovered by deconvolution on small edge regions;
+  - a sharp simulated image from the open simulator [gVXR](../../software/gvxr.md) is compared with the measured one, and the spot is recovered by [deconvolution](../../glossary/d.md#deconvolution) on small edge regions;
   - magnification was recovered within about 1 %; the spot is assumed constant over the image.
 
 ### Edge fits

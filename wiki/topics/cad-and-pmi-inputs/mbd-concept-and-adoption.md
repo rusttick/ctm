@@ -20,7 +20,7 @@ For automated inspection this matters because software can read a model; this pa
 - A survey paper lists the content an MBD must carry [Ruemler et al. 2017](../../sources/p/promoting-mbd-complete-definition_ruemler_2016.md):
   - geometry, GD&T and functional tolerances and annotations (FT&A), base coordinate systems, flag notes;
   - material, surface finish, weight, general notes;
-  - product metadata: part number, bill of materials, version, change history.
+  - product [metadata](../../glossary/m.md#metadata): part number, bill of materials, version, change history.
 - The same paper notes that ASME Y14.41 and ISO 16792 say how to annotate a model, but not what minimum information it must contain.
 - A NIST contractor report breaks an MBD into product geometry, annotations, coordinate systems, [supplemental geometry](../../glossary/s.md#supplemental-geometry) and [saved views](../../glossary/s.md#saved-view) [Cheney & Fischer 2015c](../../sources/p/pmi-modeling-capability-ctc-verification_cheney_2015.md); the parts are described on [Semantic and presentation PMI](semantic-and-presentation-pmi.md).
 - The NIST pilot uses the wider term [model-based enterprise](../../glossary/m.md#model-based-enterprise) (MBE) and links it to the [digital thread](../../glossary/d.md#digital-thread) that carries model data from design to inspection [Hedberg et al. 2016b](../../sources/t/testing-digital-thread_hedberg_2016.md).
@@ -56,7 +56,7 @@ For automated inspection this matters because software can read a model; this pa
 - The NIST pilot compared drawing-based and model-based flows through design annotation, machining and CMM inspection of three prismatic parts [Hedberg et al. 2016b](../../sources/t/testing-digital-thread_hedberg_2016.md):
   - total cycle time fell by 74.8 % on average (60.3 h against 15.2 h);
   - the drawing-based supplier raised 12 interpretation questions, the model-based supplier none;
-  - a depth callout left out of both definitions gave a nonconforming through-hole only in the drawing-based path, because the model path had the modelled geometry plus a default profile tolerance note;
+  - a depth callout left out of both definitions gave a nonconforming through-hole only in the drawing-based path, because the model path had the modelled geometry plus a default [profile tolerance](../../glossary/p.md#profile-tolerance) note;
   - stated limits: AP242 was not yet published, only three parts, possible observation bias, and drawing-based inspection reused the supplier's rebuilt model.
 - An Austrian case study with about fifty 3D masters reports that PMI took about 30 % less time than drawing creation, and that all drawing information could be carried as PMI [Agovic et al. 2022](../../sources/d/drawingless-manufacturing-implementation_agovic_2022.md).
   - It raises authoring questions: which dimensions to show when viewers can measure the model, how to place PMI in a structured way, and whether to remove design history before data go to suppliers.

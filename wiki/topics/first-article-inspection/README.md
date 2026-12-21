@@ -12,20 +12,20 @@ It is the gate this project's CT pipeline is meant to serve, so its rules on rec
 - Its aerospace report has three forms; every characteristic gets a number and a result in drawing units.
 - Automotive [production part approval](../../glossary/p.md#production-part-approval-process) adds process evidence and capability at production rate, checked per [cavity](../../glossary/c.md#cavity), tool and line.
 - Medical, packaging, additive and nuclear practice validate processes or dedicate items instead of inspecting a first article.
-- Civil-aviation authorities run conformity inspections; US procurement makes first article approval a contract gate.
+- Civil-aviation authorities run [conformity inspections](../../glossary/c.md#conformity-inspection); US procurement makes first article approval a contract gate.
 - Several countries gate series production by commission tests of the first lot; many national texts were not readable.
-- The rules say little about measurement uncertainty, and nothing settles whether volumetric reports such as CT are accepted.
+- The rules say little about [measurement uncertainty](../../glossary/m.md#measurement-uncertainty), and nothing settles whether volumetric reports such as CT are accepted.
 
 ## Pages
 
 - [What first article inspection is](fai-definition-and-scope.md) — what FAI is and is not, across sectors, and where it sits in quality-management standards.
 - [When first article inspection is required](fai-triggers-and-repeats.md) — first manufacture, change triggers, full or partial repeats, exemptions and waivers.
-- [Steps of a first article inspection](fai-process-steps.md) — planning, readiness reviews, making and evaluating the first article, nonconformances, approval.
+- [Steps of a first article inspection](fai-process-steps.md) — planning, readiness reviews, making and evaluating the first article, [nonconformances](../../glossary/n.md#nonconformance), approval.
 - [First article records and reports](fai-records-and-reports.md) — the aerospace forms, automotive packages, government reports, national records, retention.
 - [Measuring and recording results in first article inspection](fai-measurement-and-results.md) — values or pass/fail, repeated features, automated results, method capability, fixtures, CT and scanning.
 - [Per-cavity, per-tool and per-site practice](fai-per-cavity-tool-and-site.md) — per part number, cavity, tool, machine and site, with the sample sizes stated.
 - [Production part approval and initial-sample approval](production-part-approval.md) — PPAP and German initial-sample approval, and their use outside automotive.
-- [Process validation and qualification](process-validation-and-qualification.md) — installation, operational and performance qualification, revalidation, frozen processes.
+- [Process validation and qualification](process-validation-and-qualification.md) — [installation, operational and performance qualification](../../glossary/i.md#installation-operational-and-performance-qualification), revalidation, frozen processes.
 - [First article equivalents across sectors](fai-sector-equivalents.md) — nuclear, space, rail, marine, energy, electronics, castings and defence quality systems.
 - [Authority conformity inspection and government first article testing](authority-and-government-first-article.md) — civil-aviation conformity inspection and US government first article testing.
 - [Digital and model-based first article inspection](model-based-fai.md) — characteristics in digital models and the US defence pilot for model-based FAI data.
@@ -33,11 +33,11 @@ It is the gate this project's CT pipeline is meant to serve, so its rules on rec
 
 ## How this bears on the pipeline
 
-- [stage S (results data model)](../../stages/S-results-data-model.md) — the record a CT result feeds: the forms, their required fields, characteristic numbering, attachments and retention periods.
+- [stage S (results data model)](../../stages/S-results-data-model.md) — the record a CT result feeds: the forms, their required fields, characteristic numbering, attachments and [retention periods](../../glossary/r.md#retention-period).
 - [stage N (dimensional evaluation)](../../stages/N-dimensional-evaluation.md) — each numbered characteristic needs its own result, as a value in drawing units to the tolerance's decimals, with repeated features handled by stated rules.
-- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — the first-article forms have no field for uncertainty, while method rules speak of accuracy ratios or uncertainty against the tolerance.
+- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — the first-article forms have no field for uncertainty, while method rules speak of [accuracy ratios](../../glossary/a.md#accuracy-ratio) or uncertainty against the tolerance.
 - [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — additive-manufacturing guidance names CT among acceptance methods, and castings approval includes internal soundness.
-- [stage R (calibration and verification workflows)](../../stages/R-calibration-and-verification.md) — measuring equipment must be calibrated and capable for each characteristic; master samples validate checking fixtures.
+- [stage R (calibration and verification workflows)](../../stages/R-calibration-and-verification.md) — measuring equipment must be calibrated and capable for each characteristic; [master samples](../../glossary/m.md#master-sample) validate checking fixtures.
 - [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md) — an FAI decides on every characteristic of a part at once.
 
 ## Open questions across the subject

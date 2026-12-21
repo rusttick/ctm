@@ -26,7 +26,7 @@ Koltsova, I. A.; Kadolich, Zh. V. (2023). 3D-модель первоисточн
 - **Concepts:** безчертежная технология (drawingless technology), электронная геометрическая модель (electronic geometric model), атрибуты (attributes), 3D-аннотации, ассоциативность (associativity), нормоконтроль (standards compliance check, ГОСТ 2.111), достаточность аннотаций (annotation sufficiency), ЭСИ (electronic product structure)
 - **Inputs and outputs:** description of practice (no data)
 - **Stated limitations:** company-level practice; no quantitative results
-- **Follow up:** ГОСТ 2.056-2021 (electronic model of a part); ГОСТ 2.111 (нормоконтроль); ГОСТ 2.503 (changes); [ГОСТ 2.052-2021](../g/gost-2-052-electronic-product-model_rst_2021.md)
+- **Follow up:** ГОСТ 2.056-2021 (electronic model of a part); ГОСТ 2.111 (нормоконтроль); ГОСТ 2.503 (changes); [GOST 2.052-2021](../g/gost-2-052-electronic-product-model_rst_2021.md)
 
 ## Named in the research record
 

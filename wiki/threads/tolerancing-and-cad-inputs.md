@@ -9,7 +9,7 @@ This page follows those requirements from the drawing or model, through the file
 
 - Two international systems dominate, ISO [geometrical product specifications](../glossary/g.md#geometrical-product-specifications) (GPS) and ASME [geometric dimensioning and tolerancing](../glossary/g.md#geometric-dimensioning-and-tolerancing) (GD&T); national, legacy and process-specific dialects sit beside them, and nearly all texts are paywalled.
 - Identical callouts in ISO and ASME can define different [measurands](../glossary/m.md#measurand), and ISO GPS leaves several defaults open.
-- Semantic [PMI](../glossary/p.md#pmi) in STEP AP242 and the [QIF](../glossary/q.md#qif) model and plan are the machine-readable inputs; one test found 47 % of PMI usable after import into one inspection program.
+- Semantic [PMI](../glossary/p.md#pmi) in STEP AP242 and the [QIF](../glossary/q.md#qif) model and plan are the [machine-readable](../glossary/m.md#machine-readable) inputs; one test found 47 % of PMI usable after import into one inspection program.
 - Drawings, meshes and characteristic lists are inputs too; drawing readers exist as research methods, but none links what it reads to a CAD feature.
 - Open code reads STEP and QIF; no open code evaluates a GD&T zone or builds a [datum](../glossary/d.md#datum) system on measured points.
 - The research documents the input routes; comparing them, as the project asks, is left to the design phase.
@@ -22,8 +22,8 @@ This page follows those requirements from the drawing or model, through the file
 - ISO GPS concepts and rules: the operation model [ISO 17450-1:2011](../sources/i/iso-17450-1-model-specification-verification_iso_2011.md), general specifications [ISO 22081:2021](../sources/i/iso-22081-general-geometrical-size-specifications_iso_2021.md), population specifications [ISO 18391:2016](../sources/i/iso-18391-population-specification_iso_2016.md).
 - ASME: [ASME Y14.5-2018](../sources/a/asme-y14-5-dimensioning-tolerancing_asme_2018.md) with its mathematical companion [ASME Y14.5.1-2019](../sources/a/asme-y14-5-1-mathematical-definition_asme_2019.md); older drawings follow [ASME Y14.5-2009](../sources/a/asme-y14-5-dimensioning-tolerancing_asme_2009.md) or [ASME Y14.5M-1994](../sources/a/asme-y14-5m-dimensioning-tolerancing_asme_1994.md).
 - Process-specific: castings [ISO 8062-3:2023](../sources/i/iso-8062-3-castings-general-tolerances_iso_2023.md); castings, forgings and moulded parts in the US [ASME Y14.8-2022](../sources/a/asme-y14-8-castings-forgings-molded-parts_asme_2022.md).
-- National: China [GB/T 1182-2018](../sources/g/gbt-1182-geometrical-tolerancing_sac_2018.md), Russia [GOST r 53442 geometrical tolerances (2015)](../sources/g/gost-r-53442-geometrical-tolerances_rst_2015.md) [GOST r 2 308 form location tolerances (2023)](../sources/g/gost-r-2-308-form-location-tolerances_rst_2023.md), Japan [JIS B 0021:1998](../sources/j/jis-b-0021-geometrical-tolerancing_jisc_1998.md) (unverified), Korea [KS A ISO 1101](../sources/k/ks-a-iso-1101-geometrical-tolerancing_kats_2021.md).
-- National, continued: Germany [DIN 2769:2023](../sources/d/din-2769-general-tolerances_din_2023.md), the UK [BS 8888:2020](../sources/b/bs-8888-tpd-specification_bsi_2020.md); legacy Soviet [ГОСТ 24642-81](../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md) and Polish [PN-78/M-02137](../sources/p/pn-78-m-02137-form-location-tolerances_pkn_1978.md) standards.
+- National: China [GB/T 1182-2018](../sources/g/gbt-1182-geometrical-tolerancing_sac_2018.md), Russia [GOST R 53442-2015](../sources/g/gost-r-53442-geometrical-tolerances_rst_2015.md) [GOST R 2.308-2023](../sources/g/gost-r-2-308-form-location-tolerances_rst_2023.md), Japan [JIS B 0021:1998](../sources/j/jis-b-0021-geometrical-tolerancing_jisc_1998.md) (unverified), Korea [KS A ISO 1101](../sources/k/ks-a-iso-1101-geometrical-tolerancing_kats_2021.md).
+- National, continued: Germany [DIN 2769:2023](../sources/d/din-2769-general-tolerances_din_2023.md), the UK [BS 8888:2020](../sources/b/bs-8888-tpd-specification_bsi_2020.md); legacy Soviet [GOST 24642-81](../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md) and Polish [PN-78/M-02137](../sources/p/pn-78-m-02137-form-location-tolerances_pkn_1978.md) standards.
 - Surface texture: profile [ISO 21920-1:2021](../sources/i/iso-21920-1-surface-texture-indication_iso_2021.md) and areal [ISO 25178-1:2016](../sources/i/iso-25178-1-areal-surface-texture-indication_iso_2016.md) indications.
 
 How ISO and ASME define the measurand differently is on [Differences between ISO GPS and ASME Y14.5](../topics/tolerancing-gdt-gps/iso-asme-differences.md) [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md); what a tolerance asks to be measured is on [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md) [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md).
@@ -41,7 +41,7 @@ The national dialects are on [National dialects: Japan, China and Korea](../topi
 - [DMIS](../glossary/d.md#dmis) programs [DMIS 5.3](../sources/d/dmis-5-3_dmsc_2016.md), behind a registration wall, and characteristic lists; see [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md).
 - Authoring practice for annotated models: [ISO 16792](../sources/i/iso-16792_iso_2021.md), [ASME Y14.41](../sources/a/asme-y14-41_asme_2019.md), China [GB/T 46849](../sources/g/gbt-46849-mbd-requirements_sac_2025.md), Japan [JIS B 0060](../sources/j/jis-b0060-dtpd-series_jsa_2015.md). See [Standards for authoring and delivering model-based definitions](../topics/cad-and-pmi-inputs/mbd-practice-standards.md) and [National practice for model-based definition](../topics/cad-and-pmi-inputs/national-mbd-practice.md).
 
-PMI is lost in exchange: one study measured 47 % of PMI transferred and evaluable [Ronďoš 2023](../sources/d/drawingless-documentation-engineering_rondos_2023.md); errors in semantic representation have been sorted with an ontology [Chen et al. 2024](../sources/p/pmi-semantic-representation-errors-ontology_chen_2024.md).
+PMI is lost in exchange: one study measured 47 % of PMI transferred and evaluable [Ronďoš 2023](../sources/d/drawingless-documentation-engineering_rondos_2023.md); errors in semantic representation have been sorted with an [ontology](../glossary/o.md#ontology) [Chen et al. 2024](../sources/p/pmi-semantic-representation-errors-ontology_chen_2024.md).
 See [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-inputs/pmi-conformance-testing.md).
 [Voxel](../glossary/v.md#voxel) and mesh nominals have been proposed for additive parts [Moroni et al. 2017](../sources/g/gps-verification-additive-manufacturing_moroni_2017.md) [Praniewicz et al. 2020](../sources/s/supplemental-surfaces-registration-optical-cmm-xct_praniewicz_2020.md).
 
@@ -49,7 +49,7 @@ See [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-input
 
 - Alignment, [stage L (registration)](../stages/L-registration.md): datums are fitted differently in ISO and ASME; the record has planar datum fits only, and no open source compares datum and [best-fit alignment](../glossary/b.md#best-fit-alignment) on CT data. See [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md) and [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md).
 - Evaluation, [stage N (dimensional evaluation)](../stages/N-dimensional-evaluation.md): deviations to CAD, fits and [tolerance zones](../glossary/t.md#tolerance-zone); see [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md) and [Fitting geometric elements](../stages/fitting-geometric-elements.md).
-- At [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md) conformity can be judged from grey values without a surface; at [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md) the methods work on any points.
+- At [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md) conformity can be judged from [grey values](../glossary/g.md#grey-value) without a surface; at [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md) the methods work on any points.
 - Reporting, [stage S (results data model)](../stages/S-results-data-model.md) and [First article inspection](../topics/first-article-inspection/README.md): each characteristic is numbered and reported in drawing units [AS9102 forms](../sources/a/as9102-forms_iaqg_2020.md); ASME has its own reporting standard [ASME Y14.45](../sources/a/asme-y14-45-measurement-data-reporting_asme_2021.md). See [Results data model and records](results-and-records.md).
 
 ### Characteristic families against algorithms and open code
@@ -77,7 +77,7 @@ See [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-input
 
 ## Gaps and open questions
 
-- ISO 1101 partitioning and default filter; optional zone modifiers; default [roundness](../glossary/r.md#roundness) filter and probe tip.
+- ISO 1101 partitioning and default filter; optional zone [modifiers](../glossary/m.md#modifier); default [roundness](../glossary/r.md#roundness) filter and probe tip.
 - The operative measurand for zone specifications; general tolerances and "unless otherwise specified" notes in models.
 - Rounding rules; tolerances on tessellated-only nominals; how a file declares its governing standard and edition.
 - Stable identifiers from CAD through AP242 and QIF to results; see [Provenance, identifiers and signatures](provenance-and-identifiers.md).
@@ -113,8 +113,9 @@ See [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-input
 - [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md) — The measurand in ISO GPS verification
 - [GB/T 1182-2018](../sources/g/gbt-1182-geometrical-tolerancing_sac_2018.md) — GB/T 1182-2018 — 产品几何技术规范（GPS） 几何公差 形状、方向、位置和跳动公差标注 / Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, location and …
 - [GB/T 46849.1~.9-2025](../sources/g/gbt-46849-mbd-requirements_sac_2025.md) — GB/T 46849.1~.9-2025 — 技术产品文件 基于模型的定义要求 (Technical product documentation — Requirements for model based definition), Parts 1–9. SAMR / SAC, issued 2025-12-31, …
-- [GOST r 2 308 form location tolerances (2023)](../sources/g/gost-r-2-308-form-location-tolerances_rst_2023.md) — ГОСТ Р 2.308-2023 Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Unified system 
-- [GOST r 53442 geometrical tolerances (2015)](../sources/g/gost-r-53442-geometrical-tolerances_rst_2015.md) — ГОСТ Р 53442-2015 Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски формы, ориентации, мес
+- [GOST 24642-81](../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md) — ГОСТ 24642-81 — Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms of interchangeability. …
+- [GOST R 2.308-2023](../sources/g/gost-r-2-308-form-location-tolerances_rst_2023.md) — ГОСТ Р 2.308-2023 — Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Unified system for …
+- [GOST R 53442-2015](../sources/g/gost-r-53442-geometrical-tolerances_rst_2015.md) — ГОСТ Р 53442-2015 — Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски формы, ориентации, …
 - [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md) — ISO GPS and ASME GD&T standards – differences and similarities in definitions of measurands
 - [IAQG 2020](../sources/a/as9102-forms_iaqg_2020.md) — 9102 Form 1 (Part Number Accountability), Form 2 (Product Accountability — Materials, Special Processes, and Functional Testing), Form 3 (Characteristic Accountability, …
 - [ISO 10303-242:2025](../sources/i/iso-10303-242_iso_2025.md) — ISO 10303-242:2025 — Industrial automation systems and integration — Product data representation and exchange — Part 242: Application protocol: Managed model-based 3D …
@@ -157,7 +158,6 @@ See [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-input
 - [StepParser](../software/stepparser.md)
 - [US Product Data Association / IGES/PDES… 1996](../sources/i/iges-5-3_uspro_1996.md) — Initial Graphics Exchange Specification IGES 5.3 (ANSI/US PRO/IPO-100-1996), 23 September 1996 (status: ANSI approval lapsed 2006; no further versions)
 - [Villena Toro et al. 2023](../sources/o/ocr-engineering-drawings-quality-control_villenatoro_2023.md) — Optical character recognition on engineering drawings to achieve automation in production quality control
-- [ГОСТ 24642-81](../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md) — ГОСТ 24642-81 — Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms of interchangeability. …
 
 ## Built from
 

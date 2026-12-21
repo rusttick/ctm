@@ -25,40 +25,40 @@ Four of them exist side by side, because the planned international part for CT w
 
 Only the free preview was read: cover, contents, foreword, introduction, scope, normative references and clauses 3 to 5.1 [ISO/DIS 10360-11](../../sources/i/iso-dis-10360-11-preview_iso_2021.md).
 
-- Scope: systems that use attenuation-contrast X-ray CT as a single sensor to measure technical workpieces. Medical uses and native NDT uses such as defect analysis are excluded.
+- Scope: systems that use attenuation-contrast X-ray CT as a single sensor to measure technical workpieces. Medical uses and native NDT uses such as [defect](../../glossary/d.md#defect) analysis are excluded.
 - It aims at comparability with tactile and optical systems and follows ISO 10360-2, -5 and -8 closely.
 - Annex A covers hardware configurations; Annex B covers scan modes: axial [fan beam](../../glossary/f.md#fan-beam) and [cone beam](../../glossary/c.md#cone-beam), and [helical](../../glossary/h.md#helical-scan).
-- MPEs apply to homogeneous single-material reference standards without gradients; surface roughness effects are not covered.
+- MPEs apply to homogeneous single-material reference standards without gradients; surface [roughness](../../glossary/r.md#roughness) effects are not covered.
 - Other sensors count only where they set up the CT measurement; multi-sensor measurement belongs to ISO 10360-9.
 
 Mandatory characteristics, each with an MPE, for each material class j (Pl plastic, Al aluminium, Fe steel):
 
 - probing form dispersion error P_Form.Sph.D95%.j::CT, the width of the spherical shell that holds 95 % of the points on a test sphere;
-- probing form error P_Form.Sph.All.j::CT, from all points;
+- probing [form error](../../glossary/f.md#form-error) P_Form.Sph.All.j::CT, from all points;
 - probing size error P_Size.Sph.All.j::CT, the least-squares diameter minus the calibrated diameter;
-- volumetric length measurement error E_Vol.j::CT, a two-point distance between fitted elements such as sphere centres.
+- volumetric length [measurement error](../../glossary/m.md#measurement-error) E_Vol.j::CT, a two-point distance between fitted elements such as sphere centres.
 
 Other concepts in the preview:
 
 - A [bidirectional length error](../../glossary/l.md#length-measurement-error) E_Bi is an option (Annex D); the draft states it is larger in magnitude than E_Vol in nearly all cases.
 - An obstructive body is an uncalibrated piece of the same material class placed beside the reference standard to lengthen the X-ray path.
-- The [penetration length](../../glossary/p.md#penetration-length) L_p sums the paths through standard, obstructive body and auxiliary material. The maker rates a maximum L_p,max(j), with tube voltage, power, [prefilter](../../glossary/p.md#prefilter), exposure time and measurement parameters.
+- The [penetration length](../../glossary/p.md#penetration-length) L_p sums the paths through standard, obstructive body and auxiliary material. The maker rates a maximum L_p,max(j), with [tube voltage](../../glossary/t.md#tube-voltage), power, [prefilter](../../glossary/p.md#prefilter), [exposure time](../../glossary/e.md#exposure-time) and measurement parameters.
 - MPEs may depend on measured length L and penetrated length L_p; an example form is A + B·L + C·L_p.
-- If needed, MPEs may also depend on source-to-detector distance, [measurement volume](../../glossary/m.md#measurement-volume) and temperature.
+- If needed, MPEs may also depend on [source-to-detector distance](../../glossary/s.md#source-to-detector-distance), [measurement volume](../../glossary/m.md#measurement-volume) and temperature.
   - A minimum and a maximum measurement volume (V1, V2) are tied to magnifications M1 and M2; single-scan projection times τ_min and τ_max are stated.
 - A characteristic found with prior knowledge (nominal composition, CAD geometry, nominal normals) carries a [pre-knowledge qualifier](../../glossary/p.md#pre-knowledge-qualifier), PreK or CAD.
   - A full set of mandatory characteristics must be stated either with or without prior knowledge.
 - The specification is for reference standards in air; the software version should be stated.
 
 Seen only as headings in the contents: material classes and homogeneity, thermal expansion of reference standards, roughness and form of standards, the test procedures, conformity for the three kinds of test, and data-sheet indication.
-The annexes cover reference standards for length errors, optional characteristics, resolution statements, a normative adjustment for standards with unusual [thermal expansion](../../glossary/c.md#coefficient-of-thermal-expansion), normative [test value uncertainty](../../glossary/t.md#test-value-uncertainty), a report template and the GPS matrix.
+The annexes cover reference standards for length errors, optional characteristics, resolution statements, a normative adjustment for standards with unusual [thermal expansion](../../glossary/c.md#coefficient-of-thermal-expansion), normative [test value uncertainty](../../glossary/t.md#test-value-uncertainty), a report template and the [GPS matrix](../../glossary/g.md#gps-matrix).
 
 ## VDI/VDE 2630-1.3 (Germany, 2011)
 
 - VDI/VDE 2630 Blatt 1.3:2011-12 is the same document as VDI/VDE 2617 Blatt 13; its draft appeared in 2009 [VDI/VDE 2630-1.3](../../sources/v/vdi-vde-2630-1-3-iso10360-ct-sensors_vdi_2011.md).
 - It specifies accuracy characteristics of coordinate measuring machines with CT sensors and their tests, following DIN EN ISO 10360. Only a five-page preview was read.
 - Contents: fundamentals and sensor types; an acceptance test with probing error and length measurement error; monitoring with test specimens.
-- A clause treats material- and geometry-dependent influence by measuring calibrated workpieces and test specimens.
+- A clause treats material- and geometry-dependent influence by measuring [calibrated workpieces](../../glossary/c.md#calibrated-workpiece) and test specimens.
 - Annex A covers [structural resolution](../../glossary/s.md#structural-resolution) for dimensional measurement (structural standard, definition, test, statement); Annex B gives old and new symbols.
 - As the guideline defines it, the length error includes the probing errors [Moroni & Petrò 2016](../../sources/t/threshold-performance-verification-ct_moroni_2016.md); see [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md).
 - NIST authors wrote in 2019 that it was then the only published CT guideline and that its tests were not exhaustive [Muralikrishnan et al. 2019a](../../sources/x/xct-performance-detector-geometry-errors_muralikrishnan_2019.md).
@@ -69,7 +69,7 @@ The annexes cover reference standards for length errors, optional characteristic
 - Dated 30 November 2020 in a library record and released early in 2021 according to NIST authors; 40 pages; not read [ASME B89.4.23-2020](../../sources/a/asme-b89-4-23-xct-performance-evaluation_asme_2020.md).
 - It specifies the dimensional accuracy of industrial CT for sphere centre-to-centre lengths and for sphere size and form, on sphere-based test objects of homogeneous material.
 - A test object combines spheres with an uncalibrated obstructing body of any shape that imitates the material of complex workpieces.
-- Three material classes: plastic polymers, aluminium alloys and steel alloys. Other materials, multi-material parts, density gradients and medical CT are out of scope.
+- Three material classes: plastic polymers, aluminium alloys and steel alloys. Other materials, multi-material parts, [density gradients](../../glossary/d.md#density-gradient) and medical CT are out of scope.
 - It applies at the material–air interface, internal cavities included; systems with several sources, detectors or scan modes may be specified per mode.
 - Testing is not mandatory: extent and cost are agreed between maker and user.
 - It gives no MPEs for detecting high-frequency form errors, because contrast is limited under heavy penetration.

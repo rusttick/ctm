@@ -7,12 +7,12 @@ Research has done this since the early 1990s, from cleaning up scans to recognis
 
 ## In brief
 
-- From vector drawings, text can be read directly; from raster drawings it must be found and recognised in an image first.
+- From [vector drawings](../../glossary/v.md#vector-drawing), text can be read directly; from [raster drawings](../../glossary/r.md#raster-drawing) it must be found and recognised in an image first.
 - The steps are cleaning up the image, finding regions, recognising text and symbols, and grouping them into dimension sets.
 - One quality-control reader reports 90 % precision and recall in detection and 94 % F1 in recognition on high-quality raster images.
 - A vector-PDF method reports recall of 0.82–0.93 per drawing on seven drawings.
 - A transformer parser reports 97.3 % F1 on cropped annotations; a legacy-drawing pipeline found complete dimension sets in 67 % of cases.
-- No method in the record links extracted dimensions to the features of a CAD model.
+- No method in the record links extracted dimensions to the features of a [CAD model](../../glossary/c.md#cad-model).
 - Algorithm details are outside this page; it gives what the methods take in and give out, with their stated results.
 
 ## The steps
@@ -20,14 +20,14 @@ Research has done this since the early 1990s, from cleaning up scans to recognis
 - A review of raster drawing digitisation frames the work as preprocessing, shape detection, feature extraction, recognition of symbols, text and connectors, and contextualisation by domain rules [Moreno-García et al. 2019](../../sources/d/digitisation-complex-engineering-drawings_morenogarcia_2019.md).
   - Its worked case is piping and instrumentation diagrams, not part drawings with GD&T.
   - It names data problems for learned methods: many symbol standards, few labelled data sets, text overlapping graphics, arbitrary text sizes, and tying text to the right symbol.
-  - It suggests synthetic training data and augmentation.
+  - It suggests [synthetic training data](../../glossary/s.md#synthetic-training-data) and augmentation.
 - A drawing reader for quality control sets five requirements [Villena Toro et al. 2023](../../sources/o/ocr-engineering-drawings-quality-control_villenatoro_2023.md):
   - raster and PDF input; assembly and production drawings; grouping and ignoring reference information; tolerance recognition; GD&T symbols in feature control frames.
 
 ## Preparing scanned images
 
 - [Binarisation](../../glossary/b.md#binarisation) turns a grey or colour scan into black and white before recognition [Molchanova 2015](../../sources/a/adaptive-binarisation-technical-drawings_molchanova_2015.md).
-  - One paper analyses why general-purpose methods fail on drawings and proposes an adaptive local threshold with automatic correction of the global threshold, so that white paper and blueprint originals are both handled.
+  - One paper analyses why general-purpose methods fail on drawings and proposes an adaptive local threshold with automatic correction of the [global threshold](../../glossary/g.md#global-threshold), so that white paper and blueprint originals are both handled.
   - On 20 test fragments the author reports the best recall and F-measure among the methods compared, at a higher run time in difficult fragments.
 - A legacy-drawing pipeline starts with preprocessing and detection of the views [Maupou et al. 2024](../../sources/r/raster-drawing-digitisation-legacy-parts_maupou_2024.md).
 
@@ -41,7 +41,7 @@ Research has done this since the early 1990s, from cleaning up scans to recognis
   - reported results: 90 % precision and recall in detection, 94 % F1 in recognition and 8 % character error rate, on high-quality raster images only;
   - recognisers were trained on synthetic samples of drawing fonts and GD&T symbols; linking dimensions to a CAD model was not done.
 - A transformer-based parser first finds oriented boxes for nine annotation classes in raster drawings, then parses each crop into structured JSON without separate character recognition [Khan et al. 2025](../../sources/p/parsing-engineering-drawings-donut_khan_2025.md):
-  - the classes are GD&T frames, general tolerances, dimensions, materials, notes, radii, surface roughness, threads and title blocks;
+  - the classes are GD&T frames, [general tolerances](../../glossary/g.md#general-tolerance), dimensions, materials, notes, radii, surface [roughness](../../glossary/r.md#roughness), threads and title blocks;
   - data: 1,367 drawings from public sources, 1,000 of 11,469 patches labelled by hand and augmented to 6,000;
   - reported: precision 94.77 % for GD&T, recall 100 % for most classes, F1 97.3 %, hallucination rate 5.23 %;
   - the data set is in-house and not stated as released.

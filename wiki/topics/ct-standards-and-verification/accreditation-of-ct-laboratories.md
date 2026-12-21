@@ -19,7 +19,7 @@ Only Japanese and Chinese sources in the record describe CT within accreditation
 - ISO/IEC 17025:2017 sets general requirements for competence, impartiality and consistent operation of testing and calibration laboratories [ISO/IEC 17025:2017](../../sources/i/iso-iec-17025-laboratory-competence_iso_2017.md).
   - Clause 7.7.1 covers monitoring the validity of results; 7.7.2 covers taking part in [proficiency testing](../../glossary/p.md#proficiency-testing) or other [interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison).
   - Accreditation bodies themselves work under ISO/IEC 17011:2017.
-- Report content under ISO/IEC 17025 is on [Reports of laboratories and inspection bodies](../report-formats/laboratory-and-inspection-body-reports.md); decision rules and uncertainty under accreditation are on [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md).
+- Report content under ISO/IEC 17025 is on [Reports of laboratories and inspection bodies](../report-formats/laboratory-and-inspection-body-reports.md); [decision rules](../../glossary/d.md#decision-rule) and uncertainty under accreditation are on [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md).
 
 ## ILAC and European policy
 
@@ -56,8 +56,8 @@ Only Japanese and Chinese sources in the record describe CT within accreditation
 - The Japanese accreditation body's guidance for calibrating [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine) under the [JCSS](../../glossary/j.md#jcss) scheme lists JIS B 7440-11 among its standards [JCSS guidance JCT20113](../../sources/j/jcss-technical-guidance-cmm-jct20113_nite_2026.md):
   - CT measuring systems thus fall within the "length / form measuring instrument / CMM" calibration category;
   - three measurement types define the calibration scope (size, spacing, volumetric length; see [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md));
-  - the calibration range is normally up to 1000 mm; reference standards include lasers, [gauge blocks](../../glossary/g.md#gauge-block), line scales, CMMs and CMM gauges, with maximum intervals (CMM 1 year; gauge blocks and CMM gauges 2 years);
-  - an artefact not based on size measurement needs a short gauge block added to capture probing error, and the same strategy as in the standard's calibration;
+  - the calibration range is normally up to 1000 mm; reference standards include lasers, [gauge blocks](../../glossary/g.md#gauge-block), [line scales](../../glossary/l.md#line-scale), CMMs and CMM gauges, with maximum intervals (CMM 1 year; gauge blocks and CMM gauges 2 years);
+  - an artefact not based on size measurement needs a short gauge block added to capture [probing error](../../glossary/p.md#probing-error), and the same strategy as in the standard's calibration;
   - the [CMC](../../glossary/c.md#calibration-and-measurement-capability) uncertainty excludes the device under calibration, whose contributors are combined afterwards; ISO/TS 23165 is referenced, with U at about 95 % and k = 2.
 - Certificate contents: results in length units, the standard's identity, room and standard temperature, position and mounting of the standard, probing system, settings such as temperature compensation.
 - For proficiency of Cartesian tactile CMMs: three orientations (one of X or Y, Z, one space diagonal), at least three levels over the registered range, the largest at least 80 % of the upper limit, points varied between rounds.
@@ -73,12 +73,12 @@ Only Japanese and Chinese sources in the record describe CT within accreditation
   - more than 400 organisations held more than 600 industrial CT systems;
   - only 11 laboratories were accredited for CT, mostly to GJB 5312-2004 (9) and GB/T 29070-2012 (3), some to an ASTM practice, GJB 5311-2004 or HB 20118-2012;
   - the NDT application note had no CT-specific rules, and the accreditation field list had no CT sub-category.
-- It compares inspection intervals across GJB 5312, GB/T 29070, an ASTM practice and ISO 15708-4, for example spatial and density resolution yearly or weekly.
+- It compares inspection intervals across GJB 5312, GB/T 29070, an ASTM practice and ISO 15708-4, for example spatial and [density resolution](../../glossary/d.md#density-resolution) yearly or weekly.
 - It covers personnel qualification, equipment checks (see [Image quality and resolution verification](ct-image-quality-verification.md)), process control, a "black-box" combined uncertainty evaluation and assurance of validity.
 - As stated, no ISO/IEC 17043-accredited proficiency-testing provider for industrial CT existed in China or abroad; external checks were bilateral or multilateral comparisons among systems of similar energy and performance.
 - Its recommendations:
   - yearly calibration of resolution gauges and dimensional reference pieces;
-  - checks of at least steel-equivalent thickness, best spatial resolution, best density resolution, smallest detectable flaw and dimensional accuracy;
+  - checks of at least steel-equivalent thickness, best [spatial resolution](../../glossary/s.md#spatial-resolution), best density resolution, smallest detectable flaw and dimensional accuracy;
   - authorised signatories with radiography level III plus CT level II, or CT level III.
 - The military standards are on [NDT standards for CT systems](ndt-ct-standards.md).
 

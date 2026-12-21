@@ -16,7 +16,7 @@ The European [digital product passport](../../glossary/d.md#digital-product-pass
 
 ## The metamodel
 
-The metamodel specification, version 3.2, underlies all submodel templates [AAS metamodel (IDTA-01001)](../../sources/a/aas-metamodel-idta-01001_idta_2026.md):
+The [metamodel](../../glossary/m.md#metamodel) specification, version 3.2, underlies all submodel templates [AAS metamodel (IDTA-01001)](../../sources/a/aas-metamodel-idta-01001_idta_2026.md):
 
 - One AAS represents exactly one asset, either a type asset or an instance asset, and may point to the AAS it was derived from.
 - It carries a [global asset identifier](../../glossary/g.md#global-asset-identifier), whose format follows the [identification link](../../glossary/i.md#identification-link) standard, for example read from a QR code or an RFID tag.
@@ -25,7 +25,7 @@ The metamodel specification, version 3.2, underlies all submodel templates [AAS 
 - Submodel elements include property, multi-language property, range, file, reference, relationship, entity, collection, list, operation and event.
   - Each can carry a semantic identifier, for example a dictionary entry of ECLASS or the IEC common data dictionary, and qualifiers.
 - Submodel templates are distinguished from instances, and the specification describes how semantic identifiers are matched.
-- Schemas exist in XSD, JSON Schema and RDF with SHACL; an AAS can also be serialised as an AASX package.
+- [Schemas](../../glossary/s.md#schema) exist in XSD, JSON Schema and RDF with SHACL; an AAS can also be serialised as an AASX package.
 - The international standard IEC 63278 is related.
 - A Python implementation of the metamodel with JSON and XML serialisation and a server is recorded as the [Eclipse BaSyx Python SDK](../../software/eclipse-basyx-python-sdk.md) (MIT).
 
@@ -35,8 +35,8 @@ The metamodel specification, version 3.2, underlies all submodel templates [AAS 
 - A steel submodel represents material inspection documents [IDTA 02032](../../sources/i/idta-02032-inspection-documents-steel_idta_2025.md); see [Material certificates and product inspection documents](../report-formats/material-inspection-documents.md).
 - A submodel for [digital quality documents](../../glossary/d.md#digital-quality-document) holds certificates and reports stating conformity, one instance per document [IDTA 02065-1](../../sources/i/idta-02065-digital-quality-documents_idta_2026.md).
   - It reuses the calibration-certificate namespace; only part 1, the core elements, exists.
-- A German NDE group mapped the DICONDE tag tables from the standards' PDF files into AAS submodels per method document [Leinenbach et al. 2026](../../sources/d/diconde-asset-administration-shell_leinenbach_2026.md).
-  - DICONDE files were then converted to AAS instances that keep the original metadata structure; see [DICONDE and DICOM](../ct-data-formats/diconde-and-dicom.md).
+- A German NDE group mapped the [DICONDE](../../glossary/d.md#diconde) tag tables from the standards' PDF files into AAS submodels per method document [Leinenbach et al. 2026](../../sources/d/diconde-asset-administration-shell_leinenbach_2026.md).
+  - DICONDE files were then converted to AAS instances that keep the original [metadata](../../glossary/m.md#metadata) structure; see [DICONDE and DICOM](../ct-data-formats/diconde-and-dicom.md).
 - How these submodels could hold CT results is on [Formats for result records](../../stages/result-record-formats.md).
 
 ## From shell to passport
@@ -55,7 +55,7 @@ The metamodel specification, version 3.2, underlies all submodel templates [AAS 
 
 ## European passport standards
 
-- EN 18219 sets principles for unique identifiers of products, economic operators and facilities used in passports [EN 18219](../../sources/e/en-18219-dpp-unique-identifiers_cen_2026.md).
+- EN 18219 sets principles for [unique identifiers](../../glossary/u.md#unique-identifier) of products, economic operators and facilities used in passports [EN 18219](../../sources/e/en-18219-dpp-unique-identifiers_cen_2026.md).
   - It covers uniqueness, persistence, syntax, granularity (model, batch, item), interoperability and openness.
   - Only its scope was seen; it is paywalled.
 - EN 18223 covers semantic description of a product, a common information model for data dictionaries, metadata models and layered interoperability [EN 18223](../../sources/e/en-18223-dpp-system-interoperability_cen_2026.md).
@@ -69,7 +69,7 @@ The metamodel specification, version 3.2, underlies all submodel templates [AAS 
 - It groups them under seven needs:
   - [data carriers](../../glossary/d.md#data-carrier) (2D codes, RFID, print quality); unique identifiers and their verification; the link from physical product to digital representation;
   - access rights; interoperability (semantics, protocols, data models); data storage; and authentication, integrity, security and privacy.
-- Entries include the identification-link and AAS standards, data-dictionary standards, identifier standards, W3C decentralised identifiers and verifiable credentials, and an aerospace sector entry.
+- Entries include the identification-link and AAS standards, data-dictionary standards, identifier standards, W3C [decentralised identifiers](../../glossary/d.md#decentralised-identifier) and [verifiable credentials](../../glossary/v.md#verifiable-credential), and an aerospace sector entry.
 - The authors call their relevance assessment a first, non-exhaustive view; it predates the EN 18216–18246 series.
 
 ## Gaps and open questions

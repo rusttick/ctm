@@ -21,7 +21,7 @@ Knowing that spread, the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum), i
 - Line energies such as Kα and Kβ of tungsten are tabulated [Deslattes et al. 2005](../../sources/x/xray-transition-energies_deslattes_2005.md).
 - The spectrum is computed for a given tube voltage and then shaped by inherent filtration in the target and window and by added filters [Hernandez & Boone 2014](../../sources/t/tasmics-tungsten-spectra-20-640kv_hernandez_2014.md).
 - [Inherent filtration](../../glossary/i.md#inherent-filtration) of the radiology TASMIP spectra equals 1.68 mm Al relative to its mammography model [Sisniega et al. 2014](../../sources/t/tasmip-microfocus-spectra_sisniega_2014.md); spektr 3.0 gives 1.6 mm Al equivalent for TASMIP [Punnoose et al. 2016](../../sources/s/spektr3-tasmics-toolkit_punnoose_2016.md).
-- Here "filter" means a metal plate in the beam (copper, aluminium, tin); elsewhere in the wiki the word also names reconstruction filters, denoising and profile filters.
+- Here "filter" means a metal plate in the beam (copper, aluminium, tin); elsewhere in the wiki the word also names reconstruction filters, [denoising](../../glossary/d.md#denoising) and profile filters.
 - Generator voltage ripple ("kV ripple") changes the spectrum and is an input to TASMIP and spektr [Boone & Seibert 1997](../../sources/t/tasmip-tungsten-spectra-30-140kv_boone_1997.md) [Punnoose et al. 2016](../../sources/s/spektr3-tasmics-toolkit_punnoose_2016.md).
 - The [heel effect](../../glossary/h.md#heel-effect) makes spectrum and intensity depend on the direction of emission; SpekPy v2 models it and gives on- and off-axis spectra [Poludniowski et al. 2021](../../sources/s/spekpy-v2-toolkit-spectra_poludniowski_2021.md).
 - A Monte Carlo thesis used an analytical tube model with angular dependence; the model was secured only up to about 50 kV and deviated at 200 kV [Chyba 2009](../../sources/m/monte-carlo-xray-interactions-sample-detector-ct_chyba_2009.md).
@@ -40,7 +40,7 @@ Knowing that spread, the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum), i
 
 - The [half-value layer](../../glossary/h.md#half-value-layer) (HVL) describes beam quality in one number; spectrum tools report the first and second HVL [Poludniowski et al. 2021](../../sources/s/spekpy-v2-toolkit-spectra_poludniowski_2021.md).
 - Medical reference beam qualities are defined by HVL, for example RQA-5 at 70 kV with HVL 6.8 mm Al [Linardatos et al. 2021](../../sources/c/cmos-ndt-detector-dqe-mtf-nnps_linardatos_2021.md).
-- One scatter study uses HVL as a descriptor of each material and voltage: 4.28 mm at 90 kV and 17.9 mm at 300 kV for aluminium, 3.85 mm at 300 kV for iron [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
+- One [scatter](../../glossary/s.md#scatter) study uses HVL as a descriptor of each material and voltage: 4.28 mm at 90 kV and 17.9 mm at 300 kV for aluminium, 3.85 mm at 300 kV for iron [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
 - [Effective energy](../../glossary/e.md#effective-energy) and mean energy summarise a spectrum by one energy; SpekPy Web reports both [Vorbau & Poludniowski 2024](../../sources/s/spekpy-web-spectrum-calculations_vorbau_2024.md), and a relative-intensity study used an average energy [Gallardo et al. 2025](../../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md).
 
 ## Spectrum models
@@ -50,7 +50,7 @@ Knowing that spread, the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum), i
 - TASMIP interpolates measured tungsten spectra with one polynomial in kV per 1 keV energy bin, 30–140 kV [Boone & Seibert 1997](../../sources/t/tasmip-tungsten-spectra-30-140kv_boone_1997.md).
   - Mean difference to the reference spectra under 0.20 % for 80–140 kV, larger at 50 kV; it has no physical model of X-ray production. Only the abstract was read.
 - A modified TASMIP for [microfocus](../../glossary/m.md#microfocus-tube) sources removes the radiology inherent filtration and calibrates against measured exposure [Sisniega et al. 2014](../../sources/t/tasmip-microfocus-spectra_sisniega_2014.md).
-  - Matching needed about −0.21 mm Al and a 0.003 mm tungsten anode roughness. Only the abstract was read.
+  - Matching needed about −0.21 mm Al and a 0.003 mm tungsten anode [roughness](../../glossary/r.md#roughness). Only the abstract was read.
 
 ### Monte Carlo basis spectra: TASMICS
 
@@ -79,7 +79,7 @@ Knowing that spread, the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum), i
 
 - The validations read are for diagnostic potentials; no model in the research is validated against measured industrial spectra at 225–450 kV.
 - Spectrum models describe the tube; the spectrum a detector "sees" also folds in its energy response. Estimating that effective spectrum from data is on [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md).
-- Off-focal radiation and target wear change the real beam; see [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md).
+- [Off-focal radiation](../../glossary/o.md#off-focal-radiation) and target wear change the real beam; see [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md).
 
 ## Gaps and open questions
 

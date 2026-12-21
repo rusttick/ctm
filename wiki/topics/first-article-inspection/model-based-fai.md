@@ -2,7 +2,7 @@
 
 # Digital and model-based first article inspection
 
-When a 3D model rather than a drawing carries the requirements, a first article inspection must find its characteristics in the model and report against them.
+When a 3D model rather than a drawing carries the requirements, a [first article inspection](../../glossary/f.md#first-article-inspection) must find its characteristics in the model and report against them.
 US defence is piloting first-article data delivered as structured model data instead of forms; one study compares the effort of drawing-based and model-based inspection.
 
 ## In brief
@@ -34,7 +34,7 @@ US defence is piloting first-article data delivered as structured model data ins
 - Its aim is to validate as-built against as-designed in the digital model, using QIF methods and the data requirements of the three aerospace FAI forms.
 - Its planned deliverables are:
   - a new [data item description](../../glossary/d.md#data-item-description), so that contractors submit FAI data in a standard model format under a contract data list (a pilot contract was planned for fiscal year 2025);
-  - a SysML (Systems Modeling Language) profile and ontology of FAI data elements;
+  - a SysML (Systems Modeling Language) profile and [ontology](../../glossary/o.md#ontology) of FAI data elements;
   - spreadsheet input and export templates that produce outputs compliant with AS9102C;
   - a QIF XML mapping, a guidebook and a white paper.
 - It aims to fit the [digital thread](../../glossary/d.md#digital-thread) from as-designed through as-built to as-fielded, and to align with model-based acquisition overlays.
@@ -42,7 +42,7 @@ US defence is piloting first-article data delivered as structured model data ins
 
 ## Drawing-based and model-based effort
 
-- A US national-laboratory study compared a drawing-based with a model-based product-realisation flow at two suppliers, from design to source inspection [Sandia 2018](../../sources/m/model-authorized-product-realization_snl_2018.md).
+- A US national-laboratory study compared a drawing-based with a model-based product-realisation flow at two suppliers, from design to [source inspection](../../glossary/s.md#source-inspection) [Sandia 2018](../../sources/m/model-authorized-product-realization_snl_2018.md).
   - The supplier made the FAI with its own equipment, measuring all indicated features from the measurement sheet on a sample of parts.
   - FAI effort differed little between the flows, except in the reference material: a drawing, or a 3D model viewer with CMM data.
   - The study is limited to two suppliers; a commercial manufacturing-execution system was used.
@@ -50,16 +50,16 @@ US defence is piloting first-article data delivered as structured model data ins
 
 ## Technical data packages
 
-- A 2010 government–industry workshop on technical data packages in a model-based enterprise listed issues by life-cycle phase [Frechette et al. 2011](../../sources/m/mbe-tdp-requirements_frechette_2011.md):
+- A 2010 government–industry workshop on technical data packages in a [model-based enterprise](../../glossary/m.md#model-based-enterprise) listed issues by life-cycle phase [Frechette et al. 2011](../../sources/m/mbe-tdp-requirements_frechette_2011.md):
   - lack of visibility into equipment and process characterisation keeps downstream users, such as FAI, from getting a complete data set;
-  - the first article inspection report is not required as part of a technical data package;
+  - the first article [inspection report](../../glossary/i.md#inspection-report) is not required as part of a technical data package;
   - one remark notes validation reviews of technical data made without first-article manufacture.
 
 ## Gaps and open questions
 
 - The status of the defence data item after 2024; no public data item number for model-based FAI was found.
 - How the FAI forms map onto QIF results is recorded with report formats, not here; see [Report and output formats](../report-formats/README.md).
-- Whether automated or volumetric reports, such as CT nominal–actual comparisons, are accepted as FAI evidence.
+- Whether automated or volumetric reports, such as CT [nominal–actual comparisons](../../glossary/n.md#nominalactual-comparison), are accepted as FAI evidence.
 
 ## See also
 

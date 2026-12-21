@@ -9,7 +9,7 @@ These formats differ in whether they carry exact geometry and whether their anno
 
 - [JT](../../glossary/j.md#jt) (ISO 14306) is a binary format for 3D visualisation; JT files can carry semantic and graphic PMI derived from CAD.
 - [IGES](../../glossary/i.md#iges) is the original neutral exchange format (1980); its dimensions are drafting graphics placed near the geometry, not semantic tolerances.
-- [3D PDF](../../glossary/0-9.md#3d-pdf) embeds a 3D stream in a PDF document, either [PRC](../../glossary/p.md#prc) (exact and tessellated geometry with PMI) or [U3D](../../glossary/u.md#u3d) (meshes, no PMI entities).
+- [3D PDF](../../glossary/0-9.md#3d-pdf) embeds a 3D stream in a PDF document, either [PRC](../../glossary/p.md#prc) (exact and [tessellated geometry](../../glossary/t.md#tessellated-geometry) with PMI) or [U3D](../../glossary/u.md#u3d) (meshes, no PMI entities).
 - PDF/E-1 is an engineering profile of PDF; its practical use was reported as almost none, and PDF/A-4e is described as its functional successor.
 - In a NIST translation test, JT and 3D PDF kept fewer annotations semantically unchanged than STEP did.
 - US defence practice calls such files "viewables" and separates them from native and neutral formats.
@@ -52,22 +52,22 @@ These formats differ in whether they carry exact geometry and whether their anno
   - With the PDF 3D-annotation mechanism it carries 3D models and PMI for viewing; 3D PDF derivatives with PMI were validated against native CAD in the NIST project.
   - A second edition is in development; the text was not read.
 - U3D (ECMA-363, fourth edition 2007) is a binary, extensible 3D format for downstream reuse and visualisation of CAD data, and the other 3D stream type embeddable in PDF [Ecma International 2007](../../sources/u/u3d-universal-3d-file-format_ecma_2007.md):
-  - meshes, point sets and line sets with continuous level of detail, progressive streaming and compression; the fourth edition adds NURBS curves and surfaces;
+  - meshes, point sets and line sets with continuous [level of detail](../../glossary/l.md#level-of-detail), progressive streaming and compression; the fourth edition adds NURBS curves and surfaces;
   - an optional scaling factor converts file units to metres (for example 0.001 for millimetres);
   - it defines no dimensions, tolerances or other PMI entities.
 - PDF 2.0 (ISO 32000-2:2020) carries 3D annotations whose streams are U3D or PRC, with views [ISO 32000-2:2020](../../sources/i/iso-32000-2_iso_2020.md).
   - It is offered at no charge through a sponsored programme, but the access route could not be checked and the text was not read.
 - PDF/E-1 (ISO 24517-1:2008) is a constrained profile of PDF 1.6 for engineering documents [ISO 24517-1:2008](../../sources/i/iso-24517-1_iso_2008.md):
-  - it allows 3D artwork only as U3D, plus review comments, layers, XMP metadata, encryption and signatures;
+  - it allows 3D artwork only as U3D, plus review comments, layers, XMP [metadata](../../glossary/m.md#metadata), encryption and signatures;
   - it forbids external content, most active code and XFA forms, and requires embedded fonts and device-independent colour;
   - per the Library of Congress, a PDF 2.0-based PDF/E-2 stalled, PDF/A-4e functionally supersedes PDF/E-1, and practical use of PDF/E-1 was reported as almost none in 2018.
 - PDF/A-4 (ISO 19005-4:2020) adds a conformance level for engineering documents with interactive 3D content, per search summaries [ISO 19005](../../sources/i/iso-19005-pdfa_iso_2020.md); archiving is on [Reproducibility and archival](../reproducibility-and-archival/README.md).
-- US defence technical data packages from MIL-STD-31000B on include 3D-intelligent PDF viewables [US Army DEVCOM Armaments Center 2024](../../sources/m/mil-std-31000-tdps-acquisition_windham_2024.md).
+- US defence [technical data packages](../../glossary/t.md#technical-data-package) from MIL-STD-31000B on include 3D-intelligent PDF viewables [US Army DEVCOM Armaments Center 2024](../../sources/m/mil-std-31000-tdps-acquisition_windham_2024.md).
 
 ## What survives in these formats
 
 - In the NIST translation test, the share of annotations unchanged in representation was 76 % for STEP, 52 % for JT and 48 % for PDF [Cheney & Fischer 2015a](../../sources/p/pmi-ctc-validation-report2_cheney_2015.md).
-  - For saved views in presentation the order reversed: PDF 92 %, JT 58 %, STEP 18 %; details are on [Testing PMI in CAD software and exchange files](pmi-conformance-testing.md).
+  - For [saved views](../../glossary/s.md#saved-view) in presentation the order reversed: PDF 92 %, JT 58 %, STEP 18 %; details are on [Testing PMI in CAD software and exchange files](pmi-conformance-testing.md).
 - An aerospace archiving thesis found exact geometry kept in direct conversion to PDF with PRC, but 3D annotation display degraded; converting through STEP first resolved it [Kheddouci 2010](../../sources/a/archivage-maquette-annotee-pdf3d_kheddouci_2010.md).
 
 ## Gaps and open questions

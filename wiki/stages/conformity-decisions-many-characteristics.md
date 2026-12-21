@@ -7,11 +7,11 @@ With hundreds of characteristics on one part, the chance that at least one decis
 
 ## In brief
 
-- [Decision rules](../glossary/d.md#decision-rule) for one characteristic come from ISO 14253-1 and JCGM 106; a [guard band](../glossary/g.md#guard-band) moves the acceptance limit inside the tolerance.
+- [Decision rules](../glossary/d.md#decision-rule) for one characteristic come from ISO 14253-1 and JCGM 106; a [guard band](../glossary/g.md#guard-band) moves the [acceptance limit](../glossary/a.md#acceptance-limit) inside the tolerance.
 - A CT guideline relates the uncertainty to the tolerance through a [test-process suitability](../glossary/t.md#test-process-suitability) ratio.
 - The [total risk](../glossary/t.md#total-risk) of a wrong decision over several correlated characteristics has a Bayesian treatment, worked out on chemical composition.
-- One national accreditation rule forbids an overall [conformity](../glossary/c.md#conformity-assessment) statement built from partial ones.
-- A CT method judges conformity from grey values without a [measurand](../glossary/m.md#measurand) and estimates [consumer's](../glossary/c.md#consumers-risk) and [producer's risk](../glossary/p.md#producers-risk) by simulation.
+- One national [accreditation](../glossary/a.md#accreditation) rule forbids an overall [conformity](../glossary/c.md#conformity-assessment) statement built from partial ones.
+- A CT method judges conformity from [grey values](../glossary/g.md#grey-value) without a [measurand](../glossary/m.md#measurand) and estimates [consumer's](../glossary/c.md#consumers-risk) and [producer's risk](../glossary/p.md#producers-risk) by simulation.
 - No source treats the combination of hundreds of geometric characteristics.
 
 ## One characteristic
@@ -20,8 +20,8 @@ With hundreds of characteristics on one part, the chance that at least one decis
   - Its default rule has separate rules for proving conformity and proving nonconformity.
   - It applies only to characteristics expressed as quantity values. The record holds its scope and public contents.
 - JCGM 106 treats what is known about the measurand as a probability distribution and computes the probability that the item conforms [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md).
-  - It defines acceptance limits, simple acceptance and guarded acceptance or rejection.
-  - It separates [specific risk](../glossary/s.md#specific-risk) for one item from [global risk](../glossary/g.md#global-risk) over a population, and defines a measurement capability index.
+  - It defines acceptance limits, [simple acceptance](../glossary/s.md#simple-acceptance) and guarded acceptance or rejection.
+  - It separates [specific risk](../glossary/s.md#specific-risk) for one item from [global risk](../glossary/g.md#global-risk) over a population, and defines a [measurement capability index](../glossary/m.md#measurement-capability-index).
 - The accreditation guidance ILAC-G8 asks that the rule be agreed with the customer, documented with its risk and named in the report [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md).
   - Simple acceptance uses no guard band; a guard band is often set equal to the expanded uncertainty.
 - The CT guideline VDI/VDE 2630-2.1 compares a suitability ratio with a limit [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md).
@@ -32,7 +32,7 @@ With hundreds of characteristics on one part, the chance that at least one decis
 ## Several correlated characteristics
 
 - One study computed the total probability of a wrong accept or reject decision for an item whose measured characteristics are correlated [Kuselman et al. 2018](../sources/t/total-risk-false-decision-alloy-correlation_kuselman_2018.md).
-  - The true values get a multivariate normal prior from batch data, including their correlation; the measurements get a multivariate normal likelihood.
+  - The true values get a multivariate normal prior from batch data, including their [correlation](../glossary/c.md#correlation); the measurements get a multivariate normal likelihood.
   - The risk is integrated over the acceptance region, as specific risk (this item) and global risk (the population).
   - On a platinum–rhodium alloy with four components and 100 batches, using all four correlated components instead of two nearly independent ones changed the global risk significantly (as attributed).
   - The R code for the calculation is printed in the paper.

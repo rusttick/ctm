@@ -58,9 +58,9 @@ The record lists terms that change meaning between documents and communities [ov
 - Resolution: [voxel size](../../glossary/v.md#voxel-size); spatial and [structural resolution](../../glossary/s.md#structural-resolution) measured by MTF, line pairs or hourglass objects; the resolution of a measuring device in GPS and capability terms.
 - Qualification: of a CT system or test procedure under ISO 15708-4 ([CT system qualification](../../glossary/c.md#ct-system-qualification)); of simulation software under VDI/VDE 2630-2.2 ([basic qualification](../../glossary/b.md#basic-qualification)); of a part or process in first article practice.
 - Standard: a documentary standard, versus a [measurement standard](../../glossary/m.md#measurement-standard) (reference standard, etalon, Normal), versus a reference material.
-- Phantom: a [reference object](../../glossary/r.md#reference-object) in general, and in NDT CT also a density test phantom (测试卡 in Chinese standards).
+- [Phantom](../../glossary/p.md#phantom): a [reference object](../../glossary/r.md#reference-object) in general, and in NDT CT also a density test phantom (测试卡 in Chinese standards).
 - Interim check: Zwischenprüfung, 中間点検 or 核查 as a CT verification step, versus an intermediate check in a German calibration guideline. See [interim check](../../glossary/i.md#interim-check).
-- Uncertainty: GUM measurement uncertainty, versus the [test value uncertainty](../../glossary/t.md#test-value-uncertainty) of a verification test.
+- Uncertainty: GUM [measurement uncertainty](../../glossary/m.md#measurement-uncertainty), versus the [test value uncertainty](../../glossary/t.md#test-value-uncertainty) of a verification test.
 - Reproducibility: the ISO 5725 sense used in [interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison), versus reproducibility of a computation. See [reproducibility](../../glossary/r.md#reproducibility).
 
 ## Gaps and open questions
@@ -78,8 +78,8 @@ The record lists terms that change meaning between documents and communities [ov
 
 ## Sources
 
+- [Chinese CT standards, supplement (series)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
 - [EN 16016-1/-2/-3/-4:2011](../../sources/e/en-16016-ct-series_cen_2011.md) — EN 16016-1/-2/-3/-4:2011 — Non destructive testing — Radiation methods — Computed tomography — Part 1: Terminology; Part 2: Principle, equipment and samples; Part 3: …
-- [GB t CT standards ISO adoptions supplement (2021)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
 - [ISO 15708-1:2024](../../sources/i/iso-15708-1-vocabulary-preview_iso_2024.md) — ISO 15708-1:2024 — Non-destructive testing — Radiation methods for computed tomography — Part 1: Vocabulary
 - [JIS B 7442:2013](../../sources/j/jis-b-7442-industrial-xct-vocabulary_jsa_2013.md) — JIS B 7442:2013 — 産業用X線CT装置－用語 / Industrial X-ray CT systems — Vocabulary
 - [Matsuzaki 2022](../../sources/x/xct-measurement-performance_matsuzaki_2022.md) — X線CTの計測性能 [Introduction of the measurement performance of X-ray CT]

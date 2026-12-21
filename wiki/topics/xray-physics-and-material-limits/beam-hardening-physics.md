@@ -11,8 +11,8 @@ Reconstruction assumes proportional growth, so the mismatch shows up as [cupping
 - The artefacts are cupping, dark bands between dense objects, and streaks.
 - Mathematical analyses locate the streaks: along lines that touch an object boundary at two points, or along straight edges and corners.
 - A single-material [linearisation](../../glossary/b.md#beam-hardening-linearisation) works only when the part is one material; several materials need a [two-basis](../../glossary/m.md#material-decomposition) or multi-material model.
-- A [prefilter](../../glossary/p.md#prefilter) removes low energies and reduces the effect, at the cost of signal and contrast-to-noise ratio.
-- At MeV energies attenuation changes little with energy, so beam hardening is weaker there.
+- A [prefilter](../../glossary/p.md#prefilter) removes low energies and reduces the effect, at the cost of signal and [contrast-to-noise ratio](../../glossary/c.md#contrast-to-noise-ratio).
+- At MeV energies attenuation changes little with energy, so [beam hardening](../../glossary/b.md#beam-hardening) is weaker there.
 - Correction methods are on stage and sub-pages; this page holds the physics.
 
 ## Why the data become nonlinear
@@ -27,9 +27,9 @@ Reconstruction assumes proportional growth, so the mismatch shows up as [cupping
 
 - Three types are named: cupping, dark bands between high-Z objects, and streaks [Katsevich 2025](../../sources/b/beam-hardening-streaks-analysis_katsevich_2025.md).
 - Cupping is a bright edge and a dark centre in a homogeneous object [Ahmed & Song 2018](../../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md).
-- The filtered back-projection's high-pass filter turns inconsistent data into bright and dark streaks [Glinz et al. 2022](../../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md).
+- The [filtered back-projection](../../glossary/f.md#filtered-back-projection)'s high-pass filter turns inconsistent data into bright and dark streaks [Glinz et al. 2022](../../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md).
 - Beam-hardening artefacts depend on the direction of transmission: in riveted joints, the residual sheet thickness was visible in one plane and not in another at 70 kV [Schromm et al. 2024](../../sources/r/riveted-joints-xct-challenges_schromm_2024.md).
-- An introductory DTU report classifies CT artefacts as beam hardening, scatter, geometric, metal and ring [Cantatore & Müller 2011](../../sources/i/introduction-computed-tomography_cantatore_2011.md); it was not read, and the classes are known through the review that cites it [Ahmed & Song 2018](../../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md).
+- An introductory DTU report classifies CT artefacts as beam hardening, [scatter](../../glossary/s.md#scatter), geometric, metal and ring [Cantatore & Müller 2011](../../sources/i/introduction-computed-tomography_cantatore_2011.md); it was not read, and the classes are known through the review that cites it [Ahmed & Song 2018](../../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md).
 - A methods primer shows common reconstruction artefacts in one figure; it was not read [Withers et al. 2021](../../sources/x/xray-computed-tomography-primer_withers_2021.md).
 - Scatter adds cupping of its own, and the two effects interact; see [Scatter physics](scatter-physics.md).
 
@@ -48,12 +48,12 @@ Reconstruction assumes proportional growth, so the mismatch shows up as [cupping
 - Water precorrection or single-material linearisation is exact only when μ(x,E) = μ(E)f(x), that is, one material [Katsevich 2025](../../sources/b/beam-hardening-streaks-analysis_katsevich_2025.md).
 - The Alvarez–Macovski model writes μ(x,E) as a sum of two energy functions times two images; [K-edges](../../glossary/a.md#absorption-edge) in the range need extra basis terms [Katsevich 2025](../../sources/b/beam-hardening-streaks-analysis_katsevich_2025.md).
 - Correcting several materials without prior knowledge of the spectrum or materials is stated as open [Ahmed & Song 2018](../../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md).
-- Beam-hardening correction does not remove scatter [Deshmukh 2025](../../sources/b/beam-hardening-correction-accuracies_deshmukh_2025.md).
+- [Beam-hardening correction](../../glossary/b.md#beam-hardening-correction) does not remove scatter [Deshmukh 2025](../../sources/b/beam-hardening-correction-accuracies_deshmukh_2025.md).
 
 ## Prefiltration and its trade-off
 
-- A prefilter removes low-energy photons before the part; beam hardening falls, but so do flux, signal-to-noise ratio and contrast-to-noise ratio [Ahmed & Song 2018](../../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md) [Glinz et al. 2022](../../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md).
-- One method measures beam hardening as an "absorption ratio": the effective attenuation coefficient at the full penetrated length divided by that at 1 % of it, 1 meaning none [Müller et al. 2021](../../sources/p/prefilter-tube-voltage-optimisation-simulation_mueller_2021.md).
+- A prefilter removes low-energy photons before the part; beam hardening falls, but so do flux, [signal-to-noise ratio](../../glossary/s.md#signal-to-noise-ratio) and contrast-to-noise ratio [Ahmed & Song 2018](../../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md) [Glinz et al. 2022](../../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md).
+- One method measures beam hardening as an "absorption ratio": the effective [attenuation coefficient](../../glossary/a.md#attenuation-coefficient) at the full penetrated length divided by that at 1 % of it, 1 meaning none [Müller et al. 2021](../../sources/p/prefilter-tube-voltage-optimisation-simulation_mueller_2021.md).
 - Heavy copper prefiltration makes a beam nearly monoenergetic ("pseudo-monochromatic"); in one fuel-element study it cut throughput about 2.8 times and strongly reduced the beam-hardening bias [Trinh 2019](../../sources/c/ct-fuel-element-inspection-autoabstract_trinh_2019.md).
 - Filtration reduced cupping to about 10 % in a composite study, while lowering contrast-to-noise ratio by about 10 % at 60 kV in one zone [Uhry 2016](../../sources/x/xray-ct-optimisation-composite-defects_uhry_2016.md).
 - Filter and voltage choices for specific materials are on [Penetration limits and voltage selection](penetration-limits-and-voltage-selection.md).
@@ -61,14 +61,14 @@ Reconstruction assumes proportional growth, so the mismatch shows up as [cupping
 ## Effect on measurements
 
 - Beam hardening shifts measured edges, and internal and external features shift differently [Tan et al. 2014](../../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md):
-  - a steel pin in a steel step cylinder, simulated near 200 kV, showed a diameter jump of about 2.5 µm where the pin entered the cylinder without correction, and 3.5 µm when over-corrected;
+  - a steel pin in a steel [step cylinder](../../glossary/s.md#step-cylinder), simulated near 200 kV, showed a diameter jump of about 2.5 µm where the pin entered the cylinder without correction, and 3.5 µm when over-corrected;
   - with an optimised correction the jump was near zero, and one offset term could not serve internal and external features together.
-- In a simulation of single effects on an aluminium hole plate, beam hardening and scatter were not part of the effect set [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md); the research holds no equivalent per-effect number for beam hardening.
+- In a simulation of single effects on an aluminium [hole plate](../../glossary/h.md#hole-plate), beam hardening and scatter were not part of the effect set [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md); the research holds no equivalent per-effect number for beam hardening.
 - A doctoral thesis on scatter and beam hardening in dimensional CT was not readable [Lifton 2015](../../sources/s/scatter-beam-hardening-ct-metrology_lifton_2015.md).
 
 ## Correction methods
 
-- Correction families (prefiltration, linearisation, dual-energy, iterative polychromatic reconstruction, segmentation and reprojection, Monte Carlo) are listed on [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md) and [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md).
+- Correction families (prefiltration, linearisation, dual-energy, iterative polychromatic reconstruction, [segmentation](../../glossary/s.md#segmentation) and reprojection, Monte Carlo) are listed on [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md) and [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md).
 
 ## Gaps and open questions
 

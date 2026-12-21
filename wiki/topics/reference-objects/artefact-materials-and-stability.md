@@ -2,16 +2,16 @@
 
 # Materials and stability of reference objects
 
-A reference object must keep its calibrated dimensions between calibrations, show up well in CT, and be X-rayed through without trouble, and these needs pull the choice of material in different directions.
+A [reference object](../../glossary/r.md#reference-object) must keep its calibrated dimensions between calibrations, show up well in CT, and be X-rayed through without trouble, and these needs pull the choice of material in different directions.
 This page gathers the material properties the sources state and the evidence they give on thermal, moisture and long-term stability, joints and handling.
 
 ## In brief
 
 - Selection factors named: intended use, thermal and long-term stability, attenuation, machinability, cost, homogeneity and joining.
-- Ruby or ceramic spheres on [carbon-fibre](../../glossary/f.md#fibre-reinforced-polymer) frames recur; [invar](../../glossary/i.md#invar), glass ceramics and low-expansion ceramics serve where expansion must be near zero.
+- Ruby or ceramic spheres on [carbon-fibre](../../glossary/f.md#fibre-reinforced-polymer) frames recur; [invar](../../glossary/i.md#invar), [glass ceramics](../../glossary/g.md#glass-ceramic) and low-expansion ceramics serve where expansion must be near zero.
 - Glass ceramics shrank by about 0.16–0.23 ppm a year over two years; synthetic quartz stayed within a few nanometres.
-- Polymer step gauges held within 3–4 µm over a year; an ABS part grew about 15 µm between 50 and 90 % relative humidity.
-- Adhesives can expand by more than 100e-6 /K; screws can bend parts and cause metal artefacts.
+- Polymer [step gauges](../../glossary/s.md#step-gauge) held within 3–4 µm over a year; an ABS part grew about 15 µm between 50 and 90 % relative humidity.
+- Adhesives can expand by more than 100e-6 /K; screws can bend parts and cause [metal artefacts](../../glossary/m.md#metal-artefact).
 - Long-term data on carbon-fibre frames and adhesives were not found; the CT-side time series are of instrument drift.
 
 ## Choosing a material
@@ -19,9 +19,9 @@ This page gathers the material properties the sources state and the evidence the
 - A Padova good-practice guide lists the selection factors above and draws material charts limited to expansion below 30e-6 /K and density below 5000 kg/m³ [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
   - Carbon-fibre frames with ruby spheres recur for stability, stiffness, cost, commercial sphere grades and contrast.
   - Aluminium is favoured for machining; polymers absorb water and are noted as not stable in the long term.
-  - It tabulates attenuation coefficients at 20–200 kV for the usual materials, cited from NIST data.
+  - It tabulates [attenuation coefficients](../../glossary/a.md#attenuation-coefficient) at 20–200 kV for the usual materials, cited from NIST data.
 - A Croatian thesis asks for a material penetrable at the available power, stable in time, and fixtures that do not disturb the grey-value histogram [Horvatić Novak 2018](../../sources/c/ct-traceability-dimensional-metrology-thesis_horvaticnovak_2018.md).
-- A ceramic-stem sphere forest was proposed instead of carbon fibre for stability in CMM calibration, as cited in a NIST paper [Muralikrishnan et al. 2021a](../../sources/b/b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021.md).
+- A ceramic-stem [sphere forest](../../glossary/s.md#sphere-forest) was proposed instead of carbon fibre for stability in CMM calibration, as cited in a NIST paper [Muralikrishnan et al. 2021a](../../sources/b/b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021.md).
 - Same-material artefacts in titanium and AlSi10Mg match the part instead [Su et al. 2019](../../sources/l/lattice-dimension-traceable-holeplate_su_2019.md) [Holgado et al. 2025](../../sources/p/porosity-evaluation-classification-am-xct_holgado_2025.md).
 
 ## Properties as stated
@@ -48,14 +48,14 @@ This page gathers the material properties the sources state and the evidence the
 - Invar foils measured below 1e-6 /K [Neuschaefer-Rube et al. 2022](../../sources/r/radiographic-scale-calibration-validation_neuschaeferrube_2022.md); an Invar fixture 1.5e-6 /K [Gonzalez-Madruga et al. 2016](../../sources/h/humidity-length-polymer-parts_gonzalezmadruga_2016.md).
 - A low-expansion ceramic sphere object: 0.0e-6 /K ± 0.5e-8 /K, as stated [Sato et al. 2015](../../sources/i/interim-check-xct-performance_sato_2015.md).
 - AlSi10Mg: about 23.8–23.9 µm/(m·°C), as used [Holgado et al. 2025](../../sources/p/porosity-evaluation-classification-am-xct_holgado_2025.md).
-- Artefacts of key comparisons: steel ball plate (11.5 ± 1.0)e-6 /K, glass-ceramic hole plate (0 ± 0.5)e-6 /K [Takatsuji 2012](../../sources/a/apmp-l-k6-ball-hole-plate-comparison_takatsuji_2012.md).
+- Artefacts of [key comparisons](../../glossary/k.md#key-comparison): steel [ball plate](../../glossary/b.md#ball-plate) (11.5 ± 1.0)e-6 /K, glass-ceramic [hole plate](../../glossary/h.md#hole-plate) (0 ± 0.5)e-6 /K [Takatsuji 2012](../../sources/a/apmp-l-k6-ball-hole-plate-comparison_takatsuji_2012.md).
 
 ## Frames, stems and joints
 
 - Adhesives can exceed 100e-6 /K and should be kept thin; screws can bend parts, relax and cause metal artefacts [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
 - Joints in use: two-component epoxy for ruby spheres on carbon fibre [Müller et al. 2012](../../sources/c/ct-ball-plate-reference-object_muller_2012.md); spheres glued in concave seats [Vigorelli 2023](../../sources/x/xct-dimensional-cultural-heritage_vigorelli_2023.md).
 - PEEK screws hold the aluminium and titanium halves of a cube [Reiter et al. 2019](../../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
-- Silicon chips are joined by direct bonding, with no adhesive [Kim et al. 2025b](../../sources/x/xct-flaw-phantom-photolithography_kim_2025.md).
+- Silicon chips are joined by [direct bonding](../../glossary/d.md#direct-bonding), with no adhesive [Kim et al. 2025b](../../sources/x/xct-flaw-phantom-photolithography_kim_2025.md).
 - Hole foils sit in a holder of polycarbonate, PET and PEEK that lets them expand freely [Neuschaefer-Rube et al. 2022](../../sources/r/radiographic-scale-calibration-validation_neuschaeferrube_2022.md).
 - Ruby probes stick to aluminium during tactile calibration; a diamond probe was used instead [Reiter et al. 2019](../../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
 
@@ -70,8 +70,8 @@ This page gathers the material properties the sources state and the evidence the
 - Polymer precision spheres on a printed resin base changed in diameter by 1.64 µm (PTFE), 4.84 µm (POM), 2.35 µm (PP) and 9.79 µm (nylon) [Gallardo et al. 2022](../../sources/p/polymer-spheres-dimensional-stability-ct-standard_gallardo_2022.md).
   - Sphere distances changed by 13.8 µm (CT) and 19.5 µm (CMM); the base grew uniformly; the time span was not given.
 - A 27-sphere forest on Invar repeated within 2 µm over two months [Fujimoto et al. 2015](../../sources/d/dimensional-xct-development_fujimoto_2015.md).
-- Step cylinders of a European project cracked over time [Neuschaefer-Rube 2022](../../sources/a/advanct-final-publishable-report_euramet_2021.md).
-- Carbon-fibre ball bars are treated as length-stable; one set of certificates states zero expansion [Katić et al. 2020](../../sources/t/temperature-induced-errors-xct_katic_2020.md) [Budiš 2013](../../sources/x/xray-microtomography-metrology-comparison_budis_2013.md).
+- [Step cylinders](../../glossary/s.md#step-cylinder) of a European project cracked over time [Neuschaefer-Rube 2022](../../sources/a/advanct-final-publishable-report_euramet_2021.md).
+- Carbon-fibre [ball bars](../../glossary/b.md#ball-bar) are treated as length-stable; one set of certificates states zero expansion [Katić et al. 2020](../../sources/t/temperature-induced-errors-xct_katic_2020.md) [Budiš 2013](../../sources/x/xray-microtomography-metrology-comparison_budis_2013.md).
 - Drift series in the CT sources are of the instrument, not the artefact [Vigorelli 2023](../../sources/x/xct-dimensional-cultural-heritage_vigorelli_2023.md) [Sato et al. 2015](../../sources/i/interim-check-xct-performance_sato_2015.md).
 
 ## Moisture

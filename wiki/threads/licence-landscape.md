@@ -10,7 +10,7 @@ This page lists the licences of the tools the research recorded, grouped by lice
 - The research recorded 81 tool entries in two surveys, one for the imaging side and one for the geometry side; each tool has its own page with its licence as recorded.
 - About two thirds are under a [permissive licence](../glossary/p.md#permissive-licence); 9 are under a weak [copyleft](../glossary/c.md#copyleft) licence, 15 under a strong copyleft licence (the GPL), one under a [non-commercial licence](../glossary/c.md#creative-commons-licence) and three have no licence at all.
 - Several copyleft tools are back ends that other tools call or build on: two projector libraries, a mesh library and a CAD kernel.
-- Some licences were read only from package metadata, some tools add terms such as citation requests, and bundled third-party code and model weights were not all read.
+- Some licences were read only from package [metadata](../glossary/m.md#metadata), some tools add terms such as citation requests, and bundled third-party code and model weights were not all read.
 - Code that authors name in papers was not surveyed, and its licences were not checked.
 
 ## Counts by licence family
@@ -42,7 +42,7 @@ Counts are by entry, as the synthesis recounted them; a tool with a split licenc
 
 ### Open content
 
-- [DCC ontology and SI Digital Framework data](../software/dcc-ontology-and-si-digital-framework-data.md): CC-BY-4.0 for the ontology, CC-BY-3.0-IGO for the SI graphs.
+- [DCC ontology and SI Digital Framework data](../software/dcc-ontology-and-si-digital-framework-data.md): CC-BY-4.0 for the [ontology](../glossary/o.md#ontology), CC-BY-3.0-IGO for the SI graphs.
 
 ### Weak copyleft
 
@@ -65,13 +65,13 @@ Counts are by entry, as the synthesis recounted them; a tool with a split licenc
 
 ## Copyleft back ends that other tools depend on
 
-- ASTRA and tomosipo are the projector back ends called by CIL through its ASTRA plugin, by tomopy, noise2inverse and the DIRECTT GUI.
+- ASTRA and tomosipo are the projector back ends called by CIL through its ASTRA plugin, by tomopy, [noise2inverse](../glossary/n.md#noise2inverse) and the [DIRECTT](../glossary/d.md#directt) GUI.
 - Code published with two papers is built on ASTRA: a neural-network reconstruction [Lagerwerf et al. 2020](../sources/n/nn-fdk-shallow-neural-networks-cone-beam_lagerwerf_2020.md) and a multi-orientation method [Kostenko et al. 2018](../sources/r/registration-based-multi-orientation-tomography_kostenko_2018.md).
 - CGAL, with tetgen, is pulled in by libigl's copyleft directory.
 - VCGlib sits under MeshLab and PyMeshLab.
 - Open CASCADE sits under pythonocc-core, CadQuery, FreeCAD and Mayo.
 - Geant4 sits under GATE 10.
-- Trainable Weka Segmentation bundles a [random-forest](../glossary/r.md#random-forest) library under GPL-2.0.
+- Trainable Weka [Segmentation](../glossary/s.md#segmentation) bundles a [random-forest](../glossary/r.md#random-forest) library under GPL-2.0.
 
 ## Licences read from metadata, extra terms and unread parts
 
@@ -86,8 +86,8 @@ Counts are by entry, as the synthesis recounted them; a tool with a split licenc
 
 These programs are named in source entries; they were not surveyed as tools and their licences were not checked.
 
-- Surface and mesh: a probabilistic marching cubes code [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md), a watertight-mesh code [Huang et al. 2020](../sources/m/manifoldplus-watertight-manifold-triangle-soups_huang_2020.md), a surface-reconstruction benchmark [Sulzer et al. 2023](../sources/s/survey-benchmark-surface-reconstruction-point-clouds_sulzer_2023.md).
-- Graphs and reconstruction: max-flow implementations [Jensen et al. 2022](../sources/m/min-cut-max-flow-algorithms-review-vision_jensen_2022.md), a polychromatic reconstruction code [Gu & Dogandžić 2015](../sources/p/polychromatic-reconstruction-mass-attenuation-spectrum_gu_2015.md), [total-variation](../glossary/t.md#total-variation) [denoising](../glossary/d.md#denoising) [Duran et al. 2013](../sources/t/total-variation-denoising-chambolle-projection_duran_2013.md).
+- Surface and mesh: a [probabilistic marching cubes](../glossary/p.md#probabilistic-marching-cubes) code [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md), a watertight-mesh code [Huang et al. 2020](../sources/m/manifoldplus-watertight-manifold-triangle-soups_huang_2020.md), a surface-reconstruction benchmark [Sulzer et al. 2023](../sources/s/survey-benchmark-surface-reconstruction-point-clouds_sulzer_2023.md).
+- Graphs and reconstruction: max-flow implementations [Jensen et al. 2022](../sources/m/min-cut-max-flow-algorithms-review-vision_jensen_2022.md), a [polychromatic](../glossary/p.md#polychromatic) reconstruction code [Gu & Dogandžić 2015](../sources/p/polychromatic-reconstruction-mass-attenuation-spectrum_gu_2015.md), [total-variation](../glossary/t.md#total-variation) [denoising](../glossary/d.md#denoising) [Duran et al. 2013](../sources/t/total-variation-denoising-chambolle-projection_duran_2013.md).
 - Registration and thickness: a correlative registration tool [Potier et al. 2021](../sources/r/registration-error-estimation-framework-correlative_potier_2021.md), a globally optimal ICP [Yang et al. 2016](../sources/g/go-icp-global-optimal-registration_yang_2016.md), a thickness analyser [Baltadouros & Duflou 2026](../sources/p/process-aware-thickness-analysis-cad_baltadouros_2026.md).
 - Records: a toolkit for signatures in model files [Hedberg et al. 2016a](../sources/e/embedding-x509-certificates-3d-models_hedberg_2016.md) and an evidence-layer package [Nakrani 2026](../sources/a/auditweave-tamper-evident-evidence-layer_nakrani_2026.md).
 - Fibres: a fibre-bed pipeline stated as permissively licensed, not read [de Siqueira et al. 2021](../sources/f/fibre-segmentation-unidirectional-beds-fcn_siqueira_2021.md).

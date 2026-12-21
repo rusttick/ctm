@@ -10,7 +10,7 @@ This page gathers the corrections that model this error with the help of a first
 - [Beam hardening](../glossary/b.md#beam-hardening) makes attenuation grow less than linearly with thickness; a review lists the correction families used in industrial CT.
 - [Reprojection-based beam-hardening correction](../glossary/r.md#reprojection-based-beam-hardening-correction) segments a first reconstruction into materials, simulates the [polychromatic](../glossary/p.md#polychromatic) error and removes it. It needs the [projections](../glossary/p.md#projection), except in one image-domain variant.
 - A thesis compared four families on industrial [phantoms](../glossary/p.md#phantom); each reduced some artefacts and had drawbacks that the thesis states.
-- A calibrated multi-material reference object serves as a benchmark on dimensional measurands.
+- A calibrated multi-material [reference object](../glossary/r.md#reference-object) serves as a benchmark on dimensional [measurands](../glossary/m.md#measurand).
 - Learned methods are few; one estimates beam-hardening parameters for single-material additive parts.
 - Models need per-material [attenuation coefficients](../glossary/a.md#attenuation-coefficient) and densities. Open tables cover elements, compounds and about 410 materials, but not several common engineering materials.
 
@@ -18,7 +18,7 @@ This page gathers the corrections that model this error with the help of a first
 
 - Low-energy photons are absorbed first, so the mean energy rises with path length; homogeneous parts show [cupping](../glossary/c.md#cupping) and [streaks](../glossary/s.md#streak-artefact) [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md).
 - The review lists these families: physical prefiltration, single-material [beam-hardening linearisation](../glossary/b.md#beam-hardening-linearisation), a [bimodal energy model](../glossary/b.md#bimodal-energy-model), a post-reconstruction polynomial, and two-material sequential correction.
-  Further: [iterative polychromatic reconstruction](../glossary/p.md#polyenergetic-reconstruction), segmentation and reprojection, step-wedge multi-material linearisation, and Monte Carlo-based approaches [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md).
+  Further: [iterative polychromatic reconstruction](../glossary/p.md#polyenergetic-reconstruction), [segmentation](../glossary/s.md#segmentation) and reprojection, step-wedge multi-material linearisation, and Monte Carlo-based approaches [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md).
 - The authors note that multi-material correction without prior knowledge of [spectrum](../glossary/x.md#x-ray-spectrum) or materials remains open.
 - Linearisation on the projections is on [Projection correction (stage B)](B-projection-correction.md); spectrum models inside the reconstruction are on [Reconstruction (stage D)](D-reconstruction.md).
 
@@ -35,7 +35,7 @@ This page gathers the corrections that model this error with the help of a first
   - The path length of the dense material along each ray is traced through a first reconstruction; projections are corrected and reconstructed again.
   - Performance was comparable with the conventional method at 0.6 % of its memory.
   - Simulated hole-radius offsets: largest about 10 µm uncorrected against under 3 µm corrected; under 2 µm in a four-material simulation.
-  - Experiments: a steel-in-nylon rod phantom (240 kVp, peak tube voltage) and the aluminium–titanium hole cube of PTB, the German national metrology institute (200 kVp), on laboratory [cone-beam](../glossary/c.md#cone-beam) systems.
+  - Experiments: a steel-in-nylon rod phantom (240 kVp, peak [tube voltage](../glossary/t.md#tube-voltage)) and the aluminium–titanium hole cube of PTB, the German [national metrology institute](../glossary/n.md#national-metrology-institute) (200 kVp), on laboratory [cone-beam](../glossary/c.md#cone-beam) systems.
   - It needs a spectrum model and the material identities; no public code.
 - A variant that also works on the volume alone [Zhao et al. 2018](../sources/m/multi-material-beam-hardening-correction-ct_zhao_2018.md):
   - The uncorrected volume is segmented into a few components and reprojected twice: with an estimated polychromatic spectrum and with one energy.
@@ -64,9 +64,9 @@ This page gathers the corrections that model this error with the help of a first
 - The PTB [multi-material hole cube](../glossary/m.md#multi-material-hole-cube) was used to test two empirical corrections on lengths [Reiter et al. 2019](../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
   - The 30 mm cube has halves of aluminium EN AW 5083 and Ti6Al4V; [voxel size](../glossary/v.md#voxel-size) about 31.7 µm.
   - [Empirical cupping correction](../glossary/e.md#empirical-cupping-correction) reduced the extreme multi-material length errors by more than a factor of 4.
-  - [Empirical dual-energy calibration](../glossary/e.md#empirical-dual-energy-calibration) made grey values more even but gave a slightly larger total error range, owing to noise.
+  - [Empirical dual-energy calibration](../glossary/e.md#empirical-dual-energy-calibration) made [grey values](../glossary/g.md#grey-value) more even but gave a slightly larger total error range, owing to noise.
   - Aluminium with titanium is a moderate pair; steel or tungsten with plastic was not covered.
-- In a simulated steel pin in a steel step cylinder, the diameter step was about 2.5 µm with no correction, 3.5 µm over-corrected and near zero when optimised [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md).
+- In a simulated steel pin in a steel [step cylinder](../glossary/s.md#step-cylinder), the diameter step was about 2.5 µm with no correction, 3.5 µm over-corrected and near zero when optimised [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md).
 
 ## Learned correction
 
@@ -81,7 +81,7 @@ This page gathers the corrections that model this error with the help of a first
 ## Material composition and attenuation data
 
 - XCOM computes attenuation for any element, compound or mixture from 1 keV to 100 GeV [Berger et al. 2010](../sources/x/xcom-photon-cross-sections_berger_2010.md).
-  - Compound values are mass-weighted sums of element values (the [mixture rule](../glossary/m.md#mixture-rule)); molecular and solid-state effects near absorption edges are not modelled.
+  - Compound values are mass-weighted sums of element values (the [mixture rule](../glossary/m.md#mixture-rule)); molecular and solid-state effects near [absorption edges](../glossary/a.md#absorption-edge) are not modelled.
 - NIST tables give [mass attenuation coefficients](../glossary/a.md#attenuation-coefficient) for elements Z = 1–92 and 48 substances, 1 keV–20 MeV, with densities and compositions
   [Hubbell & Seltzer 2004](../sources/x/xray-mass-attenuation-coefficients_hubbell_2004.md).
 - A public-domain compendium lists density and elemental composition ([weight and atom fractions](../glossary/m.md#mass-fraction)) for about 410 materials [Detwiler et al. 2021](../sources/m/material-composition-compendium-radiation-transport_detwiler_2021.md).
@@ -117,6 +117,7 @@ This page gathers the corrections that model this error with the help of a first
 - [Chen et al. 2016](../sources/b/beam-hardening-new-manifestation-correction_chen_2016.md) — 硬化伪影的新型表现形式及其校正 [Form and correction of a new type of artifact induced by beam hardening]
 - [Detwiler et al. 2021](../sources/m/material-composition-compendium-radiation-transport_detwiler_2021.md) — Compendium of Material Composition Data for Radiation Transport Modeling, PNNL-15870 Rev
 - [Gallardo et al. 2024](../sources/m/metal-polymer-material-density-xct_gallardo_2024.md) — On the effect of material density in dimensional evaluations by X-ray computed tomography of metal-polymer multi-material parts
+- [Hubbell & Seltzer 2004](../sources/x/xray-mass-attenuation-coefficients_hubbell_2004.md) — Hubbell, J.H.; Seltzer, S.M. (2004, v1.4; first issued 1995 as NISTIR 5632). Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficien
 - [Ostrowska et al. 2024](../sources/c/ct-voltage-selection-material-density_ostrowska_2024.md) — A New Methodology for Selecting CT Scanning Parameters Depending on the Density of Materials
 - [Rahman et al. 2023](../sources/d/deep-learning-workflow-accelerated-industrial-xct_rahman_2023.md) — Deep learning based workflow for accelerated industrial X-ray computed tomography
 - [Reiter et al. 2019](../sources/b/beam-hardening-multi-material-reference_reiter_2018.md) — Case study of empirical beam hardening correction methods for dimensional X-ray computed tomography using a dedicated multi-material reference standard
@@ -124,7 +125,6 @@ This page gathers the corrections that model this error with the help of a first
 - [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md) — Simulation-aided investigation of beam hardening induced errors in CT dimensional metrology
 - [Van Gompel et al. 2011](../sources/i/iterative-beam-hardening-correction-ct_vangompel_2011.md) — Iterative correction of beam hardening artifacts in CT. Medical Physics 38(S1):S36-S49
 - [XCal](../software/xcal.md)
-- [Xray mass attenuation coefficients (2004)](../sources/x/xray-mass-attenuation-coefficients_hubbell_2004.md) — Hubbell, J.H.; Seltzer, S.M. (2004, v1.4; first issued 1995 as NISTIR 5632). Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficien
 - [Zhao et al. 2018](../sources/m/multi-material-beam-hardening-correction-ct_zhao_2018.md) — Multi-materials beam hardening artifacts correction for computed tomography (CT) based on X-ray spectrum estimation
 
 ## Built from

@@ -12,7 +12,7 @@ This page describes the report definitions and data models the research found fo
 - A community data dictionary of about 830 items and a data model with a test-inspection-characterisation module record AM data with their pedigree.
 - A layered data architecture links measurement records to the feedstock and process history of the specimen.
 - The ISO/ASTM standards on AM data packages and part qualification are recorded by designation and title only.
-- One project uses the calibration-certificate schema as a digital test report for AM parts.
+- One project uses the calibration-certificate [schema](../../glossary/s.md#schema) as a [digital test report](../../glossary/d.md#digital-test-report) for AM parts.
 
 ## Space powder-bed fusion documents
 
@@ -29,12 +29,12 @@ What the reports hold:
 
 On CT:
 
-- X-ray CT is required on prototypes (100 %) and, depending on safety class, on flight parts, to detect internal defects per ASTM E1570 and E1441.
-- A note says CT can also give porosity level and defect size, shape and location.
+- X-ray CT is required on prototypes (100 %) and, depending on safety class, on flight parts, to detect internal [defects](../../glossary/d.md#defect) per ASTM E1570 and E1441.
+- A note says CT can also give [porosity](../../glossary/p.md#porosity) level and defect size, shape and location.
 - The note asks for a [voxel size](../../glossary/v.md#voxel-size) at which the smallest acceptable defect spans at least two voxels.
 - CT may be replaced by 2D X-ray if agreed, and by customised or destructive tests where CT is not technically feasible.
 
-NASA's AM standard builds on an AM control plan, qualified material processes and part production plans, with witness specimens and quantitative NDE for the highest part class [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md); its defect content is on [Defects by material and process](../defects-by-material-and-process/README.md).
+NASA's AM standard builds on an AM [control plan](../../glossary/c.md#control-plan), qualified material processes and part production plans, with witness specimens and quantitative NDE for the highest part class [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md); its defect content is on [Defects by material and process](../defects-by-material-and-process/README.md).
 
 ## Data dictionaries and data models
 
@@ -62,7 +62,7 @@ The research records these joint ISO/ASTM and ASTM standards by designation and 
 
 ## A digital test report for AM parts
 
-- A German project built a machine-readable test report for AM parts on the qualification requirements of ISO/ASTM 52908 and 52902 [Laquai & Krasniqi 2026](../../sources/d/digital-test-report-additive-parts-dcc_laquai_2026.md).
+- A German project built a [machine-readable](../../glossary/m.md#machine-readable) [test report](../../glossary/t.md#test-report) for AM parts on the qualification requirements of ISO/ASTM 52908 and 52902 [Laquai & Krasniqi 2026](../../sources/d/digital-test-report-additive-parts-dcc_laquai_2026.md).
   - A test platform holding the part and specimens for mechanical and geometric tests is built repeatedly with different parameters.
   - The calibration-certificate schema serves as the container; only the abstract was read. See [Digital certificates and reports as outputs](digital-certificates-and-reports.md).
 
@@ -82,7 +82,7 @@ The research records these joint ISO/ASTM and ASTM standards by designation and 
 ## Sources
 
 - [ECSS-Q-ST-70-80C](../../sources/e/ecss-q-st-70-80c-metallic-pbf-space_ecss_2021.md) — ECSS-Q-ST-70-80C — Space product assurance — Processing and quality assurance requirements for metallic powder bed fusion technologies for space applications. Noordwijk: …
-- [ISO ASTM AM part qualification data standards](../../sources/i/iso-astm-am-part-qualification-data-standards_iso.md) — ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM co-publica
+- [ISO/ASTM additive manufacturing documentation standards (series)](../../sources/i/iso-astm-am-part-qualification-data-standards_iso.md) — ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM co-publica
 - [Kuan et al. 2024](../../sources/a/am-common-data-dictionary-model_kuan_2024.md) — A Common Data Dictionary and Common Data Model for Additive Manufacturing
 - [Laquai & Krasniqi 2026](../../sources/d/digital-test-report-additive-parts-dcc_laquai_2026.md) — Entwicklung eines digitalen Prüfberichts für additiv gefertigte Bauteile
 - [Li et al. 2024](../../sources/a/am-standard-data-architecture_li_2024.md) — Toward a Standard Data Architecture for Additive Manufacturing

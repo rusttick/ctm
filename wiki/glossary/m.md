@@ -604,7 +604,7 @@ Main article: [Beam-hardening correction and material data](../stages/beam-harde
 
 *Also: model attributes; non-displayed requirement; non-displayed requirements; 非表示要求事項; атрибуты модели*
 
-A requirement held in a 3D model as data without being shown as an annotation, such as a table of hole positions and tolerances. [Sarakai 2020](../sources/j/jis-b0060-dtpd-development_jama_2020.md) [金田徹 Kanada 2017](../sources/d/dtpd-3d-drawing-standard_kanada_2017.md)
+A requirement held in a 3D model as data without being shown as an annotation, such as a table of hole positions and tolerances. [Sarakai 2020](../sources/j/jis-b0060-dtpd-development_jama_2020.md) [Kanada 2017](../sources/d/dtpd-3d-drawing-standard_kanada_2017.md)
 
 Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 

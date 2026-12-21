@@ -25,7 +25,7 @@ ECSS-Q-ST-70-60C Rev.1 (30 April 2025). Space product assurance — Qualificatio
 - **Concepts:** technological feature; target condition; microsection (coupon A/B, Bn); thermal stress / rework simulation; annular ring; wedge void; resin void; hole-wall pull-away (HWPA); resin recession; nail heading; wicking; measling; crazing; smear; interconnect defect (ICD).
 - **Materials and conditions:** rigid (epoxy, polyimide), flex and rigid-flex laminates, HDI with microvias.
 - **Stated limitations:** the text contains no X-ray or CT inspection method; all internal features are evaluated destructively on coupons (no occurrence of "X-ray" or "radiograph" in the text).
-- **Related:** [ECSS 2022](ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md) (assembly); ECSS-Q-ST-70-12C (PCB design); IPC-6012 / IPC-A-600 (designation only, see [IPC electronics acceptability standards (2024)](../i/ipc-electronics-acceptability-standards_ipc_2024.md)).
+- **Related:** [ECSS 2022](ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md) (assembly); ECSS-Q-ST-70-12C (PCB design); IPC-6012 / IPC-A-600 (designation only, see [IPC acceptability standards (series)](../i/ipc-electronics-acceptability-standards_ipc_2024.md)).
 
 ## Named in the research record
 

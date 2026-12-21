@@ -2,13 +2,13 @@
 
 # NDT standards for CT systems
 
-The non-destructive testing side of CT has its own standards: how a CT system is built and operated, how its image quality is tested, and how a system and a test procedure are qualified for a task.
+The [non-destructive testing](../../glossary/n.md#non-destructive-testing) side of CT has its own standards: how a CT system is built and operated, how its image quality is tested, and how a system and a test procedure are qualified for a task.
 They come from ISO and CEN, from ASTM in the United States and from China's national and military series, and they concern image quality more than dimensional accuracy.
 
 ## In brief
 
 - The ISO 15708 series (vocabulary; principles, equipment and samples; operation and interpretation; qualification) replaced the European EN 16016 series of 2011.
-- ISO 15708-4 qualifies both a CT test procedure, for defects or dimensions, and the CT system itself, and includes a resolution and a density-resolution method.
+- ISO 15708-4 qualifies both a CT test procedure, for [defects](../../glossary/d.md#defect) or dimensions, and the CT system itself, and includes a resolution and a density-resolution method.
 - ASTM subcommittee E07.01 has a set of CT guides, practices and test methods; the record holds their designations, titles and editions only.
 - China has a GB/T series of 2011–2018, adoptions of the 2017 ISO parts in 2021, and two military standards; no GB/T standard for dimensional CT was found.
 - A Chinese comparison found ISO 15708 to be one end-to-end process and the ASTM documents to be separate focused ones.
@@ -31,23 +31,23 @@ They come from ISO and CEN, from ASTM in the United States and from China's nati
 - Part 4:2025, qualification (second edition, 20 pages) [ISO 15708-4:2025](../../sources/i/iso-15708-4-qualification-preview_iso_2025.md):
   - qualification of defect testing: objects and features, feature detectability, parameter setting, verification of suitability, consistency check, documentation;
   - qualification of dimensional testing: task, parameter setting, degree of accuracy, consistency check, documentation;
-  - qualification of the CT system: an overall system check, plus component checks of manipulator, image scale, beam-axis perpendicularity, focal spot, tube stability, detector, reconstruction and visualisation;
-  - an example evaluation of system resolution, with advice on reference objects, and a [density resolution](../../glossary/d.md#density-resolution) method with high- and low-energy reference objects;
-  - the 2025 edition corrects insert densities and grey values in clause 6.4.4.
-- The record names the qualification side as [CT system qualification](../../glossary/c.md#ct-system-qualification); its dimensional counterpart is the acceptance test ([Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md)).
+  - qualification of the CT system: an overall system check, plus component checks of manipulator, image scale, beam-axis perpendicularity, [focal spot](../../glossary/f.md#focal-spot), tube stability, detector, reconstruction and visualisation;
+  - an example evaluation of system resolution, with advice on [reference objects](../../glossary/r.md#reference-object), and a [density resolution](../../glossary/d.md#density-resolution) method with high- and low-energy reference objects;
+  - the 2025 edition corrects insert densities and [grey values](../../glossary/g.md#grey-value) in clause 6.4.4.
+- The record names the qualification side as [CT system qualification](../../glossary/c.md#ct-system-qualification); its dimensional counterpart is the [acceptance test](../../glossary/a.md#acceptance-test) ([Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md)).
 - Planned part 5, "Performance evaluation and long-term stability": see [History and status of CT standardisation](ct-standardisation-history-and-status.md).
 
 ## ASTM E07.01 documents
 
 ASTM's pages refuse automated access and carry a notice that forbids AI use of its standards, so the research records these by designation, title and edition only.
 
-- [ASTM E1441-19](../../sources/a/astm-e1441-ct-guide_astm_2019.md) Standard Guide for Computed Tomography (CT); a retailer lists a 2026 reapproval.
-- [ASTM E1570-19](../../sources/a/astm-e1570-ct-examination_astm_2019.md) Standard Practice for Fan Beam Computed Tomographic (CT) Examination; reaffirmed 2026 per one listing, a revision in progress.
+- [ASTM E1441-19](../../sources/a/astm-e1441-ct-guide_astm_2019.md) Standard Guide for [Computed Tomography](../../glossary/c.md#computed-tomography) (CT); a retailer lists a 2026 reapproval.
+- [ASTM E1570-19](../../sources/a/astm-e1570-ct-examination_astm_2019.md) Standard Practice for [Fan Beam](../../glossary/f.md#fan-beam) Computed Tomographic (CT) Examination; reaffirmed 2026 per one listing, a revision in progress.
 - [ASTM E1672-12(2020)](../../sources/a/astm-e1672-ct-system-selection_astm_2012.md) Standard Guide for Computed Tomography (CT) System Selection.
 - [ASTM E1695-20e1](../../sources/a/astm-e1695-ct-system-performance_astm_2020.md) Standard Test Method for Measurement of Computed Tomography (CT) System Performance; a revision in progress.
 - [ASTM E1935-97(2019)](../../sources/a/astm-e1935-ct-density_astm_1997.md) Standard Test Method for Calibrating and Measuring CT Density.
 - [ASTM E1814-25](../../sources/a/astm-e1814-ct-castings_astm_2025.md) Standard Practice for Computed Tomographic (CT) Examination of Castings; replaces E1814-14(2022).
-- [ASTM E3375-23](../../sources/a/astm-e3375-cone-beam-ct-examination_astm_2023.md) Standard Practice for Cone Beam Computed Tomographic (CT) Examination.
+- [ASTM E3375-23](../../sources/a/astm-e3375-cone-beam-ct-examination_astm_2023.md) Standard Practice for [Cone Beam](../../glossary/c.md#cone-beam) Computed Tomographic (CT) Examination.
 - [ASTM E3505-25](../../sources/a/astm-e3505-ct-detail-detection-sensitivity_astm_2025.md) Standard Practice for Direct Determination of Computed Tomography (CT) Detail Detection Sensitivity and Calculation of Numerical Detection Limit.
 - ASTM E3166, on metal additive parts, is on [CT standards for additive manufacturing](additive-manufacturing-ct-standards.md); the drafts WK84977 and WK71550 are on [History and status of CT standardisation](ct-standardisation-history-and-status.md).
 - A 2025 paper lists E1814 as the 2014 edition reapproved in 2022 [Obaton et al. 2025](../../sources/i/image-quality-ct-standardisation_obaton_2025.md).
@@ -63,14 +63,14 @@ The national NDT committee SAC/TC 56 publishes the civil series [GB/T industrial
 - Phantoms and density: a spatial-resolution phantom (GB/T 35391-2017), a density-resolution phantom (GB/T 35386-2017), a density measurement method (GB/T 35839-2018).
 - Further standards [GB/T CT standards (2011–2021)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md):
   - GB/T 41123.1–.3-2021 adopt ISO 15708-2, -3 and -4 of 2017; part 3 carries the Chinese title for "verification";
-  - GB/T 26593-2011 tests equipment: spatial resolution, density resolution, cursor positioning, slice thickness and CT-value standard deviation, for factory and type tests;
+  - GB/T 26593-2011 tests equipment: [spatial resolution](../../glossary/s.md#spatial-resolution), density resolution, cursor positioning, slice thickness and CT-value standard deviation, for factory and [type tests](../../glossary/t.md#type-test);
   - GB/T 37158-2018 and GB/T 37122-2018 give a test method and a phantom for the [maximum detectable steel thickness](../../glossary/m.md#maximum-detectable-steel-thickness).
   - The adoption relations come from catalogue snippets; the ISO parts have since been revised.
 - No GB/T standard for dimensional measurement with CT was found; the Chinese adoption series of ISO 10360 was not checked for a CT part.
 
 ## Chinese military standards (GJB)
 
-- GJB 5312-2004 (industrial CT testing) and GJB 5311-2004 (performance test methods for CT systems), known from an accreditation paper; their status was not verified [GJB 5311 and 5312](../../sources/g/gjb-industrial-ct-standards_gjb_2004.md).
+- GJB 5312-2004 (industrial CT testing) and GJB 5311-2004 (performance test methods for CT systems), known from an [accreditation](../../glossary/a.md#accreditation) paper; their status was not verified [GJB 5311 and 5312](../../sources/g/gjb-industrial-ct-standards_gjb_2004.md).
   - GJB 5312 asks for yearly checks of spatial and density resolution, and after installation, repair or part replacement.
   - It asks for verification of defect detection before testing and for CT personnel certification.
   - It was the standard most used for accrediting CT laboratories around 2021 (9 of 11 laboratories) [Ni et al. 2021](../../sources/i/industrial-ct-laboratory-accreditation-cnas_ni_2021.md).
@@ -110,8 +110,8 @@ The national NDT committee SAC/TC 56 publishes the civil series [GB/T industrial
 - [ASTM E1935-97(2019)](../../sources/a/astm-e1935-ct-density_astm_1997.md) — ASTM E1935-97(2019) — Standard Test Method for Calibrating and Measuring CT Density
 - [ASTM E3375-23](../../sources/a/astm-e3375-cone-beam-ct-examination_astm_2023.md) — ASTM E3375-23 — Standard Practice for Cone Beam Computed Tomographic (CT) Examination
 - [ASTM E3505-25](../../sources/a/astm-e3505-ct-detail-detection-sensitivity_astm_2025.md) — ASTM E3505-25 — Standard Practice for Direct Determination of Computed Tomography (CT) Detail Detection Sensitivity and Calculation of Numerical Detection Limit
+- [Chinese CT standards, supplement (series)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
 - [EN 16016-1/-2/-3/-4:2011](../../sources/e/en-16016-ct-series_cen_2011.md) — EN 16016-1/-2/-3/-4:2011 — Non destructive testing — Radiation methods — Computed tomography — Part 1: Terminology; Part 2: Principle, equipment and samples; Part 3: …
-- [GB t CT standards ISO adoptions supplement (2021)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
 - [GJB 5312-2004](../../sources/g/gjb-industrial-ct-standards_gjb_2004.md) — GJB 5312-2004 — 工业射线层析成像(CT)检测 [Industrial radiographic computed tomography (CT) testing]; GJB 5311-2004 工业CT系统性能测试方法 [Performance test methods for industrial CT …
 - [ISO 15708-2:2025](../../sources/i/iso-15708-2-principles-preview_iso_2025.md) — ISO 15708-2:2025 — Non-destructive testing — Radiation methods for computed tomography — Part 2: Principles, equipment and samples
 - [ISO 15708-3:2025](../../sources/i/iso-15708-3_iso_2025.md) — ISO 15708-3:2025 — Non-destructive testing — Radiation methods for computed tomography — Part 3: Operation and interpretation

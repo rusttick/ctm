@@ -10,9 +10,9 @@ Previous: [stage R (calibration and verification workflows)](R-calibration-and-v
 ## In brief
 
 - For a [traceable](../glossary/m.md#metrological-traceability) result, each calibration link must state the measured property, the measuring system, a result with documented uncertainty, and the references used.
-- Machine-readable formats cover parts of a record: [QIF](../glossary/q.md#qif) for dimensional results, a [DICOM structured report](../glossary/d.md#dicom-structured-report) for image-based measurements, and the [digital calibration certificate](../glossary/d.md#digital-calibration-certificate) with [D-SI](../glossary/d.md#d-si) for calibration data.
+- [Machine-readable](../glossary/m.md#machine-readable) formats cover parts of a record: [QIF](../glossary/q.md#qif) for dimensional results, a [DICOM structured report](../glossary/d.md#dicom-structured-report) for image-based measurements, and the [digital calibration certificate](../glossary/d.md#digital-calibration-certificate) with [D-SI](../glossary/d.md#d-si) for calibration data.
 - Uncertainty is optional in QIF results and has no [coverage factor](../glossary/c.md#coverage-factor) there; no source maps results from one format to another.
-- Conformity is recorded as pass or fail and finer states; one certificate guide keeps tolerance limits and acceptance limits apart.
+- Conformity is recorded as pass or fail and finer states; one certificate guide keeps tolerance limits and [acceptance limits](../glossary/a.md#acceptance-limit) apart.
 - [Provenance](../glossary/p.md#provenance) and [tamper evidence](../glossary/t.md#tamper-evidence) methods exist (signatures inside files, [hash chains](../glossary/h.md#hash-chain), [Merkle tree](../glossary/m.md#merkle-tree) logs, ledgers), but none is specific to CT, and none prevents tampering outright.
 - No source signs or archives CT volumes or [projections](../glossary/p.md#projection); no open code writes QIF results for CT.
 
@@ -22,7 +22,7 @@ Previous: [stage R (calibration and verification workflows)](R-calibration-and-v
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): as D0. No source describes how the corrections the system applied are recorded with the export.
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): the record points to the delivered volume and to one's own processing from there.
 - [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2. No source describes how the system's post-processing is recorded, or treats it as an uncertainty contributor.
-- [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): the record can point only to the system's [mesh](../glossary/t.md#triangle-mesh) or [point cloud](../glossary/p.md#point-cloud), not to grey values.
+- [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): the record can point only to the system's [mesh](../glossary/t.md#triangle-mesh) or [point cloud](../glossary/p.md#point-cloud), not to [grey values](../glossary/g.md#grey-value).
 - [D5 (results from the system software)](../data-levels/D5-system-results.md): no stage runs on the system's own results; they serve only as a comparison during validation.
   - Comparison practice comes from [interlaboratory comparisons](../glossary/i.md#interlaboratory-comparison) [Carmignato et al. 2011](../sources/f/first-intercomparison-ct-dimensional_carmignato_2011.md) [Obaton et al. 2023](../sources/x/xct-comparison-campaign-aluminium_obaton_2023.md).
   - Records of this kind appear in two sources: an image-based measurement report and a ledger of inspection results [Bridge et al. 2022](../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md) [Hafez et al. 2026](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md).
@@ -38,7 +38,7 @@ The stage map names four parts: value, uncertainty, [conformity](../glossary/c.m
   - The provider of a result is responsible for its traceability, and traceability alone does not make a result fit for purpose.
 - In QIF results, a measured number may carry a combined uncertainty and a mean error; both are optional [Ríos et al. 2020](../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md) [Dimensional Metrology Standards Consortium 2018b](../sources/q/qif3-results-statistics-schema_dmsc_2018.md).
 - [STEP](../glossary/s.md#step)'s measure schemas carry value and uncertainty qualifiers based on the [GUM](../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) [Ríos et al. 2020](../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md).
-- D-SI states an [expanded uncertainty](../glossary/s.md#standard-uncertainty) with coverage factor, probability and distribution, or a coverage interval; lists of values can carry a [covariance](../glossary/c.md#covariance) matrix [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
+- D-SI states an [expanded uncertainty](../glossary/s.md#standard-uncertainty) with coverage factor, probability and distribution, or a [coverage interval](../glossary/c.md#coverage-interval); lists of values can carry a [covariance](../glossary/c.md#covariance) matrix [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
 
 ### Conformity decision
 
@@ -55,11 +55,11 @@ The stage map names four parts: value, uncertainty, [conformity](../glossary/c.m
   - The traceability block names organisations, order and report numbers, inspection scope, software, operator and times.
 - A joint STEP and QIF practice carries persistent [UUIDs](../glossary/u.md#uuid) from the design model to the results [CAx Implementor Forum and Digital Metrology… 2026](../sources/r/rp-cross-domain-exchange-downstream_caxif_2026.md).
   - It recommends UUIDs that can be regenerated from part, serial number and entity, and notes that several QIF applications use random ones.
-- A demonstration of the QIF chain lists the plan's bill of characteristics with UUIDs, designators and links to features and [datums](../glossary/d.md#datum) [Huang et al. 2016](../sources/q/qif-end-to-end-demo-imts_huang_2016.md).
+- A demonstration of the QIF chain lists the plan's [bill of characteristics](../glossary/b.md#bill-of-characteristics) with UUIDs, designators and links to features and [datums](../glossary/d.md#datum) [Huang et al. 2016](../sources/q/qif-end-to-end-demo-imts_huang_2016.md).
 
 ### Links to evidence and processing
 
-- An inspection ledger record carries the detector model name and version, defects with confidence per defect, the overall result, the inspector, the organisation and a [time stamp](../glossary/t.md#time-stamp) [Hafez et al. 2026](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md).
+- An inspection ledger record carries the detector model name and version, [defects](../glossary/d.md#defect) with confidence per defect, the overall result, the inspector, the organisation and a [time stamp](../glossary/t.md#time-stamp) [Hafez et al. 2026](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md).
   - The images are stored elsewhere and bound to the record by their [hash](../glossary/h.md#hash).
 - A [DICOM](../glossary/d.md#dicom) measurement report stores regions of interest by value or by reference to a [segmentation](../glossary/s.md#segmentation), and references the source images [Bridge et al. 2022](../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md).
 - Scan descriptions can carry each parameter with unit, [standard uncertainty](../glossary/s.md#standard-uncertainty) and drift [WIPANO CTSimU Project 2023](../sources/c/ctsimu-scenario-file-format_bam_2023.md); one lab CT schema has measured and reference scaling factors [KIT Data Manager / NFFA-Europe contributors 2025](../sources/l/lab-ct-metadata-schema_kit_2024.md). See [CT data formats and metadata](../topics/ct-data-formats/README.md).
@@ -70,16 +70,16 @@ Details are on [Formats for result records](result-record-formats.md); the forma
 
 - Dimensional results: QIF results and statistics; STEP's inspection protocol; DMIS output; a STEP-plus-QIF [knowledge graph](../glossary/k.md#knowledge-graph).
 - Image-based results: the DICOM measurement report, of medical origin.
-- Calibration and conformity: the digital calibration certificate with D-SI, its ontology, reference-material and conformity-certificate variants.
-- Production data: an [asset administration shell](../glossary/a.md#asset-administration-shell) submodel for quality control in machining.
+- Calibration and conformity: the digital [calibration certificate](../glossary/c.md#calibration-certificate) with D-SI, its [ontology](../glossary/o.md#ontology), reference-material and conformity-certificate variants.
+- Production data: an [asset administration shell](../glossary/a.md#asset-administration-shell) [submodel](../glossary/s.md#submodel) for quality control in machining.
 - Forms for people: the first-article forms and an American standard for reporting measurement data.
-- Where they stop short: optional or absent uncertainty, no mapping between formats, and no process metadata in mesh and point formats.
+- Where they stop short: optional or absent uncertainty, no mapping between formats, and no process [metadata](../glossary/m.md#metadata) in mesh and point formats.
 
 ## Provenance and integrity
 
 Details are on [Provenance and integrity of result records](result-record-provenance-and-integrity.md); archival is on [Reproducibility and archival](../topics/reproducibility-and-archival/README.md).
 
-- A scoping study finds that traceability chains already express provenance, but provenance techniques have little uptake in industrial metrology [Cheney et al. 2021](../sources/p/provenance-curation-quality-metrology_cheney_2021.md).
+- A scoping study finds that traceability chains already [express](../glossary/e.md#express) provenance, but provenance techniques have little uptake in industrial metrology [Cheney et al. 2021](../sources/p/provenance-curation-quality-metrology_cheney_2021.md).
 - W3C PROV and workflow-run profiles describe who did what to which data [Moreau et al. 2013](../sources/p/prov-data-model_w3c_2013.md) [Leo et al. 2024](../sources/w/workflow-run-provenance-ro-crate_leo_2024.md).
 - Integrity methods: [signatures](../glossary/d.md#digital-signature) inside STEP and QIF files; hash chains; tree and Merkle logs; [transparency services](../glossary/t.md#transparency-service); [ledgers](../glossary/b.md#blockchain).
 - Each integrity source states tamper evidence, not tamper resistance; several need an outside anchor or trust root.
@@ -106,7 +106,7 @@ Details are on [Provenance and integrity of result records](result-record-proven
 ## Gaps and open questions
 
 - No source or code maps QIF results to certificates with D-SI, or to DICOM reports; the web search found only vendor pages, which were not used.
-- No source on signing or archiving CT volumes or projection sets, or on error bounds of lossy compression for measurement data.
+- No source on signing or archiving CT volumes or projection sets, or on error bounds of [lossy compression](../glossary/l.md#lossy-compression) for measurement data.
 - Which certificate type, if any, carries a first-article report.
 - Overlaps and conflicts among the first-article forms, the reporting standard, QIF results, space-agency report formats and DICOM reports.
 - Not read (walled): the main paper on digital representation of [measurement uncertainty](../glossary/m.md#measurement-uncertainty) (Hall and White 2021), and a 2025 paper on provenance and traceability.

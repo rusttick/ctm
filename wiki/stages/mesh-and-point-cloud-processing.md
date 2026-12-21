@@ -42,7 +42,7 @@ Each of these steps moves the surface, and the research found no source that sta
 
 ## Outliers and point denoising
 
-- A survey of learned point-cloud denoising sorts methods by supervision and by principle: moving points, following a score field, removing outliers then refining, or rebuilding
+- A survey of learned point-cloud [denoising](../glossary/d.md#denoising) sorts methods by supervision and by principle: moving points, following a score field, removing outliers then refining, or rebuilding
   [Wang et al. 2025](../sources/d/deep-learning-point-cloud-denoising-survey_wang_2025.md).
   - It notes classical statistical outlier removal as one step inside some pipelines.
   - Known failure modes are over-smoothing and outliers left after denoising.
@@ -65,18 +65,18 @@ Each of these steps moves the surface, and the research found no source that sta
   - Merging unconnected pairs can join separate parts, and non-manifold models are accepted.
   - The error is an estimate per vertex, not a guaranteed [Hausdorff distance](../glossary/h.md#hausdorff-distance) bound. Topology is not kept by default; boundaries need extra planes.
   - On 1997 hardware it reduced 70,000 faces to 100 in 15 s. No statement on dimensional accuracy.
-- Dual contouring includes an octree simplification with a test that keeps topology [Ju et al. 2002](../sources/d/dual-contouring-hermite-data_ju_2002.md); see [Surface representation (stage K)](K-surface-representation.md).
+- [Dual contouring](../glossary/d.md#dual-contouring) includes an octree simplification with a test that keeps topology [Ju et al. 2002](../sources/d/dual-contouring-hermite-data_ju_2002.md); see [Surface representation (stage K)](K-surface-representation.md).
 
 ## Repair
 
-- A survey classifies mesh defects by the process that made the mesh and by what the next step needs [Attene et al. 2013](../sources/p/polygon-mesh-repairing-application-perspective_attene_2013.md).
+- A survey classifies mesh [defects](../glossary/d.md#defect) by the process that made the mesh and by what the next step needs [Attene et al. 2013](../sources/p/polygon-mesh-repairing-application-perspective_attene_2013.md).
   - Defects: holes, gaps, [self-intersections](../glossary/s.md#self-intersection), degenerate and non-manifold elements, and wrong topology.
   - Repairs are local (on the surface) or global (through a volume); guarantees are often traded against fidelity to the input.
   - Meshes from iso-surfacing are among the inputs considered. Guaranteed minimally invasive repair is listed as open.
 - ManifoldPlus turns any [triangle soup](../glossary/t.md#triangle-soup) into a watertight, orientable manifold mesh [Huang et al. 2020](../sources/m/manifoldplus-watertight-manifold-triangle-soups_huang_2020.md).
   - Faces between occupied and empty cells of an octree are extracted at a chosen resolution; vertices are then projected back onto the input mesh.
   - It handles double surfaces, open boundaries, self-intersections and parts of zero volume; an optional step keeps sharp features.
-  - The voxel step limits fidelity below its resolution unless the projection recovers it. Tests used graphics models, not scans.
+  - The voxel step limits fidelity below its resolution unless the [projection](../glossary/p.md#projection) recovers it. Tests used graphics models, not scans.
 - Open item: MeshFix, a repair tool, was excluded and later re-admitted in principle; its licence has not been verified.
 
 ## Open-source tools
@@ -85,12 +85,12 @@ Each of these steps moves the surface, and the research found no source that sta
 - [VTK](../software/vtk.md) (BSD-3-Clause): quadric and other decimation, windowed-sinc smoothing, mesh cleaning, hole filling.
 - [CGAL](../software/cgal.md) (GPL-3.0-or-later or LGPL-3.0-or-later per file): Poisson and other reconstruction, mesh repair, hole filling, remeshing, edge-collapse simplification, outlier removal, normals.
 - Also listed for D4 surfaces: [PCL](../software/pcl.md) (BSD-3-Clause), [trimesh](../software/trimesh.md) (MIT), [libigl](../software/libigl.md) (MPL-2.0, with a GPL-3.0 part),
-  [VCGlib and MeshLab](../software/vcglib-and-meshlab.md) and [PyMeshLab](../software/pymeshlab.md) (GPL-3.0), [CloudCompare](../software/cloudcompare.md) (GPL version 2 or later). Their survey entries record mainly registration and evaluation functions.
+  [VCGlib and MeshLab](../software/vcglib-and-meshlab.md) and [PyMeshLab](../software/pymeshlab.md) (GPL-3.0), [CloudCompare](../software/cloudcompare.md) (GPL version 2 or later). Their survey entries record mainly [registration](../glossary/r.md#registration) and evaluation functions.
 - Author code with unread licences: ManifoldPlus and the reconstruction benchmark.
 
 ## Gaps and open questions
 
-- No source states how smoothing, decimation, repair, normal estimation or point sampling change diameters, wall thicknesses or form errors of CT-derived surfaces.
+- No source states how smoothing, decimation, repair, normal estimation or point sampling change diameters, [wall thicknesses](../glossary/w.md#wall-thickness) or [form errors](../glossary/f.md#form-error) of CT-derived surfaces.
 - Not collected: decimation with true error bounds, mesh-to-mesh error tools of the Metro type, and the statistical outlier-removal papers themselves.
 - No source quantifies CT uncertainty from a mesh alone.
 

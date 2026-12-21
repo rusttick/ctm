@@ -2,15 +2,15 @@
 
 # Uncertainty beyond measured values: detection, examination and learned stages
 
-Not every result of a CT inspection is a measured quantity: a defect may be found or missed, sorted into a class, or produced by a trained network.
+Not every result of a CT inspection is a measured quantity: a [defect](../../glossary/d.md#defect) may be found or missed, sorted into a class, or produced by a trained network.
 The general metrology record holds the beginnings of a vocabulary and a practice for such results, and names the uncertainty of learned stages as a gap.
 
 ## In brief
 
 - The draft fourth edition of the VIM adds [nominal properties](../../glossary/n.md#nominal-property) and their "examination", and [ordinal quantities](../../glossary/o.md#ordinal-quantity).
-- Japanese accreditation practice requires an uncertainty only for quantitative results; ordinal and nominal results need controlled conditions instead.
+- Japanese [accreditation](../../glossary/a.md#accreditation) practice requires an uncertainty only for quantitative results; ordinal and nominal results need controlled conditions instead.
 - A metrology review extends conformity risks to ordinal and categorical outcomes.
-- A Polish review argues that NDT indications call for [detection uncertainty](../../glossary/d.md#detection-uncertainty), not measurement uncertainty, expressed through [probability of detection](../../glossary/p.md#probability-of-detection) and false calls.
+- A Polish review argues that NDT indications call for [detection uncertainty](../../glossary/d.md#detection-uncertainty), not [measurement uncertainty](../../glossary/m.md#measurement-uncertainty), expressed through [probability of detection](../../glossary/p.md#probability-of-detection) and false calls.
 - For learned measurement stages, this area found one paywalled review and no open source; the work found later is on [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md).
 
 ## Nominal properties and examination
@@ -30,17 +30,17 @@ The general metrology record holds the beginnings of a vocabulary and a practice
   - It defines the result types with the VIM and Stevens' scale types, and gives a flowchart for whether an uncertainty must be evaluated.
   - A method standard's own uncertainty example may be cited when conditions match; otherwise the GUM or GUM-based guides apply.
   - The expanded uncertainty is reported with at most two significant digits, stating when contributions such as sampling are left out.
-- NIST TN 1900 includes qualitative measurands among its concepts [NIST TN 1900](../../sources/s/simple-guide-uncertainty-nist_possolo_2015.md).
+- NIST TN 1900 includes qualitative [measurands](../../glossary/m.md#measurand) among its concepts [NIST TN 1900](../../sources/s/simple-guide-uncertainty-nist_possolo_2015.md).
 
 ## Categorical outcomes in conformity assessment
 
-- A review of uncertainty in conformity assessment extends the probability of wrong decisions from quantity values to comparative, ordinal and categorical outcomes, dichotomous and multinomial [Pendrill 2014](../../sources/u/uncertainty-decision-making-conformity_pendrill_2014.md).
-- A CT method that decides conformity from grey values without a measured value is on [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md).
+- A review of uncertainty in [conformity assessment](../../glossary/c.md#conformity-assessment) extends the probability of wrong decisions from quantity values to comparative, ordinal and categorical outcomes, dichotomous and multinomial [Pendrill 2014](../../sources/u/uncertainty-decision-making-conformity_pendrill_2014.md).
+- A CT method that decides conformity from [grey values](../../glossary/g.md#grey-value) without a measured value is on [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md).
 
 ## Detection rather than measurement
 
 - A review by an engineer of the Polish technical inspection office argues that for finding discontinuities NDT gives indications, not measured values [Grześkowiak 2024](../../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md).
-  - The relevant quantity is then "test uncertainty" or "detection uncertainty": whether a discontinuity was detected.
+  - The relevant quantity is then "test uncertainty" or "detection uncertainty": whether a [discontinuity](../../glossary/d.md#discontinuity) was detected.
 - It reviews:
   - probability of detection and [probability of false indication](../../glossary/p.md#probability-of-false-call) from hit/miss counts;
   - the [a90/95](../../glossary/r.md#reliably-detectable-flaw-size) criterion, POD 90 % at 95 % confidence, which needs 45 of 46 discontinuities found;
@@ -48,7 +48,7 @@ The general metrology record holds the beginnings of a vocabulary and a practice
   - confidence bounds on POD curves;
   - model-based POD, including image classification on simulated radiographs and a human-factor correction.
 - Round-robin results cited in the review (as cited): manual ultrasonic POD 52.3 % and mechanised 83.6 % on 30–50 mm butt welds; typical NDT POD 60–70 % from large programmes.
-- Validation examples include radiography of 25 mm steel and ultrasonic C-scans of CFRP delamination; radiography is the nearest analogue to CT discussed.
+- Validation examples include radiography of 25 mm steel and ultrasonic C-scans of CFRP [delamination](../../glossary/d.md#delamination); radiography is the nearest analogue to CT discussed.
 - A second part on ISO/IEC 17025 practice for NDT is announced but was not located.
 - POD for CT, with its statistics and CT studies, is on [Probability of detection](../../stages/probability-of-detection.md).
 
@@ -79,12 +79,12 @@ The general metrology record holds the beginnings of a vocabulary and a practice
 ## Sources
 
 - [Grześkowiak 2024](../../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md) — Niepewność i wiarygodność badań nieniszczących, Część 1
+- [JAB 2022](../../sources/m/measurement-uncertainty-testing-jab-rl340_jab_2022.md) — JAB RL340:2022 試験における測定不確かさの評価及び表明に関する指針（試験所）
 - [JCGM-WG2](../../sources/v/vim4-2cd-vocabulary-metrology_jcgm_2023.md) — JCGM-WG2 — . International Vocabulary of Metrology — Fundamental and general concepts and associated terms (VIM), fourth edition — Second Committee Draft (VIM4 2CD), …
 - [Pendrill 2014](../../sources/u/uncertainty-decision-making-conformity_pendrill_2014.md) — Using measurement uncertainty in decision-making and conformity assessment
 - [Possolo 2015](../../sources/s/simple-guide-uncertainty-nist_possolo_2015.md) — Simple Guide for Evaluating and Expressing the Uncertainty of NIST Measurement Results
+- [Slaev 2009](../../sources/s/software-validation-metrology-algorithms_slaev_2009.md) — Аттестация программного обеспечения, используемого в метрологии: справочная книга
 - [Thompson et al. 2021](../../sources/u/uncertainty-evaluation-machine-learning_thompson_2022.md) — Uncertainty evaluation for machine learning
-- [Слаев & Чуновкина 2009](../../sources/s/software-validation-metrology-algorithms_slaev_2009.md) — Аттестация программного обеспечения, используемого в метрологии: справочная книга
-- [公益財団法人 日本適合性認定協会 JAB 2022](../../sources/m/measurement-uncertainty-testing-jab-rl340_jab_2022.md) — JAB RL340:2022 試験における測定不確かさの評価及び表明に関する指針（試験所）
 
 ## Built from
 

@@ -22,11 +22,11 @@
 - [Moroni & Petrò 2016](threshold-performance-verification-ct_moroni_2016.md) — Impact of the threshold on the performance verification of computerized tomography scanners
 - [Biguri et al. 2025](tigre-v3-iterative-toolbox_biguri_2025.md) — TIGRE v3: Efficient and easy to use iterative computed tomographic reconstruction toolbox for real datasets
 - [Adams et al. 2001](time-stamp-protocol-rfc3161_adams_2001.md) — Internet X.509 Public Key Infrastructure Time-Stamp Protocol (TSP)
-- [李瑜 Li et al. 2026](tolerance-zone-direction-feature-gbt1182_li_2026.md) — 从GB/T 1182-2018辅助要素框格探究几何公差带的方向特征
+- [Li et al. 2026](tolerance-zone-direction-feature-gbt1182_li_2026.md) — 从GB/T 1182-2018辅助要素框格探究几何公差带的方向特征
 - [Leirmo et al. 2020](tolerancing-from-stl-data_leirmo_2020.md) — Tolerancing from STL data: A Legacy Challenge
 - [Schleich & Anwer 2021](tolerancing-informatics_schleich_2020.md) — Tolerancing Informatics: Towards Automatic Tolerancing Information Processing in Geometrical Variations Management
 - [Morse et al. 2018b](tolerancing-managing-uncertainty_morse_2018.md) — Tolerancing: Managing uncertainty from conceptual design to final product
-- [乾正知 Inui et al. 1994](tolerancing-multi-face-features_inui_1994.md) — 複数の面分からなる形体へ適用可能な幾何公差方式の提案
+- [Inui et al. 1994](tolerancing-multi-face-features_inui_1994.md) — 複数の面分からなる形体へ適用可能な幾何公差方式の提案
 - [De Carlo et al. 2018](tomobank-tomographic-data-repository_decarlo_2018.md) — TomoBank: a tomographic data repository for computational x-ray science
 - [Gignac et al. 2024](tomography-users-research-network_gignac_2024.md) — The role of networks to overcome large-scale challenges in tomography: The non-clinical tomography users research network
 - [Hendriksen et al. 2021](tomosipo-3d-tomography-python_hendriksen_2021.md) — Tomosipo: fast, flexible, and convenient 3D tomography for complex scanning geometries in Python
@@ -43,4 +43,4 @@
 - [Illerhaus & Onel 2014](tube-current-voltage-ct-comparison_illerhaus_2014.md) — Mehr Strom oder mehr Spannung, ein Vergleich dreier Röntgenröhren in der CT. DGZfP-Jahrestagung 2014, Potsdam, Di.1.A.1
 - [Schnitzer et al. 2026](twin-robot-ct-maximum-reachability_schnitzer_2026.md) — Pushing the boundaries of robotic computed tomography: automated twin-robot CT scan with maximum reachability
 - [Scherberich et al. 2025](two-ball-phantom-ct-measurement-accuracy_scherberich_2025.md) — Measurement accuracy of CT systems: The importance of calibration phantoms
-- [Міністерство оборони України 2024](type-tests-serial-weapons-changes_mou_2024.md) — Як працює алгоритм проведення типових випробувань серійних зразків озброєння та військової техніки: пояснення Міноборони. mod.gov.ua (news explainer)
+- [MOU 2024](type-tests-serial-weapons-changes_mou_2024.md) — Як працює алгоритм проведення типових випробувань серійних зразків озброєння та військової техніки: пояснення Міноборони. mod.gov.ua (news explainer)

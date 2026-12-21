@@ -2,12 +2,12 @@
 
 # Reference objects for high-energy CT and dense parts
 
-Steel, nickel alloys and thick castings need high tube voltages or MeV linear accelerators, and the usual artefacts of ruby, aluminium and carbon fibre are then too thin or too transparent to test anything.
+Steel, nickel alloys and thick castings need high [tube voltages](../../glossary/t.md#tube-voltage) or MeV linear accelerators, and the usual artefacts of ruby, aluminium and carbon fibre are then too thin or too transparent to test anything.
 The research found test bodies for resolution, image quality and geometry at these energies, but no calibrated length artefact for dense parts.
 
 ## In brief
 
-- PTB scales hole plates up with tube voltage and lists zirconia and tungsten carbide for 450–600 kV.
+- PTB scales [hole plates](../../glossary/h.md#hole-plate) up with tube voltage and lists zirconia and tungsten carbide for 450–600 kV.
 - A Japanese proposal casts low-attenuation beryllium inserts into aluminium, so they appear as voids of known shape.
 - A 450 kV set-up was calibrated with three steel spheres and then used on a nickel-alloy turbine blade.
 - Line-pair cylinders in brass were scanned on a 12 MeV [linear accelerator](../../glossary/l.md#linear-accelerator); a Chinese card verified a 6 MeV system.
@@ -34,22 +34,22 @@ The research found test bodies for resolution, image quality and geometry at the
 
 ## Geometry calibration at high voltage
 
-- BAM calibrated a freely movable 450 kV mesofocus set-up from about 30 projections of three steel spheres in a 3D-printed frame [Zscherpel et al. 2022](../../sources/m/mesofocus-450kv-ct-geometric-calibration_zscherpel_2022.md).
+- BAM calibrated a freely movable 450 kV mesofocus set-up from about 30 [projections](../../glossary/p.md#projection) of three steel spheres in a 3D-printed frame [Zscherpel et al. 2022](../../sources/m/mesofocus-450kv-ct-geometric-calibration_zscherpel_2022.md).
   - Example results: a detector shift of about 7.4 pixels and tilts of about 2.24° and 0.13°.
   - The set-up then scanned a turbine blade 20 cm high and up to 40 mm thick (Ni 63 %, W 13 %, Co 11 %, Cr 8 %).
-  - Basic spatial resolution at 450 kV was stated as 0.1 mm (duplex-wire pair D10); no calibration uncertainty was given.
+  - [Basic spatial resolution](../../glossary/b.md#basic-spatial-resolution) at 450 kV was stated as 0.1 mm (duplex-wire pair D10); no calibration uncertainty was given.
 
 ## Resolution and image-quality bodies
 
 - BAM made line-pair cylinders after the draft EN 16016-3 in brass and scanned one on a 12 MeV linac [Staude & Goebbels 2011](../../sources/s/spatial-resolution-mtf-line-pairs-ct_staude_2011.md).
-  - Conditions: 20 mm iron prefilter, magnification 1.38, voxel 0.145 mm; line pairs and the edge MTF gave nearly the same resolution.
-- A Chinese test card verified a 6 MeV system at 1 LP/mm when line-pair modulation exceeded 10 % and the contrast-to-noise ratio exceeded 3 [Xiao et al. 2024](../../sources/c/ct-spatial-resolution-test-card-6mev_xiao_2024.md).
+  - Conditions: 20 mm iron [prefilter](../../glossary/p.md#prefilter), magnification 1.38, voxel 0.145 mm; line pairs and the edge MTF gave nearly the same resolution.
+- A Chinese test card verified a 6 MeV system at 1 LP/mm when line-pair modulation exceeded 10 % and the [contrast-to-noise ratio](../../glossary/c.md#contrast-to-noise-ratio) exceeded 3 [Xiao et al. 2024](../../sources/c/ct-spatial-resolution-test-card-6mev_xiao_2024.md).
   - Only the abstract was read; material and geometry of the card were not seen.
 - A Chinese comparison used a line-pair gauge of feeler-gauge leaves and an aluminium disc on a 450 kV system and two 6 MV linacs [Guo et al. 2015](../../sources/c/ct-spatial-resolution-two-methods_guo_2015.md).
 - A German group revived a 1960s design as a duplex-plate [image quality indicator](../../glossary/i.md#image-quality-indicator) [Ewert et al. 2022a](../../sources/d/duplex-plate-iqi-high-energy-radiography_ewert_2022.md):
   - tungsten plate pairs of rectangular section, gap equal to plate thickness, height six times the thickness;
   - checked by simulation and by linac shots through steel stacks up to 100 mm;
-  - a curved copper edge after IEC 62976:2017 gives the linac focal spot from the MTF.
+  - a curved copper edge after IEC 62976:2017 gives the linac [focal spot](../../glossary/f.md#focal-spot) from the MTF.
   - Only the two-page abstract was read; it was proposed for international standardisation.
 - Linac focal-spot methods are on [Measuring the focal spot](../xray-physics-and-material-limits/focal-spot-measurement.md).
 

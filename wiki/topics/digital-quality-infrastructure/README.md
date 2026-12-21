@@ -2,42 +2,42 @@
 
 # Digital quality infrastructure
 
-Calibration certificates, reference-material certificates, conformity certificates and test reports are being turned from paper and PDF into structured files that software can check, sign and read, together with the units, identifiers and trust services they rely on.
+[Calibration certificates](../../glossary/c.md#calibration-certificate), reference-material certificates, conformity certificates and [test reports](../../glossary/t.md#test-report) are being turned from paper and PDF into structured files that software can check, sign and read, together with the units, identifiers and trust services they rely on.
 A CT result is only as trustworthy as the calibrations behind it, so this subject bears on how a result record could point to those calibrations and how the record itself could be issued and protected.
 
 ## In brief
 
-- The [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) (DCC) is an XML file with administrative data, results written in the [D-SI](../../glossary/d.md#d-si) format, optional human-readable parts and an optional signature.
-- The general schema is too free for machines to rely on, so German expert reports fix restricted forms per field and tag values with a shared [refType](../../glossary/r.md#reftype) vocabulary.
-- Some certificates already carry machine-readable statements of conformity: decision rule, tolerance and acceptance limits, and pass or fail per point.
-- The SI is being published as linked knowledge graphs with an identifier for every unit; ontologies add meaning to certificate content.
-- Certificates are signed or sealed under European signature standards; in Germany the seal can carry the accreditation status of the issuer.
-- The same approach reaches reference-material documents, certificates of conformity, test reports, asset administration shells and product passports.
-- Pilots run in Germany, China, the UK, Finland, Brazil, Czechia and elsewhere; none concerns CT, and no source links a certificate to a CT reference object or a CT result.
+- The [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) (DCC) is an XML file with [administrative data](../../glossary/a.md#administrative-data), results written in the [D-SI](../../glossary/d.md#d-si) format, optional human-readable parts and an optional signature.
+- The general [schema](../../glossary/s.md#schema) is too free for machines to rely on, so German expert reports fix restricted forms per field and tag values with a shared [refType](../../glossary/r.md#reftype) vocabulary.
+- Some certificates already carry [machine-readable](../../glossary/m.md#machine-readable) statements of conformity: [decision rule](../../glossary/d.md#decision-rule), tolerance and [acceptance limits](../../glossary/a.md#acceptance-limit), and pass or fail per point.
+- The SI is being published as linked [knowledge graphs](../../glossary/k.md#knowledge-graph) with an identifier for every unit; ontologies add meaning to certificate content.
+- Certificates are signed or sealed under European signature standards; in Germany the seal can carry the [accreditation](../../glossary/a.md#accreditation) status of the issuer.
+- The same approach reaches reference-material documents, certificates of conformity, test reports, [asset administration shells](../../glossary/a.md#asset-administration-shell) and product passports.
+- Pilots run in Germany, China, the UK, Finland, Brazil, Czechia and elsewhere; none concerns CT, and no source links a certificate to a CT [reference object](../../glossary/r.md#reference-object) or a CT result.
 - The research on this subject is less complete than on the others: it stopped before the usual round of following references in English sources, so more may exist.
 
 ## Pages
 
 - [The digital calibration certificate: concept and structure](dcc-concept-and-structure.md) — the founding four-layer concept, administrative data, results, the human-readable part and tools.
-- [Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md) — the harmonised core, refType and id/refId, the vocabulary, and guides for gauge blocks, resistors, temperature and pressure.
+- [Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md) — the harmonised core, refType and id/refId, the vocabulary, and guides for [gauge blocks](../../glossary/g.md#gauge-block), resistors, temperature and pressure.
 - [Machine-readable statements of conformity](machine-readable-conformity-statements.md) — decision rules, tolerance and acceptance limits, and per-point results in certificates.
-- [Generating, validating and revising certificates](certificate-generation-validation-and-revision.md) — making certificates, schema and Schematron validation, RFID carriers, versions and superseded certificates.
+- [Generating, validating and revising certificates](certificate-generation-validation-and-revision.md) — making certificates, schema and [Schematron](../../glossary/s.md#schematron) validation, RFID carriers, versions and superseded certificates.
 - [Using certificates automatically](automated-use-of-certificates.md) — demonstrators that take certificates over into instrument records and process data.
-- [The digital SI: values, units and uncertainty for machines](digital-si-and-units.md) — D-SI, quality classes of units, the CGPM resolutions, the SI Reference Point, quantity kinds and scales.
-- [Ontologies and semantic approaches for certificates](ontologies-for-certificates.md) — machine-readable versus machine-interpretable, the Semantic SI ontology, a measurement-term ontology and lighter layers.
-- [Signatures, seals and time stamps for quality documents](signatures-seals-and-time-stamps.md) — XML signature, XAdES, PAdES, validation, time stamps, national practice, credentials and decentralised identifiers.
-- [Accreditation in the trust chain](accreditation-in-the-trust-chain.md) — the German digital accreditation symbol, its five-step check and what it cannot show.
-- [Reference-material documents, conformity certificates and test reports](reference-material-and-conformity-documents.md) — reference-material, conformity, verification and test documents, and which might carry an inspection report.
-- [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md) — the shell metamodel, quality submodels, passport metadata and the European passport standards.
+- [The digital SI: values, units and uncertainty for machines](digital-si-and-units.md) — D-SI, quality classes of units, the CGPM resolutions, the [SI Reference Point](../../glossary/s.md#si-reference-point), [quantity kinds](../../glossary/q.md#quantity-kind) and scales.
+- [Ontologies and semantic approaches for certificates](ontologies-for-certificates.md) — machine-readable versus machine-interpretable, the Semantic SI [ontology](../../glossary/o.md#ontology), a measurement-term ontology and lighter layers.
+- [Signatures, seals and time stamps for quality documents](signatures-seals-and-time-stamps.md) — XML signature, XAdES, PAdES, validation, [time stamps](../../glossary/t.md#time-stamp), national practice, credentials and [decentralised identifiers](../../glossary/d.md#decentralised-identifier).
+- [Accreditation in the trust chain](accreditation-in-the-trust-chain.md) — the German [digital accreditation symbol](../../glossary/d.md#digital-accreditation-symbol), its five-step check and what it cannot show.
+- [Reference-material documents, conformity certificates and test reports](reference-material-and-conformity-documents.md) — reference-material, conformity, verification and test documents, and which might carry an [inspection report](../../glossary/i.md#inspection-report).
+- [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md) — the shell [metamodel](../../glossary/m.md#metamodel), quality [submodels](../../glossary/s.md#submodel), passport [metadata](../../glossary/m.md#metadata) and the European passport standards.
 - [Identifiers for instruments, artefacts and documents](identifiers-for-instruments-and-documents.md) — identifiers of certificates, objects, instruments, units and issuers, with their carriers.
-- [Digital maturity of the quality infrastructure and machine-readable standards](digital-maturity-and-machine-readable-standards.md) — the maturity scale of the quality infrastructure and machine-readable standards.
+- [Digital maturity of the quality infrastructure and machine-readable standards](digital-maturity-and-machine-readable-standards.md) — the maturity scale of the [quality infrastructure](../../glossary/q.md#quality-infrastructure) and machine-readable standards.
 - [National programmes for digital certificates](national-digital-certificate-programmes.md) — what each country's institutes and accreditation bodies have done.
 
 ## How this bears on the pipeline
 
 - [stage S (results data model)](../../stages/S-results-data-model.md) — certificates, D-SI, identifiers and signatures could form parts of a CT result record and of its protection.
 - [stage R (calibration and verification workflows)](../../stages/R-calibration-and-verification.md) — artefacts and instruments used to calibrate and verify a CT system come with calibration certificates, which could be machine-readable.
-- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — D-SI and the certificate carry expanded uncertainty and covariance in a form that uncertainty software could read.
+- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — D-SI and the certificate carry expanded uncertainty and [covariance](../../glossary/c.md#covariance) in a form that uncertainty software could read.
 - [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md) — machine-readable conformity statements exist per calibration point, not yet per part characteristic.
 - [Formats for result records](../../stages/result-record-formats.md) and [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md) — how these formats and trust services apply to CT result records.
 
@@ -46,9 +46,9 @@ A CT result is only as trustworthy as the calibrations behind it, so this subjec
 - Which document type, if any, would carry a first article or inspection report: the calibration certificate, the certificate of conformity, or the result formats of QIF and the machining submodel.
 - No source links a machine-readable certificate to a CT reference object or a CT measurement result.
 - Dimensional certificates exist only for gauge blocks; papers on coordinate-metrology and hole-plate certificates were blocked.
-- No refTypes exist for form, position, coordinate or CT measurands.
+- No refTypes exist for form, position, coordinate or CT [measurands](../../glossary/m.md#measurand).
 - D-SI as used lost numeric resolution (trailing zeros); the paper on this was not read.
-- How QIF's combined uncertainty maps to D-SI and to STEP's qualified measures.
+- How QIF's combined uncertainty maps to D-SI and to STEP's [qualified measures](../../glossary/q.md#qualified-measure).
 - The certificate-of-conformity specification, the eIDAS text and several ETSI documents were not read; GS1 Digital Link, ISO/IEC 15459 and IEC 61406-2 were not searched.
 - The scope of accreditation cannot be verified from a seal, and a signature cannot mark a certificate as superseded.
 

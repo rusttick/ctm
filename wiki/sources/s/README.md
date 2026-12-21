@@ -32,7 +32,7 @@
 - [Possolo 2015](simple-guide-uncertainty-nist_possolo_2015.md) — Simple Guide for Evaluating and Expressing the Uncertainty of NIST Measurement Results
 - [Leonard et al. 2013](simpler-formal-tolerancing-model_leonard_2013.md) — A Simpler and More Formal Geometric Tolerancing Model
 - [Boone et al. 2012](single-image-phase-retrieval-comparison_boone_2012.md) — Comparison of two single-image phase-retrieval algorithms for in-line x-ray phase-contrast imaging
-- [平野重雄 Hirano et al. 2019](size-tolerance-teaching-errors_hirano_2019.md) — 間違いが多数散見されるサイズ公差の教育方法を考える
+- [Hirano et al. 2019](size-tolerance-teaching-errors_hirano_2019.md) — 間違いが多数散見されるサイズ公差の教育方法を考える
 - [Society of Japanese Aerospace Companies (SJAC) 2023](sjac-9102c-public-comment-draft_sjac_2023.md) — SJAC 9102C Kōkū uchū — shokai seihin kensa yōkyū jikō [Aerospace — First article inspection requirements], public-comment draft V3.1
 - [OpenSSF SLSA community 2025](slsa-build-provenance-v12_openssf_2025.md) — Supply-chain Levels for Software Artifacts (SLSA) specification v1.2: "Build: Provenance" (predicate type https://slsa.dev/provenance/v1) and "Build: 
 - [EA 2026](small-interlaboratory-comparisons_ea_2026.md) — EA-4/21 INF:2026 Guidelines for the assessment of the appropriateness of small interlaboratory comparisons within the process of accreditation
@@ -40,11 +40,11 @@
 - [OIML 2023](software-controlled-instruments-d31_oiml_2023.md) — General requirements for software controlled measuring instruments
 - [WELMEC e.V 2026](software-guide-7-2_welmec_2026.md) — WELMEC Guide 7.2 Software Guide, Version 2026 (first issue of the recast, June 2026; Guide 7.2:2025 usable for an 18-month transition)
 - [Di Cosmo & Zacchiroli 2017](software-heritage-why-how_dicosmo_2017.md) — Software Heritage: Why and How to Preserve Software Source Code
-- [Слаев & Чуновкина 2009](software-validation-metrology-algorithms_slaev_2009.md) — Аттестация программного обеспечения, используемого в метрологии: справочная книга
+- [Slaev 2009](software-validation-metrology-algorithms_slaev_2009.md) — Аттестация программного обеспечения, используемого в метрологии: справочная книга
 - [Courtès et al. 2024](source-code-archiving-reproducible-deployment_courtes_2024.md) — Source Code Archiving to the Rescue of Reproducible Deployment
 - [Lamb & Luo 2017](source-date-epoch-spec_reproduciblebuilds_2017.md) — SOURCE_DATE_EPOCH specification, revision 1.1 (27 November 2017; revision 1.0 of 1 September 2015)
 - [Gundersen et al. 2023](sources-irreproducibility-machine-learning_gundersen_2023.md) — Sources of Irreproducibility in Machine Learning: A Review
-- [Spanish translations JCGM CEM](spanish-translations-jcgm-cem_series.md) — Centro Español de Metrología CEM — Spanish translations of JCGM documents, published with BIPM authorisation (series entry): Vocabulario Internacional
+- [CEM Spanish translations of JCGM documents](spanish-translations-jcgm-cem_series.md) — Centro Español de Metrología CEM — Spanish translations of JCGM documents, published with BIPM authorisation (series entry): Vocabulario Internacional
 - [Selim et al. 2022](sparsity-ring-artifact-elimination-ct_selim_2022.md) — Sparsity-based method for ring artifact elimination in computed tomography
 - [Staude & Goebbels 2011](spatial-resolution-mtf-line-pairs-ct_staude_2011.md) — Ortsauflösung in der Computertomographie – Vergleich von MTF und Linienpaarstrukturen [Spatial resolution in computed tomography – comparison of MTF a
 - [Zhao et al. 2015b](spectrum-estimation-indirect-transmission_zhao_2015.md) — An indirect transmission measurement-based spectrum estimation method for computed tomography

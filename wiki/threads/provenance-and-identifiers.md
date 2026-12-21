@@ -76,6 +76,7 @@ On the result side, [QIF results and statistics](../topics/report-formats/qif-re
 
 ## Sources
 
+- [21 CFR Part 11](../sources/c/cfr21-part11-electronic-records_fda_2026.md) — US FDA. 21 — CFR Part 11 Electronic Records; Electronic Signatures
 - [Bayerlein et al. 2024](../sources/p/pmd-core-ontology-interoperability_bayerlein_2024.md) — PMD Core Ontology: Achieving semantic interoperability in materials science
 - [CAx Implementor Forum and Digital Metrology… 2026](../sources/r/rp-cross-domain-exchange-downstream_caxif_2026.md) — Recommended Practices for Cross-Domain Exchange for Downstream Uses
 - [Chatelain et al. 2024](../sources/n/numerical-variability-stability-tests_chatelain_2024.md) — A Numerical Variability Approach to Results Stability Tests and Its Application to Neuroimaging
@@ -88,7 +89,6 @@ On the result side, [QIF results and statistics](../topics/report-formats/qif-re
 - [Mukunoki et al. 2021](../sources/c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md) — Conjugate Gradient Solvers with High Accuracy and Bit-wise Reproducibility between CPU and GPU using Ozaki scheme
 - [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md) — 数字射线成像中原始图像数据的定义与保存 [Definition and preservation of original digital image data in digital radiography]
 - [SWHID.org 2025](../sources/s/swhid-specification-v12_swhid_2025.md) — SoftWare Hash IDentifier (SWHID) Specification, version 1.2 (Publicly Available Specification used as the starting point of ISO/IEC 18670:2025)
-- [US FDA. 21](../sources/c/cfr21-part11-electronic-records_fda_2026.md) — US FDA. 21 — CFR Part 11 Electronic Records; Electronic Signatures
 - [Vila et al. 2024](../sources/h/hardware-variability-docker-guix_vila_2024.md) — The Impact of Hardware Variability on Applications Packaged with Docker and Guix: a Case Study in Neuroimaging
 
 ## Built from

@@ -7,9 +7,9 @@ A measurement pipeline needs them to correct the data, to judge their quality an
 
 ## In brief
 
-- A community [JSON](../../glossary/j.md#json) schema for laboratory CT ("lab_CT") lists source, filters, geometry, scaling, detector, acquisition, reconstruction and environment fields.
-- The CTSimU scenario format describes a real or simulated industrial scan with every value given with unit, standard uncertainty and drift.
-- Only these two carry an explicit [X-ray spectrum](../../glossary/x.md#x-ray-spectrum); DICOM, NeXus and NXtomo carry tube settings at most.
+- A community [JSON](../../glossary/j.md#json) [schema](../../glossary/s.md#schema) for laboratory CT ("lab_CT") lists source, filters, geometry, scaling, detector, acquisition, reconstruction and environment fields.
+- The CTSimU scenario format describes a real or simulated industrial scan with every value given with unit, [standard uncertainty](../../glossary/s.md#standard-uncertainty) and drift.
+- Only these two carry an explicit [X-ray spectrum](../../glossary/x.md#x-ray-spectrum); DICOM, NeXus and [NXtomo](../../glossary/n.md#nxtomo) carry tube settings at most.
 - NeXus base classes and DICOM modules offer many optional fields; the tomography minimum (NXtomo) requires almost none of them.
 - Users report that scanners name metadata differently, even within one manufacturer, and that some fields are proprietary.
 - One project turned a NeXus-like CT schema into an [ontology](../../glossary/o.md#ontology) with machine-checkable forms.
@@ -21,13 +21,13 @@ A measurement pipeline needs them to correct the data, to judge their quality an
   - source: tube identity, anode and target material, target thickness, shape and tilt, voltage, current or power, focal-spot mode, source drift, characteristic line and an energy spectrum field;
   - beam and optics: beam geometry (cone, parallel and others), divergence, up to two [filters](../../glossary/p.md#prefilter) plus additional ones (material and thickness), collimator, and X-ray microscope optics;
   - geometry and scaling: [source-to-object](../../glossary/s.md#source-to-object-distance) and [object-to-detector](../../glossary/o.md#object-to-detector-distance) distances, magnification, stage motor positions with drift and shift, and measured and reference scaling factors;
-  - detector: type, size, pixel size, sensor material and thickness, [binning](../../glossary/b.md#binning), [bit depth](../../glossary/b.md#bit-depth), gain, cooling temperature, energy threshold, bad-pixel map;
-  - acquisition: number of projections, start, end and step angle, exposure, frames averaged, numbers of dark and bright images, total time, scanning mode;
+  - detector: type, size, pixel size, sensor material and thickness, [binning](../../glossary/b.md#binning), [bit depth](../../glossary/b.md#bit-depth), gain, cooling temperature, [energy threshold](../../glossary/e.md#energy-threshold), bad-pixel map;
+  - acquisition: number of [projections](../../glossary/p.md#projection), start, end and step angle, exposure, frames averaged, numbers of dark and bright images, total time, scanning mode;
   - reconstruction and data: algorithm, software and version, filter, region, image and volume pixel size per axis with uncertainty fields, grey-value representation, bit-depth conversion range, file format and header;
   - environment: room temperature and humidity, and in-situ cells.
 - The CTSimU scenario format documents a real industrial scan or fully describes a virtual one [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md):
   - sections for environment, geometry (source, detector, stage), detector, source, samples, acquisition, materials and software settings, plus a separate metadata file for the projection and volume files;
-  - detector: pixel count and pitch, bit depth, integration time, image lag, grey-value response, efficiency curve, noise, resolution or MTF, bad-pixel map, scintillator, window and filters;
+  - detector: pixel count and pitch, bit depth, integration time, image lag, grey-value response, efficiency curve, noise, resolution or MTF, bad-pixel map, [scintillator](../../glossary/s.md#scintillator), window and filters;
   - source: voltage, current, target, focal-spot profile, spectrum file, window and filter stacks;
   - acquisition: start and stop angle, direction, stop-and-go or continuous, number of projections, dark and flat counts, whether projections are already corrected, binning;
   - materials: density and composition; non-ideal motion as deviations and drifts, on [Describing projection geometry in files](projection-geometry-conventions.md).
@@ -37,7 +37,7 @@ A measurement pipeline needs them to correct the data, to judge their quality an
   - filters and attenuators: type, thickness, density, chemical formula, transmission data;
   - detector: pixel size and offset arrays, distance and angles, sensor material and thickness, bit depth, gain, saturation value, calibration date and method;
   - detector corrections: flags saying whether flat-field, pixel-mask, count-rate and angular corrections were already applied, with the correction arrays.
-- The NXtomo minimum and the Data Exchange layout require angles and image types but no cone-beam distances, tube voltage or filters; see [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md) [NXtomo definition](../../sources/n/nxtomo-application-definition_niac_2026.md).
+- The NXtomo minimum and the [Data Exchange](../../glossary/d.md#data-exchange) layout require angles and image types but no cone-beam distances, [tube voltage](../../glossary/t.md#tube-voltage) or filters; see [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md) [NXtomo definition](../../sources/n/nxtomo-application-definition_niac_2026.md).
 
 ## Source, spectrum and filters
 
@@ -54,7 +54,7 @@ A measurement pipeline needs them to correct the data, to judge their quality an
 
 ## Semantic descriptions
 
-- A synchrotron nano-CT group built a measurement schema whose hierarchy follows NeXus, then split off a separate laboratory CT schema (lab_CT) [Kirchner et al. 2026](../../sources/n/nano-ct-ontology-eln_kirchner_2026.md).
+- A [synchrotron](../../glossary/s.md#synchrotron) nano-CT group built a measurement schema whose hierarchy follows NeXus, then split off a separate laboratory CT schema (lab_CT) [Kirchner et al. 2026](../../sources/n/nano-ct-ontology-eln_kirchner_2026.md).
   - The schema became an OWL ontology; numbers such as pixel size are value objects linked to quantities and units.
   - SHACL shapes both generate data-entry forms in an electronic lab notebook and validate graphs supplied from outside.
 - That ontology is aligned to a materials-science core ontology whose pattern, aligned with W3C [PROV](../../glossary/p.md#provenance), is process – device – object – value object [Bayerlein et al. 2024](../../sources/p/pmd-core-ontology-interoperability_bayerlein_2024.md).
@@ -64,7 +64,7 @@ A measurement pipeline needs them to correct the data, to judge their quality an
 
 - NeXus records processing in NXprocess groups (program, version, date, parameters) [Könnecke et al. 2015](../../sources/n/nexus-data-format_koennecke_2015.md).
 - Data Exchange keeps a provenance table of processing steps with links to their parameters [De Carlo et al. 2014](../../sources/s/scientific-data-exchange-hdf5_decarlo_2014.md).
-- OME-Zarr stores derived label images with the raw data [Moore et al. 2021](../../sources/o/ome-ngff-next-generation_moore_2021.md); DICOM ties objects together by [UIDs](../../glossary/u.md#unique-identifier) and a frame of reference.
+- [OME-Zarr](../../glossary/o.md#ome-zarr) stores derived label images with the [raw data](../../glossary/r.md#raw-data) [Moore et al. 2021](../../sources/o/ome-ngff-next-generation_moore_2021.md); DICOM ties objects together by [UIDs](../../glossary/u.md#unique-identifier) and a frame of reference.
 
 ## What users report
 

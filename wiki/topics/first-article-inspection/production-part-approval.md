@@ -2,7 +2,7 @@
 
 # Production part approval and initial-sample approval
 
-The automotive counterpart of first article inspection is production part approval: the supplier submits parts from a production run with a package of evidence, and the customer approves it before series deliveries.
+The automotive counterpart of [first article inspection](../../glossary/f.md#first-article-inspection) is production part approval: the supplier submits parts from a production run with a package of evidence, and the customer approves it before series deliveries.
 The same scheme appears as initial-sample approval in German practice and has been carried into aerospace, process instrumentation and in-house production.
 
 ## In brief
@@ -19,12 +19,12 @@ The same scheme appears as initial-sample approval in German practice and has be
 
 - The manual shows that a supplier understands the customer's design record and specifications, and that the process can make conforming product during an actual run at the quoted rate [AIAG PPAP 4th ed.](../../sources/p/ppap-4th-edition_aiag_2006.md).
   - It sets the minimum documents a supplier submits for approval to ship production quantities.
-  - It sits beside the other "core tools": [advanced product quality planning](../../glossary/a.md#advanced-product-quality-planning) (APQP), control plan, FMEA, MSA and statistical process control.
+  - It sits beside the other "core tools": [advanced product quality planning](../../glossary/a.md#advanced-product-quality-planning) (APQP), control plan, FMEA, MSA and [statistical process control](../../glossary/s.md#statistical-process-control).
   - The manual is paywalled and was not read; it is known from the publisher's pages and secondary descriptions.
 - A review lists the 18 elements and applies them in three suppliers of a non-automotive company [Hermans & Liu 2013](../../sources/n/new-product-development-ppap-approach_hermans_2013.md):
   - the suppliers chose a subset of elements according to their size and resources;
-  - they reported better communication on critical characteristics and drawings, and concerns over workload and know-how.
-- A short Russian review restates up to 18 elements, five submission levels with level 3 as the default, and three approval statuses [Ибрагимов et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md).
+  - they reported better communication on [critical characteristics](../../glossary/c.md#critical-characteristic) and drawings, and concerns over workload and know-how.
+- A short Russian review restates up to 18 elements, five submission levels with level 3 as the default, and three approval statuses [Ibragimov et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md).
 - A paper maps the core tools to the APQP phases and to the evidence for submission level 3, arguing that they are reused rather than made once [Rudolf & Roszak 2022](../../sources/p/ppap-quality-planning-tools_rudolf_2022.md). Only the abstract was read.
 - The parts come from a [significant production run](../../glossary/s.md#significant-production-run); one customer's rules are on [Per-cavity, per-tool and per-site practice](fai-per-cavity-tool-and-site.md).
 - An automotive case structures dimensional validation of stamped busbars in eight steps within APQP [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md):
@@ -73,7 +73,7 @@ The same scheme appears as initial-sample approval in German practice and has be
 - Castings: process documents go under the automotive framework at a level the buyer chooses [Charbauski 2020](../../sources/c/casting-sampling-process_charbauski_2020.md).
 - Brazil: a 1998 case study shows first-sample approval under QS-9000, with 14 required items [Souza 1998](../../sources/f/first-sample-approval-qs9000-case_souza_1998.md).
   - A thesis there describes making the [master sample](../../glossary/m.md#master-sample) as a time and cost bottleneck of approval [Fischer 2021](../../sources/m/master-sample-additive-manufacturing-ppap_fischer_2021.md).
-- Russia: the national counterpart is GOST R 51814.4-2004, on which manufacturers build company standards [Ибрагимов et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md).
+- Russia: the national counterpart is GOST R 51814.4-2004, on which manufacturers build company standards [Ibragimov et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md).
   - The review notes that it keeps the core elements but is worded more generally, leaving room for interpretation, especially for process changes.
 
 ## Gaps and open questions
@@ -102,6 +102,7 @@ The same scheme appears as initial-sample approval in German practice and has be
 - [Gaiser 1997](../../sources/e/erstbemusterung-legal-problems-automotive_gaiser_1997.md) — Die rechtliche Problematik der Erstbemusterungspraxis in der Automobilindustrie
 - [Hermans & Liu 2013](../../sources/n/new-product-development-ppap-approach_hermans_2013.md) — Quality Management in the New Product Development: a PPAP Approach
 - [IATF 16949:2016](../../sources/i/iatf-16949-automotive-qms_iatf_2016.md) — IATF 16949:2016 — Quality management system requirements for automotive production and relevant service parts organizations
+- [Ibragimov et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md) — Процедура одобрения производственных деталей (PPAP) в автомобильной промышленности
 - [International Automotive Task Force 2026](../../sources/i/iatf-16949-faqs_iatf_2026.md) — IATF 16949:2016 — Frequently Asked Questions (FAQs 1–31, FAQ 31 revised June 2026)
 - [Ireland 2017](../../sources/a/alternative-ppap-weapon-systems-readiness_ireland_2017.md) — Selection of an Alternative Production Part Approval Process to Improve Weapon Systems Production Readiness
 - [Pop et al. 2018](../../sources/a/apqp-concept-aerospace-industry_pop_2018.md) — Contributions concerning the possibility of implementing the APQP concept in the aerospace industry
@@ -109,7 +110,6 @@ The same scheme appears as initial-sample approval in German practice and has be
 - [Rudolf & Roszak 2022](../../sources/p/ppap-quality-planning-tools_rudolf_2022.md) — Tools of product quality planning in the production part approval process
 - [Souza 1998](../../sources/f/first-sample-approval-qs9000-case_souza_1998.md) — Aprovação de primeira amostra no sistema da qualidade QS9000 – um estudo de caso
 - [VDA Band 2](../../sources/v/vda2-ppf_vda_2026.md) — VDA Band 2 — Sicherung der Qualität von Lieferungen — Produktionsprozess- und Produktfreigabe (PPF)
-- [Ибрагимов et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md) — Процедура одобрения производственных деталей (PPAP) в автомобильной промышленности
 
 ## Built from
 

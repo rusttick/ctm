@@ -28,9 +28,9 @@
 - [Arakawa & Ohashi 1997](debinding-powder-compacts-xct_arakawa_1997.md) — X線CTスキャナによる粉末成形体脱バインダ挙動評価 (Characterization of Debinding Behavior for Powder Compacts using an X-ray CT Scanner)
 - [Sporny et al. 2022](decentralized-identifiers-did-core_w3c_2022.md) — Decentralized Identifiers (DIDs) v1.0: Core architecture, data model, and representations
 - [ACCREDIA Dipartimento Laboratori di Taratura 2021](decision-rules-calibration-dt-10-dt_accredia_2021.md) — DT-10-DT rev
-- [中国合格评定国家认可委员会 CNAS 2022](decision-rules-conformity-cnas-gl015_cnas_2022.md) — CNAS-GL015:2022 判定规则和符合性声明指南
+- [CNAS 2022](decision-rules-conformity-cnas-gl015_cnas_2022.md) — CNAS-GL015:2022 判定规则和符合性声明指南
 - [Silva Ribeiro et al. 2017](decision-rules-conformity-eurolab-tr1_eurolab_2017.md) — Decision rules applied to conformity assessment
-- [국가기술표준원 KATS 2020](decision-rules-conformity-kolas-g-002_kats_2020.md) — KOLAS-G-002 의사결정 규칙 및 적합성 진술에 관한 지침
+- [KATS 2020](decision-rules-conformity-kolas-g-002_kats_2020.md) — KOLAS-G-002 의사결정 규칙 및 적합성 진술에 관한 지침
 - [Global Accreditation Cooperation Inc 2026](decision-rules-global-aci-tech-1-002-czech_cia_2026.md) — Global ACI-TECH-1-002 (G) Guidelines on Decision Rules and Statements of Conformity, issued and effective 2026-06-26
 - [ILAC 2019a](decision-rules-statements-conformity_ilac_2019.md) — ILAC-G8:09/2019 Guidelines on Decision Rules and Statements of Conformity
 - [Possolo et al. 2021a](decision-tree-key-comparisons_possolo_2021.md) — Decision Tree for Key Comparisons
@@ -71,7 +71,7 @@
 - [Prellwitz et al. 2025](digital-reference-material-document_prellwitz_2025.md) — The Digital Reference Material Document: From Paper Certificates to Interoperable Data Objects in Digital Quality Infrastructure
 - [Hosaka 2023](digital-si-representation-quantities-units_hosaka_2023.md) — 国際単位系に基づく量・単位のデジタル表現に向けて [Towards digital representations of the core metrological terms based on the SI]
 - [Laquai & Krasniqi 2026](digital-test-report-additive-parts-dcc_laquai_2026.md) — Entwicklung eines digitalen Prüfberichts für additiv gefertigte Bauteile
-- [산업통상자원부 2025](digital-test-report-distribution-utradehub_motie_2025.md) — 시험인증서도 디지털 유통 개시한다 — 디지털시험성적서 유통 업무협약식 개최 (English: Digital distribution of test certificates begins — MOU on distribution of digital test reports)
+- [MOTIE 2025](digital-test-report-distribution-utradehub_motie_2025.md) — 시험인증서도 디지털 유통 개시한다 — 디지털시험성적서 유통 업무협약식 개최 (English: Digital distribution of test certificates begins — MOU on distribution of digital test reports)
 - [Medrano Montoya & González de la Cruz 2022](digitalizacion-certificados-calibracion_medrano_2022.md) — Digitalización de certificados de calibración en los laboratorios de metrología ante la norma NMX-EC-17025-IMNC-2018
 - [Korčák 2025](digitalni-kalibracni-list-prm-vii-9-25_unmz_2025.md) — Závěrečná zpráva k úkolu Programu rozvoje metrologie 2025: VII/9/25 Tvorba číselníků měřidel s jejich specifikacemi MPE a MPL pro DCC a jejich zpracov
 - [Moreno-García et al. 2019](digitisation-complex-engineering-drawings_morenogarcia_2019.md) — New trends on digitisation of complex engineering drawings
@@ -101,16 +101,16 @@
 - [Gayko et al. 2023](dpp-standards-landscape_walshe_2023.md) — Report of TWG Digital Product Passport: Landscape of Digital Product Passport Standards, V1.0
 - [Company et al. 2024](drawing-ambiguities-reverse-engineering_company_2024.md) — A strategy to classify and resolve ambiguities when reverse engineering drawings to CAD models
 - [Li et al. 1991](drawing-dimension-check-cad-drawings_li_1991.md) — CAD作図された機械図面に対するコンピュータ支援寸法検図システム (第1報) 一面図の局所寸法検図について
-- [山本隆司 Yamamoto 2007](drawing-indication-standardisation-gps_yamamoto_2007.md) — 世界標準と今後の動向：図面指示法の標準化―GPS規格―
+- [Yamamoto 2007](drawing-indication-standardisation-gps_yamamoto_2007.md) — 世界標準と今後の動向：図面指示法の標準化―GPS規格―
 - [Ronďoš 2023](drawingless-documentation-engineering_rondos_2023.md) — Bezvýkresová dokumentace ve strojírenství
 - [Agovic et al. 2022](drawingless-manufacturing-implementation_agovic_2022.md) — Digital Transformation – Implementation of Drawingless Manufacturing: A Case Study
 - [Wu & Gu 2016](drf-composition-principle_wu_2016.md) — The Composition Principle of the Datum Reference Frame
 - [Berez 2026](drf-computational-methods-comparison_berez_2026.md) — Comparison of computational methods for establishing datum reference frames
 - [Gal & Ghahramani 2016](dropout-bayesian-approximation_gal_2015.md) — Dropout as a Bayesian approximation: representing model uncertainty in deep learning
 - [Hutzschenreuter et al. 2020](dsi-guide_hutzschenreuter_2020.md) — SmartCom Digital System of Units (D-SI) Guide for the use of the metadata-format used in metrology for the easy-to-use, safe, harmonised and unambiguo
-- [金田徹 Kanada 2017](dtpd-3d-drawing-standard_kanada_2017.md) — DTPD（3D製図）規格（その現状と今後）
+- [Kanada 2017](dtpd-3d-drawing-standard_kanada_2017.md) — DTPD（3D製図）規格（その現状と今後）
 - [Ju et al. 2002](dual-contouring-hermite-data_ju_2002.md) — Dual contouring of Hermite data
 - [Zhu et al. 2024](dual-domain-regularization-ring-artifact-ct_zhu_2024.md) — A Dual-domain Regularization Method for Ring Artifact Removal of X-ray CT. arXiv:2403.08247
 - [Ewert et al. 2022a](duplex-plate-iqi-high-energy-radiography_ewert_2022.md) — Neue Testkörper zur Messung der Basisortsauflösung und Unschärfe sowie für die Brennfleckmessung in der Hochenergie-Radiographie [New test bodies for 
-- [Dvs weld imperfection guidance](dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 07
+- [DVS weld imperfection bulletins (series)](dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 07
 - [Library of Congress 2026a](dxf-format-description_loc_2024.md) — DXF (AutoCAD Drawing Interchange Format), ASCII family

@@ -3,7 +3,7 @@
 # Probability of detection
 
 [Probability of detection](../glossary/p.md#probability-of-detection) (POD) states how likely an inspection is to find a flaw of a given size; the size found with 90 % probability at 95 % confidence is the usual single figure.
-For CT it tells which defects a scan can be trusted to reveal, and the open research holds two CT-specific POD studies, general statistics guides, and a set of detectability limits stated in voxels.
+For CT it tells which [defects](../glossary/d.md#defect) a scan can be trusted to reveal, and the open research holds two CT-specific POD studies, general statistics guides, and a set of detectability limits stated in voxels.
 
 ## In brief
 
@@ -19,7 +19,7 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 - In hit/miss data each flaw is a binary call; in signal-response data a scalar response (â) is regressed on true size (a) and a [decision threshold](../glossary/d.md#decision-threshold) turns it into calls [Le Gratiet et al. 2016](../sources/m/model-assisted-pod-metamodel-methodology_le-gratiet_2016.md).
 - The [reliably detectable flaw size](../glossary/r.md#reliably-detectable-flaw-size) a90/95 is the size found with 90 % probability at 95 % confidence, as defined in MIL-HDBK-1823A [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md).
 - The [probability of false call](../glossary/p.md#probability-of-false-call) counts indications where there is no flaw; it trades against POD as the threshold moves [Koshti et al. 2021](../sources/p/pod-ls-pod-nasa-special-nde_koshti_2021.md).
-- A review argues that [non-destructive testing](../glossary/n.md#non-destructive-testing) gives indications rather than measured values, so the quantity of interest is detection uncertainty [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md).
+- A review argues that [non-destructive testing](../glossary/n.md#non-destructive-testing) gives indications rather than measured values, so the quantity of interest is [detection uncertainty](../glossary/d.md#detection-uncertainty) [Grześkowiak 2024](../sources/n/ndt-uncertainty-reliability-pod_grzeskowiak_2024.md).
   - It quotes a Nordtest reading of a90/95 for hit/miss data: 45 of 46 flaws found.
 
 ## POD studies for CT
@@ -29,7 +29,7 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 - A two-piece 17-4 stainless steel cylinder made by [laser powder bed fusion](../glossary/l.md#laser-powder-bed-fusion) carried 14 slots, 1 mm long and 40 µm deep, 10 µm to 1 mm wide [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md).
   - The slots became internal defects when the pieces were mated; their volumes were measured optically on the open pieces, with 3–13 % uncertainty.
 - CT volumes came from local-contrast thresholding at 18.7 µm pixels; the decision threshold was 8 voxels, from a sampling argument.
-- The POD curve came from a log-scale regression that includes the uncertainty of the reference volumes; confidence bands came from the [bootstrap](../glossary/b.md#bootstrap).
+- The POD curve came from a log-scale regression that includes the uncertainty of the [reference volumes](../glossary/r.md#reference-volume); confidence bands came from the [bootstrap](../glossary/b.md#bootstrap).
 - Leaving out the reference uncertainty underestimated POD for the chosen threshold.
 - Stated limits: simple rectangular defects only, in a three-page extended abstract; real defect shapes are future work.
 
@@ -37,9 +37,9 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 
 - Hollow cubes of 200 µm to 2 mm edge, holding trapped powder, were scanned 20 times in a fractional factorial design over six settings [Kim et al. 2019a](../sources/x/xct-acquisition-parameters-image-quality-pod_kim_2019.md).
 - Image noise was the response; a [LASSO regression](../glossary/l.md#lasso-regression) ranked the settings.
-  - Coefficients: −0.32 for images averaged per projection, 0.18 for magnification, 0.16 for frame rate, −0.061 for voltage.
+  - Coefficients: −0.32 for images averaged per [projection](../glossary/p.md#projection), 0.18 for magnification, 0.16 for frame rate, −0.061 for voltage.
 - Otsu thresholding gave detection calls and volumes; 200 µm cubes were not always found at high noise.
-- The paper discusses how the decision threshold relates to a critical defect size, balancing true and false positive rates.
+- The paper discusses how the decision threshold relates to a [critical defect](../glossary/c.md#critical-defect) size, balancing true and false positive rates.
 - True sizes could not be measured independently of CT, so the POD numbers are illustrative; so are the 8-voxel threshold and the 100 µm critical size.
 
 ### Simulated studies
@@ -49,7 +49,7 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
   - Defects around 400 µm became hard to segment in noisy data; the networks found more defects, strongly so for irregular shapes.
 - Simulated radiographs of voids in acrylic (PMMA), aluminium and iron showed how [scatter](../glossary/s.md#scatter) changes detection by trained networks [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
   - Scatter changed the 90 % detectable size by under 5 % in most cases, and by about 15 % (about 0.4 mm) where the [scatter-to-primary ratio](../glossary/s.md#scatter-to-primary-ratio) lay between 1 and 5.
-- A virtual porosity sample gave a minimum detectable radius of about 1.5 voxels (3 µm) with a point source [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md).
+- A virtual [porosity](../glossary/p.md#porosity) sample gave a minimum detectable radius of about 1.5 voxels (3 µm) with a point source [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md).
   - With a finite [focal spot](../glossary/f.md#focal-spot) it was about the spot's width (4 µm); after median filtering, about 3 voxels (6 µm).
 
 ## Statistics guides, not specific to CT
@@ -65,7 +65,7 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 
 ## Detectability limits as stated
 
-- BDG P 203: the [smallest detectable pore](../glossary/d.md#detectability-limit) is at least 2–3 native voxel sizes, i.e. 8–27 voxels in 3D; a [contrast-to-noise ratio](../glossary/c.md#contrast-to-noise-ratio) of at least 3 counts as reliable [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md).
+- BDG P 203: the [smallest detectable pore](../glossary/d.md#detectability-limit) is at least 2–3 native [voxel sizes](../glossary/v.md#voxel-size), i.e. 8–27 voxels in 3D; a [contrast-to-noise ratio](../glossary/c.md#contrast-to-noise-ratio) of at least 3 counts as reliable [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md).
 - Pores near 8 connected voxels were missed against a serial-section reference [Massey et al. 2025](../sources/d/defect-damage-am-ti5553-xct-traditional_massey_2025.md).
 - CT reported zero porosity where density methods found about 1–2 % [Slotwinski et al. 2014](../sources/p/porosity-measurements-am-process-control_slotwinski_2014.md).
 - Pores were detected only above about 28–42 µm at voxels of 14 µm or larger [Moon et al. 2021](../sources/p/pore-surface-characteristics-fatigue-nn-lpbf_moon_2021.md).
@@ -78,10 +78,10 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 
 ## Reference defects for detection studies
 
-- A NIST silicon phantom holds etched holes from 400 µm down to 4.4 µm in √2 steps, sealed by bonding, with sizes from electron microscopy [Kim et al. 2025b](../sources/x/xct-flaw-phantom-photolithography_kim_2025.md).
+- A NIST silicon [phantom](../glossary/p.md#phantom) holds etched holes from 400 µm down to 4.4 µm in √2 steps, sealed by bonding, with sizes from electron microscopy [Kim et al. 2025b](../sources/x/xct-flaw-phantom-photolithography_kim_2025.md).
   - It is meant for POD and pore-sizing studies; CT measurements of it are future work.
 - A test block placed in the region of interest showed smaller detectable defects at higher magnification and less eccentric placement (abstract only) [Meng & Xiao 2024](../sources/a/am-microdefect-ct-sensitivity-test-block_meng_2024.md).
-- In test blocks for aviation parts, through holes were easier to detect than blind holes; holes near the centre suffered from ring artefacts (abstract only) [Cong et al. 2024](../sources/a/aviation-slm-reference-test-blocks-ct_cong_2024.md).
+- In test blocks for aviation parts, through holes were easier to detect than blind holes; holes near the centre suffered from [ring artefacts](../glossary/r.md#ring-artefact) (abstract only) [Cong et al. 2024](../sources/a/aviation-slm-reference-test-blocks-ct_cong_2024.md).
 - More [reference defects](../glossary/r.md#reference-defect) are on [Reference objects and calibration artefacts](../topics/reference-objects/README.md).
 
 ## Use in standards
@@ -107,7 +107,7 @@ For CT it tells which defects a scan can be trusted to reveal, and the open rese
 
 - [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md) — Quantifying the effect of X-ray scattering for data generation in real-time defect detection
 - [ASTM E3505-25](../sources/a/astm-e3505-ct-detail-detection-sensitivity_astm_2025.md) — ASTM E3505-25 — Standard Practice for Direct Determination of Computed Tomography (CT) Detail Detection Sensitivity and Calculation of Numerical Detection Limit
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md) — High-resolution X-ray computed tomography for additive manufacturing: towards traceable porosity defect measurements using digital twins
 - [Cong et al. 2024](../sources/a/aviation-slm-reference-test-blocks-ct_cong_2024.md) — 航空增材SLM制件对比试块的代表性研究 [Representativeness of reference test blocks for aviation additive SLM parts]
 - [Elkolali et al. 2022](../sources/v/void-content-cfrp-destructive-nondestructive_elkolali_2022.md) — Void Content Determination of Carbon Fiber Reinforced Polymers: A Comparison between Destructive and Non-Destructive Methods

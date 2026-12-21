@@ -2,14 +2,14 @@
 
 # Learned segmentation
 
-Learned segmentation uses a trained [convolutional neural network](../glossary/c.md#convolutional-neural-network) to assign a material or phase to each [voxel](../glossary/v.md#voxel) of a CT volume.
+Learned [segmentation](../glossary/s.md#segmentation) uses a trained [convolutional neural network](../glossary/c.md#convolutional-neural-network) to assign a material or phase to each [voxel](../glossary/v.md#voxel) of a CT volume.
 How many labelled examples a network needs, and where they came from, decides whether a method can be set up for a new part and material at all.
 
 ## In brief
 
 - The research holds two general network designs, two networks trained on materials-science CT volumes, and a zero-shot method built on a [foundation model](../glossary/f.md#foundation-model).
 - Label needs range from none, through 10 annotated slices, to about 1000 images without pre-training.
-- Pre-training on simulated images from a digital twin cut the labels needed to a handful in one study.
+- Pre-training on simulated images from a [digital twin](../glossary/d.md#digital-twin) cut the labels needed to a handful in one study.
 - The data are mostly medical, biological or materials science; none is an industrial dimensional task.
 - Industrial multi-material and CAD-guided learned segmentation exists only behind walls.
 
@@ -63,7 +63,7 @@ How many labelled examples a network needs, and where they came from, decides wh
 - The same model, prompted from unsupervised clustering, segmented pores in CT slices of laser powder-bed-fused cobalt-chromium parts
   [Era et al. 2024](../sources/p/promptable-defect-segmentation-sam-lam-xct_era_2023.md).
   - Reusing prompts from the previous layer gave a Dice score of about 0.83 ± 0.09; one sample fluctuated strongly.
-  - It works slice by slice, and the reference labels were themselves thresholded. Defect segmentation is [stage O (defects, voids and fill)](O-defects-voids-fill.md).
+  - It works slice by slice, and the reference labels were themselves thresholded. [Defect](../glossary/d.md#defect) segmentation is [stage O (defects, voids and fill)](O-defects-voids-fill.md).
 
 ## Training data at a glance
 
@@ -87,8 +87,8 @@ How many labelled examples a network needs, and where they came from, decides wh
 
 ## Uncertainty
 
-- The probabilistic U-Net, calibration of network probabilities and conformal sets are on [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md).
-- General methods for learned stages (ensembles, dropout sampling, conformal prediction) are on [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
+- The [probabilistic U-Net](../glossary/p.md#probabilistic-u-net), calibration of network probabilities and conformal sets are on [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md).
+- General methods for learned stages (ensembles, dropout sampling, [conformal prediction](../glossary/c.md#conformal-prediction)) are on [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
 
 ## Gaps and open questions
 

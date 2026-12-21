@@ -59,7 +59,7 @@ This is the raw material for carrying segmentation doubt into later measurements
 ## Where the chain breaks
 
 - No source propagates segmentation uncertainty into surface position or into a dimensional result with traceability.
-- The closest finds (an analytic propagation of the ISO50 threshold; studies that sample the threshold) are leads only, not entries of this stage.
+- The closest finds (an analytic propagation of the [ISO50 threshold](../glossary/i.md#iso50-threshold); studies that sample the threshold) are leads only, not entries of this stage.
 - Calibration and conformal methods need labelled calibration data from the measurement domain; the sources here use medical or street-scene data.
 
 ## Gaps and open questions

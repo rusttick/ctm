@@ -2,13 +2,13 @@
 
 # Objects for geometry and voxel-size calibration
 
-A CT scanner's source, rotation axis and detector must be where the reconstruction assumes, and the voxel size must be right; small objects with well-known marker positions are imaged to find both.
+A CT scanner's source, rotation axis and detector must be where the reconstruction assumes, and the [voxel size](../../glossary/v.md#voxel-size) must be right; small objects with well-known marker positions are imaged to find both.
 This page describes those objects; the methods that use them are on [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md) and [Scale correction (stage G)](../../stages/G-scale-correction.md).
 
 ## In brief
 
 - Some objects are used in single radiographs, some in full scans; radiographic ones may use dense materials such as steel, tomographic ones must be fully penetrated.
-- Point-marker phantoms carry small spheres or balls at known places; many designs come from medical cone-beam CT.
+- Point-marker [phantoms](../../glossary/p.md#phantom) carry small spheres or balls at known places; many designs come from medical cone-beam CT.
 - Thin [hole grids](../../glossary/h.md#hole-grid-standard) in [invar](../../glossary/i.md#invar) foil, imaged in two radiographs 180° apart, gave the voxel size to about 1e-5 at moderate magnification.
 - A tungsten-on-aluminium hole-grid plate was calibrated for detector distortion with 5 µm uncertainty.
 - [Multi-sphere standards](../../glossary/m.md#multi-sphere-standard) calibrated down to 100 nm served geometry determination in a European project.
@@ -20,13 +20,13 @@ This page describes those objects; the methods that use them are on [Geometry ca
 
 ## Point-marker and sphere phantoms
 
-- A review of geometry calibration lists the objects in use [Ferrucci et al. 2015](../../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md):
+- A review of [geometry calibration](../../glossary/g.md#geometry-calibration) lists the objects in use [Ferrucci et al. 2015](../../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md):
   - calibrated sphere plates for scale, vertical stacks of spheres for scale that varies with height, and grids for detector distortion;
   - point markers such as ball bearings, imaged at several rotation positions;
   - cubes of 26 spheres, helical sphere arrangements, two rings of 24 ball bearings, and orthogonal sets of 13–14 points.
   - More spheres and a steeper helix improve the estimate; marker positions are often assumed perfectly known.
 - PTB and BAM built a PMMA cylinder carrying 0.5 mm zirconia spheres [Neukamm et al. 2010](../../sources/c/ct-geometry-test-body-photogrammetry_neukamm_2010.md):
-  - the spheres sit in drilled holes at 90° steps and growing distance from the central plane, so no two overlap in any projection;
+  - the spheres sit in drilled holes at 90° steps and growing distance from the central plane, so no two overlap in any [projection](../../glossary/p.md#projection);
   - the spheres are grade 3, with form deviation below 0.08 µm as specified;
   - a removable "dumbbell" of two zirconia spheres on a carbon-fibre tube, calibrated at PTB, sets the scale;
   - [bundle adjustment](../../glossary/b.md#bundle-adjustment) gave reprojection differences of at most 0.075 pixel, about 0.85 µm in the object.
@@ -45,10 +45,10 @@ This page describes those objects; the methods that use them are on [Geometry ca
 - PTB's hole-grid standards are 50 µm etched Invar foils with 40 × 40 holes [Neuschaefer-Rube et al. 2022](../../sources/r/radiographic-scale-calibration-validation_neuschaeferrube_2022.md):
   - 1591 holes, nine left out as orientation marks; hole diameter two-thirds of the pitch;
   - grid edges of 7.5, 15 and 30 mm, also 60 and 120 mm; measured expansion coefficient below 1e-6 /K;
-  - mean grid distance known to about 2 nm (standard uncertainty), from about 4 h of optical CMM work per foil.
+  - mean grid distance known to about 2 nm ([standard uncertainty](../../glossary/s.md#standard-uncertainty)), from about 4 h of optical CMM work per foil.
   - A holder of polycarbonate, PET and a PEEK clamp lets the foil expand freely.
   - Hole positions deviated from design by about 1.5 µm; tilting the foil by less than 1/20° adds under 0.4 ppm.
-- Imaged in [two radiographs 180° apart](../../glossary/r.md#radiography-in-reversal-orientation), it gave voxel sizes within about 1e-5 of reference objects at moderate magnification.
+- Imaged in [two radiographs 180° apart](../../glossary/r.md#radiography-in-reversal-orientation), it gave voxel sizes within about 1e-5 of [reference objects](../../glossary/r.md#reference-object) at moderate magnification.
   - One example: a glass-ceramic multi-sphere standard gave 8.460078 µm, the foil 8.459819 µm.
   - Spectrum-dependent penetration into the detector limits the accuracy; very high magnification needs further study.
 
@@ -69,7 +69,7 @@ This page describes those objects; the methods that use them are on [Geometry ca
 
 ## Objects for voxel-size checks
 
-- Two-sphere bars, ball plates and calibrated ball bars used to correct the voxel size are described on [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](sphere-based-length-standards.md).
+- Two-sphere bars, [ball plates](../../glossary/b.md#ball-plate) and calibrated [ball bars](../../glossary/b.md#ball-bar) used to correct the voxel size are described on [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](sphere-based-length-standards.md).
 - A radiology group found phantom-based correction improved all three systems it tested [Scherberich et al. 2025](../../sources/t/two-ball-phantom-ct-measurement-accuracy_scherberich_2025.md).
 - A ball plate's correction factor drifted from 1.0003 to 0.9931 over four months; this is instrument drift, not artefact drift [Vigorelli 2023](../../sources/x/xct-dimensional-cultural-heritage_vigorelli_2023.md).
 - A low-expansion ceramic sphere object, scanned repeatedly, tracks three scale and three squareness errors of the volume [Sato et al. 2015](../../sources/i/interim-check-xct-performance_sato_2015.md).

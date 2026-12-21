@@ -2,7 +2,7 @@
 
 # Reconstruction uncertainty and reproducibility
 
-A reconstruction usually returns one grey value per [voxel](../glossary/v.md#voxel), but a few methods also say how uncertain each value is, given the noise and the geometry.
+A reconstruction usually returns one [grey value](../glossary/g.md#grey-value) per [voxel](../glossary/v.md#voxel), but a few methods also say how uncertain each value is, given the noise and the geometry.
 A second question is whether the same data and software give the same volume on another computer; this page collects what the research holds on both.
 
 ## In brief
@@ -17,12 +17,12 @@ A second question is whether the same data and software give the same volume on 
 
 ### Monte Carlo over geometry parameters
 
-- For each trial, the geometry parameters (source, axis, detector position and tilt) are drawn from their uncertainty and the same projections are reconstructed again
+- For each trial, the geometry parameters (source, axis, detector position and tilt) are drawn from their uncertainty and the same [projections](../glossary/p.md#projection) are reconstructed again
   [Ferrucci et al. 2021](../sources/m/monte-carlo-reconstruction-uncertainty-ct_ferrucci_2021.md).
   - The trials are reduced to three volumes: central value, lower and upper limit per voxel.
-  - Surface determination and a length measurement on the three volumes give an interval for the length.
-  - In simulation, intervals for a tilted 10 mm cube agreed with full Monte Carlo simulation to about 0.01 mm (for example about 9.98 to 10.02 mm).
-  - Conditions: simulation only (monochromatic, no scatter, no noise, 2000² detector, 0.2 mm pixels); 50 trials, limited by storage.
+  - [Surface determination](../glossary/s.md#surface-determination) and a length measurement on the three volumes give an interval for the length.
+  - In simulation, intervals for a tilted 10 mm cube agreed with full [Monte Carlo simulation](../glossary/m.md#monte-carlo-simulation) to about 0.01 mm (for example about 9.98 to 10.02 mm).
+  - Conditions: simulation only ([monochromatic](../glossary/m.md#monochromatic), no [scatter](../glossary/s.md#scatter), no noise, 2000² detector, 0.2 mm pixels); 50 trials, limited by storage.
   - Only geometry uncertainty was used; dark/flat and scatter uncertainty are sketched as extensions.
 - A cheap surrogate forward-projects CAD surface points with the nominal geometry and back-projects them with a misaligned one [Ametova et al. 2018](../sources/g/geometry-misalignment-uncertainty-model-ct_ametova_2018.md).
   - It predicts the edge shift each geometry error causes, about 1 s per run; it can be sampled in a Monte Carlo loop.
@@ -31,7 +31,7 @@ A second question is whether the same data and software give the same volume on 
 ### Variational Bayes
 
 - An industrial CT reconstruction is posed as a Bayesian problem; a variational algorithm returns the posterior mean and the variance per voxel [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md).
-  - It also treats joint reconstruction and segmentation of piecewise constant parts, and polychromatic effects as an extra error term.
+  - It also treats [joint reconstruction](../glossary/j.md#joint-reconstruction) and [segmentation](../glossary/s.md#segmentation) of piecewise constant parts, and [polychromatic](../glossary/p.md#polychromatic) effects as an extra error term.
   - The variance needs a matched pair of projector and back-projector; memory limits it to a small region of interest.
   - The author states that the estimate needs improvement and that application to real data remains to be done.
 
@@ -45,7 +45,7 @@ A second question is whether the same data and software give the same volume on 
 ### Markov chain sampling
 
 - Regularised sampling gives a distribution per voxel, reduced to central, upper and lower grey-value volumes [Khoeiniha et al. 2025](../sources/b/bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md).
-  - Lengths measured on each volume give a task-specific uncertainty on real scans of a step gauge and a manifold part.
+  - Lengths measured on each volume give a [task-specific uncertainty](../glossary/t.md#task-specific-uncertainty) on real scans of a [step gauge](../glossary/s.md#step-gauge) and a manifold part.
   - Gauge-block lengths from the three volumes agreed within a few µm (tables); only reconstruction noise was included, not geometry.
 
 ### Where the chain stops
@@ -55,13 +55,13 @@ A second question is whether the same data and software give the same volume on 
 
 ## Reproducibility of the computation
 
-- The research found nothing tomography-specific on reproducible iterative reconstruction (two searches).
+- The research found nothing tomography-specific on reproducible [iterative reconstruction](../glossary/i.md#iterative-reconstruction) (two searches).
 - In conjugate-gradient solvers, rounding and reduction order change both result and iteration count between platforms [Mukunoki et al. 2021](../sources/c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md).
   - Correctly rounded inner products gave bit-identical results on two CPU and two GPU platforms.
   - The cost was about 8–41 times the run time on CPUs in the reported tests.
 - A results stability test accepts a new result if it lies within the numerical variability of a reference version [Chatelain et al. 2024](../sources/n/numerical-variability-stability-tests_chatelain_2024.md).
-  - Variability is sampled by random rounding and random seeds; each voxel is tested. The application was brain imaging, the test is generic.
-- GPU-dependent results are noted in [ASTRA Toolbox](../software/astra-toolbox.md), [TIGRE](../software/tigre.md), [RTK](../software/rtk.md), [LEAP](../software/leap.md) and [noise2inverse](../software/noise2inverse.md); the noise2inverse README warns that a different ASTRA version changes pixel intensities.
+  - Variability is sampled by random rounding and [random seeds](../glossary/r.md#random-seed); each voxel is tested. The application was brain imaging, the test is generic.
+- GPU-dependent results are noted in [ASTRA Toolbox](../software/astra-toolbox.md), [TIGRE](../software/tigre.md), [RTK](../software/rtk.md), [LEAP](../software/leap.md) and [noise2inverse](../software/noise2inverse.md); the [noise2inverse](../glossary/n.md#noise2inverse) README warns that a different ASTRA version changes pixel intensities.
 - GPU determinism at the hardware level was not read.
 
 ## Open-source tools

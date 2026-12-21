@@ -12,7 +12,7 @@ This page covers the functional package model, lock files and [pinning](../../gl
 - Environments of about 7 million packages from 200 historical revisions were reproduced (99.99 % as stated).
 - Rebuilding 5298 historical [container image](../../glossary/c.md#container-image) builds gave no image with its original hash; 0.3 % had the same files.
 - The same source packaged once as a container and once with a functional package manager gave different numerical results for most inputs.
-- Pinning trades reproducibility against taking security updates.
+- Pinning trades [reproducibility](../../glossary/r.md#reproducibility) against taking security updates.
 - Among the recorded CT tools, [lock files](../../glossary/l.md#lock-file) are rare; most have only release tags and version ranges.
 
 ## What a build environment is

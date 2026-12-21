@@ -28,7 +28,7 @@ Agenzia per l'Italia Digitale (AgID), working group on preservation systems, sub
   evidenze di conservazione (preservation evidence); polo di conservazione; interoperabilità tra conservatori (exchange of AIPs between custodians, i.e. exit from a preservation provider).
 - **Inputs and outputs:** SInCRO index + annex-5 metadata + content in; AIP structure models and an index proposal out.
 - **Stated limitations:** SInCRO gives syntax, not semantics; evidence handling varies strongly between systems; models are proposals to start further analysis.
-- **Related:** UNI 11386:2020 (PW, not read); [CCSDS 2024b](../o/oais-reference-model_ccsds_2024.md); [Kunze et al. 2018](../b/bagit-packaging-format_kunze_2018.md); [Jefferies et al. 2024](../o/ocfl-specification-v11_ocfl_2024.md); [국가기록원 2025](../p/preservation-format-selection-criteria_nak_2025.md) (Korean packages NEO2/NEO3);
+- **Related:** UNI 11386:2020 (PW, not read); [CCSDS 2024b](../o/oais-reference-model_ccsds_2024.md); [Kunze et al. 2018](../b/bagit-packaging-format_kunze_2018.md); [Jefferies et al. 2024](../o/ocfl-specification-v11_ocfl_2024.md); [NAK 2025](../p/preservation-format-selection-criteria_nak_2025.md) (Korean packages NEO2/NEO3);
   AgID Allegato 2 "Formati di file e riversamento" excluded (see excluded.md).
 
 ## Named in the research record

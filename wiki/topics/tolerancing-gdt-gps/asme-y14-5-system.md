@@ -19,10 +19,10 @@ A CT result for a part drawn to ASME must be read against these rules and defaul
 - ASME Y14.5-2018 sets symbols, rules, definitions, requirements, defaults and recommended practices for GD&T on drawings, digital model files and related documents [ASME Y14.5-2018](../../sources/a/asme-y14-5-dimensioning-tolerancing_asme_2018.md).
 - Changes from the 2009 edition named by the publisher:
   - model views in many figures, and more weight on [profile](../../glossary/p.md#profile-tolerance) for locating surfaces;
-  - a reworked [feature of size](../../glossary/f.md#feature-of-size) concept, datum references and degrees of freedom, and composite position;
-  - surface boundary versus axis interpretation, profile, symbols and modifiers;
+  - a reworked [feature of size](../../glossary/f.md#feature-of-size) concept, datum references and [degrees of freedom](../../glossary/d.md#degrees-of-freedom), and composite position;
+  - surface boundary versus axis interpretation, profile, symbols and [modifiers](../../glossary/m.md#modifier);
   - separate sections for form, orientation and profile.
-- Companion standards named with it: Y14.41 (digital product definition), Y14.43 (gauging) and Y14.8 (castings, forgings and moulded parts).
+- Companion standards named with it: Y14.41 ([digital product definition](../../glossary/d.md#digital-product-definition)), Y14.43 (gauging) and Y14.8 (castings, forgings and moulded parts).
   The process-specific ones are on [Tolerancing specific to manufacturing processes](process-specific-tolerancing.md); digital product definition is on [CAD and PMI inputs](../cad-and-pmi-inputs/README.md).
 - The editions before 2018, back to a 1949 military standard, are on [Legacy editions on old drawings](legacy-tolerancing-editions.md).
 
@@ -44,26 +44,26 @@ A CT result for a part drawn to ASME must be read against these rules and defaul
   - a constrained least-squares datum (least squares with a material-side constraint) became the default datum for Y14.5-2018;
   - two non-mandatory local-size definitions were added; the size definitions, based on a sweeping ball, are unchanged.
 - Which Y14.5 edition it formally supports could not be confirmed from free material.
-- A paper on the measurand notes that Y14.5.1 defines an "actual value" for many tolerances, where ISO gives little [Frizza & Balsamo 2024](../../sources/m/measurand-iso-gps-verification_frizza_2024.md); see [The measurand and verification of tolerances](tolerance-measurand-and-verification.md).
+- A paper on the [measurand](../../glossary/m.md#measurand) notes that Y14.5.1 defines an "actual value" for many tolerances, where ISO gives little [Frizza & Balsamo 2024](../../sources/m/measurand-iso-gps-verification_frizza_2024.md); see [The measurand and verification of tolerances](tolerance-measurand-and-verification.md).
 - ASME Y14.45-2021 sets how such actual values are reported, in three reporting methods; per summaries it covers neither uncertainty nor the number of digits [ASME Y14.45-2021](../../sources/a/asme-y14-45-measurement-data-reporting_asme_2021.md).
 
 ## Gauging philosophy and history
 
-- A Spanish comparison describes ASME as leaning to attribute inspection with functional gauges, and its zones as perfect geometry that gauges embody [Iglesias & Cazzola Duarte 2026](../../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md).
+- A Spanish comparison describes ASME as leaning to attribute inspection with [functional gauges](../../glossary/f.md#functional-gauge), and its zones as perfect geometry that gauges embody [Iglesias & Cazzola Duarte 2026](../../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md).
   - It counts about 17 Y14 documents for GD&T, against more than 100 ISO GPS standards.
   - It retells the origin story: Parker's circular position zone at the Royal Torpedo Factory, with 57 % more area than the square zone it replaced.
 - A CIRP review dates Parker's positional zones to 1938 and the maximum-material principle to 1940 [Morse et al. 2018b](../../sources/t/tolerancing-managing-uncertainty_morse_2018.md).
 - The NIST survey of 1991 was written after a "CMM crisis" of the late 1980s [Feng & Hopp 1991b](../../sources/r/review-tolerancing-theories-inspection-algorithms_feng_1991.md):
   - CMM software packages, and inspectors reading ANSI Y14.5, reached different results for the same part;
-  - it covers the early mathematical theories of tolerance zones and the fitting algorithms of the time.
+  - it covers the early mathematical theories of [tolerance zones](../../glossary/t.md#tolerance-zone) and the fitting algorithms of the time.
 
 ## Composite tolerances
 
 - A composite position frame on a pattern of holes has two tiers [Qin et al. 2017](../../sources/c/composite-positional-tolerance-semantics-ontology_qin_2016.md):
   - the upper tier is located to the datums;
   - the lower tier controls only orientation and spacing within the pattern;
-  - each hole's axis must lie in both zones; the paper writes this meaning in an ontology (see [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md)).
-- A Korean study compares composite profile with multiple single-segment profile on three drawings [김준호 Kim et al. 2016](../../sources/c/composite-multiple-segment-profile_kim_2016.md):
+  - each hole's axis must lie in both zones; the paper writes this meaning in an [ontology](../../glossary/o.md#ontology) (see [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md)).
+- A Korean study compares composite profile with multiple single-segment profile on three drawings [Kim et al. 2016](../../sources/c/composite-multiple-segment-profile_kim_2016.md):
   - composite profile is one symbol with two rows: the upper row controls location and orientation to datums, the lower refines form, size and relations between features without location;
   - multiple single-segment profile uses separate frames, each with its own datum references;
   - Y14.5M-1994, its reference edition, names the second form but does not explain its use; the paper proposes rules.
@@ -93,11 +93,11 @@ A CT result for a part drawn to ASME must be read against these rules and defaul
 - [Humienny & Zdrojewski 2023](../../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md) — ISO GPS and ASME GD&T standards – differences and similarities in definitions of measurands
 - [Iglesias & Cazzola Duarte 2026](../../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md) — Estudio comparado de los paradigmas de GD&T y GPS&V [Comparative study of the GD&T and GPS&V paradigms]
 - [ISO 1101:2017](../../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md) — ISO 1101:2017 — Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, location and run-out
+- [Kim et al. 2016](../../sources/c/composite-multiple-segment-profile_kim_2016.md) — Profile의 Composite와 Multiple Single-Segment Control의 비교 연구
 - [Lemu 2014](../../sources/g/geometric-tolerance-information-intelligent-manufacturing_lemu_2014.md) — Current status and challenges of using geometric tolerance information in intelligent manufacturing systems
 - [Morse et al. 2018b](../../sources/t/tolerancing-managing-uncertainty_morse_2018.md) — Tolerancing: Managing uncertainty from conceptual design to final product
 - [Qin et al. 2017](../../sources/c/composite-positional-tolerance-semantics-ontology_qin_2016.md) — Explicitly representing the semantics of composite positional tolerance for patterns of holes
 - [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md) — Technical product documentation using ISO GPS – ASME GD&T standards
-- [김준호 Kim et al. 2016](../../sources/c/composite-multiple-segment-profile_kim_2016.md) — Profile의 Composite와 Multiple Single-Segment Control의 비교 연구
 
 ## Built from
 

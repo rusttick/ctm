@@ -2,14 +2,14 @@
 
 # Two-dimensional and volumetric acceptance
 
-CT measures defects in three dimensions, but almost every acceptance limit the research found is written for a cut section, a projected radiograph or the naked eye.
+CT measures [defects](../../glossary/d.md#defect) in three dimensions, but almost every [acceptance limit](../../glossary/a.md#acceptance-limit) the research found is written for a cut section, a projected radiograph or the naked eye.
 This page lists which criteria are 2D or visual, the few that are volumetric, and the defect quantities the sources name that a CT pipeline would have to deliver.
 
 ## In brief
 
 - Most limits are lengths or areas: [porosity](../../glossary/p.md#porosity) as a percentage of projected area in welds, void percentage of a solder joint's area, depth and area on rolled surfaces, features on [microsections](../../glossary/s.md#serial-sectioning).
 - Volumetric criteria found: a German CT porosity guideline for light-alloy castings, NASA examples for additive parts, ISO tolerances for [bubbles](../../glossary/b.md#bubble) and [inclusions](../../glossary/i.md#inclusion) in optical glass, and bubble diameters in potting.
-- The ISO weld quality levels apply directly to visual testing; their link to radiography goes through a separate standard.
+- The ISO weld [quality levels](../../glossary/q.md#quality-level) apply directly to visual testing; their link to radiography goes through a separate standard.
 - The space standard for printed boards judges internal features only on microsections and has no X-ray method.
 - The quantities named by the sources are porosity fraction, pore size and shape, density distribution, planar defects, geometric defects and inclusions.
 - How a 2D limit translates into a volumetric one is open in every process.
@@ -33,33 +33,33 @@ This page lists which criteria are 2D or visual, the few that are volumetric, an
 - Printed boards are judged by microsection at 200× or more and by visual inspection; the text holds no "X-ray" or "radiograph" [ECSS-Q-ST-70-60C](../../sources/e/ecss-q-st-70-60c-pcb-qualification-procurement_ecss_2025.md).
   - Example: resin voids up to 80 µm are acceptable if the remaining insulation meets the board's definition dossier.
 - Rolled steel surfaces: permitted depth and affected area [EN 10163](../../sources/e/en-10163-hot-rolled-surface-discontinuities_cen_2004.md).
-- Glass: visual faults in float glass and in the vision area of laminated glass; surface imperfections of optics by affected area or by visibility [EN 572-2:2012](../../sources/e/en-572-2-float-glass-defects_cen_2012.md) [ISO 12543-6:2021](../../sources/i/iso-12543-6-laminated-glass-appearance_iso_2021.md) [ISO 10110-7](../../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md).
+- Glass: visual faults in float glass and in the vision area of laminated glass; [surface imperfections](../../glossary/s.md#surface-imperfection) of optics by affected area or by visibility [EN 572-2:2012](../../sources/e/en-572-2-float-glass-defects_cen_2012.md) [ISO 12543-6:2021](../../sources/i/iso-12543-6-laminated-glass-appearance_iso_2021.md) [ISO 10110-7](../../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md).
 - Wiring and harnesses: visual inspection and pull tests [NASA-STD-8739.4A](../../sources/n/nasa-std-87394a-crimping-cables-harnesses_nasa_2016.md).
 
 ## Volumetric criteria found
 
-- Light-alloy castings: BDG P 203 defines CT porosity in reference volumes and a [porosity key](../../glossary/p.md#porosity-key) for drawings [BDG P 203](../../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md).
+- Light-alloy castings: BDG P 203 defines CT porosity in [reference volumes](../../glossary/r.md#reference-volume) and a [porosity key](../../glossary/p.md#porosity-key) for drawings [BDG P 203](../../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md).
   - It states that area porosity and volume porosity are in general not comparable.
   - Its quantities are on [Pore and void measures](../../stages/pore-and-void-measures.md); its acceptance use is on [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md).
 - Additive parts: NASA-STD-6030 names, as examples for laser powder-bed fusion, porosity above 0.25 % by volume and single pores above 100 µm [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md).
   - They are commentary examples, not universal limits.
   - The requirement they illustrate is checked on cross-sections, at 50× or more over at least 6 cm².
-- Optical glass: ISO 10110-18 sets tolerances for four categories of bulk imperfection: stress birefringence, bubbles and inclusions, homogeneity, and [striae](../../glossary/s.md#striae) [ISO 10110-18](../../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md).
+- Optical glass: ISO 10110-18 sets tolerances for four categories of bulk [imperfection](../../glossary/i.md#imperfection): stress birefringence, bubbles and inclusions, homogeneity, and [striae](../../glossary/s.md#striae) [ISO 10110-18](../../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md).
 - Potting of electronics: bubbles or pinholes under 0.635 mm diameter; for high voltage none above 0.0254 mm [NASA-STD-8739.1B](../../sources/n/nasa-std-87391b-polymeric-application-electronics_nasa_2016.md).
   - Inspection is mostly visual with magnification.
 - A Chinese national CT test method for porosity of metal additive parts exists; its content was not visible [GB/T 44524-2024](../../sources/g/gbt-44524-am-metal-porosity-ct_sac.md).
-- Composites: void content is a volume fraction by definition, measured destructively [ISO 7822 and EN 2564](../../sources/c/composite-void-content-test-standards_iso_1990.md).
+- Composites: void content is a [volume fraction](../../glossary/v.md#volume-fraction) by definition, measured destructively [ISO 7822 and EN 2564](../../sources/c/composite-void-content-test-standards_iso_1990.md).
 
 ## Quantities the sources name
 
 - Porosity fraction: projected area per cent in welds and castings, volume per cent in additive parts, void content by volume in composites.
 - Size of single pores, and pore type or shape:
   - five pore types in additively made alumina [Quinn 2026](../../sources/f/fractography-ceramics-glasses_quinn_2026.md);
-  - outline fractal dimension of about 1.05–1.09 for blow holes and 1.15–1.17 for shrinkage porosity, on 2D sections of die castings [Hangai et al. 2006](../../sources/p/pore-defects-die-casting-fractal_hangai_2006.md).
+  - outline fractal dimension of about 1.05–1.09 for [blow holes](../../glossary/b.md#blow-hole) and 1.15–1.17 for shrinkage porosity, on 2D sections of die castings [Hangai et al. 2006](../../sources/p/pore-defects-die-casting-fractal_hangai_2006.md).
 - Density distribution and gradients:
   - in pressed powder compacts, where CT values correlated with density [Ohashi & Arakawa 1995](../../sources/d/density-distribution-powder-compacts-xct_ohashi_1995.md);
-  - during debinding of moulded ceramic compacts [Arakawa & Ohashi 1997](../../sources/d/debinding-powder-compacts-xct_arakawa_1997.md);
-  - as local thickness and density variation in battery electrodes [Günther 2023](../../sources/c/calendering-li-ion-electrode-defects_guenther_2023.md).
+  - during [debinding](../../glossary/d.md#debinding) of moulded ceramic compacts [Arakawa & Ohashi 1997](../../sources/d/debinding-powder-compacts-xct_arakawa_1997.md);
+  - as [local thickness](../../glossary/l.md#local-thickness) and density variation in battery electrodes [Günther 2023](../../sources/c/calendering-li-ion-electrode-defects_guenther_2023.md).
 - Planar defects: [cracks](../../glossary/c.md#crack), [lack of fusion](../../glossary/l.md#lack-of-fusion), [laps](../../glossary/l.md#lap), [cold shuts](../../glossary/c.md#cold-shut), [delaminations](../../glossary/d.md#delamination).
   - CT is poor at cracks lying unfavourably to the beam [Waller et al. 2014](../../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md).
   - Planar defects along the build plane of laser powder-bed fusion have little contained volume and height [MSFC-STD-3716](../../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md).
@@ -71,7 +71,7 @@ This page lists which criteria are 2D or visual, the few that are volumetric, an
 
 - NASA-STD-5009C requires a [probability of detection](../../glossary/p.md#probability-of-detection) study before CT is used on fracture-critical metal parts [NASA-STD-5009C](../../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md).
 - Internal voids in thick polyacetal mouldings were measured by CT at 90 µm and 25 µm voxels [Hamano et al. 2023](../../sources/v/void-generation-injection-molded-pom_hamano_2023.md).
-- In a uniform aluminium sample, the scatter of CT values corresponded to about 2.5 % of mean density [Ohashi & Arakawa 1995](../../sources/d/density-distribution-powder-compacts-xct_ohashi_1995.md).
+- In a uniform aluminium sample, the [scatter](../../glossary/s.md#scatter) of CT values corresponded to about 2.5 % of mean density [Ohashi & Arakawa 1995](../../sources/d/density-distribution-powder-compacts-xct_ohashi_1995.md).
 - A CT map shows the spatial distribution of porosity in a fibre-reinforced aluminium casting [Gawdzińska et al. 2018](../../sources/m/mmc-casting-quality-material-factors_gawdzinska_2018.md).
 - CT may confirm internal dimensions of additive parts [MSFC-STD-3716](../../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md).
 - ASTM E1814-25, Standard Practice for Computed Tomographic (CT) Examination of Castings, is recorded by designation and title only [ASTM E1814-25](../../sources/a/astm-e1814-ct-castings_astm_2025.md).
@@ -82,7 +82,7 @@ This page lists which criteria are 2D or visual, the few that are volumetric, an
 - Whether the grades of ISO 10110-18 map to a quantity CT can measure.
 - Whether IEC 61191-6 limits voids by area per cent or by diameter.
 - How the quality classes for forgings and the depth limits for rolled surfaces relate to volumetric indications [EN 10228](../../sources/e/en-10228-steel-forgings-ndt_cen_2016.md).
-- No 3D counterpart of graded reference radiographs was found.
+- No 3D counterpart of graded [reference radiographs](../../glossary/r.md#reference-radiograph) was found.
 
 ## See also
 
@@ -96,8 +96,8 @@ This page lists which criteria are 2D or visual, the few that are volumetric, an
 
 - [Arakawa & Ohashi 1997](../../sources/d/debinding-powder-compacts-xct_arakawa_1997.md) — X線CTスキャナによる粉末成形体脱バインダ挙動評価 (Characterization of Debinding Behavior for Powder Compacts using an X-ray CT Scanner)
 - [ASTM E1814-25](../../sources/a/astm-e1814-ct-castings_astm_2025.md) — ASTM E1814-25 — Standard Practice for Computed Tomographic (CT) Examination of Castings
-- [Bdg p203 CT porosity guideline (2019)](../../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
-- [Bdg vdg p201 p202 p203 casting porosity (2010)](../../sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (English: Volume deficits 
+- [BDG P 201, P 202, P 203](../../sources/b/bdg-vdg-p201-p202-p203-casting-porosity_bdg_2010.md) — BDG-Richtlinie P 202:2010-09 / VDG-Merkblatt P 202 Volumendefizite von Gussstücken aus Aluminium-, Magnesium- und Zinkgusslegierungen (English: Volume deficits 
+- [BDG P 203](../../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [Blondheim & Monroe 2021](../../sources/m/macro-porosity-formation-hpdc_blondheim_2021.md) — Macro Porosity Formation: A Study in High Pressure Die Casting
 - [ECSS 2022](../../sources/e/ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md) — ECSS-Q-ST-70-61C Space product assurance — High reliability assembly for surface mount and through hole connections
 - [ECSS-Q-ST-70-60C](../../sources/e/ecss-q-st-70-60c-pcb-qualification-procurement_ecss_2025.md) — ECSS-Q-ST-70-60C — . Space product assurance — Qualification and procurement of printed circuit boards. ESA Requirements and Standards Section for ECSS.

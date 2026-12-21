@@ -8,7 +8,7 @@ The record holds one implementer practice for identifiers that survive from the 
 ## In brief
 
 - A NIST experiment found that no identifier persisted from CAD through AP242, QIF and machine data, so features had to be linked by hand.
-- A 2026 joint STEP and QIF practice carries [UUIDs](../../glossary/u.md#uuid) on the product, each semantic PMI characteristic, each feature and model attributes, from AP242 Edition 4 to QIF.
+- A 2026 joint STEP and QIF practice carries [UUIDs](../../glossary/u.md#uuid) on the product, each semantic PMI characteristic, each feature and [model attributes](../../glossary/m.md#model-attribute), from AP242 Edition 4 to QIF.
 - It recommends UUIDs that can be regenerated from part name or number, serial number, entity type and a persistent entity identifier.
 - QIF files link results to plans either by copying nominal data or by referencing the plan file.
 - QIF also carries signatures and who/when/what traceability, and DMIS 5.3 carries QIF identifiers.
@@ -17,13 +17,13 @@ The record holds one implementer practice for identifiers that survive from the 
 
 ## What was found missing
 
-- A NIST–industry experiment built a small model-based enterprise with open standards to link as-designed, as-planned, as-executed and as-inspected data for machined parts [Hedberg et al. 2022](../../sources/r/requirements-design-manufacturing-inspection_hedberg_2022.md):
+- A NIST–industry experiment built a small [model-based enterprise](../../glossary/m.md#model-based-enterprise) with open standards to link as-designed, as-planned, as-executed and as-inspected data for machined parts [Hedberg et al. 2022](../../sources/r/requirements-design-manufacturing-inspection_hedberg_2022.md):
   - CAD feature identifiers were lost in translation to AP242;
-  - MTConnect machine-data identifiers are tied to data items, not to part features;
+  - [MTConnect](../../glossary/m.md#mtconnect) machine-data identifiers are tied to data items, not to part features;
   - QIF UUIDs matched across result sets only if the same plan was used;
   - linking was therefore done by hand, which still gave process insight, for example on spindle speed and feed against feature quality;
   - the same data element can have a different context or grouping in each format, so mappings need expertise and time.
-- The public data set behind it pairs the annotated CAD model with machine data and QIF results for first article and incoming inspection, 20 instances per part [Hedberg et al. 2019](../../sources/d/design-manufacturing-inspection-data-assembly_hedberg_2019.md).
+- The public data set behind it pairs the annotated [CAD model](../../glossary/c.md#cad-model) with machine data and QIF results for first article and incoming inspection, 20 instances per part [Hedberg et al. 2019](../../sources/d/design-manufacturing-inspection-data-assembly_hedberg_2019.md).
   - Its CAD definition is in one vendor's native format only, per the directory listing.
 
 ## A joint practice for persistent identifiers
@@ -42,11 +42,11 @@ The record holds one implementer practice for identifiers that survive from the 
 ## Identifiers and traceability in QIF and DMIS
 
 - QIF uses identifiers local to a file plus QIF [persistent identifiers](../../glossary/p.md#persistent-identifier) (QPIds) across files [Huang et al. 2016](../../sources/q/qif-end-to-end-demo-imts_huang_2016.md).
-- A QIF characteristic designator can carry a UUID next to its balloon-type designator [Dimensional Metrology Standards Consortium 2018a](../../sources/q/qif3-mbd-plan-schema_dmsc_2018.md).
+- A QIF [characteristic designator](../../glossary/c.md#characteristic-designator) can carry a UUID next to its balloon-type designator [Dimensional Metrology Standards Consortium 2018a](../../sources/q/qif3-mbd-plan-schema_dmsc_2018.md).
 - The draft QIF 4.0 uses UUID references that can carry their source [Dimensional Metrology Standards Consortium 2023](../../sources/q/qif-4-0-draft_dmsc_2024.md).
 - QIF trust and traceability: an X.509 signature block plus elements for who, when and what [Morse et al. 2016](../../sources/l/linking-design-tolerancing-metrology_morse_2016.md).
 - DMIS 5.3 adds QIF persistent identifiers to DMIS 5.2 [ANSI/DMIS 105.3-2016](../../sources/d/dmis-5-3_dmsc_2016.md).
-- An early QIF paper notes that traceability data were defined in DMIS, the Dimensional Markup Language and STEP AP238, but the link between traceability and measurement data was weak [Zhao et al. 2012b](../../sources/q/qif-integrating-metrology_zhao_2012.md).
+- An early QIF paper notes that traceability data were defined in DMIS, the [Dimensional Markup Language](../../glossary/d.md#dimensional-markup-language) and STEP AP238, but the link between traceability and measurement data was weak [Zhao et al. 2012b](../../sources/q/qif-integrating-metrology_zhao_2012.md).
 - A NIST tool reports QIF identifiers alongside the semantic PMI of a QIF file [Lipman 2019](../../sources/q/qif-pmi-report-software_lipman_2019.md).
 
 ## Other carriers of the link
@@ -62,7 +62,7 @@ The record holds one implementer practice for identifiers that survive from the 
 
 - A NIST paper argues that geometric interoperability should be defined by queries against a common reference model rather than by translating files [Hoffmann et al. 2014](../../sources/g/geometric-interoperability-queries_hoffmann_2014.md):
   - two models are interchangeable for a task if they answer the needed queries (point membership, distance, bounds and others) within a stated accuracy;
-  - conformance of a measured part is a two-stage procedure, segmenting and fitting features and datums and then comparing with tolerance zones, which can be phrased as queries;
+  - conformance of a measured part is a two-stage procedure, segmenting and fitting features and datums and then comparing with [tolerance zones](../../glossary/t.md#tolerance-zone), which can be phrased as queries;
   - it is a conceptual framework; the query semantics across systems are left open.
 - A 2008 review of standards for specifying, verifying and exchanging geometry was recorded but not read [Srinivasan 2008](../../sources/s/standardizing-specification-verification-exchange_srinivasan_2008.md).
 

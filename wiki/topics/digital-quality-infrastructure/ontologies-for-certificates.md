@@ -8,11 +8,11 @@ This page sets out the difference between [machine-readable](../../glossary/m.md
 ## In brief
 
 - Sources separate machine-readable files (a program can parse them) from machine-interpretable or machine-understandable ones (a program knows what the content means).
-- A PTB view puts certificates and D-SI at the readable level; the next level needs context metadata from shared terminologies or ontologies.
+- A PTB view puts certificates and D-SI at the readable level; the next level needs context [metadata](../../glossary/m.md#metadata) from shared terminologies or ontologies.
 - The [refType](../../glossary/r.md#reftype) vocabulary is the light-weight route; ontologies in OWL are the heavier one.
 - The Semantic SI ontology mirrors D-SI; a Chinese ontology covers measurement terms in certificates; Brazil plans an ontology of its certificate quantities.
-- The Chinese ontology covered 90.6–95.6 % of the concepts in certificates from ten fields; administrative data were mostly missed.
-- None of these models covers geometrical tolerances or CT measurands.
+- The Chinese ontology covered 90.6–95.6 % of the concepts in certificates from ten fields; [administrative data](../../glossary/a.md#administrative-data) were mostly missed.
+- None of these models covers geometrical tolerances or CT [measurands](../../glossary/m.md#measurand).
 
 ## Readable is not interpretable
 
@@ -26,10 +26,10 @@ This page sets out the difference between [machine-readable](../../glossary/m.md
 
 ## The Semantic SI ontology
 
-A PTB and TIB ontology is the OWL counterpart of the D-SI schema [Jordan et al. 2025](../../sources/s/semantic-si-ontology_jordan_2025.md):
+A PTB and TIB ontology is the OWL counterpart of the D-SI [schema](../../glossary/s.md#schema) [Jordan et al. 2025](../../sources/s/semantic-si-ontology_jordan_2025.md):
 
 - An abstract quantity-value class, close to the VIM's "quantity value", has subclasses for real, complex and constant values.
-- Uncertainty is split into univariate (for example expanded uncertainty with coverage factor and probability, or a coverage interval), multivariate (covariance-based) and lists of univariate uncertainties.
+- Uncertainty is split into univariate (for example expanded uncertainty with [coverage factor](../../glossary/c.md#coverage-factor) and probability, or a [coverage interval](../../glossary/c.md#coverage-interval)), multivariate (covariance-based) and lists of univariate uncertainties.
 - Units and [quantity kinds](../../glossary/q.md#quantity-kind) align with the [SI Reference Point](../../glossary/s.md#si-reference-point) and QUDT.
 - Turning the XML schema into OWL loses order, because OWL has no native ordered sequence; order must be modelled explicitly.
 - Validation runs in three steps: a Python tool generates OWL individuals from D-SI XML, [SHACL](../../glossary/s.md#shacl) shapes are checked with pySHACL, and OWL reasoners test consistency.
@@ -68,8 +68,8 @@ The Chinese ontology for measurement terminology, OMT, is an OWL domain ontology
 ## Related semantic work in other subjects
 
 - A materials-science mid-level ontology aligned with W3C PROV-O carries a specimen's history as a chain of processes and objects [Bayerlein et al. 2024](../../sources/p/pmd-core-ontology-interoperability_bayerlein_2024.md); see [Acquisition metadata for CT metrology](../ct-data-formats/ct-acquisition-metadata.md).
-- A pipeline that joins STEP design data and QIF results in one knowledge graph is on [Formats for result records](../../stages/result-record-formats.md).
-- The asset administration shell attaches dictionary identifiers to each data element; see [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md).
+- A pipeline that joins STEP design data and QIF results in one [knowledge graph](../../glossary/k.md#knowledge-graph) is on [Formats for result records](../../stages/result-record-formats.md).
+- The [asset administration shell](../../glossary/a.md#asset-administration-shell) attaches dictionary identifiers to each data element; see [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md).
 
 ## Gaps and open questions
 

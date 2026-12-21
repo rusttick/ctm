@@ -2,7 +2,7 @@
 
 # Raw data and data levels in CT files
 
-A CT system can hand over its data at several stages, from the raw [projections](../../glossary/p.md#projection) to finished results; this wiki calls them the data levels [D0 (raw projections)](../../data-levels/D0-raw-projections.md) to [D5 (results from the system software)](../../data-levels/D5-system-results.md).
+A CT system can hand over its data at several stages, from the raw [projections](../../glossary/p.md#projection) to finished results; this wiki calls them the [data levels](../../glossary/d.md#data-level) [D0 (raw projections)](../../data-levels/D0-raw-projections.md) to [D5 (results from the system software)](../../data-levels/D5-system-results.md).
 The word "raw" is used for more than one of them, and each format family can carry only some, so knowing which level a file holds comes before choosing a pipeline.
 
 ## In brief
@@ -33,23 +33,23 @@ The word "raw" is used for more than one of them, and each format family can car
   - an acquisition table: 40 kV, 12 W, 80 ms exposure, 2×2 [binning](../../glossary/b.md#binning) (effective pixel 149.6 µm), source–object distance 66 mm, source–detector distance 199 mm, magnification 3.016, 1201 projections per orbit at 0.3°;
   - preprocessing to line integrals with the dark and flat images by the [Beer-Lambert law](../../glossary/b.md#beer-lambert-law).
 - 2D fan-beam data set [Kiss et al. 2023](../../sources/0-9/2detect-ct-dataset-machine-learning_kiss_2023.md):
-  - per slice and mode a 16-bit sinogram of 3,601 projections over 360°, a dark image and flats before and after each batch;
+  - per slice and mode a 16-bit [sinogram](../../glossary/s.md#sinogram) of 3,601 projections over 360°, a dark image and flats before and after each batch;
   - filter stack Sn 0.1, Cu 0.2, Al 0.5 mm; effective pixel 74.8 µm; source–object and source–detector distances 431.020 and 529.000 mm, derived from motor readings;
   - the scanner keeps a log file of every scan; raw and derived data sit in separate deposits with their own DOIs.
-- Photon-counting data set: raw projections per energy threshold, detector calibration tables, calibration-phantom projections and reconstruction code [Zhou et al. 2025](../../sources/p/photon-counting-cone-beam-dataset_zhou_2025.md).
+- Photon-counting data set: raw projections per [energy threshold](../../glossary/e.md#energy-threshold), detector calibration tables, calibration-phantom projections and reconstruction code [Zhou et al. 2025](../../sources/p/photon-counting-cone-beam-dataset_zhou_2025.md).
   - Geometry as two distances named SID and SDD in the source (140 and 325 mm), continuous scan, 1,440 views per orbit, four circular orbits.
-- NXtomo marks each frame as projection, flat, dark or invalid in one stack [NXtomo definition](../../sources/n/nxtomo-application-definition_niac_2026.md); Data Exchange keeps darks and flats with their own angle arrays [De Carlo et al. 2014](../../sources/s/scientific-data-exchange-hdf5_decarlo_2014.md).
-- A Russian scanner project keeps DICOM images, scanner settings, computed parameters, experiment metadata and reconstruction-algorithm records per experiment [Chasovnikov & Popov 2018](../../sources/c/ct-data-storage-algorithmisation_chasovnikov_2018.md).
+- [NXtomo](../../glossary/n.md#nxtomo) marks each frame as projection, flat, dark or invalid in one stack [NXtomo definition](../../sources/n/nxtomo-application-definition_niac_2026.md); [Data Exchange](../../glossary/d.md#data-exchange) keeps darks and flats with their own angle arrays [De Carlo et al. 2014](../../sources/s/scientific-data-exchange-hdf5_decarlo_2014.md).
+- A Russian scanner project keeps DICOM images, scanner settings, computed parameters, experiment [metadata](../../glossary/m.md#metadata) and reconstruction-algorithm records per experiment [Chasovnikov & Popov 2018](../../sources/c/ct-data-storage-algorithmisation_chasovnikov_2018.md).
 
 ## Data levels by format family
 
 | format family | data levels the record names |
 |---------------|------------------------------|
-| DICOM, DICONDE | single radiographs ([D0 (raw projections)](../../data-levels/D0-raw-projections.md) or [D1 (corrected projections)](../../data-levels/D1-corrected-projections.md), not stated which); volumes ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md)); results in structured reports |
+| DICOM, [DICONDE](../../glossary/d.md#diconde) | single radiographs ([D0 (raw projections)](../../data-levels/D0-raw-projections.md) or [D1 (corrected projections)](../../data-levels/D1-corrected-projections.md), not stated which); volumes ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md)); results in structured reports |
 | NXtomo, Data Exchange (HDF5) | projections with darks and flats ([D0 (raw projections)](../../data-levels/D0-raw-projections.md)); NXtomoproc volumes ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md)) |
-| Zarr, OME-Zarr, N5 | image volumes and label images ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md)) |
+| Zarr, [OME-Zarr](../../glossary/o.md#ome-zarr), N5 | image volumes and label images ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md)) |
 | TIFF stacks | raw projections and sinograms ([D0 (raw projections)](../../data-levels/D0-raw-projections.md)); slices ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md)); 8-bit copies ([D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md)) |
-| RAW with NRRD, MetaImage, NIfTI, MRC, FITS | volumes ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md)) |
+| RAW with NRRD, [MetaImage](../../glossary/m.md#metaimage), NIfTI, MRC, FITS | volumes ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../../data-levels/D3-post-processed-volume.md)) |
 | VTK | volumes ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md)); meshes and points ([D4 (surface mesh or point cloud)](../../data-levels/D4-surface-mesh.md)) |
 | FAV voxel format | voxel model with material and attached inspection results |
 
@@ -58,7 +58,7 @@ The word "raw" is used for more than one of them, and each format family can car
 - OME-Zarr stores raw, processed and segmented data together [Moore et al. 2023](../../sources/o/ome-zarr-cloud-optimized_moore_2023.md).
 - VTK documents image, mesh and point data in its formats [VTK file formats](../../sources/v/vtk-file-formats_vtk_2026.md).
 - The FAV format attaches inspection results to a voxel model [JIS B 9442:2019](../../sources/j/jis-b-9442-fav-format_jsa_2019.md).
-- Results computed by a system's own software ([D5 (results from the system software)](../../data-levels/D5-system-results.md)) appear in the record only through DICOM structured reports; see [Formats for result records](../../stages/result-record-formats.md).
+- Results computed by a system's own software ([D5 (results from the system software)](../../data-levels/D5-system-results.md)) appear in the record only through [DICOM structured reports](../../glossary/d.md#dicom-structured-report); see [Formats for result records](../../stages/result-record-formats.md).
 
 ## Vendor formats
 

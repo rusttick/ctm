@@ -10,7 +10,7 @@ This page gathers those gaps in one place: the cells of the pipeline with no ope
 - Of the 80 stage and data-level combinations that can run, 11 have no open code at all; many more methods have sources but no open implementation.
 - Many gaps could be closed only by sources the research could not read; each is listed, with its rank, in one of two [access lists](../glossary/a.md#access-list).
 - Follow-up searches proposed by the research tracks were recorded but not run, because the research ended with the synthesis.
-- The gaps themselves are split into two pages: [Gaps by processing stage](gaps-by-stage.md) for the processing stages and [Gaps by subject](gaps-by-subject.md) for the background topics.
+- The gaps themselves are split into two pages: [Gaps by processing stage](gaps-by-stage.md) for the [processing stages](../glossary/p.md#processing-stage) and [Gaps by subject](gaps-by-subject.md) for the background topics.
 - A gap here means "not found in the research", not "does not exist".
 
 ## How the gaps were recorded
@@ -21,8 +21,8 @@ This page gathers those gaps in one place: the cells of the pipeline with no ope
 
 ## Where the gaps are
 
-- [Gaps by processing stage](gaps-by-stage.md): from projection correction to the result record, each group linked to the stage pages.
-- [Gaps by subject](gaps-by-subject.md): first article inspection, tolerancing, CAD inputs, formats, uncertainty, standards, physics, reference objects, defects, reproducibility and certificates.
+- [Gaps by processing stage](gaps-by-stage.md): from [projection](../glossary/p.md#projection) correction to the result record, each group linked to the stage pages.
+- [Gaps by subject](gaps-by-subject.md): [first article inspection](../glossary/f.md#first-article-inspection), tolerancing, CAD inputs, formats, uncertainty, standards, physics, [reference objects](../glossary/r.md#reference-object), [defects](../glossary/d.md#defect), [reproducibility](../glossary/r.md#reproducibility) and certificates.
 - Thread pages hold the gaps that run across stages: [Uncertainty from end to end](uncertainty-end-to-end.md), [Results data model and records](results-and-records.md), [Material and defect coverage](material-and-defect-coverage.md), [Tolerancing dialects and CAD inputs across the pipeline](tolerancing-and-cad-inputs.md), [Provenance, identifiers and signatures](provenance-and-identifiers.md).
 
 ## Pipeline cells with no open code
@@ -30,7 +30,7 @@ This page gathers those gaps in one place: the cells of the pipeline with no ope
 [The stage grid](../stages/README.md) marks with † the cells where no open code was found for any method.
 
 - [stage E (volume artefact correction)](../stages/E-volume-artefact-correction.md) at [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md) and [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): correction of artefacts from the volume alone.
-- [stage G (scale correction)](../stages/G-scale-correction.md) at every level: code that derives a scale factor from reference measurements.
+- [stage G (scale correction)](../stages/G-scale-correction.md) at every level: code that derives a [scale factor](../glossary/s.md#scale-factor) from reference measurements.
 - [stage H (interpolation and sampling)](../stages/H-interpolation.md) at [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): implicit surfaces with a variance.
 - [stage M (multi-scan fusion)](../stages/M-multi-scan-fusion.md) at D2, D3 and D4: fusion of registered volumes or points; no source at D3.
 
@@ -61,21 +61,21 @@ Ranks refer to the two access lists: "paywalled" with a date names the section o
 | minimum zone for spheres, cylinders, cones; free-form profile; ISO 16610 | paywalled (2026-11-13), ranks 9, 16 |
 | 3D point spread function and MTF | paywalled (2026-11-13), rank 10 |
 | scan set-up performance map | paywalled (2026-11-16), rank 1 |
-| scatter correction review | paywalled (2026-11-16), rank 2; manual, rank 155 |
+| [scatter](../glossary/s.md#scatter) correction review | paywalled (2026-11-16), rank 2; manual, rank 155 |
 | uncertainty in the results data model | paywalled (2026-11-16), rank 3; manual, rank 153 |
 | threshold selection, sub-voxel edges, multi-material boundaries | paywalled (2026-11-16), ranks 5–7 |
-| geometry self-calibration from projections | paywalled (2026-11-16), rank 8; manual, rank 151 |
+| geometry [self-calibration](../glossary/s.md#self-calibration) from projections | paywalled (2026-11-16), rank 8; manual, rank 151 |
 | multi-point flat fields; stripe removal | manual, ranks 143–145 |
 | gradient-based and multi-material surface determination | manual, ranks 122, 123, 133 |
 | per-point and simulation-based uncertainty | manual, ranks 125–127, 132 |
 | areal filtering of CT surfaces | manual, rank 128 |
-| learned scatter and beam-hardening correction; filter effects | manual, rank 134 |
+| learned scatter and [beam-hardening correction](../glossary/b.md#beam-hardening-correction); filter effects | manual, rank 134 |
 | voxel-size calibration; scale uncertainty | manual, ranks 148, 160 |
 | scan planning and trajectories | manual, ranks 149, 150, 154 |
 | industrial multi-material segmentation; dual energy | manual, ranks 152, 156 |
 | ISO 14405 size types | manual, rank 136 |
-| CT-specific GD&T; porosity in fibre composites | manual, rank 142 |
-| CT interlaboratory comparison reports | Phase 0 sections of both lists |
+| CT-specific GD&T; [porosity](../glossary/p.md#porosity) in fibre composites | manual, rank 142 |
+| CT [interlaboratory comparison](../glossary/i.md#interlaboratory-comparison) reports | Phase 0 sections of both lists |
 | CT-specific ASTM and ISO/ASTM standards | paywalled, "AI-use prohibited (human-read only)" |
 | virtual-CT uncertainty code | manual, "Software behind access walls" |
 
@@ -96,7 +96,7 @@ Ranks refer to the two access lists: "paywalled" with a date names the section o
 - CT probability of detection; defect criticality; fill, potting, impregnation and foams.
 - Material attenuation and composition data; learned correction stages.
 - Reliability flags for data quality; ISO 5459 against the ASME datum fit; CT combined with tactile or optical data.
-- Language sweeps in most tracks; a dimensional-evaluation sweep once walled sources are opened by hand.
+- [Language sweeps](../glossary/l.md#language-sweep) in most tracks; a dimensional-evaluation sweep once walled sources are opened by hand.
 - Deferred tool leads; the two gap-fill batches of the domain research were cancelled and their topics passed to the tracks.
 - See [Coverage and saturation of the research](../about/coverage-and-saturation.md) for how far each area got.
 

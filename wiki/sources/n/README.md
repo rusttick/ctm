@@ -22,7 +22,7 @@
 - [AFNOR NF Z42-013:2020-10](nf-z42-013-archivage-electronique_afnor_2020.md) — AFNOR NF Z42-013:2020-10 — Archivage électronique – Recommandations et exigences / Electronic archiving – Guidance and requirements
 - [Cox 2004](nifti-1-data-format_cox_2004.md) — NIfTI-1 File Format: Summary and Rationale (slides)
 - [NIfTI Data Format Working Group 2011](nifti-2-format_nifti_2011.md) — NIfTI-2 format — a 64-bit update to the NIfTI format (approved 2011-03-16)
-- [Nit dicla 021 uncertainty expression calibration](nit-dicla-021-uncertainty-expression-calibration_cgcre.md) — Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertainty by calib
+- [NIT-DICLA-021](nit-dicla-021-uncertainty-expression-calibration_cgcre.md) — Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertainty by calib
 - [Dolstra et al. 2010](nixos-purely-functional-distribution_dolstra_2010.md) — NixOS: A purely functional Linux distribution
 - [Lagerwerf et al. 2020](nn-fdk-shallow-neural-networks-cone-beam_lagerwerf_2020.md) — A computationally efficient reconstruction algorithm for circular cone-beam computed tomography using shallow neural networks
 - [Isensee et al. 2018](nnunet-self-adapting-framework_isensee_2018.md) — nnU-Net: self-adapting framework for U-Net-based medical image segmentation
@@ -35,7 +35,7 @@
 - [Valdés 2024](non-si-units-digital-system_valdes_2024.md) — On non-SI units accepted for use with the SI in a digital system of units
 - [Shan et al. 2026](non-uniform-spatial-resolution-xct-mtf_shan_2026.md) — Investigating non-uniformity of spatial resolution in X-ray computed tomography. euspen's 26th International Conference & Exhibition, Krakow, June 202
 - [Park et al. 2017](nonlinear-decomposition-ct-metal-artifact-reduction_park_2017.md) — Machine-learning-based nonlinear decomposition of CT images for metal artifact reduction
-- [NRRD format definition (2005)](nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005). Definitio
+- [Kindlmann, NRRD format definition](nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005). Definitio
 - [Secretaría de Estado de Administraciones… 2012](nti-politica-gestion-documentos_boe_2012.md) — Resolución de 28 de junio de 2012, por la que se aprueba la Norma Técnica de Interoperabilidad de Política de gestión de documentos electrónicos
 - [Collange et al. 2015](numerical-reproducibility-parallel-reduction_collange_2015.md) — Numerical Reproducibility for the Parallel Reduction on Multi- and Many-Core Architectures
 - [Chatelain et al. 2024](numerical-variability-stability-tests_chatelain_2024.md) — A Numerical Variability Approach to Results Stability Tests and Its Application to Neuroimaging

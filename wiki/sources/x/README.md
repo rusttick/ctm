@@ -28,7 +28,7 @@
 - [Toda et al. 2021](xray-ct-castings-resolution-contrast-review_toda_2021.md) — X線CT : どういう技術で, 鋳物の何が見え何が見えないのか? 鋳造工学 (Journal of Japan Foundry Engineering Society) 93(10):594–603
 - [Uhry 2016](xray-ct-optimisation-composite-defects_uhry_2016.md) — Optimisation du procédé de tomographie X appliqué à la détection des défauts dans les matériaux composites
 - [Chantler 2026](xray-form-factor-attenuation-ffast_chantler_2026.md) — X-Ray Form Factor, Attenuation and Scattering Tables (FFAST), version 2.2, NIST Standard Reference Database 66
-- [Xray mass attenuation coefficients (2004)](xray-mass-attenuation-coefficients_hubbell_2004.md) — Hubbell, J.H.; Seltzer, S.M. (2004, v1.4; first issued 1995 as NISTIR 5632). Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption 
+- [Hubbell & Seltzer 2004](xray-mass-attenuation-coefficients_hubbell_2004.md) — Hubbell, J.H.; Seltzer, S.M. (2004, v1.4; first issued 1995 as NISTIR 5632). Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption 
 - [Budiš 2013](xray-microtomography-metrology-comparison_budis_2013.md) — Srovnání možností uplatnění rentgenové mikrotomografie v metrologii s konvenčními přístupy [Comparison of X-ray microtomography possibilities of appli
 - [Andriiashen et al. 2024](xray-scatter-defect-detection-pod_andriiashen_2024.md) — Quantifying the effect of X-ray scattering for data generation in real-time defect detection
 - [Vidal et al. 2024](xray-simulation-gvxr-ct-setup_vidal_2024.md) — X-ray simulations with gVXR as a useful tool for education, data analysis, set-up of CT scans, and scanner development

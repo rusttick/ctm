@@ -2,7 +2,7 @@
 
 # Dimensional evaluation (stage N)
 
-Dimensional evaluation turns aligned CT data into the numbers of an inspection report: deviations from the [CAD model](../glossary/c.md#cad-model), sizes, [form errors](../glossary/f.md#form-error), [wall thickness](../glossary/w.md#wall-thickness) and a verdict for each tolerance.
+Dimensional evaluation turns aligned CT data into the numbers of an [inspection report](../glossary/i.md#inspection-report): deviations from the [CAD model](../glossary/c.md#cad-model), sizes, [form errors](../glossary/f.md#form-error), [wall thickness](../glossary/w.md#wall-thickness) and a verdict for each tolerance.
 Every such number depends on the fitting rule, filter and sampling used to compute it, so two programs given the same points can report different values.
 
 Previous: [stage M (multi-scan fusion)](M-multi-scan-fusion.md) · Next: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Works on: [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md), [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md); [D0 (raw projections)](../data-levels/D0-raw-projections.md) and [D1 (corrected projections)](../data-levels/D1-corrected-projections.md) through one's own reconstruction
@@ -21,7 +21,7 @@ Previous: [stage M (multi-scan fusion)](M-multi-scan-fusion.md) · Next: [stage 
 
 - [D0 (raw projections)](../data-levels/D0-raw-projections.md): everything listed for D2 and D4 on one's own reconstruction; in addition, dimensional measurement on radiographs with a model of edge-position uncertainty [Panas et al. 2020](../sources/u/uncertainty-limits-xray-radiographic-metrology_panas_2020.md).
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): as D0.
-- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): deviations measured along CAD normals inside the volume without a mesh [Malik et al. 2008](../sources/v/variance-comparison-volumetric-industrial-ct_malik_2008.md); conformity checked on [grey values](../glossary/g.md#grey-value) against a voxelised tolerance zone, with no surface [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md); [local thickness](../glossary/l.md#local-thickness) on voxel grids [Dahl & Dahl 2023](../sources/f/fast-local-thickness_dahl_2023.md).
+- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): deviations measured along CAD normals inside the volume without a mesh [Malik et al. 2008](../sources/v/variance-comparison-volumetric-industrial-ct_malik_2008.md); conformity checked on [grey values](../glossary/g.md#grey-value) against a voxelised [tolerance zone](../glossary/t.md#tolerance-zone), with no surface [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md); [local thickness](../glossary/l.md#local-thickness) on voxel grids [Dahl & Dahl 2023](../sources/f/fast-local-thickness_dahl_2023.md).
 - [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2; no source studies evaluation on post-processed volumes.
 - [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): fitting, tolerance assessment, deviation to CAD, thickness on meshes, [warpage](../glossary/w.md#warpage), filters and sampling. After [stage I (surface determination)](I-surface-determination.md), all of these also apply to data that entered at D2 or D3.
 
@@ -35,7 +35,7 @@ Details, numbers and tools are on [Fitting geometric elements](fitting-geometric
 - Least-squares planes and lines come from a [singular value decomposition](../glossary/s.md#singular-value-decomposition); other elements need iteration from a start value [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md) [Forbes 1991](../sources/l/least-squares-best-fit-geometric-elements_forbes_1989.md).
 - [Chebyshev fits](../glossary/c.md#chebyshev-fit) have costs with corners and hidden local minima [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md).
   - Families: mathematical programming, [convex hull](../glossary/c.md#convex-hull) and essential-subset methods [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md), [simulated annealing](../glossary/s.md#simulated-annealing), and [Voronoi diagram](../glossary/v.md#voronoi-diagram) search [Shakarji & Srinivasan 2018](../sources/c/constrained-ls-circles-spheres-algorithms_shakarji_2018.md).
-- Cylinders can be found in a point cloud by a two-step [Hough transform](../glossary/h.md#hough-transform) before fitting [Rabbani & van den Heuvel 2005](../sources/h/hough-transform-cylinders-point-clouds_rabbani_2005.md).
+- Cylinders can be found in a [point cloud](../glossary/p.md#point-cloud) by a two-step [Hough transform](../glossary/h.md#hough-transform) before fitting [Rabbani & van den Heuvel 2005](../sources/h/hough-transform-cylinders-point-clouds_rabbani_2005.md).
 - Unequal point density biases a discrete least-squares fit unless points are weighted by area [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md).
 
 ### Deviation to CAD and tolerance assessment
@@ -43,9 +43,9 @@ Details, numbers and tools are on [Fitting geometric elements](fitting-geometric
 Details are on [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md).
 
 - The closest point on a [NURBS](../glossary/n.md#nurbs) face is found by iteration from a start point [Beer 2022](../sources/g/geometrical-operations-nurbs-surfaces_beer_2022.md).
-- [Generalised winding numbers](../glossary/w.md#winding-number) and offset-surface [signed distance](../glossary/s.md#signed-distance) fields give the sign on meshes with holes or self-intersections [Barill et al. 2018](../sources/f/fast-winding-numbers-soups-clouds_barill_2018.md) [Xu & Barbic 2014](../sources/s/signed-distance-fields-polygon-soup_xu_2014.md).
+- [Generalised winding numbers](../glossary/w.md#winding-number) and offset-surface [signed distance](../glossary/s.md#signed-distance) fields give the sign on meshes with holes or [self-intersections](../glossary/s.md#self-intersection) [Barill et al. 2018](../sources/f/fast-winding-numbers-soups-clouds_barill_2018.md) [Xu & Barbic 2014](../sources/s/signed-distance-fields-polygon-soup_xu_2014.md).
 - A tolerance can be assessed as a constrained optimisation: can the nominal be placed so that all points meet the constraints? [Forbes 1999](../sources/g/geometric-tolerance-assessment_forbes_1999.md) [Butler et al. 1994](../sources/a/algorithms-geometric-tolerance-assessment_butler_1994.md)
-- ISO geometrical product specifications (GPS) do not say how to get a single value from most zone tolerances; one paper proposes a definition [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md).
+- ISO [geometrical product specifications](../glossary/g.md#geometrical-product-specifications) (GPS) do not say how to get a single value from most zone tolerances; one paper proposes a definition [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md).
 - At D2, conformity can be judged from grey values by [mutual information](../glossary/m.md#mutual-information) with a voxelised nominal [Moroni et al. 2017](../sources/g/gps-verification-additive-manufacturing_moroni_2017.md) [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md).
 - Alignment to datums comes first; see [Datum and best-fit alignment](datum-and-best-fit-alignment.md).
 
@@ -77,7 +77,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 
 ## Open-source tools
 
-- Point-to-mesh and signed distances: [libigl](../software/libigl.md) (MPL-2.0, copyleft part GPL-3.0; also winding numbers), [trimesh](../software/trimesh.md) (MIT), [Open3D](../software/open3d.md) (MIT), [CloudCompare](../software/cloudcompare.md) (GPL version 2 or later), [VCGlib and MeshLab](../software/vcglib-and-meshlab.md) (GPL-3.0).
+- Point-to-mesh and signed distances: [libigl](../software/libigl.md) (MPL-2.0, [copyleft](../glossary/c.md#copyleft) part GPL-3.0; also winding numbers), [trimesh](../software/trimesh.md) (MIT), [Open3D](../software/open3d.md) (MIT), [CloudCompare](../software/cloudcompare.md) (GPL version 2 or later), [VCGlib and MeshLab](../software/vcglib-and-meshlab.md) (GPL-3.0).
 - Thickness on voxel volumes: [localthickness](../software/localthickness.md) (GPL-3.0), [ITK Thickness3D](../software/itk-thickness3d.md) (Apache-2.0), [BoneJ](../software/bonej.md) (BSD-2-Clause), [PoreSpy](../software/porespy.md) (MIT); on meshes, the shape diameter function in libigl.
 - Reading CAD, [STEP](../glossary/s.md#step), [PMI](../glossary/p.md#pmi) and tessellated nominals: [Open CASCADE Technology](../software/open-cascade-technology.md) (LGPL-2.1 with an exception) and the wrappers and readers built on it or beside it.
   Their licences are listed on [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md).
@@ -92,11 +92,11 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - The record offers a point-cloud [covariance](../glossary/c.md#covariance) with spatially correlated errors, modelled for coordinate measuring machines [Forbes et al. 2022](../sources/e/eucom-d2-report_euramet_2022.md) [Forbes 2024](../sources/c/cmm-influence-factors-length-uncertainty_forbes_2024.md).
 - Sensitivity matrices carry such a covariance into the parameters of least-squares features [Forbes 2022](../sources/s/sensitivity-gaussian-associated-features_forbes_2022.md).
 - Software is a recognised contributor that budgets usually ignore [Shakarji & Raffaldi 2004](../sources/c/cmm-software-geometry-uncertainties_shakarji_2004.md).
-- The number of points sets part of the uncertainty of a roundness value (abstract only) [Kusojin et al. 1984](../sources/r/roundness-uncertainty-number-of-points_kusojin_1984.md).
+- The number of points sets part of the uncertainty of a [roundness](../glossary/r.md#roundness) value (abstract only) [Kusojin et al. 1984](../sources/r/roundness-uncertainty-number-of-points_kusojin_1984.md).
 - Where the chain breaks: no open source gives the covariance of a CT point cloud; one statistical point-cloud model was not read [Senin et al. 2021](../sources/s/statistical-point-cloud-uncertainty_senin_2021.md).
-- Data entering at D4 have lost every grey-value contributor: surface determination, segmentation and noise.
-- No source links registration covariance to dimensional results ([Registration (stage L)](L-registration.md)); the whole chain is on [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
-- Grey-value conformity yields no measured value; it estimates consumer's and producer's risks by simulation instead [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md).
+- Data entering at D4 have lost every grey-value contributor: [surface determination](../glossary/s.md#surface-determination), [segmentation](../glossary/s.md#segmentation) and noise.
+- No source links [registration](../glossary/r.md#registration) covariance to dimensional results ([Registration (stage L)](L-registration.md)); the whole chain is on [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
+- Grey-value conformity yields no measured value; it estimates consumer's and [producer's risks](../glossary/p.md#producers-risk) by simulation instead [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md).
 
 ## Gaps and open questions
 
@@ -104,8 +104,8 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - Free-form minimum zone and [profile tolerance](../glossary/p.md#profile-tolerance) on tessellated nominals at CT point density: walled leads only. Chebyshev fits of cones and tori: not found.
 - No open benchmark of ray, sphere and medial-axis thickness on CT data; no CT wall-thickness uncertainty model.
 - Areal, spline, morphological and wavelet filters on CT surfaces: leads were walled.
-- Open from the standards: [combined zone](../glossary/c.md#combined-zone) optionality (SZ, CZ, CZR), the default roundness filter and probe tip, and the measurand of zone specifications.
-  General tolerances, rounding rules and tolerances on tessellated-only nominals are open as well.
+- Open from the standards: [combined zone](../glossary/c.md#combined-zone) optionality (SZ, CZ, CZR), the default roundness filter and probe tip, and the [measurand](../glossary/m.md#measurand) of zone specifications.
+  [General tolerances](../glossary/g.md#general-tolerance), rounding rules and tolerances on tessellated-only nominals are open as well.
 - Product-standard dialects (EN 755-9, EN 12020-2, EN 10243, ISO 1328) were not read; one paper maps extruded-profile tolerances to ISO GPS [Humienny & Błaszczyk 2021](../sources/a/aluminium-extruded-profiles-tolerances-iso-gps_humienny_2021.md).
 - Not read (walled): reference data sets (Forbes et al. 2016), minimum zone for spheres, cylinders and cones (Forbes 2013), areal filtering of CT surfaces (Townsend et al. 2017).
   Also walled: an ISO 14405 size thesis (Peng 2015) and CT-specific GD&T papers.
@@ -135,6 +135,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - [Diaz 1995](../sources/a/atep-cms-algorithm-testing-program_diaz_1995.md) — Algorithm Testing and Evaluation Program for Coordinate Measuring Systems: Long Range Plan
 - [EUCoM open software](../software/eucom-open-software.md)
 - [Feng & Hopp 1991a](../sources/r/review-geometric-tolerancing-theories-algorithms_feng_1991.md) — A Review of Current Geometric Tolerancing Theories and Inspection Data Analysis Algorithms
+- [Forbes 1991](../sources/l/least-squares-best-fit-geometric-elements_forbes_1989.md) — Forbes, A.B. (1991, revised ed. of the April 1989 report). Least-squares best-fit geometric elements. NPL Report DITC 140/89 (Crown copyright; ISSN 0262-5369).
 - [Forbes 1999](../sources/g/geometric-tolerance-assessment_forbes_1999.md) — Geometric tolerance assessment
 - [Forbes 2022](../sources/s/sensitivity-gaussian-associated-features_forbes_2022.md) — Sensitivity analysis for Gaussian-associated features
 - [Forbes 2024](../sources/c/cmm-influence-factors-length-uncertainty_forbes_2024.md) — CMM influence factors and uncertainty associated with length measurement
@@ -146,13 +147,11 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - [ISO/TS 16610-31:2010](../sources/i/iso-ts-16610-31-robust-gaussian-regression-filter_iso_2010.md) — ISO/TS 16610-31:2010 — Geometrical product specifications (GPS) - Filtration - Part 31: Robust profile filters: Gaussian regression filters
 - [ITK Thickness3D](../software/itk-thickness3d.md)
 - [Kusojin et al. 1984](../sources/r/roundness-uncertainty-number-of-points_kusojin_1984.md) — Relation between the number of measured points and the uncertainty of the estimated roundness
-- [Least squares best fit geometric elements (1989)](../sources/l/least-squares-best-fit-geometric-elements_forbes_1989.md) — Forbes, A.B. (1991, revised ed. of the April 1989 report). Least-squares best-fit geometric elements. NPL Report DITC 140/89 (Crown copyright; ISSN 0262-5369).
 - [libigl](../software/libigl.md)
 - [localthickness](../software/localthickness.md)
 - [Malik et al. 2008](../sources/v/variance-comparison-volumetric-industrial-ct_malik_2008.md) — Variance Comparison for Volumetric Industrial CT Data
 - [Martin et al. 2021](../sources/w/warpage-metrics-composite-components_martin_2021.md) — Quantitative Characterization of Warpage for Composite Components
 - [Moroni et al. 2017](../sources/g/gps-verification-additive-manufacturing_moroni_2017.md) — Geometrical product specification and verification in additive manufacturing
-- [One two sided fitting algorithms industrial software (2000)](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md) — Shakarji, C.M. (c. 2000; year not printed, latest reference 1998). Evaluation of one- and two-sided geometric fitting algorithms in industrial software. NIST sh
 - [Open CASCADE Technology](../software/open-cascade-technology.md)
 - [Open3D](../software/open3d.md)
 - [Panas et al. 2020](../sources/u/uncertainty-limits-xray-radiographic-metrology_panas_2020.md) — A Systems Approach to Estimating the Uncertainty Limits of X-Ray Radiographic Metrology
@@ -165,6 +164,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - [Shakarji & Raffaldi 2004](../sources/c/cmm-software-geometry-uncertainties_shakarji_2004.md) — Evaluating Coordinate Measuring Machine Software Geometry Uncertainties Using National and International Standards
 - [Shakarji & Srinivasan 2018](../sources/c/constrained-ls-circles-spheres-algorithms_shakarji_2018.md) — On Algorithms and Heuristics for Constrained Least-Squares Fitting of Circles and Spheres to Support Standards
 - [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md) — Least-Squares Fitting Algorithms of the NIST Algorithm Testing System
+- [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md) — Shakarji, C.M. (c. 2000; year not printed, latest reference 1998). Evaluation of one- and two-sided geometric fitting algorithms in industrial software. NIST sh
 - [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md) — On the Enduring Appeal of Least-Squares Fitting in Computational Coordinate Metrology
 - [surfalize](../software/surfalize.md)
 - [trimesh](../software/trimesh.md)

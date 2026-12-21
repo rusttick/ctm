@@ -192,7 +192,7 @@ Main article: [Experimental uncertainty routes](../stages/experimental-uncertain
 *Also: annotations; 3D annotation; 3D annotations; displayed requirement; displayed requirements; 表示要求事項; 3D-аннотации*
 
 Text and symbols shown on a model or drawing, such as dimensions, tolerances, datums and notes. (general definition)
-Japanese 3D drawing standards call annotations displayed requirements, as against attributes held in the model without display. [金田徹 Kanada 2017](../sources/d/dtpd-3d-drawing-standard_kanada_2017.md)
+Japanese 3D drawing standards call annotations displayed requirements, as against attributes held in the model without display. [Kanada 2017](../sources/d/dtpd-3d-drawing-standard_kanada_2017.md)
 
 Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 
@@ -201,7 +201,7 @@ Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/seman
 *Also: annotation planes; 要求事項配置面*
 
 The plane in a 3D model on which an annotation is placed and read. (general definition)
-The AP242 PMI practice and the Japanese 3D drawing standards both define it. [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md) [金田徹 Kanada 2017](../sources/d/dtpd-3d-drawing-standard_kanada_2017.md)
+The AP242 PMI practice and the Japanese 3D drawing standards both define it. [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md) [Kanada 2017](../sources/d/dtpd-3d-drawing-standard_kanada_2017.md)
 
 Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 
@@ -296,7 +296,7 @@ Main article: [Defect criticality and acceptance](../stages/defect-criticality-a
 
 *Also: mass thickness; массовая толщина*
 
-Mass per unit area along the beam path, density times thickness (ρt, in g/cm²); attenuation tables use it in the exponential law. [Xray mass attenuation coefficients (2004)](../sources/x/xray-mass-attenuation-coefficients_hubbell_2004.md)
+Mass per unit area along the beam path, density times thickness (ρt, in g/cm²); attenuation tables use it in the exponential law. [Hubbell & Seltzer 2004](../sources/x/xray-mass-attenuation-coefficients_hubbell_2004.md)
 A dual-energy study states its test samples in it, for example tungsten of 12.2 g/cm². [Gilbert et al. 2025](../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md)
 
 Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
@@ -402,6 +402,6 @@ Main article: [Composite defects](../topics/defects-by-material-and-process/comp
 *Also: auxiliary feature indicators; intersection plane; intersection planes; intersection plane indicator; orientation plane; direction feature; collection plane; 辅助要素框格; 相交平面; 方向平面; 方向要素; indicador de plano de intersección*
 
 An extra indicator placed next to an ISO tolerance indicator to fix how a zone or a toleranced line is taken: an intersection plane, an orientation plane, a direction feature or a collection plane. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md)
-One Chinese paper uses them to show how the direction of a zone is set. [李瑜 Li et al. 2026](../sources/t/tolerance-zone-direction-feature-gbt1182_li_2026.md)
+One Chinese paper uses them to show how the direction of a zone is set. [Li et al. 2026](../sources/t/tolerance-zone-direction-feature-gbt1182_li_2026.md)
 
 Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)

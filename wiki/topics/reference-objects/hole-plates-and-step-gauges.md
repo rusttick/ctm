@@ -8,11 +8,11 @@ Because X-rays must pass through the body of the artefact, they test length meas
 ## In brief
 
 - A [hole plate](../../glossary/h.md#hole-plate) is a plate with drilled holes whose centres, diameters and form are calibrated; lengths are taken between hole centres or between opposite hole walls.
-- Lengths between centres hardly changed with magnification; lengths between walls, diameters and roundness got worse as magnification fell.
-- PTB scaled hole-plate size and hole diameter to tube voltage and material, from 18 mm aluminium plates at 90 kV to 77 mm at 600 kV.
+- Lengths between centres hardly changed with magnification; lengths between walls, diameters and [roundness](../../glossary/r.md#roundness) got worse as magnification fell.
+- PTB scaled hole-plate size and hole diameter to [tube voltage](../../glossary/t.md#tube-voltage) and material, from 18 mm aluminium plates at 90 kV to 77 mm at 600 kV.
 - [Calotte plates](../../glossary/c.md#calotte-plate) and [calotte cubes](../../glossary/c.md#calotte-cube) carry spherical dimples on flat faces; they served in comparisons and as 3D references.
 - [Step gauges](../../glossary/s.md#step-gauge) have parallel faces at stepped distances; for CT, miniature polymer versions with grooves were made.
-- Whether hole plates reveal material influence depended on the set-up; see [Artefacts for material influence and multi-material parts](material-influence-artefacts.md).
+- Whether hole plates reveal [material influence](../../glossary/m.md#material-influence) depended on the set-up; see [Artefacts for material influence and multi-material parts](material-influence-artefacts.md).
 
 ## Hole plates
 
@@ -43,7 +43,7 @@ PTB slides give hole-plate sizes for aluminium at low magnification [Bartscher e
 | 600 kV | 77 × 13 mm | 6 mm |
 
 - For steel at 225 kV the plate shrinks to 6 × 1 mm with 0.5 mm holes; zirconia and tungsten carbide are listed for 450–600 kV.
-- The same slides ask that residual scale error and axis tilt be corrected before a hole-plate test, and scale drift checked after.
+- The same slides ask that residual [scale error](../../glossary/s.md#scale-error) and axis tilt be corrected before a hole-plate test, and scale drift checked after.
 - One hole-plate scan at 190 kV and 50 µm voxels gave a 95 % form dispersion of 3.1 µm per cylinder (as stated).
 
 ### What hole plates showed
@@ -71,7 +71,7 @@ PTB slides give hole-plate sizes for aluminium at low magnification [Bartscher e
   - Large ceramic and steel gauges for CMMs, and their behaviour in transport, are on [Key comparisons of plate and step-gauge artefacts](artefact-key-comparisons.md).
 - DTU replaced a miniature step gauge of dental composite, found not hard or stable enough, with milled PEEK and PPS gauges [Angel et al. 2015](../../sources/p/polymer-step-gauge-stability_angel_2015.md).
   - Five of each were made, with 10 groove distances measured from one side and from both.
-  - Short and long edges mark the orientation; groove faces have Ra 0.8–1.0 µm, and roughness affects the CT threshold.
+  - Short and long edges mark the orientation; groove faces have Ra 0.8–1.0 µm, and [roughness](../../glossary/r.md#roughness) affects the CT threshold.
   - Their stability over one year is on [Materials and stability of reference objects](artefact-materials-and-stability.md).
 - Reviews name a cactus step gauge of aluminium with internal grooves, a replica step gauge and a miniature step gauge; their primary papers were not read [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md) [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
 - A [gauge block](../../glossary/g.md#gauge-block) is limited to about 30 mm in CT because the beam crosses the whole block [Kowaluk & Ratajczyk 2015](../../sources/c/ct-accuracy-test-gauges_kowaluk_2015.md).

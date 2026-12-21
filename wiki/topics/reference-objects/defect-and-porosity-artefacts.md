@@ -7,11 +7,11 @@ The sources solve this by making the features open, calibrating them, and then c
 
 ## In brief
 
-- Most defect artefacts are dismountable: the features are measured while open and become internal [reference defects](../../glossary/r.md#reference-defect) once the parts are joined.
+- Most [defect](../../glossary/d.md#defect) artefacts are dismountable: the features are measured while open and become internal [reference defects](../../glossary/r.md#reference-defect) once the parts are joined.
 - Early artefacts used regular shapes such as hemispherical calottes; a keynote quotes criticism that these do not look like additive-manufacturing pores.
-- Newer ones imitate process pores: lack of fusion, keyhole and spatter shapes, or real pores made by over-melting.
-- A silicon phantom made by microfabrication sealed holes down to a few micrometres by bonding without adhesive.
-- Pores holding [unfused powder](../../glossary/u.md#unfused-powder) are harder for grey-value segmentation than empty ones.
+- Newer ones imitate process pores: [lack of fusion](../../glossary/l.md#lack-of-fusion), keyhole and [spatter](../../glossary/s.md#spatter) shapes, or real pores made by over-melting.
+- A silicon [phantom](../../glossary/p.md#phantom) made by microfabrication sealed holes down to a few micrometres by bonding without adhesive.
+- Pores holding [unfused powder](../../glossary/u.md#unfused-powder) are harder for grey-value [segmentation](../../glossary/s.md#segmentation) than empty ones.
 - A fibre-length object exists; no fibre-orientation artefact was found.
 
 ## Machined and etched pores
@@ -19,8 +19,8 @@ The sources solve this by making the features open, calibrating them, and then c
 - A Padova object is an aluminium cylinder with four pins whose end faces carry micro-milled hemispherical calottes [Hermanek & Carmignato 2016](../../sources/p/porosity-reference-object-xct_hermanek_2016.md).
   - It holds 72 defects of 100–500 µm, 18 per pin; two optical systems calibrated them with expanded uncertainty 1.8–2.5 µm.
   - With the best voltage and current, CT diameter errors stayed below 5 µm and depth errors below 3 µm; the 100–200 µm defects were harder.
-  - Diameter and depth only suit regular shapes; volume measurands were left for later work.
-- A keynote quotes a published criticism that such machined calottes do not represent pores in additive manufacturing [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
+  - Diameter and depth only suit regular shapes; volume [measurands](../../glossary/m.md#measurand) were left for later work.
+- A keynote quotes a published criticism that such machined calottes do not represent pores in [additive manufacturing](../../glossary/a.md#additive-manufacturing) [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
   - It also states that no material-independent traceable method for pore measurement had been shown.
 - NIST etched hole arrays into single-crystal silicon by photolithography and [deep reactive ion etching](../../glossary/d.md#deep-reactive-ion-etching) [Kim et al. 2025b](../../sources/x/xct-flaw-phantom-photolithography_kim_2025.md).
   - Diameters fall in √2 steps from 400 µm to 4.4 µm; depths are about 30–65 µm; layouts follow a Sobol sequence or are clustered.
@@ -35,16 +35,16 @@ The sources solve this by making the features open, calibrating them, and then c
 
 - A Padova object for [laser powder bed fusion](../../glossary/l.md#laser-powder-bed-fusion) is a 5 mm printed cylinder with open-top defects shaped like lack-of-fusion, keyhole and spatter pores [Bonato et al. 2025](../../sources/c/ct-porosity-reference-object-pbf_bonato_2025.md).
   - The top is milled and polished and closed by a polished counterpart.
-  - The defects are calibrated by fusing focus-variation microscopy with local high-resolution CT, using the calotte object as reference.
+  - The defects are calibrated by fusing [focus-variation microscopy](../../glossary/f.md#focus-variation-microscopy) with local high-resolution CT, using the calotte object as reference.
   - With powder trapped in pores, deviations for the smallest pores exceeded 50 % with one commercial algorithm.
-- A Basque and Zaragoza group built a "modular volumetric artefact" that holds real porosity [Holgado et al. 2025](../../sources/p/porosity-evaluation-classification-am-xct_holgado_2025.md):
+- A Basque and Zaragoza group built a "modular volumetric artefact" that holds real [porosity](../../glossary/p.md#porosity) [Holgado et al. 2025](../../sources/p/porosity-evaluation-classification-am-xct_holgado_2025.md):
   - a 3 mm AlSi10Mg plate printed with about 40 % too much energy is clamped between two machined half-cylinders, Ø30 or Ø50 mm and 60 mm long;
   - the plate is cut by wire erosion (recast layer below 8 µm) and can be removed, so an accredited laboratory calibrates ten pores optically;
   - pore calibration U = 0.005 mm (k = 2); eight 4 mm alumina spheres glued in milled seats give the scale.
-  - It serves the [substitution method](../../glossary/s.md#substitution-method) for a nozzle-like part of matching wall thicknesses.
+  - It serves the [substitution method](../../glossary/s.md#substitution-method) for a nozzle-like part of matching [wall thicknesses](../../glossary/w.md#wall-thickness).
 - An electron-beam-melted Ti6Al4V bar of 6 mm carries designed features of 50–1400 µm, some empty, some holding unfused powder [Tawfik et al. 2020](../../sources/a/am-artifact-unfused-powder-ct_tawfik_2020.md).
   - At 7 µm voxels CT agreed with the microscope within 2 %; at 75 µm within 15 % for large defects, and small ones vanished.
-  - Solid, semi-fused and unfused material had distinct grey values.
+  - Solid, semi-fused and unfused material had distinct [grey values](../../glossary/g.md#grey-value).
 
 ## Defect test blocks in Chinese aerospace practice
 
@@ -54,8 +54,8 @@ The following are known from abstracts only.
   - The smallest undetectable defect grew as magnification fell and as distance from the axis grew.
 - A precision-machinery institute checked micro-CT on artificial defects against metallographic sections [Tu et al. 2024](../../sources/a/am-small-defects-microct-metallography_tu_2024.md).
   - At 5 µm voxels, 20 µm defects were found and CT and sections differed by less than 10 µm.
-- A study of reference blocks for laser-melted aviation parts varied hole form, position, roughness and block making [Cong et al. 2024](../../sources/a/aviation-slm-reference-test-blocks-ct_cong_2024.md).
-  - Through holes were easier to detect than blind holes; holes near the centre suffered more from ring artefacts.
+- A study of reference blocks for laser-melted aviation parts varied hole form, position, [roughness](../../glossary/r.md#roughness) and block making [Cong et al. 2024](../../sources/a/aviation-slm-reference-test-blocks-ct_cong_2024.md).
+  - Through holes were easier to detect than blind holes; holes near the centre suffered more from [ring artefacts](../../glossary/r.md#ring-artefact).
 
 ## Virtual porosity
 
@@ -66,7 +66,7 @@ The following are known from abstracts only.
 - A Padova object calibrates fibre length for glass-fibre-reinforced polypropylene [Zanini & Carmignato 2019](../../sources/f/fibre-length-measurement-xct-composites_zanini_2019.md):
   - single glass fibres, straight, curved, crossing or touching, lie between two thin transparent polymer layers of matrix-like density;
   - their lengths are calibrated optically through the layers; the two sub-samples are then sandwiched between layers cut from a real part;
-  - 41 fibres of 0.076–1.5 mm and 0.68–4.2 mm; CT expanded uncertainty 8.7 µm, with normalised errors below 1 for all fibres.
+  - 41 fibres of 0.076–1.5 mm and 0.68–4.2 mm; CT expanded uncertainty 8.7 µm, with [normalised errors](../../glossary/n.md#normalised-error) below 1 for all fibres.
 - A review names an earlier fibre gauge of 125 µm glass fibres; its paper was behind a wall [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
 - Fibre-orientation studies use manual fits on small cut-outs as ground truth, not a calibrated artefact [Salaberger et al. 2015](../../sources/f/fibre-orientation-accuracy-xct_salaberger_2015.md).
 - Fibre measurement itself is on [Fibre orientation and length](../../stages/fibre-orientation-and-length.md).

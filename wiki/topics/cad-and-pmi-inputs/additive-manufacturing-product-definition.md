@@ -7,8 +7,8 @@ A dedicated ASME standard and several studies describe how such parts are define
 
 ## In brief
 
-- ASME Y14.46-2022 defines terms and features unique to additive manufacturing (AM) and how to specify them in product definition data.
-- It adds AM supplemental geometry (build and gravity direction), region indicators tied to profile tolerances, lattices, material transitions, and support exclusion areas.
+- ASME Y14.46-2022 defines terms and features unique to [additive manufacturing](../../glossary/a.md#additive-manufacturing) (AM) and how to specify them in product definition data.
+- It adds AM supplemental geometry (build and gravity direction), region indicators tied to [profile tolerances](../../glossary/p.md#profile-tolerance), lattices, material transitions, and support exclusion areas.
 - It defines four data-set types (design, build, processed and end-product) and uses ASME Y14.47 codes for their content level.
 - A NIST paper describes two geometry representations in AM: exact CAD with tolerances, used for inspection, and the tessellations and slices that are printed.
 - One paper proposes a voxel-based nominal with tolerance voxel sets, compared directly with a CT volume.
@@ -22,17 +22,17 @@ A dedicated ASME standard and several studies describe how such parts are define
   - geometry, design and process characteristics: bounded surface and volume [region indicators](../../glossary/r.md#region-indicator) coupled with feature control frames and profile tolerances;
   - lattice unit cells, material gradients, build direction, nesting in the build volume, free zones, layer thickness, track paths and infill;
   - support-structure exclusion, limiting and required areas, and test coupons;
-  - product definition data-set types (AM design, build, processed and end-product) with required and optional elements, using ASME Y14.47 codes and MBD metadata;
+  - product definition data-set types (AM design, build, processed and end-product) with required and optional elements, using ASME Y14.47 codes and MBD [metadata](../../glossary/m.md#metadata);
   - non-mandatory appendices on AM notes, material transition regions with void and material-fraction tolerances, conformance test references and complex geometry.
 - A NIST paper records that the Y14.46 committee was formed in 2015 [Lipman & McFarlane 2015](../../sources/m/mbe-concepts-additive-manufacturing_lipman_2015.md).
 - ASME Y14.47 on model organisation is on [Standards for authoring and delivering model-based definitions](mbd-practice-standards.md) [ASME Y14.47-2023](../../sources/a/asme-y14-47_asme_2023.md).
-- The supplemental surfaces that bound a lattice region and carry a profile tolerance are on [Tolerancing specific to manufacturing processes](../tolerancing-gdt-gps/process-specific-tolerancing.md); a study measured them with CT, a CMM and focus-variation microscopy and found the result depends on sampling and registration [Praniewicz et al. 2020](../../sources/s/supplemental-surfaces-registration-optical-cmm-xct_praniewicz_2020.md).
+- The supplemental surfaces that bound a lattice region and carry a profile tolerance are on [Tolerancing specific to manufacturing processes](../tolerancing-gdt-gps/process-specific-tolerancing.md); a study measured them with CT, a CMM and [focus-variation microscopy](../../glossary/f.md#focus-variation-microscopy) and found the result depends on sampling and registration [Praniewicz et al. 2020](../../sources/s/supplemental-surfaces-registration-optical-cmm-xct_praniewicz_2020.md).
 
 ## Two geometries for one part
 
 - The NIST paper identifies a disconnection in AM [Lipman & McFarlane 2015](../../sources/m/mbe-concepts-additive-manufacturing_lipman_2015.md):
   - the process-independent CAD geometry with tolerances is used for inspection;
-  - the tessellated geometry and the slices are what is actually printed;
+  - the [tessellated geometry](../../glossary/t.md#tessellated-geometry) and the slices are what is actually printed;
   - so two parallel geometry representations exist.
 - It lists eight phases of AM information: design, raw tessellation, final tessellation, build file, machine data, printed part, finished part and validated part.
 - It compares STL, AMF, 3MF and STEP AP242 for these phases; the format details are on [Tessellated nominals and tolerances on meshes](tessellated-nominals.md).
@@ -47,15 +47,15 @@ A dedicated ASME standard and several studies describe how such parts are define
 - It proposes a hybrid PMI:
   - standard 3D annotations on the B-rep for mating features;
   - an enriched [voxel](../../glossary/v.md#voxel) model in which each voxel carries a layer, material and mating-surface identifier;
-  - two voxel sets for the minimum- and maximum-material continua, forming a voxel tolerance zone close in meaning to a non-centred surface profile zone.
-- Verification compares a CT volume directly with the volumetric nominal by normalised mutual information, without extracting a surface.
+  - two voxel sets for the minimum- and maximum-material continua, forming a voxel [tolerance zone](../../glossary/t.md#tolerance-zone) close in meaning to a non-centred surface profile zone.
+- Verification compares a CT volume directly with the volumetric nominal by normalised [mutual information](../../glossary/m.md#mutual-information), without extracting a surface.
   - On a simplified AM bracket scanned at 40.71 µm voxels it reports a similarity of 0.715 after registration; whether such a value can state conformity needs further study.
 - A Japanese standard, JIS B 9442:2019, defines the FAV voxel format with per-voxel shape, material, colour and bonding strength, and lets analysis and inspection results be attached to the design model [JIS B 9442:2019](../../sources/j/jis-b-9442-fav-format_jsa_2019.md).
   - Voxel shapes are not limited to cubes; only a preview of the standard was read.
 
 ## In the data package
 
-- US defence technical data packages list additive manufacturing data files among their elements [US Army DEVCOM Armaments Center 2024](../../sources/m/mil-std-31000-tdps-acquisition_windham_2024.md).
+- US defence [technical data packages](../../glossary/t.md#technical-data-package) list additive manufacturing data files among their elements [US Army DEVCOM Armaments Center 2024](../../sources/m/mil-std-31000-tdps-acquisition_windham_2024.md).
 - 3MF extensions add beam lattices, slices and volumetric data to the mesh core [3MF Consortium 2025](../../sources/0-9/3mf-core-specification_3mfc_2025.md).
 
 ## Gaps and open questions

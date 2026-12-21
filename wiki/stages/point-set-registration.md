@@ -62,7 +62,7 @@ These methods come from robotics and computer graphics; none of the sources on t
 ## Gaps and open questions
 
 - Not covered by the research: robust variants such as sparse or trimmed ICP from author pages, and normal distributions transform registration.
-- The research holds no source that tests these methods on CT surfaces with their edge offsets and artefacts.
+- The research holds no source that tests these methods on CT surfaces with their [edge offsets](../glossary/e.md#edge-offset) and artefacts.
 
 ## See also
 

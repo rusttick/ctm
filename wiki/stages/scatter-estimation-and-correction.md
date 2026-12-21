@@ -3,7 +3,7 @@
 # Scatter estimation and correction
 
 Some X-ray photons change direction inside the part, the cabinet or the detector and still reach the detector, adding a smooth background to every [projection](../glossary/p.md#projection).
-This [scatter](../glossary/s.md#scatter) lowers contrast, causes cupping and streaks and blurs edges, so it is estimated and subtracted before or during reconstruction.
+This [scatter](../glossary/s.md#scatter) lowers contrast, causes [cupping](../glossary/c.md#cupping) and streaks and blurs edges, so it is estimated and subtracted before or during reconstruction.
 
 ## In brief
 
@@ -11,24 +11,24 @@ This [scatter](../glossary/s.md#scatter) lowers contrast, causes cupping and str
 - [Scatter kernel superposition](../glossary/s.md#scatter-kernel-superposition) models scatter as blur kernels added up over the projection.
 - Learned methods estimate scatter from the projection and a first reconstruction; their training data are simulated.
 - Scatter can also be modelled inside an iterative polyenergetic reconstruction.
-- Hardware routes (anti-scatter grids, [beam stops](../glossary/b.md#beam-stop-array), air gaps) measure or block scatter at the cost of extra scans or flux.
+- Hardware routes (anti-scatter grids, [beam stops](../glossary/b.md#beam-stop-array), [air gaps](../glossary/a.md#air-gap)) measure or block scatter at the cost of extra scans or flux.
 - Correction methods are mostly medical; the industrial sources here measure physics or apply kernels.
 
 ## Physics and measurement
 
 - At 450 kV on dense metal, Compton scatter dominates [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md).
-  - A printed tungsten [anti-scatter grid](../glossary/a.md#anti-scatter-grid) (ratio 15:1) in front of the panel raised the contrast-to-noise ratio by 14.5 % (CoCr part) and 61.5 % (IN718 part).
-  - Signal behind the grid frame was not zero; the authors attribute it to [veiling glare](../glossary/v.md#veiling-glare) in the scintillator and model it separately.
+  - A printed tungsten [anti-scatter grid](../glossary/a.md#anti-scatter-grid) (ratio 15:1) in front of the panel raised the [contrast-to-noise ratio](../glossary/c.md#contrast-to-noise-ratio) by 14.5 % (CoCr part) and 61.5 % (IN718 part).
+  - Signal behind the grid frame was not zero; the authors attribute it to [veiling glare](../glossary/v.md#veiling-glare) in the [scintillator](../glossary/s.md#scintillator) and model it separately.
   - The grid needs a second scan and causes rings if left in; drift between the two scans can misalign them.
 - A Monte Carlo study shows how the [scatter-to-primary ratio](../glossary/s.md#scatter-to-primary-ratio) changes with material, voltage and position on the projection [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
   - More scattered photons reached the detector at higher voltage and for lighter materials; for iron the scatter pattern followed the object shape.
-  - In defect detection, scatter changed the detectable size by under 5 % in most cases and by up to about 15 % (about 0.4 mm) where the ratio lay between 1 and 5.
+  - In [defect](../glossary/d.md#defect) detection, scatter changed the detectable size by under 5 % in most cases and by up to about 15 % (about 0.4 mm) where the ratio lay between 1 and 5.
   - The detector was ideal: no detector scatter, gain or electronic noise.
 - A thesis on industrial cone-beam CT from hundreds of kV to 6 MeV separates object scatter from detector scatter [Bhatia 2016](../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md).
   - Detector scatter was a major part of the total in the cases studied; correcting object scatter alone was then insufficient (as stated).
-  - Under Compton dominance the kernels depend on electron density, so equivalent thicknesses can be used across materials.
+  - Under Compton dominance the kernels depend on [electron density](../glossary/e.md#electron-density), so equivalent thicknesses can be used across materials.
   - It reports from the literature that an air gap reduced the ratio by a factor of 2–6.
-- At 9 MeV, pair production adds 511 keV photons to the scatter [Tisseur et al. 2018](../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md).
+- At 9 MeV, [pair production](../glossary/p.md#pair-production) adds 511 keV photons to the scatter [Tisseur et al. 2018](../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md).
   - Thickness-adapted kernels simulated in MCNP6 reduced cupping in a large drum (qualitative); reconstruction used the open [RTK](../software/rtk.md).
 
 ## Correction methods
@@ -37,7 +37,7 @@ This [scatter](../glossary/s.md#scatter) lowers contrast, causes cupping and str
 
 - For a two-source micro-focus system, total scatter is split into ambient (cabinet), cross-scatter between the beams, and forward scatter [Sun et al. 2025](../sources/s/scatter-correction-microfocus-dual-source_sun_2025.md).
   - Ambient scatter measured on the authors' own system reached over 60 % of the single-source projection intensity.
-  - In a [Monte Carlo simulation](../glossary/m.md#monte-carlo-simulation) phantom the scatter-weighted error was 1.32 %, against 12.99 % for a compared method.
+  - In a [Monte Carlo simulation](../glossary/m.md#monte-carlo-simulation) [phantom](../glossary/p.md#phantom) the scatter-weighted error was 1.32 %, against 12.99 % for a compared method.
   - The ambient term must be measured per system; the geometry is specific to two sources.
 - Thickness-adapted kernels with a four-Gaussian shape separate object and detector parts [Bhatia 2016](../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md).
 

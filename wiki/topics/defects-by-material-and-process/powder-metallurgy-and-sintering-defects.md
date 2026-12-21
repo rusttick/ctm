@@ -2,14 +2,14 @@
 
 # Powder metallurgy and sintering defects
 
-Parts pressed from powder, or injection-moulded from powder mixed with a binder, pass through several stages before [sintering](../../glossary/s.md#sintering) fuses them, and each stage has its own defects.
+Parts pressed from powder, or injection-moulded from powder mixed with a binder, pass through several stages before [sintering](../../glossary/s.md#sintering) fuses them, and each stage has its own [defects](../../glossary/d.md#defect).
 This page covers pressed powder metallurgy, metal and ceramic [powder injection moulding](../../glossary/p.md#powder-injection-moulding), and sintered magnetic cores, including two early studies that used CT on powder compacts.
 
 ## In brief
 
 - Defects of powder parts are tied to process stages: mixing of feedstock, moulding or pressing, [debinding](../../glossary/d.md#debinding) and sintering.
 - Debinding is named as one of the most critical steps; binder removed too fast causes cracks, [blistering](../../glossary/b.md#blistering) and bloating.
-- [Density gradients](../../glossary/d.md#density-gradient) in pressed compacts were measured by CT in 1995, using the correlation of CT values with density.
+- [Density gradients](../../glossary/d.md#density-gradient) in pressed compacts were measured by CT in 1995, using the [correlation](../../glossary/c.md#correlation) of CT values with density.
 - Sintering shrinkage gives dimensional deviation and distortion; a tolerance of about 0.1–0.5 % is stated for metal injection moulding.
 - The vocabulary standard for powder metallurgy and the US materials standard were recorded, but no defect content was seen in them.
 - Surface-irregularity limits exist for sintered ferrite cores and pressed magnetic powder cores.
@@ -18,14 +18,14 @@ This page covers pressed powder metallurgy, metal and ceramic [powder injection 
 
 - An industrial CT scanner at about 200–300 keV measured density distribution in pressed aluminium powder compacts [Ohashi & Arakawa 1995](../../sources/d/density-distribution-powder-compacts-xct_ohashi_1995.md):
   - CT values correlated highly with density for compacts of one material;
-  - sample size and [beam hardening](../../glossary/b.md#beam-hardening) of the polychromatic beam also changed CT values;
-  - in a wrought aluminium sample of uniform density the scatter of CT values was about 2.5 % of mean density, so a similar error must be allowed for compacts.
+  - sample size and [beam hardening](../../glossary/b.md#beam-hardening) of the [polychromatic](../../glossary/p.md#polychromatic) beam also changed CT values;
+  - in a wrought aluminium sample of uniform density the [scatter](../../glossary/s.md#scatter) of CT values was about 2.5 % of mean density, so a similar error must be allowed for compacts.
 - Density non-uniformity of the [green part](../../glossary/g.md#green-part) is the defect class this addresses.
 
 ## Powder injection moulding (MIM, CIM)
 
 - A chapter on metal and ceramic injection moulding ties defects to each stage [González-Gutiérrez et al. 2012](../../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md):
-  - feedstock: [segregation](../../glossary/s.md#segregation) of powder and binder gives visual defects, excess porosity, warpage and cracks after sintering; powder and binder can also separate during moulding;
+  - feedstock: [segregation](../../glossary/s.md#segregation) of powder and binder gives visual defects, excess [porosity](../../glossary/p.md#porosity), [warpage](../../glossary/w.md#warpage) and cracks after sintering; powder and binder can also separate during moulding;
   - debinding: inadequate debinding gives bloating, blistering, surface cracking and large internal voids;
   - too-fast heating raises vapour pressure in the core, causing cracks or shape change;
   - solvent debinding can give cracking, slumping and sagging, linked to swelling of the binder;
@@ -79,7 +79,7 @@ This page covers pressed powder metallurgy, metal and ceramic [powder injection 
 ## Sources
 
 - [Arakawa & Ohashi 1997](../../sources/d/debinding-powder-compacts-xct_arakawa_1997.md) — X線CTスキャナによる粉末成形体脱バインダ挙動評価 (Characterization of Debinding Behavior for Powder Compacts using an X-ray CT Scanner)
-- [GBT other process defect standards](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
+- [Chinese defect standards for other processes (series)](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
 - [González-Gutiérrez et al. 2012](../../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md) — Powder Injection Molding of Metal and Ceramic Parts
 - [ISO 3252:2023](../../sources/i/iso-3252-pm-vocabulary_iso_2023.md) — ISO 3252:2023 — Powder metallurgy — Vocabulary
 - [MPIF Standard 35-SP 2024](../../sources/m/mpif-standard-35-pm-materials_mpif_2024.md) — Materials Standards for PM Structural Parts

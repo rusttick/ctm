@@ -2,7 +2,7 @@
 
 # CAD and PMI inputs
 
-The nominal part and its requirements reach an inspection as a CAD model with product and manufacturing information (PMI), as a 2D drawing, as a mesh, or as a list of characteristics.
+The nominal part and its requirements reach an inspection as a [CAD model](../../glossary/c.md#cad-model) with product and manufacturing information (PMI), as a 2D drawing, as a mesh, or as a list of characteristics.
 These pages describe the formats and practices that carry that definition, and what the research record says each can and cannot carry into an automated inspection.
 
 ## In brief
@@ -10,7 +10,7 @@ These pages describe the formats and practices that carry that definition, and w
 - In [model-based definition](../../glossary/m.md#model-based-definition) the annotated 3D model, not a drawing, defines the part; studies report shorter cycle times, but drawings often remain the contractual reference.
 - [PMI](../../glossary/p.md#pmi) is either presentation for people or semantic data for machines; only the semantic form can be read without a person.
 - [STEP](../../glossary/s.md#step) AP242 is the only STEP protocol with semantic PMI, and only on exact B-rep geometry; [QIF](../../glossary/q.md#qif) carries the definition, the characteristics and the measurement plan in one XML structure.
-- JT and 3D PDF are viewing formats that can carry PMI; IGES and DXF carry annotations only as graphics.
+- JT and [3D PDF](../../glossary/0-9.md#3d-pdf) are viewing formats that can carry PMI; IGES and DXF carry annotations only as graphics.
 - Tests from 2012 to 2015 found PMI lost in CAD systems and translators; a later small test found 47 % of PMI usable after import into one inspection program.
 - Mesh formats (STL, 3MF) carry no tolerances; how tolerances reach a mesh-only nominal is an open question.
 - Drawings arrive as vector files or scans; research extracts dimensions from them with stated success rates, but does not link them to model features.
@@ -24,22 +24,22 @@ These pages describe the formats and practices that carry that definition, and w
 - [STEP application protocols](step-application-protocols.md) — AP203, AP214 and AP242, the Part 21 file, and how implementers write PMI and related data.
 - [QIF on the input side](qif-product-definition-and-plans.md) — QIF's product definition, characteristics, plans, rules and resources, and the QIF 4.0 draft.
 - [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md) — JT, IGES, PRC, U3D, PDF 2.0, PDF/E and the native, neutral and viewable taxonomy.
-- [Standards for authoring and delivering model-based definitions](mbd-practice-standards.md) — ISO 16792, ASME Y14.41 and Y14.47, the US defence technical data package, German VDA 4953.
+- [Standards for authoring and delivering model-based definitions](mbd-practice-standards.md) — ISO 16792, ASME Y14.41 and Y14.47, the US defence [technical data package](../../glossary/t.md#technical-data-package), German VDA 4953.
 - [National practice for model-based definition](national-mbd-practice.md) — Japan, China, Russia and the CIS, Germany, France and Québec, and others.
-- [Engineering drawings as an input](engineering-drawings-as-input.md) — drawing practice standards, vector and raster drawings, DXF, and what a drawing carries.
+- [Engineering drawings as an input](engineering-drawings-as-input.md) — drawing practice standards, vector and [raster drawings](../../glossary/r.md#raster-drawing), DXF, and what a drawing carries.
 - [Extracting requirements from drawings](drawing-requirement-extraction.md) — reading dimensions, tolerances and frames from drawings, with stated results.
 - [Tessellated nominals and tolerances on meshes](tessellated-nominals.md) — STL, 3MF, AMF and AP242 tessellation, and tolerances when only a mesh exists.
 - [Product definition for additive manufacturing](additive-manufacturing-product-definition.md) — ASME Y14.46, the two geometries of an AM part, voxel-based nominals.
 - [Characteristic lists and DMIS](characteristic-lists-and-dmis.md) — where characteristic lists come from, QIF designators and criticality, key characteristics, DMIS.
-- [Linking the definition to inspection data](definition-to-inspection-links.md) — persistent identifiers from design to results, QIF and DMIS traceability, query-based interoperability.
-- [Checking the quality of a supplied definition](definition-quality-checking.md) — product data quality, semantic PMI errors, completeness of dimensioning.
+- [Linking the definition to inspection data](definition-to-inspection-links.md) — [persistent identifiers](../../glossary/p.md#persistent-identifier) from design to results, QIF and DMIS traceability, query-based interoperability.
+- [Checking the quality of a supplied definition](definition-quality-checking.md) — [product data quality](../../glossary/p.md#product-data-quality), semantic PMI errors, completeness of dimensioning.
 - [Validating translations and archiving CAD](cad-translation-validation-and-archiving.md) — validation properties, model deformation, LOTAR and archiving annotated models.
 
 ## How this bears on the pipeline
 
 - [stage L (registration)](../../stages/L-registration.md) — the nominal model is the target of registration; a tessellated nominal can keep links to its exact faces.
 - [stage N (dimensional evaluation)](../../stages/N-dimensional-evaluation.md) — dimensional evaluation needs the characteristics, datums and tolerances the input carries, and the governing standard behind them.
-- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md) — nominal–actual comparison works on the exact or tessellated nominal; semantic PMI is defined only on exact geometry.
+- [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md) — [nominal–actual comparison](../../glossary/n.md#nominalactual-comparison) works on the exact or tessellated nominal; semantic PMI is defined only on exact geometry.
 - [stage K (surface representation)](../../stages/K-surface-representation.md) — STL, 3MF and AP242 tessellation are both nominal inputs and mesh outputs of the pipeline.
 - [stage S (results data model)](../../stages/S-results-data-model.md) — identifiers from the model, through QIF, tie each result to its characteristic.
 - [D4 (surface mesh or point cloud)](../../data-levels/D4-surface-mesh.md) — when only a surface mesh exists, the mesh nominals and their limits described here apply.
@@ -49,7 +49,7 @@ These pages describe the formats and practices that carry that definition, and w
 - What minimum information a model must carry to replace a drawing for inspection.
 - How "authoritative" and "reference" data are marked in a delivered data set, and which may be inspected to.
 - How identifiers are kept stable from CAD through AP242 and QIF to results.
-- How default and general tolerances, all-over profile notes and "unless otherwise specified" notes are represented semantically.
+- How default and [general tolerances](../../glossary/g.md#general-tolerance), all-over profile notes and "unless otherwise specified" notes are represented semantically.
 - How the ASME (round-half-even) and ISO (round-half-up) rounding rules are handled between systems.
 - How tolerances are attached when only tessellated nominal geometry exists; the two dedicated papers are blocked.
 - How the governing tolerancing standard and its edition are declared in the input.

@@ -10,11 +10,11 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 ## In brief
 
 - Fusion needs the data sets in one coordinate system first; that is [stage L (registration)](L-registration.md).
-- Scans of one part in several orientations can be fused inside the reconstruction, from all projections, or afterwards as registered volumes.
+- Scans of one part in several orientations can be fused inside the reconstruction, from all [projections](../glossary/p.md#projection), or afterwards as registered volumes.
 - Low- and high-energy scans have been fused by edge-weighted averaging of the two volumes, or reconstructed jointly.
 - Scans at several resolutions appear in the record as separate analyses or as training pairs, not as fused results.
-- A dense optical point cloud has been corrected with sparse, more accurate points through a [Gaussian process](../glossary/g.md#gaussian-process) model; no source does this with CT.
-- No source states a reduced measurement uncertainty from fusion, and no packaged open fusion tool was found.
+- A dense optical [point cloud](../glossary/p.md#point-cloud) has been corrected with sparse, more accurate points through a [Gaussian process](../glossary/g.md#gaussian-process) model; no source does this with CT.
+- No source states a reduced [measurement uncertainty](../glossary/m.md#measurement-uncertainty) from fusion, and no packaged open fusion tool was found.
 
 ## What is possible at each data level
 
@@ -22,7 +22,7 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): as D0.
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): mean, minimum, maximum or weighted fusion of registered volumes; edge-weighted fusion of two energies; pairs of volumes at two resolutions.
   The joint projection-domain reconstruction is lost.
-- [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): no source. Intensity-based registration assumes grey values that match across scans.
+- [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): no source. [Intensity-based registration](../glossary/i.md#intensity-based-registration) assumes [grey values](../glossary/g.md#grey-value) that match across scans.
 - [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): a Gaussian-process model of the residuals between a dense and a sparse data set; weighting by [covariance](../glossary/c.md#covariance).
 
 ## Method families
@@ -33,22 +33,22 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 - One study scanned objects reoriented by hand, without a multi-axis stage [Kostenko et al. 2018](../sources/r/registration-based-multi-orientation-tomography_kostenko_2018.md).
   - First reconstructions were registered (moments, then [mutual information](../glossary/m.md#mutual-information)); all projections were then reconstructed together, each scan with its own transform.
   - Compared: weighted fusion of separate [FDK](../glossary/f.md#fdk-algorithm) volumes, [SIRT](../glossary/a.md#algebraic-reconstruction), [penalised weighted least squares](../glossary/p.md#penalised-likelihood) (PWLS) and a robust Student's t variant.
-  - Weighted FDK fusion: segmentation error fell from 16 % to 5 % with more projections and orientations.
+  - Weighted FDK fusion: [segmentation](../glossary/s.md#segmentation) error fell from 16 % to 5 % with more projections and orientations.
   - PWLS reached 1 % error with complete three-axis simulated data; at a fixed total of projections, more axes gave less error.
   - Real objects: a circuit board, a light bulb and a 9 V battery, in two nearly orthogonal orientations.
   - Dual-axis case: PWLS 2 % error against 9 % misclassified pixels for the FDK-based route (as stated; the record marks the 2 % as simulated).
   - The object must stay rigid and unchanged between mounts; FDK fusion needs full projection sets.
 - [Consensus equilibrium](../glossary/c.md#consensus-equilibrium) reconstructs several poses jointly without one combined system matrix [Yang et al. 2022](../sources/m/multi-pose-fusion-sparse-view-consensus-equilibrium_yang_2022.md).
   - Each pose is an agent whose data term is mapped into a common frame through its rigid transform; a denoiser acts as the prior.
-  - Standard single-pose reconstruction code and an off-the-shelf registration tool are enough.
+  - Standard single-pose reconstruction code and an off-the-shelf [registration](../glossary/r.md#registration) tool are enough.
   - Simulation, two poses 30° apart, [sparse views](../glossary/s.md#sparse-view-ct): [normalised root-mean-square error](../glossary/n.md#normalised-root-mean-square-error) 0.1288, against 0.1454 and 0.1690 for single-pose [model-based iterative reconstruction](../glossary/m.md#model-based-iterative-reconstruction).
-  - Single-pose [plug-and-play](../glossary/p.md#plug-and-play-prior) gave 0.1687 and 0.1853. Interpolation makes the inverse transform inexact.
+  - Single-pose [plug-and-play](../glossary/p.md#plug-and-play-prior) gave 0.1687 and 0.1853. [Interpolation](../glossary/i.md#interpolation) makes the inverse transform inexact.
 - A follow-up weights each voxel, so that regions spoiled by [metal artefacts](../glossary/m.md#metal-artefact) in one pose take their value from the other [Yang et al. 2024](../sources/p/pixel-weighted-multi-pose-fusion-metal-artifact_yang_2024.md).
   - Real cone-beam data: a plastic part with four removable metal discs, two poses with 900 and 1150 views, 0.254 mm detector pitch.
   - It gave the strongest artefact reduction of the variants compared (authors); results are pictures, not a quantitative table.
   - The weights depend on a metal mask; the pose registration is assumed known.
 - Image-domain fusion of registered volumes (mean, minimum or maximum, weighted sum) is named in these papers as the simpler alternative.
-- Pose dependence is documented: a hole plate scanned at 0°, 45° and 90° showed a larger spread at 0° [Corcoran et al. 2016](../sources/x/xct-performance-observations-holeplate_corcoran_2016.md).
+- Pose dependence is documented: a [hole plate](../glossary/h.md#hole-plate) scanned at 0°, 45° and 90° showed a larger spread at 0° [Corcoran et al. 2016](../sources/x/xct-performance-observations-holeplate_corcoran_2016.md).
 - For tactile [coordinate measuring machines](../glossary/c.md#coordinate-measuring-machine) (CMMs), a technical specification estimates uncertainty from measurements in several workpiece orientations [ISO/TS 15530-2:2026](../sources/i/iso-ts-15530-2-multiple-orientations_iso_2026.md).
   It was not read.
 - Not read (paywalled or blocked): orientation choice by simulated projections with multi-material fusion (2025), multiple-orientation uncertainty studies (2021, 2023), a 14-orientation study, and joint multi-position reconstruction by Herl et al.
@@ -64,11 +64,11 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 
 ### Scans at several resolutions
 
-- Large fibre-composite parts were scanned by [region-of-interest CT](../glossary/r.md#region-of-interest-ct) at several voxel sizes, down to about 10 µm [Baranowski et al. 2020](../sources/l/local-fibre-orientation-roi-ct_baranowski_2020.md).
+- Large fibre-composite parts were scanned by [region-of-interest CT](../glossary/r.md#region-of-interest-ct) at several [voxel sizes](../glossary/v.md#voxel-size), down to about 10 µm [Baranowski et al. 2020](../sources/l/local-fibre-orientation-roi-ct_baranowski_2020.md).
   - Each region was analysed separately with a [structure tensor](../glossary/s.md#structure-tensor) method; the volumes were not registered or fused.
 - Scans of a rock sample at 6 and 2 µm were registered and used as pairs to train a [super-resolution](../glossary/s.md#super-resolution) network [Jackson et al. 2022](../sources/m/multi-resolution-micro-ct-deep-learning-multiscale_jackson_2022.md).
   - Training data: registered low- and high-resolution volumes of two rock cores; the network then enlarges large low-resolution volumes.
-  - Defects of the high-resolution scans partly carry into the result. Super-resolution is covered on [Noise and resolution (stage F)](F-noise-and-resolution.md).
+  - [Defects](../glossary/d.md#defect) of the high-resolution scans partly carry into the result. Super-resolution is covered on [Noise and resolution (stage F)](F-noise-and-resolution.md).
 - A cascade registration of micro-CT volumes at several resolutions was paywalled; no dedicated source on [stitching](../glossary/s.md#stitching) industrial CT scans was found.
 
 ### CT with tactile or optical data
@@ -82,7 +82,7 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 
 ### Statistics for combining results
 
-- A decision tree chooses the model for combining laboratory results in key comparisons: weighted average, weighted median or Bayesian hierarchical models [Possolo et al. 2021a](../sources/d/decision-tree-key-comparisons_possolo_2021.md).
+- A [decision tree](../glossary/d.md#decision-tree) chooses the model for combining laboratory results in [key comparisons](../glossary/k.md#key-comparison): weighted average, weighted median or Bayesian hierarchical models [Possolo et al. 2021a](../sources/d/decision-tree-key-comparisons_possolo_2021.md).
 - A Bayesian model predicts final-inspection results and their uncertainty from in-process measurements [Papananias et al. 2019](../sources/b/bayesian-part-quality-multistage_papananias_2019.md).
 - Neither is a fusion algorithm for point clouds or volumes.
 

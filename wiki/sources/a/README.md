@@ -27,7 +27,7 @@
 - [Siller et al. 2021](anode-surface-morphology-xray-output_siller_2021.md) — Geometrical model for calculating the effect of surface morphology on total x-ray output of medical x-ray tubes
 - [Lifton et al. 2025](anti-scatter-grid-industrial-xct_lifton_2025.md) — Performance of a focused 2D anti-scatter grid for industrial X-ray computed tomography
 - [Pöll & Roland 2021](aosp-system-image-reproducibility_poll_2021.md) — Analyzing the Reproducibility of System Image Builds from the Android Open Source Project
-- [Api spec q1 oil gas qms (2023)](api-spec-q1-oil-gas-qms_api_2023.md) — API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural Gas Indus
+- [API Specification Q1](api-spec-q1-oil-gas-qms_api_2023.md) — API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural Gas Indus
 - [Takatsuji 2012](apmp-l-k6-ball-hole-plate-comparison_takatsuji_2012.md) — APMP Regional Key Comparison APMP.L-K6.2007: Calibration of ball plate and hole plate
 - [Český institut pro akreditaci ČIA 2023](application-iso-17025-mpa-10-01_cia_2023.md) — MPA 10-01-23 K aplikaci ČSN EN ISO/IEC 17025:2018 (zkušební a kalibrační laboratoře), file 02_03-MPA-10-01-23-20231016, 19 pp
 - [Pop et al. 2018](apqp-concept-aerospace-industry_pop_2018.md) — Contributions concerning the possibility of implementing the APQP concept in the aerospace industry
@@ -36,7 +36,7 @@
 - [Úřad pro obrannou standardizaci 2021b](aqap-2131-final-inspection-test-cos-051673_uos_2021.md) — ČOS 051673, 1. vydání, Změna 1: Požadavky NATO na ověřování kvality při výstupní kontrole a zkoušení (implements NATO AQAP-2131(C) NATO Quality Assura
 - [Kheddouci 2010](archivage-maquette-annotee-pdf3d_kheddouci_2010.md) — L'archivage à long terme de la maquette numérique 3D annotée
 - [Di Cosmo 2020](archiving-referencing-source-code-swh_dicosmo_2020.md) — Archiving and Referencing Source Code with Software Heritage
-- [Artifact calibration CMM uncertainty (2003)](artifact-calibration-cmm-uncertainty_takamasu_2003.md) — 高増潔 Takamasu, K.; 古谷涼秋 Furutani, R.; 下嶋賢 Shimojima, K.; 佐藤理 Sato, O. — 座標測定機のアーティファクト校正 (Artifact calibration of coordinate measuring machines), serie
+- [Takamasu et al. 2003a](artifact-calibration-cmm-uncertainty_takamasu_2003.md) — 高増潔 Takamasu, K.; 古谷涼秋 Furutani, R.; 下嶋賢 Shimojima, K.; 佐藤理 Sato, O. — 座標測定機のアーティファクト校正 (Artifact calibration of coordinate measuring machines), serie
 - [Amirian et al. 2024](artifact-reduction-3d-4d-cbct-deep-learning-review_amirian_2024.md) — Artifact Reduction in 3D and 4D Cone-beam Computed Tomography Images with Deep Learning - A Review
 - [IAQG 2020](as9102-forms_iaqg_2020.md) — 9102 Form 1 (Part Number Accountability), Form 2 (Product Accountability — Materials, Special Processes, and Functional Testing), Form 3 (Characterist
 - [SAE AS9102C:2023](as9102c-first-article-inspection_sae_2023.md) — SAE AS9102C:2023 — Aerospace Series — First Article Inspection Requirements
@@ -57,7 +57,7 @@
 - [ASME Y14.5-2018](asme-y14-5-dimensioning-tolerancing_asme_2018.md) — ASME Y14.5-2018 — Dimensioning and Tolerancing
 - [ASME Y14.5M-1994](asme-y14-5m-dimensioning-tolerancing_asme_1994.md) — ASME Y14.5M-1994 — Dimensioning and Tolerancing
 - [ASME Y14.8-2022](asme-y14-8-castings-forgings-molded-parts_asme_2022.md) — ASME Y14.8-2022 — Castings, Forgings, and Molded Parts — Engineering Product Definition and Related Documentation Practices
-- [ASTM casting reference radiograph family (2020)](astm-casting-reference-radiograph-family_astm_2020.md) — ASTM reference-radiograph and digital-reference-image family for castings other than light-alloy die castings: E446-20(2026) steel castings up to 50.8
+- [ASTM casting reference radiographs (series)](astm-casting-reference-radiograph-family_astm_2020.md) — ASTM reference-radiograph and digital-reference-image family for castings other than light-alloy die castings: E446-20(2026) steel castings up to 50.8
 - [ASTM E1165-20](astm-e1165-e2903-focal-spot_astm_2020.md) — ASTM E1165-20 — Standard Test Method for Measurement of Focal Spots of Industrial X-Ray Tubes by Pinhole Imaging
 - [ASTM E1441-19](astm-e1441-ct-guide_astm_2019.md) — ASTM E1441-19 — Standard Guide for Computed Tomography (CT)
 - [ASTM E1475-13(2023)](astm-e1475-radiological-data-fields_astm_2023.md) — ASTM E1475-13(2023) — Standard Guide for Data Fields for Computerized Transfer of Digital Radiological Examination Data

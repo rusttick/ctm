@@ -6,7 +6,7 @@
 
 *Also: initial flow control; initial-flow control; early stage control; 初期流動管理*
 
-Japanese production practice that manages a new product under special rules from development until mass production is stable, then releases it to routine control. [高梨 千賀子 2016](../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md)
+Japanese production practice that manages a new product under special rules from development until mass production is stable, then releases it to routine control. [Takanashi 2016](../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md)
 
 Main article: [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md)
 
@@ -97,7 +97,7 @@ Main article: [Scatter physics](../topics/xray-physics-and-material-limits/scatt
 
 *Also: electronic model of a product; электронная геометрическая модель; электронная модель изделия*
 
-The Russian and CIS design-documentation term for a 3D model that is itself a design document, set by ГОСТ 2.052 and its 2024 Russian successor. [ГОСТ 2.052-2021](../sources/g/gost-2-052-electronic-product-model_rst_2021.md)
+The Russian and CIS design-documentation term for a 3D model that is itself a design document, set by ГОСТ 2.052 and its 2024 Russian successor. [GOST 2.052-2021](../sources/g/gost-2-052-electronic-product-model_rst_2021.md)
 
 Main article: [National practice for model-based definition](../topics/cad-and-pmi-inputs/national-mbd-practice.md)
 

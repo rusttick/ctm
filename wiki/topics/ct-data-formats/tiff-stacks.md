@@ -2,16 +2,16 @@
 
 # TIFF stacks, BigTIFF and OME-TIFF
 
-A TIFF stack stores a CT data set as a series of 2D images, one per projection or one per slice, either in many files or as many pages of one file.
-It is the form most often delivered and the one ImageJ and Fiji read by default, but the voxel size and scan settings travel in conventions or side files rather than in the format itself.
+A TIFF stack stores a CT data set as a series of 2D images, one per [projection](../../glossary/p.md#projection) or one per slice, either in many files or as many pages of one file.
+It is the form most often delivered and the one ImageJ and Fiji read by default, but the [voxel size](../../glossary/v.md#voxel-size) and scan settings travel in conventions or side files rather than in the format itself.
 
 ## In brief
 
 - Classic [TIFF](../../glossary/t.md#tiff) uses 32-bit offsets, which limits a file to 4 GB; [BigTIFF](../../glossary/b.md#bigtiff) uses 64-bit offsets.
-- [OME-TIFF](../../glossary/o.md#ome-tiff) embeds an XML metadata document, with physical voxel sizes and units, in the first image's description tag.
+- [OME-TIFF](../../glossary/o.md#ome-tiff) embeds an XML [metadata](../../glossary/m.md#metadata) document, with physical voxel sizes and units, in the first image's description tag.
 - ImageJ writes its own key=value text into the same tag; the z spacing and non-inch units are only there.
 - A reader that ignores that text sees a pixel size in inches or centimetres and no z spacing.
-- Published CT data sets ship one 16-bit TIFF per raw projection ([D0 (raw projections)](../../data-levels/D0-raw-projections.md)), sinograms, 32-bit float reconstructions ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md)) and 8-bit segmentations.
+- Published CT data sets ship one 16-bit TIFF per raw projection ([D0 (raw projections)](../../data-levels/D0-raw-projections.md)), [sinograms](../../glossary/s.md#sinogram), 32-bit float reconstructions ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md)) and 8-bit [segmentations](../../glossary/s.md#segmentation).
 - Public repositories hold mostly TIFF stacks with plain-text metadata.
 
 ## BigTIFF
@@ -49,7 +49,7 @@ The project's data currently open in Fiji, which bundles ImageJ, so its conventi
   - keys include images, channels, slices, frames, unit, spacing (the z step, for stacks only), origins, display range, and a value calibration (cf, c0…, vunit);
   - pixel width and height go into the standard XResolution and YResolution tags as pixels per unit, so pixel size is 1/resolution;
   - the resolution unit can only be none, inch (72 dpi is read as "uncalibrated") or centimetre; µm or mm are carried only by the "unit=" key;
-  - further data (regions of interest, overlays, properties) go into two private tags.
+  - further data (regions of interest, overlays, properties) go into two [private tags](../../glossary/p.md#private-tag).
 - The record states the consequence: a reader that ignores ImageDescription sees only XResolution/YResolution in inch or cm, and no z spacing.
 
 ## How CT data sets use TIFF
@@ -97,7 +97,7 @@ The project's data currently open in Fiji, which bundles ImageJ, so its conventi
 - [Der Sarkissian et al. 2019](../../sources/c/cone-beam-ct-walnut-data-collection_dersarkissian_2019.md) — A cone-beam X-ray computed tomography data collection designed for machine learning
 - [Ferreira & Rasband 2012](../../sources/i/imagej-user-guide_ferreira_2012.md) — ImageJ User Guide — IJ 1.46r
 - [Gignac et al. 2024](../../sources/t/tomography-users-research-network_gignac_2024.md) — The role of networks to overcome large-scale challenges in tomography: The non-clinical tomography users research network
-- [Imagej tiff description convention (2026)](../../sources/i/imagej-tiff-description-convention_rasband_2026.md) — Rasband, W. S. et al. (ImageJ 1.x source code). ij/io/FileSaver.java (method getDescriptionString) and ij/io/TiffDecoder.java. github.com/imagej/ImageJ, master 
+- [ImageJ TIFF description convention](../../sources/i/imagej-tiff-description-convention_rasband_2026.md) — Rasband, W. S. et al. (ImageJ 1.x source code). ij/io/FileSaver.java (method getDescriptionString) and ij/io/TiffDecoder.java. github.com/imagej/ImageJ, master 
 - [Jørgensen et al. 2021a](../../sources/c/core-imaging-library-part1_jorgensen_2021.md) — Core Imaging Library — Part I: a versatile Python framework for tomographic imaging
 - [Keklikoglou et al. 2019](../../sources/m/micro-ct-natural-history-best-practice_keklikoglou_2019.md) — Micro-computed tomography for natural history specimens: a handbook of best practice protocols
 - [Kiss et al. 2023](../../sources/0-9/2detect-ct-dataset-machine-learning_kiss_2023.md) — 2DeteCT — A large 2D expandable, trainable, experimental Computed Tomography dataset for machine learning

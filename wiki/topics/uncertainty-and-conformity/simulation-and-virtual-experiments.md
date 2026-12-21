@@ -27,7 +27,7 @@ Standards set requirements for such software, recent work states when its result
 
 - VDI/VDE 2617-7 (2008) sets framework conditions for CMM uncertainty by simulation: instrument, workpiece, task, strategy and environment [VDI/VDE 2617-7](../../sources/v/vdi-vde-2617-7-cmm-uncertainty-simulation_vdi_2008.md).
   - It harmonises the basic procedure without restricting how it is realised, and recommends measures that make the procedure transparent and checkable by the user.
-  - Its preview states that a classical budget is very laborious or impossible for most CMM tasks, and that conformity decisions under ISO 14253-1 need task-specific uncertainty.
+  - Its preview states that a classical budget is very laborious or impossible for most CMM tasks, and that conformity decisions under ISO 14253-1 need [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty).
 - A revision is listed by VDI with a possible publication date of 2027-08. Planned changes:
   - updated influence quantities and evaluation of results by the E_n factor;
   - uncertainty in formats compatible with the [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate);
@@ -54,18 +54,18 @@ Standards set requirements for such software, recent work states when its result
   - In general it is not, though virtual experiments still make an uncertainty analysis more reliable.
   - It uses simple examples and a virtual-CMM case study. Only the abstract was read.
 - A PTB and VSL follow-up extends the equivalence to a wide class of non-linear models [Hughes et al. 2025](../../sources/j/jcgm101-compliant-virtual-experiments_hughes_2025.md).
-  - It separates the Supplement 1 measurement model (data to measurand) from the forward model of a virtual experiment (measurand and influences to data).
+  - It separates the Supplement 1 [measurement model](../../glossary/m.md#measurement-model) (data to [measurand](../../glossary/m.md#measurand)) from the forward model of a virtual experiment (measurand and influences to data).
   - The procedure combines the forward model with real data and Monte Carlo sampling.
   - It gives a reference procedure when a virtual experiment exists but the explicit measurement model needed by Supplement 1 does not.
   - Stated limits: equivalence shown for the class considered, with Gaussian added noise.
 - The record lists, as an open question, when a virtual experiment may stand in for a GUM evaluation.
-- Virtual experiments are close to the [digital twin](../../glossary/d.md#digital-twin) of a measurement; virtual reference objects are on [Reference objects and calibration artefacts](../reference-objects/README.md).
+- Virtual experiments are close to the [digital twin](../../glossary/d.md#digital-twin) of a measurement; virtual [reference objects](../../glossary/r.md#reference-object) are on [Reference objects and calibration artefacts](../reference-objects/README.md).
 
 ## Simulation checked against experiment
 
 - A Czech thesis evaluated a nano-CMM at the Czech Metrology Institute by substitution (ISO 15530-3 type) and by Monte Carlo (ISO/TS 15530-4 type) [Brlica 2017](../../sources/n/nano-cmm-uncertainty-substitution-mcm_brlica_2017.md).
   - The record of the defence states that the Monte Carlo program was tuned and checked against the substitution result.
-- The German accreditation guideline for CMMs accepts simulation after JCGM 101, ISO/TS 15530-4 and VDI/VDE 2617-7 as one route [DKD-R 4-5](../../sources/c/cmm-application-guideline-dkd-r-4-5_dkd_2023.md).
+- The German [accreditation](../../glossary/a.md#accreditation) guideline for CMMs accepts simulation after JCGM 101, ISO/TS 15530-4 and VDI/VDE 2617-7 as one route [DKD-R 4-5](../../sources/c/cmm-application-guideline-dkd-r-4-5_dkd_2023.md).
 - The Czech accreditation body requires results of computational methods to be checked against test results, preferably reported separately and marked as calculated [ČIA MPA 10-01](../../sources/a/application-iso-17025-mpa-10-01_cia_2023.md).
 
 ## Validating measurement software
@@ -74,7 +74,7 @@ Standards set requirements for such software, recent work states when its result
 - Its chapter on uncertainty sets three stages:
   1. validate the measurement model and quantify the uncertainty that any simplification adds;
   2. propagate the input uncertainties (Monte Carlo cannot reveal a systematic bias of the software);
-  3. test the software against reference data sets with reference software, mainly as a fitness check rather than as an uncertainty term.
+  3. test the software against reference data sets with [reference software](../../glossary/r.md#reference-software), mainly as a fitness check rather than as an uncertainty term.
 - It notes that the GUM equation is not always the computing algorithm, and that Supplement 1 gives slightly different numbers.
 - Embedded software can be checked end to end by testing the whole instrument with reference standards.
 - Other parts set requirements for software-controlled instruments and methods: documentation review, functional tests, data-flow analysis, code walkthrough and module tests.
@@ -95,17 +95,17 @@ Standards set requirements for such software, recent work states when its result
 
 ## Sources
 
+- [Abe 2008](../../sources/c/coordinate-metrology-uncertainty-estimation_abe_2008.md) — 三次元座標計測の不確かさ推定
 - [Brlica 2017](../../sources/n/nano-cmm-uncertainty-substitution-mcm_brlica_2017.md) — Stanovení nejistoty měření nano-CMM. Diplomová práce, Vysoké učení technické v Brně, Fakulta strojního inženýrství (advisor Šrámek, J.)
 - [DKD Technical Committee Length 2023](../../sources/c/cmm-application-guideline-dkd-r-4-5_dkd_2023.md) — Guideline DKD-R 4-5 Application of Coordinate Measuring Machines (CMMs)
 - [Hu 2010](../../sources/v/virtual-cmm-advanced_hu_2010.md) — Investigation and development of an advanced virtual coordinate measuring machine
 - [Hu et al. 2012](../../sources/v/virtual-cmm-design-testing_hu_2012.md) — Design, Implementation, and Testing of Advanced Virtual Coordinate-Measuring Machines
 - [Hughes et al. 2025](../../sources/j/jcgm101-compliant-virtual-experiments_hughes_2025.md) — JCGM 101-compliant uncertainty evaluation using virtual experiments
 - [ISO/TS 15530-4:2008](../../sources/i/iso-ts-15530-4-simulation_iso_2008.md) — ISO/TS 15530-4:2008 — GPS — CMM: Technique for determining the uncertainty of measurement — Part 4: Evaluating task-specific measurement uncertainty using simulation
+- [Slaev 2009](../../sources/s/software-validation-metrology-algorithms_slaev_2009.md) — Аттестация программного обеспечения, используемого в метрологии: справочная книга
 - [VDI/VDE 2617 Blatt 7:2008-09](../../sources/v/vdi-vde-2617-7-cmm-uncertainty-simulation_vdi_2008.md) — VDI/VDE 2617 Blatt 7:2008-09 — Genauigkeit von Koordinatenmessgeräten — Kenngrößen und deren Prüfung — Ermittlung der Unsicherheit von Messungen auf …
 - [Wübbeler et al. 2022](../../sources/g/gum-compliant-virtual-experiments_wubbeler_2022.md) — GUM-Compliant Uncertainty Evaluation Using Virtual Experiments
 - [Český institut pro akreditaci ČIA 2023](../../sources/a/application-iso-17025-mpa-10-01_cia_2023.md) — MPA 10-01-23 K aplikaci ČSN EN ISO/IEC 17025:2018 (zkušební a kalibrační laboratoře), file 02_03-MPA-10-01-23-20231016, 19 pp
-- [Слаев & Чуновкина 2009](../../sources/s/software-validation-metrology-algorithms_slaev_2009.md) — Аттестация программного обеспечения, используемого в метрологии: справочная книга
-- [阿部誠 Abe 2008](../../sources/c/coordinate-metrology-uncertainty-estimation_abe_2008.md) — 三次元座標計測の不確かさ推定
 
 ## Built from
 

@@ -10,9 +10,9 @@
 - [Vrba et al. 2015](uncertainty-complex-surfaces-cmm_vrba_2015.md) — Different Approaches in Uncertainty Evaluation for Measurement of Complex Surfaces Using Coordinate Measuring Machine
 - [Williams & Magnusson 2021](uncertainty-compliance-assessment_williams_2021.md) — Eurachem/CITAC Guide: Use of uncertainty information in compliance assessment
 - [JCGM 2012a](uncertainty-conformity-assessment_jcgm_2012.md) — Evaluation of measurement data — The role of measurement uncertainty in conformity assessment
-- [中国合格评定国家认可委员会 CNAS 2019](uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md) — CNAS-TRL-010:2019 测量不确定度在符合性判定中的应用 (CNAS technical report)
+- [CNAS 2019](uncertainty-conformity-decision-cnas-trl-010_cnas_2019.md) — CNAS-TRL-010:2019 测量不确定度在符合性判定中的应用 (CNAS technical report)
 - [Pendrill 2014](uncertainty-decision-making-conformity_pendrill_2014.md) — Using measurement uncertainty in decision-making and conformity assessment
-- [独立行政法人製品評価技術基盤機構 認定センター IAJapan 2026](uncertainty-evaluation-calibration-jcg200_nite.md) — JCG200 校正における測定不確かさの評価 (第9版, JCG200-09), revised 2026-04-01, 26 pp
+- [IAJapan 2026](uncertainty-evaluation-calibration-jcg200_nite.md) — JCG200 校正における測定不確かさの評価 (第9版, JCG200-09), revised 2026-04-01, 26 pp
 - [Thompson et al. 2021](uncertainty-evaluation-machine-learning_thompson_2022.md) — Uncertainty evaluation for machine learning
 - [Panas et al. 2020](uncertainty-limits-xray-radiographic-metrology_panas_2020.md) — A Systems Approach to Estimating the Uncertainty Limits of X-Ray Radiographic Metrology
 - [European co-operation for Accreditation 2022](uncertainty-measurement-calibration_ea_2022.md) — EA-4/02 M:2022 Evaluation of the Uncertainty of Measurement in Calibration
@@ -22,6 +22,6 @@
 - [Athawale et al. 2021](uncertainty-visualization-mc-topology-cases_athawale_2021.md) — Uncertainty visualization of the marching squares and marching cubes topology cases
 - [Zanini et al. 2021](uncertainty-xct-am-dimensional_zanini_2021.md) — Uncertainty determination of X-ray computed tomography dimensional measurements of additively manufactured metal lattice structures. euspen's 21st Int
 - [UNI 7226-1:1986](uni-7226-geometrical-tolerances-legacy_uni_1986.md) — UNI 7226-1:1986 — and UNI 7226-2 (maximum material principle) — legacy Italian national standards
-- [Глухов В.И. Glukhov & Варепо Л.Г. Varepo 2023](unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
+- [Glukhov & Varepo 2023](unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
 - [Schmidt 2009](unified-rules-tolerancing-verification_schmidt_2009.md) — Einheitliches Regelwerk zur Tolerierung und Prüfung von Maß-, Form- und Lageabweichungen
 - [West et al. 2017](unsupervised-multiphase-segmentation-workflow_west_2017.md) — Improved workflow for unsupervised multiphase image segmentation

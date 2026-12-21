@@ -2,13 +2,13 @@
 
 # Taxonomy and acceptance layers
 
-Documents about defects do two different jobs: a taxonomy names and classifies the kinds of defect a process produces, and an acceptance document sets how much of each a part may contain.
+Documents about [defects](../../glossary/d.md#defect) do two different jobs: a taxonomy names and classifies the kinds of defect a process produces, and an acceptance document sets how much of each a part may contain.
 The research finds this split in every manufacturing process, sometimes inside one document and sometimes across several, and a CT result has to speak to both.
 
 ## In brief
 
 - Every process in the research has a taxonomy layer and an acceptance layer; some documents hold both.
-- Acceptance takes three recurring forms: [quality levels](../../glossary/q.md#quality-level) B, C and D by imperfection size; graded reference images; per-feature tables that name an inspection method.
+- Acceptance takes three recurring forms: [quality levels](../../glossary/q.md#quality-level) B, C and D by [imperfection](../../glossary/i.md#imperfection) size; graded reference images; per-feature tables that name an inspection method.
 - Some taxonomies name defects by appearance and place; others by mechanism, cause, process stage or failure zone.
 - Several schemes split defects by visibility: explicit or hidden, visual or morphological, surface only.
 - Size words such as macro, meso and micro are often defined by what the eye or a microscope can see.
@@ -22,7 +22,7 @@ Taxonomy only:
 - ISO/TR 16078 names and defines casting imperfections in cast iron and states no acceptance levels [ISO/TR 16078:2013](../../sources/i/iso-tr-16078-cast-iron-casting-imperfections_iso_2013.md).
 - The German catalogue for laser powder-bed fusion of metals explicitly does not judge acceptability [VDI 3405 Blatt 2.8](../../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md).
 - The Japanese weld-imperfection standard is a definitions standard [JIS Z 3001-4:2013](../../sources/j/jis-z-3001-4-welding-imperfections_jsa_2013.md).
-- Vocabularies for surface imperfections, powder metallurgy and thermal spraying [ISO 8785:1998](../../sources/i/iso-8785-surface-imperfections_iso_1998.md) [ISO 3252:2023](../../sources/i/iso-3252-pm-vocabulary_iso_2023.md) [ISO 14917:2017](../../sources/i/iso-14917-thermal-spray-terminology_iso_2017.md).
+- Vocabularies for [surface imperfections](../../glossary/s.md#surface-imperfection), powder metallurgy and [thermal spraying](../../glossary/t.md#thermal-spraying) [ISO 8785:1998](../../sources/i/iso-8785-surface-imperfections_iso_1998.md) [ISO 3252:2023](../../sources/i/iso-3252-pm-vocabulary_iso_2023.md) [ISO 14917:2017](../../sources/i/iso-14917-thermal-spray-terminology_iso_2017.md).
 
 Acceptance built on a separate taxonomy:
 
@@ -48,7 +48,7 @@ Both layers in one document:
 
 ### Graded reference images
 
-- [Reference radiographs](../../glossary/r.md#reference-radiograph) for castings are published by ASTM in families by alloy, wall thickness and energy; the research holds their designations and titles only [ASTM casting reference radiographs](../../sources/a/astm-casting-reference-radiograph-family_astm_2020.md).
+- [Reference radiographs](../../glossary/r.md#reference-radiograph) for castings are published by ASTM in families by alloy, [wall thickness](../../glossary/w.md#wall-thickness) and energy; the research holds their designations and titles only [ASTM casting reference radiographs](../../sources/a/astm-casting-reference-radiograph-family_astm_2020.md).
 - Steel-casting surfaces are judged against five photographs for each of twelve irregularity types [Triolo 2022](../../sources/c/casting-defects-classification-pumps_triolo_2022.md).
 - Coating degradation is rated for quantity and size of defects against pictorial reference scales [ISO 4628 series](../../sources/i/iso-4628-coating-defect-designation_iso_2016.md).
 
@@ -61,8 +61,8 @@ Both layers in one document:
 ## How taxonomies classify
 
 - By appearance and place:
-  - the six main groups of ISO 6520-1: cracks, cavities, solid inclusions, lack of fusion and penetration, shape and dimension, miscellaneous [Meißner 2011](../../sources/s/sichtpruefung-schweissverbindungen-bewertung_meissner_2011.md);
-  - five groups in the Russian casting terminology standard [ГОСТ 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md).
+  - the six main groups of ISO 6520-1: cracks, cavities, solid inclusions, [lack of fusion](../../glossary/l.md#lack-of-fusion) and penetration, shape and dimension, miscellaneous [Meißner 2011](../../sources/s/sichtpruefung-schweissverbindungen-bewertung_meissner_2011.md);
+  - five groups in the Russian casting terminology standard [GOST 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md).
 - By mechanism:
   - forging folds by the material flow that closes them [Wang et al. 2026](../../sources/a/al-forging-flow-line-defects-review_wang_2026.md);
   - burr cross-sections by how the material deformed or fractured [Hashimura & Dornfeld 1999](../../sources/b/burr-classification-face-milling_hashimura_1999.md);
@@ -75,7 +75,7 @@ Both layers in one document:
   - die-casting defects are cross-tabulated against four cause families [Chechukha & Sadokha 2024](../../sources/h/hpdc-casting-defects-prevention_chechukha_2024.md).
 - By process stage:
   - injection moulding from melting to ejection [Kato 2024](../../sources/i/injection-molding-defects-introduction_kato_2024.md);
-  - powder injection moulding from feedstock to sintering [González-Gutiérrez et al. 2012](../../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md);
+  - [powder injection moulding](../../glossary/p.md#powder-injection-moulding) from feedstock to [sintering](../../glossary/s.md#sintering) [González-Gutiérrez et al. 2012](../../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md);
   - heavy steel parts from ingot through forging to heat treatment [Shimoda 1972](../../sources/d/defects-cast-forged-steel-products_shimoda_1972.md);
   - composites, where a cited taxonomy shows defects arising at every stage [Belnoue et al. 2018](../../sources/c/consolidation-defect-generation-thick-composites_belnoue_2018.md).
 - By failure zone: adhesive layer, interface or adherend [Dachev et al. 2025](../../sources/a/adhesive-bonding-mechanisms-defects-review_dachev_2025.md).
@@ -83,7 +83,7 @@ Both layers in one document:
 
 ## Visibility and size scales
 
-- Explicit against hidden defects in Russian and Czech casting practice [Chechukha & Sadokha 2023](../../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md) [Jakubec 2015](../../sources/s/steel-casting-defects-classification_jakubec_2015.md).
+- Explicit against [hidden defects](../../glossary/h.md#hidden-defect) in Russian and Czech casting practice [Chechukha & Sadokha 2023](../../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md) [Jakubec 2015](../../sources/s/steel-casting-defects-classification_jakubec_2015.md).
 - Visually observable against morphological phenomena in injection-moulded parts [VDI 3822 Blatt 2.1.2](../../sources/v/vdi-3822-2-1-2-thermoplastic-processing-damage_vdi_2024.md).
 - Surface irregularities only, with internal defects left to NDT [MSS SP-55-2011](../../sources/m/mss-sp-55-steel-castings-visual-surface-irregularities_mss_2011.md).
 - Size words tied to detection:
@@ -94,7 +94,7 @@ Both layers in one document:
 
 ## Published thresholds are scarce
 
-- Die-casting porosity standards of original equipment makers are reported to be confidential, so typical thresholds are not published [Blondheim & Monroe 2021](../../sources/m/macro-porosity-formation-hpdc_blondheim_2021.md).
+- Die-casting [porosity](../../glossary/p.md#porosity) standards of original equipment makers are reported to be confidential, so typical thresholds are not published [Blondheim & Monroe 2021](../../sources/m/macro-porosity-formation-hpdc_blondheim_2021.md).
 - Acceptance values for battery-electrode defects are cell makers' know-how [Günther 2023](../../sources/c/calendering-li-ion-electrode-defects_guenther_2023.md).
 - Void-content limits for aerospace composites sit in non-public material and process specifications [ISO 7822 and EN 2564](../../sources/c/composite-void-content-test-standards_iso_1990.md).
 - Special tests for die castings, such as radiography, are set on the drawing for each duty group [Chechukha & Sadokha 2023](../../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md).
@@ -116,19 +116,20 @@ Both layers in one document:
 
 - [Allaoui et al. 2014](../../sources/d/defauts-mesoscopiques-mise-en-forme_allaoui_2014.md) — Procédé de mise en forme : défauts mésoscopiques et propriétés induites sur le composite
 - [Ashebir et al. 2024](../../sources/m/mex-frtp-multiscale-defects-detection_ashebir_2024.md) — Detecting Multi-Scale Defects in Material Extrusion Additive Manufacturing of Fiber-Reinforced Thermoplastic Composites: A Review of Challenges and Advanced …
-- [ASTM casting reference radiograph family (2020)](../../sources/a/astm-casting-reference-radiograph-family_astm_2020.md) — ASTM reference-radiograph and digital-reference-image family for castings other than light-alloy die castings: E446-20(2026) steel castings up to 50.8 mm; E186-
+- [ASTM casting reference radiographs (series)](../../sources/a/astm-casting-reference-radiograph-family_astm_2020.md) — ASTM reference-radiograph and digital-reference-image family for castings other than light-alloy die castings: E446-20(2026) steel castings up to 50.8 mm; E186-
 - [Belnoue et al. 2018](../../sources/c/consolidation-defect-generation-thick-composites_belnoue_2018.md) — Consolidation-driven defect generation in thick composite parts
 - [Blondheim & Monroe 2021](../../sources/m/macro-porosity-formation-hpdc_blondheim_2021.md) — Macro Porosity Formation: A Study in High Pressure Die Casting
 - [Chechukha & Sadokha 2023](../../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md) — Defects in high-pressure die casting and measures to prevent gas defects
 - [Chechukha & Sadokha 2024](../../sources/h/hpdc-casting-defects-prevention_chechukha_2024.md) — Defects in castings during high-pressure casting and measures to prevent their formation
+- [Chinese casting defect level standards (series)](../../sources/g/gbt-casting-radiographic-visual-defect-levels_sac.md) — SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分级 (Radiographic testing for aluminium alloy castings — Defect levels; in force 2018-08-01); GB/T 46654-2025 钛合
+- [Chinese weld imperfection standards (series)](../../sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied processes 
 - [Dachev et al. 2025](../../sources/a/adhesive-bonding-mechanisms-defects-review_dachev_2025.md) — Towards Reliable Adhesive Bonding: A Comprehensive Review of Mechanisms, Defects, and Design Considerations
 - [ECSS 2022](../../sources/e/ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md) — ECSS-Q-ST-70-61C Space product assurance — High reliability assembly for surface mount and through hole connections
 - [ECSS-Q-ST-70-60C](../../sources/e/ecss-q-st-70-60c-pcb-qualification-procurement_ecss_2025.md) — ECSS-Q-ST-70-60C — . Space product assurance — Qualification and procurement of printed circuit boards. ESA Requirements and Standards Section for ECSS.
 - [EN 10163-1/-2/-3:2004](../../sources/e/en-10163-hot-rolled-surface-discontinuities_cen_2004.md) — EN 10163-1/-2/-3:2004 — Delivery requirements for surface condition of hot-rolled steel plates, wide flats and sections — Part 1: General requirements
 - [EN 16296:2021](../../sources/e/en-16296-thermoplastic-weld-imperfections_cen_2021.md) — EN 16296:2021 — Imperfections in thermoplastics welded joints — Quality levels
-- [GBT casting radiographic visual defect levels](../../sources/g/gbt-casting-radiographic-visual-defect-levels_sac.md) — SAC. Series entry: GB/T 11346-2018 铝合金铸件射线照相检测 缺陷分级 (Radiographic testing for aluminium alloy castings — Defect levels; in force 2018-08-01); GB/T 46654-2025 钛合
-- [GBT weld imperfection standards](../../sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied processes 
 - [González-Gutiérrez et al. 2012](../../sources/p/pim-metal-ceramic-parts_gonzalez-gutierrez_2012.md) — Powder Injection Molding of Metal and Ceramic Parts
+- [GOST 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); interstate standard, in force …
 - [Günther 2023](../../sources/c/calendering-li-ion-electrode-defects_guenther_2023.md) — Untersuchungen zu Fehlern beim Kalandrieren von Lithium-Ionen-Elektroden (Investigations into defects occurring during the calendering of lithium-ion electrodes)
 - [Hangai et al. 2006](../../sources/p/pore-defects-die-casting-fractal_hangai_2006.md) — Evaluation of Pore Defects in Die Casting Using Fractal Dimensions
 - [Hashimura & Dornfeld 1999](../../sources/b/burr-classification-face-milling_hashimura_1999.md) — Proposal of a Burr Classification Method Based on the Formation Mechanisms in Face Milling
@@ -163,7 +164,6 @@ Both layers in one document:
 - [VDI 3405 Blatt 2.8:2022-12](../../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md) — VDI 3405 Blatt 2.8:2022-12 — Additive Fertigungsverfahren — Pulverbettbasiertes Schmelzen von Metall mittels Laserstrahl (PBF-LB/M) — Fehlerkatalog — Fehlerbilder beim …
 - [VDI 3822 Blatt 2.1.2:2024-06](../../sources/v/vdi-3822-2-1-2-thermoplastic-processing-damage_vdi_2024.md) — VDI 3822 Blatt 2.1.2:2024-06 — Schadensanalyse — Schäden an thermoplastischen Kunststoffprodukten durch fehlerhafte Verarbeitung (Failure analysis — Defects of …
 - [Wang et al. 2026](../../sources/a/al-forging-flow-line-defects-review_wang_2026.md) — Flow-Line Evolution, Defect Formation, and Structure–Property Relationships in Aluminum Alloy Forging: A Review
-- [ГОСТ 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); interstate standard, in force …
 
 ## Built from
 

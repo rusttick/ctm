@@ -40,7 +40,7 @@ This page goes through the [material classes](../glossary/m.md#material-class) o
 ### Steels
 
 - Artefact studies: a steel pin in a [step cylinder](../glossary/s.md#step-cylinder) and beam-hardening [phantoms](../glossary/p.md#phantom) [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md) [Cao 2019](../sources/b/beam-hardening-correction-algorithms-industrial-ct-thesis_cao_2019.md).
-- Defect studies: probability of detection on 17-4 PH additive parts [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md), high-throughput porosity on 316L and 316H [Ziabari et al. 2025](../sources/x/xct-porosity-high-throughput-am-ornl_ziabari_2025.md).
+- Defect studies: [probability of detection](../glossary/p.md#probability-of-detection) on 17-4 PH additive parts [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md), high-throughput porosity on 316L and 316H [Ziabari et al. 2025](../sources/x/xct-porosity-high-throughput-am-ornl_ziabari_2025.md).
 
 ### Titanium alloys
 
@@ -55,7 +55,7 @@ This page goes through the [material classes](../glossary/m.md#material-class) o
 
 ### Heavy metals and MeV CT
 
-- Physics only: a high-energy imaging system for thick steel [Maulin 2022](../sources/h/high-energy-high-resolution-imaging-system_maulin_2022.md) and scatter correction at high energy [Tisseur et al. 2018](../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md).
+- Physics only: a high-energy imaging system for thick steel [Maulin 2022](../sources/h/high-energy-high-resolution-imaging-system_maulin_2022.md) and [scatter](../glossary/s.md#scatter) correction at high energy [Tisseur et al. 2018](../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md).
 - No dimensional artefact for MeV CT; see [High-energy (MeV) CT](../topics/xray-physics-and-material-limits/high-energy-mev-ct.md) and [Reference objects for high-energy CT and dense parts](../topics/reference-objects/high-energy-and-dense-part-artefacts.md).
 
 ### Unfilled polymers
@@ -82,7 +82,7 @@ This page goes through the [material classes](../glossary/m.md#material-class) o
 ### Glass
 
 - Composition data only; no CT method source.
-- Defect taxonomies: optical imperfections [ISO 10110-7:2017](../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md) and float glass [EN 572-2:2012](../sources/e/en-572-2-float-glass-defects_cen_2012.md). See [Glass, ceramic and coating defects](../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md).
+- Defect taxonomies: optical [imperfections](../glossary/i.md#imperfection) [ISO 10110-7:2017](../sources/i/iso-10110-7-18-optical-imperfections_iso_2017.md) and float glass [EN 572-2:2012](../sources/e/en-572-2-float-glass-defects_cen_2012.md). See [Glass, ceramic and coating defects](../topics/defects-by-material-and-process/glass-ceramic-and-coating-defects.md).
 
 ### Elastomers and foams
 
@@ -101,7 +101,7 @@ This page goes through the [material classes](../glossary/m.md#material-class) o
 
 ## Limits that depend on the material
 
-- Penetration and transmission limits: radiographic voltage charts [International Atomic Energy Agency 2015](../sources/d/digital-industrial-radiology-training-guidelines_iaea_2015.md), a [transmission threshold](../glossary/r.md#relative-transmission) in metal–polymer assemblies [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md), [maximum detectable steel thickness](../glossary/m.md#maximum-detectable-steel-thickness) in Chinese standards [GB t CT standards ISO adoptions supplement (2021)](../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md).
+- Penetration and transmission limits: radiographic voltage charts [International Atomic Energy Agency 2015](../sources/d/digital-industrial-radiology-training-guidelines_iaea_2015.md), a [transmission threshold](../glossary/r.md#relative-transmission) in metal–polymer assemblies [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md), [maximum detectable steel thickness](../glossary/m.md#maximum-detectable-steel-thickness) in Chinese standards [Chinese CT standards, supplement (series)](../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md).
 - Errors that depend on the material [Matsuzaki et al. 2015](../sources/m/material-dependent-xct-errors_matsuzaki_2015.md) [Guo et al. 2024](../sources/m/material-influence-ct-accuracy-experiment_guo_2024.md); per-class limits in the draft acceptance test [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md).
 - [Material limits and measurement confidence](../topics/xray-physics-and-material-limits/material-limits-and-confidence.md) gathers these without drawing a conclusion.
 
@@ -125,13 +125,14 @@ This page goes through the [material classes](../glossary/m.md#material-class) o
 - [Amirkhanov et al. 2011](../sources/p/projection-based-metal-artifact-reduction-industrial-xct_amirkhanov_2011.md) — Projection-Based Metal-Artifact Reduction for Industrial 3D X-ray Computed Tomography
 - [Angel et al. 2015](../sources/p/polymer-step-gauge-stability_angel_2015.md) — Medium term stability investigation of polymer step gauges for CT scanner verification
 - [Baranowski et al. 2020](../sources/l/local-fibre-orientation-roi-ct_baranowski_2020.md) — Local Fiber Orientation from X-ray Region-of-Interest Computed Tomography of large Fiber Reinforced Composite Components
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [Berger et al. 2010](../sources/x/xcom-photon-cross-sections_berger_2010.md) — XCOM: Photon Cross Sections Database (version 1.5), NIST Standard Reference Database 8 (XGAM)
 - [Bertoldo et al. 2021](../sources/m/modular-unet-xct-composites-pa66gf_bertoldo_2023.md) — A modular U-Net for automated segmentation of X-ray tomography images in composite materials
 - [Busch & Hausotte 2022](../sources/e/edge-detection-surface-determination-ct_busch_2022.md) — Application of an edge detection algorithm for surface determination in industrial X-ray computed tomography
 - [Cao 2019](../sources/b/beam-hardening-correction-algorithms-industrial-ct-thesis_cao_2019.md) — Development of Beam Hardening Correction Algorithms for Industrial Computed Tomography
 - [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md) — Design of an experimental approach based on the contrast-to-noise ratio measurement for X-ray computed tomography parameters optimization applied to a carbon …
 - [Chen et al. 2016](../sources/b/beam-hardening-new-manifestation-correction_chen_2016.md) — 硬化伪影的新型表现形式及其校正 [Form and correction of a new type of artifact induced by beam hardening]
+- [Chinese CT standards, supplement (series)](../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
 - [de Siqueira et al. 2021](../sources/f/fibre-segmentation-unidirectional-beds-fcn_siqueira_2021.md) — A reusable pipeline for large-scale fiber segmentation on unidirectional fiber beds using fully convolutional neural networks
 - [Detwiler et al. 2021](../sources/m/material-composition-compendium-radiation-transport_detwiler_2021.md) — Compendium of Material Composition Data for Radiation Transport Modeling, PNNL-15870 Rev
 - [Elkolali et al. 2022](../sources/v/void-content-cfrp-destructive-nondestructive_elkolali_2022.md) — Void Content Determination of Carbon Fiber Reinforced Polymers: A Comparison between Destructive and Non-Destructive Methods
@@ -140,7 +141,6 @@ This page goes through the [material classes](../glossary/m.md#material-class) o
 - [Era et al. 2024](../sources/p/promptable-defect-segmentation-sam-lam-xct_era_2023.md) — An Unsupervised Approach Towards Promptable Defect Segmentation In Laser Additive Manufacturing By Segment Anything
 - [Fleßner et al. 2014a](../sources/l/local-quality-value-surface-points-ct_flessner_2014.md) — Evaluating and visualizing the quality of surface points determined from computed tomography volume data
 - [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md) — Metal-Polymer Assembly Dimensional Evaluation by X-Ray Computed Tomography: An Experimental Approach Through Relative Intensity Intercomparison
-- [GB t CT standards ISO adoptions supplement (2021)](../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
 - [Ghaffarian 2012](../sources/0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md) — 3D X-ray CT for BGA/CGA Workmanship Defect Detection
 - [Gonzalez-Madruga et al. 2016](../sources/h/humidity-length-polymer-parts_gonzalezmadruga_2016.md) — The influence of humidity on accuracy length measurement on polymer parts
 - [Grolig et al. 2025](../sources/h/hmrf-unet-polyurethane-microct-unsupervised_grolig_2025.md) — Unsupervised segmentation of micro-CT scans of polyurethane structures by combining hidden-Markov-random-fields and a U-Net

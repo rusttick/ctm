@@ -24,10 +24,10 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 
 ## Describing the geometry
 
-- A circular cone-beam scan can be described by a few numbers: detector size and pixel size, [source-to-object distance](../glossary/s.md#source-to-object-distance), object-to-detector distance and the list of angles
+- A circular cone-beam scan can be described by a few numbers: detector size and pixel size, [source-to-object distance](../glossary/s.md#source-to-object-distance), [object-to-detector distance](../glossary/o.md#object-to-detector-distance) and the list of angles
   [van Aarle et al. 2016](../sources/a/astra-toolbox-fast-flexible_vanaarle_2016.md).
-  - This form cannot express detector tilt or shift without interpolating the projections, which the authors say introduces inaccuracies.
-- The [vector geometry](../glossary/v.md#vector-geometry) form gives four 3D vectors per projection (source, detector centre, two pixel axes), 12 numbers, so tilt, shift and any trajectory fit directly
+  - This form cannot [express](../glossary/e.md#express) detector tilt or shift without interpolating the projections, which the authors say introduces inaccuracies.
+- The [vector geometry](../glossary/v.md#vector-geometry) form gives four 3D vectors per projection (source, detector centre, two pixel axes), 12 numbers, so tilt, shift and any [trajectory](../glossary/t.md#trajectory) fit directly
   [van Aarle et al. 2016](../sources/a/astra-toolbox-fast-flexible_vanaarle_2016.md).
 - A middle form uses nine named parameters per projection, stored only when they vary, plus a 3×4 [projection matrix](../glossary/p.md#projection-matrix) for each view [RTK Consortium 2026](../sources/r/rtk-3d-circular-geometry_rtk_2026.md).
 - Since version 3, every TIGRE geometry parameter except volume and detector size may be given per projection [Biguri et al. 2025](../sources/t/tigre-v3-iterative-toolbox_biguri_2025.md).
@@ -40,7 +40,7 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 
 ### Reference-object (phantom) methods
 
-- A review groups the methods into imaging of reference objects and direct measurement with reference instruments [Ferrucci et al. 2015](../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md).
+- A review groups the methods into imaging of [reference objects](../glossary/r.md#reference-object) and direct measurement with reference instruments [Ferrucci et al. 2015](../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md).
   - Objects: sphere plates for scale, sphere stacks, grids for detector distortion, point markers at several rotation positions, sphere cubes, helices, rings of balls.
   - Many phantom designs come from medical cone-beam CT and are purely geometric, so they transfer.
   - Imaging methods often assume a fixed stage and exactly known markers; traceable geometric calibration was not established at the time.
@@ -49,7 +49,7 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
   - The result is a geometry per projection with no circular-orbit assumption, so reproducible gantry deviations are calibrated.
   - Simulation: 0.1 mm detector pixels, source-to-object 340 mm, [source-to-detector distance](../glossary/s.md#source-to-detector-distance) 530 mm, 5° source tilt, 360 views.
   - Point extraction was expected at 0.1–0.2 px for 5–10 % image noise. One (dental-type) device was tested; beads must show in every view.
-- A two-plane phantom with nine ruby balls per plane, calibrated by a national metrology institute, is imaged at a single rotation position
+- A two-plane phantom with nine ruby balls per plane, calibrated by a [national metrology institute](../glossary/n.md#national-metrology-institute), is imaged at a single rotation position
   [Zhao et al. 2015a](../sources/g/geometric-parameters-two-piece-ball-micro-ct_zhao_2015.md).
   - Source and detector offsets and three tilt angles are estimated iteratively; it converged in 3–5 iterations.
   - The stage is not turned, so rotation-stage errors do not enter. Focal-spot drift is not handled.
@@ -70,8 +70,8 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 
 - An analytic gradient of [forward projection](../glossary/f.md#forward-projection) and [back-projection](../glossary/b.md#back-projection) with respect to pose allows per-view calibration by optimising image sharpness
   [Jiang et al. 2025](../sources/d/differentiable-projector-rigid-motion-geometry_jiang_2025.md).
-  - It covers six degrees of freedom per view (three shifts, three rotations); nine degrees, including detector parameters, are future work.
-  - For registration it was about 8 times faster than an existing differentiable projector at comparable accuracy (authors).
+  - It covers six [degrees of freedom](../glossary/d.md#degrees-of-freedom) per view (three shifts, three rotations); nine degrees, including detector parameters, are future work.
+  - For [registration](../glossary/r.md#registration) it was about 8 times faster than an existing differentiable projector at comparable accuracy (authors).
   - The sharpness objective can be non-convex, which limits the capture range. Tests were on medical C-arm style orbits.
 - Calibration from rotating markers of unknown position is the method of one paper; the research records its geometry results only [Graetz (Dittmann) 2021](../sources/c/cone-beam-autocalibration-vector-geometry_graetz_2021.md).
 - [Self-calibration](../glossary/s.md#self-calibration) from projections alone appears in further papers that were not read (see gaps).
@@ -92,13 +92,13 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 
 ### Sensitivity to geometry errors
 
-- Simulated sensitivity charts show how each geometry error moves distance and form errors on a sphere object, by stage position, detector position and detector size
+- Simulated sensitivity charts show how each geometry error moves distance and [form errors](../glossary/f.md#form-error) on a sphere object, by stage position, detector position and detector size
   [Muralikrishnan et al. 2021b](../sources/x/xct-sensitivity-geometry-errors-nistir8393_muralikrishnan_2021.md).
   - Near and far positions gave the highest sensitivities; some errors cause no distance error and others no form error, so both must be tested.
 
 ## Open-source tools
 
-- [CIL](../software/cil.md) (Apache-2.0): [centre of rotation](../glossary/c.md#centre-of-rotation) correctors (image sharpness, cross-correlation) and a laminography geometry corrector.
+- [CIL](../software/cil.md) (Apache-2.0): [centre of rotation](../glossary/c.md#centre-of-rotation) correctors (image sharpness, cross-correlation) and a [laminography](../glossary/l.md#laminography) geometry corrector.
 - [tomopy](../software/tomopy.md) (BSD-style Argonne licence with a marking clause): centre finding and alignment.
 - [tomosipo](../software/tomosipo.md) (GPL-3.0-only) and [RTK](../software/rtk.md) (Apache-2.0): geometry description layers.
 - [XCal](../software/xcal.md) (BSD-3-Clause) calibrates the spectrum, not the geometry.
@@ -117,7 +117,7 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 
 - No open code for phantom-based cone-beam calibration.
 - No readable source on estimating drift or focal-spot movement from projections.
-- Not read (paywalled or blocked): projection-only self-calibration (Patel 2009; Meng 2012); self-calibration of geometric and radiometric parameters (Wein 2011); calibration from sinogram symmetry (Cai 2017).
+- Not read (paywalled or blocked): projection-only self-calibration (Patel 2009; Meng 2012); self-calibration of geometric and radiometric parameters (Wein 2011); calibration from [sinogram](../glossary/s.md#sinogram) symmetry (Cai 2017).
 - Several sources are medical or use wood; transfer to laboratory industrial scanners is stated by the authors only for some.
 
 ## See also

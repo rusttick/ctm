@@ -40,7 +40,7 @@ The record shows four criteria in use in different communities, from bit-for-bit
 
 ## Results stability tests
 
-- A test for long-term reproducibility accepts a new result if it lies within bounds estimated from the numerical variability of the reference version itself [Chatelain et al. 2024](../../sources/n/numerical-variability-stability-tests_chatelain_2024.md).
+- A test for long-term [reproducibility](../../glossary/r.md#reproducibility) accepts a new result if it lies within bounds estimated from the numerical variability of the reference version itself [Chatelain et al. 2024](../../sources/n/numerical-variability-stability-tests_chatelain_2024.md).
   - Reference variability is sampled by random rounding of maths-library results, a form of [Monte Carlo arithmetic](../../glossary/m.md#monte-carlo-arithmetic) at full double precision, and by varying the [random seed](../../glossary/r.md#random-seed).
   - Each voxel of a test image is compared with the perturbed reference mean and standard deviation by a z-test, corrected for about a million comparisons.
   - Numerical stability is summarised as the number of significant bits per voxel; the mean ranged from 2.5 to 8.5 bits per subject in the study.
@@ -52,7 +52,7 @@ The record shows four criteria in use in different communities, from bit-for-bit
 ## Bitwise identity as a development tool
 
 - In one climate-model project, bitwise reproducibility was enforced on fixed inputs while code was developed, then relaxed once the code was stable [Pouchard et al. 2019](../../sources/w/workflow-reproducibility-extreme-scales_pouchard_2019.md).
-- A stored low-resolution run was regenerated from harvested provenance and reproduced bit for bit on the same machine.
+- A stored low-resolution run was regenerated from harvested [provenance](../../glossary/p.md#provenance) and reproduced bit for bit on the same machine.
 - A higher-resolution case showed that directory-structure information had not been captured.
 
 ## Bearing on measurement uncertainty

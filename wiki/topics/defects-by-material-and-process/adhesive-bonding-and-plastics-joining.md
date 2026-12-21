@@ -2,7 +2,7 @@
 
 # Adhesive bonding and joining of plastics
 
-Bonded joints and welded plastic joints hide their defects between the parts they join, where a void, a weak interface or a joint that touches without adhering is hard to see.
+Bonded joints and welded plastic joints hide their [defects](../../glossary/d.md#defect) between the parts they join, where a void, a weak interface or a joint that touches without adhering is hard to see.
 This page covers the one review that classifies adhesive-bond defects, the only acceptance standard found for welded thermoplastics, and a guidance sheet on mechanical joints.
 
 ## In brief
@@ -26,14 +26,14 @@ This page covers the one review that classifies adhesive-bond defects, the only 
   - bond-line thickness, with defect probability said to rise with adhesive volume;
   - surface preparation and ageing.
 - Its failure modes run from adhesive, cohesive and substrate to fibre tear, light fibre tear, stock break and mixed; it bases them on ASTM D5573, which is held by designation only.
-- The review states that there is no unified framework for defect interaction, random variability or critical defect size, and that interaction of several defects is largely unexplored.
+- The review states that there is no unified framework for defect interaction, random variability or [critical defect](../../glossary/c.md#critical-defect) size, and that interaction of several defects is largely unexplored.
 - A NASA workmanship standard for polymers on electronic assemblies requires the manufacturing documents to define bond-line thickness and the method and acceptance for voids in bonds [NASA-STD-8739.1B](../../sources/n/nasa-std-87391b-polymeric-application-electronics_nasa_2016.md).
   - It leaves the void evaluation method to those documents.
 - An ISO standard on failure patterns of bonded joints was named as a lead and not recorded.
 
 ## Joining of plastics by welding
 
-- EN 16296:2021 sets quality levels B (most stringent), C and D for imperfections in welded thermoplastic joints cooled to ambient temperature [EN 16296:2021](../../sources/e/en-16296-thermoplastic-weld-imperfections_cen_2021.md):
+- EN 16296:2021 sets quality levels B (most stringent), C and D for [imperfections](../../glossary/i.md#imperfection) in welded thermoplastic joints cooled to ambient temperature [EN 16296:2021](../../sources/e/en-16296-thermoplastic-weld-imperfections_cen_2021.md):
   - material thickness above 2.0 mm;
   - heated-tool welding, electrofusion socket welding, hot-gas welding with filler rod, extrusion welding and solvent welding of pipes;
   - the levels refer to production quality, not fitness for purpose;
@@ -69,7 +69,7 @@ This page covers the one review that classifies adhesive-bond defects, the only 
 ## Sources
 
 - [Dachev et al. 2025](../../sources/a/adhesive-bonding-mechanisms-defects-review_dachev_2025.md) — Towards Reliable Adhesive Bonding: A Comprehensive Review of Mechanisms, Defects, and Design Considerations
-- [Dvs weld imperfection guidance](../../sources/d/dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 0703:2025-03
+- [DVS weld imperfection bulletins (series)](../../sources/d/dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 0703:2025-03
 - [EN 16296:2021](../../sources/e/en-16296-thermoplastic-weld-imperfections_cen_2021.md) — EN 16296:2021 — Imperfections in thermoplastics welded joints — Quality levels
 - [NASA-STD-8739.1B](../../sources/n/nasa-std-87391b-polymeric-application-electronics_nasa_2016.md) — NASA-STD-8739.1B — Change 2
 

@@ -2,7 +2,7 @@
 
 # Generating, validating and revising certificates
 
-A machine-readable certificate must be produced from the laboratory's data, checked before anyone relies on it, carried to the user, and replaced when it is corrected.
+A [machine-readable](../../glossary/m.md#machine-readable) certificate must be produced from the laboratory's data, checked before anyone relies on it, carried to the user, and replaced when it is corrected.
 This page gathers what the research recorded on each of these steps for the [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate); signing is on [Signatures, seals and time stamps for quality documents](signatures-seals-and-time-stamps.md).
 
 ## In brief
@@ -16,7 +16,7 @@ This page gathers what the research recorded on each of these steps for the [dig
 
 ## Generating certificates
 
-- A UK national institute filled a minimal, schema-valid template from two spreadsheet workbooks, one for administrative data and one for results [Smith et al. 2024](../../sources/d/dcc-generation-use-case-study_smith_2024.md).
+- A UK national institute filled a minimal, schema-valid template from two spreadsheet workbooks, one for [administrative data](../../glossary/a.md#administrative-data) and one for results [Smith et al. 2024](../../sources/d/dcc-generation-use-case-study_smith_2024.md).
   - Software converted XML elements to nested dictionaries and back, then validated the file against the D-SI and certificate schemas.
   - Tools named: Python with the open-source openpyxl and xmlschema libraries.
   - The workbooks were filled by hand, which the authors call error-prone; signatures and security were not addressed.
@@ -41,7 +41,7 @@ Other sources add to this:
 
 - A process-monitoring demonstrator reads the schema version and location from the certificate's preamble, downloads that schema and validates against it [Brunner et al. 2026](../../sources/a/automated-traceability-process-monitoring-dcc_brunner_2026.md).
   - This checks structure and terminology only.
-- A German project's receiving software checked well-formedness, validated against the schema and verified the signature, including the accreditation symbol [Schönhals et al. 2026](../../sources/d/dcc-traceability-chain-industry-dcc2ind_schoenhals_2026.md).
+- A German project's receiving software checked well-formedness, validated against the schema and verified the signature, including the [accreditation](../../glossary/a.md#accreditation) symbol [Schönhals et al. 2026](../../sources/d/dcc-traceability-chain-industry-dcc2ind_schoenhals_2026.md).
 - In an industrial trial two schema-valid certificates failed automated import because their structures differed [Nummiluikki et al. 2023](../../sources/d/dcc-industrial-application_nummiluikki_2023.md); restricted good-practice forms answer this ([Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md)).
 - A Mexican laboratory's online validator checks the issuer against a list of signatories and that the signing certificate is valid [Medrano Montoya & González de la Cruz 2022](../../sources/d/digitalizacion-certificados-calibracion_medrano_2022.md).
 
@@ -52,7 +52,7 @@ A Chinese group stores certificates on RFID tags fixed to the instrument [Kan et
 - A reduced profile keeps administrative data and results and drops the comment, document and signature; it still validates against schema 3.2.1.
 - The XML is compressed with zlib and split across a group of 13.56 MHz tags, each segment numbered; the reader reorders, joins and decompresses.
 - Compression reduced the PTB good-practice examples by about 77–83 %, from 15–35 kB to 3.5–6.6 kB.
-- Integrity and authenticity of the tag-borne file are not addressed, because the signature is removed.
+- Integrity and [authenticity](../../glossary/a.md#authenticity) of the tag-borne file are not addressed, because the signature is removed.
 
 Tags and other [data carriers](../../glossary/d.md#data-carrier) are also discussed on [Identifiers for instruments, artefacts and documents](identifiers-for-instruments-and-documents.md).
 
@@ -68,7 +68,7 @@ Tags and other [data carriers](../../glossary/d.md#data-carrier) are also discus
 - NIST updates 150–200 reference-material certificates a year and needs links to historical versions [Dinis Camara et al. 2023](../../sources/d/digital-nist-reference-materials_diniscamara_2023.md).
 - A signature can be revoked only as a whole and only for the future, so it cannot mark one certificate as superseded [Schönhals et al. 2026](../../sources/d/dcc-traceability-chain-industry-dcc2ind_schoenhals_2026.md).
   - The project added a revision database hosted by the laboratory.
-  - For each certificate it stores the unique identifier, certificate number, issue date and a [hash](../../glossary/h.md#hash) of the customer order number.
+  - For each certificate it stores the [unique identifier](../../glossary/u.md#unique-identifier), certificate number, issue date and a [hash](../../glossary/h.md#hash) of the customer order number.
   - A revised certificate is entered as valid and the old entry marked invalid; data stay with the laboratory, with data protection given as the reason.
 - A Turkish proposal adds revisions as new ledger entries and chains each new certificate of an instrument to the hash of the previous one [Danacı & Aydemir 2024](../../sources/d/dcc-dtr-sharing-metrology-network_danaci_2024.md); see [Using certificates automatically](automated-use-of-certificates.md).
 

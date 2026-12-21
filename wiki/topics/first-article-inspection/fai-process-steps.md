@@ -2,7 +2,7 @@
 
 # Steps of a first article inspection
 
-A first article inspection runs from a plan, through making the first article under series conditions and evaluating it, to closing any nonconformances and an approval decision.
+A [first article inspection](../../glossary/f.md#first-article-inspection) runs from a plan, through making the first article under series conditions and evaluating it, to closing any nonconformances and an approval decision.
 The sequence is much the same across sectors; who reviews, who witnesses and what gate follows differ.
 
 ## In brief
@@ -43,12 +43,12 @@ The sequence is much the same across sectors; who reviews, who witnesses and wha
 - European space rules require a [manufacturing readiness review](../../glossary/p.md#production-readiness-review) before the qualification model and before the first flight-standard product of each batch [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md).
   - It reviews differences from the qualification model, documentation, process verification, risks, calibrated measuring equipment, cleanliness, temperature and humidity.
 - NASA's production readiness review criteria include critical process controls, [government mandatory inspection points](../../glossary/m.md#mandatory-inspection-point) with schedules, and an agreed [acceptance data package](../../glossary/e.md#end-item-data-package) [NPR 8735.2C](../../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md).
-  - Success means sufficient controls against latent defects, data systems that capture the conditions of the run, and traceability to material lots and process conditions.
+  - Success means sufficient controls against latent [defects](../../glossary/d.md#defect), data systems that capture the conditions of the run, and traceability to material lots and process conditions.
 - NASA's additive-manufacturing standard has a readiness review before the first deliverable part [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md).
 - A thesis compares US defence readiness reviews and readiness levels with automotive approval [Ireland 2017](../../sources/a/alternative-ppap-weapon-systems-readiness_ireland_2017.md).
   - It states that the defence customer accepts supply-chain parts mainly through functional qualification, adding FAI case by case through contract terms.
-- Russian civil aviation runs four stages: agree the FAI plan, review supplier readiness, make a pilot [lot](../../glossary/l.md#lot), carry out the inspection [Благих 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md).
-- A Japanese supplier model holds quality-assurance meetings 0 to 3, from concept to release from [early-stage control](../../glossary/e.md#early-stage-control) [高梨 千賀子 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md).
+- Russian civil aviation runs four stages: agree the FAI plan, review supplier readiness, make a pilot [lot](../../glossary/l.md#lot), carry out the inspection [Blagikh 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md).
+- A Japanese supplier model holds quality-assurance meetings 0 to 3, from concept to release from [early-stage control](../../glossary/e.md#early-stage-control) [Takanashi 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md).
 
 ## Making the first article
 
@@ -92,10 +92,10 @@ The sequence is much the same across sectors; who reviews, who witnesses and wha
 - A defence prime requires its approval of the FAI report before shipment [Lockheed Martin Missiles and Fire Control 2026](../../sources/m/mfc-quality-fai-guidebook_lockheed_2024.md).
 - US procurement decides by approval, conditional approval with required actions, or disapproval with reasons [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md).
   - Production before approval is at the contractor's risk.
-- Russian civil aviation ends with an FAI act approved by the customer and a statement of readiness for series production [Благих 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md).
-- Automotive approval states are full, interim with a corrective-action plan, and rejected [Ибрагимов et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md); one buyer colours them green and yellow [Bartík 2021](../../sources/p/ppap-process-improvement-automotive_bartik_2021.md).
+- Russian civil aviation ends with an FAI act approved by the customer and a statement of readiness for series production [Blagikh 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md).
+- Automotive approval states are full, interim with a corrective-action plan, and rejected [Ibragimov et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md); one buyer colours them green and yellow [Bartík 2021](../../sources/p/ppap-process-improvement-automotive_bartik_2021.md).
 - A German buyer releases, releases with conditions, or rejects; release does not relieve the supplier of responsibility [Endress+Hauser Sicherheitstechnik 2016](../../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md).
-- A Japanese rail plant evaluates first-delivered parts with all relevant departments present and makes a final pass or fail decision [蓮沼 美宣 2004](../../sources/r/rolling-stock-manufacturing-reliability_hasunuma_2004.md).
+- A Japanese rail plant evaluates first-delivered parts with all relevant departments present and makes a final pass or fail decision [Hasunuma 2004](../../sources/r/rolling-stock-manufacturing-reliability_hasunuma_2004.md).
 - Commission rulings on first production units are on [National first article regimes](fai-national-regimes.md).
 
 ## Gaps and open questions
@@ -115,13 +115,16 @@ The sequence is much the same across sectors; who reviews, who witnesses and wha
 - [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md) — Implementación de APQP para el control y validación dimensional de componentes tipo BUSBAR en la industria automotriz
 - [Astemo Americas 2026](../../sources/s/supplier-development-manual-section-02_astemo_2026.md) — Quality Assurance Supplier Manual, Section 2 — Supplier Development (Issue 27, 2026-01-11)
 - [Bartík 2021](../../sources/p/ppap-process-improvement-automotive_bartik_2021.md) — Zefektivnění procesu PPAP v automotive společnosti
+- [Blagikh 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md) — Порядок проведения контроля первого изделия
 - [Charbauski 2020](../../sources/c/casting-sampling-process_charbauski_2020.md) — The Sampling Process
 - [Chen & Zhang 2026](../../sources/s/supplier-quality-fai-management_chen_2026.md) — Jiyu FAI guanli de gongyingshang zhiliang youhua celüe yanjiu [Research on Supplier Quality Optimization Strategy Based on FAI Management]
 - [Defense Logistics Agency 2024](../../sources/d/dlad-subpart-9-3-first-article_dla_2024.md) — Defense Logistics Acquisition Directive (DLAD), Subpart 9.3 — First Article Testing and Approval (change 2024-0906, effective 2024-09-06), incl
 - [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md) — ECSS-Q-ST-20C — Space product assurance — Quality assurance. Noordwijk: ESA Requirements and Standards Division for ECSS. 68 pp.
 - [EN 9103:2023](../../sources/e/en-9103-key-characteristics-variation_asdstan_2023.md) — EN 9103:2023 — Aerospace series — Quality management systems — Variation management of key characteristics
 - [Endress+Hauser Sicherheitstechnik 2016](../../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md) — Leitfaden für Erstbemusterungen EHS (supplier guideline, 3 pp., PDF created 2016-01-13)
-- [Far subpart 9 3 first article (2026)](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
+- [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
+- [Hasunuma 2004](../../sources/r/rolling-stock-manufacturing-reliability_hasunuma_2004.md) — JR東日本新津車両製作所の車両製造と信頼性の取組み (特集 製造現場における信頼性)
+- [Ibragimov et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md) — Процедура одобрения производственных деталей (PPAP) в автомобильной промышленности
 - [Ireland 2017](../../sources/a/alternative-ppap-weapon-systems-readiness_ireland_2017.md) — Selection of an Alternative Production Part Approval Process to Improve Weapon Systems Production Readiness
 - [Liakh et al. 2025](../../sources/i/improving-fai-electronics-production_liakh_2025.md) — Analitychni pidkhody do vdoskonalennia First Article Inspection u vyrobnytstvi [Analytical approaches to improving First Article Inspection in production]
 - [Lockheed Martin Missiles and Fire Control 2026](../../sources/m/mfc-quality-fai-guidebook_lockheed_2024.md) — MFC Supplier First Article Inspection Guidebook
@@ -132,12 +135,9 @@ The sequence is much the same across sectors; who reviews, who witnesses and wha
 - [Rusu et al. 2019](../../sources/f/fai-in-production-activity_rusu_2019.md) — FAI First Article Inspection in production activity
 - [Sandia National Laboratories & Kansas City… 2018](../../sources/m/model-authorized-product-realization_snl_2018.md) — Model Authorized Product Realization (MAP-R) Analysis
 - [Society of Japanese Aerospace Companies (SJAC) 2023](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md) — SJAC 9102C Kōkū uchū — shokai seihin kensa yōkyū jikō [Aerospace — First article inspection requirements], public-comment draft V3.1
+- [Takanashi 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md) — 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―. 赤門マネジメント・レビュー 15(6):309–330
 - [Textron Systems 2018](../../sources/s/supplier-fai-instruction-qa-sp52_textron_2018.md) — Supplier First Article Inspection Instruction, QA-SP52 Rev
 - [Witkin 1976](../../sources/t/transit-vehicle-qa-program-guidelines_witkin_1976.md) — Quality Assurance Program Guidelines for Application to and Use by Manufacturers of Rail/Guideway Vehicles, Buses, Automatic Train Control Systems, and Their Major …
-- [Благих 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md) — Порядок проведения контроля первого изделия
-- [Ибрагимов et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md) — Процедура одобрения производственных деталей (PPAP) в автомобильной промышленности
-- [蓮沼 美宣 2004](../../sources/r/rolling-stock-manufacturing-reliability_hasunuma_2004.md) — JR東日本新津車両製作所の車両製造と信頼性の取組み (特集 製造現場における信頼性)
-- [高梨 千賀子 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md) — 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―. 赤門マネジメント・レビュー 15(6):309–330
 
 ## Built from
 

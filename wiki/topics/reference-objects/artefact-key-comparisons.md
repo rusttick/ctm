@@ -2,7 +2,7 @@
 
 # Key comparisons of plate and step-gauge artefacts
 
-Before CT, national metrology institutes had long calibrated ball plates, hole plates and step gauges for coordinate measuring machines, and compared their results in formal key comparisons.
+Before CT, national metrology institutes had long calibrated [ball plates](../../glossary/b.md#ball-plate), [hole plates](../../glossary/h.md#hole-plate) and [step gauges](../../glossary/s.md#step-gauge) for [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine), and compared their results in formal key comparisons.
 Those comparison reports document how such artefacts are specified, handled, shipped and checked for stability, practice that CT artefacts inherit.
 
 ## In brief
@@ -22,7 +22,7 @@ Those comparison reports document how such artefacts are specified, handled, shi
 - The ball plate is a 620 mm steel frame with 5 × 5 ceramic balls of Ø22 mm at 133 mm pitch; expansion (11.5 ± 1.0)e-6 /K.
 - The hole plate is 600 mm of zero-expansion [glass ceramic](../../glossary/g.md#glass-ceramic) with ceramic rings, 44 holes of Ø20 mm at 50 mm pitch; expansion (0 ± 0.5)e-6 /K.
 - Measurements were at (20 ± 0.3) °C, corrected with the expansion coefficient supplied by the pilot.
-- The comparison used 2D coordinates of the features as measurand, beside distances from ball 1 used in the world-wide comparison.
+- The comparison used 2D coordinates of the features as [measurand](../../glossary/m.md#measurand), beside distances from ball 1 used in the world-wide comparison.
 
 ### Ball plate in Europe
 

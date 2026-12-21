@@ -12,14 +12,14 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 - A European metrology project works towards traceable multi-scale gauges, automated evaluation and a draft ISO 15708-5.
 - Line-pair gauges and disc (edge) methods give different resolution values; part of the gap is the square-wave versus sine-wave response.
 - The usual resolution chart is a 2D object; 3D line-pair objects have been made by micro-manufacturing.
-- Chinese standards add density-resolution phantoms and a maximum detectable steel thickness.
+- Chinese standards add density-resolution [phantoms](../../glossary/p.md#phantom) and a maximum detectable steel thickness.
 
 ## Which indicator for which task
 
 - A Japanese tutorial matches indicators to applications (visualisation, NDT, geometry measurement) [Matsuzaki 2022](../../sources/x/xct-measurement-performance_matsuzaki_2022.md):
   - penetration ability, set by [tube voltage](../../glossary/t.md#tube-voltage): about 130 kV for resins, about 225 kV for aluminium and small steel parts, up to megavolts for large steel;
   - measurement time, [spatial resolution](../../glossary/s.md#spatial-resolution), contrast ([density](../../glossary/d.md#density-resolution)) resolution, [structural resolution](../../glossary/s.md#structural-resolution) and length-measurement capability.
-- It shows test objects from the Japanese national metrology institute (AIST): cylinders of six materials (1.00–3.00 g/cm³) in solutions of varied density for contrast, and a comb of metal plates at varied gaps for structural resolution.
+- It shows test objects from the Japanese [national metrology institute](../../glossary/n.md#national-metrology-institute) (AIST): cylinders of six materials (1.00–3.00 g/cm³) in solutions of varied density for contrast, and a comb of metal plates at varied gaps for structural resolution.
   - Example: an aluminium cylinder (2.7 g/cm³) was hard to tell apart in a 2.5 g/cm³ solution.
 - A 2012 review lists system capabilities as spatial resolution, noise and artefacts, and contrasts detectability with resolution after ISO 15708-1 [Sun et al. 2012](../../sources/o/overview-industrial-xct-npl-eng32_sun_2012.md).
   - It describes the MTF from an edge (edge response, line spread, Fourier transform) and a sphere-based method.
@@ -35,7 +35,7 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 - First ceramic disc indicators were made of alumina by vat photopolymerisation (32 mm and 50 mm discs, holes of 32–200 µm) and scanned:
   - 50 mm disc, 44.6 µm voxels: MTF10 % 8.24 and 7.85 lp/mm, image resolution 60.7 and 63.7 µm, DDS_limit 80.3 and 84.7 µm, for two [beam hardening](../../glossary/b.md#beam-hardening) corrections;
   - 32 mm disc, 8.6 µm voxels: MTF10 % 26.89 lp/mm, image resolution 18.6 µm, DDS_limit 24.9 µm.
-- Image quality depended slightly on the correction, and DDS scaled with voxel size. The printed holes were rectangular, so the visual DDS was not yet representative.
+- Image quality depended slightly on the correction, and DDS scaled with [voxel size](../../glossary/v.md#voxel-size). The printed holes were rectangular, so the visual DDS was not yet representative.
 - Stated limits: preliminary; the uncertainty of the measures was not evaluated; dimensional accuracy was not addressed.
 - ISO 15708 lacks CDF, CDD and DDS, the paper states; ASTM E3505-25 covers detail detection sensitivity by its title ([NDT standards for CT systems](ndt-ct-standards.md)).
 - A Russian review states that Russia has no normative base for choosing CT parameters or assessing result quality, and reviews a US disc-based method from the literature [Krupnina et al. 2023](../../sources/x/xct-information-value-metallic-products_krupnina_2023.md):
@@ -46,15 +46,15 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 
 - A European metrology project (2024–2027, coordinated in Croatia, with seven metrology institutes) aims to replace operator-judged checks with traceable gauges and automated evaluation [SensMonCT II consortium 2026](../../sources/s/sensmonct2-publishable-summary_euramet_2026.md).
   - Today's checks use [representative quality indicators](../../glossary/i.md#image-quality-indicator) (RQIs), inspected before and after each shift; the project cites ASTM E1817 for them, held by designation only.
-  - Multi-scale gauges carry structures of 2–200 µm on bodies of 1.44–50 mm, made by machining, additive manufacturing, laser drilling and X-ray lithography.
+  - Multi-scale gauges carry structures of 2–200 µm on bodies of 1.44–50 mm, made by machining, [additive manufacturing](../../glossary/a.md#additive-manufacturing), laser drilling and X-ray lithography.
   - Holes of at least 63 µm are calibrated by tactile CMM; optical, atomic-force and electron microscopy are being evaluated for smaller ones.
-  - Evaluation combines spatial-frequency analysis of contrast and MTF with [detective quantum efficiency](../../glossary/d.md#detective-quantum-efficiency) theory; free reference software and an image data bank are planned.
-- In a virtual round robin on simulated data, the automated software reliably found the minimum detectable flaw size, as stated; the physical round robin and uncertainty budgets are pending.
+  - Evaluation combines spatial-frequency analysis of contrast and MTF with [detective quantum efficiency](../../glossary/d.md#detective-quantum-efficiency) theory; free [reference software](../../glossary/r.md#reference-software) and an image data bank are planned.
+- In a virtual round robin on simulated data, the automated software reliably found the minimum detectable flaw size, as stated; the physical round robin and [uncertainty budgets](../../glossary/u.md#uncertainty-budget) are pending.
 - The project links to earlier European projects on dimensional CT and on [focal-spot](../../glossary/f.md#focal-spot) size.
 
 ## Line pairs and discs
 
-- Two acceptance tests of spatial resolution are used in China [Guo et al. 2015](../../sources/c/ct-spatial-resolution-two-methods_guo_2015.md):
+- Two [acceptance tests](../../glossary/a.md#acceptance-test) of spatial resolution are used in China [Guo et al. 2015](../../sources/c/ct-spatial-resolution-two-methods_guo_2015.md):
   - a [line-pair gauge](../../glossary/l.md#line-pair-structure) method (GJB 5312, GB/T 29069), giving the modulation of each line-pair group;
   - a disc (edge) method, edge response to [point spread function](../../glossary/p.md#point-spread-function) to MTF, which the authors relate to ASTM E1695 and implemented in their own software.
 - Both were applied with the same settings on a 450 kV system and two 6 MV [linear accelerator](../../glossary/l.md#linear-accelerator) systems.
@@ -65,7 +65,7 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 ## Resolution charts and 3D objects
 
 - The common check is the [JIMA chart](../../glossary/j.md#jima-chart) (JIMA-C006-R:2006), a plate with line-pair sets of 0.4–15 µm [Zwanenburg et al. 2026](../../sources/x/xct-spatial-resolution-verification-objects_zwanenburg_2026.md):
-  - it is a 2D radiographic method that does not carry over directly to the reconstructed volume;
+  - it is a 2D radiographic method that does not carry over directly to the [reconstructed volume](../../glossary/r.md#reconstructed-volume);
   - the "three voxels" rule of thumb for resolution depends on scan quality.
 - 3D line-pair objects were made as plasma-etched intrusions (pore-like) and as printed walls on a disc:
   - stable metal and polymer walls down to 5 µm (50 µm high); polymer walls stable up to aspect ratios of about 1:5 to 1:10, as stated;
@@ -75,10 +75,10 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 
 ## Density resolution and penetration
 
-- ISO 15708-4 includes a density-resolution method with high- and low-energy reference objects [ISO 15708-4:2025](../../sources/i/iso-15708-4-qualification-preview_iso_2025.md).
+- ISO 15708-4 includes a density-resolution method with high- and low-energy [reference objects](../../glossary/r.md#reference-object) [ISO 15708-4:2025](../../sources/i/iso-15708-4-qualification-preview_iso_2025.md).
 - Chinese phantoms exist for spatial resolution (GB/T 35391) and density resolution (GB/T 35386), with a density measurement method (GB/T 35839) [GB/T industrial CT series (2012–2018)](../../sources/g/gb-t-industrial-ct-series_sac_2012.md).
 - GB/T 37158 takes the outer diameter of a phantom disc at a defined threshold as the [maximum detectable steel thickness](../../glossary/m.md#maximum-detectable-steel-thickness); GB/T 37122 gives the phantom [GB/T CT standards (2011–2021)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md).
-- A Chinese accreditation paper lists check methods per parameter [Ni et al. 2021](../../sources/i/industrial-ct-laboratory-accreditation-cnas_ni_2021.md):
+- A Chinese [accreditation](../../glossary/a.md#accreditation) paper lists check methods per parameter [Ni et al. 2021](../../sources/i/industrial-ct-laboratory-accreditation-cnas_ni_2021.md):
   - disc MTF and line-pair gauges for resolution; density difference; steel-equivalent thickness;
   - slice thickness; image scale with calibrated sphere dumbbells; and focal spot.
 
@@ -98,7 +98,7 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 
 ## Sources
 
-- [GB t CT standards ISO adoptions supplement (2021)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
+- [Chinese CT standards, supplement (series)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
 - [Guo et al. 2015](../../sources/c/ct-spatial-resolution-two-methods_guo_2015.md) — 工业CT系统空间分辨率两种测试方法分析与评价 [Analysis and evaluation of two assessment techniques for ICT scanner spatial resolution measurement]
 - [ISO 15708-4:2025](../../sources/i/iso-15708-4-qualification-preview_iso_2025.md) — ISO 15708-4:2025 — Non-destructive testing — Radiation methods for computed tomography — Part 4: Qualification
 - [Krupnina et al. 2023](../../sources/x/xct-information-value-metallic-products_krupnina_2023.md) — Информативность результатов контроля изделий из металлических материалов методом рентгеновской компьютерной томографии [Information value of the results of examining …

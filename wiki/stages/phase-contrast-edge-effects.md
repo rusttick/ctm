@@ -2,8 +2,8 @@
 
 # Phase-contrast edge effects
 
-With a small X-ray focal spot, rays bend slightly at material edges, and the projections show bright and dark fringes along each edge.
-The fringes carry through reconstruction into the volume, right where surface determination looks for the edge.
+With a small X-ray [focal spot](../glossary/f.md#focal-spot), rays bend slightly at material edges, and the [projections](../glossary/p.md#projection) show bright and dark fringes along each edge.
+The fringes carry through reconstruction into the volume, right where [surface determination](../glossary/s.md#surface-determination) looks for the edge.
 
 ## In brief
 
@@ -18,11 +18,11 @@ The fringes carry through reconstruction into the volume, right where surface de
 - In micro-CT with a microfocus source, refraction adds edge-enhancement fringes to the transmission images; the reconstruction then shows edge artefacts
   [Boone et al. 2012](../sources/s/single-image-phase-retrieval-comparison_boone_2012.md).
 - Edge enhancement from propagation was also noted in attenuation micro-CT of a polymer block with titanium pins [Glinz et al. 2022](../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md).
-- The same study compared grating-interferometer phase-contrast CT: it showed the least streaking without correction, at lower spatial resolution.
+- The same study compared grating-interferometer phase-contrast CT: it showed the least streaking without correction, at lower [spatial resolution](../glossary/s.md#spatial-resolution).
 
 ## Single-distance phase retrieval
 
-- Two methods were compared on simulated data and on laboratory scans at peak tube voltages of 50, 90 and 120 kVp [Boone et al. 2012](../sources/s/single-image-phase-retrieval-comparison_boone_2012.md).
+- Two methods were compared on simulated data and on laboratory scans at peak [tube voltages](../glossary/t.md#tube-voltage) of 50, 90 and 120 kVp [Boone et al. 2012](../sources/s/single-image-phase-retrieval-comparison_boone_2012.md).
   - The modified Bronnikov algorithm assumes a pure-phase object.
   - Simultaneous phase-and-amplitude retrieval (SPAR, a Paganin-type method) assumes a homogeneous object.
 - The mean detected photon energy changes the attenuation of the sample and with it the retrieval parameter.
@@ -40,7 +40,7 @@ The fringes carry through reconstruction into the volume, right where surface de
 - No source quantifies the surface-position shift caused by propagation-based phase effects for a given source size, magnification and material.
 - No source describes how threshold or gradient surface methods respond to the fringes.
 - Staude et al. 2014 was seen as an abstract only. It states that single-distance retrieval reduces the edge enhancement
-  and raises the signal-to-noise ratio enough for dimensional measurement of small, weakly absorbing parts.
+  and raises the [signal-to-noise ratio](../glossary/s.md#signal-to-noise-ratio) enough for dimensional measurement of small, weakly absorbing parts.
 - Not read (blocked): Zaprazny 2013 on laboratory projection processing; Malecek 2025 on localised retrieval for multi-material samples; Lioliou 2026 (preprint).
 
 ## See also

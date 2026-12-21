@@ -11,7 +11,7 @@ This page lists the causes the record names, what controlling them cost, why GPU
 - Measured training runs show that implementation noise alone, from the order of floating-point accumulation on GPUs, is substantial.
 - Deterministic training cost up to 746 %, 241 % and 196 % extra run time on three GPU architectures.
 - A deterministic GPU implementation gives a different deterministic result on another GPU model.
-- Faithful emulation of a recent GPU is described as infeasible, which makes GPU results hard to preserve.
+- Faithful [emulation](../../glossary/e.md#emulation) of a recent GPU is described as infeasible, which makes GPU results hard to preserve.
 - Several recorded reconstruction and learning tools for CT state GPU- or version-dependent results.
 
 ## Sources of irreproducibility
@@ -59,14 +59,14 @@ This page lists the causes the record names, what controlling them cost, why GPU
 
 - Numerical results that depend on the GPU are noted for [ASTRA Toolbox](../../software/astra-toolbox.md) (GPL-3.0), [TIGRE](../../software/tigre.md) (BSD-3-Clause), [RTK](../../software/rtk.md) (Apache-2.0, CUDA build) and [LEAP](../../software/leap.md) (MIT).
 - The same is noted for the learning tools [msdnet](../../software/msdnet.md) (MIT), [nnU-Net](../../software/nnu-net.md) (Apache-2.0) and [noise2inverse](../../software/noise2inverse.md) (GPL-3.0).
-- The noise2inverse README warns that a different ASTRA version changes pixel intensities.
+- The [noise2inverse](../../glossary/n.md#noise2inverse) README warns that a different ASTRA version changes pixel intensities.
 - The reconstruction view is on [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md); learned stages are on [Learned segmentation](../../stages/learned-segmentation.md) and [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md).
 
 ## Gaps and open questions
 
 - GPU determinism at the hardware level (deterministic atomic operations, 2020) was not read.
 - The cited studies on deterministic GPU implementations across models and on variance in deep-learning training were not read.
-- No source measures non-determinism of learned CT segmentation or defect detection.
+- No source measures [non-determinism](../../glossary/n.md#non-determinism) of learned CT [segmentation](../../glossary/s.md#segmentation) or [defect](../../glossary/d.md#defect) detection.
 - Whether GPU-dependent variation should be pinned, removed or bounded is open; see [Accepting a re-run](accepting-a-re-run.md).
 
 ## See also

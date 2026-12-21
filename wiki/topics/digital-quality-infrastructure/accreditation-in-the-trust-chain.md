@@ -2,7 +2,7 @@
 
 # Accreditation in the trust chain
 
-On paper, an [accreditation](../../glossary/a.md#accreditation) mark printed on a certificate tells the reader that the issuer is an accredited body; a machine-readable certificate needs a mark that software can check.
+On paper, an [accreditation](../../glossary/a.md#accreditation) mark printed on a certificate tells the reader that the issuer is an accredited body; a [machine-readable](../../glossary/m.md#machine-readable) certificate needs a mark that software can check.
 Germany's accreditation body has issued such a mark since 2024, inside the seal certificate itself, and this page describes it, how receivers check it and what it cannot show.
 
 ## In brief
@@ -25,7 +25,7 @@ The accreditation body DAkkS describes the symbol on two web pages [Deutsche Akk
   - a statement that the holder is an accredited [conformity assessment](../../glossary/c.md#conformity-assessment) body, with the ISO/IEC 17000:2020 definition of attestation;
   - a restriction of the seal to such attestations, and an object identifier that marks the seal as the digital accreditation symbol.
 - The identifier is given as 1.3.6.1.4.1.59749.1; one answer in the FAQ prints it as 3.6.1.4.1.59749.1.
-- Testing and calibration laboratories, inspection bodies and certification bodies may seal reports, calibration certificates, inspection reports and certificates.
+- Testing and calibration laboratories, inspection bodies and certification bodies may seal reports, [calibration certificates](../../glossary/c.md#calibration-certificate), [inspection reports](../../glossary/i.md#inspection-report) and certificates.
   - Formats may be PDF or XML; the only stated technical requirement is the matching signature standard, such as XAdES for XML.
   - Flexible-scope lists can be sealed too.
 - A sealed eAttestation can replace a paper original; a grace period for non-critical findings ran to the end of 2025.
@@ -46,7 +46,7 @@ The trust service practice statement defines the policy for these seals and a fi
 - For sealed eAttestations the reference time is the moment of sealing.
 - Section 10 shows how the accreditation number is encoded in the certificate's subject serial number:
   - body short name, country code, an activity code, customer number, procedure number and digits specific to the accreditation body;
-  - activity codes include K0 for a calibration laboratory, PL for a testing laboratory, IS for an inspection body, RM for a reference-material producer and ZE for product certification.
+  - activity codes include K0 for a calibration laboratory, PL for a testing laboratory, IS for an [inspection body](../../glossary/i.md#inspection-body), RM for a reference-material producer and ZE for product certification.
 - The scope itself is looked up in the public database of accredited bodies; it is not in the seal.
 
 ## What the seal shows and what it does not

@@ -2,16 +2,16 @@
 
 # Good-practice certificates and the refType vocabulary
 
-The general certificate schema allows the same calibration to be written in many ways, so software from one laboratory may not understand a certificate from another.
+The general certificate [schema](../../glossary/s.md#schema) allows the same calibration to be written in many ways, so software from one laboratory may not understand a certificate from another.
 German expert reports therefore fix a restricted "good practice" form for each kind of calibration, and tag each value with a term from a shared vocabulary, the [refType](../../glossary/r.md#reftype).
 
 ## In brief
 
-- A first expert report harmonises the administrative core of all machine-readable certificates of the ISO/IEC 17000 family.
-- [Good-practice certificates](../../glossary/g.md#good-practice-certificate) exist for gauge blocks, standard resistors, temperature and humidity, and pressure and vacuum.
+- A first expert report harmonises the administrative core of all [machine-readable](../../glossary/m.md#machine-readable) certificates of the ISO/IEC 17000 family.
+- [Good-practice certificates](../../glossary/g.md#good-practice-certificate) exist for [gauge blocks](../../glossary/g.md#gauge-block), standard resistors, temperature and humidity, and pressure and vacuum.
 - Meaning is carried by refType attributes from a live [controlled vocabulary](../../glossary/c.md#controlled-vocabulary) of 459 terms; id and refId attributes link parts of the file.
-- The length part of the vocabulary covers gauge blocks only: no terms for form, position, coordinate or CT measurands were found.
-- Two papers on dimensional certificates for coordinate metrology and a CMM hole plate were blocked and not read.
+- The length part of the vocabulary covers gauge blocks only: no terms for form, position, coordinate or CT [measurands](../../glossary/m.md#measurand) were found.
+- Two papers on dimensional certificates for coordinate metrology and a CMM [hole plate](../../glossary/h.md#hole-plate) were blocked and not read.
 - A general-conventions report that all later reports cite was not found and is probably unpublished.
 
 ## Why a restricted form is needed
@@ -23,19 +23,19 @@ German expert reports therefore fix a restricted "good practice" form for each k
 
 ## A common administrative core
 
-- The first report of the German calibration service's series fixes administrative data shared by all certificate types of the ISO/IEC 17000 family [DKD-E 0-2](../../sources/m/machine-readable-certificates-iso17000_krah_2024.md).
-  - It covers calibration and test reports, reference-material certificates, proficiency-test reports, product-certification certificates and EU-type examination certificates.
+- The first report of the German calibration service's series fixes [administrative data](../../glossary/a.md#administrative-data) shared by all certificate types of the ISO/IEC 17000 family [DKD-E 0-2](../../sources/m/machine-readable-certificates-iso17000_krah_2024.md).
+  - It covers calibration and [test reports](../../glossary/t.md#test-report), reference-material certificates, proficiency-test reports, product-certification certificates and EU-type examination certificates.
   - For each term it gives a description, the clauses in each standard, and a cardinality: 1 for "shall", 0..1 for "should".
 - The results part is not harmonised there, because the standards differ more in meaning.
 - The report notes that refTypes do not yet exist for the other certificate types.
-- An asset administration shell submodel reuses the same core idea for quality documents [IDTA 02065-1](../../sources/i/idta-02065-digital-quality-documents_idta_2026.md); see [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md).
+- An [asset administration shell](../../glossary/a.md#asset-administration-shell) [submodel](../../glossary/s.md#submodel) reuses the same core idea for quality documents [IDTA 02065-1](../../sources/i/idta-02065-digital-quality-documents_idta_2026.md); see [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md).
 - A report on general conventions, including conformity statements, is cited by all 2026 reports but was not found.
 
 ## refType, id and refId
 
-- refType attributes carry shared meaning; id and refId attributes create links that the XML tree cannot express [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md).
+- refType attributes carry shared meaning; id and refId attributes create links that the XML tree cannot [express](../../glossary/e.md#express) [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md).
   - Results point to the calibrated item: a single gauge block, or a set through sub-items.
-  - Results point to statements, such as "traceable to the SI" or "within the laboratory's [CMC](../../glossary/c.md#calibration-and-measurement-capability)", through metadata that are true or false.
+  - Results point to statements, such as "traceable to the SI" or "within the laboratory's [CMC](../../glossary/c.md#calibration-and-measurement-capability)", through [metadata](../../glossary/m.md#metadata) that are true or false.
 - The resistor report restates the roles: id and refId make internal links only, with no harmonised names; refTypes carry shared semantics [DKD-E 1-1](../../sources/d/dcc-standard-resistors-dkd-e-1-1_schuur_2026.md).
   - One element may carry several refTypes, separated by spaces.
   - Reading rule "local before global": a statement attached to one result overrides a certificate-wide one.
@@ -59,7 +59,7 @@ The shared vocabulary is kept by the German calibration service in a thesaurus t
 
 The first dimensional guide builds on schema 3.3.0 and D-SI 2.2.1 [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md):
 
-- Results are [D-SI](../../glossary/d.md#d-si) values in metres with expanded uncertainty, coverage factor and a coverage probability of about 95 % (k = 2).
+- Results are [D-SI](../../glossary/d.md#d-si) values in metres with expanded uncertainty, [coverage factor](../../glossary/c.md#coverage-factor) and a coverage probability of about 95 % (k = 2).
 - The accuracy class of ISO 3650 is a character list with a pass or fail element and the governing standard; the class of a set is a separate result.
 - Methods refer to the guideline VDI/VDE/DGQ 2618-3.1.
 - Reference standards and their own certificates are listed under measuring equipment.
@@ -81,7 +81,7 @@ The guide covers resistance thermometers, thermocouples and humidity instruments
 - A unit alone does not identify a quantity when several scales share it, so a refType names the scale (ITS-90, PLTS-2000 or thermodynamic temperature).
   - The aim is that values stay machine-interpretable after a future scale; the humidity definition must be named in the same way.
 - Each value may carry a machine-readable [time stamp](../../glossary/t.md#time-stamp); revision 1 adds a way to state the order of measurements without time stamps.
-- Interpolation functions and their coefficients have no machine-interpretable form yet.
+- [Interpolation](../../glossary/i.md#interpolation) functions and their coefficients have no machine-interpretable form yet.
 - A project that ran one humidity certificate from PTB through a laboratory to industry built its template on this guide [Schönhals et al. 2026](../../sources/d/dcc-traceability-chain-industry-dcc2ind_schoenhals_2026.md).
   - Harmonisation through the committees took longer than planned, and the PTB certificate was issued about three months late.
 
@@ -96,8 +96,8 @@ The guide covers resistance thermometers, thermocouples and humidity instruments
 
 - A PTB paper on DCC content for coordinate-metrology calibrations (CMMs and dimensional artefacts) was blocked and not read [Janzen & Heißelmann 2024](../../sources/d/dcc-coordinate-metrology_janzen_2024.md).
 - A paper on a calibrated hole plate, used to parameterise CMM errors and archived in DCC format, was blocked and not read [Lin & Hsieh 2023](../../sources/c/cmm-hole-plate-dcc_lin_2023.md).
-  - Hole plates are also used as CT reference objects; see [Hole plates, calotte standards and step gauges](../reference-objects/hole-plates-and-step-gauges.md).
-- The BIPM unit knowledge graphs classify calibration services of the length field, including CMMs, CMM artefacts, form and complex geometry [SI Reference Point (BIPM)](../../sources/s/si-reference-point_bipm_2026.md).
+  - Hole plates are also used as CT [reference objects](../../glossary/r.md#reference-object); see [Hole plates, calotte standards and step gauges](../reference-objects/hole-plates-and-step-gauges.md).
+- The BIPM unit [knowledge graphs](../../glossary/k.md#knowledge-graph) classify calibration services of the length field, including CMMs, CMM artefacts, form and complex geometry [SI Reference Point (BIPM)](../../sources/s/si-reference-point_bipm_2026.md).
   - These are service categories, not refTypes for results.
 
 ## Gaps and open questions

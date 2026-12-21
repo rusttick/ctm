@@ -9,16 +9,16 @@ Previous: [stage P (data quality and limits)](P-data-quality.md) · Next: [stage
 
 ## In brief
 
-- Experimental routes scan calibrated parts or artefacts; they cover the whole chain at once but need real references and data from a reconstructed volume onward.
-- Simulation routes sample the scanner's uncertain inputs and repeat the scan or the reconstruction; they need projections and the uncertainty of the geometry.
-- Analytical propagation carries a point-cloud [covariance](../glossary/c.md#covariance) into fitted features; its models were built for coordinate measuring machines.
-- Learned stages have their own methods: ensembles, Monte Carlo dropout, conformal prediction; none carries input uncertainty through the network.
+- Experimental routes scan calibrated parts or artefacts; they cover the whole chain at once but need real references and data from a [reconstructed volume](../glossary/r.md#reconstructed-volume) onward.
+- Simulation routes sample the scanner's uncertain inputs and repeat the scan or the reconstruction; they need [projections](../glossary/p.md#projection) and the uncertainty of the geometry.
+- Analytical propagation carries a point-cloud [covariance](../glossary/c.md#covariance) into fitted features; its models were built for [coordinate measuring machines](../glossary/c.md#coordinate-measuring-machine).
+- Learned stages have their own methods: ensembles, [Monte Carlo dropout](../glossary/m.md#monte-carlo-dropout), [conformal prediction](../glossary/c.md#conformal-prediction); none carries input uncertainty through the network.
 - For decisions over many correlated characteristics the record holds one Bayesian treatment from chemistry and one CT method that estimates risks instead of an uncertainty.
 - No source carries one uncertainty representation through the whole CT chain.
 
 ## Frameworks as applied to CT
 
-- The [GUM](../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) sets the measurement model, [Type A](../glossary/t.md#type-a-evaluation) and [Type B](../glossary/t.md#type-b-evaluation) evaluation, the [law of propagation of uncertainty](../glossary/l.md#law-of-propagation-of-uncertainty) and the [expanded uncertainty](../glossary/s.md#standard-uncertainty) [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md).
+- The [GUM](../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) sets the [measurement model](../glossary/m.md#measurement-model), [Type A](../glossary/t.md#type-a-evaluation) and [Type B](../glossary/t.md#type-b-evaluation) evaluation, the [law of propagation of uncertainty](../glossary/l.md#law-of-propagation-of-uncertainty) and the [expanded uncertainty](../glossary/s.md#standard-uncertainty) [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md).
 - Its supplements propagate whole distributions by the [Monte Carlo method](../glossary/m.md#monte-carlo-method) [GUM Supplement 1 (JCGM 101)](../sources/g/gum-supplement1-monte-carlo_jcgm_2008.md) and handle several outputs [GUM Supplement 2 (JCGM 102)](../sources/g/gum-supplement2-multivariate_jcgm_2011.md).
 - [Task-specific uncertainty](../glossary/t.md#task-specific-uncertainty) routes written for coordinate measuring machines are carried over to CT:
   - calibrated workpieces [ISO 15530-3:2011](../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md), and its CT version [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md);
@@ -44,14 +44,14 @@ The whole story is on [Uncertainty from end to end](../threads/uncertainty-end-t
 
 - Geometry and reconstruction ([stage C (geometry calibration)](C-geometry-calibration.md), [stage D (reconstruction)](D-reconstruction.md)): grey-value limits or variances per voxel [Ferrucci et al. 2021](../sources/m/monte-carlo-reconstruction-uncertainty-ct_ferrucci_2021.md) [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md).
   No exported volume in any source carries them; see [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md).
-- Artefact correction and noise ([stage E (volume artefact correction)](E-volume-artefact-correction.md), [stage F (noise and resolution)](F-noise-and-resolution.md)): no source attaches an uncertainty to a correction or denoising step.
-- Interpolation and surface ([stage H (interpolation and sampling)](H-interpolation.md), [stage I (surface determination)](I-surface-determination.md)): level-crossing probability from per-voxel mean and covariance [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md); [quality values](../glossary/l.md#local-quality-value) per point.
+- Artefact correction and noise ([stage E (volume artefact correction)](E-volume-artefact-correction.md), [stage F (noise and resolution)](F-noise-and-resolution.md)): no source attaches an uncertainty to a correction or [denoising](../glossary/d.md#denoising) step.
+- [Interpolation](../glossary/i.md#interpolation) and surface ([stage H (interpolation and sampling)](H-interpolation.md), [stage I (surface determination)](I-surface-determination.md)): level-crossing probability from per-voxel mean and covariance [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md); [quality values](../glossary/l.md#local-quality-value) per point.
   None becomes a traceable [standard uncertainty](../glossary/s.md#standard-uncertainty) per point; see [Uncertainty of the surface position](surface-position-uncertainty.md).
-- Segmentation ([stage J (segmentation)](J-segmentation.md)): class probabilities per voxel, their calibration and conformal sets; not carried into dimensions. See [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md).
+- [Segmentation](../glossary/s.md#segmentation) ([stage J (segmentation)](J-segmentation.md)): class probabilities per voxel, their calibration and conformal sets; not carried into dimensions. See [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md).
 - Surface representation ([stage K (surface representation)](K-surface-representation.md)): no source gives the dimensional effect of smoothing, decimation or repair.
-- Registration ([stage L (registration)](L-registration.md)): a 6 × 6 covariance of the [iterative closest point](../glossary/i.md#iterative-closest-point) result [Brossard et al. 2020](../sources/i/icp-covariance-estimation-3d_brossard_2019.md); not linked to CT dimensions. See [Uncertainty of a registration](registration-uncertainty.md).
+- [Registration](../glossary/r.md#registration) ([stage L (registration)](L-registration.md)): a 6 × 6 covariance of the [iterative closest point](../glossary/i.md#iterative-closest-point) result [Brossard et al. 2020](../sources/i/icp-covariance-estimation-3d_brossard_2019.md); not linked to CT dimensions. See [Uncertainty of a registration](registration-uncertainty.md).
 - Dimensional evaluation ([stage N (dimensional evaluation)](N-dimensional-evaluation.md)): point-cloud covariance and sensitivity matrices; no source gives the covariance of CT points. See [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md).
-- Defects ([stage O (defects, voids and fill)](O-defects-voids-fill.md)): [probability of detection](../glossary/p.md#probability-of-detection) curves with [bootstrap](../glossary/b.md#bootstrap) bands; no source gives the size uncertainty of pores. See [Probability of detection](probability-of-detection.md).
+- [Defects](../glossary/d.md#defect) ([stage O (defects, voids and fill)](O-defects-voids-fill.md)): [probability of detection](../glossary/p.md#probability-of-detection) curves with [bootstrap](../glossary/b.md#bootstrap) bands; no source gives the size uncertainty of pores. See [Probability of detection](probability-of-detection.md).
 
 ## Method families
 
@@ -76,13 +76,13 @@ Details are on [Simulation-based uncertainty](simulation-based-uncertainty.md).
 
 Details are on [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md).
 
-- A spatially correlated error model gives the covariance of a point cloud from a few parameters [Forbes et al. 2022](../sources/e/eucom-d2-report_euramet_2022.md) [Forbes 2024](../sources/c/cmm-influence-factors-length-uncertainty_forbes_2024.md).
+- A spatially correlated error model gives the covariance of a [point cloud](../glossary/p.md#point-cloud) from a few parameters [Forbes et al. 2022](../sources/e/eucom-d2-report_euramet_2022.md) [Forbes 2024](../sources/c/cmm-influence-factors-length-uncertainty_forbes_2024.md).
 - Sensitivity matrices carry it into the parameters of least-squares features [Forbes 2022](../sources/s/sensitivity-gaussian-associated-features_forbes_2022.md).
 
 ### Bayesian and bootstrap approaches
 
 - Bayesian reconstruction gives a posterior spread per voxel by variational methods or by [Markov chain Monte Carlo](../glossary/m.md#markov-chain-monte-carlo) sampling [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md) [Khoeiniha et al. 2025](../sources/b/bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md).
-- Bayesian linear regression predicted final-inspection flatness from in-process coordinates, with a predictive uncertainty [Papananias et al. 2019](../sources/b/bayesian-part-quality-multistage_papananias_2019.md).
+- Bayesian linear regression predicted final-inspection [flatness](../glossary/f.md#flatness) from in-process coordinates, with a predictive uncertainty [Papananias et al. 2019](../sources/b/bayesian-part-quality-multistage_papananias_2019.md).
 - Conformity can be assessed with Bayesian priors over correlated characteristics; see [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md).
 - The bootstrap appears in the record only as confidence bands on detection curves [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md).
   A paper on bootstrap uncertainty for CT dimensions was found as a lead but not read.
@@ -91,14 +91,14 @@ Details are on [Propagating uncertainty through point clouds and fitted features
 
 Details are on [Uncertainty of learned stages](uncertainty-of-learned-stages.md).
 
-- A metrology institute report sets requirements and tests Gaussian processes, Monte Carlo dropout and deep ensembles [NPL MS 34](../sources/u/uncertainty-evaluation-machine-learning_thompson_2022.md).
+- A metrology institute report sets requirements and tests [Gaussian processes](../glossary/g.md#gaussian-process), Monte Carlo dropout and [deep ensembles](../glossary/d.md#deep-ensemble) [NPL MS 34](../sources/u/uncertainty-evaluation-machine-learning_thompson_2022.md).
 - Calibration and conformal coverage check per-voxel probabilities; one scheme carries uncertainty through two learned stages.
 
 ### Conformity over many characteristics
 
 Details are on [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md).
 
-- The total risk of a wrong decision over correlated characteristics was computed with multivariate normal priors [Kuselman et al. 2018](../sources/t/total-risk-false-decision-alloy-correlation_kuselman_2018.md).
+- The [total risk](../glossary/t.md#total-risk) of a wrong decision over correlated characteristics was computed with multivariate normal priors [Kuselman et al. 2018](../sources/t/total-risk-false-decision-alloy-correlation_kuselman_2018.md).
 - A grey-value method decides conformity without a measured value and simulates the risks instead [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md).
 
 ## Open-source tools
@@ -112,13 +112,13 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 
 ## Gaps and open questions
 
-- No source turns the reconstruction-level uncertainty into one representation that also covers surface determination, registration and fitting.
+- No source turns the reconstruction-level uncertainty into one representation that also covers [surface determination](../glossary/s.md#surface-determination), registration and fitting.
 - When a virtual experiment may replace an experimental budget, and how virtual CT complies with JCGM 101, has only sparse leads.
 - No source quantifies CT uncertainty at [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md) when only a mesh is available.
 - No open source gives traceable validation of learned measurement stages in dimensional CT.
 - Conformity over very many characteristics remains thin; how capability ratios map to GUM budgets for complex geometry is open.
 - No source maps material and thickness to a confidence value carried to the result.
-- Not read: the virtual-CT and simulation papers behind conference and publisher walls; a statistical point-cloud model; three recent papers on machine-learning uncertainty; a bootstrap paper. They are listed in the access lists.
+- Not read: the virtual-CT and simulation papers behind conference and publisher walls; a statistical point-cloud model; three recent papers on machine-learning uncertainty; a bootstrap paper. They are listed in the [access lists](../glossary/a.md#access-list).
 - The open literature is about 70 % saturated by the record's estimate; the walled clusters are not.
 
 ## See also

@@ -18,7 +18,7 @@ STN 42 1240 (Czechoslovak ČSN 42 1240) Chyby odliatkov. Názvoslovie a triedeni
 - **Scope:** national terminology and classification of casting defects for all foundry alloys and processes: 37 defect kinds in 7 groups with two-digit codes (per jakubec 2015);
   groups include shape/mass/dimension defects, surface defects, discontinuities (přerušení souvislosti), cavities, inclusions, structure defects, and chemistry/physical/mechanical-property defects.
 - **Governs:** casting defect taxonomy (Czech/Slovak).
-- **Related:** [Jakubec 2015](steel-casting-defects-classification_jakubec_2015.md) (history and Elbel three-digit extension); [ГОСТ 19200-80](../g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md); PN-85/H-83105; [ISO/TR 16078:2013](../i/iso-tr-16078-cast-iron-casting-imperfections_iso_2013.md).
+- **Related:** [Jakubec 2015](steel-casting-defects-classification_jakubec_2015.md) (history and Elbel three-digit extension); [GOST 19200-80](../g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md); PN-85/H-83105; [ISO/TR 16078:2013](../i/iso-tr-16078-cast-iron-casting-imperfections_iso_2013.md).
 - **Source of information:** https://normy.normoff.gov.sk/api/standard/?name=42%201240 (catalogue no. 62161; no preview served, /norma/62161/nahlad redirected)
 - **Found:** 2026-11-11 Slovak standards portal API (seed digest lead "STN 42 1240")
 

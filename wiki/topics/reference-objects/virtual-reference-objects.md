@@ -2,35 +2,35 @@
 
 # Virtual reference objects and digital records
 
-A reference object can also be a computer model: its geometry is known exactly, and a simulated scan of it shows what the CT chain does to that geometry.
-This page covers such virtual objects, how the sources check them against reality, and the machine-readable certificates that carry the values of physical artefacts.
+A [reference object](../../glossary/r.md#reference-object) can also be a computer model: its geometry is known exactly, and a simulated scan of it shows what the CT chain does to that geometry.
+This page covers such virtual objects, how the sources check them against reality, and the [machine-readable](../../glossary/m.md#machine-readable) certificates that carry the values of physical artefacts.
 
 ## In brief
 
 - A virtual object has perfectly known features, but its results hold for a real scanner only if the simulation matches that scanner.
-- One digital porosity twin simulated a cylinder with spherical pores at four levels of physical detail, then compared the result with a real sample.
-- A German project builds digital replicas of real scanners from measurements made with physical artefacts: a hole grid, a multi-sphere standard, wires and edges.
+- One digital [porosity](../../glossary/p.md#porosity) twin simulated a cylinder with spherical pores at four levels of physical detail, then compared the result with a real sample.
+- A German project builds digital replicas of real scanners from measurements made with physical artefacts: a hole grid, a [multi-sphere standard](../../glossary/m.md#multi-sphere-standard), wires and edges.
 - A German guideline project will test whether a digital replica gives results compatible with the real measurement; it is not published.
 - Several artefact designs were first tried only in simulation.
-- Digital calibration certificates exist for gauge blocks and a hole plate; no link from machine-readable certificates to CT reference objects was found.
+- Digital [calibration certificates](../../glossary/c.md#calibration-certificate) exist for [gauge blocks](../../glossary/g.md#gauge-block) and a [hole plate](../../glossary/h.md#hole-plate); no link from machine-readable certificates to CT reference objects was found.
 
 ## Virtual reference objects
 
 - METAS and FAU built a [digital porosity twin](../../glossary/d.md#digital-twin) [Bircher et al. 2021](../../sources/t/traceable-porosity-digital-twins_bircher_2021.md):
   - a Ø3.8 mm cylinder with 1 % porosity of non-overlapping spherical pores, radii log-normal between 0.2 and 50 µm, generated through the Python interface of [FreeCAD](../../software/freecad-and-the-freecad-gdt-workbench.md);
-  - scanned in a radiographic simulator under four levels of fidelity (point or Gaussian focal spot, mono- or polychromatic, ideal or noisy detector);
+  - scanned in a radiographic simulator under four levels of fidelity (point or Gaussian [focal spot](../../glossary/f.md#focal-spot), mono- or [polychromatic](../../glossary/p.md#polychromatic), ideal or noisy detector);
   - reconstructed at 2 µm voxels and analysed for [probability of detection](../../glossary/p.md#probability-of-detection) and for errors of equivalent radius and [sphericity](../../glossary/s.md#sphericity).
   - The smallest detectable radius was about 1.5 voxels (3 µm) with a point source and about the focal-spot width (4 µm) with a finite one.
-  - A real electron-beam-melted sample with 476 defects and 0.37 % porosity was compared with it.
+  - A real electron-beam-melted sample with 476 [defects](../../glossary/d.md#defect) and 0.37 % porosity was compared with it.
   - Only spherical pores were modelled; the authors call for more complex defect shapes.
-- Its motivation is the similarity the substitution method demands of a calibrated reference; numbers per scenario are on [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md).
+- Its motivation is the similarity the [substitution method](../../glossary/s.md#substitution-method) demands of a calibrated reference; numbers per scenario are on [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md).
 
 ## Objects first tried in simulation
 
-- A bore-pair specimen for interface structural resolution exists so far only as a simulated aluminium cylinder [Busch & Hausotte 2023](../../sources/i/interface-structural-resolution-simulation_busch_2023.md).
+- A bore-pair specimen for interface [structural resolution](../../glossary/s.md#structural-resolution) exists so far only as a simulated aluminium cylinder [Busch & Hausotte 2023](../../sources/i/interface-structural-resolution-simulation_busch_2023.md).
 - The aperiodic frequency standard was simulated with 50 µm features before a coarse prototype was cut [Fleßner et al. 2014b](../../sources/s/structural-resolution-frequency-response_flessner_2014.md).
 - NIST simulated sphere layouts by ray tracing to rank their sensitivity to 55 geometry errors [Muralikrishnan et al. 2021a](../../sources/b/b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021.md).
-- A Japanese study simulated a calibrated hole plate at 160 kV polychromatic and 80 kV monochromatic, with and without scatter [Matsuzaki et al. 2017](../../sources/b/bidirectional-measurement-material-xct_matsuzaki_2017.md).
+- A Japanese study simulated a calibrated hole plate at 160 kV polychromatic and 80 kV [monochromatic](../../glossary/m.md#monochromatic), with and without [scatter](../../glossary/s.md#scatter) [Matsuzaki et al. 2017](../../sources/b/bidirectional-measurement-material-xct_matsuzaki_2017.md).
 - A Croatian thesis evaluated uncertainty by virtual CT plus Monte Carlo: 16–52 µm, against 6–34 µm by substitution (k = 2) [Horvatić Novak 2018](../../sources/c/ct-traceability-dimensional-metrology-thesis_horvaticnovak_2018.md).
 - A European project tested its detail-sensitivity software in a virtual round robin on simulated data [SensMonCT II consortium 2026](../../sources/s/sensmonct2-publishable-summary_euramet_2026.md).
 
@@ -49,7 +49,7 @@ This page covers such virtual objects, how the sources check them against realit
 
 ## Digital records of physical artefacts
 
-- A German good-practice [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) for gauge blocks restricts the general schema and tags each result with agreed terms [Bartl et al. 2024](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md).
+- A German good-practice [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) for gauge blocks restricts the general [schema](../../glossary/s.md#schema) and tags each result with agreed terms [Bartl et al. 2024](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md).
   - Results link to the calibrated item and to statements such as traceability to the SI; reference standards and their certificates are listed.
 - A paper on archiving hole-plate calibration data as a digital certificate is recorded by title only, not read [Lin & Hsieh 2023](../../sources/c/cmm-hole-plate-dcc_lin_2023.md).
 - BAM's [digital reference material document](../../glossary/d.md#digital-reference-material-document) carries reference-material property values, uncertainties and statements in XML [Prellwitz et al. 2025](../../sources/d/digital-reference-material-document_prellwitz_2025.md).
@@ -61,7 +61,7 @@ This page covers such virtual objects, how the sources check them against realit
 ## Gaps and open questions
 
 - Virtual and digital reference objects rest on one dedicated source; a separate search on them was proposed but not run.
-- When a virtual experiment may stand in for a physical reference is open.
+- When a [virtual experiment](../../glossary/v.md#virtual-experiment) may stand in for a physical reference is open.
 - How the values of a physical artefact reach a CT result in machine-readable form is not covered.
 
 ## See also

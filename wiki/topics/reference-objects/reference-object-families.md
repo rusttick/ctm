@@ -3,20 +3,20 @@
 # Families of reference objects
 
 A [reference object](../../glossary/r.md#reference-object) is a part whose dimensions or other properties were measured beforehand with a smaller uncertainty, so that a CT scan of it shows how far the CT result is off.
-Reference objects come in families, each built to expose one kind of error: scale, probing, material influence, scanner geometry, resolution, defects, or the errors of one particular task.
+Reference objects come in families, each built to expose one kind of error: scale, probing, [material influence](../../glossary/m.md#material-influence), scanner geometry, resolution, [defects](../../glossary/d.md#defect), or the errors of one particular task.
 
 ## In brief
 
 - The sources use many words for the same thing: reference standard, reference object, test object, artefact, [phantom](../../glossary/p.md#phantom), [calibrated workpiece](../../glossary/c.md#calibrated-workpiece), [material measure](../../glossary/m.md#material-measure).
-- Reviews sort CT artefacts by purpose: verification and scale, specific properties such as resolution or porosity, geometry calibration, and uncertainty of a task.
+- Reviews sort CT artefacts by purpose: verification and scale, specific properties such as resolution or [porosity](../../glossary/p.md#porosity), [geometry calibration](../../glossary/g.md#geometry-calibration), and uncertainty of a task.
 - One grouping separates artefacts with strong material influence (hole plates, calotte standards) from those with almost none (sphere arrangements).
 - Spheres dominate because a sphere centre hardly depends on where the surface is placed.
 - Many designs are known only through reviews; their primary papers were behind walls.
-- No artefact was found for assemblies, electronics or wall thickness, nor for foams, elastomers or most ceramics.
+- No artefact was found for assemblies, electronics or [wall thickness](../../glossary/w.md#wall-thickness), nor for foams, elastomers or most ceramics.
 
 ## What counts as a reference object
 
-- The record's terms cover documentary standards and physical ones; "standard" can mean either, and "phantom" also names density phantoms in non-destructive testing ([overviews/P0.md](../../../overviews/P0.md) § 6.2).
+- The record's terms cover documentary standards and physical ones; "standard" can mean either, and "phantom" also names density phantoms in [non-destructive testing](../../glossary/n.md#non-destructive-testing) ([overviews/P0.md](../../../overviews/P0.md) § 6.2).
 - A [calibrated workpiece](../../glossary/c.md#calibrated-workpiece) is a real part, or one like it, calibrated on a more accurate instrument for the [substitution method](../../glossary/s.md#substitution-method) [ISO 15530-3:2011](../../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md).
 - A reference object can be simulated instead of made; such virtual objects are on [Virtual reference objects and digital records](virtual-reference-objects.md).
 - In production, an approved [master sample](../../glossary/m.md#master-sample) plays a similar part for checking fixtures; see [Workpiece-like reference objects and master samples](workpiece-like-reference-objects.md).
@@ -25,7 +25,7 @@ Reference objects come in families, each built to expose one kind of error: scal
 
 - A Padova thesis gives the fullest structured review, by purpose [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md):
   - performance verification and scale correction: sphere arrangements, hole and calotte arrangements, plane-parallel features, others;
-  - application-specific standards: structural and spatial resolution, focal spot, drift, porosity, fibres, nominal-to-actual comparison;
+  - application-specific standards: structural and [spatial resolution](../../glossary/s.md#spatial-resolution), [focal spot](../../glossary/f.md#focal-spot), drift, porosity, fibres, nominal-to-actual comparison;
   - geometry calibration of the instrument;
   - uncertainty evaluation with calibrated workpieces.
 - A CIRP keynote maps artefact types to tests and error sources, and lists 14 types of length standard in one figure [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).

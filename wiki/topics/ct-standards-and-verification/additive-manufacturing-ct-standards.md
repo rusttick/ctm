@@ -8,7 +8,7 @@ Most are joint ISO/ASTM or ASTM documents held by designation only, or still in 
 ## In brief
 
 - ASTM E3166 covers non-destructive examination of metal additive aerospace parts after build; the record holds its designation, title and edition only.
-- ISO/ASTM TR 52905:2023 covers defect detection by NDT in metal additive parts; as a joint ISO/ASTM document it is held by designation, title and edition only.
+- ISO/ASTM TR 52905:2023 covers [defect](../../glossary/d.md#defect) detection by NDT in metal additive parts; as a joint ISO/ASTM document it is held by designation, title and edition only.
 - A preliminary work item, ISO/ASTM PWI 52971, on dimensional measurements on CT images of additive parts, was agreed in March 2025.
 - ASTM is drafting a practice for CT examination of additive components (WK71550).
 - A series of four "standard method" papers sets micro-CT protocols for a 10 mm coupon: porosity, density, surface roughness and powder.
@@ -17,13 +17,13 @@ Most are joint ISO/ASTM or ASTM documents held by designation only, or still in 
 ## Standards and drafts
 
 - [ASTM E3166](../../sources/a/astm-e3166-nde-metal-am-parts_astm_2020.md) Standard Guide for Nondestructive Examination of Metal Additively Manufactured Aerospace Parts After Build; edition 2020 as cited, developed as work item WK47031; current edition not verified.
-- [ISO/ASTM TR 52905:2023](../../sources/i/iso-astm-tr-52905-am-defect-detection_iso_2023.md) Additive manufacturing of metals — Non-destructive testing and evaluation — Defect detection in parts; first edition, June 2023.
+- [ISO/ASTM TR 52905:2023](../../sources/i/iso-astm-tr-52905-am-defect-detection_iso_2023.md) Additive manufacturing of metals — [Non-destructive testing](../../glossary/n.md#non-destructive-testing) and evaluation — Defect detection in parts; first edition, June 2023.
   - Defect classes of additive processes are on [Defects by material and process](../defects-by-material-and-process/README.md).
 - Four further joint ISO/ASTM documents were seen by designation only. Their subjects:
   - test artefacts for the geometric capability of additive systems;
   - post-processing, inspection and testing of powder-bed parts;
-  - installation, operational and performance qualification of laser powder-bed equipment;
-  - acceptance tests for laser metal powder-bed machines in aerospace.
+  - [installation, operational and performance qualification](../../glossary/i.md#installation-operational-and-performance-qualification) of laser powder-bed equipment;
+  - [acceptance tests](../../glossary/a.md#acceptance-test) for laser metal powder-bed machines in aerospace.
 - ISO/TC 261 and ASTM F42 (joint group 59) agreed the preliminary work item ISO/ASTM PWI 52971 "Additive manufacturing — NDT and evaluation — Dimensional measurements on XCT images" in March 2025 [Obaton et al. 2025](../../sources/i/image-quality-ct-standardisation_obaton_2025.md).
 - ASTM drafts named by the same paper: WK71550 (CT examination of additive components) and WK84977 (quality of CT dimensional measurements with [representative quality indicators](../../glossary/i.md#image-quality-indicator)).
 - In 2019 the round-robin authors cited the draft technical report that became TR 52905 and the ASTM work item WK47031 as under development [du Plessis et al. 2019](../../sources/l/lab-xct-metal-am-round-robin_duplessis_2019.md).
@@ -31,12 +31,12 @@ Most are joint ISO/ASTM or ASTM documents held by designation only, or still in 
 ## Laboratory protocols for an additive coupon
 
 - Four method papers (2018) set micro-CT workflows for metal additive quality control on a fixed 10 mm cube coupon of Ti6Al4V, so that results from different machines and CT laboratories can be compared [du Plessis et al. 2018 (four papers)](../../sources/m/microct-am-qc-standard-methods-series_duplessis_2018.md).
-  - Part 1, [porosity](../../glossary/p.md#porosity): scan settings; tilt of 10–45° in foam to avoid edge artefacts; no denoising; strong beam-hardening correction; segmentation with minimal user choice.
+  - Part 1, [porosity](../../glossary/p.md#porosity): scan settings; tilt of 10–45° in foam to avoid edge artefacts; no [denoising](../../glossary/d.md#denoising); strong [beam-hardening correction](../../glossary/b.md#beam-hardening-correction); [segmentation](../../glossary/s.md#segmentation) with minimal user choice.
   - Part 1 also classifies pores, for example subsurface [lack of fusion](../../glossary/l.md#lack-of-fusion) against pores along the build direction.
-  - Part 2, density: mean density from the CT total volume (sub-voxel edge, pores included) and balance mass, compared with the [Archimedes method](../../glossary/a.md#archimedes-method).
+  - Part 2, density: mean density from the CT total volume ([sub-voxel](../../glossary/s.md#sub-voxel) edge, pores included) and balance mass, compared with the [Archimedes method](../../glossary/a.md#archimedes-method).
   - Part 3, [roughness](../../glossary/r.md#roughness) of as-built faces from the same scan, compared with a tactile profile.
   - Part 4, powder feedstock: sample preparation, scan, particle and internal-pore or impurity analysis.
-  - A fifth protocol, on witness specimens, exists only as an online protocol.
+  - A fifth protocol, on [witness specimens](../../glossary/w.md#witness-specimen), exists only as an online protocol.
 - Settings named: about 1 µm voxel per mm of part, 15 µm voxels, 200 kV, a 0.5 mm filter, 2400 projections with frame averaging.
 - Reported result for part 2: nine coupons; CT density agreed well with Archimedes except one outlier, attributed to water entering surface-connected pores in the Archimedes test.
 - Stated limits: written around one commercial analysis package (steps described as transferable), one material, no uncertainty statement.
@@ -52,7 +52,7 @@ Most are joint ISO/ASTM or ASTM documents held by designation only, or still in 
 
 - Ceramic disc image quality indicators were made by vat photopolymerisation for the detail-sensitivity work towards ISO 15708-5 [Obaton et al. 2025](../../sources/i/image-quality-ct-standardisation_obaton_2025.md); see [Image quality and resolution verification](ct-image-quality-verification.md).
 - Two French conference papers on reference standards representing additive parts and a comparison on them were not readable.
-- Additive product definition and build records are on [Product definition for additive manufacturing](../cad-and-pmi-inputs/additive-manufacturing-product-definition.md) and [Additive manufacturing data and build records](../report-formats/additive-manufacturing-data-records.md).
+- Additive product definition and [build records](../../glossary/b.md#build-record) are on [Product definition for additive manufacturing](../cad-and-pmi-inputs/additive-manufacturing-product-definition.md) and [Additive manufacturing data and build records](../report-formats/additive-manufacturing-data-records.md).
 
 ## Gaps and open questions
 

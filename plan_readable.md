@@ -294,8 +294,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 22. Topic: digital quality infrastructure (15 pages, 38 glossary entries)
 - [x] 23. Data-level pages, stages hub, start pages (12 pages, 10 glossary entries)
 - [x] 24. Threads, gaps pages, about pages, topics hub (19 pages, 12 glossary entries); the front page was written after run 5
-- [ ] 25. Glossary consolidation and missing links
-- [ ] 26. Audit by the orchestrator, then repair runs
+- [x] 25. Glossary links: done by script (1,948 first-use links added on 255 pages); consolidation moved into the repair runs
+- [>] 26. Audit by the orchestrator (done; findings in § 12), then repair runs
 
 ## 11. Inconsistencies in the record reported by writers
 
@@ -404,3 +404,32 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - `overviews/T12.md` § 3.1 step 10 says "H to S as in § 3.3 steps 4–14"; in § 3.3 stage H is step 6.
   - "Works on" lines of the stage pages P, G and M differ from the stage map in `AREAS.md` because they follow `overviews/T12.md`.
   - Tool cross-references: `overviews/T12.md` § 6.1 says 2, `STATUS.md` says 3.
+
+## 12. Audit (orchestrator, 2026-12-21)
+
+Checked:
+
+- `scripts/wiki.py check`: 0 errors, 0 warnings, no stubs; all 1,303 source and software entries cited by a written page;
+  every source cited in a digest or overview is cited by the pages built from it.
+- Measured values: all 268 bullets that state a value with a unit and cite one source have that value in the cited entry.
+- Exclusions: none of the 48 DOIs or 75 URLs in the exclusion logs appears in a written page; names checked by hand.
+- Structure: every article has its required sections; every stage page has the data-level, tools and gaps sections; no lead is over-long.
+- Reading samples of stage, topic and start pages.
+
+Fixed directly:
+
+- 82 citation labels that read badly (fallback labels, labels in non-Latin script); default labels already written into pages updated to match.
+- First uses of glossary terms on pages written before those entries existed: 1,948 links added by script.
+- Small wording and link fixes on the overview, the about hub and the data-levels hub.
+
+Delegated as repair runs:
+
+- R1. Links that still point to a topic hub where a specific page now exists (182 link sites; 68 of them on stage pages), and "See also" entries
+  from stage pages to specific topic pages.
+- R2. Glossary: entries for the terms with several meanings listed in `overviews/P0.md` § 6.2 (16 of 20 still missing or single-sense);
+  25 entries without a main article; 56 whose main article is a hub; 10 entries no page links to.
+
+For the user to decide (nothing done):
+
+- A few record entries for ASTM, IPC and joint ISO/ASTM standards hold more than designation, title and edition (see § 11, run 20).
+  The generated source pages mirror them.

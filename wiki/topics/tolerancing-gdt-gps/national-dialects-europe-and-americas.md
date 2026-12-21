@@ -16,16 +16,16 @@ Old drawings made to these standards are still in use, and Russia still runs two
 
 ## Russia and the Soviet legacy
 
-- ГОСТ 24642-81 defined terms for form and location tolerances; numerical values were in ГОСТ 24643-81 [ГОСТ 24642-81](../../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md).
+- ГОСТ 24642-81 defined terms for form and location tolerances; numerical values were in ГОСТ 24643-81 [GOST 24642-81](../../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md).
   - It is cancelled in Russia; its status in other CIS states was not verified.
-- Its features, as a 2023 comparison lists them [Зимина Е.В. Zimina & Кутяйкин В.Г. Kutyaykin 2023](../../sources/g/geometric-accuracy-harmonisation-gost_zimina_2023.md):
+- Its features, as a 2023 comparison lists them [Zimina & Kutyaykin 2023](../../sources/g/geometric-accuracy-harmonisation-gost_zimina_2023.md):
   - three groups: form; location (including orientation and run-out); and "total" form-and-location tolerances;
-  - an axis-intersection tolerance, a longitudinal-section profile tolerance, and named partial form deviations: ovality, faceting, taper, barrel and saddle shape;
+  - an axis-intersection tolerance, a longitudinal-section [profile tolerance](../../glossary/p.md#profile-tolerance), and named partial form deviations: ovality, faceting, taper, barrel and saddle shape;
   - coaxiality, symmetry, position and profile could be given in radial (R, T/2) or diametral (T) terms, in a 2:1 relation; the current standard allows only the diametral ISO form.
 - The current GPS-derived standard, GOST R 53442-2015, is based on ISO 1101:2012 [GOST R 53442-2015](../../sources/g/gost-r-53442-geometrical-tolerances_rst_2015.md).
   - It belongs to the "basic norms of interchangeability" series, which runs beside the [ESKD](../../glossary/e.md#eskd) drawing-rule series.
-- The comparison adds that orientation became a group of its own, run-out a separate group, and profile without datum moved into form [Зимина Е.В. Zimina & Кутяйкин В.Г. Kutyaykin 2023](../../sources/g/geometric-accuracy-harmonisation-gost_zimina_2023.md).
-  - It says the many new modifiers are unfamiliar to ESKD users and cause ambiguity in making and measuring.
+- The comparison adds that orientation became a group of its own, run-out a separate group, and profile without datum moved into form [Zimina & Kutyaykin 2023](../../sources/g/geometric-accuracy-harmonisation-gost_zimina_2023.md).
+  - It says the many new [modifiers](../../glossary/m.md#modifier) are unfamiliar to ESKD users and cause ambiguity in making and measuring.
 - A committee note explains the new ESKD drawing standard [TK 482 2022](../../sources/g/gost-r-2-308-explanatory-note_tk482_2022.md):
   - the two series had conflicting rules; the draft aligns terms and datum indication with the GPS-derived standards and ISO 1101:2017;
   - it adds rules for 3D electronic models;
@@ -41,7 +41,7 @@ Old drawings made to these standards are still in use, and Russia still runs two
 - PN-78/M-02137 defined form and location tolerances; values were in PN-80/M-02138 [PN-78/M-02137](../../sources/p/pn-78-m-02137-form-location-tolerances_pkn_1978.md).
 - Its replacement by PN-EN ISO 1101 in 2006 kept the symbols but changed the toleranced feature [Humienny 2007](../../sources/g/geometrical-tolerances-measure-new-iso_humienny_2007.md):
   - under the old standard, parallelism, perpendicularity, angularity, coaxiality, position and symmetry applied to the substitute (ideal-form) feature, so they did not limit form;
-  - under ISO, orientation tolerances limit orientation and form, and location tolerances limit location, orientation and form of the real feature;
+  - under ISO, [orientation tolerances](../../glossary/o.md#orientation-tolerance) limit orientation and form, and location tolerances limit location, orientation and form of the real feature;
   - an old drawing re-read under ISO therefore becomes more restrictive.
 - A 2020 worked example uses the Polish adoptions of the 2011–2018 ISO standards [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md).
 - The national committee mirrors the ISO and European GPS committees [Polski Komitet Normalizacyjny 2022](../../sources/p/pkn-kt48-business-plan_pkn_2022.md):
@@ -51,14 +51,14 @@ Old drawings made to these standards are still in use, and Russia still runs two
 
 ## Czechoslovakia
 
-- ČSN 01 4401 (1981, 115 pages) defined form and position tolerances; numerical values were in ČSN 01 4405 [ČSN 01 4401](../../sources/c/csn-01-4401-form-position-tolerances_unm_1981.md).
+- ČSN 01 4401 (1981, 115 pages) defined form and [position tolerances](../../glossary/p.md#position-tolerance); numerical values were in ČSN 01 4405 [ČSN 01 4401](../../sources/c/csn-01-4401-form-position-tolerances_unm_1981.md).
   - Its series name matches the Soviet "basic norms of interchangeability".
   - In Slovakia it was withdrawn in 2006 for the European ISO 1101; the values standard is still listed as valid.
   - Content-level differences from ISO 1101 were not found.
 
 ## The Eastern-bloc pattern
 
-- The same split into definitions and values appears in the Soviet, Polish and Czechoslovak standards of the period [ГОСТ 24642-81](../../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md).
+- The same split into definitions and values appears in the Soviet, Polish and Czechoslovak standards of the period [GOST 24642-81](../../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md).
 - Whether the substitute-feature meaning stated for Poland also held for the Soviet and Czechoslovak standards is not stated by any source read.
 - The unified standards of the Council for Mutual Economic Assistance behind them were not searched.
 
@@ -76,7 +76,7 @@ Old drawings made to these standards are still in use, and Russia still runs two
   - an AFNOR publication of ISO 2692 (1992), and NF E 04-557 (cones, matching ISO 3040:1990), where the tolerance limits only form, not the angle;
   - NF E 04-558 (projected zone), and experimental standards on location (1991) and reproducing ISO 8015:1985;
   - verification standards NF E 02-200 (1974) and NF E 10-105 to E 10-108.
-- French work also gave ISO its operator model (GeoSpelling) and two proposed alternative languages (see [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md)) [Ballu et al. 2015](../../sources/f/formal-language-geospelling_ballu_2015.md) [Anselmetti 2016](../../sources/e/easy-gps-new-tolerancing-standard_anselmetti_2016.md).
+- French work also gave ISO its operator model ([GeoSpelling](../../glossary/g.md#geospelling)) and two proposed alternative languages (see [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md)) [Ballu et al. 2015](../../sources/f/formal-language-geospelling_ballu_2015.md) [Anselmetti 2016](../../sources/e/easy-gps-new-tolerancing-standard_anselmetti_2016.md).
 
 ## Spain
 
@@ -118,8 +118,10 @@ Old drawings made to these standards are still in use, and Russia still runs two
 - [Ballu et al. 2015](../../sources/f/formal-language-geospelling_ballu_2015.md) — Formal Language for GeoSpelling
 - [DIN 2769:2023](../../sources/d/din-2769-general-tolerances_din_2023.md) — DIN 2769:2023 — Geometrische Produktspezifikation (GPS) — Allgemeintoleranzen
 - [Fadón Salazar 2015](../../sources/g/geometric-tolerances-course_fadon_2015.md) — Tema 2.4: Tolerancias geométricas (course "Expresión Gráfica / Dibujo Industrial", OpenCourseWare)
-- [GOST r 2 308 form location tolerances (2023)](../../sources/g/gost-r-2-308-form-location-tolerances_rst_2023.md) — ГОСТ Р 2.308-2023 Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Unified system 
-- [GOST r 53442 geometrical tolerances (2015)](../../sources/g/gost-r-53442-geometrical-tolerances_rst_2015.md) — ГОСТ Р 53442-2015 Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски формы, ориентации, мес
+- [Glukhov & Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
+- [GOST 24642-81](../../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md) — ГОСТ 24642-81 — Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms of interchangeability. …
+- [GOST R 2.308-2023](../../sources/g/gost-r-2-308-form-location-tolerances_rst_2023.md) — ГОСТ Р 2.308-2023 — Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Unified system for …
+- [GOST R 53442-2015](../../sources/g/gost-r-53442-geometrical-tolerances_rst_2015.md) — ГОСТ Р 53442-2015 — Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски формы, ориентации, …
 - [Humienny 2007](../../sources/g/geometrical-tolerances-measure-new-iso_humienny_2007.md) — Tolerancje geometryczne – jak mierzyć zgodnie z nowymi normami ISO. Pomiary Automatyka Kontrola (PAK) 53(9 bis):497–498
 - [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md) — Język specyfikacji geometrii wyrobów – tajemniczy i nieznany czy drugi język ojczysty każdego inżyniera? Mechanik 93(7):18–23
 - [Iglesias & Cazzola Duarte 2026](../../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md) — Estudio comparado de los paradigmas de GD&T y GPS&V [Comparative study of the GD&T and GPS&V paradigms]
@@ -132,10 +134,8 @@ Old drawings made to these standards are still in use, and Russia still runs two
 - [TK 482 2022](../../sources/g/gost-r-2-308-explanatory-note_tk482_2022.md) — Пояснительная записка к окончательной редакции национального стандарта ГОСТ Р «ЕСКД
 - [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md) — Technical product documentation using ISO GPS – ASME GD&T standards
 - [UNI 7226-1:1986](../../sources/u/uni-7226-geometrical-tolerances-legacy_uni_1986.md) — UNI 7226-1:1986 — and UNI 7226-2 (maximum material principle) — legacy Italian national standards
-- [ČSN 01](../../sources/c/csn-01-4401-form-position-tolerances_unm_1981.md) — ČSN 01 — 4401 Základní ustanovení zaměnitelnosti. Tolerance tvaru a polohy. Základní pojmy a definice / Basic principles of exchangeability. Tolerances of form and …
-- [Глухов В.И. Glukhov & Варепо Л.Г. Varepo 2023](../../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) — Единая система отсчета геометрических характеристик размерных элементов деталей
-- [ГОСТ 24642-81](../../sources/g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md) — ГОСТ 24642-81 — Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms of interchangeability. …
-- [Зимина Е.В. Zimina & Кутяйкин В.Г. Kutyaykin 2023](../../sources/g/geometric-accuracy-harmonisation-gost_zimina_2023.md) — Гармонизация требований к геометрической точности
+- [Zimina & Kutyaykin 2023](../../sources/g/geometric-accuracy-harmonisation-gost_zimina_2023.md) — Гармонизация требований к геометрической точности
+- [ČSN 01 4401](../../sources/c/csn-01-4401-form-position-tolerances_unm_1981.md) — ČSN 01 — 4401 Základní ustanovení zaměnitelnosti. Tolerance tvaru a polohy. Základní pojmy a definice / Basic principles of exchangeability. Tolerances of form and …
 
 ## Built from
 

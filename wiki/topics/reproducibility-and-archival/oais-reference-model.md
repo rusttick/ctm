@@ -8,12 +8,12 @@ Most archive standards in the record, from aerospace CAD archiving to national r
 ## In brief
 
 - An OAIS preserves information for a [designated community](../../glossary/d.md#designated-community) over a time long enough for technology, formats and the community's knowledge to change.
-- [Long-term preservation](../../glossary/l.md#long-term-preservation) means keeping information independently understandable, with evidence that supports its authenticity.
+- [Long-term preservation](../../glossary/l.md#long-term-preservation) means keeping information independently understandable, with evidence that supports its [authenticity](../../glossary/a.md#authenticity).
 - Information travels in packages: submission (SIP), archival (AIP) and dissemination (DIP) [packages](../../glossary/a.md#archival-information-package).
-- Each package joins the data with [representation information](../../glossary/r.md#representation-information) and preservation description information: provenance, context, reference, fixity and access rights.
+- Each package joins the data with [representation information](../../glossary/r.md#representation-information) and preservation description information: [provenance](../../glossary/p.md#provenance), context, reference, fixity and access rights.
 - Issue 3 (2024) adds [preservation objectives](../../glossary/p.md#preservation-objective), such as being able to re-process a dataset and get the products obtained at ingest.
 - The free CCSDS text is the same model as ISO 14721:2025.
-- Practice papers map real systems onto the AIP and find that technical metadata, authenticity evidence and scope of control are the hard parts.
+- Practice papers map real systems onto the AIP and find that technical [metadata](../../glossary/m.md#metadata), authenticity evidence and scope of control are the hard parts.
 
 ## What an OAIS is
 
@@ -44,7 +44,7 @@ Most archive standards in the record, from aerospace CAD archiving to national r
 
 - Preservation objectives: specific, actionable and measurable aims, such as the ability to re-process a dataset and obtain the expected products, checked against reference results created at ingest.
 - A preservation watch function, preservation techniques besides migration, and new types of archive interaction.
-- The migration types (refreshment, replication, repackaging, transformation) and preservation of access services by porting, wrapping and emulation are on [Migration, emulation and virtualisation](migration-and-emulation.md).
+- The migration types (refreshment, replication, repackaging, transformation) and preservation of access services by porting, wrapping and [emulation](../../glossary/e.md#emulation) are on [Migration, emulation and virtualisation](migration-and-emulation.md).
 - The research asks how preservation objectives relate to re-running an inspection with an archived environment and archived source [Courtès et al. 2024](../../sources/s/source-code-archiving-reproducible-deployment_courtes_2024.md).
 
 ## From producer to archive
@@ -75,7 +75,7 @@ Most archive standards in the record, from aerospace CAD archiving to national r
 
 - The aerospace archiving series [LOTAR](../../glossary/l.md#lotar) normatively references OAIS, and its process parts follow the OAIS functions [EN 9300 (LOTAR)](../../sources/l/lotar-en9300-series_asd_2026.md); see [Validating translations and archiving CAD](../cad-and-pmi-inputs/cad-translation-validation-and-archiving.md).
 - The German criteria for trustworthy archives and the Brazilian repository guideline are aligned with OAIS; see [Trustworthy repositories and their certification](trustworthy-repositories.md).
-- A German technical guideline defines self-contained AIPs that carry their own evidence records; see [Keeping the evidential value of archived records](evidential-value-over-time.md).
+- A German technical guideline defines self-contained AIPs that carry their own [evidence records](../../glossary/e.md#evidence-record); see [Keeping the evidential value of archived records](evidential-value-over-time.md).
 - The Korean national archive packages and the Italian index format are national AIP forms; see [Keeping the evidential value of archived records](evidential-value-over-time.md).
 
 ## Gaps and open questions

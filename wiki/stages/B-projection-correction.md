@@ -2,8 +2,8 @@
 
 # Projection correction (stage B)
 
-Projection correction cleans each X-ray image of the scan before the 3D volume is computed: it removes the detector's own pattern, unwanted signal such as scattered radiation, and effects of the polychromatic beam.
-Errors left in at this point turn into rings, streaks and shifted edges in the volume, and only raw data still allow them to be fixed at their source.
+Projection correction cleans each X-ray image of the scan before the 3D volume is computed: it removes the detector's own pattern, unwanted signal such as scattered radiation, and effects of the [polychromatic](../glossary/p.md#polychromatic) beam.
+Errors left in at this point turn into rings, streaks and shifted edges in the volume, and only [raw data](../glossary/r.md#raw-data) still allow them to be fixed at their source.
 
 Previous: [stage A (scan planning)](A-scan-planning.md) · Next: [stage C (geometry calibration)](C-geometry-calibration.md) · Works on: [D0 (raw projections)](../data-levels/D0-raw-projections.md); partly [D1 (corrected projections)](../data-levels/D1-corrected-projections.md)
 
@@ -49,7 +49,7 @@ What counts as "raw" varies: one practice paper defines the original radiographi
   - It causes ghosting in projections and a shading ("radar") artefact in [cone beam](../glossary/c.md#cone-beam) reconstructions.
   - The source adds a hardware step (forward bias) that fills the traps; residual lag at frames 2 and 100 fell by 70–88 % and the radar artefact by 48–81 %.
   - Only the abstract was read; the work is medical; it changes how the panel runs, so it cannot correct data already delivered.
-- Software lag models by linear or nonlinear deconvolution appear only in search snippets; no readable source describes them.
+- Software lag models by linear or nonlinear [deconvolution](../glossary/d.md#deconvolution) appear only in search snippets; no readable source describes them.
 
 ### Noise models for raw counts
 
@@ -57,20 +57,20 @@ What counts as "raw" varies: one practice paper defines the original radiographi
   - The model also handles zero and negative readings, which break the usual log step ([log transform](../glossary/b.md#beer-lambert-law)).
   - The level of electronic noise is an input. Tests used 50–100 photons per ray; the origin is ultra-low-dose medical CT.
   - Scatter and beam hardening are not part of the model.
-- A Poisson model with a [blank scan](../glossary/f.md#flat-field-correction) and a known background (scatter) term is the basis of one polyenergetic reconstruction [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md).
+- A Poisson model with a [blank scan](../glossary/f.md#flat-field-correction) and a known background (scatter) term is the basis of one [polyenergetic reconstruction](../glossary/p.md#polyenergetic-reconstruction) [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md).
 
 ### Drift and focal spot
 
 - Thermal drift moves the focal spot and distorts the manipulator during a scan, so projections shift against each other [de Oliveira et al. 2014](../sources/t/thermal-drift-geometric-errors-ct_deoliveira_2014.md).
-  - A re-taken first projection at the end gives the shift, spread over all projections in proportion; sphere roundness error fell (abstract only, no numbers).
-- On one 450 kV system, changing the focal spot from 0.4 to 1.0 mm changed the resolution (MTF) by only about 5 %; detector cross-talk was the larger blur [Karimi et al. 2022](../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md).
+  - A re-taken first projection at the end gives the shift, spread over all projections in proportion; sphere [roundness](../glossary/r.md#roundness) error fell (abstract only, no numbers).
+- On one 450 kV system, changing the focal spot from 0.4 to 1.0 mm changed the resolution (MTF) by only about 5 %; [detector cross-talk](../glossary/d.md#detector-cross-talk) was the larger blur [Karimi et al. 2022](../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md).
 - A ball-phantom calibration names focal-spot drift as future work [Zhao et al. 2015a](../sources/g/geometric-parameters-two-piece-ball-micro-ct_zhao_2015.md).
 
 ### Scatter
 
-- [Scattered photons](../glossary/s.md#scatter) add a smooth background that causes cupping and streaks and blurs edges; the full account is on [Scatter estimation and correction](scatter-estimation-and-correction.md).
+- [Scattered photons](../glossary/s.md#scatter) add a smooth background that causes [cupping](../glossary/c.md#cupping) and streaks and blurs edges; the full account is on [Scatter estimation and correction](scatter-estimation-and-correction.md).
 - Method families found: [scatter kernel superposition](../glossary/s.md#scatter-kernel-superposition) [Sun et al. 2025](../sources/s/scatter-correction-microfocus-dual-source_sun_2025.md); a learned estimate from projections plus a first reconstruction [Iskender & Bresler 2021](../sources/s/scatter-correction-physics-inspired-deep-learning_iskender_2021.md);
-  a scatter model inside polyenergetic reconstruction [Mason et al. 2018](../sources/p/polyenergetic-scatter-model-fusion-cbct_mason_2018.md); blind deconvolution [Xie & Yan 2016](../sources/s/scatter-correction-regularized-deconvolution-cbct_xie_2016.md).
+  a scatter model inside polyenergetic reconstruction [Mason et al. 2018](../sources/p/polyenergetic-scatter-model-fusion-cbct_mason_2018.md); [blind deconvolution](../glossary/b.md#blind-deconvolution) [Xie & Yan 2016](../sources/s/scatter-correction-regularized-deconvolution-cbct_xie_2016.md).
 - Physics and hardware measurements for industrial energies are in four further sources, also on the sub-page
   [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md) [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md) [Bhatia 2016](../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md) [Tisseur et al. 2018](../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md).
 
@@ -78,11 +78,11 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 
 - [Beam hardening](../glossary/b.md#beam-hardening) makes attenuation grow less than linearly with thickness; [beam-hardening linearisation](../glossary/b.md#beam-hardening-linearisation) maps measured values back onto a straight line.
 - A review of industrial correction families states that multi-material correction without knowledge of spectrum or materials remains open [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md).
-- A thesis compared linearisation, segmentation-based linearisation, dual energy and iterative correction on industrial phantoms [Cao 2019](../sources/b/beam-hardening-correction-algorithms-industrial-ct-thesis_cao_2019.md).
+- A thesis compared linearisation, segmentation-based linearisation, dual energy and iterative correction on industrial [phantoms](../glossary/p.md#phantom) [Cao 2019](../sources/b/beam-hardening-correction-algorithms-industrial-ct-thesis_cao_2019.md).
   - As stated there, linearisation reduced artefacts only near the dense material; dual energy was the most sensitive to a wrong spectrum.
 - Reprojection methods that estimate the spectrum from the data belong to [stage E (volume artefact correction)](E-volume-artefact-correction.md) [Van Gompel et al. 2011](../sources/i/iterative-beam-hardening-correction-ct_vangompel_2011.md) [Zhao et al. 2018](../sources/m/multi-material-beam-hardening-correction-ct_zhao_2018.md).
 - XCal estimates the effective [X-ray spectrum](../glossary/x.md#x-ray-spectrum) (source, filters and detector) from scans of known objects at several voltages [Li et al. 2025](../sources/x/xcal-model-based-spectral-calibration_li_2025.md).
-  - In simulation, the mean normalised error of the spectrum was 0.00083–0.00168, against 0.0165–0.0324 for a baseline method.
+  - In simulation, the mean [normalised error](../glossary/n.md#normalised-error) of the spectrum was 0.00083–0.00168, against 0.0165–0.0324 for a baseline method.
 - Models that put the spectrum into the reconstruction itself are on [Reconstruction (stage D)](D-reconstruction.md) [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md) [Gu & Dogandžić 2015](../sources/p/polychromatic-reconstruction-mass-attenuation-spectrum_gu_2015.md).
 
 ## Open-source tools
@@ -99,7 +99,7 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 ## Uncertainty
 
 - One reconstruction model carries the uncertainty of the flat field into the volume; under normal exposure its effect is stated to be small [Aggrawal et al. 2017](../sources/c/convex-reconstruction-uncertain-flat-fields_aggrawal_2017.md).
-- The Monte Carlo reconstruction concept sketches dark/flat and scatter-estimate uncertainty as perturbed projections; only geometry was carried out [Ferrucci et al. 2021](../sources/m/monte-carlo-reconstruction-uncertainty-ct_ferrucci_2021.md).
+- The [Monte Carlo reconstruction](../glossary/m.md#monte-carlo-reconstruction) concept sketches dark/flat and scatter-estimate uncertainty as perturbed projections; only geometry was carried out [Ferrucci et al. 2021](../sources/m/monte-carlo-reconstruction-uncertainty-ct_ferrucci_2021.md).
 - In a hole-plate simulation, gain-correction residuals gave the largest single deviation, about 0.018 mm, and focal-spot blur about 0.016 mm
   [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
 - Where the chain breaks: [D1 (corrected projections)](../data-levels/D1-corrected-projections.md) loses the raw noise statistics and the record of which corrections were applied. No source states how a system records them.
@@ -108,7 +108,7 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 
 - No readable source on lag, afterglow or burn-in of industrial panels, or on bad-pixel detection.
 - No readable source estimates drift or focal-spot movement from projections, or the noise parameters (photon transfer) of industrial panels.
-- Photon-counting detector corrections are covered by one neutron data set only.
+- [Photon-counting detector](../glossary/p.md#photon-counting-detector) corrections are covered by one neutron data set only.
 - Monte Carlo scatter workflows (gVXR, Geant4) were not studied as correction tools.
 - Many sources use medical phantoms or [synchrotron](../glossary/s.md#synchrotron) data; transfer to laboratory industrial scanners is stated by the authors only for some.
 - Only a few sources judge a correction by its effect on measured dimensions.

@@ -13,17 +13,17 @@
 - [Charbauski 2020](casting-sampling-process_charbauski_2020.md) — The Sampling Process
 - [CCL WG-MRA 2024](ccl-key-comparison-guidelines-gd3_bipm_2024.md) — CCL-GD-3 Guide to preparation of key comparison reports in dimensional metrology, v1.7 (July 2024; earlier versions 2012–2020)
 - [Lim et al. 2020](cdwo4-scintillator-thickness-high-energy-detector_lim_2020.md) — 고에너지 X-선 영상검출을 위한 CdWO4 섬광체 두께와 반사체의 반사율 변화에 따른 광 수집량의 변화
-- [Cen cr 13935 generic NDE data format (2000)](cen-cr-13935-generic-nde-data-format_cen_2000.md) — CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format model; German edition DIN-Fachbericht 89:2000 Zerstörungsfreie Prüfung — Mo
+- [CEN CR 13935:2000](cen-cr-13935-generic-nde-data-format_cen_2000.md) — CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format model; German edition DIN-Fachbericht 89:2000 Zerstörungsfreie Prüfung — Mo
 - [Moritoki 1990](central-bursting-drawing-extrusion_moritoki_1990.md) — Central bursting in drawing and extrusion under plane strain
 - [Manta 2024](certificato-taratura-digitale_manta_2024.md) — Il Certificato di Taratura Digitale
-- [US NRC. 10](cfr10-part50-appb-qa-criteria_nrc_2026.md) — US NRC. 10 — CFR Part 50 Appendix B — Quality Assurance Criteria for Nuclear Power Plants and Fuel Reprocessing Plants
-- [US FDA. 21](cfr21-part11-electronic-records_fda_2026.md) — US FDA. 21 — CFR Part 11 Electronic Records; Electronic Signatures
+- [10 CFR Part 50 Appendix B](cfr10-part50-appb-qa-criteria_nrc_2026.md) — US NRC. 10 — CFR Part 50 Appendix B — Quality Assurance Criteria for Nuclear Power Plants and Fuel Reprocessing Plants
+- [21 CFR Part 11](cfr21-part11-electronic-records_fda_2026.md) — US FDA. 21 — CFR Part 11 Electronic Records; Electronic Signatures
 - [Mukunoki et al. 2021](cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md) — Conjugate Gradient Solvers with High Accuracy and Bit-wise Reproducibility between CPU and GPU using Ozaki scheme
 - [CGPM 2022](cgpm-2022-resolution2-digital-transformation_bipm_2022.md) — Resolution 2 of the 27th meeting of the General Conference on Weights and Measures: On the global digital transformation and the International System 
 - [CGPM 2026](cgpm-2026-resolution3-digital-transformation_bipm_2026.md) — Resolution 3 of the 28th meeting of the General Conference on Weights and Measures: On the further digital transformation of the global metrology syst
 - [Anthony et al. 1993](chebyshev-best-fit-geometric-elements_anthony_1993.md) — Chebyshev best-fit geometric elements
-- [Chinese GPS uncertainty decision standards](chinese-gps-uncertainty-decision-standards_sac.md) — Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards information pla
-- [Chinese national GUM family](chinese-national-gum-family_sac.md) — Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评定和表示 (Guid
+- [Chinese GPS uncertainty and decision-rule standards (series)](chinese-gps-uncertainty-decision-standards_sac.md) — Chinese national adoptions of the GPS uncertainty and decision-rule standards (TC240; series entry; status from the national standards information pla
+- [Chinese GUM adoptions (series)](chinese-national-gum-family_sac.md) — Chinese national adoptions of the GUM suite and the national metrology specifications on uncertainty (series entry): GB/T 27418-2017 测量不确定度评定和表示 (Guid
 - [CINES – Centre Informatique National de… 2022](cines-format-selection_cines.md) — File format selection (Expertises – file format – sélection)
 - [Possolo 2021](cipm-mra-g-11-explanations_possolo_2021.md) — CIPM MRA-G-11 v1.2 — explanations
 - [Abdul-Rahman & Chernov 2015](circle-fit-numerically-stable_abdul-rahman_2015.md) — Fast and numerically stable circle fit
@@ -37,7 +37,7 @@
 - [Linardatos et al. 2021](cmos-ndt-detector-dqe-mtf-nnps_linardatos_2021.md) — On the Response of a Micro Non-Destructive Testing X-ray Detector
 - [Myronenko & Song 2010](coherent-point-drift-registration_myronenko_2010.md) — Point Set Registration: Coherent Point Drift
 - [Patera & Skala 2004](comparison-isosurface-extraction-methods_patera_2005.md) — A comparison of fundamental methods for iso-surface extraction
-- [김준호 Kim et al. 2016](composite-multiple-segment-profile_kim_2016.md) — Profile의 Composite와 Multiple Single-Segment Control의 비교 연구
+- [Kim et al. 2016](composite-multiple-segment-profile_kim_2016.md) — Profile의 Composite와 Multiple Single-Segment Control의 비교 연구
 - [Qin et al. 2017](composite-positional-tolerance-semantics-ontology_qin_2016.md) — Explicitly representing the semantics of composite positional tolerance for patterns of holes
 - [ISO 7822:1990](composite-void-content-test-standards_iso_1990.md) — ISO 7822:1990 — Textile glass reinforced plastics — Determination of void content — Loss on ignition, mechanical disintegration and statistical counti
 - [McCaleb 1999](conceptual-data-model-datum-systems_mccaleb_1999.md) — A Conceptual Data Model of Datum Systems
@@ -47,16 +47,16 @@
 - [Mehrtash et al. 2020](confidence-calibration-segmentation_mehrtash_2020.md) — Confidence calibration and predictive uncertainty estimation for deep medical image segmentation
 - [Angelopoulos & Bates 2023](conformal-prediction-gentle-introduction_angelopoulos_2021.md) — Conformal prediction: a gentle introduction
 - [Mossina et al. 2024](conformal-semantic-segmentation-posthoc_mossina_2024.md) — Conformal semantic image segmentation: post-hoc quantification of predictive uncertainty
-- [УНИИМ – филиал ФГУП «ВНИИМ им. Д.И. Менделеева» 2024](conformity-decisions-calibration-mi-3682_uniim_2024.md) — МИ 3682-2024 ГСИ
+- [UNIIM 2024](conformity-decisions-calibration-mi-3682_uniim_2024.md) — МИ 3682-2024 ГСИ
 - [Huff & Poovathingal 2026](consistent-interface-reconstruction-fill-fractions_huff_2026.md) — A consistent interface reconstruction and coupling method for multiphysics simulations
 - [Belnoue et al. 2018](consolidation-defect-generation-thick-composites_belnoue_2018.md) — Consolidation-driven defect generation in thick composite parts
 - [Shakarji & Srinivasan 2015](constrained-l2-planar-datum-establishment_shakarji_2015.md) — A Constrained L2 Based Algorithm for Standardized Planar Datum Establishment
 - [Shakarji & Srinivasan 2017](constrained-least-squares-planes-parallel-planes-datums_shakarji_2017.md) — Convexity and Optimality Conditions for Constrained Least-Squares Fitting of Planes and Parallel Planes to Establish Datums
 - [Shakarji & Srinivasan 2018](constrained-ls-circles-spheres-algorithms_shakarji_2018.md) — On Algorithms and Heuristics for Constrained Least-Squares Fitting of Circles and Spheres to Support Standards
 - [Shakarji & Srinivasan 2016](constrained-total-least-squares-planar-datum_shakarji_2016.md) — Theory and algorithm for planar datum establishment using constrained total least-squares
-- [宁波市住房和城乡建设局 2022](construction-unified-record-forms-ningbo_nbjs_2022.md) — 宁波市工程建设项目统一用表 通用分册 (English: Unified forms for construction projects in Ningbo — general volume)
+- [NBJS 2022](construction-unified-record-forms-ningbo_nbjs_2022.md) — 宁波市工程建设项目统一用表 通用分册 (English: Unified forms for construction projects in Ningbo — general volume)
 - [Aggrawal et al. 2017](convex-reconstruction-uncertain-flat-fields_aggrawal_2017.md) — A convex reconstruction model for X-ray tomographic imaging with uncertain flat-fields
-- [阿部誠 Abe 2008](coordinate-metrology-uncertainty-estimation_abe_2008.md) — 三次元座標計測の不確かさ推定
+- [Abe 2008](coordinate-metrology-uncertainty-estimation_abe_2008.md) — 三次元座標計測の不確かさ推定
 - [Terwiesch & Xu 2004](copy-exactly-ramp-up-strategy_terwiesch_2004.md) — The Copy-Exactly Ramp-Up Strategy: Trading-Off Learning With Process Change
 - [Jørgensen et al. 2021a](core-imaging-library-part1_jorgensen_2021.md) — Core Imaging Library — Part I: a versatile Python framework for tomographic imaging
 - [Papoutsellis et al. 2021](core-imaging-library-part2_papoutsellis_2021.md) — Core Imaging Library — Part II: multichannel reconstruction for dynamic and spectral tomography
@@ -64,7 +64,7 @@
 - [CoreTrustSeal Standards and Certification Board 2025](coretrustseal-requirements-2026-2028_coretrustseal_2025.md) — CoreTrustSeal Trustworthy Data Repositories Requirements 2026–2028, v01.00 (with separate Extended Guidance and Glossary)
 - [Stoudt et al. 2021](coverage-intervals_stoudt_2021.md) — Coverage Intervals
 - [CAN/CSA-B78.2-M91](csa-b78-2-dimensioning-tolerancing_csa_1991.md) — CAN/CSA-B78.2-M91 — Dimensioning and Tolerancing of Technical Drawings
-- [ČSN 01](csn-01-4401-form-position-tolerances_unm_1981.md) — ČSN 01 — 4401 Základní ustanovení zaměnitelnosti. Tolerance tvaru a polohy. Základní pojmy a definice / Basic principles of exchangeability. Tolerance
+- [ČSN 01 4401](csn-01-4401-form-position-tolerances_unm_1981.md) — ČSN 01 — 4401 Základní ustanovení zaměnitelnosti. Tolerance tvaru a polohy. Základní pojmy a definice / Basic principles of exchangeability. Tolerance
 - [Kowaluk & Ratajczyk 2015](ct-accuracy-test-gauges_kowaluk_2015.md) — Wzorce do badania dokładności przemysłowych tomografów komputerowych i przykłady ich zastosowania [Gauges for accuracy tests of industrial CT scanners
 - [Ratajczyk & Kowaluk 2016](ct-accuracy-verification-methods_ratajczyk_2016.md) — Metody sprawdzania dokładności przemysłowych tomografów komputerowych [Methods of accuracy verification of industrial CT scanners]
 - [Müller et al. 2012](ct-ball-plate-reference-object_muller_2012.md) — New reference object for metrological performance testing of industrial CT systems

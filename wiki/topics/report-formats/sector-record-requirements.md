@@ -7,7 +7,7 @@ This page gathers those rules for space, defence, nuclear, oil and gas, rail, el
 
 ## In brief
 
-- Space standards define each document by a [document requirements definition](../../glossary/d.md#document-requirements-definition); the inspection report links every requirement to its evidence and verdict.
+- Space standards define each document by a [document requirements definition](../../glossary/d.md#document-requirements-definition); the [inspection report](../../glossary/i.md#inspection-report) links every requirement to its evidence and verdict.
 - US nuclear rules fix the minimum content of inspection and test records: inspector, observation type, results, acceptability and action on deficiencies.
 - NATO final-inspection rules ask for inspection records, status marking, equipment confirmation and a certificate of conformity at release.
 - Oil-and-gas procurement pairs a quality specification with a list of documents to deliver; neither was read.
@@ -21,12 +21,12 @@ This page gathers those rules for space, defence, nuclear, oil and gas, rail, el
   - configuration data of the inspected item;
   - per requirement: the link to the verification control document, the documents used, place and date, expected finding, conformance or deviation with references, signature and date;
   - a comparison with requirements and a verification close-out judgement.
-- The inspection report may sit inside the test report when inspection and testing are combined.
+- The inspection report may sit inside the [test report](../../glossary/t.md#test-report) when inspection and testing are combined.
 - The definitions set content, not layout or file format; the verification control document lives through the project's phases.
 - [Nonconformance reports](../../glossary/n.md#nonconformance-report) and [requests for deviation](../../glossary/r.md#request-for-deviation) are referenced from these documents.
-- The quality-assurance standard defines the [end item data package](../../glossary/e.md#end-item-data-package) and certificate of conformance delivered for acceptance [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md).
+- The quality-assurance standard defines the [end item data package](../../glossary/e.md#end-item-data-package) and [certificate of conformance](../../glossary/c.md#certificate-of-conformance) delivered for acceptance [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md).
 - Not read: the nonconformance-report definition (ECSS-Q-ST-10-09) and the test document definitions (ECSS-E-ST-10-03).
-- The space NDT report is on [CT and NDT report clauses](ct-and-ndt-report-clauses.md); the additive manufacturing reports are on [Additive manufacturing data and build records](additive-manufacturing-data-records.md).
+- The space NDT report is on [CT and NDT report clauses](ct-and-ndt-report-clauses.md); the [additive manufacturing](../../glossary/a.md#additive-manufacturing) reports are on [Additive manufacturing data and build records](additive-manufacturing-data-records.md).
 
 ## Defence
 
@@ -60,7 +60,7 @@ This page gathers those rules for space, defence, nuclear, oil and gas, rail, el
 ## Rail
 
 - EN 15085-5:2023 covers inspection, testing and documentation of welds in railway vehicles [EN 15085-5:2023](../../sources/e/en-15085-5-railway-welding-inspection-documentation_cen_2023.md).
-  - Its contents list a first article inspection clause with FAI requirements and FAI documentation requirements, plus documentation, nonconformance and traceability clauses.
+  - Its contents list a [first article inspection](../../glossary/f.md#first-article-inspection) clause with FAI requirements and FAI documentation requirements, plus documentation, [nonconformance](../../glossary/n.md#nonconformance) and traceability clauses.
   - The 2023 edition removed the former declaration-of-conformity clause. Only the preview was read.
 
 ## Electronics
@@ -103,21 +103,21 @@ This page gathers those rules for space, defence, nuclear, oil and gas, rail, el
 
 ## Sources
 
-- [Api spec q1 oil gas qms (2023)](../../sources/a/api-spec-q1-oil-gas-qms_api_2023.md) — API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural Gas Industry, 10th 
+- [10 CFR Part 50 Appendix B](../../sources/c/cfr10-part50-appb-qa-criteria_nrc_2026.md) — US NRC. 10 — CFR Part 50 Appendix B — Quality Assurance Criteria for Nuclear Power Plants and Fuel Reprocessing Plants
+- [API Specification Q1](../../sources/a/api-spec-q1-oil-gas-qms_api_2023.md) — API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural Gas Industry, 10th 
 - [ASME NQA-1-2024](../../sources/a/asme-nqa-1-nuclear-qa_asme_2024.md) — ASME NQA-1-2024 — Quality Assurance Requirements for Nuclear Facility Applications
 - [ECSS-E-ST-10-02C](../../sources/e/ecss-e-st-10-02c-rev1-verification_ecss_2018.md) — ECSS-E-ST-10-02C — Space engineering — Verification. Noordwijk: ESA Requirements and Standards Division for ECSS. 51 pp.
 - [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md) — ECSS-Q-ST-20C — Space product assurance — Quality assurance. Noordwijk: ESA Requirements and Standards Division for ECSS. 68 pp.
 - [EN 15085-5:2023](../../sources/e/en-15085-5-railway-welding-inspection-documentation_cen_2023.md) — EN 15085-5:2023 — Railway applications — Welding of railway vehicles and components — Part 5: Inspection, testing and documentation
 - [IEEE Std 1636.1-2018](../../sources/i/ieee-1636-1-simica-test-results_ieee_2018.md) — IEEE Std 1636.1-2018 — Software Interface for Maintenance Information Collection and Analysis (SIMICA): Exchanging Test Results and Session Information via XML and OWL
+- [IEEJ 2025](../../sources/j/jec-4003-hydro-turbine-dimensional-inspection_ieej_2025.md) — JEC-4003:2025 水車及びポンプ水車の寸法検査標準 (English: Standard for dimensional inspection of hydraulic turbines and pump-turbines), revised edition; first issued 1983 as JEC-215
 - [IOGP JIP33 2019](../../sources/i/iogp-jip33-quality-requirements-specifications_iogp_2022.md) — Quality Requirements Specifications (QRS, IOGP S-6xxQ / S-7xxQ series, e.g. S-616Q line pipe v2022-08, S-619Q unfired fusion-welded pressure vessels v2022-04, S-708Q …
-- [IPC electronics data exchange traceability standards](../../sources/i/ipc-electronics-data-exchange-traceability-standards_ipc.md) — IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designation and t
+- [IPC data-exchange standards (series)](../../sources/i/ipc-electronics-data-exchange-traceability-standards_ipc.md) — IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designation and t
+- [NBJS 2022](../../sources/c/construction-unified-record-forms-ningbo_nbjs_2022.md) — 宁波市工程建设项目统一用表 通用分册 (English: Unified forms for construction projects in Ningbo — general volume)
+- [NMPA 2021](../../sources/m/medical-device-self-test-report-framework_nmpa_2021.md) — 医疗器械注册自检管理规定 (English: Provisions on self-testing for medical device registration), Announcement 2021 No. 126 of 2021-10-21; read copy: public-comment draft …
 - [US Department of Defense 1997](../../sources/t/test-inspection-report-did_dod_1997.md) — DI-NDTI-80809B Data Item Description: Test/Inspection Report
-- [US NRC. 10](../../sources/c/cfr10-part50-appb-qa-criteria_nrc_2026.md) — US NRC. 10 — CFR Part 50 Appendix B — Quality Assurance Criteria for Nuclear Power Plants and Fuel Reprocessing Plants
 - [Úřad pro obrannou standardizaci 2021a](../../sources/a/aectp-100-environmental-guidelines-cos-999937_uos_2021.md) — ČOS 999937, 1
 - [Úřad pro obrannou standardizaci 2021b](../../sources/a/aqap-2131-final-inspection-test-cos-051673_uos_2021.md) — ČOS 051673, 1. vydání, Změna 1: Požadavky NATO na ověřování kvality při výstupní kontrole a zkoušení (implements NATO AQAP-2131(C) NATO Quality Assurance Requirements …
-- [国家药品监督管理局 2021](../../sources/m/medical-device-self-test-report-framework_nmpa_2021.md) — 医疗器械注册自检管理规定 (English: Provisions on self-testing for medical device registration), Announcement 2021 No. 126 of 2021-10-21; read copy: public-comment draft …
-- [宁波市住房和城乡建设局 2022](../../sources/c/construction-unified-record-forms-ningbo_nbjs_2022.md) — 宁波市工程建设项目统一用表 通用分册 (English: Unified forms for construction projects in Ningbo — general volume)
-- [電気学会 電気規格調査会 2025](../../sources/j/jec-4003-hydro-turbine-dimensional-inspection_ieej_2025.md) — JEC-4003:2025 水車及びポンプ水車の寸法検査標準 (English: Standard for dimensional inspection of hydraulic turbines and pump-turbines), revised edition; first issued 1983 as JEC-215
 
 ## Built from
 

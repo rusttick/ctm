@@ -93,7 +93,7 @@ Main article: [Welding and brazing imperfections](../topics/defects-by-material-
 
 *Also: independency; principle of independency; Unabhängigkeitsprinzip; 独立の原則; 独立原则; principio de independencia; independence principle*
 
-The ISO GPS default that each requirement holds on its own; in particular a size tolerance, read as a two-point size, does not limit form. [平野重雄 Hirano et al. 2019](../sources/s/size-tolerance-teaching-errors_hirano_2019.md) [ISO 8015:2011](../sources/i/iso-8015-gps-fundamentals_iso_2011.md)
+The ISO GPS default that each requirement holds on its own; in particular a size tolerance, read as a two-point size, does not limit form. [Hirano et al. 2019](../sources/s/size-tolerance-teaching-errors_hirano_2019.md) [ISO 8015:2011](../sources/i/iso-8015-gps-fundamentals_iso_2011.md)
 ASME's default is the opposite, Rule #1. [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md)
 
 Main article: [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)

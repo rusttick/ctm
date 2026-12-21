@@ -25,7 +25,7 @@ Ghaffarian, R. (2012). 3D X-ray CT for BGA/CGA Workmanship Defect Detection. JPL
 - **Concepts:** workmanship defect; solder void; porosity; bridge; open; cold joint; head-in-pillow (to check); CGA column damage; 2D vs 3D X-ray.
 - **Materials and conditions:** SnPb and Pb-free solder; plastic and ceramic BGA/CGA packages on PCBs.
 - **Stated limitations:** 2D and 3D X-ray showed limited detection for some defect types; optical microscopy remains the reference for many workmanship criteria (as stated).
-- **Follow up:** IPC-A-610, IPC-7095, J-STD-001 (see [IPC electronics acceptability standards (2024)](../i/ipc-electronics-acceptability-standards_ipc_2024.md)); NASA-STD-8739.x workmanship standards.
+- **Follow up:** IPC-A-610, IPC-7095, J-STD-001 (see [IPC acceptability standards (series)](../i/ipc-electronics-acceptability-standards_ipc_2024.md)); NASA-STD-8739.x workmanship standards.
 
 ## Named in the research record
 

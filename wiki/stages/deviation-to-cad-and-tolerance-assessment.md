@@ -10,7 +10,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 - The closest point on a [NURBS](../glossary/n.md#nurbs) face is found by iteration; the result depends on where the iteration starts.
 - Defective meshes make the inside-or-outside sign hard; [winding numbers](../glossary/w.md#winding-number) and offset surfaces are two answers.
 - NPL reports write tolerance assessment as constrained optimisation with general distance functions.
-- ISO GPS gives no rule for a single value from most zone tolerances; one paper proposes a "gauging zone".
+- ISO GPS gives no rule for a single value from most zone tolerances; one paper proposes a "[gauging zone](../glossary/g.md#gauging-zone)".
 - At [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), conformity can be judged from [grey values](../glossary/g.md#grey-value) without a surface.
 - No source defines how points are assigned to CAD faces, and no open code does it for STEP faces.
 
@@ -21,7 +21,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
   - It also covers line-surface and surface-surface intersections; it was written for analysis models, not metrology.
   - It is a local method with no robustness analysis.
 - NPL reports give point-to-surface distance functions with gradients for explicit, implicit and parametric surfaces [Butler et al. 1994](../sources/a/algorithms-geometric-tolerance-assessment_butler_1994.md).
-- The generalised winding number decides inside or outside even for meshes with holes, self-intersections or duplicate parts, and for oriented point clouds [Barill et al. 2018](../sources/f/fast-winding-numbers-soups-clouds_barill_2018.md).
+- The generalised winding number decides inside or outside even for meshes with holes, [self-intersections](../glossary/s.md#self-intersection) or duplicate parts, and for oriented [point clouds](../glossary/p.md#point-cloud) [Barill et al. 2018](../sources/f/fast-winding-numbers-soups-clouds_barill_2018.md).
   - A tree groups distant triangles into approximations, with an accuracy parameter.
   - Speed-ups up to a thousandfold were stated; on one model, 0.578 s of set-up and 3.01 µs per query against 4,080 µs for direct evaluation.
   - It needs consistently oriented normals; one stated use is giving a sign to an [unsigned distance field](../glossary/u.md#unsigned-distance-field).
@@ -65,19 +65,19 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 |----------------|-------------------|-----------|
 | size, least squares | NIST and NPL reference algorithms | generic fits |
 | size, two-point or statistical | none (leads walled) | none |
-| form, minimum zone; inscribed or circumscribed size | Chebyshev families | none |
+| form, [minimum zone](../glossary/m.md#minimum-zone); inscribed or circumscribed size | Chebyshev families | none |
 | datums | constrained planar fits | none |
 | orientation, location, [position tolerance](../glossary/p.md#position-tolerance) | optimisation formulation | none |
 | profile, free form | point-to-NURBS, signed distance | signed distances |
 | [runout](../glossary/r.md#runout) | none | none |
-| general tolerances | none | none |
+| [general tolerances](../glossary/g.md#general-tolerance) | none | none |
 
 - For general tolerances, the record holds a project report on implicit general tolerances in 3D models, with no algorithm [Steger et al. 2025](../sources/0-9/3d-implicit-general-tolerances-din2769_steger_2025.md).
 
 ## Conformity without a surface
 
 - One proposal stores tolerance zones as voxel sets for the minimum and maximum material in an enriched voxel model [Moroni et al. 2017](../sources/g/gps-verification-additive-manufacturing_moroni_2017.md).
-  - The CT volume is compared with this nominal by normalised [mutual information](../glossary/m.md#mutual-information) after registration.
+  - The CT volume is compared with this nominal by normalised [mutual information](../glossary/m.md#mutual-information) after [registration](../glossary/r.md#registration).
   - On an additively made bracket (40.71 µm voxels), the value was 0.715; using it to state conformity needs further study (authors).
 - A later method judges conformity from grey values against voxelised maximum- and minimum-material continua [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md).
   - It outputs a conformance statement, not a measured value; risks come from simulation on grey-value statistics of inner and outer shells.
@@ -85,7 +85,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 
 ## Nominal and characteristic inputs
 
-- Machine-readable [PMI](../glossary/p.md#pmi) travels only in STEP AP242 and only with exact [B-rep](../glossary/b.md#b-rep) geometry, not tessellated geometry [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md) [ISO 10303-242:2025](../sources/i/iso-10303-242_iso_2025.md).
+- [Machine-readable](../glossary/m.md#machine-readable) [PMI](../glossary/p.md#pmi) travels only in STEP AP242 and only with exact [B-rep](../glossary/b.md#b-rep) geometry, not tessellated geometry [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md) [ISO 10303-242:2025](../sources/i/iso-10303-242_iso_2025.md).
 - NIST tests of GD&T in CAD systems found datum targets and hole dimensions to be frequent error sources for some systems [Lipman & Filliben 2020](../sources/t/testing-gdt-implementations-cad_lipman_2020.md).
 - In a test with one part and one receiving program, 47 % of the PMI transferred and could be evaluated, 13 % transferred but could not, and 40 % only partly [Ronďoš 2023](../sources/d/drawingless-documentation-engineering_rondos_2023.md).
 - [QIF](../glossary/q.md#qif) gives each characteristic a definition, a nominal, an item on the part and a measured value [Dimensional Metrology Standards Consortium 2018a](../sources/q/qif3-mbd-plan-schema_dmsc_2018.md).
@@ -93,7 +93,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 
 ## Open-source tools
 
-- Point-to-mesh and signed distances: [libigl](../software/libigl.md) (MPL-2.0, copyleft part GPL-3.0; also fast winding numbers), [trimesh](../software/trimesh.md) (MIT), [Open3D](../software/open3d.md) (MIT), [CloudCompare](../software/cloudcompare.md) (GPL version 2 or later), [VCGlib and MeshLab](../software/vcglib-and-meshlab.md) (GPL-3.0).
+- Point-to-mesh and signed distances: [libigl](../software/libigl.md) (MPL-2.0, [copyleft](../glossary/c.md#copyleft) part GPL-3.0; also fast winding numbers), [trimesh](../software/trimesh.md) (MIT), [Open3D](../software/open3d.md) (MIT), [CloudCompare](../software/cloudcompare.md) (GPL version 2 or later), [VCGlib and MeshLab](../software/vcglib-and-meshlab.md) (GPL-3.0).
 - Reading nominals and PMI: [Open CASCADE Technology](../software/open-cascade-technology.md) (LGPL-2.1 with an exception) and [pythonocc-core](../software/pythonocc-core.md) (LGPL-3.0), which wraps it.
   Also [NIST STEP File Analyzer](../software/nist-step-file-analyzer-and-viewer.md) (no licence stated), [STEPcode](../software/stepcode.md) (BSD-3-Clause) and [StepParser](../software/stepparser.md) (GPL-3.0).
 - Tessellated and QIF nominals: [lib3mf](../software/lib3mf.md) (BSD-2-Clause), [qif-brep2mesh](../software/qif-brep2mesh.md) (MIT), [QIF bindings](../software/qif-bindings-and-samples.md) (BSL-1.0).
@@ -104,7 +104,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 ## Gaps and open questions
 
 - Sign conventions for point-to-face deviation and ISO 5459 association for tessellated datums: no free source found.
-- Free-form minimum zone and profile tolerance on tessellated nominals at CT point density: only walled leads (interior-point, sequential quadratic programming, zone fitting, medial axis).
+- Free-form minimum zone and profile tolerance on tessellated nominals at CT point density: only walled leads (interior-point, sequential quadratic programming, zone fitting, [medial axis](../glossary/m.md#medial-axis)).
 - Tolerances on tessellated-only nominals: two papers were not read [Leirmo et al. 2020](../sources/t/tolerancing-from-stl-data_leirmo_2020.md) [Hallmann et al. 2019](../sources/g/gdt-pmi-mapping-step-stl_hallmann_2019.md).
 - Open in the standards: SZ, CZ and CZR optionality; the measurand of zone specifications; general tolerances and rounding rules.
 - ISO 14405 statistical size against ASME, and runout: no algorithm source.

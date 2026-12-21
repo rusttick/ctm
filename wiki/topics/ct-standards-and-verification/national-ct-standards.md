@@ -7,7 +7,7 @@ This page lists, country by country, what the research found and what it looked 
 
 ## In brief
 
-- Japan has a CT acceptance test standard (JIS B 7440-11:2024), a CT vocabulary (JIS B 7442:2013), and an accreditation scheme that covers CT measuring systems.
+- Japan has a CT [acceptance test](../../glossary/a.md#acceptance-test) standard (JIS B 7440-11:2024), a CT vocabulary (JIS B 7442:2013), and an [accreditation](../../glossary/a.md#accreditation) scheme that covers CT measuring systems.
 - Germany has the VDI/VDE 2630 series; the United States has ASME B89.4.23 and the ASTM CT documents.
 - China has GB/T and military CT standards on the NDT side, but no dimensional CT standard and no calibration specification for dimensional CT.
 - Korea has adopted ISO 15708 parts; Russia has no CT standard according to a 2023 paper.
@@ -16,17 +16,17 @@ This page lists, country by country, what the research found and what it looked 
 
 ## Japan
 
-- JIS B 7440-11:2024, the acceptance and reverification test for CT measuring systems, set up independently with the ISO draft as reference [JIS B 7440-11:2024](../../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md); see [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md).
+- JIS B 7440-11:2024, the acceptance and [reverification test](../../glossary/r.md#reverification-test) for CT measuring systems, set up independently with the ISO draft as reference [JIS B 7440-11:2024](../../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md); see [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md).
   - JIS B 7440-13:2024 for optical 3D measuring systems was established the same day.
 - JIS B 7442:2013, industrial CT vocabulary in seven term groups [JIS B 7442:2013](../../sources/j/jis-b-7442-industrial-xct-vocabulary_jsa_2013.md); see [CT vocabulary standards](ct-vocabulary-standards.md).
-- The [JCSS](../../glossary/j.md#jcss) calibration guidance for coordinate measuring machines lists JIS B 7440-11, and the participation policy URP33 applies to it [JCSS guidance JCT20113](../../sources/j/jcss-technical-guidance-cmm-jct20113_nite_2026.md) [IAJapan URP33](../../sources/p/pt-ilc-participation-policy-urp33_iajapan_2026.md); see [Accreditation of CT laboratories](accreditation-of-ct-laboratories.md).
-- A 2022 tutorial by an author at the national metrology institute explains which indicators matter for which task [Matsuzaki 2022](../../sources/x/xct-measurement-performance_matsuzaki_2022.md); see [Image quality and resolution verification](ct-image-quality-verification.md).
+- The [JCSS](../../glossary/j.md#jcss) calibration guidance for [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine) lists JIS B 7440-11, and the participation policy URP33 applies to it [JCSS guidance JCT20113](../../sources/j/jcss-technical-guidance-cmm-jct20113_nite_2026.md) [IAJapan URP33](../../sources/p/pt-ilc-participation-policy-urp33_iajapan_2026.md); see [Accreditation of CT laboratories](accreditation-of-ct-laboratories.md).
+- A 2022 tutorial by an author at the [national metrology institute](../../glossary/n.md#national-metrology-institute) explains which indicators matter for which task [Matsuzaki 2022](../../sources/x/xct-measurement-performance_matsuzaki_2022.md); see [Image quality and resolution verification](ct-image-quality-verification.md).
 - A JIMA line-pair chart (JIMA-C006-R:2006, by the Japanese inspection instrument makers' association) is the common resolution check [Zwanenburg et al. 2026](../../sources/x/xct-spatial-resolution-verification-objects_zwanenburg_2026.md).
 - A Japanese CT accuracy guideline (2013 journal paper) and a 2015 paper on standardisation could not be read.
 
 ## China
 
-- Civil NDT standards: a 2012 GB/T series, phantoms (2017–2018), adoptions of the 2017 ISO 15708 parts (2021), an instrument test (2011) and a steel-thickness method.
+- Civil NDT standards: a 2012 GB/T series, [phantoms](../../glossary/p.md#phantom) (2017–2018), adoptions of the 2017 ISO 15708 parts (2021), an instrument test (2011) and a steel-thickness method.
   - Sources: [GB/T industrial CT series (2012–2018)](../../sources/g/gb-t-industrial-ct-series_sac_2012.md) [GB/T CT standards (2011–2021)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md); see [NDT standards for CT systems](ndt-ct-standards.md).
 - Military standards GJB 5311 and GJB 5312 (2004) [GJB 5311 and 5312](../../sources/g/gjb-industrial-ct-standards_gjb_2004.md).
 - A 2023 comparison of ISO, ASTM and GB/T CT standards [Xiao & Zhang 2023](../../sources/i/industrial-ct-standards-comparison_xiao_2023.md).
@@ -62,7 +62,7 @@ This page lists, country by country, what the research found and what it looked 
 
 ## Czech Republic
 
-- A 2013 master's thesis calibrated a micro-CT for length with three ball bars, using the Czech metrology vocabulary and ČSN ISO 5725 [Budiš 2013](../../sources/x/xray-microtomography-metrology-comparison_budis_2013.md); see [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md).
+- A 2013 master's thesis calibrated a micro-CT for length with three [ball bars](../../glossary/b.md#ball-bar), using the Czech metrology vocabulary and ČSN ISO 5725 [Budiš 2013](../../sources/x/xray-microtomography-metrology-comparison_budis_2013.md); see [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md).
 
 ## France
 
@@ -95,7 +95,7 @@ This page lists, country by country, what the research found and what it looked 
 
 - [ASME B89.4.23-2020](../../sources/a/asme-b89-4-23-xct-performance-evaluation_asme_2020.md) — ASME B89.4.23-2020 — X-Ray Computed Tomography (CT) Performance Evaluation
 - [Budiš 2013](../../sources/x/xray-microtomography-metrology-comparison_budis_2013.md) — Srovnání možností uplatnění rentgenové mikrotomografie v metrologii s konvenčními přístupy [Comparison of X-ray microtomography possibilities of application in metrology …
-- [GB t CT standards ISO adoptions supplement (2021)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
+- [Chinese CT standards, supplement (series)](../../sources/g/gb-t-ct-standards-iso-adoptions-supplement_sac_2021.md) — Chinese national CT standards not in gb-t-industrial-ct-series_sac_2012: GB/T 41123.1-2021, GB/T 41123.2-2021, GB/T 41123.3-2021 无损检测 工业射线计算机层析成像检测 第1部分：原理、设备和样
 - [GJB 5312-2004](../../sources/g/gjb-industrial-ct-standards_gjb_2004.md) — GJB 5312-2004 — 工业射线层析成像(CT)检测 [Industrial radiographic computed tomography (CT) testing]; GJB 5311-2004 工业CT系统性能测试方法 [Performance test methods for industrial CT …
 - [Guo et al. 2015](../../sources/c/ct-spatial-resolution-two-methods_guo_2015.md) — 工业CT系统空间分辨率两种测试方法分析与评价 [Analysis and evaluation of two assessment techniques for ICT scanner spatial resolution measurement]
 - [JIS B 7440-11:2024](../../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md) — JIS B 7440-11:2024 — 製品の幾何特性仕様（GPS）－座標測定システム（CMS）の受入検査及び定期検査－第11部：X線CTの原理を用いた座標測定システム / Geometrical product specifications (GPS) — Acceptance and reverification tests …

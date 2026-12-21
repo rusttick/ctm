@@ -7,7 +7,7 @@ Industry criteria and research describe what is checked before a definition is u
 
 ## In brief
 
-- [Product data quality](../../glossary/p.md#product-data-quality) (PDQ) checks look for geometric defects in exchanged CAD models: gaps, overlaps, kinks, inverted normals, tiny elements.
+- [Product data quality](../../glossary/p.md#product-data-quality) (PDQ) checks look for geometric [defects](../../glossary/d.md#defect) in exchanged [CAD models](../../glossary/c.md#cad-model): gaps, overlaps, kinks, inverted normals, tiny elements.
 - German automotive VDA 4955 and the international SASIG guidelines set such criteria; ISO 10303-59 carries criteria and check results inside STEP.
 - US defence practice adds 66 geometry criteria and 10 categories of annotation quality.
 - A taxonomy sorts model quality into morphologic, syntactic and semantic levels; available tools mostly check the low levels.
@@ -51,10 +51,10 @@ Industry criteria and research describe what is checked before a definition is u
 - A Chinese ontology-based study classes semantic representation errors in the PMI of an MBD model [Chen et al. 2024](../../sources/p/pmi-semantic-representation-errors-ontology_chen_2024.md):
   - associated-object errors: a linear size attached to points or edges instead of two proper elements, a tolerance on an inappropriate element, a datum feature symbol on an edge where a surface is required;
   - structural errors: missing, repeated or redundant dimensions;
-  - parameter errors: misused modifiers and inconsistent values among tolerances on one element, for example an orientation value that must exceed the form value, or circular runout below total runout;
+  - parameter errors: misused [modifiers](../../glossary/m.md#modifier) and inconsistent values among tolerances on one element, for example an orientation value that must exceed the form value, or circular [runout](../../glossary/r.md#runout) below total runout;
   - symbol errors as a fourth class.
-- Errors are found by ontology rules over PMI extracted from the CAD model and fed back to the designer; it covers GD&T, datum and roughness annotations.
-- A Japanese series checks the PDQ of semantic PMI in exchanged STEP files of 3D annotated models [Kono et al. 2025](../../sources/p/pmi-product-data-quality-3da-verification_kono_2025.md):
+- Errors are found by [ontology](../../glossary/o.md#ontology) rules over PMI extracted from the CAD model and fed back to the designer; it covers GD&T, datum and [roughness](../../glossary/r.md#roughness) annotations.
+- A Japanese series checks the PDQ of semantic PMI in exchanged STEP files of [3D annotated models](../../glossary/0-9.md#3d-annotated-model) [Kono et al. 2025](../../sources/p/pmi-product-data-quality-3da-verification_kono_2025.md):
   - the stated problem is that exchanged STEP data may lack the semantics even when the PMI looks present;
   - its three reports cover geometric tolerances, tolerances with datums and tolerances with modifiers, and show defects on the model; only abstracts were read.
 - The 2014 QIF demonstration checked the correctness of tolerance definitions before creating the inspection plan [Huang et al. 2016](../../sources/q/qif-end-to-end-demo-imts_huang_2016.md).

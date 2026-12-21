@@ -19,7 +19,7 @@ Most were recorded from catalogue data, so the record knows their titles and dat
   - Issued 2014-05-06, in force 2014-12-31; a review on 2022-01-14 concluded that it should be revised.
   - Its English title matches the DICONDE base practice; the degree of adoption is not shown.
   - Per a 2017 paper and search summaries, it defines a DICOM-aligned file format with a component–study–series–instance hierarchy and a modality code per file.
-  - Images from CT, computed radiography, ultrasonic, infrared and eddy-current testing can then be shown on one workstation. The text was not read.
+  - Images from CT, [computed radiography](../../glossary/c.md#computed-radiography), ultrasonic, infrared and eddy-current testing can then be shown on one workstation. The text was not read.
 - [GB/T 43613-2023](../../sources/g/gbt-43613-dr-image-processing-communication_sac_2023.md) covers image processing and communication for digital radiographic testing (in force 2023-12-28).
   - It follows the base standard as the ASTM digital-radiography practice follows the ASTM base practice; this correspondence is inferred from titles.
   - Single radiographs, and so CT [projections](../../glossary/p.md#projection) stored as radiographs, fall under it. Its content was not visible.
@@ -45,7 +45,7 @@ Most were recorded from catalogue data, so the record knows their titles and dat
 - [JIS B 9442:2019](../../sources/j/jis-b-9442-fav-format_jsa_2019.md) specifies the FAV ("fabricatable voxel") format for 3D models; only its five-page free preview was read.
   - A [voxel](../../glossary/v.md#voxel) is the smallest element to which shape, material, colour and bonding strength can be assigned; voxel shapes are not limited to cubes.
   - Analysis results and inspection result data can be attached to the design model, so design, analysis and inspection can exchange one model.
-  - The format is described in [XML](../../glossary/x.md#xml): metadata (id, title, author, licence), a palette of geometries and materials, voxel definitions, and objects with a grid and a structure.
+  - The format is described in [XML](../../glossary/x.md#xml): [metadata](../../glossary/m.md#metadata) (id, title, author, licence), a palette of geometries and materials, voxel definitions, and objects with a grid and a structure.
   - A university press release states that the 2019 version extends the format to structural-analysis results and 3D measurement data for checking dimensions and shape.
   - The record calls it one of the few national standards for a voxel data container. No ISO counterpart is named in the preview.
 
@@ -72,7 +72,7 @@ Most were recorded from catalogue data, so the record knows their titles and dat
 ## Sources
 
 - [ASTM E3267-21](../../sources/a/astm-e3267-diconde-bim-archiving-guide_astm_2021.md) — ASTM E3267-21 — Standard Guide for Building Information Models and Archiving for Digital Imaging and Communication in Nondestructive Evaluation (DICONDE)
-- [Cen cr 13935 generic NDE data format (2000)](../../sources/c/cen-cr-13935-generic-nde-data-format_cen_2000.md) — CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format model; German edition DIN-Fachbericht 89:2000 Zerstörungsfreie Prüfung — Modell für e
+- [CEN CR 13935:2000](../../sources/c/cen-cr-13935-generic-nde-data-format_cen_2000.md) — CEN Report CR 13935:2000 Non-destructive testing — Generic NDE data format model; German edition DIN-Fachbericht 89:2000 Zerstörungsfreie Prüfung — Modell für e
 - [Chasovnikov & Popov 2018](../../sources/c/ct-data-storage-algorithmisation_chasovnikov_2018.md) — Алгоритмизация системы хранения данных для компьютерного томографа [Algorithmisation of the data storage system for a computed tomograph]
 - [DIN/TS 25498](../../sources/d/din-ts-25498-diconde-workflow-data-management_din_draft.md) — DIN/TS 25498 — Non destructive testing — Digital Imaging and Communication in non destructive testing (DICONDE) including workflow and data management (German project …
 - [GB/T 30821-2014](../../sources/g/gbt-30821-ndt-digital-imaging-communication_sac_2014.md) — GB/T 30821-2014 — 无损检测 数字图像处理与通信 (Non-destructive testing — Practice for digital imaging and communication)

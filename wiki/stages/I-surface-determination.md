@@ -2,7 +2,7 @@
 
 # Surface determination (stage I)
 
-Surface determination finds where the surface of a part lies inside a CT volume, usually to a fraction of a [voxel](../glossary/v.md#voxel), and turns it into surface points.
+[Surface determination](../glossary/s.md#surface-determination) finds where the surface of a part lies inside a CT volume, usually to a fraction of a [voxel](../glossary/v.md#voxel), and turns it into surface points.
 Almost every dimension measured by CT is computed from these points, so the method and its settings move the measured sizes directly.
 
 Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [stage J (segmentation)](J-segmentation.md) · Works on: [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md)
@@ -11,7 +11,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 
 - Published methods fall into three groups: thresholds, region methods and boundary (edge) methods.
   Points are then extracted by [marching cubes](../glossary/m.md#marching-cubes), a [gravity-centre algorithm](../glossary/g.md#gravity-centre-algorithm) or a [gradient maximum along the normal](../glossary/g.md#gradient-maximum-along-the-normal).
-- The choice of [global threshold](../glossary/g.md#global-threshold) alone shifts measured diameters and can turn a passed acceptance test into a failed one.
+- The choice of [global threshold](../glossary/g.md#global-threshold) alone shifts measured diameters and can turn a passed [acceptance test](../glossary/a.md#acceptance-test) into a failed one.
 - Local and edge-based methods aim at a [sub-voxel](../glossary/s.md#sub-voxel) position taken from the grey-value profile across the edge.
 - An [edge offset](../glossary/e.md#edge-offset) remains even in ideal simulation, and its direction depends on [beam-hardening correction](../glossary/b.md#beam-hardening-correction).
 - Interfaces between two materials, and edge fringes from [phase contrast](../glossary/p.md#phase-contrast), are covered on their own pages.
@@ -21,7 +21,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 ## What is possible at each data level
 
 - [D0 (raw projections)](../data-levels/D0-raw-projections.md): all D2 options on one's own reconstruction.
-  In addition, a model of edge position in the projections, and [dual-energy CT](../glossary/d.md#dual-energy-ct) fusion of two scans.
+  In addition, a model of edge position in the [projections](../glossary/p.md#projection), and [dual-energy CT](../glossary/d.md#dual-energy-ct) fusion of two scans.
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): all D2 options on one's own reconstruction; [phase retrieval](../glossary/p.md#phase-retrieval) can be applied to the projections first.
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): global [ISO50 threshold](../glossary/i.md#iso50-threshold); local adaptive and iterative local thresholds; gradient maxima; [watershed](../glossary/w.md#watershed) with [elastic surface nets](../glossary/e.md#elastic-surface-nets);
   per-point [quality values](../glossary/l.md#local-quality-value); [level-crossing probability](../glossary/l.md#level-crossing-probability); voxel distributions from [Bayesian reconstruction](../glossary/b.md#bayesian-reconstruction).
@@ -48,8 +48,8 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 
 - A [local adaptive threshold](../glossary/l.md#local-adaptive-threshold) starts from a global surface, often ISO50, and moves each point to a local threshold within a search distance
   [Kraemer & Lanza 2016](../sources/m/measurement-procedure-dimensional-ct_kraemer_2016.md). The adapted strategies agreed well with each other.
-- A simulated steel pin inside a steel step cylinder was measured with a local adaptive threshold [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md).
-  - A non-zero edge offset remained even with a monochromatic source and no scatter.
+- A simulated steel pin inside a steel [step cylinder](../glossary/s.md#step-cylinder) was measured with a local adaptive threshold [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md).
+  - A non-zero edge offset remained even with a [monochromatic](../glossary/m.md#monochromatic) source and no [scatter](../glossary/s.md#scatter).
   - Internal and external features had different offsets; with no or over-corrected [beam hardening](../glossary/b.md#beam-hardening) correction the offset flipped or grew.
   - The diameter step where the pin enters the cylinder was about 2.5 µm with no correction, 3.5 µm over-corrected and near zero when optimised.
   - One offset term cannot correct parts where internal and external features coexist.
@@ -62,15 +62,15 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 
 - [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md): a [Canny edge detector](../glossary/c.md#canny-edge-detector) supplies start voxels.
   Each point then moves along the gradient to its maximum, found with a third-order Taylor expansion.
-  - Tested on a multi-stepped aluminium part calibrated on a [coordinate measuring machine](../glossary/c.md#coordinate-measuring-machine), voxel size about 32 µm.
-  - Size errors were comparable with other methods and form errors improved (as stated); one simple geometry only.
+  - Tested on a multi-stepped aluminium part calibrated on a [coordinate measuring machine](../glossary/c.md#coordinate-measuring-machine), [voxel size](../glossary/v.md#voxel-size) about 32 µm.
+  - Size errors were comparable with other methods and [form errors](../glossary/f.md#form-error) improved (as stated); one simple geometry only.
 - [Busch & Hausotte 2022](../sources/e/edge-detection-surface-determination-ct_busch_2022.md): a 3D [Prewitt operator](../glossary/p.md#prewitt-operator) finds the start contour where no single grey value fits.
   It gives the start contour only; the host software refines it. Details on [Multi-material interfaces](multi-material-interfaces.md).
 - [Heinzl 2008](../sources/a/analysis-visualization-industrial-ct_heinzl_2008.md): initial surface points move along the normal to the maximum of the gradient magnitude.
 
 ### Region methods
 
-- Watershed on the gradient-magnitude image gives a binary volume; constrained elastic surface nets then make a smooth mesh that keeps features
+- Watershed on the gradient-magnitude image gives a binary volume; constrained elastic [surface nets](../glossary/s.md#surface-nets) then make a smooth mesh that keeps features
   [Heinzl 2008](../sources/a/analysis-visualization-industrial-ct_heinzl_2008.md).
   - Against CMM diameters, deviations were tens of µm; on one workpiece the mean deviation to CAD was ±36 µm where Otsu left holes.
 - Region growing, marker-controlled watershed and the Chan-Vese [level set](../glossary/l.md#level-set) are named in one classification [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md).
@@ -90,7 +90,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 
 ### Measuring without a surface
 
-- A CT volume can be compared directly with a voxel model of the nominal by normalised mutual information, skipping surface determination
+- A CT volume can be compared directly with a voxel model of the nominal by normalised [mutual information](../glossary/m.md#mutual-information), skipping surface determination
   [Moroni et al. 2017](../sources/g/gps-verification-additive-manufacturing_moroni_2017.md).
 - Whether such a comparison can state conformity is an open question.
 
@@ -104,8 +104,8 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 
 - What this stage can produce, each from its own source (details on [Uncertainty of the surface position](surface-position-uncertainty.md)):
   - a heuristic local quality value per surface point [Fleßner et al. 2014a](../sources/l/local-quality-value-surface-points-ct_flessner_2014.md);
-  - a level-crossing probability per cell from per-voxel mean and covariance [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md);
-  - the difference between interpolation orders per vertex [Ouermi et al. 2024](../sources/i/isosurface-uncertainty-interpolation-methods_ouermi_2024.md);
+  - a level-crossing probability per cell from per-voxel mean and [covariance](../glossary/c.md#covariance) [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md);
+  - the difference between [interpolation](../glossary/i.md#interpolation) orders per vertex [Ouermi et al. 2024](../sources/i/isosurface-uncertainty-interpolation-methods_ouermi_2024.md);
   - a model of edge position and blur in the projections [Panas et al. 2020](../sources/u/uncertainty-limits-xray-radiographic-metrology_panas_2020.md).
 - Where the chain breaks: no source turns per-voxel variance into a standard uncertainty per surface point with traceability.
 - Experimental routes treat the surface method as one contributor, for example ISO50 against an offset-compensated method
@@ -118,7 +118,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - Also not read: Lifton 2015 on the uncertainty of surface determination; Stopp 2020 on sub-voxel multi-material points; Hiller 2012.
 - The research estimates its coverage of openly readable items at about 50 %; the core CT-metrology literature sits behind paywalls.
   German theses and Chinese papers were not searched.
-- No source on how post-processing (filters, denoising, deconvolution) moves the surface position.
+- No source on how post-processing (filters, [denoising](../glossary/d.md#denoising), [deconvolution](../glossary/d.md#deconvolution)) moves the surface position.
 - No source on per-point standard uncertainty with traceability; no open code for it.
 - How the "pre-knowledge" and CAD qualifiers of the draft acceptance test [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
   interact with CAD-based surface determination is open.

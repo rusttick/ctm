@@ -3,10 +3,10 @@
 
 # Sources: j
 
-- [Japanese national metrology standards](japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through 
+- [Japanese metrology standards (series)](japanese-national-metrology-standards_jsa.md) — Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through 
 - [Hughes et al. 2025](jcgm101-compliant-virtual-experiments_hughes_2025.md) — JCGM 101-compliant uncertainty evaluation using virtual experiments
 - [NITE IAJapan 2026a](jcss-technical-guidance-cmm-jct20113_nite_2026.md) — JCSS技術的要求事項適用指針 登録に係る区分：長さ 校正手法の区分の呼称：形状測定器 計量器等の種類：座標測定機 (JCT20113-09), 9th edition, revised 2026-04-01
-- [電気学会 電気規格調査会 2025](jec-4003-hydro-turbine-dimensional-inspection_ieej_2025.md) — JEC-4003:2025 水車及びポンプ水車の寸法検査標準 (English: Standard for dimensional inspection of hydraulic turbines and pump-turbines), revised edition; first issued 1
+- [IEEJ 2025](jec-4003-hydro-turbine-dimensional-inspection_ieej_2025.md) — JEC-4003:2025 水車及びポンプ水車の寸法検査標準 (English: Standard for dimensional inspection of hydraulic turbines and pump-turbines), revised edition; first issued 1
 - [JIS B 0021:1998](jis-b-0021-geometrical-tolerancing_jisc_1998.md) — JIS B 0021:1998 — 製品の幾何特性仕様（GPS）—幾何公差表示方式—形状，姿勢，位置及び振れの公差表示方式 / Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerancing of fo
 - [JIS B 7440-11:2024](jis-b-7440-11-ct-cms-acceptance_jsa_2024.md) — JIS B 7440-11:2024 — 製品の幾何特性仕様（GPS）－座標測定システム（CMS）の受入検査及び定期検査－第11部：X線CTの原理を用いた座標測定システム / Geometrical product specifications (GPS) — Acceptance and reve
 - [JIS B 7442:2013](jis-b-7442-industrial-xct-vocabulary_jsa_2013.md) — JIS B 7442:2013 — 産業用X線CT装置－用語 / Industrial X-ray CT systems — Vocabulary

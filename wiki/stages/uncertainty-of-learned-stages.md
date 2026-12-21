@@ -33,7 +33,7 @@ This page gathers what the research found: requirements from a [national metrolo
 - Deep ensembles train several networks of one design from random starts with a [proper scoring rule](../glossary/p.md#proper-scoring-rule) and average them [Lakshminarayanan et al. 2017](../sources/d/deep-ensembles-predictive-uncertainty_lakshminarayanan_2016.md).
   - For regression each network outputs a mean and a variance.
   - About 5 networks were better calibrated than one on the stated benchmarks, and competitive with approximate Bayesian methods (as attributed).
-  - They cost several times the training and inference of one network; calibration was judged on benchmarks, not on a measurand.
+  - They cost several times the training and inference of one network; calibration was judged on benchmarks, not on a [measurand](../glossary/m.md#measurand).
 - Monte Carlo dropout keeps dropout active at test time and averages several passes; the spread estimates model ([epistemic](../glossary/e.md#epistemic-uncertainty)) uncertainty [Gal & Ghahramani 2016](../sources/d/dropout-bayesian-approximation_gal_2015.md).
   - It does not capture input noise unless extended. Only the abstract and introduction were read.
 - A survey covers Bayesian approximations and ensembles across vision and medical imaging; only its abstract was read [Abdar 2021](../sources/u/uncertainty-quantification-deep-learning-review_abdar_2020.md).
@@ -55,13 +55,13 @@ This page gathers what the research found: requirements from a [national metrolo
 - Samples from the output distribution of a first network were fed to a second, and the joint uncertainty of the final prediction was collected [Feiner et al. 2023](../sources/u/uncertainty-attribution-medical-imaging-pipelines_feiner_2023.md).
   - Each stage's contribution to the final aleatoric uncertainty was reported separately.
   - The example chain was a fast MR reconstruction followed by a brain-volume or knee-side prediction.
-  - Stated limits: spatial correlation between pixels and epistemic uncertainty are left out; calibrating the pipeline uncertainty is unresolved.
+  - Stated limits: spatial [correlation](../glossary/c.md#correlation) between pixels and epistemic uncertainty are left out; calibrating the pipeline uncertainty is unresolved.
 
 ## Gaps and open questions
 
 - No open source gives traceable validation procedures for segmentation networks in dimensional CT.
-- No source attaches an uncertainty to a learned artefact-correction or denoising stage.
-- Not read (no open copy): a 2025 metrological framework for classification models, a 2025 paper on traceable defect measurement with convolutional networks, and a 2026 review of the field.
+- No source attaches an uncertainty to a learned artefact-correction or [denoising](../glossary/d.md#denoising) stage.
+- Not read (no open copy): a 2025 metrological framework for classification models, a 2025 paper on traceable [defect](../glossary/d.md#defect) measurement with convolutional networks, and a 2026 review of the field.
 
 ## See also
 

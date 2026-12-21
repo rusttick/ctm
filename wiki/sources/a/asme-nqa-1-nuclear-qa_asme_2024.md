@@ -18,7 +18,7 @@ ASME NQA-1-2024 Quality Assurance Requirements for Nuclear Facility Applications
   Part I has 18 requirements derived from the 18 criteria of 10 CFR 50 Appendix B; Requirement 17 is "Quality Assurance Records" and Requirement 10 "Inspection".
   An ANSI summary says the 2024 edition revised Requirement 2 including its records subpart (content not seen).
 - **Governs:** nuclear inspection and test records, record retention and retrievability.
-- **Related:** [US NRC. 10](../c/cfr10-part50-appb-qa-criteria_nrc_2026.md); NRC RG 1.28 (endorsement); [US Nuclear Regulatory Commission 2023](../i/ip-43004-commercial-grade-dedication_nrc_2023.md) (P0-01).
+- **Related:** [10 CFR Part 50 Appendix B](../c/cfr10-part50-appb-qa-criteria_nrc_2026.md); NRC RG 1.28 (endorsement); [US Nuclear Regulatory Commission 2023](../i/ip-43004-commercial-grade-dedication_nrc_2023.md) (P0-01).
 - **Source of information:** https://www.asme.org/codes-standards/find-codes-standards/quality-assurance-requirements-for-nuclear-facility-applications ; https://blog.ansi.org/ansi/asme-nqa-1-2024-nuclear-facility-applications/ (search-result summaries only)
 - **Purchase:** ASME and resellers; price not checked.
 

@@ -27,7 +27,7 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
 
 - Rings left after flat-field correction are attributed to fine thickness variation of a powder scintillator combined with [beam hardening](../glossary/b.md#beam-hardening) [Vågberg et al. 2017](../sources/r/ring-artifact-removal-scintillator-variations_vagberg_2017.md).
   - The pixel response then depends on the spectrum, which a single flat field cannot capture.
-  - A series of filter thicknesses is imaged, and a physical response model is fitted per pixel for local thickness and gain.
+  - A series of filter thicknesses is imaged, and a physical response model is fitted per pixel for [local thickness](../glossary/l.md#local-thickness) and gain.
   - Set-up: 60 kV liquid-metal-jet microfocus source and a 15 µm Gd2O2S screen; calibration exposure 5.6 h.
   - Measured thickness: mean 15.2 µm, standard deviation 1.2 µm (7.6 %). Rings were strongly reduced compared with flat-field correction alone (authors).
   - Limits: precise for variation, not for absolute thickness; long calibration; shown for thin high-resolution screens.
@@ -49,7 +49,7 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
 ### Stripe removal by filters
 
 - Stripes are classified as one pixel wide or several pixels wide [Zou et al. 2025](../sources/r/ring-artifacts-stripe-classification-median-sinogram_zou_2025.md).
-  - Single stripes are removed by a median filter; wide ones by polyphase decomposition plus median; a three-step combination handles both.
+  - Single stripes are removed by a [median filter](../glossary/m.md#median-filter); wide ones by polyphase decomposition plus median; a three-step combination handles both.
   - Tests: simulated data and one synchrotron tomogram (600 projections). No laboratory industrial test; data on request only.
 
 ### Stripe removal by fitting

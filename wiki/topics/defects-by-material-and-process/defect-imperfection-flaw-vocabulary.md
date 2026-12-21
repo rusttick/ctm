@@ -39,7 +39,7 @@ They do not mean the same thing in every standard or language, and the differenc
 - NASA-STD-5009C distinguishes three kinds of flaw by origin [NASA-STD-5009C](../../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md):
   - naturally occurring flaws;
   - simulated fabricated flaws, such as spark-eroded notches, flat-bottom holes and flaws built into additive parts;
-  - simulated induced flaws, such as fatigue cracks, delaminations and disbonds.
+  - simulated induced flaws, such as fatigue cracks, [delaminations](../../glossary/d.md#delamination) and disbonds.
 - The same standard defines the [reliably detectable flaw size](../../glossary/r.md#reliably-detectable-flaw-size) a90/95.
 
 ## Flaw in brittle materials
@@ -85,8 +85,8 @@ The record collects these pairs; a full list by language is on the [topic hub](R
 | Japanese | 溶接不完全部 (welds) | 不良; 欠陥 |
 | French | — | défaut |
 
-- The Russian GOST terminology standards mark deprecated synonyms with "Ндп" [ГОСТ 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md).
-- Slovak catalogue titles pair "chyby zvarových spojov" (weld imperfections) with "stupne kvality" (quality levels).
+- The Russian GOST terminology standards mark deprecated synonyms with "Ндп" [GOST 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md).
+- Slovak catalogue titles pair "chyby zvarových spojov" (weld imperfections) with "stupne kvality" ([quality levels](../../glossary/q.md#quality-level)).
 
 ## Gaps and open questions
 
@@ -106,9 +106,10 @@ The record collects these pairs; a full list by language is on the [topic hub](R
 
 - [Ashebir et al. 2024](../../sources/m/mex-frtp-multiscale-defects-detection_ashebir_2024.md) — Detecting Multi-Scale Defects in Material Extrusion Additive Manufacturing of Fiber-Reinforced Thermoplastic Composites: A Review of Challenges and Advanced …
 - [Chechukha & Sadokha 2023](../../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md) — Defects in high-pressure die casting and measures to prevent gas defects
+- [Chinese weld imperfection standards (series)](../../sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied processes 
 - [EN 10163-1/-2/-3:2004](../../sources/e/en-10163-hot-rolled-surface-discontinuities_cen_2004.md) — EN 10163-1/-2/-3:2004 — Delivery requirements for surface condition of hot-rolled steel plates, wide flats and sections — Part 1: General requirements
 - [EN 1330-2:1998](../../sources/e/en-1330-2-ndt-common-terms_cen_1998.md) — EN 1330-2:1998 — Non-destructive testing — Terminology — Part 2: Terms common to the non-destructive testing methods
-- [GBT weld imperfection standards](../../sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied processes 
+- [GOST 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); interstate standard, in force …
 - [Günther 2023](../../sources/c/calendering-li-ion-electrode-defects_guenther_2023.md) — Untersuchungen zu Fehlern beim Kalandrieren von Lithium-Ionen-Elektroden (Investigations into defects occurring during the calendering of lithium-ion electrodes)
 - [ISO 5817:2023](../../sources/i/iso-5817-weld-quality-levels_iso_2023.md) — ISO 5817:2023 — Welding — Fusion-welded joints in steel, nickel, titanium and their alloys (beam welding excluded) — Quality levels for imperfections
 - [ISO 6520-1:2007](../../sources/i/iso-6520-1-fusion-weld-imperfections_iso_2007.md) — ISO 6520-1:2007 — Welding and allied processes — Classification of geometric imperfections in metallic materials — Part 1: Fusion welding
@@ -118,7 +119,6 @@ The record collects these pairs; a full list by language is on the [topic hub](R
 - [Quinn 2026](../../sources/f/fractography-ceramics-glasses_quinn_2026.md) — NIST Recommended Practice Guide: Fractography of Ceramics and Glasses, 4th edition
 - [Sika et al. 2020](../../sources/o/open-atlas-defects-cast-iron_sika_2020.md) — Open Atlas of Defects as a Supporting Knowledge Base for Cast Iron Defects Analysis
 - [VDI 3405 Blatt 2.8:2022-12](../../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md) — VDI 3405 Blatt 2.8:2022-12 — Additive Fertigungsverfahren — Pulverbettbasiertes Schmelzen von Metall mittels Laserstrahl (PBF-LB/M) — Fehlerkatalog — Fehlerbilder beim …
-- [ГОСТ 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); interstate standard, in force …
 
 ## Built from
 

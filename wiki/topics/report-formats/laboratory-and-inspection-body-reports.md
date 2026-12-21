@@ -10,7 +10,7 @@ A first article report produced by such a body, or a CT measurement offered as a
 - ISO/IEC 17025 sets what every [test report](../../glossary/t.md#test-report) and [calibration certificate](../../glossary/c.md#calibration-certificate) must contain, from page identification to the authoriser.
 - A calibration certificate adds uncertainty, conditions and evidence of [traceability](../../glossary/m.md#metrological-traceability); adjustment results and no recalibration interval unless agreed.
 - A [statement of conformity](../../glossary/c.md#conformity-assessment) must name the specification and the [decision rule](../../glossary/d.md#decision-rule); the rule is agreed with the customer.
-- ISO/IEC 17020 sets the content of inspection reports and records; its 2026 edition adds a clause on data and digital systems.
+- ISO/IEC 17020 sets the content of [inspection reports](../../glossary/i.md#inspection-report) and records; its 2026 edition adds a clause on data and digital systems.
 - National rules add form attributes (Russia), title and mark rules (Italy), verification-certificate fields (Russia) and fixed test-report layouts (OIML).
 
 ## Laboratory reports under ISO/IEC 17025
@@ -29,7 +29,7 @@ Common content:
 
 Calibration certificates also always carry:
 
-- [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) in the unit of the measurand, and the conditions that influence results, such as environment;
+- [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) in the unit of the [measurand](../../glossary/m.md#measurand), and the conditions that influence results, such as environment;
 - evidence of metrological traceability;
 - a conformity statement where asked, with a documented decision rule and risk level;
 - results before and after adjustment where available, and no recommended recalibration interval unless agreed.
@@ -44,7 +44,7 @@ The Italian accreditation body published its reading with anonymised assessment 
 - Results are reviewed and approved before issue, and every issued report is kept as a technical record.
 - A simplified presentation is allowed by agreement if the approver is named and omitted information stays available.
 - Tests at permanent, temporary, mobile or customer sites (categories 0 to III) must be identifiable in the report.
-- The end of a report may be shown by "n of N" page numbering or by a digital signature over the whole document.
+- The end of a report may be shown by "n of N" page numbering or by a [digital signature](../../glossary/d.md#digital-signature) over the whole document.
 - A matrix sets when the accreditation mark may appear; non-accredited tests are flagged with an asterisk.
 
 ## Statements of conformity
@@ -53,13 +53,13 @@ The Italian accreditation body published its reading with anonymised assessment 
   - statements may be binary (pass or fail) or non-binary (pass, fail, inconclusive, conditional pass or fail);
   - [simple acceptance](../../glossary/s.md#simple-acceptance) and guarded acceptance or rejection with a [guard band](../../glossary/g.md#guard-band) w = r·U;
   - the report names the specification and the decision rule and says which results the statement covers.
-- Citing the accreditation guideline and a normal distribution, it states up to 50 % probability of false accept at the limit for simple acceptance, and up to 2.5 % with w = U.
+- Citing the accreditation guideline and a normal distribution, it states up to 50 % [probability of false accept](../../glossary/p.md#probability-of-false-accept) at the limit for simple acceptance, and up to 2.5 % with w = U.
 - The guideline itself quotes the 17025 clauses that require the rule to be agreed, documented with its risk and named in the report [ILAC-G8](../../sources/d/decision-rules-statements-conformity_ilac_2019.md).
 - Decision rules in depth are on [Measurement uncertainty and conformity](../uncertainty-and-conformity/README.md).
 
 ## Inspection bodies under ISO/IEC 17020
 
-- The 2012 edition sets inspection records (clause 7.3) and inspection reports and certificates (clause 7.4), with an informative annex of optional report elements [ISO/IEC 17020](../../sources/i/iso-iec-17020_iso_2012.md).
+- The 2012 edition sets [inspection records](../../glossary/i.md#inspection-record) (clause 7.3) and inspection reports and certificates (clause 7.4), with an informative annex of optional report elements [ISO/IEC 17020](../../sources/i/iso-iec-17020_iso_2012.md).
   - An accreditation-body checklist lists report identification, date of issue, measurement methodology, inspection method, the work ordered and subcontracted results.
 - The 2026 edition replaced it on 2026-04-01 with a three-year transition, as reported by the Spanish accreditation body.
   - It strengthens data and information control, with a new clause on digital systems, artificial intelligence, augmented reality and remote inspection.
@@ -67,7 +67,7 @@ The Italian accreditation body published its reading with anonymised assessment 
 - The accreditation policy for inspection bodies adds notes [ILAC-P15](../../sources/i/ilac-p15-iso17020-application_ilac_2020.md):
   - when a new technology replaces part of an inspection method, such as the human eye, the method is validated and the body decides whether the report states its use;
   - records should identify each item of equipment with significant influence on the result;
-  - accreditation symbols on reports follow a separate policy; electronic seals and authorisations need secure, controlled access.
+  - accreditation symbols on reports follow a separate policy; [electronic seals](../../glossary/e.md#electronic-seal) and authorisations need secure, controlled access.
 
 ## Records behind every result
 
@@ -100,7 +100,7 @@ The Italian accreditation body published its reading with anonymised assessment 
 
 - The 2026 report clause of ISO/IEC 17020 and the guide's annex for inspection bodies were not read.
 - Korean accreditation report rules (KOLAS-R) were not fetched; Chinese accreditation report clauses (RB/T 214) are paywalled.
-- Whether an inspection body or a laboratory frame fits a CT first article inspection is not settled by any source.
+- Whether an [inspection body](../../glossary/i.md#inspection-body) or a laboratory frame fits a CT [first article inspection](../../glossary/f.md#first-article-inspection) is not settled by any source.
 
 ## See also
 
@@ -112,19 +112,19 @@ The Italian accreditation body published its reading with anonymised assessment 
 ## Sources
 
 - [FD X07-012:1995-11](../../sources/f/fd-x07-012-calibration-certificate-measuring-means_afnor_1995.md) — FD X07-012:1995-11 — Métrologie — Métrologie dans l'entreprise — Certificat d'étalonnage des moyens de mesure (English: Metrology — Company metrology — Calibration …
-- [GOST r 58973 test report rules (2020)](../../sources/g/gost-r-58973-test-report-rules_rosstandart_2020.md) — ГОСТ Р 58973-2020 Оценка соответствия. Правила к оформлению протоколов испытаний (English: Conformity assessment. Rules for drawing up test reports). Rosstandar
+- [GOST R 58973-2020](../../sources/g/gost-r-58973-test-report-rules_rosstandart_2020.md) — ГОСТ Р 58973-2020 — Оценка соответствия. Правила к оформлению протоколов испытаний (English: Conformity assessment. Rules for drawing up test reports). Rosstandart order …
 - [ILAC 2019a](../../sources/d/decision-rules-statements-conformity_ilac_2019.md) — ILAC-G8:09/2019 Guidelines on Decision Rules and Statements of Conformity
 - [ILAC 2020a](../../sources/i/ilac-p15-iso17020-application_ilac_2020.md) — ILAC-P15:05/2020 Application of ISO/IEC 17020:2012 for the Accreditation of Inspection Bodies
 - [ISO 10012:2026](../../sources/i/iso-10012_iso_2026.md) — ISO 10012:2026 — Quality management — Requirements for measurement management systems
 - [ISO/IEC 17020:2012](../../sources/i/iso-iec-17020_iso_2012.md) — ISO/IEC 17020:2012 — Conformity assessment — Requirements for the operation of various types of bodies performing inspection
 - [ISO/IEC 17025:2017b](../../sources/i/iso-iec-17025_iso_2017.md) — ISO/IEC 17025:2017 — General requirements for the competence of testing and calibration laboratories
+- [Minpromtorg 2020](../../sources/v/verification-procedure-certificate-content-order-2510_minpromtorg_2020.md) — Приказ от 31.07.2020 № 2510 «Об утверждении порядка проведения поверки средств измерений, требований к знаку поверки и содержанию свидетельства о поверке» (English: …
 - [NF X07-011:1994-12](../../sources/n/nf-x07-011-verification-report-measuring-means_afnor_1994.md) — NF X07-011:1994-12 — Métrologie — Essais — Métrologie dans l'entreprise — Constat de vérification des moyens de mesure (English: Metrology — Tests — Company metrology — …
 - [NIST Office of Weights and Measures 2018](../../sources/i/iso17025-78-crosswalk_nist_2018.md) — ISO/IEC 17025 Crosswalk — Reporting the Results (2005 vs 2017)
-- [Nit dicla 021 uncertainty expression calibration](../../sources/n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md) — Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertainty by calibration lab
+- [NIT-DICLA-021](../../sources/n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md) — Inmetro/Cgcre. NIT-DICLA-021 Expressão da incerteza de medição por laboratórios de calibração (English: Expression of measurement uncertainty by calibration lab
 - [OIML 2024](../../sources/o/oiml-r49-3-water-meter-test-report-format_oiml_2024.md) — OIML R 49-3:2024 (E) Water meters for cold potable water and hot water — Part 3: Test report format
 - [Scognamiglio 2024](../../sources/t/test-report-requirements-findings_accredia_2024.md) — Rapporto di prova: requisiti e criticità (English: Test report: requirements and critical points)
 - [Čop 2023](../../sources/s/statements-conformity-laboratories_cop_2023.md) — Statements of conformity provided by laboratories
-- [Минпромторг России 2020](../../sources/v/verification-procedure-certificate-content-order-2510_minpromtorg_2020.md) — Приказ от 31.07.2020 № 2510 «Об утверждении порядка проведения поверки средств измерений, требований к знаку поверки и содержанию свидетельства о поверке» (English: …
 
 ## Built from
 

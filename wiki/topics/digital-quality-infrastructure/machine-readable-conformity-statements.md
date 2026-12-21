@@ -7,7 +7,7 @@ This page describes how digital certificates write such statements so that softw
 
 ## In brief
 
-- The certificate schema has a statement element whose conformity value can be pass, fail or one of four conditional states.
+- The certificate [schema](../../glossary/s.md#schema) has a statement element whose conformity value can be pass, fail or one of four conditional states.
 - A German pressure guide gives a detailed form: decision rule in text, a declaration, pass or fail per point, and [tolerance limits](../../glossary/t.md#tolerance-interval) and [acceptance limits](../../glossary/a.md#acceptance-limit) as separate value lists.
 - The shared vocabulary has terms for conformity, decision rule, both kinds of limit, [probability of false accept](../../glossary/p.md#probability-of-false-accept), probability of false reject and [test uncertainty ratio](../../glossary/t.md#test-uncertainty-ratio).
 - One demonstrator judges live process values with a three-state indicator built from acceptance and hard limits.
@@ -18,7 +18,7 @@ This page describes how digital certificates write such statements so that softw
 
 - Statements in the schema carry a norm or reference, a traceability flag, validity, the responsible authority and a conformity value [DCC schema (PTB)](../../sources/d/dcc-xsd_ptb_2024.md).
   - The value is one of pass, fail, conditionalPass, conditionalFail, noPass or noFail; see [Digital certificates and reports as outputs](../report-formats/digital-certificates-and-reports.md).
-- The gauge-block guide writes the accuracy class as a result with a pass or fail metadata element and the governing standard [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md).
+- The gauge-block guide writes the accuracy class as a result with a pass or fail [metadata](../../glossary/m.md#metadata) element and the governing standard [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md).
 - The temperature guide puts conformity statements in a metadata element and defers details to a general-conventions report; its temperature example is still planned [DKD-E 5-3](../../sources/d/dcc-temperature-humidity-dkd-e-5-3_bunger_2026.md).
 - The resistor guide's reading rule decides which statement applies: one attached to a result overrides a certificate-wide one [DKD-E 1-1](../../sources/d/dcc-standard-resistors-dkd-e-1-1_schuur_2026.md).
 
@@ -61,12 +61,12 @@ The full demonstrator is described on [Using certificates automatically](automat
 - A technical note sets out what a report must say with a statement of conformity [Čop 2023](../../sources/s/statements-conformity-laboratories_cop_2023.md):
   - the specification and the decision rule applied, and which results the statement covers;
   - [simple acceptance](../../glossary/s.md#simple-acceptance) gives up to 50 % probability of false accept at the limit, and a [guard band](../../glossary/g.md#guard-band) equal to U gives up to 2.5 %, under a normal distribution.
-- The accreditation guidance on decision rules is on [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md).
+- The [accreditation](../../glossary/a.md#accreditation) guidance on decision rules is on [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md).
 
 ## Gaps and open questions
 
 - The general-conventions report that defines conformity statements for all fields was not found.
-- No vocabulary terms or examples exist for conformity to a geometrical tolerance, a form tolerance or a CT measurand.
+- No vocabulary terms or examples exist for conformity to a geometrical tolerance, a form tolerance or a CT [measurand](../../glossary/m.md#measurand).
 - How the certificate's conditional states map onto the characteristic statuses of QIF results is open; see [Formats for result records](../../stages/result-record-formats.md).
 - A first article report decides on many characteristics at once; no certificate source treats joint decisions. See [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md).
 

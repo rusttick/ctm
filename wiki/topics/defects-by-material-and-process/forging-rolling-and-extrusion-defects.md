@@ -2,7 +2,7 @@
 
 # Forging, rolling and extrusion defects
 
-Bulk forming — forging, rolling, drawing and extrusion — shapes solid metal, and its defects come from the way the metal flows and from flaws it brings from the ingot.
+Bulk forming — forging, rolling, drawing and extrusion — shapes solid metal, and its [defects](../../glossary/d.md#defect) come from the way the metal flows and from flaws it brings from the ingot.
 This page covers the sources on forgings, rolled and drawn products, aluminium extrusions and formed fasteners, where several defects are internal and invisible from outside.
 
 ## In brief
@@ -10,9 +10,9 @@ This page covers the sources on forgings, rolled and drawn products, aluminium e
 - Forging defects named in the sources include [laps](../../glossary/l.md#lap) or folds, forging cracks, flow-through defects and exposed flow lines; folds are classed by the flow that closes them.
 - Defects from ingot making, forging and heat treatment can combine and grow from one stage to the next.
 - [Central bursts](../../glossary/c.md#central-burst), or chevron cracks, inside drawn or extruded bars cannot be seen from outside and are rare.
-- Rolled steel surfaces have depth and area limits that separate imperfections from defects.
+- Rolled steel surfaces have depth and area limits that separate [imperfections](../../glossary/i.md#imperfection) from defects.
 - A Chinese standard series names defects for the whole wrought-aluminium chain, from ingot to extruded profile; its text was not read.
-- Fastener standards combine discontinuity types from heading, forging and thread rolling with limits.
+- Fastener standards combine [discontinuity](../../glossary/d.md#discontinuity) types from heading, forging and thread rolling with limits.
 
 ## Forging
 
@@ -86,11 +86,11 @@ This page covers the sources on forgings, rolled and drawn products, aluminium e
 
 ## Sources
 
+- [Chinese defect standards for other processes (series)](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
 - [EN 10163-1/-2/-3:2004](../../sources/e/en-10163-hot-rolled-surface-discontinuities_cen_2004.md) — EN 10163-1/-2/-3:2004 — Delivery requirements for surface condition of hot-rolled steel plates, wide flats and sections — Part 1: General requirements
 - [EN 10228-1:2016](../../sources/e/en-10228-steel-forgings-ndt_cen_2016.md) — EN 10228-1:2016 — Non-destructive testing of steel forgings — Part 1: Magnetic particle inspection; EN 10228-3:2016 Part 3: Ultrasonic testing of ferritic or martensitic …
-- [GBT 26492 wrought aluminium product defects](../../sources/g/gbt-26492-wrought-aluminium-product-defects_sac.md) — SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all published 2011-05-12, in fo
-- [GBT other process defect standards](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
-- [GOST defect terminology series](../../sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн
+- [GB/T 26492](../../sources/g/gbt-26492-wrought-aluminium-product-defects_sac.md) — SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all published 2011-05-12, in fo
+- [GOST defect terminology standards (series)](../../sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн
 - [ISO 6157-1:1988](../../sources/i/iso-6157-fastener-surface-discontinuities_iso_1988.md) — ISO 6157-1:1988 — Fasteners — Surface discontinuities — Part 1: Bolts, screws and studs for general requirements; ISO 6157-2:1995 Part 2: Nuts; ISO 6157-3:1988 Part 3: …
 - [Moritoki 1990](../../sources/c/central-bursting-drawing-extrusion_moritoki_1990.md) — Central bursting in drawing and extrusion under plane strain
 - [Shimoda 1972](../../sources/d/defects-cast-forged-steel-products_shimoda_1972.md) — 鋳鍛鋼製品の欠陥について (On defects in cast and forged steel products)

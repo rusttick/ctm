@@ -8,7 +8,7 @@ The first seven steps, the contents of the level and what it has lost are on [th
 ## In brief
 
 - [Segmentation](../glossary/s.md#segmentation), surface extraction, [registration](../glossary/r.md#registration) and defect analysis all have many methods at this level, most with open code.
-- Registration can work on grey values directly, or on a mesh once one has been extracted.
+- Registration can work on [grey values](../glossary/g.md#grey-value) directly, or on a mesh once one has been extracted.
 - [Fusion](../glossary/d.md#data-fusion) of several registered volumes has sources but no open code.
 - Dimensional evaluation can work on the volume without a surface, or use every method for [meshes](../glossary/t.md#triangle-mesh) and points.
 - Experimental [uncertainty](../glossary/m.md#measurement-uncertainty) routes remain; routes that need the projection geometry are lost.
@@ -48,7 +48,7 @@ Methods, tools with their licences, and sources are on each stage page.
     - Options: per-point quality values and level-crossing probabilities; uncertainty of learned stages; joint conformity risk; [consumer](../glossary/c.md#consumers-risk) and [producer risk](../glossary/p.md#producers-risk) from voxels.
     - Lost: [Monte Carlo reconstruction](../glossary/m.md#monte-carlo-reconstruction) and propagation of geometry errors, which need [D0 (raw projections)](D0-raw-projections.md) geometry and its uncertainty.
     - Missing: no source carries the whole chain into one uncertainty representation.
-    - The result record holds the same fields at every level; at D2 it can point back to the delivered volume, not to raw data.
+    - The result record holds the same fields at every level; at D2 it can point back to the delivered volume, not to [raw data](../glossary/r.md#raw-data).
 
 ## See also
 
@@ -58,7 +58,7 @@ Methods, tools with their licences, and sources are on each stage page.
 
 ## Sources
 
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 
 ## Built from
 
@@ -68,6 +68,7 @@ Methods, tools with their licences, and sources are on each stage page.
 ## Referenced by
 
 - [Corrected projections (data level D1)](D1-corrected-projections.md)
+- [Data levels](README.md)
 - [Raw projections (data level D0)](D0-raw-projections.md)
 - [Reconstructed volume (data level D2)](D2-reconstructed-volume.md)
 <!-- referenced-by:end -->

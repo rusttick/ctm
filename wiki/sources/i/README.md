@@ -23,7 +23,7 @@
 - [Ding et al. 2018a](image-domain-multi-material-decomposition-dect_ding_2017.md) — Image-domain multi-material decomposition for dual-energy CT based on correlation and sparsity of material images
 - [Reuter et al. 2021](image-noise-dimensional-ct-simulation_reuter_2021.md) — Simulative Untersuchung des Einflusses von Bildrauschen auf dimensionelle Messungen mit industriellen Computertomografen
 - [Obaton et al. 2025](image-quality-ct-standardisation_obaton_2025.md) — Determination of the image quality in computed tomography and its standardisation
-- [Imagej tiff description convention (2026)](imagej-tiff-description-convention_rasband_2026.md) — Rasband, W. S. et al. (ImageJ 1.x source code). ij/io/FileSaver.java (method getDescriptionString) and ij/io/TiffDecoder.java. github.com/imagej/Image
+- [ImageJ TIFF description convention](imagej-tiff-description-convention_rasband_2026.md) — Rasband, W. S. et al. (ImageJ 1.x source code). ij/io/FileSaver.java (method getDescriptionString) and ij/io/TiffDecoder.java. github.com/imagej/Image
 - [Ferreira & Rasband 2012](imagej-user-guide_ferreira_2012.md) — ImageJ User Guide — IJ 1.46r
 - [Liakh et al. 2025](improving-fai-electronics-production_liakh_2025.md) — Analitychni pidkhody do vdoskonalennia First Article Inspection u vyrobnytstvi [Analytical approaches to improving First Article Inspection in product
 - [Torres-Arias et al. 2019](in-toto-supply-chain-integrity_torresarias_2019.md) — in-toto: Providing farm-to-table guarantees for bits and bytes
@@ -32,8 +32,8 @@
 - [Li et al. 2021](industrial-ct-dimensional-uncertainty-evaluation_li_2021.md) — 工业计算机断层成像几何尺寸测量不确定度评定 [Uncertainty determination for dimensional measurements with industrial computed tomography]
 - [Ni et al. 2021](industrial-ct-laboratory-accreditation-cnas_ni_2021.md) — 工业CT检测的实验室能力认可 [Laboratory accreditation of industrial computed tomography testing competence]
 - [Xiao & Zhang 2023](industrial-ct-standards-comparison_xiao_2023.md) — 工业CT无损检测国内外标准对比 [Comparison of domestic and foreign standards for industrial CT nondestructive testing]
-- [高梨 千賀子 2016](initial-flow-control-overseas-subsidiary_takanashi_2016.md) — 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―. 赤門マネジメント・レビュー 15(6):309–330
-- [류지선 et al. 2021](initial-product-software-qa-weapon-system_yu_2021.md) — 무기체계 최초양산품 소프트웨어 품질보증 프로세스 연구
+- [Takanashi 2016](initial-flow-control-overseas-subsidiary_takanashi_2016.md) — 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―. 赤門マネジメント・レビュー 15(6):309–330
+- [Yu et al. 2021](initial-product-software-qa-weapon-system_yu_2021.md) — 무기체계 최초양산품 소프트웨어 품질보증 프로세스 연구
 - [Endress+Hauser Sicherheitstechnik 2016](initial-sample-guideline-process-instrumentation_endress_2016.md) — Leitfaden für Erstbemusterungen EHS (supplier guideline, 3 pp., PDF created 2016-01-13)
 - [Kato 2024](injection-molding-defects-introduction_kato_2024.md) — プラスチック射出成形における成形不良／総論 (Molding Defects in Plastic Injection Molding / Introduction)
 - [Guerra 2020](injection-moulding-validation-heart-valve-packaging_guerra_2020.md) — Validation of the injection molding process to produce the primary packaging of tissue heart valves
@@ -47,8 +47,8 @@
 - [Cantatore & Müller 2011](introduction-computed-tomography_cantatore_2011.md) — Introduction to computed tomography
 - [IOGP JIP33 2019](iogp-jip33-quality-requirements-specifications_iogp_2022.md) — Quality Requirements Specifications (QRS, IOGP S-6xxQ / S-7xxQ series, e.g. S-616Q line pipe v2022-08, S-619Q unfired fusion-welded pressure vessels v
 - [US Nuclear Regulatory Commission 2023](ip-43004-commercial-grade-dedication_nrc_2023.md) — NRC Inspection Manual, Inspection Procedure 43004 — Inspection of Commercial-Grade Dedication Programs (change notice 2023)
-- [IPC electronics acceptability standards (2024)](ipc-electronics-acceptability-standards_ipc_2024.md) — IPC (Association Connecting Electronics Industries) standards on electronics workmanship defects and acceptance, recorded by citation only: IPC-A-610 
-- [IPC electronics data exchange traceability standards](ipc-electronics-data-exchange-traceability-standards_ipc.md) — IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designa
+- [IPC acceptability standards (series)](ipc-electronics-acceptability-standards_ipc_2024.md) — IPC (Association Connecting Electronics Industries) standards on electronics workmanship defects and acceptance, recorded by citation only: IPC-A-610 
+- [IPC data-exchange standards (series)](ipc-electronics-data-exchange-traceability-standards_ipc.md) — IPC (Association Connecting Electronics Industries) data-exchange and traceability standards relevant to inspection-result output, recorded by designa
 - [ISO 10012:2026](iso-10012_iso_2026.md) — ISO 10012:2026 — Quality management — Requirements for measurement management systems
 - [ISO 10042:2018](iso-10042-aluminium-weld-quality-levels_iso_2018.md) — ISO 10042:2018 — Welding — Arc-welded joints in aluminium and its alloys — Quality levels for imperfections
 - [ISO 10110-7:2017](iso-10110-7-18-optical-imperfections_iso_2017.md) — ISO 10110-7:2017 — Optics and photonics — Preparation of drawings for optical elements and systems — Part 7: Surface imperfections
@@ -145,7 +145,7 @@
 - [ISO 9001:2015](iso-9001-qms-requirements_iso_2015.md) — ISO 9001:2015 — Quality management systems — Requirements
 - [ISO/ASTM 52900:2021](iso-astm-52900-am-vocabulary_iso_2021.md) — ISO/ASTM 52900:2021 — Additive manufacturing — General principles — Fundamentals and vocabulary
 - [ISO/ASTM 52915:2020](iso-astm-52915_iso_2020.md) — ISO/ASTM 52915:2020 — Specification for additive manufacturing file format (AMF) Version 1.2
-- [ISO ASTM AM part qualification data standards](iso-astm-am-part-qualification-data-standards_iso.md) — ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM 
+- [ISO/ASTM additive manufacturing documentation standards (series)](iso-astm-am-part-qualification-data-standards_iso.md) — ISO/ASTM joint additive-manufacturing standards that govern part, build and qualification documentation, recorded by designation and title only (ASTM 
 - [ISO/ASTM TR 52905:2023](iso-astm-tr-52905-am-defect-detection_iso_2023.md) — ISO/ASTM TR 52905:2023 — Additive manufacturing of metals — Non-destructive testing and evaluation — Defect detection in parts
 - [ISO/ASTM TR 52906:2022](iso-astm-tr-52906-seeded-flaws_iso_2022.md) — ISO/ASTM TR 52906:2022 — Additive manufacturing — Non-destructive testing — Intentionally seeding flaws in metallic parts
 - [ISO/DIS 10360-11:2021](iso-dis-10360-11-preview_iso_2021.md) — ISO/DIS 10360-11:2021 — Geometrical product specifications (GPS) — Acceptance and reverification tests for coordinate measuring systems (CMS) — Part 1

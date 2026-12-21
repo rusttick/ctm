@@ -3,15 +3,15 @@
 # HDF5, NeXus and Data Exchange
 
 [HDF5](../../glossary/h.md#hdf5) is a binary [container format](../../glossary/c.md#container-format) that holds many named arrays and their attributes in one file; [NeXus](../../glossary/n.md#nexus) and [Data Exchange](../../glossary/d.md#data-exchange) are agreements on which arrays and attributes a tomography file should contain.
-Large X-ray facilities and several reconstruction tools use them for projection stacks and volumes, so they show how raw CT data and its processing history can be kept together.
+Large X-ray facilities and several reconstruction tools use them for [projection](../../glossary/p.md#projection) stacks and volumes, so they show how raw CT data and its processing history can be kept together.
 
 ## In brief
 
 - HDF5 stores groups, datasets and attributes; datasets can be split into [chunks](../../glossary/c.md#chunk) and passed through a [filter pipeline](../../glossary/f.md#filter-pipeline) for compression.
 - NeXus adds a group hierarchy, optional named fields ("base classes") and per-technique required content ("application definitions").
-- The [NXtomo](../../glossary/n.md#nxtomo) definition fixes the minimum content of a raw tomography file ([D0 (raw projections)](../../data-levels/D0-raw-projections.md)); NXtomoproc does the same for a reconstructed volume ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md)).
-- No NeXus definition exists for laboratory cone-beam CT: NXtomo requires no source-to-detector distance, tube voltage or filtration.
-- Data Exchange is a simpler HDF5 layout with projections, dark and flat fields, angles, mandatory units and a provenance table.
+- The [NXtomo](../../glossary/n.md#nxtomo) definition fixes the minimum content of a raw tomography file ([D0 (raw projections)](../../data-levels/D0-raw-projections.md)); NXtomoproc does the same for a [reconstructed volume](../../glossary/r.md#reconstructed-volume) ([D2 (reconstructed volume)](../../data-levels/D2-reconstructed-volume.md)).
+- No NeXus definition exists for laboratory cone-beam CT: NXtomo requires no [source-to-detector distance](../../glossary/s.md#source-to-detector-distance), [tube voltage](../../glossary/t.md#tube-voltage) or filtration.
+- Data Exchange is a simpler HDF5 layout with projections, dark and flat fields, angles, mandatory units and a [provenance](../../glossary/p.md#provenance) table.
 - NeXus files written at different stations still differed, so one facility converts everything to NXtomo before reconstruction.
 - netCDF-4 files are HDF5 files that use only a subset of HDF5.
 
@@ -20,10 +20,10 @@ Large X-ray facilities and several reconstruction tools use them for projection 
 - The HDF5 file format specification defines the bytes on disk [HDF5 format specification](../../sources/h/hdf5-file-format-specification-4_hdfgroup_2026.md):
   - users see a directed graph of groups, datasets and committed datatypes;
   - on disk there is a superblock (found at offset 0, 512, 1024 and further doublings), object headers, B-trees, heaps and free-space records;
-  - all metadata fields are little-endian, and all metadata checksums use Jenkins' lookup3;
+  - all [metadata](../../glossary/m.md#metadata) fields are little-endian, and all metadata [checksums](../../glossary/c.md#checksum) use Jenkins' lookup3;
   - a dataset's object header holds messages for its datatype, its shape, its layout (contiguous, chunked or virtual) and its filter pipeline.
 - Library 1.10 added the [virtual dataset](../../glossary/v.md#virtual-dataset) layout; library 2.0 added a complex-number datatype.
-- The specification describes low-level objects only; their meaning is left to the HDF5 user guide and to schemas built on top.
+- The specification describes low-level objects only; their meaning is left to the HDF5 user guide and to [schemas](../../glossary/s.md#schema) built on top.
 - Filters are identified in the file only by a number; what those numbers mean is on [Compression codecs inside CT formats](compression-codecs.md).
 
 ## NeXus
@@ -54,11 +54,11 @@ Large X-ray facilities and several reconstruction tools use them for projection 
 
 ### Why NeXus alone did not unify files
 
-- At one synchrotron facility, stations wrote slightly different files that all complied with NeXus, so every reader needed its own extraction code [Payno et al. 2022](../../sources/n/nxtomo-esrf-tomography-processing_payno_2022.md).
+- At one [synchrotron](../../glossary/s.md#synchrotron) facility, stations wrote slightly different files that all complied with NeXus, so every reader needed its own extraction code [Payno et al. 2022](../../sources/n/nxtomo-esrf-tomography-processing_payno_2022.md).
   - The stated reason: NeXus fixes conventions but not which fields must exist.
   - The answer was to convert all tomography data into NXtomo, which names the required fields, before reconstruction.
 - The converter, [NXtomomill](../../software/nxtomomill.md) (MIT), reads the facility's legacy format, the Data Exchange layout, and any layout described in a user "description file".
-  - It builds its output from HDF5 virtual datasets, so converting does not copy the raw data.
+  - It builds its output from HDF5 virtual datasets, so converting does not copy the [raw data](../../glossary/r.md#raw-data).
 
 ## Data Exchange
 
@@ -70,7 +70,7 @@ Large X-ray facilities and several reconstruction tools use them for projection 
   - Dark and white frames carry their own angle arrays, because they may be taken before, during or after the scan.
   - The default array order is (angle, detector row, detector column).
 - The provenance table records each step (copy, normalisation, reconstruction, export) with status and a link to its parameters, so a workflow can be re-run.
-- The online reference (version 0.6) adds optional per-angle data shifts and a detector orientation matrix; source-to-object and object-to-detector distances for cone beam are not required.
+- The online reference (version 0.6) adds optional per-angle data shifts and a detector orientation matrix; source-to-object and [object-to-detector distances](../../glossary/o.md#object-to-detector-distance) for [cone beam](../../glossary/c.md#cone-beam) are not required.
 - The authors report I/O gains of up to 57 % in one case for reconstruction pipelines reading Data Exchange files instead of single TIFF files at a synchrotron beamline.
   Intermediate chunk sizes performed best in their tests.
 - The same authors' public repository converts equally spaced angular scans into one Data Exchange file each; see [Archiving CT data](ct-data-archival.md) [De Carlo et al. 2018](../../sources/t/tomobank-tomographic-data-repository_decarlo_2018.md).
@@ -87,13 +87,13 @@ Large X-ray facilities and several reconstruction tools use them for projection 
 
 - VTK's newer format maps its image data model onto HDF5; see [RAW volumes and volume headers](raw-and-volume-headers.md) [VTK file formats](../../sources/v/vtk-file-formats_vtk_2026.md).
 - [CIL](../../software/cil.md) (Apache-2.0) reads and writes NeXus files with geometry attached [Jørgensen et al. 2021a](../../sources/c/core-imaging-library-part1_jorgensen_2021.md).
-- A German NDT committee paper names HDF5 as an open alternative to DICONDE with less standardised information models [Vrana & DGZfP Subcommittee Interfaces 2020](../../sources/n/nde-4-0-digital-twin-interfaces_vrana_2020.md).
+- A German NDT committee paper names HDF5 as an open alternative to [DICONDE](../../glossary/d.md#diconde) with less standardised information models [Vrana & DGZfP Subcommittee Interfaces 2020](../../sources/n/nde-4-0-digital-twin-interfaces_vrana_2020.md).
 - A natural-history CT handbook describes HDF5 as flexible but needing expertise [Keklikoglou et al. 2019](../../sources/m/micro-ct-natural-history-best-practice_keklikoglou_2019.md).
 
 ## Gaps and open questions
 
 - No NeXus definition for laboratory cone-beam CT exists; the required content for such data is open.
-- NXtomo cannot yet express a rotation axis that does not lie along a detector pixel direction.
+- NXtomo cannot yet [express](../../glossary/e.md#express) a rotation axis that does not lie along a detector pixel direction.
 - No container standard in the record requires cone-beam distances or per-projection geometry vectors; see [Describing projection geometry in files](projection-geometry-conventions.md).
 
 ## See also

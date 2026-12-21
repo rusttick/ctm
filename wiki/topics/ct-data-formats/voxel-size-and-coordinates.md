@@ -9,10 +9,10 @@ File formats record each of them differently, and some leave out what a voxel co
 
 - "Voxel size" can mean the detector pixel pitch, the spacing in the reconstructed image, or a spacing corrected against a reference; DICOM keeps these apart.
 - Which of them the project's "calibrated voxel size" refers to is an open question in the record.
-- A projection matrix cannot fix the absolute scale without outside knowledge, so the scale of a volume comes from a separate calibration.
-- The voxel coordinate reference is explicit in NRRD (centre), MRC (corner), MetaImage, VTK and FITS, and unstated in OME-Zarr 0.5, N5 and the ImageJ TIFF convention.
+- A [projection](../../glossary/p.md#projection) matrix cannot fix the absolute scale without outside knowledge, so the scale of a volume comes from a separate calibration.
+- The voxel coordinate reference is explicit in NRRD (centre), MRC (corner), [MetaImage](../../glossary/m.md#metaimage), VTK and FITS, and unstated in [OME-Zarr](../../glossary/o.md#ome-zarr) 0.5, N5 and the ImageJ TIFF convention.
 - Value scaling is a slope and intercept in DICOM, NIfTI and FITS; DICOM's default unit is the [Hounsfield unit](../../glossary/h.md#hounsfield-unit), a scale industrial CT is not calibrated to.
-- Format conversions may rescale stored grey values; no source discusses the effect on quantitative use.
+- Format conversions may rescale stored [grey values](../../glossary/g.md#grey-value); no source discusses the effect on quantitative use.
 
 ## Which spacing is the voxel size
 
@@ -21,8 +21,8 @@ File formats record each of them differently, and some leave out what a voxel co
   - Detector Element Physical Size and Detector Element Spacing, which differ when there are insensitive gaps.
 - The reconstructed image has its own spacing: the image plane's pixel spacing and the reconstruction pixel spacing of Enhanced CT, with slice spacing measured centre to centre.
 - A heritage CR pipeline used Imager Pixel Spacing for lengths on radiographs [Song 2026](../../sources/h/heritage-ct-dicom-pipeline_song_2026.md).
-- The lab_CT schema holds image and volume pixel sizes per axis with uncertainty fields, and measured and reference scaling factors with a flag to adjust the system scaling [lab_CT schema](../../sources/l/lab-ct-metadata-schema_kit_2024.md).
-- The CTSimU metadata file records the voxel size of the tomogram next to the scenario [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md).
+- The lab_CT [schema](../../glossary/s.md#schema) holds image and volume pixel sizes per axis with uncertainty fields, and measured and reference scaling factors with a flag to adjust the system scaling [lab_CT schema](../../sources/l/lab-ct-metadata-schema_kit_2024.md).
+- The CTSimU [metadata](../../glossary/m.md#metadata) file records the voxel size of the tomogram next to the scenario [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md).
 - MetaImage separates ElementSpacing (centre-to-centre distance) from ElementSize (physical extent of a voxel); each defaults to the other [MetaIO documentation](../../sources/m/metaio-metaimage-documentation_itk_2012.md).
 - MRC defines voxel size as cell length divided by the number of sampling intervals [Cheng et al. 2015b](../../sources/m/mrc2014-format-extensions_cheng_2015.md).
 - OME-Zarr 0.5 requires exactly one scale per resolution level, in a named unit [OME-NGFF 0.5](../../sources/o/ome-ngff-specification-0-5_ngff_2025.md).
@@ -45,7 +45,7 @@ File formats record each of them differently, and some leave out what a voxel co
 - FITS: the [world coordinate system](../../glossary/w.md#world-coordinate-system) maps pixel indices to physical axes through a stated reference pixel [FITS 4.0](../../sources/f/fits-standard-4-0_iau_2018.md).
 - DICOM: Image Position and orientation in a patient-based frame; slice spacing is centre to centre [DICOM PS3](../../sources/d/dicom-ps3_nema_2026.md).
 - No statement was found in OME-Zarr 0.5 [OME-NGFF 0.5](../../sources/o/ome-ngff-specification-0-5_ngff_2025.md), in the N5 README [N5 specification](../../sources/n/n5-specification_saalfeld_2026.md), or in the ImageJ convention, which writes origins only as numbers [ImageJ source code](../../sources/i/imagej-tiff-description-convention_rasband_2026.md).
-- Why a half-voxel matters for interpolation and surface points is on [Interpolation and sampling (stage H)](../../stages/H-interpolation.md).
+- Why a half-voxel matters for [interpolation](../../glossary/i.md#interpolation) and surface points is on [Interpolation and sampling (stage H)](../../stages/H-interpolation.md).
 
 ## Orientation
 
@@ -56,7 +56,7 @@ File formats record each of them differently, and some leave out what a voxel co
   - NIfTI's two [affine mappings](../../glossary/a.md#affine-transform), qform and sform, each with a code naming its frame [Cox 2004](../../sources/n/nifti-1-data-format_cox_2004.md);
   - DICOM's [direction cosines](../../glossary/i.md#image-orientation) [DICOM PS3](../../sources/d/dicom-ps3_nema_2026.md).
 - OME-Zarr 0.5 allows only a scale and an offset along the axes [OME-NGFF 0.5](../../sources/o/ome-ngff-specification-0-5_ngff_2025.md); NRRD without orientation fields does the same.
-- DICOM's frame is patient-based; DICONDE practice aligns inspections through a coordinate-system transform [Jacob et al. 2023](../../sources/d/diconde-ndt-data-exchange_jacob_2023.md).
+- DICOM's frame is patient-based; [DICONDE](../../glossary/d.md#diconde) practice aligns inspections through a coordinate-system transform [Jacob et al. 2023](../../sources/d/diconde-ndt-data-exchange_jacob_2023.md).
 
 ## What the stored values mean
 
@@ -70,7 +70,7 @@ File formats record each of them differently, and some leave out what a voxel co
 - The heritage pipeline kept raw stored values apart from displayed "nominal HU" made with a generic transform (intercept −1024, slope 1) [Song 2026](../../sources/h/heritage-ct-dicom-pipeline_song_2026.md).
   - It states these are not physical densities, and that industrial CT systems are not calibrated to the water–air Hounsfield scale.
   - It records the transform so that a later material calibration can be applied without changing pixel data.
-- A photon-counting data set converted its volumes to Hounsfield units from a water-cylinder prescan, a medical convention [Zhou et al. 2025](../../sources/p/photon-counting-cone-beam-dataset_zhou_2025.md).
+- A photon-counting data set converted its volumes to Hounsfield units from a water-cylinder [prescan](../../glossary/p.md#prescan), a medical convention [Zhou et al. 2025](../../sources/p/photon-counting-cone-beam-dataset_zhou_2025.md).
 
 ## Values that change on the way
 
@@ -99,16 +99,16 @@ File formats record each of them differently, and some leave out what a voxel co
 - [Ferreira & Rasband 2012](../../sources/i/imagej-user-guide_ferreira_2012.md) — ImageJ User Guide — IJ 1.46r
 - [Graetz (Dittmann) 2021](../../sources/c/cone-beam-autocalibration-vector-geometry_graetz_2021.md) — Auto-calibration of cone beam geometries from arbitrary rotating markers using a vector geometry formulation of projection matrices
 - [IAU FITS Working Group 2016](../../sources/f/fits-standard-4-0_iau_2018.md) — Definition of the Flexible Image Transport System (FITS), The FITS Standard, Version 4.0 (updated 2016-07-22; language-edited 2018-08-13)
-- [Imagej tiff description convention (2026)](../../sources/i/imagej-tiff-description-convention_rasband_2026.md) — Rasband, W. S. et al. (ImageJ 1.x source code). ij/io/FileSaver.java (method getDescriptionString) and ij/io/TiffDecoder.java. github.com/imagej/ImageJ, master 
+- [ImageJ TIFF description convention](../../sources/i/imagej-tiff-description-convention_rasband_2026.md) — Rasband, W. S. et al. (ImageJ 1.x source code). ij/io/FileSaver.java (method getDescriptionString) and ij/io/TiffDecoder.java. github.com/imagej/ImageJ, master 
 - [Jacob et al. 2023](../../sources/d/diconde-ndt-data-exchange_jacob_2023.md) — Using DICONDE for NDT Data Exchange
+- [Kindlmann, NRRD format definition](../../sources/n/nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005). Definition of NRRD 
 - [Kiss et al. 2023](../../sources/0-9/2detect-ct-dataset-machine-learning_kiss_2023.md) — 2DeteCT — A large 2D expandable, trainable, experimental Computed Tomography dataset for machine learning
 - [KIT Data Manager / NFFA-Europe contributors 2025](../../sources/l/lab-ct-metadata-schema_kit_2024.md) — Lab CT metadata schema (JSON Schema draft 2020-12): "lab_CT.json"
 - [McGuiness 2026](../../sources/d/dicom-to-tiff-archival-nuclear-stockpile_mcguiness_2026.md) — DICOMs, Missiles, and Metadata: The U.S. Nuclear Weapons Program Leverages a Medical Standard
-- [Metaio metaimage documentation (2012)](../../sources/m/metaio-metaimage-documentation_itk_2012.md) — Insight Software Consortium (n.d., archived ITK wiki). ITK/MetaIO/Documentation — MetaIO and the MetaImage header format (.mha/.mhd). https://insightsoftwarecon
+- [MetaIO documentation](../../sources/m/metaio-metaimage-documentation_itk_2012.md) — Insight Software Consortium (n.d., archived ITK wiki). ITK/MetaIO/Documentation — MetaIO and the MetaImage header format (.mha/.mhd). https://insightsoftwarecon
 - [NEMA 2026](../../sources/d/dicom-ps3_nema_2026.md) — DICOM PS3 2026d — Digital Imaging and Communications in Medicine, Parts 1–22 (notably PS3.3 Information Object Definitions, PS3.5 Data Structures and Encoding, PS3.6 …
 - [NeXus International Advisory Committee 2026b](../../sources/n/nxtomo-application-definition_niac_2026.md) — NXtomo (X-ray or neutron tomography raw data) and NXtomoproc (tomography reconstruction result) application definitions
 - [NIfTI Data Format Working Group 2011](../../sources/n/nifti-2-format_nifti_2011.md) — NIfTI-2 format — a 64-bit update to the NIfTI format (approved 2011-03-16)
-- [NRRD format definition (2005)](../../sources/n/nrrd-format-definition_kindlmann_2005.md) — Kindlmann, G. (Teem project) (n.d., text states it covers the format as supported by Teem 1.9 and later; format versions NRRD0001–NRRD0005). Definition of NRRD 
 - [OME-NGFF community 2025](../../sources/o/ome-ngff-specification-0-5_ngff_2025.md) — Next-generation file format (NGFF) specifications, version 0.5 (OME-Zarr)
 - [Saalfeld 2017](../../sources/n/n5-specification_saalfeld_2026.md) — N5 — file-system specification version 4.0.0 (README of the N5 API repository)
 - [Song 2026](../../sources/h/heritage-ct-dicom-pipeline_song_2026.md) — Pipeline integrating cultural heritage X-ray computed radiography and computed tomography data using DICOM. npj Heritage Science

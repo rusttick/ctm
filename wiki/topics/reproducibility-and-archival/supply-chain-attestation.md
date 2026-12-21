@@ -8,9 +8,9 @@ For an inspection pipeline built from many open-source parts, such statements ar
 ## In brief
 
 - in-toto models a software supply chain as steps that each consume "materials" and produce "products", identified by [hashes](../../glossary/h.md#hash).
-- A project owner signs a layout of required steps and parties; each party signs link metadata on what its step did.
+- A project owner signs a layout of required steps and parties; each party signs link [metadata](../../glossary/m.md#metadata) on what its step did.
 - SLSA defines a [build provenance](../../glossary/b.md#build-provenance) record: which build platform produced which artefacts from which build definition.
-- SLSA grades builds in levels L0 to L3; a reproducible rebuild is named as one acceptable way to produce trustworthy provenance.
+- SLSA grades builds in levels L0 to L3; a reproducible rebuild is named as one acceptable way to produce trustworthy [provenance](../../glossary/p.md#provenance).
 - A source-history scheme authenticates new commits against keys listed in the history itself and blocks downgrades.
 - The record holds no source on [software bills of materials](../../glossary/s.md#software-bill-of-materials).
 
@@ -25,7 +25,7 @@ For an inspection pipeline built from many open-source parts, such statements ar
 - Security degrades gradually with key compromise rather than all at once.
 - The authors' deployments could have addressed between 83 % and 100 % of 30 analysed historical supply-chain compromises.
 - It cannot protect against a compromised layout key, and a step is only as well checked as its declared rules.
-- Reproducible builds fit in as several functionaries performing the same build step, with a threshold that must agree.
+- [Reproducible builds](../../glossary/r.md#reproducible-build) fit in as several functionaries performing the same build step, with a threshold that must agree.
 
 ## Build provenance
 
@@ -70,7 +70,7 @@ For an inspection pipeline built from many open-source parts, such statements ar
 
 - No source on software bills of materials was recorded.
 - The SLSA source track and the update-framework work cited with in-toto were not read.
-- How build attestations combine with workflow provenance and preservation metadata for one inspection run is open.
+- How build attestations combine with [workflow provenance](../../glossary/w.md#workflow-provenance) and [preservation metadata](../../glossary/p.md#preservation-metadata) for one inspection run is open.
 
 ## See also
 

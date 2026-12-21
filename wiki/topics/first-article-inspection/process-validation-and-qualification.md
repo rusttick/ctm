@@ -13,11 +13,11 @@ Medical devices, packaging, additive manufacturing and semiconductor fabs descri
 - A change triggers revalidation, whose extent depends on the kind of change.
 - Additive-manufacturing guidance extends validation to placement in the build and to differences between machines, and names CT among acceptance methods.
 - Freezing a validated process is another way to keep series production equal to what was approved.
-- No source states how these concepts map onto partial first article inspection.
+- No source states how these concepts map onto partial [first article inspection](../../glossary/f.md#first-article-inspection).
 
 ## Medical devices
 
-- The US Quality Management System Regulation incorporates ISO 13485 by reference [21 CFR 820 (QMSR)](../../sources/q/qmsr-21cfr820_fda_2026.md).
+- The US [Quality Management System](../../glossary/q.md#quality-management-system) Regulation incorporates ISO 13485 by reference [21 CFR 820 (QMSR)](../../sources/q/qmsr-21cfr820_fda_2026.md).
   - Its text contains no "first article" term.
   - Production-start evidence is carried by design transfer, validation of processes whose output cannot be fully verified, and product monitoring and release records.
 - ISO 13485 requires validation of such production processes, including software used in production, and records of who released product [ISO 13485:2016](../../sources/i/iso-13485-medical-devices-qms_iso_2016.md). Only its public contents were read.
@@ -51,9 +51,9 @@ Medical devices, packaging, additive manufacturing and semiconductor fabs descri
   - acceptance may use NDE including CT and micro-CT; the chosen technique should be documented;
   - test coupons must be shown to represent the device and their region of the build.
   - The guidance is nonbinding and its lists are examples.
-- NASA's standard for AM flight hardware works through an AM control plan, qualified material processes and part production plans [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md).
+- NASA's standard for AM flight hardware works through an AM [control plan](../../glossary/c.md#control-plan), qualified material processes and part production plans [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md).
   - Its preproduction article follows the intent of the aerospace FAI standard and extends it to the internal quality of the material.
-  - Its defect and NDE rules are on [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md).
+  - Its [defect](../../glossary/d.md#defect) and NDE rules are on [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md).
 
 ## Revalidation after a change
 
@@ -67,7 +67,7 @@ Medical devices, packaging, additive manufacturing and semiconductor fabs descri
 - Semiconductor "[copy exactly](../../glossary/c.md#copy-exactly)" freezes the process recipe for a period during ramp-up [Terwiesch & Xu 2004](../../sources/c/copy-exactly-ramp-up-strategy_terwiesch_2004.md).
   - A model shows it to be optimal when initial knowledge is low, life cycles are short, demand grows steeply and learning is hard. Only the abstract was read.
 - A French aerospace supplier clause freezes the routing during technical and industrial qualification, so that series production matches what the customer validated [Aviatec Global Aviation 2021](../../sources/s/supplier-quality-requirements-iav011_aviatec_2021.md).
-- Japanese [early-stage control](../../glossary/e.md#early-stage-control) sets up the conditions for making good products; after release, routine production manages deviations from them [高梨 千賀子 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md).
+- Japanese [early-stage control](../../glossary/e.md#early-stage-control) sets up the conditions for making good products; after release, routine production manages deviations from them [Takanashi 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md).
 - A Chinese supplier study proposes a production technical baseline list of inputs and conditions whose change requires re-verification [Chen & Zhang 2026](../../sources/s/supplier-quality-fai-management_chen_2026.md).
 - A defence prime asks suppliers to keep the baseline process under change control [Lockheed Martin Missiles and Fire Control 2026](../../sources/m/mfc-quality-fai-guidebook_lockheed_2024.md).
 
@@ -86,6 +86,7 @@ Medical devices, packaging, additive manufacturing and semiconductor fabs descri
 
 ## Sources
 
+- [21 CFR Part 820 (QMSR)](../../sources/q/qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effective 2026-02-02); eCFR 
 - [Aviatec Global Aviation 2021](../../sources/s/supplier-quality-requirements-iav011_aviatec_2021.md) — IAV 011 indice F — Exigences qualité applicables aux fournisseurs d'Aviatec Global Aviation / Quality requirements applicable to Aviatec Global Aviation suppliers (work …
 - [Bergs et al. 2020](../../sources/a/alternative-manufacturing-changes-safety-critical_bergs_2020.md) — Methodology for the identification of alternative manufacturing changes for safety–critical components
 - [Chen & Zhang 2026](../../sources/s/supplier-quality-fai-management_chen_2026.md) — Jiyu FAI guanli de gongyingshang zhiliang youhua celüe yanjiu [Research on Supplier Quality Optimization Strategy Based on FAI Management]
@@ -96,11 +97,10 @@ Medical devices, packaging, additive manufacturing and semiconductor fabs descri
 - [ISO 9001:2015](../../sources/i/iso-9001-qms-requirements_iso_2015.md) — ISO 9001:2015 — Quality management systems — Requirements
 - [Lockheed Martin Missiles and Fire Control 2026](../../sources/m/mfc-quality-fai-guidebook_lockheed_2024.md) — MFC Supplier First Article Inspection Guidebook
 - [NASA 2021b](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md) — NASA-STD-6030 Additive Manufacturing Requirements for Spaceflight Systems
-- [Qmsr 21cfr820 (2026)](../../sources/q/qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effective 2026-02-02); eCFR 
+- [Takanashi 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md) — 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―. 赤門マネジメント・レビュー 15(6):309–330
 - [Terwiesch & Xu 2004](../../sources/c/copy-exactly-ramp-up-strategy_terwiesch_2004.md) — The Copy-Exactly Ramp-Up Strategy: Trading-Off Learning With Process Change
 - [US Food and Drug Administration 2017](../../sources/a/am-medical-devices-technical-considerations_fda_2017.md) — Technical Considerations for Additive Manufactured Medical Devices — Guidance for Industry and FDA Staff
 - [Živković et al. 2026](../../sources/a/am-quality-assurance-framework-defence_zivkovic_2026.md) — A quality assurance framework for metal additive manufacturing
-- [高梨 千賀子 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md) — 海外グループ企業における初期流動管理の導入事例 ―海外での日本的生産マネジメントの展開―. 赤門マネジメント・レビュー 15(6):309–330
 
 ## Built from
 

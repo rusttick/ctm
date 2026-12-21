@@ -2,15 +2,15 @@
 
 # National defect schemes and crosswalks
 
-Many countries keep their own defect classifications, above all for castings and welds, and others adopt the ISO documents with changes.
+Many countries keep their own [defect](../../glossary/d.md#defect) classifications, above all for castings and welds, and others adopt the ISO documents with changes.
 This page sets out the national schemes the research holds and the partial crosswalks between them; most of the standards were seen only as catalogue entries.
 
 ## In brief
 
 - Casting classifications have been national since 1946; one Czech thesis gives group and defect counts for seven schemes, but no term-by-term map was found.
-- An international casting atlas and an ISO technical report on cast-iron imperfections exist; whether the report reuses the atlas grouping is not confirmed.
+- An international casting atlas and an ISO technical report on cast-iron [imperfections](../../glossary/i.md#imperfection) exist; whether the report reuses the atlas grouping is not confirmed.
 - Weld classification is number-based in ISO and China and definitions-based in Japan.
-- China adopts the ISO weld and casting documents, identical or modified, and adds its own for investment castings, magnesium die castings and wrought aluminium.
+- China adopts the ISO weld and casting documents, identical or modified, and adds its own for [investment castings](../../glossary/i.md#investment-casting), magnesium die castings and wrought aluminium.
 - Russian and interstate GOST standards give one term per concept, mark deprecated synonyms and list German, English and French equivalents.
 - German VDI and DVS documents add bilingual catalogues, limits and causes.
 
@@ -39,7 +39,7 @@ A Czech thesis, citing a 1992 monograph, gives the history and counts below [Jak
   - the French, several levels, seven upper groups: metallic projections, cavities, discontinuities, surface defects, incompleteness, dimension or shape defects, inclusions or structural anomalies;
   - English and German systems, organised the other way round, with the defect name on top and cause groups beneath.
   - It also cites an older Polish 10-group scheme and a numbering based on GOST.
-- ГОСТ 19200-80 on iron and steel castings gives one term per defect with deprecated synonyms and German, English and French equivalents [ГОСТ 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md).
+- ГОСТ 19200-80 on iron and steel castings gives one term per defect with deprecated synonyms and German, English and French equivalents [GOST 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md).
   - Secondary sources describe five groups with about 50 kinds: geometry, surface, discontinuities in the casting body, inclusions, structure; one other snippet says four.
   - A Ukrainian national standard to replace it was drafted around 2019.
   - The same three main groups recur in a Belarusian list of die-casting defects [Chechukha & Sadokha 2023](../../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md).
@@ -66,7 +66,7 @@ A Czech thesis, citing a 1992 monograph, gives the history and counts below [Jak
 - Russia [GOST defect terminology standards](../../sources/g/gost-defect-terminology-series_gost.md):
   - ГОСТ 21014-2022, surface defects of steel and alloy products;
   - ГОСТ 24105-80, defects of plastics products visible to the naked eye;
-  - ГОСТ Р 58418-2019, defect classes of metal powders and wires for additive manufacturing;
+  - ГОСТ Р 58418-2019, defect classes of metal powders and wires for [additive manufacturing](../../glossary/a.md#additive-manufacturing);
   - ГОСТ Р 58598-2019, a table of NDT methods against defects of additive parts.
 - China, beyond welds and castings:
   - wrought aluminium from ingot to extruded profile [GB/T 26492](../../sources/g/gbt-26492-wrought-aluminium-product-defects_sac.md);
@@ -79,7 +79,7 @@ A Czech thesis, citing a 1992 monograph, gives the history and counts below [Jak
 
 - Counts of groups and defects per casting scheme, not a map of terms [Jakubec 2015](../../sources/s/steel-casting-defects-classification_jakubec_2015.md).
 - A structural comparison of Polish, French and English/German casting systems [Sika et al. 2020](../../sources/o/open-atlas-defects-cast-iron_sika_2020.md).
-- Foreign-language equivalents inside the GOST casting terms [ГОСТ 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md).
+- Foreign-language equivalents inside the GOST casting terms [GOST 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md).
 - Adoption statements (identical or modified) of Chinese standards, and the deviation annex of the Japanese weld vocabulary.
 - A preferred term per defect plus other German and English terms in the VDI catalogue.
 
@@ -101,13 +101,14 @@ A Czech thesis, citing a 1992 monograph, gives the history and counts below [Jak
 ## Sources
 
 - [Chechukha & Sadokha 2023](../../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md) — Defects in high-pressure die casting and measures to prevent gas defects
-- [Dvs weld imperfection guidance](../../sources/d/dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 0703:2025-03
+- [Chinese casting defect standards (series)](../../sources/g/gbt-casting-defect-classification-standards_sac.md) — Standardization Administration of China (SAC). Series entry: GB/T 5611-2017 铸造术语 (Foundry terminology); GB/T 41972-2022 铸铁件 铸造缺陷分类及命名 (Cast irons — Classificati
+- [Chinese defect standards for other processes (series)](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
+- [Chinese weld imperfection standards (series)](../../sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied processes 
+- [DVS weld imperfection bulletins (series)](../../sources/d/dvs-weld-imperfection-guidance_dvs.md) — DVS (Deutscher Verband für Schweißen und verwandte Verfahren). Series entry of DVS technical bulletins on imperfections (catalogue facts only): DVS 0703:2025-03
 - [Gawdzińska et al. 2018](../../sources/m/mmc-casting-quality-material-factors_gawdzinska_2018.md) — Material factors affecting quality of castings made of metal-ceramic composites
-- [GBT 26492 wrought aluminium product defects](../../sources/g/gbt-26492-wrought-aluminium-product-defects_sac.md) — SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all published 2011-05-12, in fo
-- [GBT casting defect classification standards](../../sources/g/gbt-casting-defect-classification-standards_sac.md) — Standardization Administration of China (SAC). Series entry: GB/T 5611-2017 铸造术语 (Foundry terminology); GB/T 41972-2022 铸铁件 铸造缺陷分类及命名 (Cast irons — Classificati
-- [GBT other process defect standards](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
-- [GBT weld imperfection standards](../../sources/g/gbt-weld-imperfection-standards_sac.md) — SAC. Series entry (TC55 welding): GB/T 6417.1-2005 金属熔化焊接头缺欠分类及说明 and its successor GB/T 6417.1-2026 焊接及相关工艺 金属材料几何缺欠的分类 第1部分：熔化焊 (Welding and allied processes 
-- [GOST defect terminology series](../../sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн
+- [GB/T 26492](../../sources/g/gbt-26492-wrought-aluminium-product-defects_sac.md) — SAC (TC243). GB/T 26492-2011 变形铝及铝合金铸锭及加工产品缺陷 (Defects of wrought aluminium and aluminium alloy ingots and products), parts 1–5, all published 2011-05-12, in fo
+- [GOST 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); interstate standard, in force …
+- [GOST defect terminology standards (series)](../../sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн
 - [ISO 6520-1:2007](../../sources/i/iso-6520-1-fusion-weld-imperfections_iso_2007.md) — ISO 6520-1:2007 — Welding and allied processes — Classification of geometric imperfections in metallic materials — Part 1: Fusion welding
 - [ISO/TR 16078:2013](../../sources/i/iso-tr-16078-cast-iron-casting-imperfections_iso_2013.md) — ISO/TR 16078:2013 — Cast irons — Classification and designation of casting imperfections
 - [Jakubec 2015](../../sources/s/steel-casting-defects-classification_jakubec_2015.md) — Vady ocelových odlitků (Defects in steel castings)
@@ -119,7 +120,6 @@ A Czech thesis, citing a 1992 monograph, gives the history and counts below [Jak
 - [Triolo 2022](../../sources/c/casting-defects-classification-pumps_triolo_2022.md) — Studio e classificazione dei difetti nei getti di fusione di un'azienda produttrice di pompe per il settore navale ed industriale (Study and classification of defects in …
 - [VDI 3405 Blatt 2.8:2022-12](../../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md) — VDI 3405 Blatt 2.8:2022-12 — Additive Fertigungsverfahren — Pulverbettbasiertes Schmelzen von Metall mittels Laserstrahl (PBF-LB/M) — Fehlerkatalog — Fehlerbilder beim …
 - [VDI 3822 Blatt 2.1.2:2024-06](../../sources/v/vdi-3822-2-1-2-thermoplastic-processing-damage_vdi_2024.md) — VDI 3822 Blatt 2.1.2:2024-06 — Schadensanalyse — Schäden an thermoplastischen Kunststoffprodukten durch fehlerhafte Verarbeitung (Failure analysis — Defects of …
-- [ГОСТ 19200-80](../../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md) — ГОСТ 19200-80 — Отливки из чугуна и стали. Термины и определения дефектов (Iron and steel castings — Terms and definitions of defects); interstate standard, in force …
 
 ## Built from
 

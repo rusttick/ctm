@@ -3,17 +3,17 @@
 # Archiving quality and measurement records
 
 Regulated industries already require that electronic quality records stay complete, readable and unaltered for years, and that the processing behind a result can be reconstructed.
-This page gathers those requirements from pharmaceutical data-integrity guidance, records-management standards and legal metrology, because their concepts carry over to the records of any measuring process.
+This page gathers those requirements from pharmaceutical data-integrity guidance, records-management standards and [legal metrology](../../glossary/l.md#legal-metrology), because their concepts carry over to the records of any measuring process.
 
 ## In brief
 
 - Data include the original records, [true copies](../../glossary/t.md#true-copy), metadata and every later transformation, enough to reconstruct and evaluate the activity.
-- A [dynamic record](../../glossary/d.md#dynamic-record), one that can be re-processed, should stay available in that state; a printout of it is not the raw data.
+- A [dynamic record](../../glossary/d.md#dynamic-record), one that can be re-processed, should stay available in that state; a printout of it is not the [raw data](../../glossary/r.md#raw-data).
 - Audit trails and retained records must allow reconstruction of all processing, including repeated processing with modified parameters.
 - An archive protects records for the whole retention period; a [backup](../../glossary/b.md#backup) is a copy for disaster recovery, and the two are kept apart.
 - Archived data must be checked for readability, and retrieval tested whenever the system changes.
-- Measurement software must carry a [software identification](../../glossary/s.md#software-identification) (name, version, checksum) and leave [evidence of intervention](../../glossary/e.md#evidence-of-intervention) when changed.
-- Records management treats authenticity, reliability, integrity and usability as what makes a record authoritative evidence.
+- Measurement software must carry a [software identification](../../glossary/s.md#software-identification) (name, version, [checksum](../../glossary/c.md#checksum)) and leave [evidence of intervention](../../glossary/e.md#evidence-of-intervention) when changed.
+- [Records management](../../glossary/r.md#records-management) treats authenticity, reliability, integrity and usability as what makes a record authoritative evidence.
 
 ## Data-integrity concepts
 

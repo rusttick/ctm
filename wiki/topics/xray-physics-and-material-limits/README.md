@@ -7,8 +7,8 @@ These pages explain that physics for newcomers and collect what the research hol
 
 ## In brief
 
-- X-rays are weakened by absorption and scatter; how much depends on energy, the elements present and density, and public tables give the values.
-- A tube beam holds many energies, so the low ones are absorbed first; this [beam hardening](../../glossary/b.md#beam-hardening) causes cupping and streaks, worst with metal next to light material.
+- X-rays are weakened by absorption and [scatter](../../glossary/s.md#scatter); how much depends on energy, the elements present and density, and public tables give the values.
+- A tube beam holds many energies, so the low ones are absorbed first; this [beam hardening](../../glossary/b.md#beam-hardening) causes [cupping](../../glossary/c.md#cupping) and streaks, worst with metal next to light material.
 - Scatter from the part and from inside the detector adds a smooth false signal that can exceed the direct one in dense parts.
 - Behind long paths through dense material few photons remain; noise rises and [photon starvation](../../glossary/p.md#photon-starvation) sets a hard limit.
 - The [focal spot](../../glossary/f.md#focal-spot) and the detector blur every edge; the spot grows with power and drifts as the tube warms.
@@ -21,29 +21,29 @@ These pages explain that physics for newcomers and collect what the research hol
 - [X-ray attenuation and interaction data](xray-attenuation-and-interactions.md) — absorption and scatter processes, the public attenuation tables and their accuracy.
 - [X-ray tubes and spectrum models](xray-tubes-and-spectrum-models.md) — how tubes make their spectrum, target ageing, and the spectrum models and tools.
 - [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md) — fitting the effective spectrum of tube and detector to measured data, and the accuracy needed.
-- [Beam hardening: physics and artefacts](beam-hardening-physics.md) — why polychromatic data are nonlinear, the artefacts, and where streaks form.
-- [Metal and multi-material effects](metal-and-multi-material-effects.md) — metal next to polymer or aluminium, measured effects, and phase contrast in laboratory sources.
+- [Beam hardening: physics and artefacts](beam-hardening-physics.md) — why [polychromatic](../../glossary/p.md#polychromatic) data are nonlinear, the artefacts, and where streaks form.
+- [Metal and multi-material effects](metal-and-multi-material-effects.md) — metal next to polymer or aluminium, measured effects, and [phase contrast](../../glossary/p.md#phase-contrast) in laboratory sources.
 - [Penetration limits and voltage selection](penetration-limits-and-voltage-selection.md) — voltage charts, penetrable thickness, density rules, filter examples and transmission thresholds.
 - [Photon statistics, noise and photon starvation](photon-statistics-and-noise.md) — counting statistics, detector noise, starvation and the effect of noise on dimensions.
 - [Scatter physics](scatter-physics.md) — where scatter comes from, how large it is, and what geometry and hardware change.
 - [X-ray detector physics](xray-detector-physics.md) — flat panels, efficiency, glare, cross-talk, detector metrics, lag and digitisation.
-- [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md) — spot size and power, geometric unsharpness, off-focal radiation, drift and target wear.
-- [Measuring the focal spot](focal-spot-measurement.md) — standards and methods for measuring spots, from nanometres to linear accelerators.
+- [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md) — spot size and power, [geometric unsharpness](../../glossary/g.md#geometric-unsharpness), [off-focal radiation](../../glossary/o.md#off-focal-radiation), drift and target wear.
+- [Measuring the focal spot](focal-spot-measurement.md) — standards and methods for measuring spots, from nanometres to [linear accelerators](../../glossary/l.md#linear-accelerator).
 - [High-energy (MeV) CT](high-energy-mev-ct.md) — linear-accelerator CT of thick steel: physics, scatter, detectors and spots.
-- [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md) — dual energy, photon-counting detectors and the limits of telling materials apart.
+- [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md) — dual energy, [photon-counting detectors](../../glossary/p.md#photon-counting-detector) and the limits of telling materials apart.
 - [Simulation tools for X-ray physics](xray-simulation-tools.md) — Monte Carlo and deterministic simulators, replicas of real systems, and their licences.
 - [Material limits and measurement confidence](material-limits-and-confidence.md) — what the research holds on making confidence scale with material and thickness.
 
 ## How this bears on the pipeline
 
 - [stage A (scan planning)](../../stages/A-scan-planning.md) — voltage, filter and pose are chosen from penetration limits, transmission thresholds and spectrum tools.
-- [stage B (projection correction)](../../stages/B-projection-correction.md) — detector noise, glare, lag, scatter and the effective spectrum enter projection correction.
-- [stage C (geometry calibration)](../../stages/C-geometry-calibration.md) — focal-spot drift and thermal drift move the geometry during a scan.
+- [stage B (projection correction)](../../stages/B-projection-correction.md) — detector noise, glare, lag, scatter and the effective spectrum enter [projection](../../glossary/p.md#projection) correction.
+- [stage C (geometry calibration)](../../stages/C-geometry-calibration.md) — focal-spot drift and [thermal drift](../../glossary/t.md#thermal-drift) move the geometry during a scan.
 - [stage E (volume artefact correction)](../../stages/E-volume-artefact-correction.md) — beam hardening, scatter and metal effects are what volume artefact correction removes.
 - [stage F (noise and resolution)](../../stages/F-noise-and-resolution.md) — noise statistics, focal-spot blur and detector blur set noise and resolution.
-- [stage I (surface determination)](../../stages/I-surface-determination.md) — beam hardening and phase-contrast fringes shift the edges that surface determination finds.
-- [stage J (segmentation)](../../stages/J-segmentation.md) — material discrimination by energy limits what segmentation by material can do.
-- [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — scatter and starvation change the detectability of defects.
+- [stage I (surface determination)](../../stages/I-surface-determination.md) — beam hardening and phase-contrast fringes shift the edges that [surface determination](../../glossary/s.md#surface-determination) finds.
+- [stage J (segmentation)](../../stages/J-segmentation.md) — material discrimination by energy limits what [segmentation](../../glossary/s.md#segmentation) by material can do.
+- [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — scatter and starvation change the detectability of [defects](../../glossary/d.md#defect).
 - [stage P (data quality and limits)](../../stages/P-data-quality.md) — starvation, scatter and glare are the physical limits that data-quality indicators must flag.
 - [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — the physical effects are contributors to uncertainty, isolated in simulation.
 
@@ -53,7 +53,7 @@ These pages explain that physics for newcomers and collect what the research hol
 - Whether a transmission threshold such as I/I0 ≈ 0.16 is independent of material; one study shows equal transmission gives unequal quality.
 - How large detector scatter and glare are beside object scatter at 200–450 kV.
 - Which uncertainty to attach to attenuation data in the 20–600 keV range.
-- Missing data: tabulated scatter-to-primary ratios, detector lag and burn-in at high voltage, heel effect of industrial targets, target wear, composition and density of real materials.
+- Missing data: tabulated [scatter-to-primary ratios](../../glossary/s.md#scatter-to-primary-ratio), [detector lag](../../glossary/d.md#detector-lag) and burn-in at high voltage, [heel effect](../../glossary/h.md#heel-effect) of industrial targets, target wear, composition and density of real materials.
 - Photon-counting detector limits at high flux, and high-energy detector efficiency beyond simulation.
 
 <details>

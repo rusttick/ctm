@@ -10,7 +10,7 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 ## In brief
 
 - The indicators found are the [contrast-to-noise ratio](../glossary/c.md#contrast-to-noise-ratio), the fraction of the beam that gets through the part, the [noise power spectrum](../glossary/n.md#noise-power-spectrum), edge sharpness as a [modulation transfer function](../glossary/m.md#modulation-transfer-function), and [detail detectability](../glossary/d.md#detail-detectability).
-- A [local quality value](../glossary/l.md#local-quality-value) rates each surface point from the grey values around it; it flags doubtful points but is not an uncertainty.
+- A [local quality value](../glossary/l.md#local-quality-value) rates each surface point from the [grey values](../glossary/g.md#grey-value) around it; it flags doubtful points but is not an uncertainty.
 - One guideline states [detectability limits](../glossary/d.md#detectability-limit) in voxels and contrast: at least 2–3 voxels across and a contrast-to-noise ratio of at least 3.
 - Resolution is not the same everywhere in the scan volume: one study found it lower at the edge of the rotary table than on the axis.
 - Reconstructions that return a spread per [voxel](../glossary/v.md#voxel) give an uncertainty map, but no exported volume in the record carries one.
@@ -18,7 +18,7 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 
 ## What is possible at each data level
 
-- [D0 (raw projections)](../data-levels/D0-raw-projections.md): contrast-to-noise ratio on projections, used to choose scan settings; a threshold on [relative transmission](../glossary/r.md#relative-transmission); [photon starvation](../glossary/p.md#photon-starvation); noise-model parameters from raw counts.
+- [D0 (raw projections)](../data-levels/D0-raw-projections.md): contrast-to-noise ratio on [projections](../glossary/p.md#projection), used to choose scan settings; a threshold on [relative transmission](../glossary/r.md#relative-transmission); [photon starvation](../glossary/p.md#photon-starvation); noise-model parameters from raw counts.
   Every D2 indicator is also open, on one's own reconstruction.
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): as D0, except indicators that need the raw counts.
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): per-point local quality value; local contrast-to-noise ratio; modulation transfer function and [structural resolution](../glossary/s.md#structural-resolution); detectability limits; reconstruction-uncertainty maps, if the reconstruction gives a spread; simulated [probability of detection](../glossary/p.md#probability-of-detection).
@@ -30,7 +30,7 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 
 ### Contrast, noise and transmission
 
-- A [designed experiment](../glossary/d.md#design-of-experiments) on a [carbon-fibre polymer](../glossary/f.md#fibre-reinforced-polymer) used the contrast-to-noise ratio on projections to choose voltage, filter, exposure time and distance [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md).
+- A [designed experiment](../glossary/d.md#design-of-experiments) on a [carbon-fibre polymer](../glossary/f.md#fibre-reinforced-polymer) used the contrast-to-noise ratio on projections to choose voltage, filter, [exposure time](../glossary/e.md#exposure-time) and distance [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md).
   - The model reached R² 97.1 %; the goal was contrast, not dimensional accuracy.
 - The relative transmission I/I0 was tested as a predictor of measurement quality in metal–polymer assemblies [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md).
   - Polymer features sat inside hollow aluminium or steel cylinders sized for I/I0 of 0.08, 0.16, 0.24 and 0.48.
@@ -64,9 +64,9 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 
 ### Detectability limits
 
-- The BDG P 203 guideline for cast parts states that the smallest detectable pore is at least 2–3 native voxel sizes, i.e. 8–27 voxels in 3D [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md).
+- The BDG P 203 guideline for cast parts states that the smallest detectable pore is at least 2–3 native [voxel sizes](../glossary/v.md#voxel-size), i.e. 8–27 voxels in 3D [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md).
   - It treats a contrast-to-noise ratio of at least 3 as reliable, citing ISO 15708-3, and checks resolution with a reference body placed at the part.
-- Hit/miss probability of detection was computed on simulated scans with six defect types [Yosifov et al. 2023](../sources/d/defect-detectability-pod-traditional-dl_yosifov_2023.md).
+- Hit/miss probability of detection was computed on simulated scans with six [defect](../glossary/d.md#defect) types [Yosifov et al. 2023](../sources/d/defect-detectability-pod-traditional-dl_yosifov_2023.md).
   - Defects around 400 µm became hard to segment in noisy data; [neural networks](../glossary/c.md#convolutional-neural-network) found more defects than classical methods.
   - Faster scans with fewer projections are noisier, so limits must be set per scan setting.
 - [Scatter](../glossary/s.md#scatter) changed the 90 % detectable size by under 5 % in most simulated cases, and by about 15 % (about 0.4 mm) where the [scatter-to-primary ratio](../glossary/s.md#scatter-to-primary-ratio) lay between 1 and 5 [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
@@ -82,11 +82,11 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 
 - The project brief asks that confidence scale with the data: near 1 for the easiest material and near 0 for the hardest.
 - The record holds pieces: the transmission threshold above, and material-dependent errors on calibrated aluminium gauges [Matsuzaki et al. 2015](../sources/m/material-dependent-xct-errors_matsuzaki_2015.md).
-  - A step cylinder showed the material influence; a hole plate did not, because its penetration length did not vary.
+  - A [step cylinder](../glossary/s.md#step-cylinder) showed the [material influence](../glossary/m.md#material-influence); a [hole plate](../glossary/h.md#hole-plate) did not, because its penetration length did not vary.
 
 ## Open-source tools
 
-- [CTSimU toolbox](../software/ctsimu-toolbox.md) (Apache-2.0): modulation transfer function from an edge or line, noise measurement, flat-field correction.
+- [CTSimU toolbox](../software/ctsimu-toolbox.md) (Apache-2.0): modulation transfer function from an edge or line, noise measurement, [flat-field correction](../glossary/f.md#flat-field-correction).
 - [scikit-image](../software/scikit-image.md) (BSD-3-Clause) and [ITK](../software/itk.md) (Apache-2.0): generic image statistics for contrast-to-noise ratio and noise.
 - Not found as open code: flags for unreliable regions, the local quality value, and estimation of probability of detection.
 
@@ -116,7 +116,7 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 ## Sources
 
 - [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md) — Quantifying the effect of X-ray scattering for data generation in real-time defect detection
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md) — Design of an experimental approach based on the contrast-to-noise ratio measurement for X-ray computed tomography parameters optimization applied to a carbon …
 - [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md) — Bayesian iterative reconstruction methods for 3D X-ray computed tomography
 - [CTSimU toolbox](../software/ctsimu-toolbox.md)

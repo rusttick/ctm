@@ -34,8 +34,8 @@ Each entry names what the sources carry out of a stage and where that stops.
 
 ### Volume corrections, noise and scale
 
-- [stage E (volume artefact correction)](../stages/E-volume-artefact-correction.md) and [stage F (noise and resolution)](../stages/F-noise-and-resolution.md): no source attaches an uncertainty to a correction or a denoising step; the studies of filter effects on the surface position were not readable.
-- [stage G (scale correction)](../stages/G-scale-correction.md): the scale drifts with warm-up and over months; the sources on scale uncertainty are in the access lists.
+- [stage E (volume artefact correction)](../stages/E-volume-artefact-correction.md) and [stage F (noise and resolution)](../stages/F-noise-and-resolution.md): no source attaches an uncertainty to a correction or a [denoising](../glossary/d.md#denoising) step; the studies of filter effects on the surface position were not readable.
+- [stage G (scale correction)](../stages/G-scale-correction.md): the scale drifts with warm-up and over months; the sources on scale uncertainty are in the [access lists](../glossary/a.md#access-list).
 
 ### Surface and segmentation
 
@@ -79,7 +79,7 @@ All need labelled data from the measurement domain, and none carries the uncerta
 ## Physical contributors and material
 
 Simulation has put numbers on single effects: gain correction, [focal-spot](../glossary/f.md#focal-spot) blur, detector blur and noise on one [hole plate](../glossary/h.md#hole-plate) [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md), and image noise [Reuter et al. 2021](../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
-Voxel discretisation [Caebergs & Cox 2021](../sources/p/pixel-voxel-uncertainty-emue_caebergs_2021.md) and defect size [Song & Zhang 2023](../sources/c/ct-defect-size-uncertainty_song_2023.md) are named contributors; GPS adds specification and [method uncertainty](../glossary/m.md#method-uncertainty) [Morse et al. 2018b](../sources/t/tolerancing-managing-uncertainty_morse_2018.md).
+Voxel discretisation [Caebergs & Cox 2021](../sources/p/pixel-voxel-uncertainty-emue_caebergs_2021.md) and [defect](../glossary/d.md#defect) size [Song & Zhang 2023](../sources/c/ct-defect-size-uncertainty_song_2023.md) are named contributors; GPS adds specification and [method uncertainty](../glossary/m.md#method-uncertainty) [Morse et al. 2018b](../sources/t/tolerancing-managing-uncertainty_morse_2018.md).
 [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md) has the pixel and voxel examples.
 
 [Material limits and measurement confidence](../topics/xray-physics-and-material-limits/material-limits-and-confidence.md) collects what bears on the project's request that confidence scale with material: penetration limits, a [transmission threshold](../glossary/r.md#relative-transmission) [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md) and material-dependent errors [Matsuzaki et al. 2015](../sources/m/material-dependent-xct-errors_matsuzaki_2015.md).

@@ -12,13 +12,13 @@ For CT no accredited scheme was found, so the rules for small comparisons and fo
 - ζ grows with a larger error but also with an under-stated uncertainty.
 - Comparisons of at most seven laboratories should not be scored from the participants' own mean and spread; a European guideline sets three scenarios by the kind of assigned value.
 - Comparisons other than proficiency tests (method studies, certification studies, split samples) presume competence and give limited evidence of it.
-- National metrology institutes compare themselves through key comparisons, with their own consistency test for many measurands.
+- [National metrology institutes](../../glossary/n.md#national-metrology-institute) compare themselves through [key comparisons](../../glossary/k.md#key-comparison), with their own consistency test for many [measurands](../../glossary/m.md#measurand).
 
 ## The two ISO documents
 
 - ISO/IEC 17043:2023 (second edition) sets general requirements for the competence and impartiality of providers and for consistent operation of schemes [ISO/IEC 17043:2023](../../sources/i/iso-iec-17043-proficiency-testing-providers_iso_2023.md).
   - It replaces the 2010 edition, which the ILAC policy treats as valid until May 2026.
-  - Definitions, as quoted in secondary documents: interlaboratory comparison (3.4), proficiency testing (3.7), PT item, PT provider, assigned value (3.1), and [standard deviation for proficiency assessment](../../glossary/s.md#standard-deviation-for-proficiency-assessment) (3.12).
+  - Definitions, as quoted in secondary documents: [interlaboratory comparison](../../glossary/i.md#interlaboratory-comparison) (3.4), proficiency testing (3.7), PT item, PT provider, assigned value (3.1), and [standard deviation for proficiency assessment](../../glossary/s.md#standard-deviation-for-proficiency-assessment) (3.12).
   - Its introduction lists three kinds of comparison that are not proficiency tests, because they presume competence; Annex A describes scheme designs, including the [split-sample design](../../glossary/s.md#split-sample-comparison).
   - Clauses: general, structural, resource, process and management-system requirements.
 - ISO 13528:2022 (third edition, 102 pages) gives statistical methods for designing schemes and analysing data, and for interpreting results [ISO 13528:2022](../../sources/i/iso-13528-statistics-proficiency-testing_iso_2022.md).
@@ -32,20 +32,20 @@ A guide written for laboratories summarises the options of ISO 13528 [Eurachem P
 
 - z = (x_i − x_pt)/σ_pt, with x_pt the assigned value and σ_pt the standard deviation for proficiency assessment.
 - z′ adds the uncertainty of the assigned value, u(x_pt), to σ_pt in quadrature.
-- ζ = (x_i − x_pt)/√(u²(x_i) + u²(x_pt)), using the participant's own standard uncertainty.
+- ζ = (x_i − x_pt)/√(u²(x_i) + u²(x_pt)), using the participant's own [standard uncertainty](../../glossary/s.md#standard-uncertainty).
 - E_n = (x_i − x_pt)/√(U²(x_i) + U²(x_pt)), using expanded uncertainties.
 - Usual limits: |z| or |ζ| ≤ 2 satisfactory, between 2 and 3 questionable, ≥ 3 unsatisfactory; |E_n| ≤ 1 satisfactory.
-- ISO 13528 cautions that E_n is consistently interpretable only when both expanded uncertainties share coverage factor and degrees of freedom.
+- ISO 13528 cautions that E_n is consistently interpretable only when both expanded uncertainties share [coverage factor](../../glossary/c.md#coverage-factor) and [degrees of freedom](../../glossary/d.md#degrees-of-freedom).
 - ζ rises either with a larger error or with an under-stated uncertainty.
 - Five ways to set the assigned value: formulation; a certified value; one laboratory with a primary method or certified material; consensus of expert laboratories; robust consensus of participants, with u(x_pt) ≈ 1.25·s*/√p.
-- Five ways to set σ_pt: expert perception, previous rounds, a general model, repeatability and reproducibility from a precision study, or the same round's robust standard deviation.
+- Five ways to set σ_pt: expert perception, previous rounds, a general model, [repeatability](../../glossary/r.md#repeatability) and [reproducibility](../../glossary/r.md#reproducibility) from a precision study, or the same round's robust standard deviation.
   - The guide reports an IUPAC recommendation to prefer fitness-for-purpose values over round-dependent ones.
 - The guide also lists what proficiency testing is used for: finding measurement problems, comparing procedures, operators and systems, and checking uncertainty, precision and trueness.
 - In the French CT comparison the z′ score used the reproducibility s_R in place of σ_pt; see [CT interlaboratory comparisons](ct-interlaboratory-comparisons.md).
 
 ## Small comparisons
 
-- EA-4/21 (2026) guides assessors on whether a comparison organised by and among a few laboratories (at most seven, organisers included) can serve accreditation [EA-4/21 INF:2026](../../sources/s/small-interlaboratory-comparisons_ea_2026.md).
+- EA-4/21 (2026) guides assessors on whether a comparison organised by and among a few laboratories (at most seven, organisers included) can serve [accreditation](../../glossary/a.md#accreditation) [EA-4/21 INF:2026](../../sources/s/small-interlaboratory-comparisons_ea_2026.md).
   - It describes the typical case: an advanced or fast-moving field with no scheme.
   - Small data sets give uncertain means and standard deviations and unreliable outlier detection.
 - The organiser assesses risk: is there a traceable assigned value independent of the data, an external criterion or σ_pt, and experience with the measurement?

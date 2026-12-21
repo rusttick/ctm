@@ -2,8 +2,8 @@
 
 # CT data formats and metadata
 
-CT projections and volumes are stored in many file formats, from medical and NDT standards to scientific containers, image stacks and raw files with a small header, and each records a different part of what is known about the scan.
-A measurement pipeline depends on that record: the geometry, the [voxel size](../../glossary/v.md#voxel-size), what a voxel coordinate means and how grey values are scaled all decide whether a measured length is right.
+CT [projections](../../glossary/p.md#projection) and volumes are stored in many file formats, from medical and NDT standards to scientific containers, image stacks and raw files with a small header, and each records a different part of what is known about the scan.
+A measurement pipeline depends on that record: the geometry, the [voxel size](../../glossary/v.md#voxel-size), what a voxel coordinate means and how [grey values](../../glossary/g.md#grey-value) are scaled all decide whether a measured length is right.
 
 ## In brief
 
@@ -13,34 +13,34 @@ A measurement pipeline depends on that record: the geometry, the [voxel size](..
 - Formats disagree on whether a voxel coordinate means the centre or the corner of a voxel, and several do not say.
 - "Calibrated voxel size" can mean several spacings; a projection-based geometry cannot fix the absolute scale on its own.
 - Projection geometry is written as a few circular-scan parameters, as named parameters or vectors per projection, or as projection matrices; conversions exist only in pairs.
-- Only two field lists carry the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum) and filters of a laboratory scan; users report that scanner metadata are incompatible across makers.
+- Only two field lists carry the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum) and filters of a laboratory scan; users report that scanner [metadata](../../glossary/m.md#metadata) are incompatible across makers.
 - No source covers archiving CT volumes or projections, or error bounds for [lossy compression](../../glossary/l.md#lossy-compression) of measurement data.
 
 ## Pages
 
 - [DICONDE and DICOM](diconde-and-dicom.md) — the ASTM DICONDE family, the DICOM file structure and acquisition modules, and DICONDE in practice.
 - [National standards for NDT image data](national-nde-data-standards.md) — Chinese, German, European, Japanese and Korean standards for NDT image data, including a voxel format.
-- [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md) — the HDF5 container, NeXus and NXtomo, Data Exchange and netCDF-4.
+- [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md) — the HDF5 container, NeXus and [NXtomo](../../glossary/n.md#nxtomo), Data Exchange and netCDF-4.
 - [Chunked array stores: Zarr, OME-Zarr and N5](chunked-array-stores.md) — Zarr versions 2 and 3, OME-Zarr and N5.
-- [TIFF stacks, BigTIFF and OME-TIFF](tiff-stacks.md) — BigTIFF, OME-TIFF, the ImageJ convention and how CT data sets use TIFF.
-- [RAW volumes and volume headers](raw-and-volume-headers.md) — RAW volumes with NRRD, MetaImage, VTK, NIfTI, MRC and FITS headers.
-- [Compression codecs inside CT formats](compression-codecs.md) — DEFLATE, Zstandard, LZ4, Blosc and the codecs each container names; lossless and lossy compression of CT data.
+- [TIFF stacks, BigTIFF and OME-TIFF](tiff-stacks.md) — [BigTIFF](../../glossary/b.md#bigtiff), [OME-TIFF](../../glossary/o.md#ome-tiff), the ImageJ convention and how CT data sets use TIFF.
+- [RAW volumes and volume headers](raw-and-volume-headers.md) — [RAW volumes](../../glossary/r.md#raw-volume) with NRRD, MetaImage, VTK, NIfTI, MRC and FITS headers.
+- [Compression codecs inside CT formats](compression-codecs.md) — [DEFLATE](../../glossary/d.md#deflate), [Zstandard](../../glossary/z.md#zstandard), LZ4, Blosc and the codecs each container names; lossless and lossy compression of CT data.
 - [Acquisition metadata for CT metrology](ct-acquisition-metadata.md) — field lists for source, spectrum, filters, detector, acquisition and processing; ontologies; what users report.
 - [Voxel size, coordinates and grey-value scaling](voxel-size-and-coordinates.md) — which spacing is the voxel size, where a voxel coordinate points, orientation and grey-value scaling.
 - [Describing projection geometry in files](projection-geometry-conventions.md) — circular parameters, per-projection parameters, vectors and matrices, and their frames.
-- [Raw data and data levels in CT files](raw-data-and-data-levels.md) — what "raw" means, what raw packages hold, and which data levels each format family carries.
+- [Raw data and data levels in CT files](raw-data-and-data-levels.md) — what "raw" means, what raw packages hold, and which [data levels](../../glossary/d.md#data-level) each format family carries.
 - [Archiving CT data](ct-data-archival.md) — archival assessments, the FITS permanence rule, repository and library practice, integrity checks.
 
 ## How this bears on the pipeline
 
-- [stage B (projection correction)](../../stages/B-projection-correction.md) — what counts as raw data, and dark and flat fields stored with the projections and their angles.
+- [stage B (projection correction)](../../stages/B-projection-correction.md) — what counts as [raw data](../../glossary/r.md#raw-data), and dark and flat fields stored with the projections and their angles.
 - [stage C (geometry calibration)](../../stages/C-geometry-calibration.md) — how the measured geometry is written down and exchanged between tools.
 - [stage D (reconstruction)](../../stages/D-reconstruction.md) — reconstruction tools read projections and geometry in their own conventions; vendor formats only through loaders.
-- [stage G (scale correction)](../../stages/G-scale-correction.md) — which spacing a file calls the voxel size, and scaling factors with uncertainty in metadata schemas.
+- [stage G (scale correction)](../../stages/G-scale-correction.md) — which spacing a file calls the voxel size, and scaling factors with uncertainty in metadata [schemas](../../glossary/s.md#schema).
 - [stage H (interpolation and sampling)](../../stages/H-interpolation.md) — whether voxel coordinates refer to centres or corners, and how grey values are scaled.
 - [stage J (segmentation)](../../stages/J-segmentation.md) — label volumes stored with the raw data, or material per voxel.
 - [stage K (surface representation)](../../stages/K-surface-representation.md) — VTK formats for meshes and points.
-- [stage S (results data model)](../../stages/S-results-data-model.md) — scan and processing metadata that a result record points to; DICOM structured reports.
+- [stage S (results data model)](../../stages/S-results-data-model.md) — scan and processing metadata that a result record points to; [DICOM structured reports](../../glossary/d.md#dicom-structured-report).
 
 ## Open questions across the subject
 

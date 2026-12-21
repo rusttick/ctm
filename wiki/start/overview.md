@@ -80,7 +80,7 @@ A matrix of stages against data levels records which stage can run at which leve
 - It collected standards, papers, theses, data sets and open-source tools from openly available sources, and described each in its own words.
 - It ordered what it found by processing stage and data level, and recorded the gaps: what was not found, and what exists only behind paywalls.
 - It lists options side by side. It does not rank, recommend, choose or design; analysis and design come later.
-- It used no commercial software documentation and no patents, and records nothing about the inner workings of commercial products.
+- It worked only from public, freely available sources, used no commercial software documentation, and records nothing about the inner workings of commercial products.
   For that reason the scanner makers' own formats and processing are unknown to it.
 - No research track reached saturation; much of the core CT-metrology literature is behind paywalls (see [Coverage and saturation of the research](../about/coverage-and-saturation.md)).
 

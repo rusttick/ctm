@@ -2,7 +2,7 @@
 
 # How reference objects are calibrated
 
-A reference object is only useful once its features have reference values with a stated uncertainty, measured on an instrument more accurate than CT and traceable to the metre.
+A [reference object](../../glossary/r.md#reference-object) is only useful once its features have reference values with a stated uncertainty, measured on an instrument more accurate than CT and traceable to the metre.
 This page describes the routes the sources use: tactile and optical coordinate measurement, microscopy, dismountable designs for internal features, and the calibration of the spheres themselves.
 
 ## In brief
@@ -11,18 +11,18 @@ This page describes the routes the sources use: tactile and optical coordinate m
 - Optical instruments take over for thin foils, small holes, fibres and soft or rough surfaces.
 - Internal features cannot be touched: the sources make objects dismountable, look through transparent layers, or propose CT at a national institute.
 - National institutes calibrate sphere diameters by interferometry, length machines or [micro-CMMs](../../glossary/m.md#micro-cmm), down to tens of nanometres.
-- Reported artefact calibration uncertainties range from about 2 nm (a hole-grid pitch) to several micrometres (a CT ball plate).
+- Reported artefact calibration uncertainties range from about 2 nm (a hole-grid pitch) to several micrometres (a CT [ball plate](../../glossary/b.md#ball-plate)).
 - In 2017 no country yet disseminated CT dimensional standards; by 2021 three institutes reported new CT calibration services.
 
 ## Tactile coordinate measurement
 
 - The DTU ball plate was calibrated by reversal: measured at 0° and 180°, three times on three days with re-fixturing [Müller et al. 2012](../../sources/c/ct-ball-plate-reference-object_muller_2012.md).
-  - Traceability was transferred from a calibrated CMM ball plate; the budget covers certificate, transfer and repeatability.
+  - Traceability was transferred from a calibrated CMM ball plate; the budget covers certificate, transfer and [repeatability](../../glossary/r.md#repeatability).
 - PTB's multi-material cube was probed with a 1 mm coated diamond stylus, as ruby probes are a problem on aluminium [Reiter et al. 2019](../../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
   - About 500 000 points were taken on circumferential lines at 7 heights.
-- DTU's polymer step gauges were calibrated against grade I steel gauge blocks with a simplified budget [Angel et al. 2015](../../sources/p/polymer-step-gauge-stability_angel_2015.md).
-  - Contributions: reference artefact, CMM error limit, workpiece form, temperatures of instrument and artefact, and reproducibility.
-- Sphere forests and multi-sphere objects were calibrated off-line on CMMs [Fujimoto et al. 2015](../../sources/d/dimensional-xct-development_fujimoto_2015.md) [Sato et al. 2015](../../sources/i/interim-check-xct-performance_sato_2015.md).
+- DTU's polymer [step gauges](../../glossary/s.md#step-gauge) were calibrated against grade I steel gauge blocks with a simplified budget [Angel et al. 2015](../../sources/p/polymer-step-gauge-stability_angel_2015.md).
+  - Contributions: reference artefact, CMM error limit, workpiece form, temperatures of instrument and artefact, and [reproducibility](../../glossary/r.md#reproducibility).
+- [Sphere forests](../../glossary/s.md#sphere-forest) and multi-sphere objects were calibrated off-line on CMMs [Fujimoto et al. 2015](../../sources/d/dimensional-xct-development_fujimoto_2015.md) [Sato et al. 2015](../../sources/i/interim-check-xct-performance_sato_2015.md).
 - Hourglass spheres were calibrated for diameter and form on a tactile CMM with 1.5 µm uncertainty [Zanini 2017](../../sources/x/xct-coordinate-metrology-industrial_zanini_2017.md).
 - A Chinese step ball plate was calibrated on a micro/nano CMM to better than 1.5 µm at 100 mm, with GUM and Monte Carlo evaluation [Tan et al. 2025](../../sources/s/step-ball-plate-xray-3d-measuring-machine_tan_2025.md).
 - Tactile probing of rough freeform surfaces raises the question of the surface normal; probe-force normals can be off by up to 25° [Bartscher et al. 2011](../../sources/c/cast-freeform-reference-standard_bartscher_2011.md).
@@ -36,8 +36,8 @@ This page describes the routes the sources use: tactile and optical coordinate m
   - scale corrected against a [line scale](../../glossary/l.md#line-scale) calibrated by laser interferometer, about 0.04 µm at 40 mm;
   - repeatability 1.38 µm on the metal plate against 0.09 µm on a glass sample; edge detection on machined metal dominates.
 - A low-cost ball plate was calibrated by [fringe projection](../../glossary/s.md#structured-light-scanning) with a stated σ of ±0.002 mm [Vigorelli 2023](../../sources/x/xct-dimensional-cultural-heritage_vigorelli_2023.md).
-- Optical sensors failed on plain alumina spheres because light scatters inside them [Bartscher et al. 2011](../../sources/c/cast-freeform-reference-standard_bartscher_2011.md).
-- Calottes in the porosity object were measured by two optical systems while open, U = 1.8–2.5 µm [Hermanek & Carmignato 2016](../../sources/p/porosity-reference-object-xct_hermanek_2016.md).
+- Optical sensors failed on plain alumina spheres because light [scatters](../../glossary/s.md#scatter) inside them [Bartscher et al. 2011](../../sources/c/cast-freeform-reference-standard_bartscher_2011.md).
+- Calottes in the [porosity](../../glossary/p.md#porosity) object were measured by two optical systems while open, U = 1.8–2.5 µm [Hermanek & Carmignato 2016](../../sources/p/porosity-reference-object-xct_hermanek_2016.md).
 - [Focus-variation microscopes](../../glossary/f.md#focus-variation-microscopy) gave reference values for additive artefacts and unfused-powder features [Albajez et al. 2021](../../sources/r/reference-standard-xct-macro-micro_albajez_2021.md) [Tawfik et al. 2020](../../sources/a/am-artifact-unfused-powder-ct_tawfik_2020.md).
 - Process-like pores were calibrated by fusing multi-view focus-variation data with local high-resolution CT [Bonato et al. 2025](../../sources/c/ct-porosity-reference-object-pbf_bonato_2025.md).
 - An imaging-probe CMM measured fibres through transparent layers, including form and misorientation in the uncertainty [Zanini & Carmignato 2019](../../sources/f/fibre-length-measurement-xct-composites_zanini_2019.md).
@@ -50,8 +50,8 @@ This page describes the routes the sources use: tactile and optical coordinate m
 - NIST measured etched holes by scanning electron microscopy: top views, stage tilt and polished cross-sections [Kim et al. 2025b](../../sources/x/xct-flaw-phantom-photolithography_kim_2025.md).
   - Cross-section polishing is slow; interferometry and focused ion beams were to be tried.
 - A review lists micro-CMM, electron and atomic-force microscopy among artefact calibration routes [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
-- A Chinese study used metallographic sections as the reference for defect sizes; only the abstract was read [Tu et al. 2024](../../sources/a/am-small-defects-microct-metallography_tu_2024.md).
-- A Suzhou institute assigned values to a lithographic standard with several morphology methods; abstract only [Wang et al. 2024a](../../sources/c/ct-spatial-resolution-standard-traceability_wang_2024.md).
+- A Chinese study used metallographic sections as the reference for [defect](../../glossary/d.md#defect) sizes; only the abstract was read [Tu et al. 2024](../../sources/a/am-small-defects-microct-metallography_tu_2024.md).
+- A Suzhou institute [assigned values](../../glossary/a.md#assigned-value) to a lithographic standard with several morphology methods; abstract only [Wang et al. 2024a](../../sources/c/ct-spatial-resolution-standard-traceability_wang_2024.md).
 
 ## Internal features
 
@@ -63,14 +63,14 @@ This page describes the routes the sources use: tactile and optical coordinate m
 ## Calibrating the spheres
 
 - A Japanese article surveys how national institutes calibrate sphere diameters [Kondo 2022](../../sources/s/sphere-diameter-calibration-micro-cmm_kondo_2022.md):
-  - sphere interferometers for the 94 mm silicon spheres of the Avogadro project reach about 1 nm but cannot take 1–30 mm reference spheres;
+  - sphere interferometers for the 94 mm silicon spheres of the Avogadro project reach about 1 nm but cannot take 1–30 mm [reference spheres](../../glossary/r.md#reference-sphere);
   - Abbe-type length machines reach 0.1–0.2 µm;
   - an industrial vacuum-interferometer machine with 0.7 N gauging force and [Hertz](../../glossary/h.md#hertzian-deformation) correction reaches 74 nm (k = 2);
   - NIST's low-force interferometer reaches below 10 nm (k = 2), for bare spheres only;
   - METAS's micro-CMM with a [three-sphere method](../../glossary/t.md#three-sphere-method) lists 40–78 nm (k = 2) for 2–45 mm spheres.
 - The AIST route measures the mean [two-point diameter](../../glossary/t.md#two-point-diameter) at the equator on a micro-CMM [Kondo 2022](../../sources/s/sphere-diameter-calibration-micro-cmm_kondo_2022.md).
   - The probe radius (0.5 mm, 0.3 mN contact force) is calibrated on a low-expansion ceramic gauge block measured by a double-sided interferometer.
-  - Atomic-force microscopy corrects the roughness between optical and mechanical surface: 10–30 nm on special blocks, 30–50 nm on a commercial zirconia block.
+  - Atomic-force microscopy corrects the [roughness](../../glossary/r.md#roughness) between optical and mechanical surface: 10–30 nm on special blocks, 30–50 nm on a commercial zirconia block.
   - The example reached 21 nm (k = 2); the roughness correction dominates.
 - Sphere specifications as stated: grade 3 zirconia spheres with form below 0.08 µm [Neukamm et al. 2010](../../sources/c/ct-geometry-test-body-photogrammetry_neukamm_2010.md); grade 5 alumina spheres [Holgado et al. 2025](../../sources/p/porosity-evaluation-classification-am-xct_holgado_2025.md).
 - Polymer precision spheres came with ±25 µm diameter and ±12 µm form tolerances [Gallardo et al. 2022](../../sources/p/polymer-spheres-dimensional-stability-ct-standard_gallardo_2022.md).
@@ -82,7 +82,7 @@ This page describes the routes the sources use: tactile and optical coordinate m
   - The survey states that no country then disseminated CT dimensional standards.
 - An accredited laboratory certified the centre distance of a bought two-sphere bar [Scherberich et al. 2025](../../sources/t/two-ball-phantom-ct-measurement-accuracy_scherberich_2025.md).
 - Accepted routes to traceability are on [Traceability and the calibration hierarchy](../uncertainty-and-conformity/traceability-and-calibration-hierarchy.md).
-- Machine-readable certificates for dimensional artefacts are on [Virtual reference objects and digital records](virtual-reference-objects.md).
+- [Machine-readable](../../glossary/m.md#machine-readable) certificates for dimensional artefacts are on [Virtual reference objects and digital records](virtual-reference-objects.md).
 
 ## Gaps and open questions
 

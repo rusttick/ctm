@@ -13,12 +13,12 @@ Previous: none (first stage) · Next: [stage B (projection correction)](B-projec
 - Voltage, filter, [exposure time](../glossary/e.md#exposure-time) and distances can be tuned by a [design of experiments](../glossary/d.md#design-of-experiments) that scores trial scans by [contrast-to-noise ratio](../glossary/c.md#contrast-to-noise-ratio).
 - A simulated scanner can try out set-ups on the CAD model first, including the part's pose and its distance from the source.
 - Newer work chooses the [trajectory](../glossary/t.md#trajectory) of the source by a [data completeness](../glossary/d.md#data-completeness) score, and plans robot poses that avoid collisions.
-- Most of the literature on planning for dimensional accuracy sits behind paywalls; the readable sources mostly aim at image quality or defect visibility.
+- Most of the literature on planning for dimensional accuracy sits behind paywalls; the readable sources mostly aim at image quality or [defect](../glossary/d.md#defect) visibility.
 - Open simulators and spectrum tools exist; no open code was found that optimises orientation or trajectory.
 
 ## What is possible at each data level
 
-Planning happens before the scan, so the options are the same whatever data level the scanner will later deliver.
+Planning happens before the scan, so the options are the same whatever [data level](../glossary/d.md#data-level) the scanner will later deliver.
 
 - [D0 (raw projections)](../data-levels/D0-raw-projections.md): parameter choice by design of experiments on [projection](../glossary/p.md#projection) contrast-to-noise ratio; voltage against material density; prefilter and voltage by simulation; simulated set-up optimisation; trajectory by completeness; robot reachability.
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): as D0.
@@ -37,10 +37,10 @@ Physics of penetration and material limits is on [X-ray physics and material lim
   - The guideline calls these film best practice; digital detectors can work at higher voltage if the [signal-to-noise ratio](../glossary/s.md#signal-to-noise-ratio) is raised.
 - A CIRP keynote holds a table of the largest thickness CT can penetrate per voltage for steel or ceramic, aluminium and plastic [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md). The research recorded the table's existence, not its values.
 - An accredited laboratory built a curve of minimum voltage against material density for samples of similar thickness, on one micro-CT [Ostrowska et al. 2024](../sources/c/ct-voltage-selection-material-density_ostrowska_2024.md).
-  - The lowest voltage kept the projection grey values inside a target range; the highest was set by the tube's power protection.
+  - The lowest voltage kept the projection [grey values](../glossary/g.md#grey-value) inside a target range; the highest was set by the tube's power protection.
   - Minimum voltage rose from 70 kV (0.66 g/cm³) to about 160 kV (7.63 g/cm³); above about 8.0 g/cm³ the tube alarm stopped the scan.
   - Thickness was not yet a variable, and parts of several materials were not handled.
-- The draft ISO [acceptance test](../glossary/a.md#acceptance-test) asks the maker to rate a maximum penetration length per material class, stated with voltage, power, prefilter and exposure time [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md).
+- The draft ISO [acceptance test](../glossary/a.md#acceptance-test) asks the maker to rate a maximum penetration length per [material class](../glossary/m.md#material-class), stated with voltage, power, prefilter and exposure time [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md).
 - [Attenuation coefficients](../glossary/a.md#attenuation-coefficient) for any element, compound or mixture from 1 keV to 100 GeV come from a NIST database [Berger et al. 2010](../sources/x/xcom-photon-cross-sections_berger_2010.md).
 - One study predicts CT quality in metal–polymer parts from the [relative transmission](../glossary/r.md#relative-transmission) I/I0; near 0.16 the polymer deviations grew markedly [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md).
 
@@ -79,7 +79,7 @@ Physics of penetration and material limits is on [X-ray physics and material lim
   - Its objective combines plane coverage, a surrogate of reconstruction error, and a penalty on rays that would suffer [photon starvation](../glossary/p.md#photon-starvation).
   - It recovered laminar defects that a circular orbit missed; on a robot bench the planned poses showed no consistent gain.
 - For [robotic CT](../glossary/r.md#robotic-ct) of large parts, the CAD model defines the collision-free space and inverse kinematics the reachable poses [Schnitzer et al. 2026](../sources/t/twin-robot-ct-maximum-reachability_schnitzer_2026.md).
-  - With extra degrees of freedom a 220° arc criterion was met at 66.3 % of 273 positions on a car body, against 43.6 % for the coupled baseline (simulation).
+  - With extra [degrees of freedom](../glossary/d.md#degrees-of-freedom) a 220° arc criterion was met at 66.3 % of 273 positions on a car body, against 43.6 % for the coupled baseline (simulation).
   - Its survey of objectives: shortest X-ray path, edge-informative directions, completeness, detectability, voxel-wise completeness.
 - A thesis on [sparse-view CT](../glossary/s.md#sparse-view-ct) chooses the most informative projections from data simulated on the CAD model [Bussy 2024](../sources/c/cad-prior-sparse-view-xray-tomography-thesis_bussy_2024.md).
 - Scanning a part in several orientations and combining the results is a separate route, on [Multi-scan fusion (stage M)](M-multi-scan-fusion.md) and [Experimental uncertainty routes](experimental-uncertainty-routes.md) [Kostenko et al. 2018](../sources/r/registration-based-multi-orientation-tomography_kostenko_2018.md) [ISO/TS 15530-2](../sources/i/iso-ts-15530-2-multiple-orientations_iso_2026.md).

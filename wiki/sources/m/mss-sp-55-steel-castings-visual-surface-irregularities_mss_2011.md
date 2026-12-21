@@ -17,7 +17,7 @@ MSS SP-55-2011 Quality Standard for Steel Castings for Valves, Flanges, Fittings
 - **Scope:** graded-photograph acceptance standard for surface irregularities of steel castings for piping components: twelve irregularity types (I hot tears and cracks to XII surface roughness), five reference photographs per type (60 in all),
   two acceptable and three rejectable, applied per 100 mm × 125 mm area; surface only (no internal defects). Details as reported by triolo 2022; the standard text was not read.
 - **Governs:** visual acceptance of cast steel surfaces (taxonomy and acceptance in one document).
-- **Related:** [ASTM casting reference radiograph family (2020)](../a/astm-casting-reference-radiograph-family_astm_2020.md) (graded images, internal); ISO 11971 / GB/T 39428-2020 (visual testing of sand steel castings, see [GBT casting radiographic visual defect levels](../g/gbt-casting-radiographic-visual-defect-levels_sac.md)); ISO 19959 (investment castings).
+- **Related:** [ASTM casting reference radiographs (series)](../a/astm-casting-reference-radiograph-family_astm_2020.md) (graded images, internal); ISO 11971 / GB/T 39428-2020 (visual testing of sand steel castings, see [Chinese casting defect level standards (series)](../g/gbt-casting-radiographic-visual-defect-levels_sac.md)); ISO 19959 (investment castings).
 - **Source of information:** [Triolo 2022](../c/casting-defects-classification-pumps_triolo_2022.md) (chapter 5)
 - **Purchase:** MSS (not checked)
 - **Found:** 2026-11-11 via triolo 2022

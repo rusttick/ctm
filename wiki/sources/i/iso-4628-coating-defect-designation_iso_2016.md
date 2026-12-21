@@ -16,7 +16,7 @@ ISO 4628 series, Paints and varnishes — Evaluation of degradation of coatings 
 
 - **Scope:** Part 1 defines a system for designating the quantity and size of coating defects and the intensity of uniform appearance changes, intended mainly for defects from ageing and weathering; other parts apply it to specific defect types, with pictorial reference scales (scope text of Part 10 record, which restates Part 1).
 - **Governs:** quantity/size rating scale for coating defects (taxonomy plus graded severity, like the ASTM casting reference images); defects are service-induced rather than manufacturing defects.
-- **Related:** the graded-reference-image approach of [ASTM casting reference radiograph family (2020)](../a/astm-casting-reference-radiograph-family_astm_2020.md).
+- **Related:** the graded-reference-image approach of [ASTM casting reference radiographs (series)](../a/astm-casting-reference-radiograph-family_astm_2020.md).
 - **Source of information:** https://normy.normoff.gov.sk/norma/123230/, /123228/, /140925/, /138670/ (API records)
 - **Purchase:** national standards bodies; checked 2026-11-10
 - **Found:** 2026-11-10 ÚNMS SR API "4628"

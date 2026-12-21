@@ -2,7 +2,7 @@
 
 # Reconstruction (stage D)
 
-Reconstruction computes the 3D volume of grey values from the set of X-ray images taken around the part.
+Reconstruction computes the 3D volume of [grey values](../glossary/g.md#grey-value) from the set of X-ray images taken around the part.
 The algorithm and its settings decide how sharp, noisy and geometrically true the volume is, and some algorithms also model the physics or report how uncertain each value is.
 
 Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [stage E (volume artefact correction)](E-volume-artefact-correction.md) · Works on: [D0 (raw projections)](../data-levels/D0-raw-projections.md), [D1 (corrected projections)](../data-levels/D1-corrected-projections.md)
@@ -11,9 +11,9 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 
 - Analytical methods ([filtered back-projection](../glossary/f.md#filtered-back-projection), [FDK](../glossary/f.md#fdk-algorithm)) are fast; FDK itself leaves position-dependent geometric deviations in [cone beam](../glossary/c.md#cone-beam) scans.
 - [Iterative reconstruction](../glossary/i.md#iterative-reconstruction) (algebraic, [total variation](../glossary/t.md#total-variation), statistical) repeatedly compares the volume's simulated projections with the measured ones; sources apply it to few views and limited angles.
-- Statistical models can include photon noise, the [X-ray spectrum](../glossary/x.md#x-ray-spectrum), scatter and uncertain flat fields; these need [D0 (raw projections)](../data-levels/D0-raw-projections.md) data.
+- Statistical models can include photon noise, the [X-ray spectrum](../glossary/x.md#x-ray-spectrum), [scatter](../glossary/s.md#scatter) and uncertain flat fields; these need [D0 (raw projections)](../data-levels/D0-raw-projections.md) data.
 - Learned methods speed up or regularise reconstruction; their training targets are reconstructions, not traceable geometry.
-- A CAD model can guide reconstruction from very few views.
+- A [CAD model](../glossary/c.md#cad-model) can guide reconstruction from very few views.
 - Some reconstructions also return a spread per [voxel](../glossary/v.md#voxel); no source exports it with the volume.
 - No tomography-specific source on bitwise-reproducible reconstruction was found.
 
@@ -29,7 +29,7 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 
 - [Filtered back-projection](../glossary/f.md#filtered-back-projection) filters each [projection](../glossary/p.md#projection) and [back-projects](../glossary/b.md#back-projection) it through the volume; FDK is its approximate form for circular cone-beam scans,
   whose data are incomplete away from the central plane [Xue et al. 2014](../sources/f/fdk-geometric-deviation-cone-beam-measurement_xue_2014.md) [Lagerwerf et al. 2020](../sources/n/nn-fdk-shallow-neural-networks-cone-beam_lagerwerf_2020.md).
-- FDK alone causes a geometric deviation, isolated in noise-free simulations of spheres, a cube or cylinder, and a hole plate
+- FDK alone causes a geometric deviation, isolated in noise-free simulations of spheres, a cube or cylinder, and a [hole plate](../glossary/h.md#hole-plate)
   [Xue et al. 2014](../sources/f/fdk-geometric-deviation-cone-beam-measurement_xue_2014.md).
   - The deviation depends on position in the volume and on how the object is slanted; the authors state it cannot be ignored for large dimensions.
   - Only simple shapes were simulated; a correction from the deviation map is sketched.
@@ -41,7 +41,7 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - [Algebraic reconstruction](../glossary/a.md#algebraic-reconstruction) (ART, SART, SIRT, OS-SART) is a family of iterative methods; the research describes them by their settings, not their equations.
 - [Ordered subsets](../glossary/o.md#ordered-subsets) update the volume from one group of views at a time; how the groups are chosen is a setting [Yue et al. 2025](../sources/o/os-sart-limited-projections-xct-geometric-measurement_yue_2025.md).
 - One study varied three OS-SART settings at full, 1/4 and 1/16 of the projections, against [CMM](../glossary/c.md#coordinate-measuring-machine) values on a multi-cylinder part [Yue et al. 2025](../sources/o/os-sart-limited-projections-xct-geometric-measurement_yue_2025.md).
-  - Measured: one size, cylindricity and flatness; 300 kV microfocus system. One subset strategy held at 1/16, another failed there.
+  - Measured: one size, [cylindricity](../glossary/c.md#cylindricity) and [flatness](../glossary/f.md#flatness); 300 kV microfocus system. One subset strategy held at 1/16, another failed there.
   - An FDK start volume helped diameters at 1/4 but worsened results at 1/16; at very few views, at least 10 iterations from a zero start did better (authors).
   - Limits: one part, few feature types; when to stop iterating at few views is left open.
 - The [CGLS](../glossary/c.md#conjugate-gradient-least-squares) method is shown in the CIL framework, with a discussion of when to stop iterating [Jørgensen et al. 2021b](../sources/c/core-imaging-library-python-framework-tomography_jorgensen_2021.md).
@@ -52,16 +52,16 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - [ASD-POCS](../glossary/a.md#asd-pocs) minimises the total variation of the volume while keeping the simulated projections within a tolerance of the measured ones [Sidky & Pan 2008](../sources/a/asd-pocs-circular-cone-beam-tv-minimisation_sidky_2008.md).
   - It assumes the gradient image is sparse, as in piecewise constant parts; when that fails, quality falls back to that of plain projection methods.
   - It is claimed to work with [limited angles](../glossary/l.md#limited-angle-tomography) or [few views](../glossary/s.md#sparse-view-ct) and to reduce [cone-angle artefacts](../glossary/c.md#cone-beam-artefact).
-  - Phantoms were medical and simulated; parameters must be set, and early stopping is to be studied.
+  - [Phantoms](../glossary/p.md#phantom) were medical and simulated; parameters must be set, and early stopping is to be studied.
 
 ### Statistical and model-based reconstruction
 
 - [Model-based iterative reconstruction](../glossary/m.md#model-based-iterative-reconstruction) puts a model of the measurement and its noise into the cost, usually with a [regularisation](../glossary/r.md#regularisation) term.
 - [Penalised likelihood](../glossary/p.md#penalised-likelihood) with a polyenergetic model: each voxel holds a density times a known attenuation curve of a few materials [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md).
-  - Counts are Poisson with a [blank scan](../glossary/f.md#flat-field-correction) and a known background; it needs a known spectrum and a material class per voxel.
+  - Counts are Poisson with a [blank scan](../glossary/f.md#flat-field-correction) and a known background; it needs a known spectrum and a [material class](../glossary/m.md#material-class) per voxel.
   - Beam-hardening artefacts were lower than with FBP in simulation (attributed). The physics is not specific to medical data.
 - Blind single-material reconstruction estimates the density and a [mass-attenuation spectrum](../glossary/m.md#mass-attenuation-spectrum) together, without a known spectrum [Gu & Dogandžić 2015](../sources/p/polychromatic-reconstruction-mass-attenuation-spectrum_gu_2015.md).
-  - Fan beam, one homogeneous material; simulated and real data. The authors' code is on GitHub; its licence was not checked.
+  - [Fan beam](../glossary/f.md#fan-beam), one homogeneous material; simulated and real data. The authors' code is on GitHub; its licence was not checked.
 - A [Poisson-Gaussian noise model](../glossary/p.md#poisson-gaussian-noise-model) on raw counts, including zero and negative readings [Ding et al. 2018b](../sources/p/poisson-gaussian-statistical-ct-reconstruction_ding_2018.md).
   - Lower noise and bias than FBP and two other statistical methods at ultra-low dose (authors); relevant to [photon-starved](../glossary/p.md#photon-starvation) paths through dense metal.
 - Further models put into the cost: flat-field uncertainty [Aggrawal et al. 2017](../sources/c/convex-reconstruction-uncertain-flat-fields_aggrawal_2017.md); scatter, updated inside a [polyenergetic reconstruction](../glossary/p.md#polyenergetic-reconstruction) [Mason et al. 2018](../sources/p/polyenergetic-scatter-model-fusion-cbct_mason_2018.md);
@@ -82,13 +82,13 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 ### CAD-guided sparse-view reconstruction
 
 - A thesis uses the CAD model as an approximate prior for [sparse-view CT](../glossary/s.md#sparse-view-ct) [Bussy 2024](../sources/c/cad-prior-sparse-view-xray-tomography-thesis_bussy_2024.md).
-  - Steps: view selection; registering the CAD to the projections; reconstruction inside a CAD mask or on a tetrahedral mesh; dictionary denoising.
-  - View selection gained up to several dB of peak signal-to-noise ratio; registration reached a few pixels; the mask added several dB (authors).
+  - Steps: view selection; registering the CAD to the projections; reconstruction inside a CAD mask or on a tetrahedral mesh; dictionary [denoising](../glossary/d.md#denoising).
+  - View selection gained up to several dB of [peak signal-to-noise ratio](../glossary/p.md#peak-signal-to-noise-ratio); [registration](../glossary/r.md#registration) reached a few pixels; the mask added several dB (authors).
   - The CAD is only approximate, and its deviations are what metrology wants to measure, so the prior must be used selectively.
 
 ### Frameworks and geometry conventions
 
-- CIL wraps ASTRA and TIGRE in a modular layer of operators, functions and algorithms; its demonstrations used synchrotron, neutron, laminography and PET data
+- CIL wraps ASTRA and TIGRE in a modular layer of operators, functions and algorithms; its demonstrations used [synchrotron](../glossary/s.md#synchrotron), neutron, [laminography](../glossary/l.md#laminography) and PET data
   [Jørgensen et al. 2021b](../sources/c/core-imaging-library-python-framework-tomography_jorgensen_2021.md).
 - The ASTRA, TIGRE and RTK papers define how a data set's geometry is described; see [Geometry calibration (stage C)](C-geometry-calibration.md)
   [van Aarle et al. 2016](../sources/a/astra-toolbox-fast-flexible_vanaarle_2016.md) [Biguri et al. 2025](../sources/t/tigre-v3-iterative-toolbox_biguri_2025.md) [RTK Consortium 2026](../sources/r/rtk-3d-circular-geometry_rtk_2026.md).
@@ -107,7 +107,7 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 
 ## Uncertainty
 
-- Four sources return a spread per [voxel](../glossary/v.md#voxel): Monte Carlo over geometry parameters, variational Bayes, Gaussian-process regression and Markov chain sampling; details on [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
+- Four sources return a spread per [voxel](../glossary/v.md#voxel): Monte Carlo over geometry parameters, [variational Bayes](../glossary/v.md#variational-bayes), Gaussian-process regression and Markov chain sampling; details on [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
   [Ferrucci et al. 2021](../sources/m/monte-carlo-reconstruction-uncertainty-ct_ferrucci_2021.md) [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md) [Dasgupta et al. 2023](../sources/g/gp-tomography-reconstruction-uncertainty_dasgupta_2023.md) [Khoeiniha et al. 2025](../sources/b/bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md).
 - Conjugate-gradient solvers can give bit-identical results across CPU and GPU, at a cost [Mukunoki et al. 2021](../sources/c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md); no tomography source applies this.
 - Results depend on the GPU and library version in several tools; one README warns that a different ASTRA version changes pixel intensities.

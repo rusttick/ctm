@@ -29,7 +29,7 @@ ENAC (Entidad Nacional de Acreditación) (2022). G-ENAC-24 Guía para el asegura
   and corrections; general-purpose non-customised commercial software considered validated, customised software validated.
 - **Concepts:** integridad de datos; ALCOA/ALCOA+; datos primarios; datos dinámicos; metadatos; audit trail; firma electrónica; validación de software; registros de inspección; informes y certificados de inspección.
 - **Inputs and outputs:** requirements on records, raw and reproduction data, and report generation/signature in inspection and testing bodies.
-- **Follow up:** [ISO/IEC 17020:2012](../i/iso-iec-17020_iso_2012.md) (2026 edition note); [US FDA. 21](../c/cfr21-part11-electronic-records_fda_2026.md).
+- **Follow up:** [ISO/IEC 17020:2012](../i/iso-iec-17020_iso_2012.md) (2026 edition note); [21 CFR Part 11](../c/cfr21-part11-electronic-records_fda_2026.md).
 
 ## Named in the research record
 

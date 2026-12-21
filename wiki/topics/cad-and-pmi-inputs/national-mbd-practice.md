@@ -22,17 +22,17 @@ A supplier's model may follow any of them, so an inspection that reads character
   - 8 non-displayed requirements (attributes), 9 general matters and management information, 10 assembly 3D annotated models;
   - parts 1 and 2 date from 2015, parts 3 and 4 from 2017, parts 8 and 9 from 2021; part 10 was planned and its status is not confirmed.
   - The texts were not read; the Japanese standards web service was in maintenance during the research.
-- A 2017 review describes the series' background [金田徹 Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md):
+- A 2017 review describes the series' background [Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md):
   - developed from about 2013 with the automotive and electronics industry associations, whose own guidelines for "3D-only drawings" came first;
   - it builds on ASME Y14.41 and ISO 16792, and says ISO 16792:2006 contained indications that 3D CAD could not reproduce;
   - its vocabulary includes the [3D annotated model](../../glossary/0-9.md#3d-annotated-model) (3DA model), displayed requirements ([annotations](../../glossary/a.md#annotation)), non-displayed requirements ([attributes](../../glossary/m.md#model-attribute)) and the [annotation plane](../../glossary/a.md#annotation-plane);
   - [Theoretically exact dimensions](../../glossary/t.md#theoretically-exact-dimension) are held in the model but intentionally not displayed.
 - Automotive slides from 2020 give the history: JAMA started in 2003, a 3D-plus-2D guideline in 2004, a 3DA model guideline in 2008 with SASIG, and which JIS parts were fed into the ISO 16792 revision [Sarakai 2020](../../sources/j/jis-b0060-dtpd-development_jama_2020.md).
-  - Examples of 3D-specific practice: attribute tables of hole coordinates, sizes and position tolerances in place of annotated theoretically exact dimensions; title block, parts list and notes as separate data items in assembly models.
+  - Examples of 3D-specific practice: attribute tables of hole coordinates, sizes and [position tolerances](../../glossary/p.md#position-tolerance) in place of annotated theoretically exact dimensions; [title block](../../glossary/t.md#title-block), parts list and notes as separate data items in assembly models.
   - The automotive association had a task on tools that verify the identity of translated data.
 - The JAMA/JAPIA CAD requirements guideline for the 3D annotated model (version 4.0, January 2026, 146 pages) states what CAD systems must support so that a 3DA model can be the product definition [JAMA/JAPIA 2026](../../sources/c/cad-requirements-guideline-v4_jama_2026.md):
   - each requirement cites the JIS B 0060 clause it serves;
-  - it asks for listing all size and geometric tolerances, linking dimensions to feature control frames, setting a general tolerance class, and indicating tolerances directly or as attributes;
+  - it asks for listing all size and geometric tolerances, linking dimensions to feature control frames, setting a [general tolerance](../../glossary/g.md#general-tolerance) class, and indicating tolerances directly or as attributes;
   - it covers datum targets, datums on cylinders and cones, composite position and projected tolerance;
   - virtual elements used as annotation targets must have links to source geometry that measurement software can read;
   - downstream manufacturing and quality requirements are named as future work.
@@ -45,7 +45,7 @@ A supplier's model may follow any of them, so an inspection that reads character
 
 ## China
 
-- GB/T 24734.1~.11-2009, "digital product definition data practices", adapts ISO 16792:2006 in eleven parts [GB/T 24734.1~.11-2009](../../sources/g/gbt-24734_sac_2009.md).
+- GB/T 24734.1~.11-2009, "[digital product definition](../../glossary/d.md#digital-product-definition) data practices", adapts ISO 16792:2006 in eleven parts [GB/T 24734.1~.11-2009](../../sources/g/gbt-24734_sac_2009.md).
   - Part 1 holds terms and part 4 requirements for the design model; it was listed as valid by a reseller in October 2025.
 - GB/T 46849.1~.9-2025, "requirements for model based definition", was issued at the end of 2025 and took effect in April 2026 [GB/T 46849.1~.9-2025](../../sources/g/gbt-46849-mbd-requirements_sac_2025.md):
   - parts: 1 general, 2 3D annotation, 3 design data, 4 process data, 5 inspection data, 6 service data, 7 data organisation, 8 data check, 9 data release;
@@ -56,12 +56,12 @@ A supplier's model may follow any of them, so an inspection that reads character
 
 ## Russia and the CIS
 
-- ГОСТ 2.052, part of the unified design documentation system (ESKD), makes the [electronic geometric model](../../glossary/e.md#electronic-geometric-model) of a product a design document [ГОСТ 2.052-2021](../../sources/g/gost-2-052-electronic-product-model_rst_2021.md):
+- ГОСТ 2.052, part of the unified design documentation system (ESKD), makes the [electronic geometric model](../../glossary/e.md#electronic-geometric-model) of a product a design document [GOST 2.052-2021](../../sources/g/gost-2-052-electronic-product-model_rst_2021.md):
   - editions 2006, 2015 and 2021 (interstate); in Russia ГОСТ Р 2.052-2024 replaced it from 1 January 2026;
   - part-specific rules are in ГОСТ 2.056 (electronic model of a part), and ГОСТ 2.053 covers the electronic product structure;
   - no authorised free copy was found.
 - A Belarusian practice report on "drawingless" ESKD documentation states that the model consists of 3D geometry, attributes and 3D annotations, readable by people and machines [Koltsova & Kadolich 2023](../../sources/0-9/3d-model-primary-source-quality_koltsova_2023.md):
-  - expected content includes mass, material, technical requirements, dimensions with limit deviations, form and location tolerances and datums, fits, threads, roughness, joint designations, coating zones, inspection requirements and marking;
+  - expected content includes mass, material, technical requirements, dimensions with limit deviations, form and location tolerances and datums, fits, threads, [roughness](../../glossary/r.md#roughness), joint designations, coating zones, inspection requirements and marking;
   - named downstream uses include automatic generation of inspection characteristics and automatic CMM programming.
 
 ## Germany
@@ -72,7 +72,7 @@ A supplier's model may follow any of them, so an inspection that reads character
 
 ## France and Québec
 
-- Three theses of one Québec aerospace project studied the elimination of drawings: interviews and process re-engineering [Quintana 2011](../../sources/e/elimination-dessins-modification-ingenierie_quintana_2011.md), transposing annotations into the model [Venne 2009](../../sources/t/transposition-annotations-maquette-aeronautique_venne_2009.md), and long-term archiving in 3D PDF [Kheddouci 2010](../../sources/a/archivage-maquette-annotee-pdf3d_kheddouci_2010.md).
+- Three theses of one Québec aerospace project studied the elimination of drawings: interviews and process re-engineering [Quintana 2011](../../sources/e/elimination-dessins-modification-ingenierie_quintana_2011.md), transposing annotations into the model [Venne 2009](../../sources/t/transposition-annotations-maquette-aeronautique_venne_2009.md), and long-term archiving in [3D PDF](../../glossary/0-9.md#3d-pdf) [Kheddouci 2010](../../sources/a/archivage-maquette-annotee-pdf3d_kheddouci_2010.md).
   - Their results are on [Model-based definition: concept and evidence](mbd-concept-and-adoption.md) and [Validating translations and archiving CAD](cad-translation-validation-and-archiving.md).
 - No French aerospace or national MBD guide was found.
 
@@ -99,9 +99,11 @@ A supplier's model may follow any of them, so an inspection that reads character
 
 - [GB/T 24734.1~.11-2009](../../sources/g/gbt-24734_sac_2009.md) — GB/T 24734.1~.11-2009 — 技术产品文件 数字化产品定义数据通则 (Technical product documentation — Digital product definition data practices), Parts 1–11
 - [GB/T 46849.1~.9-2025](../../sources/g/gbt-46849-mbd-requirements_sac_2025.md) — GB/T 46849.1~.9-2025 — 技术产品文件 基于模型的定义要求 (Technical product documentation — Requirements for model based definition), Parts 1–9. SAMR / SAC, issued 2025-12-31, …
+- [GOST 2.052-2021](../../sources/g/gost-2-052-electronic-product-model_rst_2021.md) — ГОСТ 2.052-2021 — Единая система конструкторской документации. Электронная модель изделия. Общие положения
 - [JAMA 2026](../../sources/r/reference-data-manual-instrument-panel_jama_2026.md) — お手本データの解説 — インストルメントパネル (Reference Data Manual, Instrument Panel), 31 March 2026
 - [JAMA/JAPIA 2026](../../sources/c/cad-requirements-guideline-v4_jama_2026.md) — JAMA/JAPIA CAD機能要求ガイドライン for 3D Annotated Model, JAMAEIC061 V4.0 (January 2026; V1.0 2009, V2.0 2021, V3.0 2024)
 - [JIS B 0060-1…-10](../../sources/j/jis-b0060-dtpd-series_jsa_2015.md) — JIS B 0060-1…-10 — デジタル製品技術文書情報 (Digital technical product documentation, DTPD), Japanese Standards Association / JISC. Parts 1–2 established October 2015; parts 3–4 …
+- [Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md) — DTPD（3D製図）規格（その現状と今後）
 - [Kheddouci 2010](../../sources/a/archivage-maquette-annotee-pdf3d_kheddouci_2010.md) — L'archivage à long terme de la maquette numérique 3D annotée
 - [Koltsova & Kadolich 2023](../../sources/0-9/3d-model-primary-source-quality_koltsova_2023.md) — 3D-модель первоисточник качества изделий и синергии современных цифровых технологий
 - [Quintana 2011](../../sources/e/elimination-dessins-modification-ingenierie_quintana_2011.md) — Vers l'élimination des dessins d'ingénierie des processus de modification d'ingénierie en aéronautique
@@ -111,8 +113,6 @@ A supplier's model may follow any of them, so an inspection that reads character
 - [VDA 4953-1](../../sources/v/vda-4953_vda_2014.md) — VDA 4953-1 — Vereinfachte Zeichnung (simplified drawing) and VDA 4953-2:2014-11 Zeichnungslose Produktdokumentation (ZPD) / Drawing-free Product Documentation, Verband …
 - [VDA 4955](../../sources/v/vda-4955-cad-data-quality_vda_2002.md) — VDA 4955 — Umfang und Qualität von CAD/CAM-Daten (Scope and quality of CAD/CAM data), Verband der Automobilindustrie, AG Datenqualität; parts 4955/1 and 4955/2
 - [Venne 2009](../../sources/t/transposition-annotations-maquette-aeronautique_venne_2009.md) — Capture des annotations au sein de la maquette numérique en développement de produits aéronautiques
-- [ГОСТ 2.052-2021](../../sources/g/gost-2-052-electronic-product-model_rst_2021.md) — ГОСТ 2.052-2021 — Единая система конструкторской документации. Электронная модель изделия. Общие положения
-- [金田徹 Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md) — DTPD（3D製図）規格（その現状と今後）
 
 ## Built from
 

@@ -2,7 +2,7 @@
 
 # Simulation tools for X-ray physics
 
-Simulating a scan lets each physical effect, such as scatter, focal-spot blur or noise, be switched on or off to see what it does, and lets a scan be tried out before it is made.
+Simulating a scan lets each physical effect, such as [scatter](../../glossary/s.md#scatter), focal-spot blur or noise, be switched on or off to see what it does, and lets a scan be tried out before it is made.
 The sources use two kinds of simulator: [Monte Carlo](../../glossary/m.md#monte-carlo-simulation) codes that follow single photons, and faster deterministic ones that compute attenuation along rays.
 
 ## In brief
@@ -21,18 +21,18 @@ The sources use two kinds of simulator: [Monte Carlo](../../glossary/m.md#monte-
   - for scatter-to-primary spectra and detector efficiency at 6 MeV [von Deschwanden et al. 2021](../../sources/m/mev-cbct-contrast-cupping-hardware_vondeschwanden_2021.md);
   - for tube spectra behind spectrum estimation [Zhao et al. 2015b](../../sources/s/spectrum-estimation-indirect-transmission_zhao_2015.md) [Li et al. 2025](../../sources/x/xcal-model-based-spectral-calibration_li_2025.md).
 - [GATE / OpenGATE](../../software/gate-opengate.md) wraps Geant4 in Python (LGPL-3.0); it simulated primary and scatter images of PMMA, aluminium and iron with an ideal detector [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
-- MCNP6 simulated scatter kernels at 9 MeV [Tisseur et al. 2018](../../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md) and photon transport in thick scintillators, with DETECT2000 for light transport [Lim et al. 2020](../../sources/c/cdwo4-scintillator-thickness-high-energy-detector_lim_2020.md); MCNPX produced the TASMICS spectra [Hernandez & Boone 2014](../../sources/t/tasmics-tungsten-spectra-20-640kv_hernandez_2014.md). No licence is recorded for these codes.
+- MCNP6 simulated scatter kernels at 9 MeV [Tisseur et al. 2018](../../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md) and photon transport in thick [scintillators](../../glossary/s.md#scintillator), with DETECT2000 for light transport [Lim et al. 2020](../../sources/c/cdwo4-scintillator-thickness-high-energy-detector_lim_2020.md); MCNPX produced the TASMICS spectra [Hernandez & Boone 2014](../../sources/t/tasmics-tungsten-spectra-20-640kv_hernandez_2014.md). No licence is recorded for these codes.
 - Monte Carlo codes draw on evaluated photon data such as EPDL97 [Cullen et al. 1997](../../sources/e/epdl97-evaluated-photon-data-library_cullen_1997.md).
-- An in-house Monte Carlo code, cross-checked with MCNP, explained where simulated projections departed from an industrial micro-CT [Chyba 2009](../../sources/m/monte-carlo-xray-interactions-sample-detector-ct_chyba_2009.md):
+- An in-house Monte Carlo code, cross-checked with MCNP, explained where simulated [projections](../../glossary/p.md#projection) departed from an industrial micro-CT [Chyba 2009](../../sources/m/monte-carlo-xray-interactions-sample-detector-ct_chyba_2009.md):
   - simulations ignoring detector physics deviated 50–150 %; detector efficiency and a detector point spread explained most of the residual;
   - full detector scatter simulation was too noisy, so a point-spread convolution was used.
 - A Monte Carlo model of a photon-counting pixel was validated on a gallium arsenide detector [Kozhevnikov 2019](../../sources/m/multienergy-ct-medipix-detectors-thesis_kozhevnikov_2019.md).
 
 ## Deterministic simulators
 
-- [gVXR](../../software/gvxr.md) computes X-ray images of triangle meshes on the GPU by the [Beer-Lambert law](../../glossary/b.md#beer-lambert-law), without photon scattering; licence BSD-3-Clause.
+- [gVXR](../../software/gvxr.md) computes X-ray images of [triangle meshes](../../glossary/t.md#triangle-mesh) on the GPU by the [Beer-Lambert law](../../glossary/b.md#beer-lambert-law), without photon scattering; licence BSD-3-Clause.
   - It gave the sharp reference image for a focal-spot estimate [Leblanc et al. 2026](../../sources/f/focal-spot-shape-tungsten-sphere_leblanc_2026.md) and is used for planning scans [Vidal et al. 2024](../../sources/x/xray-simulation-gvxr-ct-setup_vidal_2024.md).
-- VXI, a deterministic simulator from INSA Lyon, was matched to experiments on composite phantoms; detector backscatter and measured noise had to be added [Uhry 2016](../../sources/x/xray-ct-optimisation-composite-defects_uhry_2016.md). Its licence is not recorded.
+- VXI, a deterministic simulator from INSA Lyon, was matched to experiments on composite [phantoms](../../glossary/p.md#phantom); detector backscatter and measured noise had to be added [Uhry 2016](../../sources/x/xray-ct-optimisation-composite-defects_uhry_2016.md). Its licence is not recorded.
 - SimCT simulated the single-effect hole-plate study; ASTRA Toolbox, aRTist and XSimulation are named as alternatives [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
 - aRTist (from BAM) is named in a filter-selection method [Müller et al. 2021](../../sources/p/prefilter-tube-voltage-optimisation-simulation_mueller_2021.md), a noise study [Reuter et al. 2021](../../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md) and a training text [International Atomic Energy Agency 2015](../../sources/d/digital-industrial-radiology-training-guidelines_iaea_2015.md); it is recorded by name only.
 - [ASTRA Toolbox](../../software/astra-toolbox.md) (GPL-3.0) and [RTK](../../software/rtk.md) (Apache-2.0) are reconstruction toolkits; RTK reconstructed MeV data in one study [Tisseur et al. 2018](../../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md).
@@ -54,9 +54,9 @@ The sources use two kinds of simulator: [Monte Carlo](../../glossary/m.md#monte-
 
 ## What single-effect simulation has shown
 
-- Aluminium hole plate: gain correction about 18 µm, focal-spot blur about 16 µm, detector MTF about 10 µm, noise about 8 µm [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
-- Noise alone on 52 measurands: form deviations grew in mean with falling signal-to-noise ratio, sizes and distances grew in spread [Reuter et al. 2021](../../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
-- Scatter in training data changed defect detectability little except at high scatter-to-primary ratios [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
+- Aluminium [hole plate](../../glossary/h.md#hole-plate): gain correction about 18 µm, focal-spot blur about 16 µm, detector MTF about 10 µm, noise about 8 µm [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
+- Noise alone on 52 [measurands](../../glossary/m.md#measurand): form deviations grew in mean with falling [signal-to-noise ratio](../../glossary/s.md#signal-to-noise-ratio), sizes and distances grew in spread [Reuter et al. 2021](../../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
+- Scatter in training data changed [defect](../../glossary/d.md#defect) detectability little except at high [scatter-to-primary ratios](../../glossary/s.md#scatter-to-primary-ratio) [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
 - Details are on [Photon statistics, noise and photon starvation](photon-statistics-and-noise.md) and [Scatter physics](scatter-physics.md).
 
 ## Gaps and open questions

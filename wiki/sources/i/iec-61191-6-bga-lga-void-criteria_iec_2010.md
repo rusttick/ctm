@@ -18,10 +18,10 @@ IEC 61191-6:2010 Printed board assemblies — Part 6: Evaluation criteria for vo
   Not applicable to the BGA package before assembly, to joints with underfill, or to joints inside the package; applies to macrovoids from 10 µm to several hundred micrometres, not to smaller planar microvoids; intended for research, off-line process control and reliability assessment.
   The preview lists annex tables for fatigue-life reduction by voids (A.1, A.2) and void evaluation criteria for BGA and LGA joints (A.3, A.4); the limit values were not visible.
 - **Governs:** acceptance of solder voids linked to a reliability scale (fatigue life), with an X-ray measurement method — a non-IPC alternative to IPC-7095 void classes.
-- **Related:** IEC 61191-1:2018 (generic SMT soldered assembly requirements, aligned with IPC-A-610F acceptance criteria; STN EN IEC 61191-1:2019, record https://normy.normoff.gov.sk/norma/127980/); [IPC electronics acceptability standards (2024)](ipc-electronics-acceptability-standards_ipc_2024.md); [ECSS 2022](../e/ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md); [Ghaffarian 2012](../0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md).
+- **Related:** IEC 61191-1:2018 (generic SMT soldered assembly requirements, aligned with IPC-A-610F acceptance criteria; STN EN IEC 61191-1:2019, record https://normy.normoff.gov.sk/norma/127980/); [IPC acceptability standards (series)](ipc-electronics-acceptability-standards_ipc_2024.md); [ECSS 2022](../e/ecss-q-st-70-61c-high-reliability-assembly_ecss_2022.md); [Ghaffarian 2012](../0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md).
 - **Source of information:** https://normy.normoff.gov.sk/norma/111473/ (API record, Slovak title only; no preview); WebSearch snippets of webstore.iec.ch/publication/4815 and the VDE preview listing (2026-11-10)
 - **Purchase:** IEC webstore and national bodies; price not recorded; checked 2026-11-10
-- **Found:** 2026-11-10 ÚNMS SR API "61191-6" (lead "IEC 61191 series" from [IPC electronics acceptability standards (2024)](ipc-electronics-acceptability-standards_ipc_2024.md))
+- **Found:** 2026-11-10 ÚNMS SR API "61191-6" (lead "IEC 61191 series" from [IPC acceptability standards (series)](ipc-electronics-acceptability-standards_ipc_2024.md))
 
 ## Named in the research record
 

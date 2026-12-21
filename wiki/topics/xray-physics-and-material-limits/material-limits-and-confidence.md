@@ -24,7 +24,7 @@ This page collects what the research holds that bears on that request, from pene
 
 - Radiographic charts give the highest recommended voltage per thickness for four metal groups [International Atomic Energy Agency 2015](../../sources/d/digital-industrial-radiology-training-guidelines_iaea_2015.md); one CT review table gives penetrable steel thickness under 8, 40 and 70 mm at 150, 225 and 450 kV [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
 - On one micro-CT, materials above about 8.0 g/cm³ of the thickness tested could not be scanned [Ostrowska et al. 2024](../../sources/c/ct-voltage-selection-material-density_ostrowska_2024.md).
-- The draft ISO acceptance test rates a maximum [penetration length](../../glossary/p.md#penetration-length) per material class (plastic, aluminium, steel), with error limits that depend on it [ISO/DIS 10360-11](../../sources/i/iso-dis-10360-11-preview_iso_2021.md).
+- The draft ISO [acceptance test](../../glossary/a.md#acceptance-test) rates a maximum [penetration length](../../glossary/p.md#penetration-length) per [material class](../../glossary/m.md#material-class) (plastic, aluminium, steel), with error limits that depend on it [ISO/DIS 10360-11](../../sources/i/iso-dis-10360-11-preview_iso_2021.md).
 - Transmission thresholds: deviations grew markedly near I/I0 ≈ 0.16 in metal–polymer assemblies [Gallardo et al. 2025](../../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md); for a single counted path the relative error is smallest near 13.5 % transmission [Lassahn et al. 1979](../../sources/t/transmission-densitometry-xray-gamma_lassahn_1979.md).
 - Equal transmission did not give equal quality: steel was noisier than aluminium at the same I/I0 [Gallardo et al. 2025](../../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md).
 - Details: [Penetration limits and voltage selection](penetration-limits-and-voltage-selection.md).
@@ -32,37 +32,37 @@ This page collects what the research holds that bears on that request, from pene
 ## Error by material, measured
 
 - In metal–polymer assemblies, steel coverings degraded polymer features strongly and aluminium less; lower-density polymers were more affected [Gallardo et al. 2024](../../sources/m/metal-polymer-material-density-xct_gallardo_2024.md).
-  - Form error and Sz were sensitive; diameters, distances, Sa and Sq were robust.
+  - [Form error](../../glossary/f.md#form-error) and Sz were sensitive; diameters, distances, Sa and Sq were robust.
   - CT expanded uncertainty: 12–13 µm for diameters and distances, 6–7 µm for form error.
-- On an aluminium step cylinder, material influence showed as a difference between inner- and outer-diameter errors; on a hole plate it did not, because penetration length did not vary [Matsuzaki et al. 2015](../../sources/m/material-dependent-xct-errors_matsuzaki_2015.md).
+- On an aluminium [step cylinder](../../glossary/s.md#step-cylinder), [material influence](../../glossary/m.md#material-influence) showed as a difference between inner- and outer-diameter errors; on a [hole plate](../../glossary/h.md#hole-plate) it did not, because penetration length did not vary [Matsuzaki et al. 2015](../../sources/m/material-dependent-xct-errors_matsuzaki_2015.md).
   - The paper cites an error model with terms in measured length and penetration length.
 - A metrology institute's abstract states that CT dimensional error grows with material density across several metals and non-metals; no numbers were seen [Guo et al. 2024](../../sources/m/material-influence-ct-accuracy-experiment_guo_2024.md).
 - Planar flaws in 9 MeV CT of steel were detected at a stated 75 % confidence, volumetric flaws above 99 % [House et al. 1996](../../sources/h/high-energy-ct-heavy-section-blocks_house_1996.md).
 
 ## Error by effect, simulated
 
-- One hole plate in aluminium: gain correction about 18 µm, focal-spot blur about 16 µm, detector MTF about 10 µm, noise about 8 µm; beam hardening and scatter not included [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
-- Noise alone, titanium and aluminium: form deviations grew in mean, sizes and distances in spread, as signal-to-noise ratio fell [Reuter et al. 2021](../../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
+- One hole plate in aluminium: gain correction about 18 µm, focal-spot blur about 16 µm, detector MTF about 10 µm, noise about 8 µm; [beam hardening](../../glossary/b.md#beam-hardening) and [scatter](../../glossary/s.md#scatter) not included [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
+- Noise alone, titanium and aluminium: form deviations grew in mean, sizes and distances in spread, as [signal-to-noise ratio](../../glossary/s.md#signal-to-noise-ratio) fell [Reuter et al. 2021](../../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
 - Beam hardening alone, steel: a diameter jump of about 2.5 µm without correction [Tan et al. 2014](../../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md).
-- Scatter alone: defect detectability changed by about 15 % where the scatter-to-primary ratio lay between 1 and 5 [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
+- Scatter alone: [defect](../../glossary/d.md#defect) detectability changed by about 15 % where the [scatter-to-primary ratio](../../glossary/s.md#scatter-to-primary-ratio) lay between 1 and 5 [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
 
 ## Bounds from statistics and data
 
 - The counting error of an attenuation measurement follows from Poisson statistics and grows quickly away from the optimum transmission [Lassahn et al. 1979](../../sources/t/transmission-densitometry-xray-gamma_lassahn_1979.md).
 - A [Cramér–Rao lower bound](../../glossary/c.md#cramérrao-lower-bound) gives the best achievable uncertainty of material estimates in MeV dual-energy radiography; measured results tracked it [Gilbert et al. 2025](../../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md).
-- Beam-hardening correction within ±2.5 % needs a spectrum known to about 5 % [Deshmukh 2025](../../sources/b/beam-hardening-correction-accuracies_deshmukh_2025.md).
+- [Beam-hardening correction](../../glossary/b.md#beam-hardening-correction) within ±2.5 % needs a spectrum known to about 5 % [Deshmukh 2025](../../sources/b/beam-hardening-correction-accuracies_deshmukh_2025.md).
 - Attenuation data carry their own uncertainty: about 2 % at 5–100 keV and 1–2 % at 0.1–10 MeV for EPDL97 [Cullen et al. 1997](../../sources/e/epdl97-evaluated-photon-data-library_cullen_1997.md), 2–3 % above 200 keV for FFAST [Chantler 2026](../../sources/x/xray-form-factor-attenuation-ffast_chantler_2026.md).
 
 ## Indicators that could carry confidence
 
-- Data-quality indicators found are contrast-to-noise ratio, transmitted fraction, noise power spectrum, MTF and detectability; see [Data quality and limits (stage P)](../../stages/P-data-quality.md).
+- Data-quality indicators found are [contrast-to-noise ratio](../../glossary/c.md#contrast-to-noise-ratio), transmitted fraction, [noise power spectrum](../../glossary/n.md#noise-power-spectrum), MTF and detectability; see [Data quality and limits (stage P)](../../stages/P-data-quality.md).
 - Contributors to uncertainty and how they combine are on [Uncertainty from end to end](../../threads/uncertainty-end-to-end.md) and [Uncertainty (stage Q)](../../stages/Q-uncertainty.md).
 
 ## Gaps and open questions
 
 - No source maps material, thickness and voltage to a confidence value that travels with each result.
 - Whether a transmission threshold is independent of material.
-- No tabulated scatter-to-primary ratios; detector lag and glare at high voltage unquantified.
+- No tabulated scatter-to-primary ratios; [detector lag](../../glossary/d.md#detector-lag) and glare at high voltage unquantified.
 - Dimensional uncertainty for heavy metals and MeV CT is not reported in readable sources.
 
 ## See also

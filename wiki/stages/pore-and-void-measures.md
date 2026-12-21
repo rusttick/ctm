@@ -2,8 +2,8 @@
 
 # Pore and void measures
 
-Once defects are segmented, the part and each defect in it are described by numbers: [porosity](../glossary/p.md#porosity), pore volume, [equivalent diameter](../glossary/e.md#equivalent-diameter), shape factors and distance to the surface.
-These numbers depend on how each is defined and on the threshold and voxel size used, and the research found no study of how much.
+Once [defects](../glossary/d.md#defect) are segmented, the part and each defect in it are described by numbers: [porosity](../glossary/p.md#porosity), pore volume, [equivalent diameter](../glossary/e.md#equivalent-diameter), shape factors and distance to the surface.
+These numbers depend on how each is defined and on the threshold and [voxel size](../glossary/v.md#voxel-size) used, and the research found no study of how much.
 
 ## In brief
 
@@ -32,7 +32,7 @@ These numbers depend on how each is defined and on the threshold and voxel size 
 ## Other descriptor sets
 
 - Voids in carbon/epoxy laminates were described by an equivalent ellipsoid with the same inertia tensor [Mehdikhani et al. 2019a](../sources/v/void-dataset-cfrp-microct_mehdikhani_2019.md).
-  - Per void: volume, centroid, three semi-axes, in-plane orientation, an elongation factor and a roundness factor.
+  - Per void: volume, centroid, three semi-axes, in-plane orientation, an elongation factor and a [roundness](../glossary/r.md#roundness) factor.
   - Void contents were 0.22, 0.40, 0.78, 0.26 and 1.24 % for five lay-ups at 6.56 µm pixels; the voids were induced on purpose.
   - The image stacks and void tables are public.
 - Pore size as local thickness (the largest inscribed sphere), with closed porosity and pore count [Elkolali et al. 2022](../sources/v/void-content-cfrp-destructive-nondestructive_elkolali_2022.md).
@@ -51,7 +51,7 @@ These numbers depend on how each is defined and on the threshold and voxel size 
 - A virtual porosity sample (1 % porosity, spherical pores, 2 µm voxels) was scanned in simulation at four levels of physical detail [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md).
   - Detected pores fell from 1813 to 1722–1767, and the porosity error ranged from −0.1 % to −6.8 %.
   - A 3 × 3 × 3 [median filter](../glossary/m.md#median-filter) raised the error to −10.4 %.
-- In a calibrated AlSi10Mg artefact, all compared segmentation methods agreed for pores larger than five voxels, with systematic errors of about one voxel [Holgado et al. 2025](../sources/p/porosity-evaluation-classification-am-xct_holgado_2025.md).
+- In a calibrated AlSi10Mg artefact, all compared [segmentation](../glossary/s.md#segmentation) methods agreed for pores larger than five voxels, with systematic errors of about one voxel [Holgado et al. 2025](../sources/p/porosity-evaluation-classification-am-xct_holgado_2025.md).
 - In a dismountable aluminium [reference object](../glossary/r.md#reference-defect), best scan settings gave errors below 5 µm on calotte diameters and below 3 µm on depths [Hermanek & Carmignato 2016](../sources/p/porosity-reference-object-xct_hermanek_2016.md).
   - Defects of 100–200 µm were harder, with errors growing fast for the smallest.
 - With powder trapped in the pores, deviations for the smallest pores exceeded 50 % with one commercial algorithm and were 20–40 % with another [Bonato et al. 2025](../sources/c/ct-porosity-reference-object-pbf_bonato_2025.md).
@@ -60,16 +60,16 @@ These numbers depend on how each is defined and on the threshold and voxel size 
 ## CT against destructive references
 
 - CT, [Archimedes](../glossary/a.md#archimedes-method) density and mass over volume disagreed on CoCr disks [Slotwinski et al. 2014](../sources/p/porosity-measurements-am-process-control_slotwinski_2014.md).
-  - Reasons given: pores open to the surface, the detectability limit of CT, and the subjective threshold.
+  - Reasons given: pores open to the surface, the [detectability limit](../glossary/d.md#detectability-limit) of CT, and the subjective threshold.
 - Acid digestion of carbon-fibre laminates was compared with CT at 3.5 µm pixels [Elkolali et al. 2022](../sources/v/void-content-cfrp-destructive-nondestructive_elkolali_2022.md).
   - Sulfuric-acid digestion varied about one third as much as nitric-acid digestion; the two differed by 0.35 %.
   - CT found voids larger than about 3 µm consistently; digestion cannot show void shape.
 - In [high-pressure die-cast](../glossary/h.md#high-pressure-die-casting) A356 aluminium, pores on micrographs were smaller than in CT at 12 µm voxels [Nourian-Avval & Fatemi 2020](../sources/p/porosity-hpdc-metallography-radiography-microct_nourian-avval_2020.md).
-- A closed-porosity study gave 95 % confidence intervals from the pore-size distribution, without the systematic error of denoising and segmentation [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md).
+- A closed-porosity study gave 95 % confidence intervals from the pore-size distribution, without the systematic error of [denoising](../glossary/d.md#denoising) and segmentation [Smith et al. 2023](../sources/c/closed-cell-porosity-ceramic-composites-microct-nlm_smith_2023.md).
 
 ## Open-source tools
 
-- [PoreSpy](../software/porespy.md) (MIT): porosity, porosity profiles, pore-size distributions, local thickness, percolation tests, watershed pore partition and 3D region properties.
+- [PoreSpy](../software/porespy.md) (MIT): porosity, porosity profiles, pore-size distributions, local thickness, percolation tests, [watershed](../glossary/w.md#watershed) pore partition and 3D region properties.
   Its README says it is not a segmentation package for general defects.
 - [BoneJ](../software/bonej.md) (BSD-2-Clause): thickness, skeleton analysis, ellipsoid factor and anisotropy on binary 3D images; designed for bone.
 - [MorphoLibJ](../software/morpholibj.md) (LGPL-3.0): volume, surface area, inertia ellipsoid and Feret diameters of labelled regions.
@@ -81,7 +81,7 @@ These numbers depend on how each is defined and on the threshold and voxel size 
 - No source quantifies the uncertainty of pore volume, equivalent diameter, sphericity or distance to the wall against threshold, voxel size and noise for engineering materials.
   Searches returned only biomedical and rock studies, which were not included.
 - The guideline leaves the rules for the distance to the surface and the pore gap to agreement.
-- Many reference objects for porosity sit on [Reference objects and calibration artefacts](../topics/reference-objects/README.md); several Chinese papers here were read as abstracts only.
+- Many [reference objects](../glossary/r.md#reference-object) for porosity sit on [Reference objects and calibration artefacts](../topics/reference-objects/README.md); several Chinese papers here were read as abstracts only.
 
 ## See also
 
@@ -92,7 +92,7 @@ These numbers depend on how each is defined and on the threshold and voxel size 
 
 ## Sources
 
-- [Bdg p203 CT porosity guideline (2019)](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
+- [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md) — BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilung mittels industrieller Röntgen-Computertomographie (CT). Bundesverband der Deut
 - [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md) — High-resolution X-ray computed tomography for additive manufacturing: towards traceable porosity defect measurements using digital twins
 - [Bonato et al. 2025](../sources/c/ct-porosity-reference-object-pbf_bonato_2025.md) — Improving X-ray CT porosity analysis towards enhanced in-situ monitoring and real-time defect prediction in metal laser powder bed fusion
 - [BoneJ](../software/bonej.md)

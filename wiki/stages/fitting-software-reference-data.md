@@ -2,8 +2,8 @@
 
 # Reference data and testing of fitting software
 
-Fitting software can return a wrong diameter or form error without any warning, and the error passes straight into the reported result.
-National metrology institutes therefore built [reference software](../glossary/r.md#reference-software) and test data with known answers, and an ISO standard tests [least-squares fits](../glossary/l.md#least-squares-fit).
+Fitting software can return a wrong diameter or [form error](../glossary/f.md#form-error) without any warning, and the error passes straight into the reported result.
+[National metrology institutes](../glossary/n.md#national-metrology-institute) therefore built [reference software](../glossary/r.md#reference-software) and test data with known answers, and an ISO standard tests [least-squares fits](../glossary/l.md#least-squares-fit).
 
 ## In brief
 
@@ -12,7 +12,7 @@ National metrology institutes therefore built [reference software](../glossary/r
 - [Null-space data generation](../glossary/n.md#null-space-data-generation) builds test data with a known best fit without any reference software.
 - ISO 10360-6 tests least-squares (Gaussian) features only; the sources state that no standard test covers [minimum zone](../glossary/m.md#minimum-zone), inscribed or circumscribed fits.
 - In a NIST comparison, two industrial packages failed on some inscribed and circumscribed fits.
-- Software is a recognised source of measurement uncertainty that budgets usually leave out.
+- Software is a recognised source of [measurement uncertainty](../glossary/m.md#measurement-uncertainty) that budgets usually leave out.
 - All sources test software on generic coordinate data; none uses CT data.
 
 ## Reference algorithms and test services
@@ -42,7 +42,7 @@ National metrology institutes therefore built [reference software](../glossary/r
 
 - ISO 10360-6:2001 tests software that computes least-squares features: line, plane, circle, sphere, cylinder, cone and torus [ISO 10360-6:2001](../sources/i/iso-10360-6-gaussian-associated-features-software-test_iso_2001.md).
   - The software is tested alone, independent of the [coordinate measuring machine](../glossary/c.md#coordinate-measuring-machine); each claimed feature needs its own test.
-  - Reference data come from a normative procedure covering sizes, shapes, positions, sampling, probing errors and form deviations; each set is used once.
+  - Reference data come from a normative procedure covering sizes, shapes, positions, sampling, [probing errors](../glossary/p.md#probing-error) and form deviations; each set is used once.
   - Results are compared per parameter class (location, orientation, size, angle) against a [maximum permissible error](../glossary/m.md#maximum-permissible-error).
   - Only the preview was read; a later edition was not checked.
 - The sources state that ISO 10360-6 has no counterpart for Chebyshev, minimum-zone, inscribed or circumscribed software [Cox et al. 2001](../sources/v/validation-cmm-form-assessment-software_cox_2001.md) [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md).
@@ -95,9 +95,9 @@ National metrology institutes therefore built [reference software](../glossary/r
 - [Cox et al. 2001](../sources/v/validation-cmm-form-assessment-software_cox_2001.md) — Validation of CMM form and tolerance assessment software
 - [Diaz 1995](../sources/a/atep-cms-algorithm-testing-program_diaz_1995.md) — Algorithm Testing and Evaluation Program for Coordinate Measuring Systems: Long Range Plan
 - [ISO 10360-6:2001](../sources/i/iso-10360-6-gaussian-associated-features-software-test_iso_2001.md) — ISO 10360-6:2001 — Geometrical product specifications (GPS) - Acceptance and reverification tests for coordinate measuring machines (CMM) - Part 6: Estimation of errors …
-- [One two sided fitting algorithms industrial software (2000)](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md) — Shakarji, C.M. (c. 2000; year not printed, latest reference 1998). Evaluation of one- and two-sided geometric fitting algorithms in industrial software. NIST sh
 - [Shakarji & Raffaldi 2004](../sources/c/cmm-software-geometry-uncertainties_shakarji_2004.md) — Evaluating Coordinate Measuring Machine Software Geometry Uncertainties Using National and International Standards
 - [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md) — Least-Squares Fitting Algorithms of the NIST Algorithm Testing System
+- [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md) — Shakarji, C.M. (c. 2000; year not printed, latest reference 1998). Evaluation of one- and two-sided geometric fitting algorithms in industrial software. NIST sh
 
 ## Built from
 

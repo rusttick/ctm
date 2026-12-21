@@ -2,14 +2,14 @@
 
 # Composite defects
 
-[Fibre-reinforced polymers](../../glossary/f.md#fibre-reinforced-polymer), laid up, preformed, moulded or placed by robot, have their own defect families: [voids](../../glossary/v.md#void), fibres that leave their intended path, gaps and overlaps between tows, and weak interfaces.
+[Fibre-reinforced polymers](../../glossary/f.md#fibre-reinforced-polymer), laid up, preformed, moulded or placed by robot, have their own [defect](../../glossary/d.md#defect) families: [voids](../../glossary/v.md#void), fibres that leave their intended path, gaps and overlaps between tows, and weak interfaces.
 This page sets out how the sources name and classify them; how CT measures voids and fibre orientation is on the stage pages.
 
 ## In brief
 
 - Composite defect classes include voids, [fibre-path defects](../../glossary/f.md#fibre-path-defect) (wrinkles, waviness), gaps and overlaps from [automated fibre placement](../../glossary/a.md#automated-fibre-placement), and defects of fibre, matrix and interface.
 - Defects can arise at every manufacturing stage; one cited taxonomy is reported to list more than 130 defect types, but it was not found online.
-- Void content is defined by destructive test standards; acceptance limits sit in material and process specifications that are not public.
+- Void content is defined by destructive test standards; [acceptance limits](../../glossary/a.md#acceptance-limit) sit in material and process specifications that are not public.
 - Preforming of dry textiles produces macroscopic defects such as wrinkles and mesoscopic ones such as tow gaps and loops.
 - Defects only a few millimetres in size can sharply reduce laminate properties, according to one study.
 - Metal-matrix composite castings have defects of their own, described in one Polish review.
@@ -18,7 +18,7 @@ This page sets out how the sources name and classify them; how CT measures voids
 
 - A 2019 review covers five decades of work on void formation, characterisation (content, shape, size, location) and effect on mechanical properties [Mehdikhani et al. 2019b](../../sources/v/voids-frp-composites-review_mehdikhani_2019.md).
   - The publisher blocked automated access; only its title and a search snippet were read.
-- Void content is a volume fraction, set by destructive reference methods [ISO 7822 and EN 2564](../../sources/c/composite-void-content-test-standards_iso_1990.md):
+- Void content is a [volume fraction](../../glossary/v.md#volume-fraction), set by destructive reference methods [ISO 7822 and EN 2564](../../sources/c/composite-void-content-test-standards_iso_1990.md):
   - ISO 7822:1990, for glass-fibre plastics, by loss on ignition, mechanical disintegration or microscopic counting;
   - EN 2564:2018, for aerospace carbon-fibre laminates, fibre content by volume and mass, and from it resin and void content;
   - two ASTM test methods named alongside them are held by designation only.
@@ -53,7 +53,7 @@ This page sets out how the sources name and classify them; how CT measures voids
 - A review of extruded fibre-reinforced thermoplastics uses a general composite scheme [Ashebir et al. 2024](../../sources/m/mex-frtp-multiscale-defects-detection_ashebir_2024.md):
   - fibre-related: waviness, misalignment, breakage;
   - matrix-related: incomplete cure, voids;
-  - interface-related: [debonding](../../glossary/d.md#debonding), delamination.
+  - interface-related: [debonding](../../glossary/d.md#debonding), [delamination](../../glossary/d.md#delamination).
 - It adds "design features", unavoidable structures from the geometry, such as tow distortion at sharp bends; these are not defects if process parameters cannot remove them.
 - In printed composites, uneven fibre distribution, fibre pull-out and poor impregnation of fibre bundles are named defects [Wickramasinghe et al. 2020](../../sources/f/fdm-polymer-composite-defects-review_wickramasinghe_2020.md).
 - Void types of printed composites are on [Additive manufacturing defects](additive-manufacturing-defects.md).
@@ -61,7 +61,7 @@ This page sets out how the sources name and classify them; how CT measures voids
 ## Metal-matrix composite castings
 
 - In aluminium cast with silicon-carbide particles or with aluminosilicate or carbon fibres, defects stem from the matrix alloy, the reinforcement and the foundry materials [Gawdzińska et al. 2018](../../sources/m/mmc-casting-quality-material-factors_gawdzinska_2018.md):
-  - uneven reinforcement size and shape, foreign bodies in the reinforcement, porosity, microshrinkage, non-metallic inclusions and poor bonding of matrix and reinforcement.
+  - uneven reinforcement size and shape, foreign bodies in the reinforcement, [porosity](../../glossary/p.md#porosity), microshrinkage, non-metallic inclusions and poor bonding of matrix and reinforcement.
 - The same review lists detection by microscopy, radiography, ultrasound, acoustic emission, mercury porosimetry and CT, and shows a CT map of porosity in a carbon-fibre aluminium casting.
 - An earlier classification of structure defects in such castings adapts the Polish casting scheme; it was blocked and not read.
 

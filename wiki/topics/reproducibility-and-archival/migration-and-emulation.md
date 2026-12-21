@@ -9,7 +9,7 @@ This page sets out the two strategies as the record describes them, their critic
 
 - The OAIS model names four kinds of digital migration (refreshment, replication, repackaging, transformation) and keeps access services alive by porting, wrapping or emulation.
 - A 1999 report argued that repeated migration loses content cumulatively and proposed keeping the original bits and software with an emulator specification.
-- A 2000 critique answered that emulation cannot solve every preservation problem and that its cost and metadata need study.
+- A 2000 critique answered that emulation cannot solve every preservation problem and that its cost and [metadata](../../glossary/m.md#metadata) need study.
 - A 2015 review finds emulation technically feasible for legacy artefacts but costlier per item than migration, with legal and GPU barriers.
 - It separates execution fidelity, which is achievable, from experiential fidelity (peripherals, timing, input devices).
 - Pharmaceutical guidance allows keeping legacy software, for example in a virtual environment, or migrating with as many true-copy attributes as possible.
@@ -40,7 +40,7 @@ This page sets out the two strategies as the record describes them, their critic
   - minimises translation and makes any unavoidable translation reversible;
   - supports acceptance testing when material enters the archive;
   - assumes of future computers only that they can compute any computable function.
-- It proposes encapsulating each document with its original bit stream and software, a specification of an emulator for the original platform, and human-readable explanation, labels and provenance.
+- It proposes encapsulating each document with its original bit stream and software, a specification of an emulator for the original platform, and human-readable explanation, labels and [provenance](../../glossary/p.md#provenance).
 - It proposes research directions, not a working system; emulator specifications and legal access to obsolete software are left open.
 
 ## The critique
@@ -70,14 +70,14 @@ This page sets out the two strategies as the record describes them, their critic
 
 ## Legacy software in regulated records
 
-- UK data-integrity guidance asks that archives allow recovery and readability of data and metadata for the whole retention period [MHRA 2018](../../sources/g/gxp-data-integrity-guidance_mhra_2018.md).
+- UK data-integrity guidance asks that archives allow recovery and readability of data and metadata for the whole [retention period](../../glossary/r.md#retention-period) [MHRA 2018](../../sources/g/gxp-data-integrity-guidance_mhra_2018.md).
   - When legacy software can no longer be supported, it may be kept, for example in a virtual environment, or the data migrated to a format that keeps as many true-copy attributes as possible.
   - The trade-off is long-term accessibility against loss of "dynamic" functions such as re-processing; see [Archiving quality and measurement records](quality-and-measurement-record-archiving.md).
 - An inspectorate guide notes that keeping data readable after software is replaced may require maintaining suitable software and hardware [PIC/S PI 041-1](../../sources/d/data-management-integrity-pi041_pics_2021.md).
 
 ## National practice
 
-- A Korean paper's background chapter compares migration, emulation and encapsulation, and cites Korean literature calling for a national emulation strategy [Oh et al. 2016](../../sources/p/preservation-formats-open-formats_oh_2016.md).
+- A Korean paper's background chapter compares migration, emulation and [encapsulation](../../glossary/e.md#encapsulation), and cites Korean literature calling for a national emulation strategy [Oh et al. 2016](../../sources/p/preservation-formats-open-formats_oh_2016.md).
 
 ## Gaps and open questions
 

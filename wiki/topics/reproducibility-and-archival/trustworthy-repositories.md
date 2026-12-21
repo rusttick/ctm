@@ -38,7 +38,7 @@ This page lists the audit standards, lighter certifications and national criteri
 
 - CoreTrustSeal sets sixteen requirements for a core-level certification of data repositories, renewed every three years [CoreTrustSeal 2026–2028](../../sources/c/coretrustseal-requirements-2026-2028_coretrustseal_2025.md).
   - Organisational: mission, rights, continuity plan, legal and ethical compliance, funding and staff, expertise.
-  - Digital objects: authenticity and provenance information, acceptance criteria, planned preservation, technical quality, defined workflows, discovery and citation, reuse over time.
+  - Digital objects: authenticity and [provenance](../../glossary/p.md#provenance) information, acceptance criteria, planned preservation, technical quality, defined workflows, discovery and citation, reuse over time.
   - Technology: documented storage and integrity processes, well-supported operating systems and software, and security.
 - It is a self-assessment reviewed by peers; extended or formal levels such as ISO 16363 go further.
 - It uses the OAIS term [designated community](../../glossary/d.md#designated-community).
@@ -53,7 +53,7 @@ This page lists the audit standards, lighter certifications and national criteri
 - Application principles: documentation, transparency, adequacy (criteria judged against the archive's own goals) and assessability.
 - Fourteen criteria in three groups:
   - organisational framework: goals, target groups, legal rules, financing, staff, succession and quality management;
-  - handling of objects: integrity and [authenticity](../../glossary/a.md#authenticity) at every stage, package specification, [significant properties](../../glossary/s.md#significant-properties), preservation strategies, identification and metadata;
+  - handling of objects: integrity and [authenticity](../../glossary/a.md#authenticity) at every stage, package specification, [significant properties](../../glossary/s.md#significant-properties), preservation strategies, identification and [metadata](../../glossary/m.md#metadata);
   - infrastructure and security.
 - DIN 31644:2012 turns the catalogue into a German standard; the record holds its contents list [DIN 31644:2012](../../sources/d/din-31644-trustworthy-archives_din_2012.md).
 - A related German guide covers transfer into the archive; see [The OAIS reference model](oais-reference-model.md).
@@ -72,9 +72,9 @@ This page lists the audit standards, lighter certifications and national criteri
 
 - ISO 14641:2018 specifies an information system that keeps electronic documents legible, intact and traceable for their whole preservation period [ISO 14641:2018](../../sources/i/iso-14641-electronic-archiving_iso_2018.md).
   - It excludes systems in which captured documents can be replaced or modified.
-  - Its contents list covers security, date and time stamping, audit trails, storage media (including logical write-once media), integrity checks at capture, and third-party archiving services.
+  - Its contents list covers security, date and time stamping, [audit trails](../../glossary/a.md#audit-trail), storage media (including logical write-once media), integrity checks at capture, and third-party archiving services.
   - The record holds the contents list and catalogue scope.
-- The French NF Z42-013:2020 sets requirements for an electronic archiving system that keeps and demonstrates a record's integrity for its whole retention period [NF Z42-013:2020](../../sources/n/nf-z42-013-archivage-electronique_afnor_2020.md).
+- The French NF Z42-013:2020 sets requirements for an electronic archiving system that keeps and demonstrates a record's integrity for its whole [retention period](../../glossary/r.md#retention-period) [NF Z42-013:2020](../../sources/n/nf-z42-013-archivage-electronique_afnor_2020.md).
   - It is paywalled; the record holds the catalogue summary; ISO 14641 is recorded as its international counterpart.
 
 ## Repositories for research data

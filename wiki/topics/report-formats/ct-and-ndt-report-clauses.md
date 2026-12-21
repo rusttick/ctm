@@ -2,7 +2,7 @@
 
 # CT and NDT report clauses
 
-Standards for [non-destructive testing](../../glossary/n.md#non-destructive-testing) end with a clause on what the test report must contain, and a CT inspection for defects or dimensions would be reported under such a clause.
+Standards for [non-destructive testing](../../glossary/n.md#non-destructive-testing) end with a clause on what the [test report](../../glossary/t.md#test-report) must contain, and a CT inspection for [defects](../../glossary/d.md#defect) or dimensions would be reported under such a clause.
 This page collects the report clauses the research located, from the CT standard whose clause was not readable to a space NDT report definition read in full.
 
 ## In brief
@@ -11,7 +11,7 @@ This page collects the report clauses the research located, from the CT standard
 - A space NDT standard defines an NDT report of about 19 general items, including the software used, its version and data storage.
 - A penetrant-testing standard holds an example test report that the space standard names as a possible layout for any NDT report.
 - Weld and casting radiography report clauses sit in standards recorded elsewhere in the research, without their report content.
-- A medical imaging template ties each measurement to the region and segmentation it came from.
+- A medical imaging template ties each measurement to the region and [segmentation](../../glossary/s.md#segmentation) it came from.
 - Rules for inspection bodies ask whether a new technology that replaces an inspection method is named in the report.
 
 ## The CT standard
@@ -35,7 +35,7 @@ Its general items:
 - instruments with maker and model, calibration status, consumables;
 - critical zones, and whether the NDT is standard or special under fracture control;
 - the [registration level](../../glossary/r.md#registration-level) and the acceptance criteria, with indications above each level, and an appraisal of indications;
-- any crack-like discontinuity, whatever its size;
+- any crack-like [discontinuity](../../glossary/d.md#discontinuity), whatever its size;
 - details of rejected objects: description, location and size of discontinuities;
 - the inspector's name, qualification level and signature;
 - the software applied and its version, data storage, and anomalies.
@@ -65,11 +65,11 @@ Method-specific items follow; for radiography the standard defers to the documen
 
 - The DICOM measurement report template (TID 1500) groups measurements with a tracking identifier, refers planar and volumetric regions to segmentations and identifies the algorithm, per the digest [DICOM PS3](../../sources/d/dicom-ps3_nema_2026.md).
   - The research's entry for the standard records its CT modules, not the template; a library paper describes the template [Bridge et al. 2022](../../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md).
-- Its industrial counterpart DICONDE and the DICOM data model are on [DICONDE and DICOM](../ct-data-formats/diconde-and-dicom.md); the report as a result carrier is on [Formats for result records](../../stages/result-record-formats.md).
+- Its industrial counterpart [DICONDE](../../glossary/d.md#diconde) and the DICOM data model are on [DICONDE and DICOM](../ct-data-formats/diconde-and-dicom.md); the report as a result carrier is on [Formats for result records](../../stages/result-record-formats.md).
 
 ## New technology in inspection reports
 
-- When a new technology replaces part of an inspection method, an inspection body validates it, considers its limits and decides whether the report states its use [ILAC-P15](../../sources/i/ilac-p15-iso17020-application_ilac_2020.md).
+- When a new technology replaces part of an inspection method, an [inspection body](../../glossary/i.md#inspection-body) validates it, considers its limits and decides whether the report states its use [ILAC-P15](../../sources/i/ilac-p15-iso17020-application_ilac_2020.md).
 - Records should identify each item of equipment with significant influence on the result.
 
 ## Gaps and open questions

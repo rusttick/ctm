@@ -384,7 +384,7 @@ Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
 *Also: composite tolerancing; composite tolerances; composite position; composite positional tolerance; composite profile; multiple single-segment; PLTZF; FRTZF; 복합윤곽공차*
 
-An ASME callout with one symbol and two or more rows: the upper row locates a pattern or surface to the datums, the lower rows control only orientation, spacing or form. [Qin et al. 2017](../sources/c/composite-positional-tolerance-semantics-ontology_qin_2016.md) [김준호 Kim et al. 2016](../sources/c/composite-multiple-segment-profile_kim_2016.md)
+An ASME callout with one symbol and two or more rows: the upper row locates a pattern or surface to the datums, the lower rows control only orientation, spacing or form. [Qin et al. 2017](../sources/c/composite-positional-tolerance-semantics-ontology_qin_2016.md) [Kim et al. 2016](../sources/c/composite-multiple-segment-profile_kim_2016.md)
 ISO no longer defines composite frames and uses combined zones instead. [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md)
 
 Main article: [ASME Y14.5 and the American standards line](../topics/tolerancing-gdt-gps/asme-y14-5-system.md)

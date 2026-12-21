@@ -13,7 +13,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [Dual contouring](../glossary/d.md#dual-contouring) keeps sharp edges and corners, but needs edge crossings and [normals](../glossary/n.md#normal-vector) that a sampled volume does not give directly.
 - Newer methods handle features thinner than the grid and junctions where three or more materials meet.
 - At [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md), meshes and point clouds are smoothed, thinned out, repaired or rebuilt; these steps are on [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md).
-- No source states how extraction, smoothing, decimation or repair change diameters, wall thicknesses or form errors of CT-derived meshes.
+- No source states how extraction, smoothing, decimation or repair change diameters, [wall thicknesses](../glossary/w.md#wall-thickness) or [form errors](../glossary/f.md#form-error) of CT-derived meshes.
 - Most sources come from computer graphics; none uses CT data of an industrial part.
 
 ## What is possible at each data level
@@ -38,7 +38,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - When the corner values are uncertain, the number of possible cases in a cell and their entropy can be computed
   [Athawale et al. 2021](../sources/u/uncertainty-visualization-mc-topology-cases_athawale_2021.md).
   - Entropy marks cells and iso-values whose topology is unstable, which the [level-crossing probability](../glossary/l.md#level-crossing-probability) alone does not show (qualitative).
-  - Synthetic and simulation data; Gaussian assumption for correlated noise; no CT data.
+  - Synthetic and simulation data; Gaussian assumption for [correlated noise](../glossary/c.md#correlated-noise); no CT data.
 - Marching cubes run directly on voxels is known to give spurious surface features [Huff & Poovathingal 2026](../sources/c/consistent-interface-reconstruction-fill-fractions_huff_2026.md).
   A fitted mixture model gave interface areas free of the surface-area bias that marching cubes showed on artificial data [Brenne et al. 2021](../sources/b/blurred-interface-mixture-model-tomography_brenne_2021.md).
 
@@ -49,7 +49,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
   - Measures: error of enclosed volume and of area, symmetric [Hausdorff distance](../glossary/h.md#hausdorff-distance), RMS distance and triangle count.
   - The 5-tetrahedra split was slightly better than the 6 for volume; triangle count depended mainly on the split.
   - Tetrahedra splits approached the true volume from below, the 24-tetrahedra method from above; sphere volume error stayed within about ±0.05 % for radii of 10–100 cells.
-  - The volume error of marching cubes was not computed. Only linear interpolation along edges; no noise or [partial-volume](../glossary/p.md#partial-volume-effect) model beyond one noisy sphere.
+  - The volume error of marching cubes was not computed. Only linear [interpolation](../glossary/i.md#interpolation) along edges; no noise or [partial-volume](../glossary/p.md#partial-volume-effect) model beyond one noisy sphere.
 
 ### Dual contouring and sharp features
 
@@ -86,8 +86,8 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 
 ### Output formats
 
-- STL stores triangles with a normal but no unit and no metadata [Library of Congress 2025e](../sources/s/stl-format-description_loc_2025.md); 3MF adds materials and metadata [3MF Consortium 2025](../sources/0-9/3mf-core-specification_3mfc_2025.md).
-- STEP AP242 can carry tessellated geometry [CAx Implementor Forum 2019](../sources/r/rp-tessellated-3d-geometry_caxif_2024.md); PLY and E57 have archival assessments [Library of Congress 2025b](../sources/l/loc-ply-format-description_loc.md) [Library of Congress 2023a](../sources/l/loc-e57-format-description_loc.md).
+- STL stores triangles with a normal but no unit and no [metadata](../glossary/m.md#metadata) [Library of Congress 2025e](../sources/s/stl-format-description_loc_2025.md); 3MF adds materials and metadata [3MF Consortium 2025](../sources/0-9/3mf-core-specification_3mfc_2025.md).
+- STEP AP242 can carry [tessellated geometry](../glossary/t.md#tessellated-geometry) [CAx Implementor Forum 2019](../sources/r/rp-tessellated-3d-geometry_caxif_2024.md); PLY and E57 have archival assessments [Library of Congress 2025b](../sources/l/loc-ply-format-description_loc.md) [Library of Congress 2023a](../sources/l/loc-e57-format-description_loc.md).
   More on [CT data formats and metadata](../topics/ct-data-formats/README.md).
 
 ## Open-source tools
@@ -104,13 +104,13 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - What this stage can produce: the uncertainty of the case decision per cell [Athawale et al. 2021](../sources/u/uncertainty-visualization-mc-topology-cases_athawale_2021.md).
   Level-crossing probabilities belong to [Uncertainty of the surface position](surface-position-uncertainty.md).
 - Where the chain breaks: no source states the dimensional effect of extraction, smoothing, decimation or repair.
-- At [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md), every contributor based on grey values is lost; only the mesh remains.
+- At [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md), every contributor based on [grey values](../glossary/g.md#grey-value) is lost; only the mesh remains.
 
 ## Gaps and open questions
 
 - The dimensional bias of each step (extraction method, smoothing, decimation, repair, point sampling) against a reference is not quantified by any source.
   The research proposes it as a follow-up area.
-- Extraction that uses partial-volume fractions or probabilistic labels below voxel size with a stated error: only simulation and graphics sources.
+- Extraction that uses partial-volume fractions or probabilistic labels below [voxel size](../glossary/v.md#voxel-size) with a stated error: only simulation and graphics sources.
 - Not collected or not read: multiple-material marching cubes (Wu and Sullivan 2003); the original MC33 report (Chernyaev 1995); a 2003 study of marching-cubes accuracy;
   a 2016 dual-contouring variant on tetrahedra; leads on refining marching-cubes output below voxel size.
 - No readable source on surface nets.

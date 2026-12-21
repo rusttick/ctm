@@ -3,12 +3,12 @@
 # First article equivalents across sectors
 
 Nuclear, space, marine, energy and other sectors gate production in their own words: dedication of commercial items, mandatory inspection points, type approval, inspection of the first installed unit.
-This page sets these practices side by side; automotive approval and process validation have pages of their own.
+This page sets these practices side by side; automotive approval and [process validation](../../glossary/p.md#process-validation) have pages of their own.
 
 ## In brief
 
 - Nuclear: [commercial-grade dedication](../../glossary/c.md#commercial-grade-dedication) verifies the critical characteristics of a commercial item by one of four acceptance methods.
-- Space: readiness reviews, [mandatory inspection points](../../glossary/m.md#mandatory-inspection-point) and an [end item data package](../../glossary/e.md#end-item-data-package) stand in for first article inspection, a term the space rules read do not use.
+- Space: readiness reviews, [mandatory inspection points](../../glossary/m.md#mandatory-inspection-point) and an [end item data package](../../glossary/e.md#end-item-data-package) stand in for [first article inspection](../../glossary/f.md#first-article-inspection), a term the space rules read do not use.
 - Rail: the rail quality standard requires first article inspection, with an optional first mounting inspection.
 - Marine: [type approval](../../glossary/t.md#type-approval) or unit-by-unit design assessment, then a product certificate or a works certificate.
 - Wind energy, electronics, castings, composites and shipbuilding apply first article inspection to installations, circuit boards, casting samples and robotic welds.
@@ -44,7 +44,7 @@ This page sets these practices side by side; automotive approval and process val
   - [production readiness reviews](../../glossary/p.md#production-readiness-review) with government mandatory inspection points and an agreed acceptance data package;
   - first-party verification by the supplier, second-party surveillance by the acquirer, and government contract QA;
   - "insight" (parallel surveillance) against "oversight" (inspection points that must be met);
-  - sampling several attributes under one inspection record needs a recorded risk assessment; skipped points go to project risk review.
+  - sampling several attributes under one [inspection record](../../glossary/i.md#inspection-record) needs a recorded risk assessment; skipped points go to project risk review.
 - NASA's additive-manufacturing standard is on [Process validation and qualification](process-validation-and-qualification.md).
 
 ## Rail and transit
@@ -54,7 +54,7 @@ This page sets these practices side by side; automotive approval and process val
   - An optional first mounting inspection checks interfaces on the installed product. The standard was not read.
 - A paper sets out steps for first-article quality control of composite prototype parts in rail, with a process diagram and a process FMEA [Pascu et al. 2018](../../sources/f/fai-composite-parts-railway_pascu_2018.md). Only the abstract was read.
 - A 1976 guideline for US transit vehicles and train control adapted aerospace FAI [Witkin 1976](../../sources/t/transit-vehicle-qa-program-guidelines_witkin_1976.md); its rules are on [When first article inspection is required](fai-triggers-and-repeats.md).
-- A Japanese rail operator's own plant inspects first-delivered purchased parts under a plant standard [蓮沼 美宣 2004](../../sources/r/rolling-stock-manufacturing-reliability_hasunuma_2004.md).
+- A Japanese rail operator's own plant inspects first-delivered purchased parts under a plant standard [Hasunuma 2004](../../sources/r/rolling-stock-manufacturing-reliability_hasunuma_2004.md).
 
 ## Marine and shipbuilding
 
@@ -64,7 +64,7 @@ This page sets these practices side by side; automotive approval and process val
   - prototype tests for mass-produced items such as turbines, pumps and valves;
   - recognition of EU marine-equipment certificates and mutual-recognition type approvals.
   - Rules of other societies and the common class requirement on manufacturer approval were not read.
-- US naval shipbuilding uses a first article test to validate robotic welding procedures; only search snippets were seen [NAVSEA S9074-AQ-GIB-010/248](../../sources/w/welding-brazing-qualification-s9074-aq-gib-010-248_navsea_1995.md).
+- US naval shipbuilding uses a [first article test](../../glossary/f.md#first-article-test) to validate robotic welding procedures; only search snippets were seen [NAVSEA S9074-AQ-GIB-010/248](../../sources/w/welding-brazing-qualification-s9074-aq-gib-010-248_navsea_1995.md).
 
 ## Energy
 
@@ -89,7 +89,7 @@ This page sets these practices side by side; automotive approval and process val
 
 - A buyer-side column describes first-sample approval of castings in three groups of checks [Charbauski 2020](../../sources/c/casting-sampling-process_charbauski_2020.md):
   - metallurgical: chemistry, tensile properties, hardness, microstructure and application tests;
-  - soundness: internal porosity by radiography or sectioning, plus surface and visual defects;
+  - soundness: internal [porosity](../../glossary/p.md#porosity) by radiography or sectioning, plus surface and visual [defects](../../glossary/d.md#defect);
   - dimensional: from critical dimensions to a full layout of every drawing dimension.
 - The aerospace FAI standard applies to castings and forgings and counts as-cast and as-forged dimensions as [design characteristics](../../glossary/d.md#design-characteristic) [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md).
 - A steel founders' paper on first article qualification blocked automated access and was not read.
@@ -121,12 +121,13 @@ This page sets these practices side by side; automotive approval and process val
 
 ## Sources
 
-- [Api spec q1 oil gas qms (2023)](../../sources/a/api-spec-q1-oil-gas-qms_api_2023.md) — API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural Gas Industry, 10th 
+- [API Specification Q1](../../sources/a/api-spec-q1-oil-gas-qms_api_2023.md) — API Specification Q1, Specification for Quality Management System Requirements for Manufacturing Organizations for the Petroleum and Natural Gas Industry, 10th 
 - [ASME NQA-1-2024](../../sources/a/asme-nqa-1-nuclear-qa_asme_2024.md) — ASME NQA-1-2024 — Quality Assurance Requirements for Nuclear Facility Applications
 - [Bureau Veritas Marine & Offshore 2026](../../sources/s/survey-materials-equipment-classification-nr266_bureau-veritas_2026.md) — NR266 Requirements for Survey of Materials and Equipment for the Classification of Ships and Offshore Units (Rule Note, March 2026 with amendments July 2026, …
 - [Charbauski 2020](../../sources/c/casting-sampling-process_charbauski_2020.md) — The Sampling Process
 - [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md) — ECSS-Q-ST-20C — Space product assurance — Quality assurance. Noordwijk: ESA Requirements and Standards Division for ECSS. 68 pp.
 - [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md) — EN 9102:2024 — Aerospace series — First article inspection requirements
+- [Hasunuma 2004](../../sources/r/rolling-stock-manufacturing-reliability_hasunuma_2004.md) — JR東日本新津車両製作所の車両製造と信頼性の取組み (特集 製造現場における信頼性)
 - [ISO 19443:2018](../../sources/i/iso-19443-nuclear-supply-chain-qms_iso_2018.md) — ISO 19443:2018 — Quality management systems — Specific requirements for the application of ISO 9001:2015 by organizations in the supply chain of the nuclear energy …
 - [ISO 22163:2023](../../sources/i/iso-22163-railway-qms_iso_2023.md) — ISO 22163:2023 — Railway applications — Railway quality management system — ISO 9001:2015 and specific requirements for application in the railway sector
 - [Liakh et al. 2025](../../sources/i/improving-fai-electronics-production_liakh_2025.md) — Analitychni pidkhody do vdoskonalennia First Article Inspection u vyrobnytstvi [Analytical approaches to improving First Article Inspection in production]
@@ -138,7 +139,6 @@ This page sets these practices side by side; automotive approval and process val
 - [US Nuclear Regulatory Commission 2024](../../sources/r/rg-1-164-dedication-commercial-grade-items_nrc_2024.md) — Regulatory Guide 1.164, Revision 1 — Dedication of Commercial-Grade Items for Use in Nuclear Power Plants
 - [Witkin 1976](../../sources/t/transit-vehicle-qa-program-guidelines_witkin_1976.md) — Quality Assurance Program Guidelines for Application to and Use by Manufacturers of Rail/Guideway Vehicles, Buses, Automatic Train Control Systems, and Their Major …
 - [Zhang et al. 2025](../../sources/w/wind-turbine-fai-quality-assurance_zhang_2025.md) — Research on First Article Inspection (FAI)-Driven Quality Assurance Methods for Wind Turbine Installation and Operation & Maintenance and Their Effect on Reliability …
-- [蓮沼 美宣 2004](../../sources/r/rolling-stock-manufacturing-reliability_hasunuma_2004.md) — JR東日本新津車両製作所の車両製造と信頼性の取組み (特集 製造現場における信頼性)
 
 ## Built from
 

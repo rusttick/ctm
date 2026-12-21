@@ -10,7 +10,7 @@ The same symbol can mean something different in an older edition, and the defaul
 - The American line runs from a 1949 military standard through ASA, USASI and ANSI editions to ASME Y14.5-2018.
 - Each ASME edition lists its changes in a non-mandatory appendix; these lists are paywalled, and no free mapping table was found.
 - ISO 1101 has editions of 1983, 2004, 2012 and 2017, after an ISO recommendation of 1969; some 1983 practices were dropped in 2004.
-- In Germany, DIN 7167 made the envelope the default without a drawing mark, and DIN 7168 held general tolerances "not for new designs".
+- In Germany, DIN 7167 made the envelope the default without a drawing mark, and DIN 7168 held [general tolerances](../../glossary/g.md#general-tolerance) "not for new designs".
 - The UK framework standard BS 8888 and the Canadian standard CSA B78.2 sit on top of, or beside, the ISO and ASME rules.
 - Eastern-bloc and other national legacy editions are on the two national-dialect pages.
 
@@ -28,7 +28,7 @@ The same symbol can mean something different in an older edition, and the defaul
   - Its companion Y14.5.1M-1994 was the first standardised mathematical definition.
 - ASME Y14.5-2009 is still found on many drawings [ASME Y14.5-2009](../../sources/a/asme-y14-5-dimensioning-tolerancing_asme_2009.md):
   - its appendices hold the change list against 1994 (A), positional formulas (B), a comparison of ASME and ISO symbols (C), former practices (D) and decision diagrams (E);
-  - its general-tolerancing section covers limits of size, modifiers, boundary conditions, tapers, radius, tangent plane and statistical tolerancing.
+  - its general-tolerancing section covers limits of size, [modifiers](../../glossary/m.md#modifier), boundary conditions, tapers, radius, tangent plane and [statistical tolerancing](../../glossary/s.md#statistical-tolerancing).
 - The 2018 changes are on [ASME Y14.5 and the American standards line](asme-y14-5-system.md).
 
 ## The ISO line
@@ -49,7 +49,7 @@ The same symbol can mean something different in an older edition, and the defaul
 ## Germany
 
 - DIN 7167:1987 made the [envelope requirement](../../glossary/e.md#envelope-requirement) the default for size features with no drawing mark [DIN 7167:1987-01](../../sources/d/din-7167-envelope-requirement-without-indication_din_1987.md):
-  - per a search summary, it applies to drawings that do not cite ISO 8015 (or its German predecessor) in or near the title block;
+  - per a search summary, it applies to drawings that do not cite ISO 8015 (or its German predecessor) in or near the [title block](../../glossary/t.md#title-block);
   - it replaced a 1972 standard and is withdrawn with no direct replacement; DIN recommends ISO 14405-1 with the Ⓔ modifier;
   - the German adoption of ISO 8015 of 1986 is also withdrawn.
 - DIN 7168:1991 held general tolerances for linear, angular, form and location values, kept only for existing drawings [DIN 7168:1991-04](../../sources/d/din-7168-general-tolerances-legacy_din_1991.md).

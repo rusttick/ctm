@@ -3,16 +3,16 @@
 # Archiving CT data
 
 A first article record may have to be kept for decades, and the CT data behind it may be needed again, so the format must still be readable and the data unchanged long after the scan.
-The record holds archival assessments of some of the formats CT data use and several examples of practice, but no source on archiving CT volumes or projections as such.
+The record holds archival assessments of some of the formats CT data use and several examples of practice, but no source on archiving CT volumes or [projections](../../glossary/p.md#projection) as such.
 
 ## In brief
 
-- The research found no source, in any language, on archiving CT volume or projection data, or on error bounds for lossy compression of archived measurement data.
-- The Library of Congress has assessed BigTIFF, FITS and netCDF-4, but its recommended-formats list has no category for volumetric or tomographic data.
+- The research found no source, in any language, on archiving CT volume or projection data, or on error bounds for [lossy compression](../../glossary/l.md#lossy-compression) of archived measurement data.
+- The Library of Congress has assessed [BigTIFF](../../glossary/b.md#bigtiff), FITS and netCDF-4, but its recommended-formats list has no category for volumetric or tomographic data.
 - FITS has a permanence rule: a valid FITS file stays valid at all future times.
-- Repositories and libraries keep the original file and add a normalised or access copy, a metadata dump and a persistent identifier.
+- Repositories and libraries keep the original file and add a normalised or access copy, a [metadata](../../glossary/m.md#metadata) dump and a persistent identifier.
 - Practice papers ask that the first corrected image be kept at full depth, with processing recorded as parameters rather than as new images.
-- Integrity checks are built into some codecs and containers but not into DEFLATE.
+- Integrity checks are built into some codecs and containers but not into [DEFLATE](../../glossary/d.md#deflate).
 
 ## Archival assessments
 
@@ -25,7 +25,7 @@ The record holds archival assessments of some of the formats CT data use and sev
 - The Recommended Formats Statement 2025–26 lists preferred and acceptable formats per content type [LoC Recommended Formats Statement 2025–26](../../sources/r/recommended-formats-statement_loc_2025.md):
   - datasets: character-based formats preferred when complete and lossless; acceptable are open formats endorsed by a community or agency, such as HDF;
   - dataset metadata should include the software that produced or compressed the data, checksums, version specifiers, identifiers and a key to each field;
-  - still images: highest resolution and bit depth, uncompressed or [lossless](../../glossary/l.md#lossless-compression); TIFF, JPEG 2000 and PNG preferred; metadata embedded or in a [sidecar file](../../glossary/s.md#sidecar-file);
+  - still images: highest resolution and [bit depth](../../glossary/b.md#bit-depth), uncompressed or [lossless](../../glossary/l.md#lossless-compression); TIFF, JPEG 2000 and PNG preferred; metadata embedded or in a [sidecar file](../../glossary/s.md#sidecar-file);
   - no category or format for volumetric or tomographic data appears in this edition.
 - The record found no Library of Congress assessment for DICOM, NIfTI, NRRD or Zarr.
 
@@ -37,9 +37,9 @@ The record holds archival assessments of some of the formats CT data use and sev
 
 ## Practice
 
-- A public tomography repository keeps each data set in its original form and, for equally spaced angular scans, also as one Data Exchange file with raw, dark and flat arrays [De Carlo et al. 2018](../../sources/t/tomobank-tomographic-data-repository_decarlo_2018.md).
-  - Each data set gets a DOI ([persistent identifier](../../glossary/p.md#persistent-identifier)) with a permanent landing page; contributors must give authors, title, description, licence and a link to the raw data.
-  - It holds mostly synchrotron data, with a few laboratory cone-beam sets.
+- A public tomography repository keeps each data set in its original form and, for equally spaced angular scans, also as one [Data Exchange](../../glossary/d.md#data-exchange) file with raw, dark and flat arrays [De Carlo et al. 2018](../../sources/t/tomobank-tomographic-data-repository_decarlo_2018.md).
+  - Each data set gets a DOI ([persistent identifier](../../glossary/p.md#persistent-identifier)) with a permanent landing page; contributors must give authors, title, description, licence and a link to the [raw data](../../glossary/r.md#raw-data).
+  - It holds mostly [synchrotron](../../glossary/s.md#synchrotron) data, with a few laboratory cone-beam sets.
 - A 2D CT data set put raw and derived data into separate deposits with their own DOIs [Kiss et al. 2023](../../sources/0-9/2detect-ct-dataset-machine-learning_kiss_2023.md).
 - A national-laboratory library made about 1,243 DICOM files of industrial radiographs and CT findable in its repository [McGuiness 2026](../../sources/d/dicom-to-tiff-archival-nuclear-stockpile_mcguiness_2026.md):
   - each record keeps the original DICOM as the preservation copy, a TIFF access copy and a plain-text dump of all metadata, nested sequences flattened;
@@ -52,7 +52,7 @@ The record holds archival assessments of some of the formats CT data use and sev
   - As reported, a single-attribute search took about 1 s on a 40 GB database (conditions not given).
 - A Chinese radiography paper asks that the original image be kept at full resolution and bit depth, with evaluation processing recorded as parameters [Sun 2014](../../sources/r/raw-image-data-digital-radiography_sun_2014.md).
   - It cites retention rules of at least 7 years (JB/T 4730-2005) and the plant lifetime for nuclear in-service inspection.
-  - It proposes database management and DICONDE's study–series–instance structure for archiving.
+  - It proposes database management and [DICONDE](../../glossary/d.md#diconde)'s study–series–instance structure for archiving.
 - A German NDT committee paper stresses revision-safe storage, retrievability, integrity and data sovereignty for NDT raw data [Vrana & DGZfP Subcommittee Interfaces 2020](../../sources/n/nde-4-0-digital-twin-interfaces_vrana_2020.md).
 - One ASTM DICONDE guide names archiving in its title; only its designation, title and edition are recorded [ASTM E3267-21](../../sources/a/astm-e3267-diconde-bim-archiving-guide_astm_2021.md).
 - A network of non-clinical CT users reports that files written during 3D rendering are fully or partly proprietary [Gignac et al. 2024](../../sources/t/tomography-users-research-network_gignac_2024.md).
@@ -62,16 +62,16 @@ The record holds archival assessments of some of the formats CT data use and sev
 ## Integrity inside the formats
 
 - HDF5 checksums all its metadata with Jenkins' lookup3 [HDF5 format specification](../../sources/h/hdf5-file-format-specification-4_hdfgroup_2026.md).
-- Zstandard and LZ4 frames can carry content checksums [RFC 8878](../../sources/z/zstandard-compression-rfc8878_collet_2021.md) [LZ4 format description](../../sources/l/lz4-frame-format_collet_2020.md).
+- [Zstandard](../../glossary/z.md#zstandard) and LZ4 frames can carry content checksums [RFC 8878](../../sources/z/zstandard-compression-rfc8878_collet_2021.md) [LZ4 format description](../../sources/l/lz4-frame-format_collet_2020.md).
 - DEFLATE has none; its RFC recommends an integrity check in the carrying format [RFC 1951](../../sources/d/deflate-compressed-data-format_deutsch_1996.md).
-- Hashes, signatures and provenance of result records are on [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md).
+- Hashes, signatures and [provenance](../../glossary/p.md#provenance) of result records are on [Provenance and integrity of result records](../../stages/result-record-provenance-and-integrity.md).
 
 ## Gaps and open questions
 
 - No source on archiving CT volume or projection data, in any language searched.
 - No archival assessment of DICOM, NIfTI, NRRD or Zarr, and no volumetric category in the recommended-formats list.
 - No guidance on acceptable error bounds for lossy compression of archived measurement data.
-- Whether access copies that rescale grey values can serve quantitative use is not discussed.
+- Whether access copies that rescale [grey values](../../glossary/g.md#grey-value) can serve quantitative use is not discussed.
 
 ## See also
 

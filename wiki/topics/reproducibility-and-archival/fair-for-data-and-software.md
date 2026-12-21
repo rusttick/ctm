@@ -7,11 +7,11 @@ This page covers the original principles, their version for research software, a
 
 ## In brief
 
-- Fifteen principles, from a globally unique [persistent identifier](../../glossary/p.md#persistent-identifier) (F1) to detailed provenance (R1.2) and community standards (R1.3).
+- Fifteen principles, from a globally unique [persistent identifier](../../glossary/p.md#persistent-identifier) (F1) to detailed [provenance](../../glossary/p.md#provenance) (R1.2) and community standards (R1.3).
 - They stress machine-actionability and are steps along a path, not a standard or a technology.
 - Metadata should stay accessible even when the data are gone.
 - The [FAIR principles for research software](../../glossary/f.md#fair-principles-for-research-software) add identifiers for each version, a licence, provenance and references to dependencies.
-- A metrology case study argues that measurement data also need units, quantity kinds, uncertainty and traceability in machine-readable form.
+- A metrology case study argues that measurement data also need units, [quantity kinds](../../glossary/q.md#quantity-kind), uncertainty and traceability in [machine-readable](../../glossary/m.md#machine-readable) form.
 - The 2026 General Conference on Weights and Measures recognises data as a key asset and encourages FAIR, machine-actionable metrology.
 
 ## The FAIR guiding principles
@@ -38,7 +38,7 @@ This page covers the original principles, their version for research software, a
 
 ## FAIR and traceable measurement data
 
-- Authors from a national metrology institute and a university restructured an industrial test-bench data set (a lifetime test of an electromechanical cylinder with 24 sensors) to make it FAIR and metrologically traceable [Dorst et al. 2023](../../sources/f/fair-traceable-data-sets-case-study_dorst_2023.md):
+- Authors from a [national metrology institute](../../glossary/n.md#national-metrology-institute) and a university restructured an industrial test-bench data set (a lifetime test of an electromechanical cylinder with 24 sensors) to make it FAIR and metrologically traceable [Dorst et al. 2023](../../sources/f/fair-traceable-data-sets-case-study_dorst_2023.md):
   - a hierarchical [HDF5](../../glossary/h.md#hdf5) container with metadata on every group and data set;
   - units and quantities in a machine-readable SI representation ([D-SI](../../glossary/d.md#d-si));
   - semantic descriptors for quantity kinds and sensors from ontologies;

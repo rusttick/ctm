@@ -2,7 +2,7 @@
 
 # Test positions and sensitivity to geometry errors
 
-An acceptance test only finds a fault if some of its test lengths or spheres sit where that fault shows up.
+An [acceptance test](../../glossary/a.md#acceptance-test) only finds a fault if some of its test lengths or spheres sit where that fault shows up.
 A series of simulation studies, written to support the American and ISO test documents, asked which positions are most sensitive to each error in the scanner's geometry.
 
 ## In brief
@@ -11,30 +11,30 @@ A series of simulation studies, written to support the American and ISO test doc
 - Spheres far from the rotation axis, at the lowest and highest positions, give face and body diagonals that are sensitive to detector errors.
 - Two low-magnification set-ups, a "near" and a "far" one, gave the largest sensitivities; magnification alone does not describe a test set-up.
 - Some errors change lengths but not sphere form, others the reverse, so both kinds of test are needed.
-- A reference object filling the measurement volume was sensitive to all 55 error sources studied; a centred object scaled to 66 % was not.
-- Another simulation found that probing form error plus lengths up to 66 % detected every misalignment studied, so lengths to 85 % were not needed.
+- A [reference object](../../glossary/r.md#reference-object) filling the [measurement volume](../../glossary/m.md#measurement-volume) was sensitive to all 55 error sources studied; a centred object scaled to 66 % was not.
+- Another simulation found that probing [form error](../../glossary/f.md#form-error) plus lengths up to 66 % detected every misalignment studied, so lengths to 85 % were not needed.
 
 ## Detector geometry errors
 
 - NIST Part I studied cone-beam CT with errors in detector position (X, Y, Z), tilt and in-plane rotation [Muralikrishnan et al. 2019a](../../sources/x/xct-performance-detector-geometry-errors_muralikrishnan_2019.md).
   - Nominal geometry: source to rotation axis 400 mm, source to detector 1177 mm.
-  - Measurands: sphere centre-to-centre distance error, and sphere form error (maximum minus minimum residual of a [least-squares sphere](../../glossary/l.md#least-squares-fit)).
+  - [Measurands](../../glossary/m.md#measurand): sphere centre-to-centre distance error, and sphere form error (maximum minus minimum residual of a [least-squares sphere](../../glossary/l.md#least-squares-fit)).
 - It introduced [single-point ray tracing](../../glossary/s.md#single-point-ray-tracing): sphere centres are projected with the faulty geometry and back-projected assuming the ideal one, then intersected by least squares.
-  - It ran in under five minutes, against hours for full radiograph simulation, reconstruction and surface determination, with comparable results.
+  - It ran in under five minutes, against hours for full radiograph simulation, reconstruction and [surface determination](../../glossary/s.md#surface-determination), with comparable results.
 - Recommendation: eight spheres at index angles 0°, 90°, 180° and 270°, as far from the axis as possible, at the lowest and highest positions.
   - This gives four face diagonals and four body diagonals that are sensitive to [detector errors](../../glossary/d.md#detector-tilt).
   - Sphere form error far from the central ray is a quick check for some detector errors.
-- Limits as stated: stationary detector, non-helical scans, one geometry; beam hardening, scatter and other error sources were not studied.
+- Limits as stated: stationary detector, non-helical scans, one geometry; [beam hardening](../../glossary/b.md#beam-hardening), [scatter](../../glossary/s.md#scatter) and other error sources were not studied.
 
 ## Rotation-stage errors
 
 - NIST Part II covered the location of the [rotation axis](../../glossary/c.md#centre-of-rotation) and its error motions, studied one at a time [Muralikrishnan et al. 2019b](../../sources/x/xct-performance-rotation-stage-errors_muralikrishnan_2019.md):
-  - axial, radial and wobble [error motions](../../glossary/e.md#error-motion), and encoder scale error;
+  - axial, radial and wobble [error motions](../../glossary/e.md#error-motion), and encoder [scale error](../../glossary/s.md#scale-error);
   - the parameterisation follows a review of geometrical calibration [Ferrucci et al. 2015](../../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md);
   - a fixed tilt of the axis relative to the detector is treated as a detector angular error by the coordinate convention.
 - It gives the most sensitive sphere centre locations for each error, for use by standards committees.
 - The same single geometry was used, and error magnitudes were made large on purpose for visibility.
-- Geometry calibration as a processing step is on [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md).
+- [Geometry calibration](../../glossary/g.md#geometry-calibration) as a processing step is on [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md).
 
 ## Stage and detector distances
 
@@ -70,8 +70,8 @@ A series of simulation studies, written to support the American and ISO test doc
   - Question: does sphere-distance error grow faster than linearly with length, so that a limit linear in length (ISO 10360-1) would miss it?
   - Method: simulated radiographs of a virtual aluminium artefact with 132 spheres of 4 mm, reconstructed and evaluated like real data.
   - Misalignments, single and combined, were scaled to give sphere-distance errors of 10–20 µm.
-- The authors propose an automatic worst-case test: convex hulls of error against length, with and without points beyond 66 %, flag growth that is more than linear.
-  - A Pearson correlation alone did not suffice as a gauge of linearity.
+- The authors propose an automatic worst-case test: [convex hulls](../../glossary/c.md#convex-hull) of error against length, with and without points beyond 66 %, flag growth that is more than linear.
+  - A Pearson [correlation](../../glossary/c.md#correlation) alone did not suffice as a gauge of linearity.
 - Results as stated: 10 of 182 simulations were flagged; two were in fact linear, and eight involved dynamic rotary-table misalignments that also gave clear probing form errors.
   - Scaling misalignments (shifts of table, source or detector along the beam) gave the smallest form errors, but sphere-distance errors linear in length.
   - Every other misalignment was detectable to some extent through form error.
@@ -81,7 +81,7 @@ A series of simulation studies, written to support the American and ISO test doc
 
 ## Gaps and open questions
 
-- Whether an MPE linear in length holds up to 85 % of the volume diagonal: one simulation says 66 % suffices with form error; a test of real systems points to limits that depend on voxel size.
+- Whether an MPE linear in length holds up to 85 % of the volume diagonal: one simulation says 66 % suffices with form error; a test of real systems points to limits that depend on [voxel size](../../glossary/v.md#voxel-size).
 - All position studies are simulations of geometry errors only; physical effects such as beam hardening and scatter were left out.
 - The studies use one rated material; how obstructive bodies change the sensitivities is not studied.
 

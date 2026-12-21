@@ -110,7 +110,7 @@ Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignm
 *Also: datum feature simulators; simulated datum feature; practical datum feature; 実用データム形体*
 
 The physical or ideal counterpart, such as a surface plate or a mandrel fitted to a bore, that contacts a datum feature to set up the datum. (general definition)
-A NIST data model of datum systems names it among its concepts; a 1984 JIS clause used the term simulated datum feature. [McCaleb 1999](../sources/c/conceptual-data-model-datum-systems_mccaleb_1999.md) [吉本勇 Yoshimoto 1984](../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md)
+A NIST data model of datum systems names it among its concepts; a 1984 JIS clause used the term simulated datum feature. [McCaleb 1999](../sources/c/conceptual-data-model-datum-systems_mccaleb_1999.md) [Yoshimoto 1984](../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md)
 
 Main article: [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 
@@ -740,7 +740,7 @@ Main article: [Archiving quality and measurement records](../topics/reproducibil
 
 *Also: dynamic tolerance diagrams; 動的公差線図*
 
-A diagram used in Japanese teaching to explain the maximum material requirement; American books use a table of size against bonus tolerance instead. [鈴木伸哉 Suzuki & 小池忠男 Koike 2018](../sources/m/mmr-explanation_suzuki_2018.md) [高増潔 Takamasu 2010](../sources/g/gps-international-standardisation-trends_takamasu_2010.md)
+A diagram used in Japanese teaching to explain the maximum material requirement; American books use a table of size against bonus tolerance instead. [Suzuki & Koike 2018](../sources/m/mmr-explanation_suzuki_2018.md) [Takamasu 2010](../sources/g/gps-international-standardisation-trends_takamasu_2010.md)
 The record names it but does not describe it.
 
 Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)

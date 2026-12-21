@@ -2,7 +2,7 @@
 
 # First article records and reports
 
-A first article inspection ends in a record: in aerospace a report of three forms, in automotive a submission package with a signed warrant, elsewhere a test report, an act or a review report.
+A [first article inspection](../../glossary/f.md#first-article-inspection) ends in a record: in aerospace a report of three forms, in automotive a submission package with a signed warrant, elsewhere a [test report](../../glossary/t.md#test-report), an act or a review report.
 This page lists what each record holds and how long it is kept; how individual results are written into it is on [Measuring and recording results in first article inspection](fai-measurement-and-results.md).
 
 ## In brief
@@ -17,10 +17,10 @@ This page lists what each record holds and how long it is kept; how individual r
 
 ## The aerospace report
 
-- The public form templates make up the first article inspection report (FAIR) [9102 forms (IAQG 2020)](../../sources/a/as9102-forms_iaqg_2020.md):
-  - Form 1, [part number accountability](../../glossary/p.md#part-number-accountability): part number, name, serial, report number, revisions, organisation, order, detail or assembly, full or partial FAI with baseline and reason, index of sub-assembly reports, signature, customer approval.
+- The public form templates make up the first article [inspection report](../../glossary/i.md#inspection-report) (FAIR) [9102 forms (IAQG 2020)](../../sources/a/as9102-forms_iaqg_2020.md):
+  - Form 1, [part number accountability](../../glossary/p.md#part-number-accountability): part number, name, serial, report number, revisions, organisation, order, detail or assembly, full or [partial FAI](../../glossary/p.md#partial-fai) with baseline and reason, index of sub-assembly reports, signature, customer approval.
   - Form 2, product accountability: materials, [special processes](../../glossary/s.md#special-process) and functional tests, with specification, supplier, certificate and test report numbers.
-  - Form 3, [characteristic accountability](../../glossary/c.md#characteristic-accountability): characteristic number, location, designator, requirement, result, tooling used, nonconformance number, signature.
+  - Form 3, [characteristic accountability](../../glossary/c.md#characteristic-accountability): characteristic number, location, designator, requirement, result, tooling used, [nonconformance](../../glossary/n.md#nonconformance) number, signature.
   - Each field is marked required (R), conditionally required (CR) or optional (O).
   - The templates date from February 2020 (Rev B era); whether Rev C changed the fields was not checked.
 - The European standard makes the forms a normative annex [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md).
@@ -34,8 +34,8 @@ This page lists what each record holds and how long it is kept; how individual r
 - Special-process suppliers may report on an FAIR or on a detailed [certificate of conformance](../../glossary/c.md#certificate-of-conformance) [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md).
 - For an assembly the reports form a tree, from the top assembly down to components across [supplier](../../glossary/s.md#supplier) tiers [Rosa 2025](../../sources/q/qradle-quality-readiness-ppap-e_rosa_2025.md).
 - A defence prime's FAI package adds [Textron Systems 2018](../../sources/s/supplier-fai-instruction-qa-sp52_textron_2018.md):
-  - material certificates to the specification (a plain certificate of conformance is not accepted);
-  - special-process and NDT certificates, component conformance evidence, functional test data, and material review board records.
+  - [material certificates](../../glossary/m.md#material-certificate) to the specification (a plain certificate of conformance is not accepted);
+  - special-process and NDT certificates, component conformance evidence, functional test data, and [material review board](../../glossary/m.md#material-review-board) records.
 - Another prime lists common reasons for rejecting a report [Lockheed Martin Missiles and Fire Control 2026](../../sources/m/mfc-quality-fai-guidebook_lockheed_2024.md):
   - dimensions in notes left unmeasured, "OK" instead of values, tolerances taken wrongly from title-block defaults;
   - wrong revisions, missing values for repeated features, a visual check used for a dimension;
@@ -63,16 +63,16 @@ This page lists what each record holds and how long it is kept; how individual r
 
 ## Government and authority reports
 
-- US procurement: the solicitation states the characteristics, the tests and the data required in the first article test report, which the contractor marks as such [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md).
+- US procurement: the solicitation states the characteristics, the tests and the data required in the [first article test](../../glossary/f.md#first-article-test) report, which the contractor marks as such [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md).
 - US defence spare parts [DLAD Subpart 9.3](../../sources/d/dlad-subpart-9-3-first-article_dla_2024.md):
   - contractor reports follow the defence test and inspection report format, carry contract and lot numbers, and confirm that production will use the same process and facility;
   - government-tested exhibits ship with test reports, material certificates, process sheets and the drawings used;
   - approved units are held at the production facility or kept by the government as a manufacturing standard.
-- That report format, a [data item description](../../glossary/d.md#data-item-description) from 1997, explicitly includes first article acceptance tests [DI-NDTI-80809B](../../sources/t/test-inspection-report-did_dod_1997.md).
-  - It asks for item identity, requirements with acceptance limits, a test equipment list with calibration status and accuracy, raw data and results against requirements.
+- That report format, a [data item description](../../glossary/d.md#data-item-description) from 1997, explicitly includes first article [acceptance tests](../../glossary/a.md#acceptance-test) [DI-NDTI-80809B](../../sources/t/test-inspection-report-did_dod_1997.md).
+  - It asks for item identity, requirements with [acceptance limits](../../glossary/a.md#acceptance-limit), a test equipment list with calibration status and accuracy, [raw data](../../glossary/r.md#raw-data) and results against requirements.
   - It ends with signed certifications, with government witnesses.
-- Civil aviation: each [conformity inspection](../../glossary/c.md#conformity-inspection) is recorded on a conformity inspection record form [FAA Order 8120.22B](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md).
-- Space: acceptance rests on an [end item data package](../../glossary/e.md#end-item-data-package) and a delivery review board [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md); NASA agrees the acceptance data package at the production readiness review [NPR 8735.2C](../../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md).
+- Civil aviation: each [conformity inspection](../../glossary/c.md#conformity-inspection) is recorded on a conformity [inspection record](../../glossary/i.md#inspection-record) form [FAA Order 8120.22B](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md).
+- Space: acceptance rests on an [end item data package](../../glossary/e.md#end-item-data-package) and a delivery review board [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md); NASA agrees the acceptance data package at the [production readiness review](../../glossary/p.md#production-readiness-review) [NPR 8735.2C](../../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md).
 - US defence is piloting FAI data delivered as model data under a data item; see [Digital and model-based first article inspection](model-based-fai.md).
 
 ## National records
@@ -81,7 +81,7 @@ This page lists what each record holds and how long it is kept; how individual r
   - Archived with them: first-piece process documents, tracking cards, records of production conditions (materials, equipment, environment, people, instruments), and raw records.
   - Also archived: the FAI list, the FAI inspection report (characteristic, drawing requirement, class, result, inspector) and the FAI review report.
   - The same record set is listed for the national military standard, which is not public [GJB 908](../../sources/g/gjb-908-first-article-qualification_cmc_1990.md).
-- Russian civil aviation records an FAI plan, a compliance matrix and an FAI act approved by the customer [Благих 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md).
+- Russian civil aviation records an FAI plan, a compliance matrix and an FAI act approved by the customer [Blagikh 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md).
 - Polish and Russian commission protocols are on [National first article regimes](fai-national-regimes.md).
 
 ## Retention
@@ -110,14 +110,16 @@ This page lists what each record holds and how long it is kept; how individual r
 
 ## Sources
 
+- [21 CFR Part 820 (QMSR)](../../sources/q/qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effective 2026-02-02); eCFR 
 - [AIAG 2006](../../sources/p/ppap-4th-edition_aiag_2006.md) — Production Part Approval Process (PPAP), 4th edition (product code PPAP-4; 2nd printing incorporates the July 2006 errata and is stated to be technically equivalent; …
 - [Astemo Americas 2026](../../sources/s/supplier-development-manual-section-02_astemo_2026.md) — Quality Assurance Supplier Manual, Section 2 — Supplier Development (Issue 27, 2026-01-11)
 - [Bartík 2021](../../sources/p/ppap-process-improvement-automotive_bartik_2021.md) — Zefektivnění procesu PPAP v automotive společnosti
+- [Blagikh 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md) — Порядок проведения контроля первого изделия
 - [Defense Logistics Agency 2024](../../sources/d/dlad-subpart-9-3-first-article_dla_2024.md) — Defense Logistics Acquisition Directive (DLAD), Subpart 9.3 — First Article Testing and Approval (change 2024-0906, effective 2024-09-06), incl
 - [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md) — ECSS-Q-ST-20C — Space product assurance — Quality assurance. Noordwijk: ESA Requirements and Standards Division for ECSS. 68 pp.
 - [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md) — EN 9102:2024 — Aerospace series — First article inspection requirements
 - [Endress+Hauser Sicherheitstechnik 2016](../../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md) — Leitfaden für Erstbemusterungen EHS (supplier guideline, 3 pp., PDF created 2016-01-13)
-- [Far subpart 9 3 first article (2026)](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
+- [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
 - [Frechette et al. 2011](../../sources/m/mbe-tdp-requirements_frechette_2011.md) — Model Based Enterprise Technical Data Package Requirements
 - [GJB 908—1990](../../sources/g/gjb-908-first-article-qualification_cmc_1990.md) — GJB 908—1990 — 首件鉴定 (English: First article qualification), Chinese national military standard; a revision GJB 908A-2008 is believed current (not verified on an official …
 - [Hermans & Liu 2013](../../sources/n/new-product-development-ppap-approach_hermans_2013.md) — Quality Management in the New Product Development: a PPAP Approach
@@ -127,7 +129,6 @@ This page lists what each record holds and how long it is kept; how individual r
 - [Lockheed Martin Missiles and Fire Control 2026](../../sources/m/mfc-quality-fai-guidebook_lockheed_2024.md) — MFC Supplier First Article Inspection Guidebook
 - [Nanjing University of Aeronautics and… 2018a](../../sources/f/first-article-qualification-procedure_nuaa_2018.md) — Shoujian jianding kongzhi chengxu [First article qualification control procedure]
 - [NASA 2021a](../../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md) — NPR 8735.2C — Hardware Quality Assurance Program Requirements for Programs and Projects
-- [Qmsr 21cfr820 (2026)](../../sources/q/qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effective 2026-02-02); eCFR 
 - [Rosa 2025](../../sources/q/qradle-quality-readiness-ppap-e_rosa_2025.md) — QRADLE: Quality Readiness and Advanced Level — a method for quality resources prioritization and allocation using QRL and PPAP-E as part of high-reliability product …
 - [Rusu et al. 2019](../../sources/f/fai-in-production-activity_rusu_2019.md) — FAI First Article Inspection in production activity
 - [Society of Japanese Aerospace Companies (SJAC) 2023](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md) — SJAC 9102C Kōkū uchū — shokai seihin kensa yōkyū jikō [Aerospace — First article inspection requirements], public-comment draft V3.1
@@ -136,7 +137,6 @@ This page lists what each record holds and how long it is kept; how individual r
 - [US Department of Defense 1997](../../sources/t/test-inspection-report-did_dod_1997.md) — DI-NDTI-80809B Data Item Description: Test/Inspection Report
 - [US Federal Aviation Administration 2025](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md) — Order 8120.22B — Production Approval Procedures. 2025-09-25 (cancels 8120.22A)
 - [VDA Band 2](../../sources/v/vda2-ppf_vda_2026.md) — VDA Band 2 — Sicherung der Qualität von Lieferungen — Produktionsprozess- und Produktfreigabe (PPF)
-- [Благих 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md) — Порядок проведения контроля первого изделия
 
 ## Built from
 

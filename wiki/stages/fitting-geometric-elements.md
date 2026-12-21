@@ -42,9 +42,9 @@ The rule used for that fit — least squares, minimum zone, inscribed or circums
 ## Chebyshev, minimum-zone, inscribed and circumscribed fits
 
 - A Chebyshev fit minimises the largest distance; for form it gives the minimum zone, whose width is the form error.
-- A European project of NPL, PTB and CWI built reference software for Chebyshev fits of lines, planes, circles, spheres, cylinders and cones [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md).
+- A European project of NPL, PTB and CWI built [reference software](../glossary/r.md#reference-software) for Chebyshev fits of lines, planes, circles, spheres, cylinders and cones [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md).
   - It extends the idea to maximum-inscribed and minimum-circumscribed circles, spheres and cylinders.
-  - Algorithm families: constrained optimisation, a projection method, a "linear" method, and combinatorial essential-subset and [convex hull](../glossary/c.md#convex-hull) methods.
+  - Algorithm families: constrained optimisation, a [projection](../glossary/p.md#projection) method, a "linear" method, and combinatorial essential-subset and [convex hull](../glossary/c.md#convex-hull) methods.
   - The software was tested independently and improved after the tests; no torus and no free form.
 - NIST reference algorithms for these fits use derivative-free [simulated annealing](../glossary/s.md#simulated-annealing), putting correctness before speed [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md).
   - Downhill methods such as Levenberg-Marquardt can stop in a local minimum of these costs.
@@ -67,14 +67,14 @@ The rule used for that fit — least squares, minimum zone, inscribed or circums
   - Each point's [normal](../glossary/n.md#normal-vector) votes for a great circle on the Gaussian sphere, which gives candidate axis directions.
   - Points are then projected along the axis, and a second vote finds centre and radius; found points are removed and the search repeats.
   - Tested on laser scans of pipework, not CT; results depend on the quality of the normals.
-- The survey also reviews filtering, partitioning, registration and resampling of dense free-form data before fitting [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md).
+- The survey also reviews filtering, partitioning, [registration](../glossary/r.md#registration) and resampling of dense free-form data before fitting [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md).
 
 ## Sampling and point density
 
 - The survey defines least squares for continuous curves and surface patches as an integral [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md).
   - Sampling with unequal density makes discrete fits converge to the wrong result unless the points are weighted by area.
 - For roundness from a minimum-zone program, uncertainty falls as the number of points grows [Kusojin et al. 1984](../sources/r/roundness-uncertainty-number-of-points_kusojin_1984.md).
-  - For a shape with a single highest harmonic M, N = 2.2 M / √G points are needed for a target uncertainty G (from the abstract only).
+  - For a shape with a single highest harmonic M, N = 2.2 M / √G points are needed for a [target uncertainty](../glossary/t.md#target-uncertainty) G (from the abstract only).
 - CT-specific effects, such as dense and non-uniform points from a surface mesh, enter the record only through these general sampling papers.
 
 ## Open-source tools
@@ -88,7 +88,7 @@ The rule used for that fit — least squares, minimum zone, inscribed or circums
 - Chebyshev fits of cones and tori: not found.
 - An interior-point minimum-zone method for spheres, cylinders and cones (Forbes 2013) was walled.
 - Effect of CT point density and voxel noise on any of these fits: no source.
-- Lukacs et al. 1998 on least-squares fits of spheres, cylinders, cones and tori for segmentation: lead only, not read.
+- Lukacs et al. 1998 on least-squares fits of spheres, cylinders, cones and tori for [segmentation](../glossary/s.md#segmentation): lead only, not read.
 
 ## See also
 
@@ -103,13 +103,13 @@ The rule used for that fit — least squares, minimum zone, inscribed or circums
 - [Anthony et al. 1993](../sources/c/chebyshev-best-fit-geometric-elements_anthony_1993.md) — Chebyshev best-fit geometric elements
 - [CloudCompare](../software/cloudcompare.md)
 - [Feng & Hopp 1991a](../sources/r/review-geometric-tolerancing-theories-algorithms_feng_1991.md) — A Review of Current Geometric Tolerancing Theories and Inspection Data Analysis Algorithms
+- [Forbes 1991](../sources/l/least-squares-best-fit-geometric-elements_forbes_1989.md) — Forbes, A.B. (1991, revised ed. of the April 1989 report). Least-squares best-fit geometric elements. NPL Report DITC 140/89 (Crown copyright; ISSN 0262-5369).
 - [Kusojin et al. 1984](../sources/r/roundness-uncertainty-number-of-points_kusojin_1984.md) — Relation between the number of measured points and the uncertainty of the estimated roundness
-- [Least squares best fit geometric elements (1989)](../sources/l/least-squares-best-fit-geometric-elements_forbes_1989.md) — Forbes, A.B. (1991, revised ed. of the April 1989 report). Least-squares best-fit geometric elements. NPL Report DITC 140/89 (Crown copyright; ISSN 0262-5369).
-- [One two sided fitting algorithms industrial software (2000)](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md) — Shakarji, C.M. (c. 2000; year not printed, latest reference 1998). Evaluation of one- and two-sided geometric fitting algorithms in industrial software. NIST sh
 - [Rabbani & van den Heuvel 2005](../sources/h/hough-transform-cylinders-point-clouds_rabbani_2005.md) — Efficient Hough transform for automatic detection of cylinders in point clouds
 - [Ravindra et al. 2007](../sources/m/minimum-zone-cylindricity-cmm-data_ravindra_2007.md) — Evaluation of form errors in cylindrical features using coordinate measurement data
 - [Shakarji & Srinivasan 2018](../sources/c/constrained-ls-circles-spheres-algorithms_shakarji_2018.md) — On Algorithms and Heuristics for Constrained Least-Squares Fitting of Circles and Spheres to Support Standards
 - [Shakarji 1998](../sources/l/ls-fitting-nist-ats_shakarji_1998.md) — Least-Squares Fitting Algorithms of the NIST Algorithm Testing System
+- [Shakarji c. 2000](../sources/o/one-two-sided-fitting-algorithms-industrial-software_shakarji_2000.md) — Shakarji, C.M. (c. 2000; year not printed, latest reference 1998). Evaluation of one- and two-sided geometric fitting algorithms in industrial software. NIST sh
 - [Shimokawabe et al. 1984](../sources/m/minimum-zone-form-errors-method_shimokawabe_1984.md) — Evaluation of form errors by minimum zone method
 - [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md) — On the Enduring Appeal of Least-Squares Fitting in Computational Coordinate Metrology
 

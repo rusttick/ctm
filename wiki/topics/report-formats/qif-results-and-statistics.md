@@ -3,7 +3,7 @@
 # QIF results and statistics
 
 QIF, the Quality Information Framework, is an open XML standard whose results and statistics parts record what was measured on each part and what was concluded across many parts.
-It is the one current open schema in the research for machine-readable dimensional results, so its fields, limits and uses are set out here in full.
+It is the one current open [schema](../../glossary/s.md#schema) in the research for [machine-readable](../../glossary/m.md#machine-readable) dimensional results, so its fields, limits and uses are set out here in full.
 
 ## In brief
 
@@ -13,7 +13,7 @@ It is the one current open schema in the research for machine-readable dimension
 - QIF statistics hold first-article, capability, stability, linearity, [bias](../../glossary/b.md#bias) and gauge studies built on result sets.
 - Users have joined QIF results to STEP design data, stored them in databases and used them to carry simulated parts.
 - The 4.0 draft does not mention changes to results, statistics or uncertainty.
-- [SPC](../../glossary/s.md#statistical-process-control) data exchange has no other open format in the research.
+- [SPC](../../glossary/s.md#statistical-process-control) [data exchange](../../glossary/d.md#data-exchange) has no other open format in the research.
 
 The input side of QIF (product definition and measurement plans) is on [QIF on the input side](../cad-and-pmi-inputs/qif-product-definition-and-plans.md); its place among result-record carriers is on [Formats for result records](../../stages/result-record-formats.md).
 
@@ -40,7 +40,7 @@ The traceability block can carry [QIF 3.0 schemas](../../sources/q/qif3-results-
 
 - Measured numbers (MeasuredDecimalType) carry optional `combinedUncertainty` and `meanError` attributes; the schema says to give both or neither.
 - Measured points carry a combined uncertainty and mean error for the group or per axis.
-- No coverage factor or confidence level for `combinedUncertainty` is stated in the type documentation read; see [Uncertainty in reports and result formats](uncertainty-in-report-formats.md).
+- No [coverage factor](../../glossary/c.md#coverage-factor) or confidence level for `combinedUncertainty` is stated in the type documentation read; see [Uncertainty in reports and result formats](uncertainty-in-report-formats.md).
 - A characteristic's status is one of PASS, FAIL, REWORK, SYSERROR, INDETERMINATE, NOT_ANALYZED, BASIC_OR_TED or UNDEFINED.
 
 ## The statistics document
@@ -67,14 +67,14 @@ QIF statistics refer to one or more results sets and hold study plans and study 
 - A pipeline turned STEP design data and QIF results into one [knowledge graph](../../glossary/k.md#knowledge-graph) [Kwon et al. 2020](../../sources/k/knowledge-graph-as-inspected_kwon_2020.md).
   - Queries reached measured results from STEP tolerances and found real gaps in a NIST test case: more than two items missing in the QIF graph of a plate part.
   - QIF stores some nominals as tolerance values and others as target values, so queries must handle both.
-- A database for 3D measurement data enriches point clouds and meshes with process metadata and exports assembled QIF files [Geiger et al. 2026](../../sources/q/qif-3d-measurement-metadata_geiger_2026.md).
-  - The authors note that PLY, OBJ, E57 and STL carry raw data but no metadata about the measuring system or process.
+- A database for 3D measurement data enriches [point clouds](../../glossary/p.md#point-cloud) and meshes with process [metadata](../../glossary/m.md#metadata) and exports assembled QIF files [Geiger et al. 2026](../../sources/q/qif-3d-measurement-metadata_geiger_2026.md).
+  - The authors note that PLY, OBJ, E57 and STL carry [raw data](../../glossary/r.md#raw-data) but no metadata about the measuring system or process.
   - Exchange is one-way (export only); access control and full [FAIR](../../glossary/f.md#fair-data-principles) compliance are still to do.
 - A study carries simulated as-inspected parts between variation-simulation tools in QIF [Roth et al. 2025b](../../sources/q/qif-interoperability-variation-simulation_roth_2025.md).
   - Deviations sit in characteristic measurements, feature measurements or measured point sets, linked by integer identifiers.
   - QIF is part-oriented, so assembly relations cannot be mapped, and files grow strongly with feature count and sample size.
 - A journal version maps QIF data onto segmented meshes for geometry assurance and [digital twin](../../glossary/d.md#digital-twin) feeds; only its abstract was seen [Roth et al. 2025a](../../sources/q/qif-digital-thread-geometry-assurance_roth_2025.md).
-- A Portuguese master's thesis validates one diameter from QIF definition to results using only neutral formats [Pereira 2024](../../sources/q/qif-iso23952-elementary-geometries_pereira_2024.md).
+- A Portuguese master's thesis validates one diameter from QIF definition to results using only [neutral formats](../../glossary/n.md#neutral-format) [Pereira 2024](../../sources/q/qif-iso23952-elementary-geometries_pereira_2024.md).
   - A commercial CAD add-on served as a reference; the author notes gaps remain before neutral formats match proprietary software.
 
 ## SPC and statistics exchange
@@ -86,12 +86,12 @@ QIF statistics refer to one or more results sets and hold study plans and study 
 - The specification of one SPC exchange format, AQDEF, is issued by a software vendor and was left out of the research.
   - Two papers returned by a search for it were not read: one on whether measuring devices speak the same language, one on suitable measurement processes [Radeck 2017](../../sources/m/measurement-devices-same-language_radeck_2017.md) [Dietrich 2019](../../sources/s/suitable-measurement-processes-valid-information_dietrich_2019.md).
 - The capability indices themselves are defined in the ISO 22514 series [ISO 22514 series](../../sources/i/iso-22514-capability-series-other-parts_iso.md) [ISO 22514-7:2026](../../sources/i/iso-22514-7-capability-measurement-processes_iso_2026.md).
-- An [asset administration shell](../../glossary/a.md#asset-administration-shell) submodel for machining flags results aggregated over a lot or series, with minimum, maximum and standard deviation [IDTA 02049](../../sources/i/idta-02049-quality-control-machining_idta_2025.md).
+- An [asset administration shell](../../glossary/a.md#asset-administration-shell) [submodel](../../glossary/s.md#submodel) for machining flags results aggregated over a lot or series, with minimum, maximum and standard deviation [IDTA 02049](../../sources/i/idta-02049-quality-control-machining_idta_2025.md).
 
 ## Gaps and open questions
 
 - The QIF 3.0 specification document is behind a registration wall; the schemas were read, the parts on results and statistics were not.
-- How `combinedUncertainty` maps to D-SI and STEP qualified measures.
+- How `combinedUncertainty` maps to D-SI and STEP [qualified measures](../../glossary/q.md#qualified-measure).
 - No open code in the research writes QIF results for CT.
 - QIF 4.0 is not yet published.
 

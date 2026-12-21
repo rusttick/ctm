@@ -18,9 +18,9 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 ### Edge-based start contour
 
 - A 3D [Prewitt operator](../glossary/p.md#prewitt-operator), after pre-filtering, replaces the single grey value that usually starts the contour [Busch & Hausotte 2022](../sources/e/edge-detection-surface-determination-ct_busch_2022.md).
-- The aim is to find surfaces where metal artefacts, joints of several materials or orientation-dependent grey values defeat a global value.
-- Test specimens for joining connections: gauge-block gaps (50 µm), an hourglass-type [structural resolution](../glossary/s.md#structural-resolution) specimen, a bore specimen and a calotte cube.
-- Voxel sizes went down to about 20 µm; calotte-cube centre distances were 1.6 to 9.0 mm.
+- The aim is to find surfaces where [metal artefacts](../glossary/m.md#metal-artefact), joints of several materials or orientation-dependent grey values defeat a global value.
+- Test specimens for joining connections: gauge-block gaps (50 µm), an hourglass-type [structural resolution](../glossary/s.md#structural-resolution) specimen, a bore specimen and a [calotte cube](../glossary/c.md#calotte-cube).
+- [Voxel sizes](../glossary/v.md#voxel-size) went down to about 20 µm; calotte-cube centre distances were 1.6 to 9.0 mm.
 - The edge start gave higher structural and interface resolution than a global-threshold start; gaps down to 30 µm were found in the bore specimen.
 - It supplies the start contour only; the host software's own surface step refines it.
 
@@ -31,11 +31,11 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 - A local surface step then moves each point along the normal to the maximum of the gradient magnitude.
 - For a terminal block of metal and plastic, the mean deviation per inspection feature fell by about a third against the low-energy scan
   and by nearly half against the high-energy scan.
-- It needs two reconstructed volumes, or the projections of two scans.
+- It needs two [reconstructed volumes](../glossary/r.md#reconstructed-volume), or the [projections](../glossary/p.md#projection) of two scans.
 
 ### Probability volumes per material
 
-- Local histogram analysis gives probability density functions and posteriors for each material [Heinzl 2008](../sources/a/analysis-visualization-industrial-ct_heinzl_2008.md).
+- Local histogram analysis gives [probability density functions](../glossary/p.md#probability-density-function) and posteriors for each material [Heinzl 2008](../sources/a/analysis-visualization-industrial-ct_heinzl_2008.md).
 - The result is a fuzzy probability volume per material, shown with a visualisation of the uncertainty.
 - The [Gaussian mixture model](../glossary/g.md#gaussian-mixture-model) with blurred interfaces works in a similar direction; see [Interpolation and sampling (stage H)](H-interpolation.md)
   [Brenne et al. 2021](../sources/b/blurred-interface-mixture-model-tomography_brenne_2021.md).
@@ -46,7 +46,7 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
   [Fayolle et al. 2021](../sources/m/multi-material-volumes-modeling_fayolle_2021.md).
 - Scalar fields can hold a density, a [fraction](../glossary/m.md#material-fraction-field) of each material per voxel, or a label naming one material per voxel.
 - Model types: voxel grid, mesh, function representation and field-based composition.
-- The context is design, additive manufacturing and visualisation, not CT; the survey lists challenges rather than solving them.
+- The context is design, [additive manufacturing](../glossary/a.md#additive-manufacturing) and visualisation, not CT; the survey lists challenges rather than solving them.
 
 ## Open-source tools
 

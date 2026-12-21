@@ -2,7 +2,7 @@
 
 # Additive manufacturing defects
 
-Parts built layer by layer, from metal powder, wire or polymer filament, have defects that welding and casting schemes do not describe well, and the documents that classify them are young.
+Parts built layer by layer, from metal powder, wire or polymer filament, have [defects](../../glossary/d.md#defect) that welding and casting schemes do not describe well, and the documents that classify them are young.
 This page covers metal powder-bed fusion, deposition and cladding, polymer material extrusion and feedstock, with what NASA, German, Russian and Chinese documents state.
 
 ## In brief
@@ -18,8 +18,8 @@ This page covers metal powder-bed fusion, deposition and cladding, polymer mater
 ## Metal powder-bed fusion
 
 - VDI 3405 Blatt 2.8:2022-12 is a bilingual defect catalogue of 64 pages; only its contents preview was read [VDI 3405 Blatt 2.8](../../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md). It has:
-  - structural defects: single pore, clustered porosity, surface or edge porosity, [lack of fusion](../../glossary/l.md#lack-of-fusion), [delamination](../../glossary/d.md#delamination), [crack](../../glossary/c.md#crack), ceramic, particle and other [inclusions](../../glossary/i.md#inclusion), [segregation](../../glossary/s.md#segregation);
-  - geometry defects: distortion, stair-step effect, deviating wall thickness, rough surface, discolouration, layer shift;
+  - structural defects: single pore, clustered [porosity](../../glossary/p.md#porosity), surface or edge porosity, [lack of fusion](../../glossary/l.md#lack-of-fusion), [delamination](../../glossary/d.md#delamination), [crack](../../glossary/c.md#crack), ceramic, particle and other [inclusions](../../glossary/i.md#inclusion), [segregation](../../glossary/s.md#segregation);
+  - geometry defects: distortion, stair-step effect, deviating [wall thickness](../../glossary/w.md#wall-thickness), rough surface, discolouration, layer shift;
   - process events: balling, non-uniform recoating, raised contour edges, traces of the part contour on the laser window, unstable melt pool and process glow;
   - other process irregularities: interruptions, protective gas flow, oxygen content.
 - Each entry has example images, causes and reduction measures where known, a preferred term and other common German and English terms.
@@ -37,7 +37,7 @@ This page covers metal powder-bed fusion, deposition and cladding, polymer mater
 - Build failure modes it lists: short feeds, cracks or tears, separation from supports and geometric distortion.
 - Its rules on part classes, fracture control and NDE are on [Defect criticality and fitness for purpose](defect-criticality-and-fitness-for-purpose.md).
 - A NASA survey of 2014 states the gaps of the time [Waller et al. 2014](../../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md):
-  - no defined critical defect types and sizes, no physical reference standards, no written procedures specific to additive parts, no POD data;
+  - no defined [critical defect](../../glossary/c.md#critical-defect) types and sizes, no physical reference standards, no written procedures specific to additive parts, no POD data;
   - additive parts show wider ranges of porosity and lack of fusion through the part than wrought or cast ones.
   - Its CT examples include simulated internal flaws, closure of porosity by hot isostatic pressing, and high-density inclusions in [electron-beam-melted](../../glossary/e.md#electron-beam-melting) Ti-6Al-4V.
   - Rough as-built surfaces make penetrant testing unreliable without machining.
@@ -45,7 +45,7 @@ This page covers metal powder-bed fusion, deposition and cladding, polymer mater
 
 ## Directed energy deposition and cladding
 
-- GB/T 42401-2023 sets quality levels for imperfections in laser-cladding repairs, a deposition process close to directed energy deposition [GB/T 42401-2023](../../sources/g/gbt-42401-laser-cladding-imperfection-quality-levels_sac.md).
+- GB/T 42401-2023 sets [quality levels](../../glossary/q.md#quality-level) for [imperfections](../../glossary/i.md#imperfection) in laser-cladding repairs, a deposition process close to directed energy deposition [GB/T 42401-2023](../../sources/g/gbt-42401-laser-cladding-imperfection-quality-levels_sac.md).
   - Its content was not visible; an ultrasonic test standard for deposited metal parts (GB/T 43615-2023) appeared in the same search.
 - NASA-STD-6030 also covers directed energy deposition, but its defect examples are for powder-bed fusion [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md).
 
@@ -53,7 +53,7 @@ This page covers metal powder-bed fusion, deposition and cladding, polymer mater
 
 Recorded by designation, title and edition only:
 
-- ISO/ASTM TR 52905:2023, Additive manufacturing of metals — Non-destructive testing and evaluation — Defect detection in parts [ISO/ASTM TR 52905:2023](../../sources/i/iso-astm-tr-52905-am-defect-detection_iso_2023.md).
+- ISO/ASTM TR 52905:2023, Additive manufacturing of metals — [Non-destructive testing](../../glossary/n.md#non-destructive-testing) and evaluation — Defect detection in parts [ISO/ASTM TR 52905:2023](../../sources/i/iso-astm-tr-52905-am-defect-detection_iso_2023.md).
 - ISO/ASTM TR 52906:2022, Additive manufacturing — Non-destructive testing — Intentionally seeding flaws in metallic parts [ISO/ASTM TR 52906:2022](../../sources/i/iso-astm-tr-52906-seeded-flaws_iso_2022.md).
 - ISO/ASTM 52900:2021, Additive manufacturing — General principles — Fundamentals and vocabulary [ISO/ASTM 52900:2021](../../sources/i/iso-astm-52900-am-vocabulary_iso_2021.md).
 - CT standards for additive parts, such as ASTM E3166, are on [CT standards for additive manufacturing](../ct-standards-and-verification/additive-manufacturing-ct-standards.md).
@@ -65,7 +65,7 @@ Recorded by designation, title and edition only:
   - voids in the matrix and in the filament;
   - gaps between beads and between layers, leading to delamination;
   - uneven fibre distribution and poor fibre–matrix bonding;
-  - surface roughness from the staircase effect.
+  - surface [roughness](../../glossary/r.md#roughness) from the staircase effect.
 - It splits void origins into voids already in the filament and voids created in printing (trapped air, gaps, uneven diameter).
   - Cited experiments saw voids inside filaments smaller than 16.4 µm; layer thickness is typically 0.05–0.4 mm.
 - A review of extruded fibre-reinforced thermoplastics separates [intra-bead and inter-bead voids](../../glossary/i.md#inter-bead-void) and macro-, meso- and micro-scale voids by visibility [Ashebir et al. 2024](../../sources/m/mex-frtp-multiscale-defects-detection_ashebir_2024.md).
@@ -103,7 +103,7 @@ Recorded by designation, title and edition only:
 ## Sources
 
 - [Ashebir et al. 2024](../../sources/m/mex-frtp-multiscale-defects-detection_ashebir_2024.md) — Detecting Multi-Scale Defects in Material Extrusion Additive Manufacturing of Fiber-Reinforced Thermoplastic Composites: A Review of Challenges and Advanced …
-- [GOST defect terminology series](../../sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн
+- [GOST defect terminology standards (series)](../../sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн
 - [ISO/ASTM 52900:2021](../../sources/i/iso-astm-52900-am-vocabulary_iso_2021.md) — ISO/ASTM 52900:2021 — Additive manufacturing — General principles — Fundamentals and vocabulary
 - [ISO/ASTM TR 52905:2023](../../sources/i/iso-astm-tr-52905-am-defect-detection_iso_2023.md) — ISO/ASTM TR 52905:2023 — Additive manufacturing of metals — Non-destructive testing and evaluation — Defect detection in parts
 - [ISO/ASTM TR 52906:2022](../../sources/i/iso-astm-tr-52906-seeded-flaws_iso_2022.md) — ISO/ASTM TR 52906:2022 — Additive manufacturing — Non-destructive testing — Intentionally seeding flaws in metallic parts

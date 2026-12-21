@@ -2,7 +2,7 @@
 
 # The digital calibration certificate: concept and structure
 
-A [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) (DCC) is a calibration certificate written as a structured file, so that software can read the results, units and uncertainties without a person retyping them.
+A [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) (DCC) is a [calibration certificate](../../glossary/c.md#calibration-certificate) written as a structured file, so that software can read the results, units and uncertainties without a person retyping them.
 This page describes the idea behind it, the parts the file is built from and the tools the research recorded; the schema's own fields are listed on [Digital certificates and reports as outputs](../report-formats/digital-certificates-and-reports.md).
 
 ## In brief
@@ -24,7 +24,7 @@ A project note from 2019 set out the structure [Wiedenhöfer et al. 2019](../../
   - calibration results, split into a regulated part that follows the D-SI rules and an unregulated part for extra information;
   - individual information: comments, tables and graphics in any format;
   - an optional attachment with a human-viewable file, such as a PDF, that machines are not expected to read.
-- It names framework conditions: long-term readability, integrity and authenticity, a stable format, electronic signatures and cross-border recognition.
+- It names framework conditions: long-term readability, integrity and [authenticity](../../glossary/a.md#authenticity), a stable format, electronic signatures and cross-border recognition.
   - Further conditions: privacy, interoperability, verification and validation, and withdrawal of certificates.
 - The concept is stated to be independent of programming language and of the choice between XML and [JSON](../../glossary/j.md#json).
 - The note is a concept only; it gives no schema details.
@@ -37,7 +37,7 @@ A project note from 2019 set out the structure [Wiedenhöfer et al. 2019](../../
   - 3.0.0-rc.2 in a crane demonstrator [Mustapää et al. 2022](../../sources/s/secure-exchange-metrological-data-crane_mustapaa_2022.md);
   - 3.1.2 in an NMI case study and a versioning prototype [Smith et al. 2024](../../sources/d/dcc-generation-use-case-study_smith_2024.md) [Galpin et al. 2023](../../sources/d/dcc-modifications-tracking-viewing_galpin_2023.md);
   - 3.2.1 for certificates stored on RFID tags [Kan et al. 2024](../../sources/d/dcc-rfid-tag-storage_kan_2024.md);
-  - 3.3.0 for gauge blocks and at Brazil's national institute [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md) [Saboia L. Souza 2025](../../sources/d/dcc-ontologies-ai-agents-inmetro_saboia_2025.md);
+  - 3.3.0 for [gauge blocks](../../glossary/g.md#gauge-block) and at Brazil's national institute [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md) [Saboia L. Souza 2025](../../sources/d/dcc-ontologies-ai-agents-inmetro_saboia_2025.md);
   - 3.4.0-rc.2 for standard resistors [DKD-E 1-1](../../sources/d/dcc-standard-resistors-dkd-e-1-1_schuur_2026.md).
 - A versioning prototype kept working across a schema version change; the change also revealed a missing compulsory element in its test certificate [Galpin et al. 2023](../../sources/d/dcc-modifications-tracking-viewing_galpin_2023.md).
 
@@ -45,20 +45,20 @@ A project note from 2019 set out the structure [Wiedenhöfer et al. 2019](../../
 
 - An NMI case study lists the mandatory children of the administrative part: the generating software, core data, items, calibration laboratory, responsible persons and customer [Smith et al. 2024](../../sources/d/dcc-generation-use-case-study_smith_2024.md).
   - Statements are optional at that level.
-- Core data hold the country code, the languages used and required, a unique identifier, begin and end dates of the calibration and its location.
+- Core data hold the country code, the languages used and required, a [unique identifier](../../glossary/u.md#unique-identifier), begin and end dates of the calibration and its location.
   - Optional core data: further identifications, the receipt date and a reference to a previous report.
 - Items can carry identifiers issued by the customer; the same study used them to find the asset record on the user's side.
-- A German expert report fixes the fields that every machine-readable certificate of the ISO/IEC 17000 family must treat alike [DKD-E 0-2](../../sources/m/machine-readable-certificates-iso17000_krah_2024.md):
+- A German expert report fixes the fields that every [machine-readable](../../glossary/m.md#machine-readable) certificate of the ISO/IEC 17000 family must treat alike [DKD-E 0-2](../../sources/m/machine-readable-certificates-iso17000_krah_2024.md):
   - type of certificate, certificate number, name and address of the issuer and date of issue, each marked "shall" (cardinality 1);
   - revision number and number of the first certificate issued, each marked "should" (cardinality 0..1).
-  - The same core is meant for calibration and test reports, reference-material certificates, proficiency-test reports and product certificates.
+  - The same core is meant for calibration and [test reports](../../glossary/t.md#test-report), reference-material certificates, proficiency-test reports and product certificates.
 - Begin and end performance dates are mandatory in the temperature guide [DKD-E 5-3](../../sources/d/dcc-temperature-humidity-dkd-e-5-3_bunger_2026.md).
 - A pressure guide recommends a random [UUID](../../glossary/u.md#uuid) as the unique identifier, because a laboratory's certificate number is not globally unique [DKD-E 6-1](../../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md).
   More on identifiers is on [Identifiers for instruments, artefacts and documents](identifiers-for-instruments-and-documents.md).
 
 ## Measurement results
 
-- A result block in the pressure guide holds results, [influence conditions](../../glossary/i.md#influence-quantity), the calibration medium, methods used, measurement metadata and conformity [DKD-E 6-1](../../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md).
+- A result block in the pressure guide holds results, [influence conditions](../../glossary/i.md#influence-quantity), the calibration medium, methods used, measurement [metadata](../../glossary/m.md#metadata) and conformity [DKD-E 6-1](../../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md).
 - That guide asks each result to carry its own methods, software and equipment, so it stays complete when read alone, and accepts the duplication.
 - Results in the gauge-block guide are D-SI real values in metres with an [expanded uncertainty](../../glossary/s.md#standard-uncertainty), [coverage factor](../../glossary/c.md#coverage-factor) and coverage probability [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md).
 - Reference standards and their own certificates are listed as measuring equipment, which writes the [traceability chain](../../glossary/c.md#calibration-hierarchy) into the file.
@@ -79,14 +79,14 @@ A project note from 2019 set out the structure [Wiedenhöfer et al. 2019](../../
 - The [GEMIMEG tool](../../software/gemimeg-tool.md) is a graphical tool for creating and reading DCCs, recorded under EUPL-1.2; the web application it wraps is not in the public repository.
 - The PTB article in the Japanese journal describes an easy-to-use program for writing and reading DCCs, by its abstract [Krah & Schönhals 2023](../../sources/d/dcc-in-metrology-sice_krah_2023.md).
 - A status paper of the German GEMIMEG-II project, with the DCC at its centre, was blocked and not read [Engel 2023](../../sources/g/gemimeg-ii-metrology-digital_engel_2023.md).
-- An overview of the DCC for an end-to-end digital quality infrastructure was also blocked [Hackel et al. 2023](../../sources/d/dcc-end-to-end-quality-infrastructure_hackel_2023.md).
+- An overview of the DCC for an end-to-end digital [quality infrastructure](../../glossary/q.md#quality-infrastructure) was also blocked [Hackel et al. 2023](../../sources/d/dcc-end-to-end-quality-infrastructure_hackel_2023.md).
 - How certificates are generated, validated and revised is on [Generating, validating and revising certificates](certificate-generation-validation-and-revision.md).
 
 ## Gaps and open questions
 
 - The concept names withdrawal of certificates, but the schema has no means to mark a certificate as superseded; see [Accreditation in the trust chain](accreditation-in-the-trust-chain.md).
 - Whether the human-readable attachment and the machine-readable data agree is not checked by any source read.
-- The research found no DCC for a CT system, a CT reference object or a CT result.
+- The research found no DCC for a CT system, a CT [reference object](../../glossary/r.md#reference-object) or a CT result.
 - The project overviews (Hackel 2023, Engel 2023) and the PDF/A-3 container paper were not read.
 
 ## See also

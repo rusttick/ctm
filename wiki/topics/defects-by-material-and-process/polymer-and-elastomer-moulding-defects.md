@@ -2,7 +2,7 @@
 
 # Polymer and elastomer moulding defects
 
-Injection-moulded thermoplastics and moulded rubber have long shop-floor defect vocabularies, most of them named by how the defect looks on the part's surface.
+Injection-moulded thermoplastics and moulded rubber have long shop-floor [defect](../../glossary/d.md#defect) vocabularies, most of them named by how the defect looks on the part's surface.
 This page covers the Japanese, German and Russian sources that classify these defects, the one CT study of internal voids in mouldings, and the seal standards that set visual limits.
 
 ## In brief
@@ -12,7 +12,7 @@ This page covers the Japanese, German and Russian sources that classify these de
 - One study measured such voids in thick polyacetal mouldings by CT.
 - A German failure-analysis guideline splits processing defects of injection-moulded parts into visually observable and morphological phenomena.
 - Rubber moulding defects are grouped by appearance, by dimension and by rubber-to-metal bonding, each with suspected causes.
-- A Russian standard of 1980 is a dedicated defect vocabulary for moulded plastics; seal standards list visual imperfections.
+- A Russian standard of 1980 is a dedicated defect vocabulary for moulded plastics; seal standards list visual [imperfections](../../glossary/i.md#imperfection).
 
 ## Injection moulding of thermoplastics
 
@@ -26,9 +26,9 @@ This page covers the Japanese, German and Russian sources that classify these de
   - small voids from the melt can appear as bright white spots;
   - telling foreign matter from black specks needs infrared spectroscopy.
 - A resin maker's study measured internal shrinkage voids near mid-thickness of thick polyacetal (POM) mouldings by CT [Hamano et al. 2023](../../sources/v/void-generation-injection-molded-pom_hamano_2023.md):
-  - the voids come from volume shrinkage that packing does not compensate;
+  - the voids come from [volume shrinkage](../../glossary/v.md#volume-shrinkage) that packing does not compensate;
   - part geometry, gate position and moulding conditions were varied, to build a void-prediction method;
-  - voxel sizes were 90 µm for two specimen shapes and 25 µm for the third;
+  - [voxel sizes](../../glossary/v.md#voxel-size) were 90 µm for two specimen shapes and 25 µm for the third;
   - the authors state that the spread of CT has made such voids easy to find.
 - VDI 3822 Blatt 2.1.2:2024-06 is a failure-analysis guideline limited to defects from injection moulding [VDI 3822 Blatt 2.1.2](../../sources/v/vdi-3822-2-1-2-thermoplastic-processing-damage_vdi_2024.md):
   - it includes processing defects that cause failure only under critical service conditions;
@@ -84,8 +84,8 @@ This page covers the Japanese, German and Russian sources that classify these de
 
 ## Sources
 
-- [GBT other process defect standards](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
-- [GOST defect terminology series](../../sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн
+- [Chinese defect standards for other processes (series)](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
+- [GOST defect terminology standards (series)](../../sources/g/gost-defect-terminology-series_gost.md) — Series entry of Russian/interstate defect standards (from search snippets; texts not read): ГОСТ 21014-2022 Металлопродукция из стали и сплавов. Дефекты поверхн
 - [Hamano et al. 2023](../../sources/v/void-generation-injection-molded-pom_hamano_2023.md) — 射出成形品のボイド生成メカニズムの解明 (Study of Void Generation in Injection Molded Products)
 - [Kato 2024](../../sources/i/injection-molding-defects-introduction_kato_2024.md) — プラスチック射出成形における成形不良／総論 (Molding Defects in Plastic Injection Molding / Introduction)
 - [Mizumoto 2009](../../sources/r/rubber-mould-forming-troubles_mizumoto_2009.md) — Troubles and Measures in the Rubber Moulding

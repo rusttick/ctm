@@ -19,7 +19,7 @@ NATO AQAP-2110 Edition D Version 1 (2016-06) NATO Quality Assurance Requirements
   No first-article clause in the text: the FAI-relevant hooks are notification of the GQAR/acquirer about subcontracts involving critical items, significant work, design or immature technology,
   and about rejected, reworked or repaired risk items (clause mapped to ISO 9001 8.4); production-control instructions down to material/part/component/subsystem level and
   workmanship criteria via written standards, representative samples or illustrations (8.5.1); mandatory traceability where failure could cause loss of equipment, performance or life (8.5.2).
-- **Governs:** supplier QMS requirements in NATO defence contracts; first-article requirements, where used, come from the contract (cf. [Far subpart 9 3 first article (2026)](../f/far-subpart-9-3-first-article_gsa_2026.md), [Defense Logistics Agency 2024](../d/dlad-subpart-9-3-first-article_dla_2024.md)).
+- **Governs:** supplier QMS requirements in NATO defence contracts; first-article requirements, where used, come from the contract (cf. [FAR Subpart 9.3](../f/far-subpart-9-3-first-article_gsa_2026.md), [Defense Logistics Agency 2024](../d/dlad-subpart-9-3-first-article_dla_2024.md)).
 - **Related:** ISO 9001:2015; AQAP-2110-SRD.1 (guidance) and SRD.3 (application within an AS9100 QMS) — Bundeswehr-hosted copies returned HTTP 404; AQAP-2210 (software); EN 9100.
 - **Source of information:** https://oos-data.army.cz/cos/cos/051672.pdf); edition data from search results (dinmedia, difesa.it, bundeswehr.de)
 - **Purchase:** free from the Czech issuer; NATO original via NSO (not checked).

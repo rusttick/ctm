@@ -7,19 +7,19 @@ They decide what a stated CT accuracy means and what evidence a measurement resu
 
 ## In brief
 
-- A CT system that measures dimensions is tested like a coordinate measuring machine: calibrated spheres for [probing errors](../../glossary/p.md#probing-error) and calibrated lengths for [length errors](../../glossary/l.md#length-measurement-error), each against a [maximum permissible error](../../glossary/m.md#maximum-permissible-error).
+- A CT system that measures dimensions is tested like a [coordinate measuring machine](../../glossary/c.md#coordinate-measuring-machine): calibrated spheres for [probing errors](../../glossary/p.md#probing-error) and calibrated lengths for [length errors](../../glossary/l.md#length-measurement-error), each against a [maximum permissible error](../../glossary/m.md#maximum-permissible-error).
 - No ISO part for CT measuring systems is published: the draft ISO/DIS 10360-11 was deleted in 2022, and German, American and Japanese documents with different test layouts are used side by side.
 - Simulations show where test spheres must sit to reveal geometry errors; studies on real systems show that the surface threshold and the protocol can decide whether a system passes.
-- German guidelines give the route to [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty) with calibrated workpieces and set qualification tests before simulation may replace them.
+- German guidelines give the route to [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty) with [calibrated workpieces](../../glossary/c.md#calibrated-workpiece) and set [qualification tests](../../glossary/q.md#qualification-test) before simulation may replace them.
 - On the NDT side, the ISO 15708 series, ASTM practices and Chinese standards cover CT operation, image quality and system qualification; detail-detection measures are being standardised now.
 - A few CT [interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison) were run; most primary reports could not be read.
-- Accreditation rests on ISO/IEC 17025 and on proficiency-testing policies; no accredited CT proficiency-testing scheme was found, and only Japanese and Chinese sources describe CT within accreditation.
+- [Accreditation](../../glossary/a.md#accreditation) rests on ISO/IEC 17025 and on proficiency-testing policies; no accredited CT proficiency-testing scheme was found, and only Japanese and Chinese sources describe CT within accreditation.
 - Many standards were read only as previews, and ASTM and joint ISO/ASTM documents are held by designation, title and edition only.
 
 ## Pages
 
 - [Acceptance and reverification test documents for CT](ct-acceptance-test-documents.md) — ISO/DIS 10360-11, VDI/VDE 2630-1.3, ASME B89.4.23, JIS B 7440-11 and the symbol grammar of ISO 10360-102.
-- [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md) — characteristics, test lengths, MPE forms and test value uncertainty side by side.
+- [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md) — characteristics, test lengths, MPE forms and [test value uncertainty](../../glossary/t.md#test-value-uncertainty) side by side.
 - [Test positions and sensitivity to geometry errors](ct-test-positions-and-geometry-errors.md) — the NIST sensitivity studies and the 66 % versus 85 % question.
 - [Operator choices in CT performance tests](operator-choices-in-ct-verification.md) — threshold, protocol and prior knowledge in performance tests.
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md) — the ISO 10360-11 history, planned ISO 15708-5, ASTM and ISO/ASTM drafts.
@@ -27,28 +27,28 @@ They decide what a stated CT accuracy means and what evidence a measurement resu
 - [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md) — VDI/VDE 2630-2.1 to 2.3 and national CT uncertainty studies.
 - [CT vocabulary standards](ct-vocabulary-standards.md) — ISO 15708-1, VDI/VDE 2630-1.1, JIS B 7442, and words with several meanings.
 - [NDT standards for CT systems](ndt-ct-standards.md) — ISO 15708, EN 16016, the ASTM designations and the Chinese GB/T and GJB standards.
-- [Image quality and resolution verification](ct-image-quality-verification.md) — MTF, CDF, CDD, detail detection sensitivity, line pairs, density resolution.
+- [Image quality and resolution verification](ct-image-quality-verification.md) — MTF, CDF, CDD, detail detection sensitivity, line pairs, [density resolution](../../glossary/d.md#density-resolution).
 - [CT interlaboratory comparisons](ct-interlaboratory-comparisons.md) — CT Audit, a French comparison, an additive round robin and what was not read.
-- [Proficiency testing and the scoring of comparisons](proficiency-testing-and-scoring.md) — ISO/IEC 17043, ISO 13528, scores, small comparisons and key comparisons.
+- [Proficiency testing and the scoring of comparisons](proficiency-testing-and-scoring.md) — ISO/IEC 17043, ISO 13528, scores, small comparisons and [key comparisons](../../glossary/k.md#key-comparison).
 - [Accreditation of CT laboratories](accreditation-of-ct-laboratories.md) — ISO/IEC 17025, ILAC and EA policy, inspection bodies, Japan and China.
 - [CT standards for additive manufacturing](additive-manufacturing-ct-standards.md) — ASTM and ISO/ASTM documents and coupon protocols for additive parts.
 - [National CT standards and practice](national-ct-standards.md) — country by country, including what was not found.
 
 ## How this bears on the pipeline
 
-- [stage R (calibration and verification workflows)](../../stages/R-calibration-and-verification.md) — acceptance, reverification and interim tests, reference objects and comparisons are the verification workflows of the pipeline.
+- [stage R (calibration and verification workflows)](../../stages/R-calibration-and-verification.md) — acceptance, reverification and interim tests, [reference objects](../../glossary/r.md#reference-object) and comparisons are the verification workflows of the pipeline.
 - [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — task-specific uncertainty with calibrated workpieces or qualified simulation; test value uncertainty of verification tests.
 - [stage P (data quality and limits)](../../stages/P-data-quality.md) — image-quality measures (MTF, CDF, CDD, detail detection sensitivity) as indicators of data quality.
 - [stage F (noise and resolution)](../../stages/F-noise-and-resolution.md) — resolution test methods: edges, discs, line pairs and 3D line-pair objects.
-- [stage I (surface determination)](../../stages/I-surface-determination.md) — the threshold can turn a passed acceptance test into a failed one; probing size and form tests are sensitive to it.
-- [stage A (scan planning)](../../stages/A-scan-planning.md) — the ISO draft rates a maximum penetration length per material class together with tube voltage, power, prefilter and exposure time.
+- [stage I (surface determination)](../../stages/I-surface-determination.md) — the threshold can turn a passed [acceptance test](../../glossary/a.md#acceptance-test) into a failed one; probing size and form tests are sensitive to it.
+- [stage A (scan planning)](../../stages/A-scan-planning.md) — the ISO draft rates a maximum [penetration length](../../glossary/p.md#penetration-length) per [material class](../../glossary/m.md#material-class) together with [tube voltage](../../glossary/t.md#tube-voltage), power, [prefilter](../../glossary/p.md#prefilter) and [exposure time](../../glossary/e.md#exposure-time).
 - [stage C (geometry calibration)](../../stages/C-geometry-calibration.md) — the test-position studies tie each geometry error to the test lengths that reveal it.
-- [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — detail-detection measures, ISO 15708-4 qualification of defect testing and additive-specific CT documents.
+- [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — detail-detection measures, ISO 15708-4 qualification of [defect](../../glossary/d.md#defect) testing and additive-specific CT documents.
 
 ## Open questions across the subject
 
 - Which document a CT acceptance test should cite while no ISO part is published.
-- How results with prior-knowledge qualifiers (PreK, CAD) relate to CAD-based surface determination in a pipeline.
+- How results with prior-knowledge qualifiers (PreK, CAD) relate to CAD-based [surface determination](../../glossary/s.md#surface-determination) in a pipeline.
 - How z, ζ and E_n scores behave for CT comparisons when participants' task-specific uncertainties are poorly known.
 - Whether an MPE linear in length remains valid up to 85 % of the volume diagonal.
 - How operator choices (threshold, fit, filter, protocol) can be separated from system performance in acceptance tests and comparisons.

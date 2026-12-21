@@ -8,8 +8,8 @@ A CT measurement can only be judged against such a specification once it is clea
 ## In brief
 
 - Two international systems dominate: ISO GPS, more than 100 narrow standards built on an operator model, and ASME Y14.5 with its mathematical companion Y14.5.1.
-- They share most symbols but differ in defaults: ISO's [independency principle](../../glossary/i.md#independency-principle) against ASME's [Rule #1](../../glossary/e.md#envelope-requirement); identical callouts can define different measurands.
-- Datums, sizes, general tolerances, patterns and surface texture each have their own standards, most of them revised in the last decade and nearly all paywalled.
+- They share most symbols but differ in defaults: ISO's [independency principle](../../glossary/i.md#independency-principle) against ASME's [Rule #1](../../glossary/e.md#envelope-requirement); identical callouts can define different [measurands](../../glossary/m.md#measurand).
+- Datums, sizes, [general tolerances](../../glossary/g.md#general-tolerance), patterns and surface texture each have their own standards, most of them revised in the last decade and nearly all paywalled.
 - ISO GPS leaves several things open: the default filter, partitioning, and for most zone tolerances how one measured value is derived.
 - Castings, mouldings, weldments, composites, extrusions and additive parts often follow process-specific standards, some not consistent with GPS.
 - Old drawings follow superseded editions: earlier ASME editions, older ISO 1101, and German, Soviet, Polish, Czechoslovak and French standards with other defaults.
@@ -18,14 +18,14 @@ A CT measurement can only be judged against such a specification once it is clea
 ## Pages
 
 - [The ISO GPS system and its concepts](gps-system-and-concepts.md) — the GPS committee and matrix, the fundamental principles, the operator model, features and characteristics.
-- [ASME Y14.5 and the American standards line](asme-y14-5-system.md) — ASME Y14.5-2018, its defaults, the mathematical definition Y14.5.1, gauging philosophy and composite tolerances.
+- [ASME Y14.5 and the American standards line](asme-y14-5-system.md) — ASME Y14.5-2018, its defaults, the mathematical definition Y14.5.1, gauging philosophy and [composite tolerances](../../glossary/c.md#composite-tolerance).
 - [Differences between ISO GPS and ASME Y14.5](iso-asme-differences.md) — term pairs, default rules, differences in meaning, and mapping one system onto the other.
-- [Geometrical tolerances and their modifiers](geometrical-tolerances-and-modifiers.md) — ISO 1101, profiles, patterns and combined zones, material requirements, non-rigid parts, cones and edges.
+- [Geometrical tolerances and their modifiers](geometrical-tolerances-and-modifiers.md) — ISO 1101, profiles, patterns and [combined zones](../../glossary/c.md#combined-zone), material requirements, [non-rigid parts](../../glossary/n.md#non-rigid-part), cones and edges.
 - [Datums and datum systems](datums-and-datum-systems.md) — ISO 5459, ASME datum frames, how the fit changes the frame, data models and national indication rules.
 - [Size tolerances and the envelope question](size-tolerancing-and-envelope.md) — kinds of size, envelope against independency, ± on non-sizes, size terminology, local size questioned.
 - [General tolerances](general-tolerances.md) — ISO 22081, the ISO 2768 succession, German values and 3D models, legacy and process-specific tables.
-- [Statistical and population tolerancing](statistical-tolerancing.md) — population specifications, ASME statistical tolerancing, statistical size and rank-order zones.
-- [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md) — interpretation and representation models, early theories, GeoSpelling, ontologies and proposed alternative languages.
+- [Statistical and population tolerancing](statistical-tolerancing.md) — population specifications, ASME [statistical tolerancing](../../glossary/s.md#statistical-tolerancing), statistical size and rank-order zones.
+- [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md) — interpretation and representation models, early theories, [GeoSpelling](../../glossary/g.md#geospelling), ontologies and proposed alternative languages.
 - [The measurand and verification of tolerances](tolerance-measurand-and-verification.md) — operators, deriving one value from a zone, open defaults, GPS uncertainty terms, verification standards.
 - [Surface texture indications](surface-texture-indications.md) — ISO 21920 profile and ISO 25178 areal indications, acceptance rules, functional specification.
 - [Tolerancing specific to manufacturing processes](process-specific-tolerancing.md) — castings, mouldings, welded structures, composites, extrusion product standards and additive lattices.
@@ -37,10 +37,10 @@ A CT measurement can only be judged against such a specification once it is clea
 
 - [stage N (dimensional evaluation)](../../stages/N-dimensional-evaluation.md) — the main consumer: every callout evaluated on CT data needs its measurand, defaults, filter and fitting rule fixed by the governing standard and edition.
   - [Fitting geometric elements](../../stages/fitting-geometric-elements.md) — the association criteria the standards name.
-  - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md) — tolerance zones turned into values and verdicts.
+  - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md) — [tolerance zones](../../glossary/t.md#tolerance-zone) turned into values and verdicts.
   - [ISO 16610 profile and surface filters](../../stages/iso-16610-filters.md) — the filters ISO GPS does not set by default.
-- [stage L (registration)](../../stages/L-registration.md) — datums and datum reference frames; the ASME constrained least-squares default and other fitting choices ([Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)).
-- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — specification and method uncertainty, and the definitional uncertainty of an ill-defined measurand, join the measurement uncertainty.
+- [stage L (registration)](../../stages/L-registration.md) — datums and [datum reference frames](../../glossary/d.md#datum-reference-frame); the ASME constrained least-squares default and other fitting choices ([Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)).
+- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — specification and [method uncertainty](../../glossary/m.md#method-uncertainty), and the [definitional uncertainty](../../glossary/d.md#definitional-uncertainty) of an ill-defined measurand, join the [measurement uncertainty](../../glossary/m.md#measurement-uncertainty).
 - [stage I (surface determination)](../../stages/I-surface-determination.md) — one proposal checks conformity on the voxel volume directly, without a surface; whether that can state conformity is open.
 - [stage S (results data model)](../../stages/S-results-data-model.md) — results are reported per tolerance; ASME has a reporting standard built on its actual values.
 

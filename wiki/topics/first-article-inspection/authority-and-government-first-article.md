@@ -9,7 +9,7 @@ Both sit beside the supplier's own first article inspection, and both let it be 
 
 - The US aviation authority's [conformity inspection](../../glossary/c.md#conformity-inspection) confirms that an article matches its approved design and that the facility can make it.
 - Conformity inspection shrinks to spot checks as parts of a manufacturer's quality system are provisionally approved.
-- For low-risk replacement parts, a supplier's first article inspection report may replace the authority's own inspection.
+- For low-risk replacement parts, a supplier's first article [inspection report](../../glossary/i.md#inspection-report) may replace the authority's own inspection.
 - US procurement makes [first article testing and approval](../../glossary/f.md#first-article-test) a contract gate ending in approval, conditional approval or disapproval.
 - The defence logistics supplement adds triggers, a lapse rule of 90 days, waivers and a report format; the defence supplement proper adds nothing.
 - Advance notice lets the government witness tests.
@@ -28,10 +28,10 @@ Both sit beside the supplier's own first article inspection, and both let it be 
   - the applicant's own [first article inspection](../../glossary/f.md#first-article-inspection) report then documents conformity to the approved design.
 - The order on production approval does not use the term "first article" [FAA Order 8120.22B](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md):
   - between type certification and the production certificate, the authority inspects incoming material, installations and finished products;
-  - each inspection is recorded on a conformity inspection record form;
+  - each inspection is recorded on a conformity [inspection record](../../glossary/i.md#inspection-record) form;
   - as parts of the quality system are provisionally approved, conformity inspection is reduced to spot checks;
   - for PMA the authority decides within 30 days whether to inspect, based on criticality, the applicant's history, complexity and supplier control;
-  - it verifies the manufacturing critical processes needed to reach the design characteristics;
+  - it verifies the manufacturing critical processes needed to reach the [design characteristics](../../glossary/d.md#design-characteristic);
   - an article's conformity may be inspected again when new articles are added or the manufacturer expands or relocates;
   - an application gives the drawing revision that baselines the design for later changes.
 - Russian civil aviation's customer-approved FAI act is on [National first article regimes](fai-national-regimes.md).
@@ -40,7 +40,7 @@ Both sit beside the supplier's own first article inspection, and both let it be 
 
 - The Federal Acquisition Regulation treats first article testing and approval as a contract gate [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md):
   - before requiring it, the contracting officer weighs cost and delivery, the risk of leaving it out, and cheaper alternatives;
-  - the solicitation states the characteristics the first article must meet, the tests, and the data in the test report;
+  - the solicitation states the characteristics the first article must meet, the tests, and the data in the [test report](../../glossary/t.md#test-report);
   - the decision is approval, conditional approval with required actions, or disapproval with reasons and retest at the contractor's cost.
 - Its contract clauses add [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md):
   - the contractor tests a stated number of units and notifies the government in advance so that tests can be witnessed;
@@ -56,7 +56,7 @@ Both sit beside the supplier's own first article inspection, and both let it be 
   - 14 days' notice before shipment; government-tested exhibits ship with the drawings used;
   - approved units are held at the production facility or kept by the government as a manufacturing standard;
   - a "proven source" has passed a first article test and meets the waiver criteria.
-- The report format is a 1997 data item for test and inspection reports, which includes first article acceptance tests [DI-NDTI-80809B](../../sources/t/test-inspection-report-did_dod_1997.md); its content is on [First article records and reports](fai-records-and-reports.md).
+- The report format is a 1997 data item for test and inspection reports, which includes first article [acceptance tests](../../glossary/a.md#acceptance-test) [DI-NDTI-80809B](../../sources/t/test-inspection-report-did_dod_1997.md); its content is on [First article records and reports](fai-records-and-reports.md).
 - The Defense Federal Acquisition Regulation Supplement leaves its first-article subpart "Reserved" [DFARS Part 209](../../sources/d/dfars-part-209-contractor-qualifications_dod_2026.md).
   - Its related gate is for aviation and ship critical safety items, whose failure could be catastrophic.
   - Such items may be bought, repaired or overhauled only from sources approved by the design control activity, which qualifies suppliers and products.
@@ -72,7 +72,7 @@ Both sit beside the supplier's own first article inspection, and both let it be 
 - The authority accepts supplier reports for low-risk or non-critical parts and reduces its own inspections as the quality system is approved [FAA Order 8110.119](../../sources/p/pma-streamlined-process_faa_2012.md) [FAA Order 8110.42D](../../sources/p/pma-procedures-order-8110-42d_faa_2014.md) [FAA Order 8120.22B](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md).
 - The 1976 transit guideline separates the producer's FAI from the buyer's FAI at higher assembly levels [Witkin 1976](../../sources/t/transit-vehicle-qa-program-guidelines_witkin_1976.md).
 - NASA separates supplier verification, acquirer surveillance and government contract QA, and "insight" from "oversight" [NPR 8735.2C](../../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md).
-- NATO contracts involve a government quality assurance representative, who must be told about subcontracts with critical items [NATO AQAP-2110](../../sources/a/aqap-2110-quality-design-development-production_nato_2016.md).
+- NATO contracts involve a [government quality assurance representative](../../glossary/g.md#government-quality-assurance-representative), who must be told about subcontracts with critical items [NATO AQAP-2110](../../sources/a/aqap-2110-quality-design-development-production_nato_2016.md).
 - Korean and Polish government bodies run the gate for first production items themselves; see [National first article regimes](fai-national-regimes.md).
 
 ## Gaps and open questions
@@ -92,7 +92,7 @@ Both sit beside the supplier's own first article inspection, and both let it be 
 
 - [Defense Logistics Agency 2024](../../sources/d/dlad-subpart-9-3-first-article_dla_2024.md) — Defense Logistics Acquisition Directive (DLAD), Subpart 9.3 — First Article Testing and Approval (change 2024-0906, effective 2024-09-06), incl
 - [Department of Defense 2026](../../sources/d/dfars-part-209-contractor-qualifications_dod_2026.md) — Defense Federal Acquisition Regulation Supplement (DFARS) Part 209 — Contractor Qualifications (acquisition.gov edition effective 2026-05-07)
-- [Far subpart 9 3 first article (2026)](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
+- [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) — US Federal Acquisition Regulation (48 CFR) Subpart 9.3 First Article Testing and Approval (9.301–9.308), with clauses 52.209-3 First Article Approval — Contract
 - [Ireland 2017](../../sources/a/alternative-ppap-weapon-systems-readiness_ireland_2017.md) — Selection of an Alternative Production Part Approval Process to Improve Weapon Systems Production Readiness
 - [Ismailov & Lewis 2024](../../sources/m/model-based-first-article-inspection_ndia_2024.md) — Strategic Standardization: Model-Based First Article Inspection
 - [NASA 2021a](../../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md) — NPR 8735.2C — Hardware Quality Assurance Program Requirements for Programs and Projects

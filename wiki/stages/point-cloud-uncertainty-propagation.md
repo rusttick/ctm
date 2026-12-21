@@ -3,7 +3,7 @@
 # Propagating uncertainty through point clouds and fitted features
 
 Analytical propagation computes the uncertainty of a result from the uncertainties of its inputs by formulas, instead of repeating the measurement.
-For coordinate measurements it starts from the [covariance](../glossary/c.md#covariance) of the measured points and carries it into fitted features and dimensions; the models found were built for coordinate measuring machines and would need a covariance for CT points as input.
+For coordinate measurements it starts from the [covariance](../glossary/c.md#covariance) of the measured points and carries it into fitted features and dimensions; the models found were built for [coordinate measuring machines](../glossary/c.md#coordinate-measuring-machine) and would need a covariance for CT points as input.
 
 ## In brief
 
@@ -15,9 +15,9 @@ For coordinate measurements it starts from the [covariance](../glossary/c.md#cov
 
 ## The law of propagation
 
-- The GUM writes a measurement model Y = f(X1, …, XN) and evaluates input uncertainties by [Type A evaluation](../glossary/t.md#type-a-evaluation) (statistics) or [Type B evaluation](../glossary/t.md#type-b-evaluation) (other information) [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md).
+- The GUM writes a [measurement model](../glossary/m.md#measurement-model) Y = f(X1, …, XN) and evaluates input uncertainties by [Type A evaluation](../glossary/t.md#type-a-evaluation) (statistics) or [Type B evaluation](../glossary/t.md#type-b-evaluation) (other information) [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md).
   - The law of propagation combines them by a first-order Taylor series, with covariances.
-  - The [expanded uncertainty](../glossary/s.md#standard-uncertainty) is the combined uncertainty times a [coverage factor](../glossary/c.md#coverage-factor) k, chosen from the effective degrees of freedom.
+  - The [expanded uncertainty](../glossary/s.md#standard-uncertainty) is the combined uncertainty times a [coverage factor](../glossary/c.md#coverage-factor) k, chosen from the [effective degrees of freedom](../glossary/e.md#effective-degrees-of-freedom).
   - Stated limits: it relies on linearisation and on a roughly normal output distribution.
 - Supplement 2 extends this to several outputs, with covariance matrices, sensitivity matrices and coverage regions [GUM Supplement 2 (JCGM 102)](../sources/g/gum-supplement2-multivariate_jcgm_2011.md).
   The record notes it fits cases where one measurement gives several correlated outputs, such as the parameters of a fitted feature.
@@ -25,7 +25,7 @@ For coordinate measurements it starts from the [covariance](../glossary/c.md#cov
 ## Covariance of a point cloud
 
 - The European project EUCoM wrote guidelines for two methods that give an uncertainty before any measurement is made [Forbes et al. 2022](../sources/e/eucom-d2-report_euramet_2022.md).
-  - Inputs come from the acceptance-test characteristics of the machine (length error, probing size and form errors).
+  - Inputs come from the acceptance-test characteristics of the machine (length error, probing size and [form errors](../glossary/f.md#form-error)).
   - Only the contents and introduction of this 207-page report were read.
 - Method B1 writes the uncertainty of m points as a 3m × 3m covariance matrix [EUCoM consortium 2022](../sources/e/eucom-final-publishable-report_euramet_2022.md).
   - It comes from a reduced model of geometry errors (scale and squareness), with a length scale that sets how strongly nearby points are correlated.
@@ -34,7 +34,7 @@ For coordinate measurements it starts from the [covariance](../glossary/c.md#cov
   - The errors are Gaussian processes with an amplitude and a length scale; the covariance follows directly, with no optimisation or Monte Carlo.
   - The resulting length uncertainty is compared with the length maximum permissible error.
   - It models plausible behaviour, not an error correction, and is approximate by design.
-- Method B2 reduces the point cloud to as many points as the feature has degrees of freedom, for example four for flatness, and solves closed-form equations [EUCoM consortium 2022](../sources/e/eucom-final-publishable-report_euramet_2022.md).
+- Method B2 reduces the point cloud to as many points as the feature has [degrees of freedom](../glossary/d.md#degrees-of-freedom), for example four for [flatness](../glossary/f.md#flatness), and solves closed-form equations [EUCoM consortium 2022](../sources/e/eucom-final-publishable-report_euramet_2022.md).
   Distance errors are bounded by the length maximum permissible error.
 
 ## From points to fitted features
@@ -54,14 +54,14 @@ For coordinate measurements it starts from the [covariance](../glossary/c.md#cov
 - These methods do not care where the points came from, once a point cloud and its covariance exist.
 - For CT the covariance would have to come from [surface determination](../glossary/s.md#surface-determination) and the stages before it; no open source gives it.
   A statistical point-cloud model that might transfer to CT was recorded but not read [Senin et al. 2021](../sources/s/statistical-point-cloud-uncertainty_senin_2021.md).
-- Data that enter as a mesh ([D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md)) have lost every grey-value contributor: surface determination, segmentation and noise.
+- Data that enter as a mesh ([D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md)) have lost every grey-value contributor: surface determination, [segmentation](../glossary/s.md#segmentation) and noise.
 - The uncertainty of the alignment before fitting is on [Uncertainty of a registration](registration-uncertainty.md); software and point count as contributors are on [Dimensional evaluation (stage N)](N-dimensional-evaluation.md).
 
 ## Open-source tools
 
 - [EUCoM open software](../software/eucom-open-software.md) (CC-BY-NC-3.0, a non-commercial licence): workbooks for method A, for B1 machine models with sensitivity matrices of plane and cylinder fits, and for B2.
   The error models are specific to coordinate measuring machines; the workbooks were not opened in the record.
-- [GTC](../software/gum-tree-calculator.md) (MIT): first-order GUM propagation with correlations, degrees of freedom and an uncertainty budget.
+- [GTC](../software/gum-tree-calculator.md) (MIT): first-order GUM propagation with [correlations](../glossary/c.md#correlation), degrees of freedom and an [uncertainty budget](../glossary/u.md#uncertainty-budget).
 - [uncertainties](../software/uncertainties.md) (BSD-3-Clause): first-order propagation through calculations with correlated variables, without a GUM budget.
 
 ## Gaps and open questions

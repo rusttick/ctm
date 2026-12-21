@@ -2,7 +2,7 @@
 
 # Engineering drawings as an input
 
-Many parts are still defined by 2D engineering drawings, which arrive as CAD-exported vector files, as raster images, or as scans of old paper.
+Many parts are still defined by 2D [engineering drawings](../../glossary/e.md#engineering-drawing), which arrive as CAD-exported vector files, as raster images, or as scans of old paper.
 The form of the drawing decides whether its dimensions and tolerances can be read directly as data or must first be recognised from an image.
 
 ## In brief
@@ -17,7 +17,7 @@ The form of the drawing decides whether its dimensions and tolerances can be rea
 
 ## Why drawings stay in use
 
-- A drawing-extraction paper states that drawings, not CAD models, usually remain the contractual and quality-control reference, because tolerances and applicable standards are added there [Scheibel et al. 2021](../../sources/d/dimension-requirements-drawings-qc_scheibel_2021.md).
+- A drawing-extraction paper states that drawings, not [CAD models](../../glossary/c.md#cad-model), usually remain the contractual and quality-control reference, because tolerances and applicable standards are added there [Scheibel et al. 2021](../../sources/d/dimension-requirements-drawings-qc_scheibel_2021.md).
   - It cites an estimate of 250 million drawings made a year (Henderson 2014), as the paper reports it.
 - A NIST report notes that 2D drawings still dominate as contract documents [Huang et al. 2016](../../sources/q/qif-end-to-end-demo-imts_huang_2016.md); survey and interview evidence is on [Model-based definition: concept and evidence](mbd-concept-and-adoption.md).
 - First article practice numbers each characteristic on the drawing with a balloon; see [ballooned drawing](../../glossary/b.md#ballooned-drawing) and [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
@@ -56,7 +56,7 @@ The form of the drawing decides whether its dimensions and tolerances can be rea
 - [DXF](../../glossary/d.md#dxf) is a plain-text sequence of group codes and values in sections (header, classes, tables, blocks, entities, objects, thumbnail) [Library of Congress 2026a](../../sources/d/dxf-format-description_loc_2024.md):
   - it carries mainly 2D drawings and limited 3D, with more than 60 object types, layers, blocks and viewports;
   - its specification is maintained by one CAD vendor and published since 1982; the Library of Congress calls it proprietary but openly documented;
-  - some object types are undocumented or partly documented; descriptive metadata is minimal; conversion from the vendor's native drawing format may lose data;
+  - some object types are undocumented or partly documented; descriptive [metadata](../../glossary/m.md#metadata) is minimal; conversion from the vendor's native drawing format may lose data;
   - the vendor's own reference is commercial documentation and was not used.
 - A preservation report states that DXF has no defined conformance levels, so tools support it partly, and that its specifications were insufficient for full implementation from release 13 on [Ball 2013](../../sources/p/preserving-cad_ball_2013.md).
 - 2D PDF drawings and the engineering profile PDF/E-1 are on [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md).
@@ -65,7 +65,7 @@ The form of the drawing decides whether its dimensions and tolerances can be rea
 
 ## What a drawing carries
 
-- A parsing study sorts the characteristic-bearing content of a drawing into nine classes: GD&T frames, general tolerances, dimensions, materials, notes, radii, surface roughness, threads and title blocks [Khan et al. 2025](../../sources/p/parsing-engineering-drawings-donut_khan_2025.md).
+- A parsing study sorts the characteristic-bearing content of a drawing into nine classes: GD&T frames, [general tolerances](../../glossary/g.md#general-tolerance), dimensions, materials, notes, radii, surface [roughness](../../glossary/r.md#roughness), threads and title blocks [Khan et al. 2025](../../sources/p/parsing-engineering-drawings-donut_khan_2025.md).
 - A drawing reader for quality control separates the [title block](../../glossary/t.md#title-block) and tables, the [feature control frames](../../glossary/t.md#tolerance-indicator), and the views with their dimensions [Villena Toro et al. 2023](../../sources/o/ocr-engineering-drawings-quality-control_villenatoro_2023.md).
   - It must also tell assembly drawings from production drawings and ignore reference information.
 - Drawing references to standards (for example the general-tolerance standard) sit in the title block and notes [Scheibel et al. 2021](../../sources/d/dimension-requirements-drawings-qc_scheibel_2021.md).

@@ -7,8 +7,8 @@ NIST built a public test system for this, and its results, together with smaller
 
 ## In brief
 
-- A NIST project built test cases, test CAD models and verification and validation results for PMI under ASME Y14.5 and Y14.41.
-- Verification compares a CAD model with the test-case drawing; validation compares a derivative file (STEP, JT, 3D PDF) with the native model.
+- A NIST project built test cases, test [CAD models](../../glossary/c.md#cad-model) and verification and validation results for PMI under ASME Y14.5 and Y14.41.
+- Verification compares a CAD model with the test-case drawing; validation compares a derivative file (STEP, JT, [3D PDF](../../glossary/0-9.md#3d-pdf)) with the native model.
 - In 2014 releases, two CAD systems represented more than 90 % of PMI elements and two about 80 %.
 - Hole dimensions and datum targets were frequent error sources.
 - In a 2013 translation test, no derivative file was free of significant differences; STEP kept 76 % of annotations semantically unchanged.
@@ -19,7 +19,7 @@ NIST built a public test system for this, and its results, together with smaller
 
 - The NIST project defines five combined test cases (CTC) and six fully-toleranced test cases (FTC) on discrete-part geometry [Lipman & Filliben 2017](../../sources/p/pmi-cad-models-verification-guide_lipman_2017.md).
   - A CTC is a collection of PMI constructs, not a complete specification; in an FTC every feature is controlled.
-  - Per test case, the guide tabulates the counts of each tolerance type, dimension type, datum, datum target, zone characteristic and modifier.
+  - Per test case, the guide tabulates the counts of each tolerance type, dimension type, datum, datum target, zone characteristic and [modifier](../../glossary/m.md#modifier).
   - The [test models](../../glossary/p.md#pmi-test-case) are public, and the AP242 practice also lists simplified test cases (STC) [CAx Implementor Forum 2024](../../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md).
 - The 11 test cases hold 421 GD&T characteristics in all [Lipman & Filliben 2020](../../sources/t/testing-gdt-implementations-cad_lipman_2020.md).
 - The guide separates verification (CAD model against the test-case drawing) from validation (derivative STEP, JT or 3D PDF file against the native model).
@@ -27,7 +27,7 @@ NIST built a public test system for this, and its results, together with smaller
 - The strategy behind the system [Frechette et al. 2013](../../sources/g/gdt-conformance-testing-strategy_frechette_2013.md):
   - atomic test cases derived from formalised requirements of ASME Y14.41-2003, with Y14.5-2009 and Y14.6-2001;
   - five concept categories: directly toleranced dimensions and symbols, basic and reference dimensions, geometric tolerances, datum features and targets, and dimensioning constructs;
-  - three steps: build the construct in the system under test, check a native round trip for presentation, and export to a neutral format and compare its representation with a validated reference, or query it through an API.
+  - three steps: build the construct in the system under test, check a native round trip for presentation, and export to a [neutral format](../../glossary/n.md#neutral-format) and compare its representation with a validated reference, or query it through an API.
 - The same paper states limits of [conformance testing](../../glossary/c.md#conformance-testing):
   - testing can only show non-conformance, not prove conformance;
   - no uniform set of requirements existed to test software against ISO 1101 and ISO TC 213, or against ASME Y14.5;
@@ -56,16 +56,16 @@ NIST built a public test system for this, and its results, together with smaller
   - Each PMI element was classed as removed, added or changed, separately for representation and presentation.
   - Share of annotations unchanged, representation / presentation: STEP 76 % / 39 %, PDF 48 % / 66 %, JT 52 % / 57 % (JT with about 50 % extraneous data).
   - Coordinate systems: JT 83 % / 33 %, STEP 45 % / 45 %, PDF 25 % / 25 %.
-  - Product geometry was near 100 % in representation in all formats; saved views in presentation: PDF 92 %, JT 58 %, STEP 18 %.
+  - Product geometry was near 100 % in representation in all formats; [saved views](../../glossary/s.md#saved-view) in presentation: PDF 92 %, JT 58 %, STEP 18 %.
   - Every translated model had both representation and presentation issues; the authors attribute the differences to translator maturity rather than format capability.
   - Conditions: CAD versions of early 2013, partly pre-release translators, one test case to ASME Y14.5-1994 and Y14.41-2003.
 - A Czech bachelor's thesis exported a bracket with ISO GPS annotations to STEP AP242 and imported it into one optical-inspection program [Ronďoš 2023](../../sources/d/drawingless-documentation-engineering_rondos_2023.md):
-  - of the PMI created (notes and roughness excluded), 47 % transferred and was evaluated, 13 % transferred but could not be evaluated, 40 % transferred only partly;
-  - flatness, parallelism, perpendicularity and cylindricity tolerances arrived with their values;
+  - of the PMI created (notes and [roughness](../../glossary/r.md#roughness) excluded), 47 % transferred and was evaluated, 13 % transferred but could not be evaluated, 40 % transferred only partly;
+  - [flatness](../../glossary/f.md#flatness), parallelism, perpendicularity and [cylindricity](../../glossary/c.md#cylindricity) tolerances arrived with their values;
   - symmetry tolerances arrived but could not be evaluated, because the program did not build the median planes;
   - sizes toleranced by ISO tolerance classes (H16, JS13, H12) arrived as nominal values only;
   - two of four sizes with limit deviations arrived as two-point distances instead of face-to-face sizes;
-  - the offset of a position tolerance zone ([UZ](../../glossary/u.md#unequally-disposed-zone)) was lost; notes and roughness arrived as untyped placeholders;
+  - the offset of a [position tolerance](../../glossary/p.md#position-tolerance) zone ([UZ](../../glossary/u.md#unequally-disposed-zone)) was lost; notes and roughness arrived as untyped placeholders;
   - limits: one part, one CAD system, one receiving program.
 - A robotics paper states that most CAD systems tested by NIST lost semantics on AP242 export and needed third-party converters [Mohammed et al. 2024](../../sources/s/semantic-gdt-step-ap242-robotic_mohammed_2023.md).
 - A Chinese group parses STEP files to unify PMI structures and rebuild PMI in a receiving system, and reports high accuracy among three CAD systems [Qiao et al. 2023](../../sources/p/pmi-analysis-step-information-flow_qiao_2023.md).

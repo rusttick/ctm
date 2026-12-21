@@ -3,7 +3,7 @@
 # Measuring and recording results in first article inspection
 
 First article rules say how each result is written down, as a measured value or as a pass or fail, and what the measuring method must be able to do.
-This is where first article inspection meets [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) and automated or volumetric inspection such as CT.
+This is where [first article inspection](../../glossary/f.md#first-article-inspection) meets [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) and automated or volumetric inspection such as CT.
 
 ## In brief
 
@@ -30,7 +30,7 @@ This is where first article inspection meets [measurement uncertainty](../../glo
   - a visual check against standard photographs cites the photograph number;
   - tooling or NC programs used as the inspection medium are identified by tool number.
 - One prime rejects reports with "OK" in place of values, or with a visual check used for a dimension [Lockheed Martin Missiles and Fire Control 2026](../../sources/m/mfc-quality-fai-guidebook_lockheed_2024.md).
-- An automotive case classifies each critical characteristic by control type (variables or attributes), inspection method and instrument [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md).
+- An automotive case classifies each [critical characteristic](../../glossary/c.md#critical-characteristic) by control type (variables or attributes), inspection method and instrument [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md).
 
 ## Repeated features
 
@@ -42,7 +42,7 @@ This is where first article inspection meets [measurement uncertainty](../../glo
 
 - Results of automated inspection may be referenced as pass or fail and attached, only if [9102 forms (IAQG 2020)](../../sources/a/as9102-forms_iaqg_2020.md) [Rusu et al. 2019](../../sources/f/fai-in-production-activity_rusu_2019.md):
   - characteristic numbers are clearly linked and results traceable to them;
-  - results are directly comparable to the design characteristic.
+  - results are directly comparable to the [design characteristic](../../glossary/d.md#design-characteristic).
 - The form instructions state that [CMM](../../glossary/c.md#coordinate-measuring-machine) data alone is not acceptable for a [position tolerance](../../glossary/p.md#position-tolerance); the actual positional value must be shown [9102 forms (IAQG 2020)](../../sources/a/as9102-forms_iaqg_2020.md).
 - One prime requires CMM reports for model-defined parts to show the points inspected, the tolerances and the actual values [Textron Systems 2018](../../sources/s/supplier-fai-instruction-qa-sp52_textron_2018.md).
 
@@ -59,7 +59,7 @@ This is where first article inspection meets [measurement uncertainty](../../glo
   - No source reconciles this rule with the accuracy-ratio wording.
 - [Measurement system analysis](../../glossary/m.md#measurement-system-analysis) (MSA) is a production part approval element [Hermans & Liu 2013](../../sources/n/new-product-development-ppap-approach_hermans_2013.md) and part of managing [key characteristics](../../glossary/c.md#characteristic) [EN 9103:2023](../../sources/e/en-9103-key-characteristics-variation_asdstan_2023.md).
 - An automotive case reports a gauge study on stamped busbars [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md):
-  - %GRR 8.5 % (repeatability 5.1 %, reproducibility 3.4 %) and 6 distinct categories;
+  - %GRR 8.5 % ([repeatability](../../glossary/r.md#repeatability) 5.1 %, [reproducibility](../../glossary/r.md#reproducibility) 3.4 %) and 6 distinct categories;
   - judged against the criteria below 10 % and at least 5 categories.
 - An in-house approval study ran MSA on hand gauges with 1/20 mm resolution and on automated in-line measuring machines, plus annual gauge checks [Cappello 2023](../../sources/i/internal-ppap-e-axle-gears_cappello_2023.md).
 - A medical validation measured with a calibrated 150 mm digital caliper of 0.02 mm accuracy and 0.01 mm resolution [Guerra 2020](../../sources/i/injection-moulding-validation-heart-valve-packaging_guerra_2020.md).
@@ -81,7 +81,7 @@ This is where first article inspection meets [measurement uncertainty](../../glo
 - They are verified during the process or destructively [SJAC 9102C draft](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md); the order of inspection is planned for them [Rusu et al. 2019](../../sources/f/fai-in-production-activity_rusu_2019.md).
 - Space: [mandatory inspection points](../../glossary/m.md#mandatory-inspection-point) are set where a feature becomes inaccessible or the next step is irreversible [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md).
 - Nuclear: source verification with hold points where characteristics cannot be checked on the finished item [NRC IP 43004](../../sources/i/ip-43004-commercial-grade-dedication_nrc_2023.md).
-- US transit: source inspection at the highest assembly level where essential characteristics can still be reached [Witkin 1976](../../sources/t/transit-vehicle-qa-program-guidelines_witkin_1976.md).
+- US transit: [source inspection](../../glossary/s.md#source-inspection) at the highest assembly level where essential characteristics can still be reached [Witkin 1976](../../sources/t/transit-vehicle-qa-program-guidelines_witkin_1976.md).
 
 ## Volumetric and scanning methods
 

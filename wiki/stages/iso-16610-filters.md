@@ -17,7 +17,7 @@ In this wiki "filtering" has three other meanings as well, each handled at a dif
 
 - [stage D (reconstruction)](D-reconstruction.md): the reconstruction filter, for example in [filtered back-projection](../glossary/f.md#filtered-back-projection).
 - [stage F (noise and resolution)](F-noise-and-resolution.md): [denoising](../glossary/d.md#denoising) of the volume.
-- [stage K (surface representation)](K-surface-representation.md): [outlier](../glossary/o.md#outlier) removal from point clouds and meshes.
+- [stage K (surface representation)](K-surface-representation.md): [outlier](../glossary/o.md#outlier) removal from [point clouds](../glossary/p.md#point-cloud) and meshes.
 - Stage N (this page): the ISO 16610 profile and surface filters.
 
 ## The filter family
@@ -52,13 +52,13 @@ In this wiki "filtering" has three other meanings as well, each handled at a dif
   - Areal texture from CT of additively made parts with ISO 25178-3 filtering (Townsend et al. 2017).
   - Gaussian regression filters (Seewig; Brinkmann), spline and morphological filter papers, ISO 16610-71 and ISO 25178-3.
 - ISO 1101 states that the default filter for geometrical tolerances is not yet defined in GPS standards [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md).
-- No default roundness filter or probe-tip size is defined either, and no read source answers the question.
+- No default [roundness](../glossary/r.md#roundness) filter or probe-tip size is defined either, and no read source answers the question.
 
 ## Open-source tools
 
 - [surfalize](../software/surfalize.md) (GPL-3.0) offers Gaussian low-, high- and band-pass filters with cut-offs in micrometres and the field parameters of ISO 25178-2.
   - It works on areal height maps from optical or stylus instruments, not on CT surfaces; ISO 16610 profile filters are not named in the lines read.
-- No open implementation of the ISO 16610 profile filters (Gaussian, robust Gaussian, spline, morphological) for roundness or straightness profiles was found.
+- No open implementation of the ISO 16610 profile filters (Gaussian, robust Gaussian, spline, morphological) for roundness or [straightness](../glossary/s.md#straightness) profiles was found.
 - Gwyddion, a program for areal surface analysis (GPL), was named but not checked.
 
 ## Gaps and open questions

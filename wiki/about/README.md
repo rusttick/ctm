@@ -11,7 +11,7 @@ These pages explain how the research was done, how far it got, where the record 
 - Every statement of fact is meant to lead, through a citation, to the source entry it rests on; every article names the record files it was built from.
 - It adds no research, analysis or design, and it does not rank, recommend or choose; that is left to a later phase.
 - It is not a textbook: where the record names a method without describing it, the wiki says so instead of supplying a description.
-- It leaves out what the research rules leave out: patents, commercial software documentation and the inner workings of commercial products.
+- It leaves out what the research rules leave out; [How the research was done](research-method.md) lists those classes of material.
 
 ## Pages
 

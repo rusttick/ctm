@@ -7,7 +7,7 @@
 - [du Plessis et al. 2019](lab-xct-metal-am-round-robin_duplessis_2019.md) — Laboratory X-ray tomography for metal additive manufacturing: round robin test
 - [Su et al. 2019](lattice-dimension-traceable-holeplate_su_2019.md) — 基于轮廓特征的点阵尺寸可溯源测量 [Traceable dimensional measurement of lattice structures based on contour features]
 - [Pramanik et al. 2025](learned-iterative-reconstruction-industrial-cone-beam_pramanik_2025.md) — A fast, scalable, and robust deep learning-based iterative reconstruction framework for accelerated industrial cone-beam X-ray computed tomography
-- [Least squares best fit geometric elements (1989)](least-squares-best-fit-geometric-elements_forbes_1989.md) — Forbes, A.B. (1991, revised ed. of the April 1989 report). Least-squares best-fit geometric elements. NPL Report DITC 140/89 (Crown copyright; ISSN 02
+- [Forbes 1991](least-squares-best-fit-geometric-elements_forbes_1989.md) — Forbes, A.B. (1991, revised ed. of the April 1989 report). Least-squares best-fit geometric elements. NPL Report DITC 140/89 (Crown copyright; ISSN 02
 - [EA 2021](level-frequency-pt-participation_ea_2021.md) — EA-4/18 G:2021 Guidance on the level and frequency of proficiency testing participation
 - [Dietrich et al. 2025](levels-binary-equivalence_dietrich_2025.md) — Levels of Binary Equivalence for the Comparison of Binaries from Alternative Builds
 - [NDSA Levels of Preservation Revisions… 2019](levels-digital-preservation-matrix_ndsa_2019.md) — Levels of Digital Preservation Matrix V2.0 (October 2019), with Implementation Guide and Working Definitions
@@ -24,7 +24,7 @@
 - [Library of Congress 2026b](loc-step-file-format-description_loc.md) — STEP-file, ISO 10303-21 (format description fdd000448, last significant update 2026-07-30, draft status preliminary)
 - [Baranowski et al. 2020](local-fibre-orientation-roi-ct_baranowski_2020.md) — Local Fiber Orientation from X-ray Region-of-Interest Computed Tomography of large Fiber Reinforced Composite Components
 - [Fleßner et al. 2014a](local-quality-value-surface-points-ct_flessner_2014.md) — Evaluating and visualizing the quality of surface points determined from computed tomography volume data
-- [徐旭松 Xu et al. 2017](local-size-functional-tolerancing-asme-iso_xu_2017.md) — 局部尺寸在功能公差设计中的应用和替代标注研究
+- [Xu et al. 2017](local-size-functional-tolerancing-asme-iso_xu_2017.md) — 局部尺寸在功能公差设计中的应用和替代标注研究
 - [Takahashi 2011](long-term-stability-glass-ceramic-scales_takahashi_2011.md) — Measurement of long-term dimensional stability of glass ceramics using a high-precision line scale calibration system
 - [Sanches 2001](lossless-compression-ct-projections-wavelet_sanches_2001.md) — Compressão sem perdas de projeções de tomografia computadorizada usando a transformada Wavelet [Lossless compression of computed tomography projection
 - [EN 9300b](lotar-en9300-series_asd_2026.md) — EN 9300 — series, Aerospace series — LOTAR — LOng Term Archiving and Retrieval of digital technical product documentation such as 3D, CAD and PDM data

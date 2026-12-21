@@ -7,11 +7,11 @@ Each group names the stage pages whose "Gaps and open questions" section gives t
 
 ## In brief
 
-- On the projection side, [detector lag](../glossary/d.md#detector-lag), [bad pixels](../glossary/b.md#bad-pixel), [drift](../glossary/t.md#thermal-drift) and [focal-spot](../glossary/f.md#focal-spot) movement are thinly covered, and no tomography source on [bitwise-reproducible](../glossary/b.md#bitwise-reproducibility) reconstruction was found.
+- On the [projection](../glossary/p.md#projection) side, [detector lag](../glossary/d.md#detector-lag), [bad pixels](../glossary/b.md#bad-pixel), [drift](../glossary/t.md#thermal-drift) and [focal-spot](../glossary/f.md#focal-spot) movement are thinly covered, and no tomography source on [bitwise-reproducible](../glossary/b.md#bitwise-reproducibility) reconstruction was found.
 - On the volume side, almost no correction works from the volume alone with dimensional validation, and no source relates filters or [resampling](../glossary/i.md#interpolation) to the surface position.
-- No source turns a per-voxel spread into a [traceable](../glossary/m.md#metrological-traceability) uncertainty per surface point, or carries segmentation or registration uncertainty into dimensions.
+- No source turns a per-voxel spread into a [traceable](../glossary/m.md#metrological-traceability) uncertainty per surface point, or carries [segmentation](../glossary/s.md#segmentation) or registration uncertainty into dimensions.
 - Key evaluation algorithms (two-point and [statistical size](../glossary/t.md#two-point-size), [runout](../glossary/r.md#runout), the ISO default filter) have no source; [minimum zone](../glossary/m.md#minimum-zone) and free-form profile have sources but no open code.
-- Most defect types other than porosity have no CT method source, and no source gives the size uncertainty of a pore.
+- Most [defect](../glossary/d.md#defect) types other than [porosity](../glossary/p.md#porosity) have no CT method source, and no source gives the size uncertainty of a pore.
 - No source carries one uncertainty from the projections to the result, or maps results between record formats.
 
 ## Projections, geometry and reconstruction
@@ -24,9 +24,9 @@ Each group names the stage pages whose "Gaps and open questions" section gives t
 
 ## Volume corrections, noise, scale and interpolation
 
-- [stage E (volume artefact correction)](../stages/E-volume-artefact-correction.md): beam-hardening, scatter or metal-artefact correction from the volume alone, validated against dimensional reference values; no open code confirmed for volume-only use.
-- [stage F (noise and resolution)](../stages/F-noise-and-resolution.md): the effect of [denoising](../glossary/d.md#denoising), [deconvolution](../glossary/d.md#deconvolution) and system post-processing at [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md) on surface position; a 3D position-dependent PSF for industrial cone beam; noise spectra for polychromatic systems with metal.
-- [stage G (scale correction)](../stages/G-scale-correction.md): no comparison of strategies when only a volume and a calibrated voxel size are delivered; no scale correction of meshes; no open code at any level.
+- [stage E (volume artefact correction)](../stages/E-volume-artefact-correction.md): beam-hardening, [scatter](../glossary/s.md#scatter) or metal-artefact correction from the volume alone, validated against dimensional reference values; no open code confirmed for volume-only use.
+- [stage F (noise and resolution)](../stages/F-noise-and-resolution.md): the effect of [denoising](../glossary/d.md#denoising), [deconvolution](../glossary/d.md#deconvolution) and system post-processing at [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md) on surface position; a 3D position-dependent PSF for industrial cone beam; noise spectra for [polychromatic](../glossary/p.md#polychromatic) systems with metal.
+- [stage G (scale correction)](../stages/G-scale-correction.md): no comparison of strategies when only a volume and a calibrated [voxel size](../glossary/v.md#voxel-size) are delivered; no scale correction of meshes; no open code at any level.
 - [stage H (interpolation and sampling)](../stages/H-interpolation.md): the effect of the resampling kernel on dimensional results; whether a voxel coordinate means the centre or the corner.
 - Detail: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md), [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md), [Scale correction (stage G)](../stages/G-scale-correction.md), [Interpolation and sampling (stage H)](../stages/H-interpolation.md).
 
@@ -53,7 +53,7 @@ Each group names the stage pages whose "Gaps and open questions" section gives t
 ## Defects, voids and fill
 
 - [stage O (defects, voids and fill)](../stages/O-defects-voids-fill.md): uncertainty of pore volume, diameter, [sphericity](../glossary/s.md#sphericity) and wall distance against threshold and voxel size; [crack](../glossary/c.md#crack) and planar-defect detectability.
-- [Inclusions](../glossary/i.md#inclusion); weld imperfections by CT; fill, potting, impregnation, underfill and encapsulation; foam cells; assembly defects; density variation by CT.
+- [Inclusions](../glossary/i.md#inclusion); weld [imperfections](../glossary/i.md#imperfection) by CT; fill, potting, impregnation, underfill and [encapsulation](../glossary/e.md#encapsulation); foam cells; assembly defects; density variation by CT.
 - [Fracture-mechanics](../glossary/f.md#fracture-mechanics) translation; mapping 2D acceptance onto volumetric measures beyond one casting guideline.
 - No open code for [probability of detection](../glossary/p.md#probability-of-detection) or [individual-fibre tracking](../glossary/i.md#individual-fibre-tracking).
 - Detail: [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md), [Pore and void measures](../stages/pore-and-void-measures.md), [Probability of detection](../stages/probability-of-detection.md), [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md), [Defect type coverage](defect-type-coverage.md).

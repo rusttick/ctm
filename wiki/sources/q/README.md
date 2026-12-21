@@ -15,7 +15,7 @@
 - [Michaloski et al. 2016](qif-technology-survey_michaloski_2016.md) — End-to-End Quality Information Framework (QIF) Technology Survey
 - [Dimensional Metrology Standards Consortium 2018a](qif3-mbd-plan-schema_dmsc_2018.md) — Quality Information Framework (QIF) 3.0 — XML schemas for the input side: QIFDocument.xsd, QIFProduct.xsd (MBD), Features.xsd, Characteristics.xsd, In
 - [Dimensional Metrology Standards Consortium 2018b](qif3-results-statistics-schema_dmsc_2018.md) — Quality Information Framework (QIF) 3.0 — XML schemas QIFResults.xsd, QIFStatistics.xsd, Statistics.xsd, Traceability.xsd, Characteristics.xsd, Units.
-- [Qmsr 21cfr820 (2026)](qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effective 2026-02-
+- [21 CFR Part 820 (QMSR)](qmsr-21cfr820_fda_2026.md) — US Food and Drug Administration. 21 CFR Part 820 Quality Management System Regulation (QMSR), as amended by the final rule of 2024 (effective 2026-02-
 - [Rosa 2025](qradle-quality-readiness-ppap-e_rosa_2025.md) — QRADLE: Quality Readiness and Advanced Level — a method for quality resources prioritization and allocation using QRL and PPAP-E as part of high-relia
 - [Eichstädt et al. 2022](quality-infrastructure-digital-age_eichstaedt_2022.md) — The quality infrastructure in the digital age: beyond machine-readable documents
 - [Ellison & Williams 2012](quantifying-uncertainty-analytical-measurement_ellison_2012.md) — Eurachem/CITAC Guide CG 4: Quantifying Uncertainty in Analytical Measurement (QUAM)

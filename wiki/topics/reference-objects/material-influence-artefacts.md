@@ -3,12 +3,12 @@
 # Artefacts for material influence and multi-material parts
 
 The material of a part and the length of material the X-rays cross change CT dimensional results, so a test on sphere distances alone can miss errors that real parts show.
-This page describes the objects built to reveal that [material influence](../../glossary/m.md#material-influence): step cylinders, hole plates in several poses, multi-material cubes and dismountable bodies of mixed materials.
+This page describes the objects built to reveal that [material influence](../../glossary/m.md#material-influence): step cylinders, [hole plates](../../glossary/h.md#hole-plate) in several poses, multi-material cubes and dismountable bodies of mixed materials.
 
 ## In brief
 
 - A [step cylinder](../../glossary/s.md#step-cylinder) changes the [penetration length](../../glossary/p.md#penetration-length) along its axis; comparing inner and outer diameters per step exposes material effects.
-- Hole plates revealed material influence in some set-ups and not in others; one study traced the effect to form errors of the holes.
+- Hole plates revealed material influence in some set-ups and not in others; one study traced the effect to [form errors](../../glossary/f.md#form-error) of the holes.
 - PTB's [multi-material hole cube](../../glossary/m.md#multi-material-hole-cube) joins aluminium and titanium halves; it was also used to benchmark [beam hardening](../../glossary/b.md#beam-hardening) corrections on lengths.
 - Dismountable bodies let tactile probes reach features that become internal once assembled, and let the material around them be changed.
 - Several studies saw errors grow with material density or with denser neighbouring parts.
@@ -17,7 +17,7 @@ This page describes the objects built to reveal that [material influence](../../
 ## Step cylinders
 
 - A Japanese national-institute series used an aluminium step cylinder with five outer diameters and one inner diameter [Fujimoto et al. 2016](../../sources/x/xct-accuracy-evaluation-standardization_fujimoto_2016.md).
-  - Before and after corrections the errors went from about ±40 µm to ±20 µm; the inner/outer split was attributed mainly to the polychromatic spectrum.
+  - Before and after corrections the errors went from about ±40 µm to ±20 µm; the inner/outer split was attributed mainly to the [polychromatic](../../glossary/p.md#polychromatic) spectrum.
 - A second test used an aluminium step cylinder of up to 60 mm outer diameter, calibrated on a CMM [Matsuzaki et al. 2015](../../sources/m/material-dependent-xct-errors_matsuzaki_2015.md).
   - Material influence showed as a difference between inner- and outer-diameter errors.
 - A keynote shows two designs: up to 50 mm with a central bore (Japan), and 250 mm without a bore (PTB) [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
@@ -34,8 +34,8 @@ This page describes the objects built to reveal that [material influence](../../
   - The study took a "representative point" from ISO 10360-8 to reduce surface noise in single-point probing.
   - It cites an error model E = a + b·l + c + d·L, with measured length l and penetration length L.
 - A follow-up traced the gap between between-centre and between-wall errors to local form errors of the holes [Matsuzaki et al. 2017](../../sources/b/bidirectional-measurement-material-xct_matsuzaki_2017.md).
-  - Simulation attributed them mainly to beam hardening, with scatter much smaller.
-  - It proposes a [rotationally asymmetric gauge](../../glossary/r.md#rotationally-asymmetric-gauge), whose penetration length changes with projection angle.
+  - Simulation attributed them mainly to beam hardening, with [scatter](../../glossary/s.md#scatter) much smaller.
+  - It proposes a [rotationally asymmetric gauge](../../glossary/r.md#rotationally-asymmetric-gauge), whose penetration length changes with [projection](../../glossary/p.md#projection) angle.
 - A Padova survey for the ISO working group scanned an uncalibrated PTB aluminium hole plate in three poses [Zanini 2017](../../sources/x/xct-coordinate-metrology-industrial_zanini_2017.md).
   - Tilting the plate from vertical to 45° changed lengths significantly; a 10 mm aluminium block over half the plate did not visibly change variability.
   - Two beam-hardening presets visibly changed the between-wall results.
@@ -47,7 +47,7 @@ This page describes the objects built to reveal that [material influence](../../
 - PTB's cube is 30 mm across, of an aluminium half (EN AW 5083) and a titanium half (Ti6Al4V) joined with PEEK screws [Reiter et al. 2019](../../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
   - It has 17 bore holes and 12 V-grooves; a step-like cut gives different aluminium-to-titanium ratios along its height.
   - It was made for a multi-material length test; holes crossing both halves were excluded, as the halves may not be concentric.
-  - An empirical cupping correction cut the extreme multi-material length errors by more than a factor of 4 (as stated).
+  - An [empirical cupping correction](../../glossary/e.md#empirical-cupping-correction) cut the extreme multi-material length errors by more than a factor of 4 (as stated).
 - The authors call aluminium with titanium a moderate pair; steel or tungsten with plastic was not covered.
 
 ## Dismountable and mixed-material bodies
@@ -58,7 +58,7 @@ This page describes the objects built to reveal that [material influence](../../
   - Mean offsets were 1.3 µm (POM against aluminium) and 1.8 µm (POM against aluminium and brass), on one system.
   - Groove diameters fell by about 0.02 µm per kV over 90–130 kV.
 - A PTB/BAM cast-aluminium segment with added zirconia-toughened alumina spheres was used to study multi-material disturbance on 34 surface patches [Bartscher et al. 2011](../../sources/c/cast-freeform-reference-standard_bartscher_2011.md).
-- A review describes multi-material gap standards of aluminium, titanium and silicon carbide, scanned with dual-energy CT, and a sphere of two bonded hemispheres [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
+- A review describes multi-material gap standards of aluminium, titanium and silicon carbide, scanned with [dual-energy CT](../../glossary/d.md#dual-energy-ct), and a sphere of two bonded hemispheres [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
 - A Japanese proposal embeds low-attenuation beryllium cylinders in epoxy, so they appear as voids of known shape [Osawa et al. 2011](../../sources/g/gauges-industrial-xct-evaluation_osawa_2011.md); see [Reference objects for high-energy CT and dense parts](high-energy-and-dense-part-artefacts.md).
 
 ## Metal–polymer test objects

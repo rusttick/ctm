@@ -28,23 +28,23 @@ The ISO standards for profile texture were replaced in 2021, and areal (3D) text
   - general defaults, and defaults keyed to the indicated nesting index or set-up class;
   - defaults for Ra, Rq, Rz, Rp, Rv, Rzx and Rt depending on whether an upper, a lower or both limits are given;
   - defaults for Pt, default attribute values for the parameter families of part 2, and default units.
-  - It is how an incomplete [roughness](../../glossary/r.md#roughness) callout becomes an unambiguous measurand.
+  - It is how an incomplete [roughness](../../glossary/r.md#roughness) callout becomes an unambiguous [measurand](../../glossary/m.md#measurand).
 
 ## Areal texture: ISO 25178
 
 - ISO 25178-1:2016 sets how areal texture requirements are indicated [ISO 25178-1:2016](../../sources/i/iso-25178-1-areal-surface-texture-indication_iso_2016.md):
   - the areal symbol and the positions of requirements in it;
   - tolerance and parameter definition, manufacturing method, lay and machining allowance;
-  - orientation of the evaluation area, coordinate system, and digital product definition data;
+  - orientation of the evaluation area, coordinate system, and [digital product definition](../../glossary/d.md#digital-product-definition) data;
   - annexes on unambiguous specifications, intersection planes and special specification elements.
-- Its foreword lists the other parts, among them part 72 (the x3p file format) and parts on instruments and measurement standards.
+- Its foreword lists the other parts, among them part 72 (the x3p file format) and parts on instruments and [measurement standards](../../glossary/m.md#measurement-standard).
 - ISO 25178-2:2021 holds the terms and areal parameters; ISO 25178-3 the specification operators, which the research did not record.
 
 ## Functional specification and uptake
 
 - A 2020 review notes that ISO 25178 areal parameters have not gained the uptake expected over the profile parameters; Ra and Sa still dominate [Berglund et al. 2020](../../sources/f/functional-tolerancing-surface-texture-review_berglund_2020.md).
 - It reviews ways to derive texture specifications from function:
-  - statistical "black box" correlation of parameters with function;
+  - statistical "black box" [correlation](../../glossary/c.md#correlation) of parameters with function;
   - feature parameters;
   - simulation of surface function;
   - specifying designed textures by the dimensions of their features (widths, heights) rather than by parameters.
@@ -54,7 +54,7 @@ The ISO standards for profile texture were replaced in 2021, and areal (3D) text
 ## National status
 
 - In 2023 the Korean standards handbook still listed the older national adoptions of ISO 1302 and ISO 4287, not yet the ISO 21920 generation [KS A ISO 1101](../../sources/k/ks-a-iso-1101-geometrical-tolerancing_kats_2021.md).
-- A 2017 Japanese status report lists surface texture in 3D annotated models among planned parts of the national 3D-drawing standard [金田徹 Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md).
+- A 2017 Japanese status report lists surface texture in [3D annotated models](../../glossary/0-9.md#3d-annotated-model) among planned parts of the national 3D-drawing standard [Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md).
 
 ## Gaps and open questions
 
@@ -75,9 +75,9 @@ The ISO standards for profile texture were replaced in 2021, and areal (3D) text
 - [ISO 21920-1:2021](../../sources/i/iso-21920-1-surface-texture-indication_iso_2021.md) — ISO 21920-1:2021 — Geometrical product specifications (GPS) — Surface texture: Profile — Part 1: Indication of surface texture
 - [ISO 21920-3:2021](../../sources/i/iso-21920-3-profile-specification-operators_iso_2021.md) — ISO 21920-3:2021 — Geometrical product specifications (GPS) — Surface texture: Profile — Part 3: Specification operators
 - [ISO 25178-1:2016](../../sources/i/iso-25178-1-areal-surface-texture-indication_iso_2016.md) — ISO 25178-1:2016 — Geometrical product specifications (GPS) — Surface texture: Areal — Part 1: Indication of surface texture
+- [Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md) — DTPD（3D製図）規格（その現状と今後）
 - [KS A ISO 1101](../../sources/k/ks-a-iso-1101-geometrical-tolerancing_kats_2021.md) — KS A ISO 1101 — 제품의 형상 명세(GPS) — 기하 공차 — 형상, 자세, 위치 및 흔들림 공차 / Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, …
 - [Zupan & Kunc 2024](../../sources/i/iso-gps-principles-rules-overview_zupan_2024.md) — Overview of Principles and Rules of Geometrical Product Specifications According to the Current ISO Standards
-- [金田徹 Kanada 2017](../../sources/d/dtpd-3d-drawing-standard_kanada_2017.md) — DTPD（3D製図）規格（その現状と今後）
 
 ## Built from
 

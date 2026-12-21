@@ -2,8 +2,8 @@
 
 # Sheet forming and machining defects
 
-Sheet-metal stamping and machining leave defects mainly at the surface and edges: shape deviations after forming, [burrs](../../glossary/b.md#burr) at cut edges, and altered layers under a machined surface.
-The research holds few sources here; this page covers what they classify and the general vocabulary for surface imperfections that applies to any process.
+Sheet-metal stamping and machining leave [defects](../../glossary/d.md#defect) mainly at the surface and edges: shape deviations after forming, [burrs](../../glossary/b.md#burr) at cut edges, and altered layers under a machined surface.
+The research holds few sources here; this page covers what they classify and the general vocabulary for surface [imperfections](../../glossary/i.md#imperfection) that applies to any process.
 
 ## In brief
 
@@ -74,7 +74,7 @@ The research holds few sources here; this page covers what they classify and the
 
 ## Sources
 
-- [GBT other process defect standards](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
+- [Chinese defect standards for other processes (series)](../../sources/g/gbt-other-process-defect-standards_sac.md) — SAC. Series entry of defect standards for thin processes (all current; catalogue facts only): GB/T 33217-2016 冲压件毛刺高度 (Burr height for stampings; national); GB/
 - [Hashimura & Dornfeld 1999](../../sources/b/burr-classification-face-milling_hashimura_1999.md) — Proposal of a Burr Classification Method Based on the Formation Mechanisms in Face Milling
 - [ISO 8785:1998](../../sources/i/iso-8785-surface-imperfections_iso_1998.md) — ISO 8785:1998 — Geometrical Product Specifications (GPS) — Surface imperfections — Terms, definitions and parameters
 - [Jung et al. 2013](../../sources/s/s-rail-springback-mode-classification_jung_2013.md) — Investigation of shape accuracy in the forming of a thin-walled S-rail with classification of springback modes

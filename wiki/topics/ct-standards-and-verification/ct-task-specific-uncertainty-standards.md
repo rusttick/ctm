@@ -2,7 +2,7 @@
 
 # Task-specific uncertainty and test-process suitability for CT
 
-An acceptance test says how well a CT system measures spheres and lengths; the uncertainty of one feature on one real part needs a separate evaluation, and the documents for that are German guidelines and the general ISO 15530 series.
+An [acceptance test](../../glossary/a.md#acceptance-test) says how well a CT system measures spheres and lengths; the uncertainty of one feature on one real part needs a separate evaluation, and the documents for that are German guidelines and the general ISO 15530 series.
 This page describes those documents and the national studies that built CT budgets without them; the methods are on the stage pages.
 
 ## In brief
@@ -11,19 +11,19 @@ This page describes those documents and the national studies that built CT budge
 - A free 2023 corrigendum replaces its worked example: 20 repeats over three days by three operators, a budget of five terms, and a suitability ratio checked against a limit.
 - Simulation may replace calibrated workpieces only after two qualifications: of the simulation software (draft part 2.2) and of the digital replica of the measurement (planned part 2.3).
 - VDI/VDE 2630-1.2 lists the influencing variables and is described as the basis for CT uncertainty.
-- Chinese, Czech and other national studies built CT budgets from ISO/TS 15530-3, the GUM or ISO 5725; no Chinese calibration specification for dimensional CT was found.
+- Chinese, Czech and other national studies built CT budgets from ISO/TS 15530-3, the GUM or ISO 5725; no Chinese [calibration specification](../../glossary/c.md#calibration-specification) for dimensional CT was found.
 - The [test value uncertainty](../../glossary/t.md#test-value-uncertainty) of an acceptance test is a different quantity: see [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md).
 
 ## VDI/VDE 2630-2.1: calibrated workpieces
 
-- Scope: a procedure for the task-specific uncertainty of coordinate measuring machines with CT sensors and, with the tolerance, the test-process suitability ratio, so that measuring and manufacturing processes can be matched [VDI/VDE 2630-2.1](../../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md).
+- Scope: a procedure for the task-specific uncertainty of [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine) with CT sensors and, with the tolerance, the test-process suitability ratio, so that measuring and manufacturing processes can be matched [VDI/VDE 2630-2.1](../../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md).
 - It uses the experimental approach of ISO 15530-3 [ISO 15530-3:2011](../../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md).
 - Contents: uncertainty and suitability, influences on the uncertainty of the test process, determination with calibrated workpieces, verification of suitability, and an [interim check](../../glossary/i.md#interim-check).
 - Annex A is a worked example; Annex B treats special cases such as inaccessible features and free-form surfaces.
 - The 2023 corrigendum, read in full, replaces the Annex A tables and the data files of the guideline's CD-ROM. Its example:
   - 20 repeated measurements over three days by three operators, of one calibrated and three uncalibrated workpieces per characteristic;
-  - u_cal from the calibration certificate, u_drift from recalibration, u_P for the measurement process (including the uncalibrated parts, m = 4 workpieces);
-  - u_W for the workpiece: form and roughness are included in u_P when the Annex A conditions hold; a thermal term comes from the temperature range and the expansion coefficient of steel;
+  - u_cal from the [calibration certificate](../../glossary/c.md#calibration-certificate), u_drift from recalibration, u_P for the measurement process (including the uncalibrated parts, m = 4 workpieces);
+  - u_W for the workpiece: form and [roughness](../../glossary/r.md#roughness) are included in u_P when the Annex A conditions hold; a thermal term comes from the temperature range and the expansion coefficient of steel;
   - the systematic deviation b is not corrected but added to U (k = 2).
 - Suitability: a ratio g_PP is compared with a limit G_PP.
   - A position characteristic with tolerance 0.2 mm is checked against G_PP 0.3.
@@ -36,7 +36,7 @@ This page describes those documents and the national studies that built CT budge
 
 - The draft part 2.2 (January 2026, German only, 24 pages) sets requirements for X-ray transmission simulation software and a test framework for its [basic qualification](../../glossary/b.md#basic-qualification) [VDI/VDE 2630-2.2 (draft)](../../sources/v/vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md).
   - The tests check basic functions and sufficient physical correctness for dimensional CT of industrial parts.
-  - Named 2D tests: free beam, hole foil, half-space edge (two tests), double-wire bridge and step wedge; plus one 3D test.
+  - Named 2D tests: free beam, hole foil, half-space edge (two tests), double-wire bridge and [step wedge](../../glossary/s.md#step-wedge); plus one 3D test.
   - Annexes cover an evaluation software, a JSON file interface for describing scenarios, and a list of provided files.
   - A passed basic qualification is stated as a precondition for using simulation to find task-specific uncertainty under GUM Supplement 1 and VDI/VDE 2617 Blatt 7 [GUM Supplement 1 (JCGM 101)](../../sources/g/gum-supplement1-monte-carlo_jcgm_2008.md) [VDI/VDE 2617-7](../../sources/v/vdi-vde-2617-7-cmm-uncertainty-simulation_vdi_2008.md).
 - The planned part 2.3 (August 2027) will test whether the dimensional results of a digital model of a specific CT measurement agree with the real measurement under defined boundary conditions [VDI/VDE 2630-2.3 (project)](../../sources/v/vdi-vde-2630-2-3-digital-twin-project_vdi.md).
@@ -47,7 +47,7 @@ This page describes those documents and the national studies that built CT budge
 ## Influencing variables: VDI/VDE 2630-1.2
 
 - The guideline identifies the typical influences on dimensional CT results and gives a good practice guide [VDI/VDE 2630-1.2](../../sources/v/vdi-vde-2630-1-2-influencing-variables_vdi_2018.md).
-- Its planned revision is described as the basis for determining CT measurement uncertainty. See [The VDI/VDE 2630 guideline series](vdi-vde-2630-series.md).
+- Its planned revision is described as the basis for determining CT [measurement uncertainty](../../glossary/m.md#measurement-uncertainty). See [The VDI/VDE 2630 guideline series](vdi-vde-2630-series.md).
 
 ## National studies of CT uncertainty
 
@@ -56,14 +56,14 @@ This page describes those documents and the national studies that built CT budge
   - nine repeats instead of the at least 20 the method asks, because of scan time; 50 % iso-value threshold and least-squares sphere fit;
   - b about −29 to −30 µm, about 90 % of the budget; U (k = 2) 65.6 and 64.7 µm for the diameters and 60.7 µm for the centre distance;
   - the authors state that China had no recognised specification for CT uncertainty and that CT dimensional results were generally not traceable.
-- China, size of an internal defect, after the Chinese GUM (JJF 1059.1-2012) [Song & Zhang 2023](../../sources/c/ct-defect-size-uncertainty_song_2023.md):
+- China, size of an internal [defect](../../glossary/d.md#defect), after the Chinese GUM (JJF 1059.1-2012) [Song & Zhang 2023](../../sources/c/ct-defect-size-uncertainty_song_2023.md):
   - a calibrated aluminium cylinder (80 mm × 30 mm) with a drilled hole of 1.5 mm × 8 mm stands in for a defect; ten repeats; a 300 kV microfocus source;
   - corrections for process, detector pixel size, [spatial resolution](../../glossary/s.md#spatial-resolution), [density resolution](../../glossary/d.md#density-resolution), dynamic error, test-piece calibration, temperature and bias, all with sensitivity coefficient 1;
   - largest contributors: process, pixel size, spatial resolution and systematic error; expanded uncertainty of the defect length about 0.2 mm (k = 2), as stated;
   - pixel-size and resolution terms were taken as uniform distributions from the maker's specifications.
 - China, calibration method for dimensional CT, from the abstract only: a municipal metrology institute states that the lack of a calibration specification makes CT results hard to trace [Zhan & Yao 2024](../../sources/i/industrial-ct-dimensional-calibration-method_zhan_2024.md).
 - Czech Republic, an [instrument uncertainty](../../glossary/i.md#instrument-uncertainty) for a micro-CT [Budiš 2013](../../sources/x/xray-microtomography-metrology-comparison_budis_2013.md):
-  - three carbon-fibre ball bars with ruby spheres (100, 40 and 4 mm, calibrated on a CMM with U = 1–2 µm), scanned at magnifications 2.88, 7.2 and 72, five repeats each;
+  - three carbon-fibre [ball bars](../../glossary/b.md#ball-bar) with ruby spheres (100, 40 and 4 mm, calibrated on a CMM with U = 1–2 µm), scanned at magnifications 2.88, 7.2 and 72, five repeats each;
   - bias and dispersion, after ČSN ISO 5725, fitted as functions of pixel size, so that one uncertainty serves any resolution in the calibrated range;
   - both grow as magnification falls, as stated; no CT-specific standard was applied.
 - The general ISO 5725 accuracy series is recorded elsewhere [ISO 5725 series](../../sources/i/iso-5725-accuracy-trueness-precision_iso.md); see [Metrology vocabulary and basic concepts](../uncertainty-and-conformity/metrology-vocabulary.md).
