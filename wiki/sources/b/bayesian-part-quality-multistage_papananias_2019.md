@@ -38,4 +38,5 @@ Papananias, M.; McLeay, T. E.; Mahfouf, M.; Kadirkamanathan, V. (2019). A Bayesi
 
 - [Measurement uncertainty and optimized conformance assessment](../o/optimized-conformance-assessment_forbes_2006.md)
 - [Multi-scan fusion (stage M)](../../stages/M-multi-scan-fusion.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

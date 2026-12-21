@@ -35,6 +35,7 @@ VDA QMC (2021). VDA Band 5: Mess- und Prüfprozesse — Eignung, Planung und Man
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md)
 - [ISO 22514 — series Statistical methods in process management — Capability and performance (parts other than Part 7, which has its own entry): Part 1:2014 General principles and concepts; Part 2 Process capability and performance of time-dependent …](../i/iso-22514-capability-series-other-parts_iso.md)
 - [VDI/VDE 2617 Blatt 8:2018-10 — Genauigkeit von Koordinatenmessgeräten — Kenngrößen und deren Prüfung — Prüfprozesseignung von Messungen mit Koordinatenmessgeräten / Test process suitability of measurements with coordinate measuring machines](vdi-vde-2617-8-test-process-suitability-cmm_vdi_2018.md)
 <!-- referenced-by:end -->

@@ -183,6 +183,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Datum and best-fit alignment](datum-and-best-fit-alignment.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md)
@@ -191,8 +192,10 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
+- [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)
 - [Reference data and testing of fitting software](fitting-software-reference-data.md)
 - [Registration (stage L)](L-registration.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 - [Wall thickness and warpage](wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

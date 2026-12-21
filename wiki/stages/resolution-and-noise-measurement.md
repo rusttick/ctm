@@ -117,6 +117,7 @@ These figures describe the data that surface determination works on, and simulat
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](P-data-quality.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: L](../glossary/l.md)

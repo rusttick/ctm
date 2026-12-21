@@ -167,6 +167,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Conformity decisions across many characteristics](conformity-decisions-many-characteristics.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Fitting geometric elements](fitting-geometric-elements.md)
 - [Glossary: B](../glossary/b.md)

@@ -38,5 +38,6 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md)
 - [Global ACI-TECH-1-002 (G) Guidelines on Decision Rules and Statements of Conformity, issued and effective 2026-06-26](../d/decision-rules-global-aci-tech-1-002-czech_cia_2026.md)
 <!-- referenced-by:end -->

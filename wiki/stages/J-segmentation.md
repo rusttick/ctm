@@ -190,5 +190,6 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Surface determination (stage I)](I-surface-determination.md)
 - [Surface representation (stage K)](K-surface-representation.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Wall thickness and warpage](wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

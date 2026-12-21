@@ -19,5 +19,6 @@ Python package for first-order propagation of standard deviations through calcul
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
+- [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

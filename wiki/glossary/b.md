@@ -28,6 +28,15 @@ Bad-pixel correction is part of the detector calibration, with dark and gain cor
 
 Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
 
+### Ball bar
+
+*Also: ball bars*
+
+A rigid bar carrying two spheres a known distance apart, used to test length measurement. (general definition)
+A review lists a ball bar measured in eight orientations among CT performance-evaluation artefacts. [Muralikrishnan et al. 2021a](../sources/b/b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021.md)
+
+Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+
 ### Ball grid array
 
 *Also: BGA; BGAs; land grid array; LGA; column grid array; CGA*
@@ -36,6 +45,15 @@ An electronic package soldered to a board through an array of solder balls (or c
 Voids in these joints are inspected by X-ray; CT separates stacked layers that 2D X-ray cannot. [Ghaffarian 2012](../sources/0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md)
 
 Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+
+### Ball plate
+
+*Also: ball plates*
+
+A flat plate carrying a grid of spheres whose centre positions are calibrated. (general definition)
+In one CT test a ball plate covered seven measuring positions with one move. [Moroni & Petrò 2016](../sources/t/threshold-performance-verification-ct_moroni_2016.md)
+
+Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 
 ### Bayesian reconstruction
 
@@ -107,6 +125,15 @@ A measure of how much two probability distributions overlap, from 0 (no overlap)
 One random-walker method derives its edge weights from it; a photon-counting study uses it to state how far iron and copper overlap. [Drees et al. 2022](../sources/n/noise-model-aware-random-walker-segmentation_drees_2022.md) [Shibuya et al. 2025](../sources/p/photon-counting-ct-element-discrimination-cdte_shibuya_2025.md)
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
+### Bias
+
+*Also: systematic deviation; systematic deviations; systematic error; residual bias*
+
+The part of a measurement error that stays the same, on average, when the measurement is repeated. (general definition)
+The CT guideline VDI/VDE 2630-2.1 adds an uncorrected systematic deviation to the expanded uncertainty instead of correcting it. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
+
+Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
 ### Bilateral filter
 

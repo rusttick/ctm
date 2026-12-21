@@ -37,6 +37,15 @@ A penalised weighted least-squares variant also exists. [Elbakri & Fessler 2002]
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Penetration length
+
+*Also: penetration lengths; penetrated length; maximum penetration length*
+
+The length of material an X-ray passes through on its way to the detector. (general definition)
+The ISO CT draft lets error limits depend on it and asks makers to rate a maximum penetration length per material class. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
+
+Main article: [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
+
 ### Percolation
 
 *Also: percolating; percolation test; burning algorithm; connected porosity*
@@ -271,6 +280,15 @@ The surface-determination threshold affects both. [Moroni & Petrò 2016](../sour
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
+### Producer's risk
+
+*Also: producer risk; producer's risks*
+
+The probability that a conforming item is rejected. (general definition)
+JCGM 106 separates the specific risk for one item from the global risk over a population. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
+
+Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+
 ### Profile tolerance
 
 *Also: profile tolerances; profile of a surface; profile of a line; surface profile tolerance; line profile tolerance; profile tolerancing*
@@ -305,6 +323,15 @@ A 3×4 matrix that maps a 3D point to its position on the detector for one view;
 The direct linear transform estimates it from marker images. [Ladikos & Wein 2012](../sources/g/geometric-calibration-bundle-adjustment-cbct_ladikos_2012.md)
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### Proper scoring rule
+
+*Also: proper scoring rules; Brier score; negative log-likelihood*
+
+A score for probabilistic predictions that is best, on average, when the predicted distribution is the true one. (general definition)
+Deep ensembles are trained with such a score, the negative log-likelihood or the Brier score. [Lakshminarayanan et al. 2017](../sources/d/deep-ensembles-predictive-uncertainty_lakshminarayanan_2016.md)
+
+Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
 
 ### Pseudonormal
 

@@ -46,6 +46,24 @@ Registration that compares the grey values of two images directly, built from a 
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Interim check
+
+*Also: interim checks*
+
+A short check, between full tests, that a measuring system still performs as before. (general definition)
+ISO 15530-3 and the Japanese CT standard both include one. [ISO 15530-3:2011](../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md) [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
+
+Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+
+### Interlaboratory comparison
+
+*Also: interlaboratory comparisons; ILC; ILCs; round robin; round robins*
+
+Measuring the same object in several laboratories and comparing the results. (general definition)
+The normalised error of ISO/IEC 17043 is one score used for such comparisons. [Frese et al. 2022](../sources/e/eucom-d3-d4-report_euramet_2022.md)
+
+Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+
 ### Interpolation
 
 *Also: resampling; interpolation kernel; interpolator*

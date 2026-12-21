@@ -30,4 +30,6 @@ C++ toolkit (Geant4 Collaboration, CERN-hosted) for Monte Carlo transport of par
 ## Referenced by
 
 - [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+- [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
+- [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

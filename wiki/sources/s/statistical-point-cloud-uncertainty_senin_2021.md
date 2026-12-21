@@ -30,4 +30,5 @@ Senin, N.; Catalucci, S.; Moretti, M.; Leach, R. K. (2021). Statistical point cl
 ## Referenced by
 
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md)
 <!-- referenced-by:end -->

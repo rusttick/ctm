@@ -41,5 +41,6 @@ Yosifov, M.; Weinberger, P.; Reiter, M.; Fröhler, B.; De Beenhouwer, J.; Sijber
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 <!-- referenced-by:end -->

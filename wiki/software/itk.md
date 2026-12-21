@@ -29,6 +29,7 @@ Large C++ image-analysis toolkit (Insight Software Consortium, now NumFOCUS) wit
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](../stages/P-data-quality.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Registration (stage L)](../stages/L-registration.md)

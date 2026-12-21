@@ -19,5 +19,5 @@ PTB Python package for uncertainty propagation in dynamic measurements (digital 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

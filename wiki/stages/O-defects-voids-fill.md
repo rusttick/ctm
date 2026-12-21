@@ -167,6 +167,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](P-data-quality.md)
 - [Defect criticality and acceptance](defect-criticality-and-acceptance.md)
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
@@ -177,5 +178,6 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Pore and void measures](pore-and-void-measures.md)
 - [Probability of detection](probability-of-detection.md)
 - [Segmentation (stage J)](J-segmentation.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Wall thickness and warpage](wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

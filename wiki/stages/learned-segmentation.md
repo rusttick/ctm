@@ -132,4 +132,5 @@ How many labelled examples a network needs, and where they came from, decides wh
 - [Glossary: M](../glossary/m.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
+- [Uncertainty of learned stages](uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

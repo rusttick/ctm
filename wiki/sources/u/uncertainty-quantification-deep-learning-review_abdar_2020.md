@@ -31,5 +31,5 @@ Abdar, M. et al. (2021). A review of uncertainty quantification in deep learning
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

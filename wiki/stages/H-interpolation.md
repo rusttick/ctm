@@ -165,5 +165,6 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 - [Segmentation (stage J)](J-segmentation.md)
 - [Surface determination (stage I)](I-surface-determination.md)
 - [Surface representation (stage K)](K-surface-representation.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 <!-- referenced-by:end -->

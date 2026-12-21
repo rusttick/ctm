@@ -38,5 +38,6 @@ Casaccia, S.; Pandarese, G.; Castorani, V.; Revel, G.M. (2024). Design of an exp
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
+- [Glossary: D](../../glossary/d.md)
 <!-- referenced-by:end -->

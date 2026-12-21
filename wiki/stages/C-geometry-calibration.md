@@ -164,6 +164,7 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
@@ -174,4 +175,5 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Reconstruction (stage D)](D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

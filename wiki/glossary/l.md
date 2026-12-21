@@ -29,6 +29,14 @@ One study used it to rank CT scan settings by their effect on image noise. [Kim 
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
 
+### Law of propagation of uncertainty
+
+*Also: LPU; propagation of uncertainty; uncertainty propagation*
+
+The GUM rule that combines the standard uncertainties and covariances of the inputs into the uncertainty of the result, from a first-order Taylor series of the measurement model. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
+
+Main article: [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
+
 ### Least-squares fit
 
 *Also: least-squares fits; least squares; least-squares; Gaussian association; Gaussian fit; Gaussian associated feature; Gauß-Ausgleich; orthogonal distance regression; total least squares*
@@ -46,6 +54,14 @@ Estimating an error by leaving out each data point in turn, fitting with the oth
 For point-based registration it underestimated the error in simulations. [Potier et al. 2021](../sources/r/registration-error-estimation-framework-correlative_potier_2021.md)
 
 Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
+### Length measurement error
+
+*Also: length measurement errors; length error; length errors; volumetric length measurement error; E_Vol; E_L; bidirectional length error; E_Bi*
+
+In acceptance tests, the error in measuring a calibrated length, such as the distance between two sphere centres, checked against its maximum permissible error. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
+
+Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
 ### Level set
 

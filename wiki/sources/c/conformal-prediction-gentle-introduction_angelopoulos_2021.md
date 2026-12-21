@@ -37,5 +37,6 @@ Angelopoulos, A. N.; Bates, S. (2023). Conformal prediction: a gentle introducti
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: E](../../glossary/e.md)
+- [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

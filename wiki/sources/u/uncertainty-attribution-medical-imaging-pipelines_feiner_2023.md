@@ -38,5 +38,5 @@ Feiner, L. F.; Menten, M. J.; Hammernik, K.; Hager, P.; Huang, W.; Rueckert, D.;
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

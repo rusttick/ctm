@@ -9,6 +9,14 @@
 A convolutional neural network design used by several sources for image-to-image tasks such as artefact extraction and volume improvement.
 [Park et al. 2017](../sources/n/nonlinear-decomposition-ct-metal-artifact-reduction_park_2017.md) [Rahman et al. 2023](../sources/d/deep-learning-workflow-accelerated-industrial-xct_rahman_2023.md) The research holds no description of its structure.
 
+### Uncertainty budget
+
+*Also: uncertainty budgets; Messunsicherheitsbudget*
+
+A table of the contributions to a measurement uncertainty, each with its standard uncertainty, and of how they combine. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
+
+Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
+
 ### Unsigned distance field
 
 *Also: UDF; unsigned distance function*

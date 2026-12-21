@@ -43,5 +43,7 @@ Khoeiniha, N.; Guerrero, P.; van Leeuwen, T.; Dewulf, W. (n.d., about 2025). Bay
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 - [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md)
+- [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 - [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

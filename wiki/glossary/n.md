@@ -2,6 +2,15 @@
 
 # Glossary: N
 
+### National metrology institute
+
+*Also: national metrology institutes; national measurement institute*
+
+A country's institute that keeps the national measurement standards and passes traceability to calibration laboratories. (general definition)
+One such institute's report sets requirements for uncertainty from machine learning. [NPL MS 34](../sources/u/uncertainty-evaluation-machine-learning_thompson_2022.md)
+
+Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
 ### NN-FDK
 
 *Also: neural-network FDK*
@@ -76,6 +85,15 @@ Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-p
 Choosing the points used by iterative closest point so that their surface normals are spread evenly over all directions; it helps on nearly flat surfaces with small features. [Rusinkiewicz & Levoy 2001](../sources/i/icp-variants-efficient_rusinkiewicz_2001.md)
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
+
+### Normalised error
+
+*Also: E_n; E_n value; normalized error*
+
+A score that divides the difference between two results by their combined expanded uncertainty; a magnitude up to 1 counts as agreement. (general definition)
+It was used to check CT uncertainties against calibrated values and, in a European project, to compare uncertainty methods. [Zanini et al. 2021](../sources/u/uncertainty-xct-am-dimensional_zanini_2021.md) [Frese et al. 2022](../sources/e/eucom-d3-d4-report_euramet_2022.md)
+
+Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
 ### Normalised root-mean-square error
 

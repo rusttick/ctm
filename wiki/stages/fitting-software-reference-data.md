@@ -108,6 +108,7 @@ National metrology institutes therefore built [reference software](../glossary/r
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](R-calibration-and-verification.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Fitting geometric elements](fitting-geometric-elements.md)
 - [Glossary: A](../glossary/a.md)

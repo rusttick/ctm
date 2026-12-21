@@ -40,4 +40,5 @@ Caebergs, T.; Cox, M. (2021). Effect of considering a 2D or 3D image as a set of
 ## Referenced by
 
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 <!-- referenced-by:end -->

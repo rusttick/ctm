@@ -49,4 +49,6 @@ Obaton, A.-F.; Ewert, U.; Roth, H.; Wilbig, J.; Brouczek, D.; Schwentenwein, M.;
 
 - [ASTM E3375-23 — Standard Practice for Cone Beam Computed Tomographic (CT) Examination](../a/astm-e3375-cone-beam-ct-examination_astm_2023.md)
 - [ASTM E3505-25 — Standard Practice for Direct Determination of Computed Tomography (CT) Detail Detection Sensitivity and Calculation of Numerical Detection Limit](../a/astm-e3505-ct-detail-detection-sensitivity_astm_2025.md)
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
+- [Glossary: C](../../glossary/c.md)
 <!-- referenced-by:end -->

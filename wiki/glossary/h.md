@@ -62,6 +62,15 @@ A beam-hardening artefact in which dark bands between holes in a dense part cros
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
 
+### Hole plate
+
+*Also: hole plates*
+
+A plate with an array of holes whose positions and diameters are calibrated, used to test length and size measurement. (general definition)
+A calibrated aluminium hole plate with 56 holes served to separate physical effects in CT simulations. [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md)
+
+Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+
 ### Hough transform
 
 *Also: Hough; sequential Hough transform*

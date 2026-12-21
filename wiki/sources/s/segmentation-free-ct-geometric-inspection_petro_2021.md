@@ -38,6 +38,9 @@ Petrò, S.; Pagani, L.; Moroni, G. (2021). Conformance and nonconformance in seg
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md)
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: K](../../glossary/k.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

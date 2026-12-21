@@ -37,6 +37,7 @@ Shan, S.; Sun, W.; Chen, X.; Lou, S. (2026). Investigating non-uniformity of spa
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)

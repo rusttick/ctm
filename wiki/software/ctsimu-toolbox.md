@@ -29,7 +29,11 @@ Python modules from BAM for the CTSimU simulation intercomparison: reading CTSim
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](../stages/R-calibration-and-verification.md)
+- [Data quality and limits (stage P)](../stages/P-data-quality.md)
 - [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
+- [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
+- [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

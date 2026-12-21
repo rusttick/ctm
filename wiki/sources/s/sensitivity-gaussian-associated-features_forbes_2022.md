@@ -36,4 +36,7 @@ Forbes, A. (2022). Sensitivity analysis for Gaussian-associated features. Applie
 ## Referenced by
 
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: S](../../glossary/s.md)
+- [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

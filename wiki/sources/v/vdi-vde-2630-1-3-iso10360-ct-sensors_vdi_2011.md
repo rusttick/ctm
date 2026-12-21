@@ -37,5 +37,7 @@ VDI/VDE 2630 Blatt 1.3:2011-12 = VDI/VDE 2617 Blatt 13:2011-12 Leitfaden zur Anw
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Metody sprawdzania dokładności przemysłowych tomografów komputerowych [Methods of accuracy verification of industrial CT scanners]](../c/ct-accuracy-verification-methods_ratajczyk_2016.md)
 <!-- referenced-by:end -->

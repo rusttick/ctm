@@ -10,6 +10,15 @@ The designed geometry of a part, made in computer-aided design (CAD) software; m
 
 Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 
+### Calibrated workpiece
+
+*Also: calibrated workpieces; calibrated test piece*
+
+A part, or one like it, whose dimensions were measured with a smaller uncertainty on another instrument, so that CT results on it can be compared with known values. (general definition)
+ISO 15530-3 uses calibrated workpieces of similar size and geometry to find the uncertainty of a measuring task. [ISO 15530-3:2011](../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md)
+
+Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
+
 ### Canny edge detector
 
 *Also: Canny*
@@ -117,6 +126,15 @@ For segmentation it keeps, per pixel, every class above a threshold fixed on the
 
 Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
 
+### Conformity assessment
+
+*Also: conformity; conformance; statement of conformity; statements of conformity; conformity statement; Konformitätsaussage; déclaration de conformité*
+
+Deciding whether an item meets its specified requirements, such as a tolerance, when the measurement has an uncertainty.
+JCGM 106 treats it with probability distributions for the measured quantity. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
+
+Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
 ### Conjugate gradient least squares
 
 *Also: CGLS*
@@ -142,6 +160,24 @@ A datum fit: the plane that minimises the squared distances to the measured poin
 It touches the surface like a physical surface plate, and balances like least squares when the surface would rock. [Shakarji & Srinivasan 2016](../sources/c/constrained-total-least-squares-planar-datum_shakarji_2016.md)
 
 Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+
+### Consumer's risk
+
+*Also: consumer risk; consumer's risks*
+
+The probability that a nonconforming item is accepted. (general definition)
+JCGM 106 separates the specific risk for one item from the global risk over a population. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
+
+Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+
+### Contrast-detail diagram
+
+*Also: CDD; contrast discrimination function*
+
+A curve giving, for each detail size, the smallest contrast at which the detail can still be seen.
+For CT it is computed from the contrast discrimination function and the modulation transfer function; it underlies a numerical detail detection sensitivity. [Obaton et al. 2025](../sources/i/image-quality-ct-standardisation_obaton_2025.md)
+
+Main article: [Data quality and limits (stage P)](../stages/P-data-quality.md)
 
 ### Contrast-to-noise ratio
 
@@ -200,6 +236,15 @@ A measure of how two uncertain quantities vary together; a covariance matrix hol
 For a rigid registration it is a 6 × 6 matrix over three rotations and three translations. [Brossard et al. 2020](../sources/i/icp-covariance-estimation-3d_brossard_2019.md)
 
 Main article: [Uncertainty of a registration](../stages/registration-uncertainty.md)
+
+### Coverage factor
+
+*Also: coverage factor k*
+
+The number by which a combined standard uncertainty is multiplied to give an expanded uncertainty; the GUM chooses it from the effective degrees of freedom. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
+CT budgets in the record use k = 2. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
+
+Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 
 ### Crack
 

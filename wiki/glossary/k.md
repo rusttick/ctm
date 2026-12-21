@@ -11,6 +11,15 @@ The research found no Kalman-filter formulation for fusing CT with tactile or op
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 
+### Kernel density estimation
+
+*Also: kernel density estimate; kernel density estimates; KDE*
+
+Estimating a smooth probability density from samples by placing a small bump at each sample and adding them up. (general definition)
+One CT conformity method uses it on the grey values in shells inside and outside the nominal surface. [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md)
+
+Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+
 ### Keyhole pore
 
 *Also: keyhole pores; keyhole; keyholes; keyhole porosity; over-melting pore*

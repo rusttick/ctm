@@ -40,5 +40,7 @@ Kuselman, I.; Pennecchi, F. R.; da Silva, R. J. N. B.; Hibbert, D. B. (2021). IU
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md)
+- [Glossary: T](../../glossary/t.md)
 - [Total risk of a false decision on conformity of an alloy due to measurement uncertainty and correlation of test results](../t/total-risk-false-decision-alloy-correlation_kuselman_2018.md)
 <!-- referenced-by:end -->

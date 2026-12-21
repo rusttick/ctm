@@ -40,5 +40,6 @@ Kuselman, I.; Pennecchi, F. R.; da Silva, R. J. N. B.; Hibbert, D. B.; Anchutina
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Conformity decisions across many characteristics](../../stages/conformity-decisions-many-characteristics.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

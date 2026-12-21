@@ -80,6 +80,14 @@ Registration that does not need a starting alignment near the answer: it searche
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
 
+### Global risk
+
+*Also: global consumer's risk; global producer's risk*
+
+The probability of a wrong decision averaged over a population of items, using the spread of the production process; it contrasts with the specific risk for one measured item. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
+
+Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+
 ### Global threshold
 
 *Also: global thresholding; threshold*
@@ -119,3 +127,19 @@ The research did not read a description of how it works. [Pirillo et al. 2024](.
 *Also: gray value; grey level*
 
 The number stored in one voxel of a reconstructed CT volume; it rises with the X-ray attenuation of the material there (general definition).
+
+### Guard band
+
+*Also: guard bands; guarded acceptance; guarded rejection*
+
+A margin by which the acceptance limit is moved away from the tolerance limit to lower the risk of a wrong decision; it is often set equal to the expanded uncertainty. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
+
+Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Guide to the expression of uncertainty in measurement
+
+*Also: GUM; JCGM 100; GUM uncertainty framework*
+
+The base document of uncertainty evaluation: it defines the measurement model, Type A and Type B evaluation, the law of propagation of uncertainty and the expanded uncertainty. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
+
+Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)

@@ -40,6 +40,8 @@ Moroni, G.; Petrò, S. (2016). Impact of the threshold on the performance verifi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Glossary: B](../../glossary/b.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: P](../../glossary/p.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)

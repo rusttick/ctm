@@ -38,4 +38,6 @@ Forbes, A. (2024/2025). CMM influence factors and uncertainty associated with le
 ## Referenced by
 
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

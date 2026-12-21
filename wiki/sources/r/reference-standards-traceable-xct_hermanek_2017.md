@@ -66,5 +66,7 @@ Heřmánek, P. (2017). Reference standards and methods for traceable X-ray compu
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [Determination of metrological structural resolution of a CT system using the frequency response on surface structures](../s/structural-resolution-frequency-response_flessner_2014.md)
+- [Glossary: R](../../glossary/r.md)
 <!-- referenced-by:end -->

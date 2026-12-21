@@ -8,6 +8,8 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](../stages/R-calibration-and-verification.md)
+- [Data quality and limits (stage P)](../stages/P-data-quality.md)
 - [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
@@ -23,6 +25,7 @@ Not yet written.
 - [Segmentation (stage J)](../stages/J-segmentation.md)
 - [Surface determination (stage I)](../stages/I-surface-determination.md)
 - [Surface representation (stage K)](../stages/K-surface-representation.md)
+- [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 - [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

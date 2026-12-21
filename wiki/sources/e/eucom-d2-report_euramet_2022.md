@@ -34,4 +34,6 @@ Forbes, A.; Płowucha, W.; Balsamo, A. (2022). EUCoM Deliverable D2: guidelines 
 ## Referenced by
 
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

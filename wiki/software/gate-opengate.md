@@ -29,5 +29,6 @@ Python-scripted Monte Carlo simulation platform built on Geant4, designed for me
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
+- [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

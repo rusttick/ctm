@@ -825,12 +825,13 @@ def strip_for_prose(text):
     return ''.join(out)
 
 
-def numbers_in(text):
+def numbers_in(text, lenient=False):
     text = re.sub(r'\]\([^)]*\)', ']', text)
     text = text.replace('\u202f', ' ').replace('\u00a0', ' ')
     text = re.sub(r'(?<=\d)\s?[x×]\s?(?=\d)', ' × ', text)
     found = set()
-    for m in re.finditer(r'(?<![\w.])\d+(?:[.,]\d+)?(?![\w]|\.\d)', text):
+    pattern = r'\d+(?:[.,]\d+)?' if lenient else r'(?<![A-Za-z0-9.])\d+(?:[.,]\d+)?(?![\w]|\.\d)'
+    for m in re.finditer(pattern, text):
         n = m.group(0)
         if len(re.sub(r'\D', '', n)) >= 2 or '.' in n or ',' in n:
             found.add(n)
@@ -926,7 +927,7 @@ def check(only):
                 t = os.path.normpath(os.path.join(os.path.dirname(page), target.split('#')[0]))
                 for e in entry_by_path.get(t, []):
                     pool += '\n'.join(v for _, v in e.fields) + e.key
-            pool_nums = numbers_in(pool) | {n.replace(',', '.') for n in numbers_in(pool)}
+            pool_nums = numbers_in(pool, True) | {n.replace(',', '.') for n in numbers_in(pool, True)}
             body = prose.replace(bf, '')
             body = re.sub(r'^\[Home\].*$', '', body, flags=re.M)
             missing = sorted(n for n in numbers_in(body) if n not in pool_nums and n.replace(',', '.') not in pool_nums)

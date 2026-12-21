@@ -278,7 +278,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 6. Stages L, M (5 pages, 49 glossary entries)
 - [x] 7. Stage N (6 pages, 55 glossary entries)
 - [x] 8. Stage O (6 pages, 52 glossary entries)
-- [ ] 9. Stages P, Q, R
+- [x] 9. Stages P, Q, R (8 pages, 54 glossary entries)
 - [ ] 10. Stages A, G, S
 - [ ] 11–22. Topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
@@ -322,3 +322,8 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
 - Run 8 (stage O):
   - The P0-10 entry for BDG P 201/P 202/P 203 says paywalled with no free text; T06 and `STATUS.md` record free texts of P 202 and P 203.
   - `overviews/T12.md` § 4.3 gives IEC 61191-6 criteria as "(area %)"; the entry says its limit values were not visible.
+- Run 9 (stages P, Q, R):
+  - `overviews/T12.md` § 4.1 credits Dewulf 2022 with penetration limits by material and kV; the entry read does not contain them.
+  - Wübbeler 2022: tagged as open licence but blocked for agents, abstract only; `overviews/T12.md` cites it as a framework source without that caveat.
+  - EUCoM spreadsheets: `areas/T01/digest.md` says "not fetched"; T11 later recorded them as a tool entry (workbooks not opened).
+  - Key year differs from citation year: Thompson (NPL MS 34) key 2022, cite 2021; Kuselman key 2020, cite 2021.

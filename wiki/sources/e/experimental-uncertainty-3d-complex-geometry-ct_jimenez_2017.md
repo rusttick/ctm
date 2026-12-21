@@ -38,6 +38,10 @@ Jiménez, R.; Torralba, M.; Yagüe-Fabra, J. A.; Ontiveros, S.; Tosello, G. (201
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md)
+- [Glossary: R](../../glossary/r.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 - [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

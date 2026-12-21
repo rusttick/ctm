@@ -178,6 +178,7 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Point-set registration: ICP and global methods](point-set-registration.md)
 - [Surface representation (stage K)](K-surface-representation.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of a registration](registration-uncertainty.md)
 - [Wall thickness and warpage](wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

@@ -42,5 +42,6 @@ Balsamo, A. (2023). Riunione della ISO/TC213 Dimensional and Geometrical Product
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Glossary: S](../../glossary/s.md)
 <!-- referenced-by:end -->

@@ -29,6 +29,7 @@ General Python image-processing library (scikit-image team); relevant here for t
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](../stages/P-data-quality.md)
 - [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
 - [Glossary: O](../glossary/o.md)

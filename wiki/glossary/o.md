@@ -2,6 +2,14 @@
 
 # Glossary: O
 
+### Obstructive body
+
+*Also: obstructing body; obstructive bodies*
+
+An uncalibrated piece of the same material class, placed beside a reference standard in a CT test so that X-rays pass through more material, as in a real part. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md) [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md)
+
+Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+
 ### Octree
 
 *Also: octrees; adaptive octree*
@@ -35,6 +43,15 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
 A method that chooses one global threshold for the whole volume; it is listed among the global threshold methods for surface determination.
 [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md) It is one of the thresholds offered by [scikit-image](../software/scikit-image.md).
+
+### Out-of-distribution
+
+*Also: out-of-distribution input; out-of-distribution inputs; out-of-distribution examples*
+
+Inputs unlike those a model was trained on, for which its predictions should carry high uncertainty. (general definition)
+In one study the spread of segmentation probabilities over a structure flagged such inputs. [Mehrtash et al. 2020](../sources/c/confidence-calibration-segmentation_mehrtash_2020.md)
+
+Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
 
 ### Outlier
 

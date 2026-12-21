@@ -39,5 +39,7 @@ Lakshminarayanan, B.; Pritzel, A.; Blundell, C. (2017). Simple and scalable pred
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: P](../../glossary/p.md)
+- [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

@@ -21,5 +21,6 @@ Python package of uncertain numbers: propagation by the GUM law of propagation o
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
+- [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

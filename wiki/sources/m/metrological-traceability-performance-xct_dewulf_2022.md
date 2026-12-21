@@ -59,5 +59,6 @@ Dewulf, W.; Bosse, H.; Carmignato, S.; Leach, R. (2022). Advances in the metrolo
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Glossary: O](../../glossary/o.md)
 <!-- referenced-by:end -->

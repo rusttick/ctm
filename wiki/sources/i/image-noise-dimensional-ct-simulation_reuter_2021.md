@@ -42,4 +42,5 @@ Reuter, T.; Plotzki, D.; Borges de Oliveira, F.; Hausotte, T. (2021). Simulative
 - [CTSimU toolbox](../../software/ctsimu-toolbox.md)
 - [Glossary: C](../../glossary/c.md)
 - [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
+- [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 <!-- referenced-by:end -->

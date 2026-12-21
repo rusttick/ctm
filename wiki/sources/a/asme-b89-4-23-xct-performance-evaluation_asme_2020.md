@@ -42,5 +42,5 @@ ASME B89.4.23-2020 X-Ray Computed Tomography (CT) Performance Evaluation (ASME B
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 <!-- referenced-by:end -->

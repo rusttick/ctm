@@ -167,6 +167,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 ## Referenced by
 
 - [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
+- [Data quality and limits (stage P)](P-data-quality.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: E](../glossary/e.md)
@@ -181,5 +182,6 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Surface representation (stage K)](K-surface-representation.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 <!-- referenced-by:end -->

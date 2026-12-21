@@ -34,5 +34,6 @@ Gal, Y.; Ghahramani, Z. (2016). Dropout as a Bayesian approximation: representin
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

@@ -11,6 +11,15 @@ The research holds no further description.
 
 Main article: [Segmentation uncertainty and probabilistic labels](../stages/segmentation-uncertainty.md)
 
+### Variational Bayes
+
+*Also: variational Bayesian; variational Bayesian approach; VBA*
+
+Approximating a posterior distribution by the closest member of a simpler family, found by optimisation instead of sampling. (general definition)
+One CT thesis uses it to reconstruct a volume together with a variance per voxel. [Chapdelaine 2019](../sources/b/bayesian-iterative-reconstruction-3d-xct_chapdelaine_2019.md)
+
+Main article: [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+
 ### Vector geometry
 
 *Also: vector form; vector geometries*
@@ -27,6 +36,23 @@ Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.
 Light spreading inside the scintillator that adds signal beyond the directly hit pixels; one study measured it separately from scatter. [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+
+### Virtual CMM
+
+*Also: virtual coordinate measuring machine; virtual CMMs; virtual CT*
+
+A simulation of a coordinate measuring machine, or of a CT system, that repeats a measurement many times with sampled errors to give its task-specific uncertainty.
+ISO/TS 15530-4 sets requirements for such software. [ISO/TS 15530-4:2008](../sources/i/iso-ts-15530-4-simulation_iso_2008.md)
+
+Main article: [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
+
+### Virtual experiment
+
+*Also: virtual experiments*
+
+A numerical model that produces simulated data mimicking a real measurement; with Monte Carlo it can, under conditions, give a GUM-compliant uncertainty. [Wübbeler et al. 2022](../sources/g/gum-compliant-virtual-experiments_wubbeler_2022.md) [Hughes et al. 2025](../sources/j/jcgm101-compliant-virtual-experiments_hughes_2025.md)
+
+Main article: [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
 
 ### Void
 

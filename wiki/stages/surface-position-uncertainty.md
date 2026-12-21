@@ -113,6 +113,7 @@ These methods start from projections ([D0 (raw projections)](../data-levels/D0-r
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](P-data-quality.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: L](../glossary/l.md)
 - [Glossary: M](../glossary/m.md)
@@ -124,5 +125,6 @@ These methods start from projections ([D0 (raw projections)](../data-levels/D0-r
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Surface determination (stage I)](I-surface-determination.md)
 - [Surface representation (stage K)](K-surface-representation.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of a registration](registration-uncertainty.md)
 <!-- referenced-by:end -->

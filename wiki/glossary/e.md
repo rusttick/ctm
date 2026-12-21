@@ -85,6 +85,24 @@ A smooth step-shaped model of a blurred edge profile; fitting it gives the edge 
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
 
+### Essential point set
+
+*Also: essential set; essential points*
+
+A reduced set of points, as many as the fitted feature has degrees of freedom (four for flatness), for which the feature's uncertainty follows from closed-form equations.
+It is method B2 of the EUCoM project. [EUCoM consortium 2022](../sources/e/eucom-final-publishable-report_euramet_2022.md)
+
+Main article: [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
+
+### Exchangeability
+
+*Also: exchangeable*
+
+Data are exchangeable when reordering them does not change their joint distribution. (general definition)
+The coverage guarantee of conformal prediction rests on calibration and test data being exchangeable. [Angelopoulos & Bates 2023](../sources/c/conformal-prediction-gentle-introduction_angelopoulos_2021.md)
+
+Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
+
 ### Expectation-maximisation
 
 *Also: EM; EM algorithm; expectation maximisation; expectation-maximization*

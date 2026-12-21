@@ -44,6 +44,7 @@ Andriiashen, V.; van Liere, R.; van Leeuwen, T.; Batenburg, K.J. (2024). Quantif
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
 - [Probability of detection](../../stages/probability-of-detection.md)

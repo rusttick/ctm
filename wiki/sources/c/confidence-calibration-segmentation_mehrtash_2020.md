@@ -42,5 +42,7 @@ Mehrtash, A.; Wells, W. M.; Tempany, C. M.; Abolmaesumi, P.; Kapur, T. (2020). C
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: M](../../glossary/m.md)
+- [Glossary: O](../../glossary/o.md)
 - [Segmentation uncertainty and probabilistic labels](../../stages/segmentation-uncertainty.md)
+- [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md)
 <!-- referenced-by:end -->

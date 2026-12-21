@@ -180,4 +180,5 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 - [Segmentation (stage J)](J-segmentation.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Surface determination (stage I)](I-surface-determination.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

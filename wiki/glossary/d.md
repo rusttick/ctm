@@ -38,6 +38,15 @@ One paper breaks it into a point, a line through the point and a plane containin
 
 Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
 
+### Decision rule
+
+*Also: decision rules*
+
+A documented rule for how measurement uncertainty is taken into account when an item is accepted or rejected against a specification. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
+ISO 14253-1 sets a default rule for geometrical product specifications. [ISO 14253-1:2017](../sources/i/iso-14253-1-decision-rules_iso_2017.md)
+
+Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
 ### Decision threshold
 
 *Also: decision thresholds*
@@ -65,6 +74,15 @@ It sharpens edges but can amplify noise and cause ringing. [Zhang et al. 2014](.
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Deep ensemble
+
+*Also: deep ensembles*
+
+Several neural networks of the same design, trained from different random starts and averaged; their disagreement is read as predictive uncertainty.
+For regression each network can output a mean and a variance. [Lakshminarayanan et al. 2017](../sources/d/deep-ensembles-predictive-uncertainty_lakshminarayanan_2016.md)
+
+Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
+
 ### Delamination
 
 *Also: delaminations; disbond; disbonds*
@@ -81,6 +99,15 @@ Main article: [Defects by material and process](../topics/defects-by-material-an
 Reducing random noise in an image or volume while keeping its structures. (general definition)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Design of experiments
+
+*Also: DoE; designed experiment; central composite design*
+
+Choosing a planned set of trial settings so that the effect of each factor on a response can be estimated from few runs. (general definition)
+One CT study used a central composite design over four scan settings with contrast-to-noise ratio as the response. [Casaccia et al. 2024](../sources/c/ct-parameter-optimization-cnr-cfrp_casaccia_2024.md)
+
+Main article: [Scan planning (stage A)](../stages/A-scan-planning.md)
 
 ### Detail detectability
 
@@ -135,6 +162,15 @@ A measure of the overlap between two segmentations, from 0 (none) to 1 (identica
 Several segmentation sources report it; one finds that networks trained with a Dice loss give overconfident probabilities. [Grolig et al. 2025](../sources/h/hmrf-unet-polyurethane-microct-unsupervised_grolig_2025.md) [Mehrtash et al. 2020](../sources/c/confidence-calibration-segmentation_mehrtash_2020.md)
 
 Main article: [Learned segmentation](../stages/learned-segmentation.md)
+
+### Digital twin
+
+*Also: digital twins; digital replica; digital replicas; virtual reference sample*
+
+A simulation model of a specific object or measuring system, detailed enough that its simulated results can stand in for real ones. (general definition)
+A planned CT guideline is to test whether the digital replica of a measurement gives results compatible with the real one. [VDI/VDE 2630-2.3 (project)](../sources/v/vdi-vde-2630-2-3-digital-twin-project_vdi.md)
+
+Main article: [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
 
 ### Digital volume correlation
 

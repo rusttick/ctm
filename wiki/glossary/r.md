@@ -36,6 +36,15 @@ Examples are milled calottes closed inside an aluminium body and etched holes se
 
 Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 
+### Reference object
+
+*Also: reference objects; reference standard; reference standards; reference artefact; reference artefacts; calibration artefact; calibration artefacts; test artefact; test artefacts*
+
+An object with calibrated dimensions or known properties that is scanned to test, calibrate or correct a CT system. (general definition)
+One thesis groups CT reference objects by purpose: verification and scale, specific properties, geometry calibration and uncertainty evaluation. [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md)
+
+Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+
 ### Reference point system
 
 *Also: RPS; RPS alignment; Referenzpunktsystem; 3-2-1 alignment*
@@ -87,6 +96,15 @@ A term added to the reconstruction cost that favours plausible volumes, such as 
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Relative transmission
+
+*Also: I/I0; transmission threshold; relative intensity*
+
+The fraction of the X-ray intensity that passes through the part, I/I0. (general definition)
+One study used it to predict CT quality in metal–polymer assemblies; near 0.16, deviations grew markedly. [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md)
+
+Main article: [Data quality and limits (stage P)](../stages/P-data-quality.md)
+
 ### Reliably detectable flaw size
 
 *Also: a90/95; a90; a90/95 flaw size; 90/95 POD; s90*
@@ -96,6 +114,15 @@ NASA-STD-5009C defines it after MIL-HDBK-1823A. [NASA-STD-5009C](../sources/n/na
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
 
+### Repeatability
+
+*Also: repeatability conditions*
+
+The closeness of results when the same measurement is repeated with the same procedure, operator and system over a short time. (general definition)
+CT uncertainty budgets carry it as a term of its own. [Jiménez et al. 2017](../sources/e/experimental-uncertainty-3d-complex-geometry-ct_jimenez_2017.md)
+
+Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
+
 ### Reprojection-based beam-hardening correction
 
 *Also: Joseph-Spital method; Joseph-Spital framework; JS method; segmentation-based beam-hardening correction; segmentation-based multi-material linearisation; reprojection correction*
@@ -104,6 +131,14 @@ A beam-hardening correction that segments a first reconstruction into materials,
 [Van Gompel et al. 2011](../sources/i/iterative-beam-hardening-correction-ct_vangompel_2011.md) [Cao et al. 2019](../sources/m/multi-material-beam-hardening-segmentation_cao_2019.md) [Zhao et al. 2018](../sources/m/multi-material-beam-hardening-correction-ct_zhao_2018.md)
 
 Main article: [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+
+### Reverification test
+
+*Also: reverification tests; reverification*
+
+A repeat of the acceptance test that the user makes periodically to check that the system still meets its stated limits. [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
+
+Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 
 ### Richardson-Lucy deconvolution
 

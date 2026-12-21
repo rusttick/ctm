@@ -43,4 +43,5 @@ Kim, F.H.; Pintar, A.L.; Fox, J.; Tarr, J.; Donmez, M.A.; Obaton, A.-F. (2019). 
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: S](../../glossary/s.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
+- [Uncertainty (stage Q)](../../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

@@ -42,5 +42,8 @@ JIS B 7440-11:2024 製品の幾何特性仕様（GPS）－座標測定システ�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: R](../../glossary/r.md)
 <!-- referenced-by:end -->

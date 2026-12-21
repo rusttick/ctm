@@ -2,6 +2,15 @@
 
 # Glossary: A
 
+### Acceptance test
+
+*Also: acceptance tests; acceptance testing*
+
+A test, made when a measuring system is installed, that checks it meets its maker's stated limits for each tested characteristic.
+The Japanese CT standard pairs it with reverification tests, which the user repeats periodically. [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
+
+Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+
 ### Acid digestion
 
 *Also: digestion; matrix digestion*
@@ -55,6 +64,15 @@ NIST's system for checking fitting software: a data generator, reference algorit
 Under ATEP-CMS, NIST sent data sets to users of coordinate measuring systems and compared their fit results with its own. [Diaz 1995](../sources/a/atep-cms-algorithm-testing-program_diaz_1995.md)
 
 Main article: [Reference data and testing of fitting software](../stages/fitting-software-reference-data.md)
+
+### Analysis of variance
+
+*Also: ANOVA*
+
+Splitting the spread of repeated results into parts due to different factors, such as orientation and repetition. (general definition)
+The orientation method of the EUCoM project uses it to separate machine-geometry effects from repeatability. [EUCoM consortium 2022](../sources/e/eucom-final-publishable-report_euramet_2022.md)
+
+Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
 ### Anti-scatter grid
 

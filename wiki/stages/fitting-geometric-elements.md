@@ -134,5 +134,6 @@ The rule used for that fit — least squares, minimum zone, inscribed or circums
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: V](../glossary/v.md)
+- [Propagating uncertainty through point clouds and fitted features](point-cloud-uncertainty-propagation.md)
 - [Reference data and testing of fitting software](fitting-software-reference-data.md)
 <!-- referenced-by:end -->

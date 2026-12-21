@@ -43,6 +43,7 @@ BDG-Richtlinie P 203 (Stand 12 December 2019): Porositätsanalyse und -beurteilu
 ## Referenced by
 
 - [BDG Reference Sheet P 202 (version September 2010, BDG layout August 2015): Volume Deficits of Castings Made from Aluminium, Magnesium, and Zinc Casting Alloys.](bdg-p202-volume-deficits-castings-2d_bdg_2010.md)
+- [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md)
 - [Defect detection and segmentation](../../stages/defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)

@@ -199,5 +199,6 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
 - [Registration (stage L)](L-registration.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
+- [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

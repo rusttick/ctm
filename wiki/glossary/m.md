@@ -303,6 +303,22 @@ Main article: [Measuring resolution and noise](../stages/resolution-and-noise-me
 
 X-rays of a single photon energy, as from a synchrotron monochromator or in an idealised simulation; laboratory tubes give a polychromatic beam. (general definition)
 
+### Monte Carlo dropout
+
+*Also: MC dropout*
+
+Keeping dropout, the random switching-off of network units, active at prediction time and averaging several passes, so that the spread of the outputs estimates the model's uncertainty. [Gal & Ghahramani 2016](../sources/d/dropout-bayesian-approximation_gal_2015.md)
+
+Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
+
+### Monte Carlo method
+
+*Also: MCM; propagation of distributions*
+
+Propagating whole probability distributions through a measurement model by drawing many random samples of the inputs and evaluating the model for each; set out in GUM Supplement 1. [GUM Supplement 1 (JCGM 101)](../sources/g/gum-supplement1-monte-carlo_jcgm_2008.md)
+
+Main article: [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
+
 ### Monte Carlo reconstruction
 
 *Also: MCR*
@@ -362,6 +378,15 @@ Measuring one part with several sensors, for example CT, a tactile probe and an 
 One method corrects a dense, less accurate optical data set with sparse, more accurate CMM-type points. [Ding et al. 2020](../sources/g/gp-multisensor-fusion-complex-surfaces_ding_2020.md)
 
 Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
+
+### Multiple measurements approach
+
+*Also: multiple-measurements approach; method A; EUCoM method A*
+
+Finding the uncertainty from repeated measurements of the actual part in several orientations, with calibrated simple standards for scale and probing errors. [EUCoM consortium 2022](../sources/e/eucom-final-publishable-report_euramet_2022.md)
+One CT study applied it with five orientations and a sphere standard. [Zanini et al. 2021](../sources/u/uncertainty-xct-am-dimensional_zanini_2021.md)
+
+Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
 ### Mutual information
 

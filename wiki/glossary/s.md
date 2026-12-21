@@ -2,6 +2,15 @@
 
 # Glossary: S
 
+### Scale error
+
+*Also: scale errors; E_S*
+
+An error that makes all lengths too long or too short by the same factor, for example from a wrong voxel size. (general definition)
+The orientation method of the EUCoM project finds an average scale error from calibrated length standards. [Sato & Balsamo 2021](../sources/e/eucom-d1-report_euramet_2022.md)
+
+Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
+
 ### Scatter
 
 *Also: scattered radiation; X-ray scatter; scattered photons; Compton scatter*
@@ -76,6 +85,15 @@ Training a denoising network without clean images, by using a second version of 
 The second version can come from a split of the projections or from another contrast. [Hendriksen et al. 2020](../sources/n/noise2inverse-denoising-tomography_hendriksen_2020.md) [Wagner et al. 2022](../sources/n/noise2contrast-multi-contrast-denoising_wagner_2022.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Sensitivity matrix
+
+*Also: sensitivity matrices; sensitivity coefficient; sensitivity coefficients*
+
+The matrix of partial derivatives of a model's outputs with respect to its inputs; it turns an input covariance into an output covariance. [GUM Supplement 2 (JCGM 102)](../sources/g/gum-supplement2-multivariate_jcgm_2011.md)
+Such matrices have been tabulated for least-squares fitted features. [Forbes 2022](../sources/s/sensitivity-gaussian-associated-features_forbes_2022.md)
+
+Main article: [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
 
 ### Serial sectioning
 
@@ -194,6 +212,22 @@ In one CT study it was lower at the edge of the scan field than on the rotation 
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
 
+### Specific risk
+
+*Also: specific consumer's risk; specific producer's risk*
+
+The probability of a wrong decision for one particular item, given its measured result. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
+
+Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+
+### Sphere forest
+
+*Also: sphere forests*
+
+A CT test artefact of spheres on parallel shafts standing on a base, with the sphere-centre coordinates as measurands. [Balsamo 2023](../sources/i/iso-tc213-wg10-ct-artefact-debate_balsamo_2023.md)
+
+Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+
 ### Sphericity
 
 *Also: Sphärizität*
@@ -227,6 +261,15 @@ Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and
 The ISO 10303 standard for exchanging product data; its application protocol AP242 carries 3D geometry and machine-readable GD&T. [ISO 10303-242:2025](../sources/i/iso-10303-242_iso_2025.md)
 
 Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
+
+### Step cylinder
+
+*Also: step cylinders*
+
+A cylinder made of sections of different diameter, so that the path length through it changes along its axis. (general definition)
+On one CT system a step cylinder showed material influence as a difference between inner- and outer-diameter errors. [Matsuzaki et al. 2015](../sources/m/material-dependent-xct-errors_matsuzaki_2015.md)
+
+Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
 
 ### Step wedge
 
@@ -318,6 +361,15 @@ Main article: [Surface determination (stage I)](../stages/I-surface-determinatio
 The ideal element (plane, circle, cylinder) fitted to measured points to stand in for a real feature. [Feng & Hopp 1991](../sources/r/review-geometric-tolerancing-theories-algorithms_feng_1991.md)
 
 Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.md)
+
+### Substitution method
+
+*Also: substitution approach; substitution measurement; Substitutionsverfahren*
+
+Finding the uncertainty of a measuring task by measuring a calibrated workpiece of similar size and geometry in the same way as the part and comparing with its calibrated values.
+[ISO 15530-3:2011](../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md) [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
+
+Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
 ### Super-resolution
 
