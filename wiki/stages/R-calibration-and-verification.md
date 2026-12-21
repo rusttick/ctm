@@ -3,7 +3,7 @@
 # Calibration and verification workflows (stage R)
 
 These workflows keep a CT system's measurements tied to the metre: the system is tested when it is installed and at intervals, [reference objects](../glossary/r.md#reference-object) are calibrated, and objects of known size are scanned beside real work.
-They do not change the data of a single scan, but they decide whether its results can be trusted, and they supply the references that every experimental uncertainty route needs.
+They do not change the data of a single scan, but they decide whether its results can be trusted, and they supply the references that every experimental [uncertainty](../glossary/u.md#uncertainty) route needs.
 
 Previous: [stage Q (uncertainty)](Q-uncertainty.md) · Next: [stage S (results data model)](S-results-data-model.md) · Works on: every data level, [D0 (raw projections)](../data-levels/D0-raw-projections.md) to [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md); at D4 only the whole chain, including the system's own surface determination, can be tested
 
@@ -51,7 +51,7 @@ Standards themselves are on [Acceptance and reverification test documents for CT
 
 Artefact designs are on [Reference objects and calibration artefacts](../topics/reference-objects/README.md).
 
-- A thesis groups CT artefacts by purpose: performance verification and scale, specific properties (resolution, [focal spot](../glossary/f.md#focal-spot), drift, [porosity](../glossary/p.md#porosity)), geometry calibration, and uncertainty evaluation with calibrated workpieces [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
+- A thesis groups CT artefacts by purpose: performance verification and scale, specific properties ([resolution](../glossary/r.md#resolution), [focal spot](../glossary/f.md#focal-spot), drift, [porosity](../glossary/p.md#porosity)), geometry calibration, and uncertainty evaluation with calibrated workpieces [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
   - Its catalogue runs from [ball bars](../glossary/b.md#ball-bar) and ball plates to step cylinders, hole plates and free-form standards.
   - Carbon-fibre frames with ruby spheres recur for stability, stiffness and contrast; polymers are noted as not stable in the long term.
 - A keynote review catalogues artefacts per purpose and their calibration [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
@@ -164,6 +164,7 @@ Artefact designs are on [Reference objects and calibration artefacts](../topics/
 - [Families of reference objects](../topics/reference-objects/reference-object-families.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
+- [Glossary: I](../glossary/i.md)
 - [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
 - [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)

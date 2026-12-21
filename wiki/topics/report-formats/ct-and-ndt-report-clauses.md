@@ -37,7 +37,7 @@ Its general items:
 - the [registration level](../../glossary/r.md#registration-level) and the acceptance criteria, with indications above each level, and an appraisal of indications;
 - any crack-like [discontinuity](../../glossary/d.md#discontinuity), whatever its size;
 - details of rejected objects: description, location and size of discontinuities;
-- the inspector's name, qualification level and signature;
+- the inspector's name, [qualification](../../glossary/q.md#qualification) level and signature;
 - the software applied and its version, data storage, and anomalies.
 
 Method-specific items follow; for radiography the standard defers to the documentation clauses of ASTM E1742 or EN ISO 17636-1 and -2.
@@ -53,7 +53,7 @@ Method-specific items follow; for radiography the standard defers to the documen
   - Only its contents were read.
 - The digest places report clauses for weld and casting radiography in three standards recorded under other subjects [ISO 17636-2:2022](../../sources/i/iso-17636-2-digital-radiography-welds_iso_2022.md) [ISO 17635:2025](../../sources/i/iso-17635-ndt-welds-general-rules_iso_2025.md) [EN 12681-1:2017](../../sources/e/en-12681-founding-radiographic-testing_cen_2017.md).
   - Their entries record technique and acceptance content, not report fields.
-- The railway welding standard lists NDT type and extent beside first article and documentation clauses; see [Record and document requirements by sector](sector-record-requirements.md).
+- The railway welding standard lists NDT type and extent beside [first article](../../glossary/f.md#first-article) and documentation clauses; see [Record and document requirements by sector](sector-record-requirements.md).
 
 ## CT in additive manufacturing reports
 

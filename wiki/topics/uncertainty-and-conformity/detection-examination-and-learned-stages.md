@@ -3,20 +3,20 @@
 # Uncertainty beyond measured values: detection, examination and learned stages
 
 Not every result of a CT inspection is a measured quantity: a [defect](../../glossary/d.md#defect) may be found or missed, sorted into a class, or produced by a trained network.
-The general metrology record holds the beginnings of a vocabulary and a practice for such results, and names the uncertainty of learned stages as a gap.
+The general metrology record holds the beginnings of a vocabulary and a practice for such results, and names the [uncertainty](../../glossary/u.md#uncertainty) of learned stages as a gap.
 
 ## In brief
 
 - The draft fourth edition of the VIM adds [nominal properties](../../glossary/n.md#nominal-property) and their "examination", and [ordinal quantities](../../glossary/o.md#ordinal-quantity).
 - Japanese [accreditation](../../glossary/a.md#accreditation) practice requires an uncertainty only for quantitative results; ordinal and nominal results need controlled conditions instead.
-- A metrology review extends conformity risks to ordinal and categorical outcomes.
+- A metrology review extends [conformity](../../glossary/c.md#conformity) risks to ordinal and categorical outcomes.
 - A Polish review argues that NDT indications call for [detection uncertainty](../../glossary/d.md#detection-uncertainty), not [measurement uncertainty](../../glossary/m.md#measurement-uncertainty), expressed through [probability of detection](../../glossary/p.md#probability-of-detection) and false calls.
 - For learned measurement stages, this area found one paywalled review and no open source; the work found later is on [Uncertainty of learned stages](../../stages/uncertainty-of-learned-stages.md).
 
 ## Nominal properties and examination
 
 - The VIM draft of 2023 adds a chapter on nominal properties and their examination [VIM4 draft (2023)](../../sources/v/vim4-2cd-vocabulary-metrology_jcgm_2023.md).
-  - New terms include examinand, examined value, examination procedure, result, reliability and traceability, nominal scale and reference nominal property.
+  - New terms include examinand, examined value, examination procedure, result, reliability and [traceability](../../glossary/t.md#traceability), nominal scale and reference nominal property.
   - It adds ratio and interval quantities and the value of an ordinal quantity.
 - The record notes that categorical CT outputs, such as defect present or absent, or a defect class, might be treated as examinations of nominal properties; the draft does not say so.
 - The draft is not a published edition and may change. See [Metrology vocabulary and basic concepts](metrology-vocabulary.md).
@@ -48,7 +48,7 @@ The general metrology record holds the beginnings of a vocabulary and a practice
   - confidence bounds on POD curves;
   - model-based POD, including image classification on simulated radiographs and a human-factor correction.
 - Round-robin results cited in the review (as cited): manual ultrasonic POD 52.3 % and mechanised 83.6 % on 30–50 mm butt welds; typical NDT POD 60–70 % from large programmes.
-- Validation examples include radiography of 25 mm steel and ultrasonic C-scans of CFRP [delamination](../../glossary/d.md#delamination); radiography is the nearest analogue to CT discussed.
+- [Validation](../../glossary/v.md#validation) examples include radiography of 25 mm steel and ultrasonic C-scans of CFRP [delamination](../../glossary/d.md#delamination); radiography is the nearest analogue to CT discussed.
 - A second part on ISO/IEC 17025 practice for NDT is announced but was not located.
 - POD for CT, with its statistics and CT studies, is on [Probability of detection](../../stages/probability-of-detection.md).
 

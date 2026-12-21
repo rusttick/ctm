@@ -71,7 +71,7 @@ Main article: [General tolerances](../topics/tolerancing-gdt-gps/general-toleran
 A probabilistic form of iterative closest point in which every point carries a covariance that models the locally flat surface around it, taken from its neighbours.
 Residuals are weighted by these covariances; point-to-point and point-to-plane ICP become special cases. [Segal et al. 2009](../sources/g/generalized-icp_segal_2009.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Generative adversarial network
 
@@ -117,6 +117,13 @@ Its American counterpart is ASME Y14.5 GD&T.
 
 Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 
+### Geometry
+
+A term with several senses in the record:
+- in CT acquisition, the positions and orientations of source, rotation axis and detector: see [geometry calibration](g.md#geometry-calibration), [stage C (geometry calibration)](../stages/C-geometry-calibration.md) and [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md);
+- in tolerancing, the form, orientation and location of a part's features as stated by [geometrical product specifications](g.md#geometrical-product-specifications) and geometrical tolerances: see [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
 ### Geometry calibration
 
 *Also: geometric calibration; geometrical calibration*
@@ -154,7 +161,7 @@ Main article: [Asset administration shell and digital product passports](../topi
 
 Registration that does not need a starting alignment near the answer: it searches the whole space of poses, or starts from feature correspondences. [Yang et al. 2016](../sources/g/go-icp-global-optimal-registration_yang_2016.md) [Zhou et al. 2016](../sources/f/fast-global-registration_zhou_2016.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Global risk
 
@@ -242,6 +249,8 @@ Main article: [Metal and multi-material effects](../topics/xray-physics-and-mate
 One of three ways of extracting surface points in a published classification, beside marching cubes and the gradient maximum along the normal.
 The research did not read a description of how it works. [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
 
+Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
 ### Green part
 
 *Also: green parts; green compact; brown part; brown parts; powder compact; 粉末成形体*
@@ -257,13 +266,15 @@ Main article: [Powder metallurgy and sintering defects](../topics/defects-by-mat
 
 The number stored in one voxel of a reconstructed CT volume; it rises with the X-ray attenuation of the material there (general definition).
 
+Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
+
 ### Guard band
 
 *Also: guard bands; guarded acceptance; guarded rejection; Schutzabstand; ochranné pásmo; защитная полоса; 保护带; 보호대역; pasmo ochronne; zona de seguridad; bandas de guarda; banda di guardia*
 
 A margin by which the acceptance limit is moved away from the tolerance limit to lower the risk of a wrong decision; it is often set equal to the expanded uncertainty. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [Statements of conformity and guard bands in practice](../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 
 ### Guide to the expression of uncertainty in measurement
 
@@ -271,4 +282,4 @@ Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and
 
 The base document of uncertainty evaluation: it defines the measurement model, Type A and Type B evaluation, the law of propagation of uncertainty and the expanded uncertainty. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)

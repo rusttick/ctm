@@ -38,7 +38,7 @@ For an inspection that must be re-run years later, it is what ties the program t
   - Formatting for a locale or time zone is left to run time.
 - About 15 % of the failures in a study of 709 000 rebuilt packages were attributed to embedded build dates [Malka et al. 2025](../../sources/f/functional-package-reproducible-scale_malka_2025.md).
 - An early experiment built 485 derivations twice on two machines [Dolstra et al. 2010](../../sources/n/nixos-purely-functional-distribution_dolstra_2010.md):
-  - 3.4 % of regular files differed in content, 0.4 % after filtering file types known to carry timestamps, and 0.03 % in size;
+  - 3.4 % of regular files differed in content, 0.4 % after [filtering](../../glossary/f.md#filtering) file types known to carry timestamps, and 0.03 % in size;
   - differences came mostly from timestamps and host names, and none was observed to change behaviour.
 
 ## How often builds are reproducible

@@ -21,7 +21,7 @@ This page sets out the difference between [machine-readable](../../glossary/m.md
   - It notes that the VIM in its current form is not machine-readable, and mentions RDF-based structures under an open-world approach.
   - The scale itself is on [Digital maturity of the quality infrastructure and machine-readable standards](digital-maturity-and-machine-readable-standards.md).
 - A Chinese group argues that XML certificates are machine-readable but not machine-understandable [Wang et al. 2024b](../../sources/d/dcc-measurement-terminology-ontology_wang_2024.md).
-  - Unit ontologies (QUDT, the OM ontology, a VIM ontology and the SI Reference Point among them) do not cover results, uncertainty, conditions or instruments.
+  - Unit ontologies (QUDT, the OM ontology, a VIM ontology and the SI Reference Point among them) do not cover results, [uncertainty](../../glossary/u.md#uncertainty), conditions or instruments.
 - Brazil's national institute separates "machine readable" from "machine interpretable" in the same way [Saboia L. Souza 2025](../../sources/d/dcc-ontologies-ai-agents-inmetro_saboia_2025.md).
 
 ## The Semantic SI ontology
@@ -32,7 +32,7 @@ A PTB and TIB ontology is the OWL counterpart of the D-SI [schema](../../glossar
 - Uncertainty is split into univariate (for example expanded uncertainty with [coverage factor](../../glossary/c.md#coverage-factor) and probability, or a [coverage interval](../../glossary/c.md#coverage-interval)), multivariate (covariance-based) and lists of univariate uncertainties.
 - Units and [quantity kinds](../../glossary/q.md#quantity-kind) align with the [SI Reference Point](../../glossary/s.md#si-reference-point) and QUDT.
 - Turning the XML schema into OWL loses order, because OWL has no native ordered sequence; order must be modelled explicitly.
-- Validation runs in three steps: a Python tool generates OWL individuals from D-SI XML, [SHACL](../../glossary/s.md#shacl) shapes are checked with pySHACL, and OWL reasoners test consistency.
+- [Validation](../../glossary/v.md#validation) runs in three steps: a Python tool generates OWL individuals from D-SI XML, [SHACL](../../glossary/s.md#shacl) shapes are checked with pySHACL, and OWL reasoners test consistency.
 - Applications named: the certificate ontology, and an engineering-data ontology whose numerical variables are to reuse its uncertainty model.
 - Behaviour on large data sets and in distributed systems is left for future work.
 

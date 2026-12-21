@@ -7,7 +7,7 @@ This folder describes the objects themselves, what they are made of, how their r
 
 ## In brief
 
-- Each family exposes one kind of error: length and scale, probing, [material influence](../../glossary/m.md#material-influence), scanner geometry, resolution, [defects](../../glossary/d.md#defect), or the errors of one task.
+- Each family exposes one kind of error: length and scale, probing, [material influence](../../glossary/m.md#material-influence), scanner geometry, [resolution](../../glossary/r.md#resolution), [defects](../../glossary/d.md#defect), or the errors of one task.
 - Calibrated spheres on carbon-fibre or ceramic supports carry most length tests, because sphere centres depend little on the surface threshold.
 - [Hole plates](../../glossary/h.md#hole-plate), [step cylinders](../../glossary/s.md#step-cylinder) and multi-material cubes add the influence of the material the X-rays cross; whether they test the same errors as spheres is disputed.
 - Thin hole-grid foils, sphere bodies and [multi-sphere standards](../../glossary/m.md#multi-sphere-standard) calibrate scanner geometry and [voxel size](../../glossary/v.md#voxel-size), some to 1e-5 or 100 nm as stated.
@@ -38,7 +38,7 @@ This folder describes the objects themselves, what they are made of, how their r
 - [stage R (calibration and verification workflows)](../../stages/R-calibration-and-verification.md) — acceptance and [reverification tests](../../glossary/r.md#reverification-test), artefact calibration and [interim checks](../../glossary/i.md#interim-check) all run on these objects.
 - [stage C (geometry calibration)](../../stages/C-geometry-calibration.md) — point-marker phantoms, hole grids and multi-sphere standards give the scanner geometry.
 - [stage G (scale correction)](../../stages/G-scale-correction.md) — ball bars, ball plates and hole foils give the scale correction factor.
-- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — the artefact's calibration uncertainty enters [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty); [calibrated workpieces](../../glossary/c.md#calibrated-workpiece) serve substitution.
+- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — the artefact's calibration [uncertainty](../../glossary/u.md#uncertainty) enters [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty); [calibrated workpieces](../../glossary/c.md#calibrated-workpiece) serve substitution.
 - [stage I (surface determination)](../../stages/I-surface-determination.md) — probing spheres and two-sphere artefacts expose the effect of the surface threshold.
 - [stage E (volume artefact correction)](../../stages/E-volume-artefact-correction.md) — multi-material artefacts benchmark beam-hardening and multi-material corrections.
 - [stage F (noise and resolution)](../../stages/F-noise-and-resolution.md) and [stage P (data quality and limits)](../../stages/P-data-quality.md) — resolution, detectability and focal-spot objects measure what the data can resolve.
@@ -50,7 +50,7 @@ This folder describes the objects themselves, what they are made of, how their r
 
 - How an artefact's calibration uncertainty carries into the uncertainty of real parts of other material and size.
 - Whether artefacts with low and with high material influence test the same error sources; findings on step cylinders, hole plates and asymmetric gauges conflict.
-- Whether a standard should prescribe one artefact type or design criteria, and whether same-material or material-neutral artefacts better serve traceability.
+- Whether a standard should prescribe one artefact type or design criteria, and whether same-material or material-neutral artefacts better serve [traceability](../../glossary/t.md#traceability).
 - How internal features can be calibrated traceably without taking the object apart.
 - Long-term stability of carbon-fibre frames, adhesives and low-cost polymers; sphere form, homogeneity and grades.
 - Dimensional artefacts for steel and nickel parts at MeV energies; artefacts for assemblies, fibre orientation, foams and elastomers.

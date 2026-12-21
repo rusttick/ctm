@@ -3,7 +3,7 @@
 # Chunked array stores: Zarr, OME-Zarr and N5
 
 [Zarr](../../glossary/z.md#zarr) and [N5](../../glossary/n.md#n5) store a large array as many small, separately compressed pieces ([chunks](../../glossary/c.md#chunk)) plus short [JSON](../../glossary/j.md#json) descriptions, so a program can read one region of a volume without reading the whole file, also over a network.
-[OME-Zarr](../../glossary/o.md#ome-zarr) adds rules for images: physical units, voxel size, several resolution levels and label images stored beside the [raw data](../../glossary/r.md#raw-data).
+[OME-Zarr](../../glossary/o.md#ome-zarr) adds rules for images: physical units, voxel size, several [resolution](../../glossary/r.md#resolution) levels and label images stored beside the [raw data](../../glossary/r.md#raw-data).
 
 ## In brief
 

@@ -40,7 +40,7 @@ Those comparison reports document how such artefacts are specified, handled, shi
 ## Stability, handling and transport
 
 - The Asia-Pacific report records shipping under a customs carnet, transport at 10–40 °C and humidity from below 30 % to above 90 % [Takatsuji 2012](../../sources/a/apmp-l-k6-ball-hole-plate-comparison_takatsuji_2012.md).
-  - Neither artefact was damaged; the ball plate's largest change was about 0.15 µm, below the pilot's uncertainty.
+  - Neither artefact was damaged; the ball plate's largest change was about 0.15 µm, below the pilot's [uncertainty](../../glossary/u.md#uncertainty).
   - The hole plate changed by about the pilot's uncertainty: either its uncertainty was underestimated or the plate was not stable enough.
   - Hole-plate results were worse overall; the report names the plate's lack of sturdiness and imperfect dimensions as possible reasons.
 - In the European ball-plate comparison the pilot checked the plate before, during and after circulation and found it stable [Jusko 2012](../../sources/e/euromet-l-k6-ball-plate-comparison_jusko_2013.md).

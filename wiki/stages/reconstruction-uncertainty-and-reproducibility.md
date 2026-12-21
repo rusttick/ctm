@@ -17,7 +17,7 @@ A second question is whether the same data and software give the same volume on 
 
 ### Monte Carlo over geometry parameters
 
-- For each trial, the geometry parameters (source, axis, detector position and tilt) are drawn from their uncertainty and the same [projections](../glossary/p.md#projection) are reconstructed again
+- For each trial, the geometry parameters (source, axis, detector position and tilt) are drawn from their [uncertainty](../glossary/u.md#uncertainty) and the same [projections](../glossary/p.md#projection) are reconstructed again
   [Ferrucci et al. 2021](../sources/m/monte-carlo-reconstruction-uncertainty-ct_ferrucci_2021.md).
   - The trials are reduced to three volumes: central value, lower and upper limit per voxel.
   - [Surface determination](../glossary/s.md#surface-determination) and a length measurement on the three volumes give an interval for the length.
@@ -114,7 +114,6 @@ A second question is whether the same data and software give the same volume on 
 - [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md)
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Geometry calibration (stage C)](C-geometry-calibration.md)
-- [Glossary: B](../glossary/b.md)
 - [Glossary: V](../glossary/v.md)
 - [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Processing stages](README.md)

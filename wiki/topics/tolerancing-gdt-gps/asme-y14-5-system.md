@@ -10,7 +10,7 @@ A CT result for a part drawn to ASME must be read against these rules and defaul
 - The current edition is Y14.5-2018, reaffirmed in 2024 and on stabilized maintenance; earlier editions are still on many drawings.
 - Its defaults include [Rule #1](../../glossary/e.md#envelope-requirement) (size limits form through a perfect-form envelope) and the [simultaneous requirement](../../glossary/c.md#combined-zone).
 - Y14.5.1-2019 defines computable "actual values" and makes a constrained least-squares datum the default.
-- The American line is built around functional gauging; ISO leans to coordinate measurement and stated uncertainty, per one comparison.
+- The American line is built around functional gauging; ISO leans to coordinate measurement and stated [uncertainty](../../glossary/u.md#uncertainty), per one comparison.
 - [Composite frames](../../glossary/c.md#composite-tolerance), a two-tier callout for position and profile, are a feature of ASME practice.
 - Neither standard was read in full; the record holds catalogue pages, public front matter and secondary papers.
 

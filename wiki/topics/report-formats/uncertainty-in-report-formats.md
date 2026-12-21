@@ -7,7 +7,7 @@ This page compares what the research records for printed certificates, first-art
 
 ## In brief
 
-- [Calibration certificates](../../glossary/c.md#calibration-certificate) from accredited laboratories must state uncertainty in the unit of the [measurand](../../glossary/m.md#measurand).
+- [Calibration certificates](../../glossary/c.md#calibration-certificate) from accredited laboratories must state [uncertainty](../../glossary/u.md#uncertainty) in the unit of the [measurand](../../glossary/m.md#measurand).
 - A Brazilian [accreditation](../../glossary/a.md#accreditation) rule allows at most two significant digits for the [expanded uncertainty](../../glossary/s.md#standard-uncertainty) and rounds the result to match.
 - First-article forms and the American measurement-reporting standard have no place for uncertainty.
 - QIF allows a combined uncertainty and a mean error per value, both optional, with no stated [coverage factor](../../glossary/c.md#coverage-factor).
@@ -23,8 +23,8 @@ This page compares what the research records for printed certificates, first-art
 - The Brazilian rule for calibration laboratories states [NIT-DICLA-021](../../sources/n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md):
   - the expanded uncertainty has at most two significant digits;
   - the result is rounded to the last significant digit of the expanded uncertainty, by the usual rules;
-  - a technical committee asked whether a result may show more decimals than the instrument resolution, e.g. 50,1 °C ± 0,05 °C against 50,10 °C ± 0,05 °C.
-- A Chinese medical-device self-test report lists each test instrument with its expanded uncertainty and coverage factor, [maximum permissible error](../../glossary/m.md#maximum-permissible-error), accuracy class and traceability route [NMPA 2021](../../sources/m/medical-device-self-test-report-framework_nmpa_2021.md).
+  - a technical committee asked whether a result may show more decimals than the instrument [resolution](../../glossary/r.md#resolution), e.g. 50,1 °C ± 0,05 °C against 50,10 °C ± 0,05 °C.
+- A Chinese medical-device self-test report lists each test instrument with its expanded uncertainty and coverage factor, [maximum permissible error](../../glossary/m.md#maximum-permissible-error), accuracy class and [traceability](../../glossary/t.md#traceability) route [NMPA 2021](../../sources/m/medical-device-self-test-report-framework_nmpa_2021.md).
 - A US defence report outline asks for calibration status and accuracy of each test instrument, not for the uncertainty of results [DI-NDTI-80809B](../../sources/t/test-inspection-report-did_dod_1997.md).
 
 ## Forms for people
@@ -119,7 +119,6 @@ This page compares what the research records for printed certificates, first-art
 - [Digital certificates and reports as outputs](digital-certificates-and-reports.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
-- [Glossary: C](../../glossary/c.md)
 - [Glossary: Q](../../glossary/q.md)
 - [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Lineage of results formats](results-format-lineage.md)

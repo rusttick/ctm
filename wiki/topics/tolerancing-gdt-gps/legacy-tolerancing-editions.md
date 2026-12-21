@@ -2,7 +2,7 @@
 
 # Legacy editions on old drawings
 
-Drawings stay in use for decades, so a first article today may be checked against a drawing made to an ASME, ISO or national edition that has since been replaced.
+Drawings stay in use for decades, so a [first article](../../glossary/f.md#first-article) today may be checked against a drawing made to an ASME, ISO or national edition that has since been replaced.
 The same symbol can mean something different in an older edition, and the default rules (such as whether size limits form) have changed; this page lists the edition chains the record holds.
 
 ## In brief

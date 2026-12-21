@@ -2,14 +2,14 @@
 
 # The digital SI: values, units and uncertainty for machines
 
-Software can compare two measured values only if it knows exactly which quantity, unit and uncertainty each one has, and a unit written as free text does not say that reliably.
+Software can compare two measured values only if it knows exactly which quantity, unit and [uncertainty](../../glossary/u.md#uncertainty) each one has, and a unit written as free text does not say that reliably.
 The metrology community is therefore building a digital form of the International System of Units (SI), from the D-SI format used in certificates to a knowledge graph of the SI kept by the BIPM.
 
 ## In brief
 
 - [D-SI](../../glossary/d.md#d-si) writes every number as value, SI unit and uncertainty; certificates use it for all results.
 - It grades units by how [machine-readable](../../glossary/m.md#machine-readable) they are, from platinum to bronze; non-SI units are allowed only for transition.
-- In use, the D-SI lost numeric resolution (1.00 stored as 1); a 2026 paper on this was blocked.
+- In use, the D-SI lost numeric [resolution](../../glossary/r.md#resolution) (1.00 stored as 1); a 2026 paper on this was blocked.
 - The General Conference on Weights and Measures asked in 2022 for an SI Digital Framework, and in 2026 for its extension.
 - The [SI Reference Point](../../glossary/s.md#si-reference-point) publishes the SI Brochure as linked knowledge graphs, with a web address for every unit, prefix, constant and decision.
 - A proposed [metrology information layer](../../glossary/m.md#metrology-information-layer) adds a quantity-kind identifier to value and unit; an [ontology](../../glossary/o.md#ontology) mirrors D-SI for reasoning.
@@ -63,7 +63,7 @@ Version 1.0.0 was announced as the first stable release in June 2026 [SI Referen
 - Every entity has a resolvable web address used as a [persistent identifier](../../glossary/p.md#persistent-identifier), for example one for the metre.
 - Access is by web pages, a REST interface returning JSON, XML or [RDF](../../glossary/r.md#resource-description-framework) Turtle, a [SPARQL](../../glossary/s.md#sparql) endpoint and a tool that parses units such as µm or m s-1.
 - Further graphs classify calibration services of the [key comparison](../../glossary/k.md#key-comparison) database by field; for length they include CMMs, CMM artefacts, form and complex geometry.
-- Stated purposes include digital traceability and harmonising digital calibration and reference-material certificates.
+- Stated purposes include digital [traceability](../../glossary/t.md#traceability) and harmonising digital calibration and reference-material certificates.
 - Parts are still labelled beta; the quantity list is to be extended.
 - Its data are recorded as part of [DCC ontology and SI Digital Framework data](../../software/dcc-ontology-and-si-digital-framework-data.md) (CC-BY-3.0-IGO for the BIPM repository).
 
@@ -122,8 +122,10 @@ Version 1.0.0 was announced as the first stable release in June 2026 [SI Referen
 - [Digital maturity of the quality infrastructure and machine-readable standards](digital-maturity-and-machine-readable-standards.md)
 - [Digital quality infrastructure](README.md)
 - [Formats for result records](../../stages/result-record-formats.md)
+- [Glossary: D](../../glossary/d.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: Q](../../glossary/q.md)
+- [Glossary: R](../../glossary/r.md)
 - [Glossary: S](../../glossary/s.md)
 - [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Ontologies and semantic approaches for certificates](ontologies-for-certificates.md)

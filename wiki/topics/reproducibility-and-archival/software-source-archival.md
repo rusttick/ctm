@@ -42,7 +42,7 @@ This page covers a universal archive of public source code, identifiers computed
   - The hashes are compatible with the object model of a widely used distributed version-control system.
   - Qualified identifiers add the origin URL, the visit snapshot, an anchor, a path and line ranges.
   - Files prone to SHA-1 collision attacks are detected and get no valid identifier.
-  - Resolution, retrieving the object, is out of scope.
+  - [Resolution](../../glossary/r.md#resolution), retrieving the object, is out of scope.
 - It was adopted as ISO/IEC 18670:2025 (paywalled) through the publicly available specification route.
 
 ## Archive, reference, description, citation

@@ -18,7 +18,7 @@ Previous: [stage A (scan planning)](A-scan-planning.md) · Next: [stage C (geome
 
 ## What is possible at each data level
 
-- [D0 (raw projections)](../data-levels/D0-raw-projections.md): all families on this page: per-pixel and spectral flat fields, flat-field uncertainty, ring and stripe filters, noise models on raw counts, scatter estimation, [beam-hardening linearisation](../glossary/b.md#beam-hardening-linearisation); lag only as a detector operating mode.
+- [D0 (raw projections)](../data-levels/D0-raw-projections.md): all families on this page: per-pixel and spectral flat fields, flat-field [uncertainty](../glossary/u.md#uncertainty), ring and stripe filters, noise models on raw counts, scatter estimation, [beam-hardening linearisation](../glossary/b.md#beam-hardening-linearisation); lag only as a detector operating mode.
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): only the steps the system did not apply: sinogram ring and stripe filters, scatter estimation, linearisation. Flat-field and raw-count methods are lost.
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md), [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): not applicable. The system applied this stage before export; it cannot be redone. Volume-side corrections are [stage E (volume artefact correction)](E-volume-artefact-correction.md).
 
@@ -63,7 +63,7 @@ What counts as "raw" varies: one practice paper defines the original radiographi
 
 - Thermal drift moves the focal spot and distorts the manipulator during a scan, so projections shift against each other [de Oliveira et al. 2014](../sources/t/thermal-drift-geometric-errors-ct_deoliveira_2014.md).
   - A re-taken first projection at the end gives the shift, spread over all projections in proportion; sphere [roundness](../glossary/r.md#roundness) error fell (abstract only, no numbers).
-- On one 450 kV system, changing the focal spot from 0.4 to 1.0 mm changed the resolution (MTF) by only about 5 %; [detector cross-talk](../glossary/d.md#detector-cross-talk) was the larger blur [Karimi et al. 2022](../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md).
+- On one 450 kV system, changing the focal spot from 0.4 to 1.0 mm changed the [resolution](../glossary/r.md#resolution) (MTF) by only about 5 %; [detector cross-talk](../glossary/d.md#detector-cross-talk) was the larger blur [Karimi et al. 2022](../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md).
 - A ball-phantom calibration names focal-spot drift as future work [Zhao et al. 2015a](../sources/g/geometric-parameters-two-piece-ball-micro-ct_zhao_2015.md).
 
 ### Scatter

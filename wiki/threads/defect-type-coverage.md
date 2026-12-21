@@ -12,7 +12,7 @@ This page goes through the defect types and says, for each, which of the three t
 - [Cracks](../glossary/c.md#crack), [inclusions](../glossary/i.md#inclusion), [weld imperfections](../glossary/i.md#imperfection), density variation, fill and [potting](../glossary/e.md#encapsulation), foam cells and assembly defects have taxonomies or nothing; CT method sources are missing or only transferred from other fields.
 - Most [acceptance limits](../glossary/a.md#acceptance-limit) are 2D or visual, and how a 2D limit becomes a volumetric one is open.
 - Criticality sources tie CT-measured pores to [fatigue](../glossary/f.md#fatigue); [fracture-mechanics](../glossary/f.md#fracture-mechanics) procedures were not found in open form.
-- No source gives the size uncertainty of a pore as a function of threshold and [voxel size](../glossary/v.md#voxel-size).
+- No source gives the size [uncertainty](../glossary/u.md#uncertainty) of a pore as a function of threshold and [voxel size](../glossary/v.md#voxel-size).
 
 ## Where defects come up
 

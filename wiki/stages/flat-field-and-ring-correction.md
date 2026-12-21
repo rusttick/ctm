@@ -8,7 +8,7 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
 ## In brief
 
 - The two-point [flat-field correction](../glossary/f.md#flat-field-correction) uses one [dark field](../glossary/d.md#dark-field) and one flat field per pixel and assumes a straight-line response.
-- Extensions fit a response curve per pixel, map the [scintillator](../glossary/s.md#scintillator) thickness, carry the flat-field uncertainty into reconstruction, or model flat fields per energy bin.
+- Extensions fit a response curve per pixel, map the [scintillator](../glossary/s.md#scintillator) thickness, carry the flat-field [uncertainty](../glossary/u.md#uncertainty) into reconstruction, or model flat fields per energy bin.
 - Most of these need extra calibration frames or the individual flat frames, which exist only at [D0 (raw projections)](../data-levels/D0-raw-projections.md).
 - Sinogram filters and fits remove stripes and also work on [D1 (corrected projections)](../data-levels/D1-corrected-projections.md) data.
 - Many tests use [synchrotron](../glossary/s.md#synchrotron), neutron or medical data; laboratory industrial tests are few.
@@ -64,7 +64,7 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
   - A variant constrains the error to be constant over angle, which fits non-uniform detector sensitivity. Tested on simulations and one synchrotron data set.
 - Compensation coefficients per detector unit, allowed to vary with view, are estimated with a sparsity constraint on the image [Zhu et al. 2024](../sources/d/dual-domain-regularization-ring-artifact-ct_zhu_2024.md).
   - Tested on one [photon-counting detector](../glossary/p.md#photon-counting-detector) (100 kV, 720 views, two energy bins).
-  - Its review notes that ring removal on the volume in polar coordinates risks loss of resolution; that route belongs to [stage E (volume artefact correction)](E-volume-artefact-correction.md).
+  - Its review notes that ring removal on the volume in polar coordinates risks loss of [resolution](../glossary/r.md#resolution); that route belongs to [stage E (volume artefact correction)](E-volume-artefact-correction.md).
 
 ## Open-source tools
 

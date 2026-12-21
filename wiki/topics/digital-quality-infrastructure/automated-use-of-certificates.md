@@ -19,11 +19,11 @@ This page describes the demonstrators and pilots the research recorded, from rec
 A demonstrator led by Germany's materials institute monitors a process temperature with four sensors whose calibrations arrive as certificates [Brunner et al. 2026](../../sources/a/automated-traceability-process-monitoring-dcc_brunner_2026.md). Once a certificate is dropped in, the steps run on their own:
 
 1. [Schema validation](../../glossary/s.md#schema-validation), with the [schema](../../glossary/s.md#schema) found from the certificate's own preamble.
-2. [Electronic seal](../../glossary/e.md#electronic-seal) validation in five steps: integrity, validity period of the key certificate (two years in the example), non-revocation, path to a trusted root, and the [digital accreditation symbol](../../glossary/d.md#digital-accreditation-symbol).
+2. [Electronic seal](../../glossary/e.md#electronic-seal) [validation](../../glossary/v.md#validation) in five steps: integrity, validity period of the key certificate (two years in the example), non-revocation, path to a trusted root, and the [digital accreditation symbol](../../glossary/d.md#digital-accreditation-symbol).
    The result is shown as three indicators: integrity, authentic issuer and [accreditation](../../glossary/a.md#accreditation).
 3. Receiving inspection against system parameters: the right sensor and the recalibration interval.
-4. Reading reference and measured values by their [refTypes](../../glossary/r.md#reftype), fitting a correction function and determining the uncertainty.
-5. Correcting live readings and judging process conformity in three states; see [Machine-readable statements of conformity](machine-readable-conformity-statements.md).
+4. Reading reference and measured values by their [refTypes](../../glossary/r.md#reftype), fitting a correction function and determining the [uncertainty](../../glossary/u.md#uncertainty).
+5. Correcting live readings and judging process [conformity](../../glossary/c.md#conformity) in three states; see [Machine-readable statements of conformity](machine-readable-conformity-statements.md).
 
 The authors contrast this with paper certificates (forgery, transcription errors). The code is published; the authors call it a starting point, not production software.
 
@@ -58,7 +58,7 @@ A consortium had earlier built a two-link temperature chain with seals and an im
 - The doctoral thesis around it adds sensor trust in collaborative sensing and a platform-based calibration process for the pharmaceutical industry [Mustapää 2022](../../sources/m/metrology-digitalisation-iiot-thesis_mustapaa_2022.md).
   - It names harmonised domain practice and differing national signature rules as main obstacles, and discusses a separate global PKI for metrology.
 - A PTB study restructured an industrial test-bed data set of 24 sensors to be [FAIR](../../glossary/f.md#fair-data-principles) and traceable [Dorst et al. 2023](../../sources/f/fair-traceable-data-sets-case-study_dorst_2023.md):
-  - D-SI units and quantities, [ontology](../../glossary/o.md#ontology) terms for [quantity kinds](../../glossary/q.md#quantity-kind) and sensors, and calibration-derived uncertainty as the traceability link.
+  - D-SI units and quantities, [ontology](../../glossary/o.md#ontology) terms for [quantity kinds](../../glossary/q.md#quantity-kind) and sensors, and calibration-derived uncertainty as the [traceability](../../glossary/t.md#traceability) link.
 - A Chinese group stores reduced certificates on RFID tags and uses their calibration points for piecewise-linear correction of logger readings [Kan et al. 2024](../../sources/d/dcc-rfid-tag-storage_kan_2024.md).
   - The calibration points of one logger had an expanded uncertainty of 0.1 °C; the authors state that the correction reduced the logger errors.
 

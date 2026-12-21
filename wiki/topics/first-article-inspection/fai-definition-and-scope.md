@@ -2,7 +2,7 @@
 
 # What first article inspection is
 
-First article inspection checks the first parts made by a planned production process against every requirement of their design, to show that the process, and not only the part, can make conforming product.
+[First article](../../glossary/f.md#first-article) inspection checks the first parts made by a planned production process against every requirement of their design, to show that the process, and not only the part, can make conforming product.
 The term comes from aerospace and defence; other sectors run a similar gate under other names, and the sources draw its boundaries in different places.
 
 ## In brief
@@ -48,10 +48,10 @@ The term comes from aerospace and defence; other sectors run a similar gate unde
   - The manual itself was not read (paywalled); the description comes from the publisher and a review.
 - Automotive series production: [layout inspection](../../glossary/l.md#layout-inspection) is only the complete dimensional measurement against the design record, with no performance or material tests [IATF 16949 FAQs](../../sources/i/iatf-16949-faqs_iatf_2026.md).
 - US government procurement: first article approval shows that the contractor can supply product meeting all acceptance requirements [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md).
-- A French aerospace supplier clause gives FAI two aims: conformity to the order's requirements, and producibility [Aviatec Global Aviation 2021](../../sources/s/supplier-quality-requirements-iav011_aviatec_2021.md).
+- A French aerospace supplier clause gives FAI two aims: [conformity](../../glossary/c.md#conformity) to the order's requirements, and producibility [Aviatec Global Aviation 2021](../../sources/s/supplier-quality-requirements-iav011_aviatec_2021.md).
 - Korean defence: quality assurance of the initial-production item judges whether mass production is feasible and conforms to the specification fixed after development [Yu et al. 2021](../../sources/i/initial-product-software-qa-weapon-system_yu_2021.md).
 - Japanese automotive: [early-stage control](../../glossary/e.md#early-stage-control) is a period of special management from new-product development until production is stable [Takanashi 2016](../../sources/i/initial-flow-control-overseas-subsidiary_takanashi_2016.md).
-- An encyclopaedia article describes FAI as production validation of a new or modified process, done by the supplier and reviewed by the purchaser, usually as a purchase-order requirement [Wikipedia 2025](../../sources/f/first-article-inspection_wikipedia_2026.md).
+- An encyclopaedia article describes FAI as production [validation](../../glossary/v.md#validation) of a new or modified process, done by the supplier and reviewed by the purchaser, usually as a purchase-order requirement [Wikipedia 2025](../../sources/f/first-article-inspection_wikipedia_2026.md).
   - It lists its purposes: drawings reflect design changes, every process parameter is verified, tooling is verified, and production capability is shown.
   - The article carries "needs more citations" and "essay-like" warnings.
 
@@ -60,7 +60,7 @@ The term comes from aerospace and defence; other sectors run a similar gate unde
 - The encyclopaedia separates a [first article test](../../glossary/f.md#first-article-test) (FAT), made of special tests often run at third-party laboratories, from FAI [Wikipedia 2025](../../sources/f/first-article-inspection_wikipedia_2026.md).
 - US procurement regulations speak of first article testing and approval; the tests and the report data are set in each contract [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md) [DLAD Subpart 9.3](../../sources/d/dlad-subpart-9-3-first-article_dla_2024.md).
 - Naval shipbuilding uses "first article test" for validating a robotic welding procedure on a production part; only search snippets were seen [NAVSEA S9074-AQ-GIB-010/248](../../sources/w/welding-brazing-qualification-s9074-aq-gib-010-248_navsea_1995.md).
-- Civil aviation authorities speak of [conformity inspection](../../glossary/c.md#conformity-inspection); post-Soviet regimes of qualification and [type tests](../../glossary/t.md#type-test). These are on [Authority conformity inspection and government first article testing](authority-and-government-first-article.md) and [National first article regimes](fai-national-regimes.md).
+- Civil aviation authorities speak of [conformity inspection](../../glossary/c.md#conformity-inspection); post-Soviet regimes of [qualification](../../glossary/q.md#qualification) and [type tests](../../glossary/t.md#type-test). These are on [Authority conformity inspection and government first article testing](authority-and-government-first-article.md) and [National first article regimes](fai-national-regimes.md).
 
 ## Where FAI sits in quality-management standards
 
@@ -137,6 +137,7 @@ The term comes from aerospace and defence; other sectors run a similar gate unde
 - [First article inspection](README.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
 - [Glossary: O](../../glossary/o.md)
 - [Glossary: Q](../../glossary/q.md)
 - [Glossary: S](../../glossary/s.md)

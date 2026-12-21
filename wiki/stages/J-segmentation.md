@@ -14,7 +14,7 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 - Mixture models with blurred interfaces read phase fractions, blur and noise straight from the unsegmented histogram.
 - Learned methods range from no labels at all to about a thousand labelled images; their training data are mostly medical or from materials science.
 - Almost no source measures how segmentation affects dimensional results.
-- No source carries segmentation uncertainty into surface position or into a measured dimension.
+- No source carries segmentation [uncertainty](../glossary/u.md#uncertainty) into surface position or into a measured dimension.
 
 ## What is possible at each data level
 
@@ -112,7 +112,7 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 
 - What this stage can produce: per-voxel class probabilities (random walker, mixtures), ensembles of plausible segmentations, calibrated probabilities and conformal sets.
   Details are on [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md).
-- Where the chain breaks: no source propagates segmentation uncertainty into surface position or into a dimensional result with traceability.
+- Where the chain breaks: no source propagates segmentation uncertainty into surface position or into a dimensional result with [traceability](../glossary/t.md#traceability).
 - At [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md), segmentation and its uncertainty are lost with the grey values.
 
 ## Gaps and open questions

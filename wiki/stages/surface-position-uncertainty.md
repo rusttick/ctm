@@ -9,7 +9,7 @@ This page gathers what the research found on describing that doubt point by poin
 
 - Some reconstructions give a distribution of [grey values](../glossary/g.md#grey-value) per [voxel](../glossary/v.md#voxel) instead of a single value; these are the raw material for per-point [uncertainty](../glossary/m.md#measurement-uncertainty).
 - [Probabilistic marching cubes](../glossary/p.md#probabilistic-marching-cubes) turn per-voxel means and [covariances](../glossary/c.md#covariance) into a [level-crossing probability](../glossary/l.md#level-crossing-probability) per cell.
-- A [local quality value](../glossary/l.md#local-quality-value) flags unreliable surface points but is not a calibrated uncertainty.
+- A [local quality value](../glossary/l.md#local-quality-value) flags unreliable surface points but is not a calibrated [uncertainty](../glossary/u.md#uncertainty).
 - The choice of [interpolation](../glossary/i.md#interpolation) order moves the surface and can be read as a model uncertainty.
 - No source turns any of these into a [standard uncertainty](../glossary/s.md#standard-uncertainty) per surface point with [metrological traceability](../glossary/m.md#metrological-traceability).
 
@@ -71,10 +71,10 @@ These methods start from projections ([D0 (raw projections)](../data-levels/D0-r
 
 ## Where the chain breaks
 
-- No source turns per-voxel variance into a standard uncertainty per surface point with traceability for CT.
+- No source turns per-voxel variance into a standard uncertainty per surface point with [traceability](../glossary/t.md#traceability) for CT.
 - Level-crossing probabilities are probabilities of position within a cell, not length uncertainties.
 - No reconstructed-volume export in any source carries per-voxel variance.
-- At [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md), filtering has changed the noise that these models assume; no source quantifies the effect.
+- At [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md), [filtering](../glossary/f.md#filtering) has changed the noise that these models assume; no source quantifies the effect.
 - The link to the covariance of a CT [point cloud](../glossary/p.md#point-cloud), used in [stage N (dimensional evaluation)](N-dimensional-evaluation.md), is open.
 
 ## Gaps and open questions

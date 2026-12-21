@@ -33,6 +33,8 @@ Main article: [Surface determination (stage I)](../stages/I-surface-determinatio
 The grey-value profile across a sharp edge in an image; differentiated, it gives the line spread function and from that the resolution of the system.
 An error-function fit to it gives the edge location and the blur width. [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md)
 
+Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
 ### Effective atomic number
 
 *Also: Zeff; Z_eff; эффективный атомный номер*
@@ -207,7 +209,7 @@ Main article: [Data levels](../data-levels/README.md)
 A rule for features of size that the surface must not cross a perfect-form envelope at maximum material size. (general definition)
 ASME Y14.5 works with Rule #1 and the actual mating envelope; the dimensioning standard declared in a model (ASME or ISO) sets whether envelope or independence is the default. [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md) [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md)
 
-Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+Main article: [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 
 ### Epistemic uncertainty
 
@@ -317,6 +319,8 @@ Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-s
 
 An iterative fitting procedure for probabilistic models; coherent point drift uses it to fit its Gaussian mixture to a point set. [Myronenko & Song 2010](../sources/c/coherent-point-drift-registration_myronenko_2010.md)
 The research holds no description of how it works.
+
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Exposure time
 

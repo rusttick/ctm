@@ -7,7 +7,7 @@ This page follows that record through the pipeline and the background topics, fr
 
 ## In brief
 
-- A [traceable](../glossary/m.md#metrological-traceability) result names the measured property, the measuring system, a value with a documented uncertainty and the references used.
+- A [traceable](../glossary/m.md#metrological-traceability) result names the measured property, the measuring system, a value with a documented [uncertainty](../glossary/u.md#uncertainty) and the references used.
 - [Machine-readable](../glossary/m.md#machine-readable) formats each cover part of a record: [QIF](../glossary/q.md#qif) for dimensional results, the [DICOM structured report](../glossary/d.md#dicom-structured-report) for image-based measurements, the [digital calibration certificate](../glossary/d.md#digital-calibration-certificate) with [D-SI](../glossary/d.md#d-si) for calibration data.
 - First-article and approval forms are made for people and have no place for uncertainty.
 - No source maps a result from one format to another, and no open code writes QIF results for CT.
@@ -16,8 +16,8 @@ This page follows that record through the pipeline and the background topics, fr
 
 ## What a result must carry
 
-[stage S (results data model)](../stages/S-results-data-model.md) sets out the content of a result record: value, uncertainty, conformity decision and [provenance](../glossary/p.md#provenance).
-For traceability each link of the chain must state the measured property, the measuring system, a result with a documented uncertainty and the references used [Possolo et al. 2021b](../sources/m/metrological-traceability-faq-nist-policy_possolo_2021.md).
+[stage S (results data model)](../stages/S-results-data-model.md) sets out the content of a result record: value, uncertainty, [conformity](../glossary/c.md#conformity) decision and [provenance](../glossary/p.md#provenance).
+For [traceability](../glossary/t.md#traceability) each link of the chain must state the measured property, the measuring system, a result with a documented uncertainty and the references used [Possolo et al. 2021b](../sources/m/metrological-traceability-faq-nist-policy_possolo_2021.md).
 The [decision rule](../glossary/d.md#decision-rule) behind a pass or fail must be named; see [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md) and, for the decision itself, [Uncertainty from end to end](uncertainty-end-to-end.md).
 
 [First article inspection](../topics/first-article-inspection/README.md) adds what the inspection gate asks: every characteristic numbered and reported in drawing units, with the measuring method.
@@ -81,9 +81,9 @@ An [accreditation](../glossary/a.md#accreditation) guide asks [inspection bodies
 ## Gaps and open questions
 
 - No mapping between QIF results, certificate and D-SI values, and DICOM reports.
-- D-SI lost numeric resolution in use; the paper on this was blocked.
+- D-SI lost numeric [resolution](../glossary/r.md#resolution) in use; the paper on this was blocked.
 - No source on signing or archiving CT volumes or projections, or on error bounds for [lossy compression](../glossary/l.md#lossy-compression) of measurement data.
-- Which certificate type, if any, carries a first article report; how uncertainty is stated in first article records.
+- Which certificate type, if any, carries a [first article](../glossary/f.md#first-article) report; how uncertainty is stated in first article records.
 - How the [human-readable forms](../glossary/h.md#human-readable-form), QIF results, space-sector document definitions and DICOM reports overlap or conflict.
 - Signing and time-stamping tools were not searched in depth.
 

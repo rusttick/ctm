@@ -57,7 +57,7 @@ Process by process:
 - Whether the bulk-imperfection grades of ISO 10110-18 map to a quantity CT can measure.
 - Whether IEC 61191-6 limits [solder voids](../../glossary/s.md#solder-void) by area per cent or by diameter.
 - How forging quality classes and rolled-surface depth limits relate to volumetric indications.
-- What defect classes first article programmes use for mechanical assemblies; none were found.
+- What defect classes [first article](../../glossary/f.md#first-article) programmes use for mechanical assemblies; none were found.
 - How workmanship quality levels relate to fitness for purpose for CT-measured defects.
 
 <details>

@@ -22,7 +22,7 @@ Methods, tools with their licences, and sources are on each stage page.
    - Options: [mixture models](../glossary/g.md#gaussian-mixture-model); transition-band workflows; [random walker](../glossary/r.md#random-walker) with weights from a noise model; [graph cuts](../glossary/g.md#graph-cut); [watershed](../glossary/w.md#watershed) hierarchies.
    - Learned options: [networks](../glossary/c.md#convolutional-neural-network) of several kinds, including zero-shot models; probabilistic and calibrated per-voxel labels.
    - Dual-energy decomposition, if two energies are delivered.
-   - Missing: no source carries segmentation uncertainty through to surface positions or dimensions.
+   - Missing: no source carries segmentation [uncertainty](../glossary/u.md#uncertainty) through to surface positions or dimensions.
 9. [stage K (surface representation)](../stages/K-surface-representation.md)
    - Options: [marching cubes](../glossary/m.md#marching-cubes) with topology tables, [marching tetrahedra](../glossary/m.md#marching-tetrahedra), [flying edges](../glossary/f.md#flying-edges), [surface nets](../glossary/s.md#surface-nets), [dual contouring](../glossary/d.md#dual-contouring), sub-grid extraction, interfaces between several materials.
    - Then smoothing, [decimation](../glossary/m.md#mesh-decimation) and [repair](../glossary/m.md#mesh-repair), as at [D4 (surface mesh or point cloud)](D4-surface-mesh.md).
@@ -32,7 +32,7 @@ Methods, tools with their licences, and sources are on each stage page.
     - Or, after step 9, every method for meshes and points (see [D4 (surface mesh or point cloud)](D4-surface-mesh.md)).
     - Missing: open code for alignment to a volume made from CAD; an open method for [datum](../glossary/d.md#datum) or reference-point alignment beyond planar datums.
 11. [stage M (multi-scan fusion)](../stages/M-multi-scan-fusion.md)
-    - Options: weighted, minimum or maximum fusion of registered volumes; dual-energy fusion weighted at edges; pairs of scans at different resolutions; or fusion of points as at [D4 (surface mesh or point cloud)](D4-surface-mesh.md).
+    - Options: weighted, minimum or maximum fusion of registered volumes; dual-energy fusion weighted at edges; pairs of scans at different [resolutions](../glossary/r.md#resolution); or fusion of points as at [D4 (surface mesh or point cloud)](D4-surface-mesh.md).
     - Lost: [joint reconstruction](../glossary/j.md#joint-reconstruction) of several poses from the [projections](../glossary/p.md#projection). No open code for fusion itself was found.
 12. [stage O (defects, voids and fill)](../stages/O-defects-voids-fill.md)
     - Detection: thresholds ([ISO50](../glossary/i.md#iso50-threshold), [Otsu](../glossary/o.md#otsu-method), [Kittler-Illingworth](../glossary/k.md#kittler-illingworth-threshold), back-calculation from a reference body, local contrast); mixture models with a confidence floor.
@@ -45,7 +45,7 @@ Methods, tools with their licences, and sources are on each stage page.
     - After steps 7 to 10: every option for meshes and points (see [D4 (surface mesh or point cloud)](D4-surface-mesh.md)).
 14. [stage Q (uncertainty)](../stages/Q-uncertainty.md), then [stage S (results data model)](../stages/S-results-data-model.md)
     - Options: [substitution](../glossary/s.md#substitution-method) with a [calibrated workpiece](../glossary/c.md#calibrated-workpiece); a budget built from the [maximum permissible error](../glossary/m.md#maximum-permissible-error); [multiple orientations](../glossary/m.md#multi-orientation-tomography) with a sphere standard.
-    - Options: per-point quality values and level-crossing probabilities; uncertainty of learned stages; joint conformity risk; [consumer](../glossary/c.md#consumers-risk) and [producer risk](../glossary/p.md#producers-risk) from voxels.
+    - Options: per-point quality values and level-crossing probabilities; uncertainty of learned stages; joint [conformity](../glossary/c.md#conformity) risk; [consumer](../glossary/c.md#consumers-risk) and [producer risk](../glossary/p.md#producers-risk) from voxels.
     - Lost: [Monte Carlo reconstruction](../glossary/m.md#monte-carlo-reconstruction) and propagation of geometry errors, which need [D0 (raw projections)](D0-raw-projections.md) geometry and its uncertainty.
     - Missing: no source carries the whole chain into one uncertainty representation.
     - The result record holds the same fields at every level; at D2 it can point back to the delivered volume, not to [raw data](../glossary/r.md#raw-data).

@@ -9,7 +9,7 @@ This page describes the idea behind it, the parts the file is built from and the
 
 - The DCC was conceived in 2019 as a certificate covering every reporting item of ISO/IEC 17025, in four layers.
 - The layers are [administrative data](../../glossary/a.md#administrative-data), measurement results, free comments and an optional human-readable document.
-- Results follow the [D-SI](../../glossary/d.md#d-si) rules for value, unit and uncertainty; the rest of the file may hold extra information.
+- Results follow the [D-SI](../../glossary/d.md#d-si) rules for value, unit and [uncertainty](../../glossary/u.md#uncertainty); the rest of the file may hold extra information.
 - The published form is an [XML](../../glossary/x.md#xml) [schema](../../glossary/s.md#schema) with an optional [XML signature](../../glossary/d.md#digital-signature); the concept itself is not tied to XML.
 - Which administrative fields are mandatory is fixed by the schema; a German expert report harmonises a core for all certificate types.
 - The general schema leaves much open, so communities agree restricted "good practice" forms; see [Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md).
@@ -25,7 +25,7 @@ A project note from 2019 set out the structure [Wiedenhöfer et al. 2019](../../
   - individual information: comments, tables and graphics in any format;
   - an optional attachment with a human-viewable file, such as a PDF, that machines are not expected to read.
 - It names framework conditions: long-term readability, integrity and [authenticity](../../glossary/a.md#authenticity), a stable format, electronic signatures and cross-border recognition.
-  - Further conditions: privacy, interoperability, verification and validation, and withdrawal of certificates.
+  - Further conditions: privacy, interoperability, verification and [validation](../../glossary/v.md#validation), and withdrawal of certificates.
 - The concept is stated to be independent of programming language and of the choice between XML and [JSON](../../glossary/j.md#json).
 - The note is a concept only; it gives no schema details.
 
@@ -58,7 +58,7 @@ A project note from 2019 set out the structure [Wiedenhöfer et al. 2019](../../
 
 ## Measurement results
 
-- A result block in the pressure guide holds results, [influence conditions](../../glossary/i.md#influence-quantity), the calibration medium, methods used, measurement [metadata](../../glossary/m.md#metadata) and conformity [DKD-E 6-1](../../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md).
+- A result block in the pressure guide holds results, [influence conditions](../../glossary/i.md#influence-quantity), the calibration medium, methods used, measurement [metadata](../../glossary/m.md#metadata) and [conformity](../../glossary/c.md#conformity) [DKD-E 6-1](../../sources/d/dcc-pressure-vacuum-dkd-e-6-1_bernien_2026.md).
 - That guide asks each result to carry its own methods, software and equipment, so it stays complete when read alone, and accepts the duplication.
 - Results in the gauge-block guide are D-SI real values in metres with an [expanded uncertainty](../../glossary/s.md#standard-uncertainty), [coverage factor](../../glossary/c.md#coverage-factor) and coverage probability [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md).
 - Reference standards and their own certificates are listed as measuring equipment, which writes the [traceability chain](../../glossary/c.md#calibration-hierarchy) into the file.
@@ -132,6 +132,7 @@ A project note from 2019 set out the structure [Wiedenhöfer et al. 2019](../../
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Generating, validating and revising certificates](certificate-generation-validation-and-revision.md)
 - [Glossary: A](../../glossary/a.md)
+- [Glossary: D](../../glossary/d.md)
 - [Glossary: H](../../glossary/h.md)
 - [Good-practice certificates and the refType vocabulary](good-practice-certificates-and-reftypes.md)
 - [National programmes for digital certificates](national-digital-certificate-programmes.md)

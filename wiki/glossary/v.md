@@ -2,6 +2,17 @@
 
 # Glossary: V
 
+### Validation
+
+A term with several senses in the record:
+- for a production process, showing by objective evidence that it consistently makes conforming product: see [process validation](p.md#process-validation) and [installation, operational and performance qualification](i.md#installation-operational-and-performance-qualification);
+- for product data, values written into an exchange file so that the receiver can confirm the data survived translation: see [validation property](v.md#validation-property);
+- for a simulation model or measurement software, checking it against its intended use: see [Simulation, virtual instruments and software validation](../topics/uncertainty-and-conformity/simulation-and-virtual-experiments.md);
+- for an uncertainty evaluation, checking and documenting it with a checklist, as the German guide DKD-L 13-2 does: see [Laboratory uncertainty guides and top-down evaluation](../topics/uncertainty-and-conformity/laboratory-guides-and-top-down-uncertainty.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+
 ### Validation property
 
 *Also: validation properties; geometric validation properties; tessellated validation properties; PMI validation properties*
@@ -155,7 +166,7 @@ Main article: [Migration, emulation and virtualisation](../topics/reproducibilit
 An empty space inside a part; in castings the guidelines call gas and shrinkage porosity together volume deficits. (general definition)
 In composites, void content is measured by CT or by acid digestion. [BDG P 202](../sources/b/bdg-p202-volume-deficits-castings-2d_bdg_2010.md) [Elkolali et al. 2022](../sources/v/void-content-cfrp-destructive-nondestructive_elkolali_2022.md)
 
-Main article: [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
+Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 
 ### Volume fraction
 
@@ -186,6 +197,8 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 ### Voxel
 
 A volume element: one cell of the regular 3D grid of a CT volume, holding one grey value (general definition).
+
+Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
 
 ### Voxel size
 

@@ -2,7 +2,7 @@
 
 # First article and approval report forms
 
-The forms on which people record a first article inspection or a production part approval are the oldest kind of inspection output, and many customers still ask for them.
+The forms on which people record a [first article](../../glossary/f.md#first-article) inspection or a production part approval are the oldest kind of inspection output, and many customers still ask for them.
 This page describes the forms and report outlines themselves: how their fields are marked, what their instructions say about results, and which national and defence outlines sit beside them.
 
 ## In brief
@@ -56,14 +56,14 @@ The instructions state these rules [9102 forms (IAQG 2020)](../../sources/a/as91
 - ASME Y14.45-2021 sets common practice for reporting attribute and variable measurement data against ASME Y14.5-2018 tolerances [ASME Y14.45-2021](../../sources/a/asme-y14-45-measurement-data-reporting_asme_2021.md).
   - It uses the actual-value definitions of ASME Y14.5.1-2019 and serves product acceptance, process evaluation and design development.
   - Its reporting rules are independent of the measuring equipment; it defines three reporting methods, A, B and C.
-  - Per secondary summaries it gives no measurement-method guidance and does not address uncertainty or the number of significant digits.
+  - Per secondary summaries it gives no measurement-method guidance and does not address [uncertainty](../../glossary/u.md#uncertainty) or the number of significant digits.
   - Its table of contents is copy-protected; the standard was not read.
 - [Attribute and variables data](../../glossary/v.md#variables-data) are defined on [Measuring and recording results in first article inspection](../first-article-inspection/fai-measurement-and-results.md).
 
 ## Defence test and inspection report outline
 
 The US defence data item DI-NDTI-80809B (1997) sets content and format for a contractor test or inspection report [DI-NDTI-80809B](../../sources/t/test-inspection-report-did_dod_1997.md).
-It covers developmental, qualification and acceptance testing, explicitly including first article [acceptance tests](../../glossary/a.md#acceptance-test), and a contractor's own format is acceptable.
+It covers developmental, [qualification](../../glossary/q.md#qualification) and acceptance testing, explicitly including first article [acceptance tests](../../glossary/a.md#acceptance-test), and a contractor's own format is acceptable.
 
 - Cover data: date, report number, contractor, contract line, type of test, item, period, requiring activity, security class.
 - Item identity: nomenclature, stock number, model, part and serial numbers, lot, engineering changes, specification, date of manufacture.

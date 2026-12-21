@@ -8,7 +8,7 @@ How efficiently it absorbs each energy, how far signal spreads between pixels, h
 ## In brief
 
 - A flat panel absorbs only part of the X-rays; its [quantum detection efficiency](../../glossary/q.md#quantum-detection-efficiency) falls with energy, and panels become increasingly transparent above about 200 kV.
-- Light and X-rays spread inside the detector: a short-range blur sets resolution, a long-range component ([veiling glare](../../glossary/v.md#veiling-glare)) adds a smooth background.
+- Light and X-rays spread inside the detector: a short-range blur sets [resolution](../../glossary/r.md#resolution), a long-range component ([veiling glare](../../glossary/v.md#veiling-glare)) adds a smooth background.
 - Glare violates the [Beer-Lambert law](../../glossary/b.md#beer-lambert-law) in the data; in one study it caused errors of up to 14 % in projected mass.
 - Pixel-to-pixel [detector cross-talk](../../glossary/d.md#detector-cross-talk) dominated the measured resolution of a 450 kV system, more than the [focal spot](../../glossary/f.md#focal-spot).
 - Detector quality is described by a chain of measures: signal transfer, [modulation transfer function](../../glossary/m.md#modulation-transfer-function), [noise power spectrum](../../glossary/n.md#noise-power-spectrum) and [detective quantum efficiency](../../glossary/d.md#detective-quantum-efficiency).
@@ -121,6 +121,8 @@ How efficiently it absorbs each energy, how far signal spreads between pixels, h
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: N](../../glossary/n.md)
 - [Glossary: Q](../../glossary/q.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
 - [Photon statistics, noise and photon starvation](photon-statistics-and-noise.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)

@@ -16,9 +16,9 @@ This page lists, country by country, what the research found and where each item
 
 ## China
 
-- Defence first article qualification names an FAI list, original production records, an FAI [inspection report](../../glossary/i.md#inspection-report) and a review report [GJB 908](../../sources/g/gjb-908-first-article-qualification_cmc_1990.md); see [First article and approval report forms](fai-and-approval-report-forms.md).
+- Defence [first article](../../glossary/f.md#first-article) [qualification](../../glossary/q.md#qualification) names an FAI list, original production records, an FAI [inspection report](../../glossary/i.md#inspection-report) and a review report [GJB 908](../../sources/g/gjb-908-first-article-qualification_cmc_1990.md); see [First article and approval report forms](fai-and-approval-report-forms.md).
 - An aviation FAI standard, HB 9102-2008, was seen only in a catalogue [HB 9102-2008](../../sources/h/hb-9102-aviation-fai_cac_2008.md).
-- A military quality procedure separates inspection specification, record, report and proof of conformity [NUAA 2018](../../sources/i/inspection-process-control-procedure_nuaa_2018.md); see [Records, reports and certificates](inspection-records-reports-and-certificates.md).
+- A military quality procedure separates inspection specification, record, report and proof of [conformity](../../glossary/c.md#conformity) [NUAA 2018](../../sources/i/inspection-process-control-procedure_nuaa_2018.md); see [Records, reports and certificates](inspection-records-reports-and-certificates.md).
 - A group-standard draft models electronic test reports with an embedded [electronic seal](../../glossary/e.md#electronic-seal) [T/CAS draft (CAS 2020)](../../sources/e/electronic-test-report-basic-information_cas_2020.md); see [Digital certificates and reports as outputs](digital-certificates-and-reports.md).
   - A related standard on coding test reports (T/CABC 10—2024) and the accreditation rules RB/T 214—2017 were not read.
 - A medical-device self-test report has per-clause measured results and verdicts [NMPA 2021](../../sources/m/medical-device-self-test-report-framework_nmpa_2021.md); see [Record and document requirements by sector](sector-record-requirements.md).
@@ -61,7 +61,7 @@ This page lists, country by country, what the research found and where each item
 
 - Italy: the accreditation body's reading of test-report rules, with finding counts [Scognamiglio 2024](../../sources/t/test-report-requirements-findings_accredia_2024.md); see [Reports of laboratories and inspection bodies](laboratory-and-inspection-body-reports.md).
 - Spain: the accreditation body's data-integrity guide [G-ENAC-24](../../sources/d/data-integrity-guide-g-enac-24_enac_2022.md); see [Electronic records, signatures and data integrity](electronic-records-and-data-integrity.md).
-- Brazil: the accreditation rule on expressing uncertainty [NIT-DICLA-021](../../sources/n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md); see [Uncertainty in reports and result formats](uncertainty-in-report-formats.md).
+- Brazil: the accreditation rule on expressing [uncertainty](../../glossary/u.md#uncertainty) [NIT-DICLA-021](../../sources/n/nit-dicla-021-uncertainty-expression-calibration_cgcre.md); see [Uncertainty in reports and result formats](uncertainty-in-report-formats.md).
 - Portugal: a master's thesis on QIF results [Pereira 2024](../../sources/q/qif-iso23952-elementary-geometries_pereira_2024.md); see [QIF results and statistics](qif-results-and-statistics.md).
 - For Spanish and Portuguese inspection-report practice beyond these, only accreditation-body items were found.
 

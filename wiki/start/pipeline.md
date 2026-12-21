@@ -10,9 +10,9 @@ Which stages a part's data actually pass through depends on the form in which th
 - Three stages work on the X-ray images ([projections](../glossary/p.md#projection)) and end in a 3D volume.
 - Seven work on the volume: correcting it, placing the part's surface, dividing it into materials and finding defects.
 - Four turn the surface into a mesh, align it with the [CAD model](../glossary/c.md#cad-model), combine scans and compute dimensions.
-- Five run alongside the whole chain: scan planning, data quality, uncertainty, [calibration](../glossary/c.md#calibration) and verification, and the result record.
+- Five run alongside the whole chain: scan planning, data quality, [uncertainty](../glossary/u.md#uncertainty), [calibration](../glossary/c.md#calibration) and verification, and the result record.
 - The later a scanner hands over its data, the fewer stages are left to the user; the research describes one [pipeline outline](../glossary/p.md#processing-pipeline) for each [entry level](../glossary/e.md#entry-level).
-- "Filtering" means four different things in four stages.
+- "[Filtering](../glossary/f.md#filtering)" means four different things in four stages.
 
 ## The chain at a glance
 
@@ -94,7 +94,7 @@ The research notes that some stages can sit at more than one point: [fusion](../
   Without it a result cannot be traced to the metre or used for a [conformity decision](../glossary/c.md#conformity-assessment).
 - [stage R (calibration and verification workflows)](../stages/R-calibration-and-verification.md): tests the CT system when installed and at intervals, calibrates [reference objects](../glossary/r.md#reference-object) and scans them beside real work.
   It supplies the references that the experimental uncertainty routes need.
-- [stage S (results data model)](../stages/S-results-data-model.md): defines what the result record holds: each value with its unit and uncertainty, the conformity decision, and how the value was made.
+- [stage S (results data model)](../stages/S-results-data-model.md): defines what the result record holds: each value with its unit and uncertainty, the [conformity](../glossary/c.md#conformity) decision, and how the value was made.
   It is the last stage; the record is the same at every data level, but the level decides what it can point back to.
 
 ## Which stages are open at which data level
@@ -106,7 +106,7 @@ The research notes that some stages can sit at more than one point: [fusion](../
 - With a post-processed volume ([D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md)), the same stages are open, but the system's filters have changed the noise that several methods assume.
 - With a surface mesh or point cloud ([D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md)), the grey values are gone: only mesh operations, [registration](../glossary/r.md#registration), fusion of points, dimensional evaluation and uncertainty from points remain.
   No interior or defect analysis is possible.
-- Results from the system's own software ([D5 (results from the system software)](../data-levels/D5-system-results.md)) feed no stage; they serve only as a comparison during validation.
+- Results from the system's own software ([D5 (results from the system software)](../data-levels/D5-system-results.md)) feed no stage; they serve only as a comparison during [validation](../glossary/v.md#validation).
 - The stages that run alongside (planning, uncertainty, calibration and verification, and the result record) apply at every level, with fewer routes the lower the level.
 - The [stage hub](../stages/README.md) has a grid of every stage against every data level.
 

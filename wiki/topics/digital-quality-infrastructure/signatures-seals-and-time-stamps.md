@@ -3,7 +3,7 @@
 # Signatures, seals and time stamps for quality documents
 
 A [machine-readable](../../glossary/m.md#machine-readable) certificate is useful as evidence only if a receiver can check who issued it and that nobody changed it, and can still check this years later.
-This page describes the signature formats, validation procedures and time stamps the research recorded for quality documents, how national programmes use them, and an alternative trust model based on credentials.
+This page describes the signature formats, [validation](../../glossary/v.md#validation) procedures and time stamps the research recorded for quality documents, how national programmes use them, and an alternative trust model based on credentials.
 
 ## In brief
 
@@ -17,7 +17,7 @@ This page describes the signature formats, validation procedures and time stamps
 
 ## The XML signature
 
-The W3C recommendation defines the signature used inside certificate, reference-material and conformity XML [XML Signature 1.1 (W3C)](../../sources/x/xml-signature-syntax-processing-1-1_w3c_2013.md):
+The W3C recommendation defines the signature used inside certificate, reference-material and [conformity](../../glossary/c.md#conformity) XML [XML Signature 1.1 (W3C)](../../sources/x/xml-signature-syntax-processing-1-1_w3c_2013.md):
 
 - A signature holds signed information (canonicalisation method, signature method, and one or more references with digests), the signature value and optional key information such as [X.509](../../glossary/x.md#x509-certificate) data.
 - Each referenced object is transformed and digested; the signed information is [canonicalised](../../glossary/c.md#canonicalisation) and signed.
@@ -141,6 +141,7 @@ The W3C recommendation defines the signature used inside certificate, reference-
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: P](../../glossary/p.md)
+- [Glossary: T](../../glossary/t.md)
 - [Glossary: V](../../glossary/v.md)
 - [Glossary: X](../../glossary/x.md)
 - [Keeping the evidential value of archived records](../reproducibility-and-archival/evidential-value-over-time.md)

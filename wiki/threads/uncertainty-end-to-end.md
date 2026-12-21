@@ -3,7 +3,7 @@
 # Uncertainty from end to end
 
 The project asks that every CT result carry a [measurement uncertainty](../glossary/m.md#measurement-uncertainty) that has been tracked through the whole process, from the X-ray images to the report.
-This page follows that request through the stages and the background topics: what each one holds on uncertainty, what it can hand on to the next stage, and where the chain breaks.
+This page follows that request through the stages and the background topics: what each one holds on [uncertainty](../glossary/u.md#uncertainty), what it can hand on to the next stage, and where the chain breaks.
 
 ## In brief
 
@@ -66,7 +66,7 @@ Each entry names what the sources carry out of a stage and where that stops.
 ## What each data level allows
 
 - [D0 (raw projections)](../data-levels/D0-raw-projections.md) and [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): the simulation routes and Monte Carlo reconstruction need projections and the geometry uncertainty.
-- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): experimental routes, surface probabilities, segmentation uncertainty and conformity risks remain; the geometry routes are lost.
+- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): experimental routes, surface probabilities, segmentation uncertainty and [conformity](../glossary/c.md#conformity) risks remain; the geometry routes are lost.
 - [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2, plus an unknown post-processing that no source treats as a contributor.
 - [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): only point-cloud and alignment covariances remain; no source quantifies CT uncertainty from a mesh alone.
 
@@ -74,7 +74,7 @@ Each entry names what the sources carry out of a stage and where that stops.
 
 [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md) holds the methods: a metrology institute's requirements and tests [NPL MS 34](../sources/u/uncertainty-evaluation-machine-learning_thompson_2022.md), [deep ensembles](../glossary/d.md#deep-ensemble), [Monte Carlo dropout](../glossary/m.md#monte-carlo-dropout) and [conformal prediction](../glossary/c.md#conformal-prediction), and attribution across a cascade of learned stages [Feiner et al. 2023](../sources/u/uncertainty-attribution-medical-imaging-pipelines_feiner_2023.md).
 All need labelled data from the measurement domain, and none carries the uncertainty of the input through the network.
-[Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md) adds the framework view; the papers on traceability of learned CT measurement are paywalled.
+[Uncertainty beyond measured values: detection, examination and learned stages](../topics/uncertainty-and-conformity/detection-examination-and-learned-stages.md) adds the framework view; the papers on [traceability](../glossary/t.md#traceability) of learned CT measurement are paywalled.
 
 ## Physical contributors and material
 
@@ -105,7 +105,7 @@ Several reconstruction and learning tools state GPU- or version-dependent result
 ## Gaps and open questions
 
 - One uncertainty representation through the whole chain; CT uncertainty from a mesh alone; the covariance of a CT point cloud.
-- Traceable validation of learned measurement stages; combining hundreds of decisions on dimensional characteristics.
+- Traceable [validation](../glossary/v.md#validation) of learned measurement stages; combining hundreds of decisions on dimensional characteristics.
 - A mapping from material and thickness to a confidence carried to the result.
 - The full list, with access pointers, is on [Gaps and open questions](gaps-and-open-questions.md).
 

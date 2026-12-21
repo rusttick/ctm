@@ -36,14 +36,14 @@ This page covers the space and NASA standards that the research read in full, th
   - X-ray is rated excellent for [porosity](../../glossary/p.md#porosity) and voids, solder thickness and volume, fillets, solder balls and bridges;
   - X-ray is rated poor for stress marks, cracks, open contacts, cold joints, dull solder and flux residue, where visual inspection is good;
   - misalignment, missing elements, wire-bond anomalies and column damage are also found by X-ray;
-  - CT separates stacked layers that 2D X-ray cannot, but dense ceramic column grid arrays limit penetration and resolution;
+  - CT separates stacked layers that 2D X-ray cannot, but dense ceramic column grid arrays limit penetration and [resolution](../../glossary/r.md#resolution);
   - optical microscopy remains the reference for many workmanship criteria.
 - IPC standards, recorded by designation and title only [IPC standards](../../sources/i/ipc-electronics-acceptability-standards_ipc_2024.md):
   - IPC-A-610, Acceptability of Electronic Assemblies;
   - IPC-7095E (2024), Design and Assembly Process Guidance for Ball Grid Arrays (BGAs);
   - IPC J-STD-001, Requirements for Soldered Electrical and Electronic Assemblies;
   - IPC-A-600, Acceptability of Printed Boards;
-  - IPC-6012, Qualification and Performance Specification for Rigid Printed Boards.
+  - IPC-6012, [Qualification](../../glossary/q.md#qualification) and Performance Specification for Rigid Printed Boards.
 
 ## Printed boards
 
@@ -116,6 +116,7 @@ This page covers the space and NASA standards that the research read in full, th
 - [Defect type coverage](../../threads/defect-type-coverage.md)
 - [Defects by material and process](README.md)
 - [Glass, ceramic and coating defects](glass-ceramic-and-coating-defects.md)
+- [Glossary: B](../../glossary/b.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: F](../../glossary/f.md)

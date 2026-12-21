@@ -37,7 +37,7 @@ A dedicated ASME standard and several studies describe how such parts are define
 - It lists eight phases of AM information: design, raw tessellation, final tessellation, build file, machine data, printed part, finished part and validated part.
 - It compares STL, AMF, 3MF and STEP AP242 for these phases; the format details are on [Tessellated nominals and tolerances on meshes](tessellated-nominals.md).
 - It names AM-specific tolerancing needs, such as build orientation, layer thickness and scan direction, by analogy with ASME Y14.37 ply tables and Y14.8 grain direction.
-- It also covers validation properties, long-term archiving and STEP-NC (AP238); the AM content of AP242 Edition 2 was then proposed but not published.
+- It also covers [validation](../../glossary/v.md#validation) properties, long-term archiving and STEP-NC (AP238); the AM content of AP242 Edition 2 was then proposed but not published.
 - The AP242 catalogue summary now lists additive manufacturing among the protocol's contents [ISO 10303-242:2025](../../sources/i/iso-10303-242_iso_2025.md).
 - A workshop survey compares STL, AMF and STEP on whether they can carry tolerancing and PMI, and proposes a combined "STEP-AM" exchange concept [Xiao et al. 2016](../../sources/g/geometric-models-standards-am-survey_xiao_2016.md).
 
@@ -49,7 +49,7 @@ A dedicated ASME standard and several studies describe how such parts are define
   - an enriched [voxel](../../glossary/v.md#voxel) model in which each voxel carries a layer, material and mating-surface identifier;
   - two voxel sets for the minimum- and maximum-material continua, forming a voxel [tolerance zone](../../glossary/t.md#tolerance-zone) close in meaning to a non-centred surface profile zone.
 - Verification compares a CT volume directly with the volumetric nominal by normalised [mutual information](../../glossary/m.md#mutual-information), without extracting a surface.
-  - On a simplified AM bracket scanned at 40.71 µm voxels it reports a similarity of 0.715 after registration; whether such a value can state conformity needs further study.
+  - On a simplified AM bracket scanned at 40.71 µm voxels it reports a similarity of 0.715 after registration; whether such a value can state [conformity](../../glossary/c.md#conformity) needs further study.
 - A Japanese standard, JIS B 9442:2019, defines the FAV voxel format with per-voxel shape, material, colour and bonding strength, and lets analysis and inspection results be attached to the design model [JIS B 9442:2019](../../sources/j/jis-b-9442-fav-format_jsa_2019.md).
   - Voxel shapes are not limited to cubes; only a preview of the standard was read.
 

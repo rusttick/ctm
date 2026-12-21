@@ -10,7 +10,7 @@ For CT this needs a model of the scan and the uncertainties of its inputs, so mo
 - The [Monte Carlo method](../glossary/m.md#monte-carlo-method) of GUM Supplement 1 is the framework; a [virtual experiment](../glossary/v.md#virtual-experiment) agrees with it only under conditions that two papers set out.
 - [Monte Carlo reconstruction](../glossary/m.md#monte-carlo-reconstruction) varies only the reconstruction geometry on one set of projections; a cheaper model moves CAD surface points instead of reconstructing.
 - [Bayesian reconstruction](../glossary/b.md#bayesian-reconstruction) gives a spread per [voxel](../glossary/v.md#voxel) directly, at a high memory cost.
-- German guideline drafts set tests for simulation software and for the [digital replica](../glossary/d.md#digital-twin) of a specific scanner before simulation may be used for uncertainty.
+- German guideline drafts set tests for simulation software and for the [digital replica](../glossary/d.md#digital-twin) of a specific scanner before simulation may be used for [uncertainty](../glossary/u.md#uncertainty).
 - Simulation also isolates single physical effects: on one hole plate, gain correction and focal-spot blur caused the largest deviations.
 - No open program for [task-specific uncertainty](../glossary/t.md#task-specific-uncertainty) by virtual CT was found.
 

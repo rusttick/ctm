@@ -39,7 +39,7 @@ Most are joint ISO/ASTM or ASTM documents held by designation only, or still in 
   - A fifth protocol, on [witness specimens](../../glossary/w.md#witness-specimen), exists only as an online protocol.
 - Settings named: about 1 µm voxel per mm of part, 15 µm voxels, 200 kV, a 0.5 mm filter, 2400 projections with frame averaging.
 - Reported result for part 2: nine coupons; CT density agreed well with Archimedes except one outlier, attributed to water entering surface-connected pores in the Archimedes test.
-- Stated limits: written around one commercial analysis package (steps described as transferable), one material, no uncertainty statement.
+- Stated limits: written around one commercial analysis package (steps described as transferable), one material, no [uncertainty](../../glossary/u.md#uncertainty) statement.
   - Heavier metals need higher voltage and stronger beam-hardening correction, as stated.
 
 ## The round robin on additive parts

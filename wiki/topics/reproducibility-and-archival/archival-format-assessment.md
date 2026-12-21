@@ -17,7 +17,7 @@ This page sets out the criteria used by a national library and by French and Kor
 ## Sustainability factors
 
 - The Library of Congress lists factors that affect whether a format can keep content as an authentic resource, whatever the content type [Library of Congress: sustainability factors](../../sources/f/format-sustainability-factors_loc_2026.md). The record holds six of them:
-  - disclosure: complete specifications and validation tools exist and are accessible;
+  - disclosure: complete specifications and [validation](../../glossary/v.md#validation) tools exist and are accessible;
   - adoption: creators, distributors and users use the format as master, delivery or exchange format;
   - transparency: the content is open to analysis with basic tools; encryption is incompatible and compression inhibiting, except for transmission;
   - self-documentation: the [metadata](../../glossary/m.md#metadata) needed to render and understand the content is embedded in the file;

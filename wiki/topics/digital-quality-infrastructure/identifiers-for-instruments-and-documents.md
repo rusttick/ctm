@@ -58,7 +58,7 @@ This page gathers the identifiers the research recorded for certificates, physic
 - The metrology-information-layer proposal gives each quantity kind an identifier that can be a lightweight persistent identifier, such as a DOI-structured registry entry [Kuster 2023](../../sources/m/metrology-information-layer_kuster_2023.md).
 - Colombia's national institute plans to link outputs to SI Reference Point identifiers for units and for the capabilities behind each service [Paredes et al. 2025](../../sources/m/metrological-information-management-system-r-shiny_paredes_2025.md).
 - A decentralised identifier resolves to a document with the controller's keys and service endpoints, without a central registry [DID Core (W3C)](../../sources/d/decentralized-identifiers-did-core_w3c_2022.md).
-  - Resolution returns version metadata, so earlier versions can be retrieved.
+  - [Resolution](../../glossary/r.md#resolution) returns version metadata, so earlier versions can be retrieved.
 - The German [accreditation](../../glossary/a.md#accreditation) number is encoded in a fixed pattern in the seal certificate; see [Accreditation in the trust chain](accreditation-in-the-trust-chain.md) [DAkkS TSPS](../../sources/d/dakks-trust-service-practice-statement_dakks_2026.md).
 - Identifiers for software source code are on [Archiving and identifying source code](../reproducibility-and-archival/software-source-archival.md) [SWHID.org 2025](../../sources/s/swhid-specification-v12_swhid_2025.md).
 

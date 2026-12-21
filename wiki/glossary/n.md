@@ -17,7 +17,7 @@ Main article: [Chunked array stores: Zarr, OME-Zarr and N5](../topics/ct-data-fo
 A country's institute that keeps the national measurement standards and passes traceability to calibration laboratories. (general definition)
 One such institute's report sets requirements for uncertainty from machine learning. [NPL MS 34](../sources/u/uncertainty-evaluation-machine-learning_thompson_2022.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 
 ### Nelder-Mead method
 
@@ -177,7 +177,7 @@ Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-p
 
 Choosing the points used by iterative closest point so that their surface normals are spread evenly over all directions; it helps on nearly flat surfaces with small features. [Rusinkiewicz & Levoy 2001](../sources/i/icp-variants-efficient_rusinkiewicz_2001.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Normalised error
 

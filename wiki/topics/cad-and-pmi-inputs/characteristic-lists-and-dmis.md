@@ -12,12 +12,12 @@ Such lists can be written by hand, extracted from drawings, generated from a mod
 - A QIF characteristic can carry a designator, a UUID and a criticality level (minor, major, critical, key) and area (safety, mission, fit, function, appearance).
 - A characteristic list can be written in QIF without any geometry.
 - [DMIS](../../glossary/d.md#dmis) is a neutral language for measuring programs, with an input part (features, tolerances, sensors, operations) and an output part.
-- QIF traceability records the inspection scope and mode and the adopted tolerancing standard.
+- QIF [traceability](../../glossary/t.md#traceability) records the inspection scope and mode and the adopted tolerancing standard.
 - Key characteristics, whose variation must be managed, are defined in the aerospace standard EN 9103.
 
 ## Where characteristic lists come from
 
-- First article practice gives every characteristic a balloon number on the drawing, purchase order or [digital product definition](../../glossary/d.md#digital-product-definition); see [ballooned drawing](../../glossary/b.md#ballooned-drawing) and [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
+- [First article](../../glossary/f.md#first-article) practice gives every characteristic a balloon number on the drawing, purchase order or [digital product definition](../../glossary/d.md#digital-product-definition); see [ballooned drawing](../../glossary/b.md#ballooned-drawing) and [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
   - The characteristic form locates each one by drawing zone or by location in the model [IAQG 2020](../../sources/a/as9102-forms_iaqg_2020.md); characteristics in models are on [Digital and model-based first article inspection](../first-article-inspection/model-based-fai.md).
 - From drawings, extraction tools output tables of dimensions, tolerances, frames and title-block fields; see [Extracting requirements from drawings](drawing-requirement-extraction.md) [Villena Toro et al. 2023](../../sources/o/ocr-engineering-drawings-quality-control_villenatoro_2023.md).
 - From models, a Japanese CAD guideline asks systems to list all size and geometric tolerances of a [3D annotated model](../../glossary/0-9.md#3d-annotated-model) [JAMA/JAPIA 2026](../../sources/c/cad-requirements-guideline-v4_jama_2026.md).

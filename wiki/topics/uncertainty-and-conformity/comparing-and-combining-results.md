@@ -9,7 +9,7 @@ Metrology has formal rules for this from international [key comparisons](../../g
 
 - Two results with expanded uncertainties are compared by the [normalised error](../../glossary/n.md#normalised-error) E_n; a magnitude up to 1 counts as agreement.
 - Under the [CIPM MRA](../../glossary/c.md#cipm-mra) only key comparisons of the international committees produce a [key comparison reference value](../../glossary/k.md#key-comparison-reference-value) (KCRV).
-- Each participant's [degree of equivalence](../../glossary/d.md#degree-of-equivalence) is its deviation from the KCRV with an expanded uncertainty at 95 %.
+- Each participant's [degree of equivalence](../../glossary/d.md#degree-of-equivalence) is its deviation from the KCRV with an expanded [uncertainty](../../glossary/u.md#uncertainty) at 95 %.
 - Statisticians advising the comparisons ask that the statistical model be chosen after the data are in, and that [dark uncertainty](../../glossary/d.md#dark-uncertainty) be accounted for.
 - A NIST [decision tree](../../glossary/d.md#decision-tree) picks among weighted averages, a weighted median and Bayesian hierarchical models.
 - Inconsistent data need extra assumptions: largest consistent subset, laboratory-effect models, model averaging or enlarged uncertainties.
@@ -19,7 +19,7 @@ Metrology has formal rules for this from international [key comparisons](../../g
 ## Comparing two results
 
 - UKAS M3003 compares independent results by the E_n ratio [UKAS M3003](../../sources/e/expression-uncertainty-confidence-m3003_ukas_2024.md).
-- A virtual-CMM validation used the same form, |y − y_cal| / √(U_cal² + U²) ≤ 1 [Hu et al. 2012](../../sources/v/virtual-cmm-design-testing_hu_2012.md).
+- A virtual-CMM [validation](../../glossary/v.md#validation) used the same form, |y − y_cal| / √(U_cal² + U²) ≤ 1 [Hu et al. 2012](../../sources/v/virtual-cmm-design-testing_hu_2012.md).
 - A VNIIM paper reads equivalence of standards as the VIM's metrological compatibility of results [Chunovkina et al. 2013](../../sources/i/inconsistent-key-comparison-data_chunovkina_2013.md).
   - Two results agree when |x_i − x_j| ≤ 2u(x_i − x_j), and each result agrees with the reference value in the same way, a test akin to E_n.
 - A Bayesian treatment of comparing two results was published by Weise and Wöger in 1994; it was not read [Weise & Wöger 1992](../../sources/b/bayesian-theory-measurement-uncertainty_weise_1992.md).

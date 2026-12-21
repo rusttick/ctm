@@ -31,7 +31,7 @@ This page covers such virtual objects, how the sources check them against realit
 - The aperiodic frequency standard was simulated with 50 µm features before a coarse prototype was cut [Fleßner et al. 2014b](../../sources/s/structural-resolution-frequency-response_flessner_2014.md).
 - NIST simulated sphere layouts by ray tracing to rank their sensitivity to 55 geometry errors [Muralikrishnan et al. 2021a](../../sources/b/b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021.md).
 - A Japanese study simulated a calibrated hole plate at 160 kV polychromatic and 80 kV [monochromatic](../../glossary/m.md#monochromatic), with and without [scatter](../../glossary/s.md#scatter) [Matsuzaki et al. 2017](../../sources/b/bidirectional-measurement-material-xct_matsuzaki_2017.md).
-- A Croatian thesis evaluated uncertainty by virtual CT plus Monte Carlo: 16–52 µm, against 6–34 µm by substitution (k = 2) [Horvatić Novak 2018](../../sources/c/ct-traceability-dimensional-metrology-thesis_horvaticnovak_2018.md).
+- A Croatian thesis evaluated [uncertainty](../../glossary/u.md#uncertainty) by virtual CT plus Monte Carlo: 16–52 µm, against 6–34 µm by substitution (k = 2) [Horvatić Novak 2018](../../sources/c/ct-traceability-dimensional-metrology-thesis_horvaticnovak_2018.md).
 - A European project tested its detail-sensitivity software in a virtual round robin on simulated data [SensMonCT II consortium 2026](../../sources/s/sensmonct2-publishable-summary_euramet_2026.md).
 
 ## Validating the virtual against the real
@@ -42,7 +42,7 @@ This page covers such virtual objects, how the sources check them against realit
   - focal spot with a pinhole camera or a [JIMA](../../glossary/j.md#jima-chart) line mask; combined blur from a tungsten edge inclined 3°.
   - An earlier comparison is said to show that realistic simulation needs low-uncertainty parameters, a standard characterisation and a replica test.
 - The planned guideline VDI/VDE 2630-2.3 is to test whether dimensional results of a digital replica agree with the real measurement [VDI/VDE 2630-2.3 (project)](../../sources/v/vdi-vde-2630-2-3-digital-twin-project_vdi.md).
-  - It is stated as the second precondition, after basic software qualification, for simulation-based uncertainty; issue is planned for 2027-08.
+  - It is stated as the second precondition, after basic software [qualification](../../glossary/q.md#qualification), for simulation-based uncertainty; issue is planned for 2027-08.
 - A scenario file format can describe a real or virtual scan in full, including the object's materials by density and composition [WIPANO CTSimU Project 2023](../../sources/c/ctsimu-scenario-file-format_bam_2023.md).
   - Its worked example is a glass-ceramic tetrahedron with an aluminium frame, a tilted detector and a wobbling axis.
 - Simulation as an uncertainty route is on [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md) and [Simulation, virtual instruments and software validation](../uncertainty-and-conformity/simulation-and-virtual-experiments.md).
@@ -50,7 +50,7 @@ This page covers such virtual objects, how the sources check them against realit
 ## Digital records of physical artefacts
 
 - A German good-practice [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) for gauge blocks restricts the general [schema](../../glossary/s.md#schema) and tags each result with agreed terms [Bartl et al. 2024](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md).
-  - Results link to the calibrated item and to statements such as traceability to the SI; reference standards and their certificates are listed.
+  - Results link to the calibrated item and to statements such as [traceability](../../glossary/t.md#traceability) to the SI; reference standards and their certificates are listed.
 - A paper on archiving hole-plate calibration data as a digital certificate is recorded by title only, not read [Lin & Hsieh 2023](../../sources/c/cmm-hole-plate-dcc_lin_2023.md).
 - BAM's [digital reference material document](../../glossary/d.md#digital-reference-material-document) carries reference-material property values, uncertainties and statements in XML [Prellwitz et al. 2025](../../sources/d/digital-reference-material-document_prellwitz_2025.md).
 - A NIST pilot found the calibration-certificate schema unsuited to reference-material certificates [Dinis Camara et al. 2023](../../sources/d/digital-nist-reference-materials_diniscamara_2023.md).

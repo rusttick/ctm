@@ -20,7 +20,7 @@ This page covers the PREMIS dictionary, the BagIt and OCFL layouts, the limits o
 - The PREMIS Data Dictionary 3.0 (2015) turns the OAIS preservation description information into concrete fields [PREMIS 3.0](../../sources/p/premis-data-dictionary-v3_premis_2015.md).
 - Its data model has four entities:
   - objects, in the categories intellectual entity, representation, file and bitstream, with fixity, format, size, creating application, [significant properties](../../glossary/s.md#significant-properties), storage and relationships;
-  - events, such as ingest, fixity check, migration and validation, with date and time, outcome and detail;
+  - events, such as ingest, fixity check, migration and [validation](../../glossary/v.md#validation), with date and time, outcome and detail;
   - agents: people, organisations and software, with a version for software agents;
   - rights: statements and granted permissions.
 - Version 3 treats environments, the hardware and software needed to use an object, as objects, so they can be described and preserved too.

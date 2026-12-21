@@ -52,6 +52,8 @@ Main article: [Comparing and combining measurement results](../topics/uncertaint
 A procedure for fitting a model to data that contain outliers. It is named among global registration routes, and one CAD-to-CT method uses it to discard wrong ellipse centres. [Huang et al. 2021](../sources/p/point-cloud-registration-survey_huang_2021.md) [Ogonowski et al. 2026](../sources/c/cad-to-ct-registration-cylinders-ellipse-axis_ogonowski_2026.md)
 The research holds no description of how it works.
 
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
+
 ### Raster drawing
 
 *Also: raster drawings; scanned drawing; scanned drawings; スキャン図面*
@@ -68,6 +70,7 @@ A term with more than one meaning in the record:
 - in this wiki's data levels, projections at each angle with dark and flat fields and the scan parameters ([D0 (raw projections)](../data-levels/D0-raw-projections.md));
 - in one radiography practice paper, the first image after offset, gain and bad-pixel correction, which this wiki calls corrected projections ([D1 (corrected projections)](../data-levels/D1-corrected-projections.md)) [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md);
 - in DICOM, stored pixel values as against values after rescaling [Song 2026](../sources/h/heritage-ct-dicom-pipeline_song_2026.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
 
 Main article: [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
 
@@ -122,7 +125,7 @@ Main article: [The GUM and measurement models](../topics/uncertainty-and-conform
 A defect of known, calibrated size built into a test object, used to check how well CT finds and sizes real defects.
 Examples are milled calottes closed inside an aluminium body and etched holes sealed in silicon. [Hermanek & Carmignato 2016](../sources/p/porosity-reference-object-xct_hermanek_2016.md) [Kim et al. 2025b](../sources/x/xct-flaw-phantom-photolithography_kim_2025.md)
 
-Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+Main article: [Defect, porosity and fibre reference objects](../topics/reference-objects/defect-and-porosity-artefacts.md)
 
 ### Reference object
 
@@ -131,7 +134,7 @@ Main article: [Reference objects and calibration artefacts](../topics/reference-
 An object with calibrated dimensions or known properties that is scanned to test, calibrate or correct a CT system. (general definition)
 One thesis groups CT reference objects by purpose: verification and scale, specific properties, geometry calibration and uncertainty evaluation. [Heřmánek 2017](../sources/r/reference-standards-traceable-xct_hermanek_2017.md)
 
-Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+Main article: [Families of reference objects](../topics/reference-objects/reference-object-families.md)
 
 ### Reference point system
 
@@ -252,7 +255,7 @@ Main article: [Probability of detection](../stages/probability-of-detection.md)
 The closeness of results when the same measurement is repeated with the same procedure, operator and system over a short time. (general definition)
 CT uncertainty budgets carry it as a term of its own. [Jiménez et al. 2017](../sources/e/experimental-uncertainty-3d-complex-geometry-ct_jimenez_2017.md)
 
-Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
+Main article: [Repeatability, reproducibility and replicability](../topics/reproducibility-and-archival/reproducibility-terminology.md)
 
 ### Replicability
 
@@ -278,8 +281,12 @@ Main article: [The OAIS reference model](../topics/reproducibility-and-archival/
 
 A term with several senses in the record:
 - in the VIM and ISO 5725 sense, the precision of results under changed, stated conditions such as other laboratories, operators or instruments [Plant & Hanisch 2018](../sources/r/reproducibility-metrology-perspective_plant_2018.md) [ISO 5725 series](../sources/i/iso-5725-accuracy-trueness-precision_iso.md). Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
-- in computing, obtaining the same result again from the same data and code, up to [bitwise reproducibility](b.md#bitwise-reproducibility): see [Reproducibility and archival](../topics/reproducibility-and-archival/README.md).
+- in computing, obtaining the same result again from the same data and code, up to [bitwise reproducibility](b.md#bitwise-reproducibility): see [Accepting a re-run](../topics/reproducibility-and-archival/accepting-a-re-run.md).
 - in computing conventions that differ among themselves: re-running the same code on the same data (Claerbout), or a different team with a different setup and independent artefacts (ACM, after metrology) [Plesser 2018](../sources/r/reproducibility-replicability-terminology_plesser_2018.md); in a five-step scheme, another person obtaining the published result from the original code [Benureau & Rougier 2018](../sources/r/rerun-repeat-reproduce-reuse-replicate_benureau_2018.md). Main article: [Repeatability, reproducibility and replicability](../topics/reproducibility-and-archival/reproducibility-terminology.md)
+- in CT interlaboratory comparisons, the reproducibility standard deviation s_R between laboratories, computed by ISO 5725 and used in scoring: see [CT interlaboratory comparisons](../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [Repeatability, reproducibility and replicability](../topics/reproducibility-and-archival/reproducibility-terminology.md)
 
 ### Reproducible build
 
@@ -342,6 +349,19 @@ RO-Crate realises it with one JSON-LD file; profiles of it record tool and workf
 
 Main article: [Workflow provenance and research objects](../topics/reproducibility-and-archival/workflow-provenance-and-research-objects.md)
 
+### Resolution
+
+A term with several senses in the record:
+- the grid spacing of the data, as [voxel size](v.md#voxel-size) or pixel spacing: see [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md);
+- the finest detail an image can still show apart, as [spatial resolution](s.md#spatial-resolution) measured with the [modulation transfer function](m.md#modulation-transfer-function), line pairs or hourglass objects, or as [structural resolution](s.md#structural-resolution) in dimensional terms: see [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md);
+- the smallest density difference an image can show, as [density resolution](d.md#density-resolution): see [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md);
+- the resolution of a measuring instrument's readings, in GPS and measurement-system-analysis terms: see [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md);
+- in detector sources, the [bit depth](b.md#bit-depth) of the analogue-to-digital converter: see [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md);
+- in machine-readable certificates, the number of digits a value keeps; one D-SI use stored 1.00 as 1: see [The digital SI: values, units and uncertainty for machines](../topics/digital-quality-infrastructure/digital-si-and-units.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [CT vocabulary standards](../topics/ct-standards-and-verification/ct-vocabulary-standards.md)
+
 ### Resource Description Framework
 
 *Also: RDF; Turtle; TTL; linked data*
@@ -375,7 +395,7 @@ Main article: [Electronic records, signatures and data integrity](../topics/repo
 
 A repeat of the acceptance test that the user makes periodically to check that the system still meets its stated limits. [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
 
-Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 
 ### Reversal method
 

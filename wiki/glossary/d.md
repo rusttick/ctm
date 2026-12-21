@@ -8,7 +8,7 @@
 
 An XML format for numbers in metrology: value, SI unit and uncertainty, given as an expanded uncertainty or a coverage interval, with covariance for lists of values. [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md)
 
-Main article: [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
+Main article: [The digital SI: values, units and uncertainty for machines](../topics/digital-quality-infrastructure/digital-si-and-units.md)
 
 ### Dark field
 
@@ -102,8 +102,13 @@ Main article: [Additive manufacturing data and build records](../topics/report-f
 
 A reference (plane, axis, point) established from a real feature of the part, from which other features are located and toleranced. (general definition)
 ISO 5459 sets out how datums and datum systems are specified. [ISO 5459:2024](../sources/i/iso-5459-datums-datum-systems_iso_2024.md)
+The record uses the word in two settings, with different national terms:
+- in tolerancing, datum features and the [datum reference frame](d.md#datum-reference-frame) built from them: see [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md);
+- in processing, the datums used to align a scan with its CAD model in registration: see [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md);
+- the Chinese term is 基准 and the Russian база, with 基准体系 and комплект баз for a datum system: see [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
 
-Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+Main article: [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 
 ### Datum feature simulator
 
@@ -121,7 +126,7 @@ Main article: [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-an
 A coordinate system built from up to three datums taken in order of precedence: primary, secondary, tertiary. (general definition)
 One paper breaks it into a point, a line through the point and a plane containing the line. [Wu & Gu 2016](../sources/d/drf-composition-principle_wu_2016.md)
 
-Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+Main article: [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 
 ### Dead time
 
@@ -163,7 +168,7 @@ Main article: [Signatures, seals and time stamps for quality documents](../topic
 A documented rule for how measurement uncertainty is taken into account when an item is accepted or rejected against a specification. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
 ISO 14253-1 sets a default rule for geometrical product specifications. [ISO 14253-1:2017](../sources/i/iso-14253-1-decision-rules_iso_2017.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [Decision rules and the risk of wrong decisions](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 
 ### Decision threshold
 
@@ -215,9 +220,12 @@ Main article: [Defect, porosity and fibre reference objects](../topics/reference
 *Also: defects; Fehler; дефект; 缺陷; vada; wada; chyba; défaut; Fehlerbild; defect pattern*
 
 A deviation that matters; sources draw the line in different places.
-- ISO weld classification and its German edition: an imperfection that is not acceptable. [VDI 3405 Blatt 2.8](../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md)
+- German edition of the ISO weld classification (DIN EN ISO 6520-1): "Fehler" is an imperfection that is not acceptable. This is as reported by a German defect catalogue for laser powder bed fusion, which departs from that sense and does not judge acceptability. [VDI 3405 Blatt 2.8](../sources/v/vdi-3405-2-8-pbf-lb-defect-catalogue_vdi_2022.md)
 - Casting practice: any deviation from the applicable documents, then sorted by consequence, visibility and repair. [Jakubec 2015](../sources/s/steel-casting-defects-classification_jakubec_2015.md) [Chechukha & Sadokha 2023](../sources/h/hpdc-defects-gas-prevention_chechukha_2023.md)
 - Battery-electrode thesis: a defect pattern (Fehlerbild), defined against the required quality characteristics. [Günther 2023](../sources/c/calendering-li-ion-electrode-defects_guenther_2023.md)
+- Neighbouring words: an [imperfection](i.md#imperfection) is any deviation, acceptable or not; a [flaw](f.md#flaw) and a [discontinuity](d.md#discontinuity) are named without judging the part.
+- Other languages keep these apart: German Fehler (an unacceptable imperfection) against Unregelmäßigkeit (imperfection) and Ungänze (discontinuity); Chinese 缺陷 against 缺欠; Russian дефект against несплошность.
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
 
 Main article: [Defect, imperfection, flaw and discontinuity](../topics/defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
 
@@ -444,7 +452,7 @@ Main article: [Learned segmentation](../stages/learned-segmentation.md)
 
 The medical imaging standard for image files, their metadata and their exchange; its CT modules carry tube voltage, current, filter, distances and voxel geometry. [DICOM PS3](../sources/d/dicom-ps3_nema_2026.md)
 
-Main article: [CT data formats and metadata](../topics/ct-data-formats/README.md)
+Main article: [DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)
 
 ### DICOM structured report
 
@@ -478,7 +486,7 @@ Main article: [Accreditation in the trust chain](../topics/digital-quality-infra
 
 A machine-readable calibration certificate in XML, with administrative data, measurement results with units and uncertainties, statements including conformity, and an optional signature. [Physikalisch-Technische Bundesanstalt 2019](../sources/d/dcc-xsd_ptb_2024.md)
 
-Main article: [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
+Main article: [The digital calibration certificate: concept and structure](../topics/digital-quality-infrastructure/dcc-concept-and-structure.md)
 
 ### Digital certificate of conformity
 
@@ -536,7 +544,7 @@ Main article: [Digital certificates and reports as outputs](../topics/report-for
 A cryptographic value computed with a private key over data, which anyone with the matching certificate can check for origin and integrity. (general definition)
 One method embeds such signatures, with metadata on who did what, inside STEP and QIF files. [Hedberg et al. 2016a](../sources/e/embedding-x509-certificates-3d-models_hedberg_2016.md)
 
-Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+Main article: [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 
 ### Digital test report
 
@@ -705,7 +713,7 @@ Main article: [The measurand and verification of tolerances](../topics/toleranci
 
 ### Duplex-plate IQI
 
-*Also: duplex-plate image quality indicator; Doppelplatten-Bildgütetestkörper; DP-BPK*
+*Also: duplex-plate image quality indicator; duplex-plate indicator; Doppelplatten-Bildgütetestkörper; DP-BPK*
 
 An image quality indicator of tungsten plate pairs, with the gap equal to the plate thickness, for basic spatial resolution above 1 MeV and through more than 25 mm of steel, where duplex wires give too little contrast. [Ewert et al. 2022a](../sources/d/duplex-plate-iqi-high-energy-radiography_ewert_2022.md)
 

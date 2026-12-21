@@ -10,7 +10,7 @@ Previous: [stage P (data quality and limits)](P-data-quality.md) · Next: [stage
 ## In brief
 
 - Experimental routes scan calibrated parts or artefacts; they cover the whole chain at once but need real references and data from a [reconstructed volume](../glossary/r.md#reconstructed-volume) onward.
-- Simulation routes sample the scanner's uncertain inputs and repeat the scan or the reconstruction; they need [projections](../glossary/p.md#projection) and the uncertainty of the geometry.
+- Simulation routes sample the scanner's uncertain inputs and repeat the scan or the reconstruction; they need [projections](../glossary/p.md#projection) and the [uncertainty](../glossary/u.md#uncertainty) of the geometry.
 - Analytical propagation carries a point-cloud [covariance](../glossary/c.md#covariance) into fitted features; its models were built for [coordinate measuring machines](../glossary/c.md#coordinate-measuring-machine).
 - Learned stages have their own methods: ensembles, [Monte Carlo dropout](../glossary/m.md#monte-carlo-dropout), [conformal prediction](../glossary/c.md#conformal-prediction); none carries input uncertainty through the network.
 - For decisions over many correlated characteristics the record holds one Bayesian treatment from chemistry and one CT method that estimates risks instead of an uncertainty.
@@ -31,7 +31,7 @@ Previous: [stage P (data quality and limits)](P-data-quality.md) · Next: [stage
 
 - [D0 (raw projections)](../data-levels/D0-raw-projections.md): [Monte Carlo reconstruction](../glossary/m.md#monte-carlo-reconstruction), a geometry-error surrogate, [Bayesian reconstruction](../glossary/b.md#bayesian-reconstruction) with a variance per voxel, and simulation of the whole scan; plus every route listed for D2.
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): as D0 with corrected projections; the simulation routes need the geometry uncertainty, which D1 may not carry.
-- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): substitution; a budget from the [maximum permissible error](../glossary/m.md#maximum-permissible-error); multiple orientations; per-point quality and [level-crossing probability](../glossary/l.md#level-crossing-probability); uncertainty of learned stages; joint conformity risk; grey-value conformity with simulated risks.
+- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): substitution; a budget from the [maximum permissible error](../glossary/m.md#maximum-permissible-error); multiple orientations; per-point quality and [level-crossing probability](../glossary/l.md#level-crossing-probability); uncertainty of learned stages; joint [conformity](../glossary/c.md#conformity) risk; grey-value conformity with simulated risks.
   Lost: Monte Carlo reconstruction and geometry-error propagation, which need projections and geometry.
 - [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2; the unknown post-processing adds a contributor that no source treats.
 - [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): point-cloud covariance and [sensitivity matrices](../glossary/s.md#sensitivity-matrix) of fitted features; covariance of the alignment.
@@ -115,7 +115,7 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - No source turns the reconstruction-level uncertainty into one representation that also covers [surface determination](../glossary/s.md#surface-determination), registration and fitting.
 - When a virtual experiment may replace an experimental budget, and how virtual CT complies with JCGM 101, has only sparse leads.
 - No source quantifies CT uncertainty at [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md) when only a mesh is available.
-- No open source gives traceable validation of learned measurement stages in dimensional CT.
+- No open source gives traceable [validation](../glossary/v.md#validation) of learned measurement stages in dimensional CT.
 - Conformity over very many characteristics remains thin; how capability ratios map to GUM budgets for complex geometry is open.
 - No source maps material and thickness to a confidence value carried to the result.
 - Not read: the virtual-CT and simulation papers behind conference and publisher walls; a statistical point-cloud model; three recent papers on machine-learning uncertainty; a bootstrap paper. They are listed in the [access lists](../glossary/a.md#access-list).
@@ -198,7 +198,6 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
-- [Glossary: T](../glossary/t.md)
 - [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md)
 - [Material limits and measurement confidence](../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)

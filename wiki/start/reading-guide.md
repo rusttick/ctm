@@ -20,7 +20,7 @@ Read it once; every other page follows the same pattern.
 | Stage | [Processing stages](../stages/README.md) | one step of the processing chain, A to S: methods, tools, gaps |
 | [Data level](../glossary/d.md#data-level) | [Data levels](../data-levels/README.md) | one form of scanner output, D0 to D5, and the pipeline that starts from it |
 | Topic | [Topics](../topics/README.md) | one subject from the background research: standards, physics, formats, practice |
-| Thread | [Cross-cutting threads](../threads/README.md) | a subject that runs across many stages, such as uncertainty |
+| Thread | [Cross-cutting threads](../threads/README.md) | a subject that runs across many stages, such as [uncertainty](../glossary/u.md#uncertainty) |
 | Glossary | [Glossary](../glossary/README.md) | short definitions |
 | Software | [Open-source software](../software/README.md) | one open-source tool: licence, interfaces, what it implements |
 | Source | [Sources](../sources/README.md) | one paper, standard or document: citation, notes, who cites it |

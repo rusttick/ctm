@@ -42,7 +42,7 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
 - Calibrate the [source-to-object distance](../glossary/s.md#source-to-object-distance) and [source-to-detector distance](../glossary/s.md#source-to-detector-distance) before reconstruction.
 - Rescale the voxel size after reconstruction, from a linear fit of measured against calibrated lengths of a [reference object](../glossary/r.md#reference-object) scanned with the part, or of calibrated features built into it.
 - Calibrate the full geometry (seven parameters) from projections of a calibrated sphere framework, whose sphere centres act as the length standard.
-- Validation needs a separate object; validating on the calibration object can mislead.
+- [Validation](../glossary/v.md#validation) needs a separate object; validating on the calibration object can mislead.
 - As reported there, a two-sphere method for the distances gave centre distances within 0.05 voxel.
 
 ### Rescaling against geometry adjustment
@@ -91,11 +91,11 @@ A review compares the ways to calibrate the length scale [Ferrucci & Ametova 202
 
 ## Uncertainty
 
-- What the stage passes on: a voxel size, or the source and detector distances, with a residual uncertainty that enters the [uncertainty budget](../glossary/u.md#uncertainty-budget) [Ferrucci & Ametova 2021](../sources/t/traceability-dimensional-xct-review_ferrucci_2021.md).
+- What the stage passes on: a voxel size, or the source and detector distances, with a residual [uncertainty](../glossary/u.md#uncertainty) that enters the [uncertainty budget](../glossary/u.md#uncertainty-budget) [Ferrucci & Ametova 2021](../sources/t/traceability-dimensional-xct-review_ferrucci_2021.md).
 - Where the chain breaks:
   - Rescaling after reconstruction can carry errors from an uncorrected geometry [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md); form distortions remain [Ferrucci et al. 2018a](../sources/g/geometry-calibration-reprojection-experimental_ferrucci_2018.md).
   - The scale factor drifts, so its age matters [Vigorelli 2023](../sources/x/xct-dimensional-cultural-heritage_vigorelli_2023.md).
-- For traceability, each calibration link needs a stated result with documented uncertainty and its references [Possolo et al. 2021b](../sources/m/metrological-traceability-faq-nist-policy_possolo_2021.md).
+- For [traceability](../glossary/t.md#traceability), each calibration link needs a stated result with documented uncertainty and its references [Possolo et al. 2021b](../sources/m/metrological-traceability-faq-nist-policy_possolo_2021.md).
 - One paper keeps calibration status on a [ledger](../glossary/b.md#blockchain), so a withdrawn calibration reaches every dependent device [Shah et al. 2020](../sources/s/secure-calibration-traceability-iot_shah_2020.md).
 - A paper on the [standard uncertainty](../glossary/s.md#standard-uncertainty) due to voxel size was not read (walled).
 

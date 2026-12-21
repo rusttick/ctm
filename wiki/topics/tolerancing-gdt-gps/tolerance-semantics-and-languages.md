@@ -23,7 +23,7 @@ Since the 1980s researchers have proposed such formal meanings, data structures 
   - only EXPRESS is standardised, and the STEP AP203/AP214 models carry tolerance syntax but not explicit semantics.
 - The American line has its own standardised mathematics in ASME Y14.5.1 [ASME Y14.5.1-2019](../../sources/a/asme-y14-5-1-mathematical-definition_asme_2019.md); ISO's counterparts are the operator definitions (see [The ISO GPS system and its concepts](gps-system-and-concepts.md)).
 - A strategy paper on testing CAD software against GD&T standards found that no uniform requirement set existed for ISO 1101 or ASME Y14.5 [Frechette et al. 2013](../../sources/g/gdt-conformance-testing-strategy_frechette_2013.md).
-  - It states that the standards still rely heavily on presentation to convey meaning, and that engineering software contributes to the uncertainty of measured characteristics.
+  - It states that the standards still rely heavily on presentation to convey meaning, and that engineering software contributes to the [uncertainty](../../glossary/u.md#uncertainty) of measured characteristics.
 
 ## Early theories
 

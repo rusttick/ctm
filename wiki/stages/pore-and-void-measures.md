@@ -9,10 +9,10 @@ These numbers depend on how each is defined and on the threshold and [voxel size
 
 - One free guideline, BDG P 203 for light-alloy castings, defines CT porosity quantities and a [porosity key](../glossary/p.md#porosity-key) for drawings.
 - Other sources use their own descriptor sets: equivalent ellipsoids, [local thickness](../glossary/l.md#local-thickness), maximum diameter, elongation, extent and others.
-- The guideline states that [sphericity](../glossary/s.md#sphericity) and [compactness](../glossary/c.md#compactness) depend strongly on resolution and should only be compared, not used as absolute values.
+- The guideline states that [sphericity](../glossary/s.md#sphericity) and [compactness](../glossary/c.md#compactness) depend strongly on [resolution](../glossary/r.md#resolution) and should only be compared, not used as absolute values.
 - Pore counts on one sample differed about sixfold between two voxel sizes.
 - CT, density measurement, [acid digestion](../glossary/a.md#acid-digestion) and metallography give different porosity values; none is a perfect reference.
-- No source gives the uncertainty of these measures as a function of threshold, voxel size and noise.
+- No source gives the [uncertainty](../glossary/u.md#uncertainty) of these measures as a function of threshold, voxel size and noise.
 
 ## Quantities in the BDG P 203 guideline
 
@@ -143,6 +143,7 @@ These numbers depend on how each is defined and on the threshold and [voxel size
 - [Glossary: P](../glossary/p.md)
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
+- [Glossary: V](../glossary/v.md)
 - [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
 - [Processing stages](README.md)
 - [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md)

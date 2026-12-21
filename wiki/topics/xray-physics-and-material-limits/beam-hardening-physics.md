@@ -112,6 +112,9 @@ Reconstruction assumes proportional growth, so the mismatch shows up as [cupping
 
 - [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: M](../../glossary/m.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)
 - [Metal and multi-material effects](metal-and-multi-material-effects.md)
 - [Powder metallurgy and sintering defects](../defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)

@@ -10,9 +10,9 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 ## In brief
 
 - The indicators found are the [contrast-to-noise ratio](../glossary/c.md#contrast-to-noise-ratio), the fraction of the beam that gets through the part, the [noise power spectrum](../glossary/n.md#noise-power-spectrum), edge sharpness as a [modulation transfer function](../glossary/m.md#modulation-transfer-function), and [detail detectability](../glossary/d.md#detail-detectability).
-- A [local quality value](../glossary/l.md#local-quality-value) rates each surface point from the [grey values](../glossary/g.md#grey-value) around it; it flags doubtful points but is not an uncertainty.
+- A [local quality value](../glossary/l.md#local-quality-value) rates each surface point from the [grey values](../glossary/g.md#grey-value) around it; it flags doubtful points but is not an [uncertainty](../glossary/u.md#uncertainty).
 - One guideline states [detectability limits](../glossary/d.md#detectability-limit) in voxels and contrast: at least 2–3 voxels across and a contrast-to-noise ratio of at least 3.
-- Resolution is not the same everywhere in the scan volume: one study found it lower at the edge of the rotary table than on the axis.
+- [Resolution](../glossary/r.md#resolution) is not the same everywhere in the scan volume: one study found it lower at the edge of the rotary table than on the axis.
 - Reconstructions that return a spread per [voxel](../glossary/v.md#voxel) give an uncertainty map, but no exported volume in the record carries one.
 - No source maps material and thickness to a confidence value that travels with the result, and no open code flags unreliable regions.
 
@@ -155,7 +155,6 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 - [Defects by material and process](../topics/defects-by-material-and-process/README.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
-- [Glossary: C](../glossary/c.md)
 - [Glossary: R](../glossary/r.md)
 - [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 - [Material limits and measurement confidence](../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)

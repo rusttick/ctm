@@ -10,7 +10,7 @@ The standards define it fully for some tolerances and leave it to the metrologis
 - ISO GPS splits a tolerance's meaning (the [specification operator](../../glossary/s.md#specification-operator)) from what a measurement does (the [verification operator](../../glossary/v.md#verification-operator)); the [duality principle](../../glossary/d.md#duality-principle) ties them.
 - For most zone tolerances ISO gives no operative definition of the measured value; ASME Y14.5.1 defines "actual values".
 - Identical callouts in ISO and ASME can define different measurands.
-- GPS names several kinds of uncertainty beyond [measurement uncertainty](../../glossary/m.md#measurement-uncertainty), among them [specification uncertainty](../../glossary/s.md#specification-uncertainty) and [method uncertainty](../../glossary/m.md#method-uncertainty).
+- GPS names several kinds of [uncertainty](../../glossary/u.md#uncertainty) beyond [measurement uncertainty](../../glossary/m.md#measurement-uncertainty), among them [specification uncertainty](../../glossary/s.md#specification-uncertainty) and [method uncertainty](../../glossary/m.md#method-uncertainty).
 - ISO 1101 invokes the default [decision rules](../../glossary/d.md#decision-rule) of ISO 14253-1.
 - Gauge-based and point-based checks of the same part usually give different values; CMM software disagreed as early as the 1980s.
 
@@ -36,12 +36,12 @@ The standards define it fully for some tolerances and leave it to the metrologis
 - ISO 1101 states that detailed partitioning rules and the default filter are not yet defined in GPS standards [ISO 1101:2017](../../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md).
 - For roundness ISO has no default filter or probe tip, unlike ASME B89.3.1; ISO lets the designer state them in the callout [Humienny & Zdrojewski 2023](../../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md).
 - A callout without a filter is incomplete by one reading of ISO 1101:2017 [Humienny 2020](../../sources/g/gps-language-second-native-language_humienny_2020.md).
-- Filtering methods are on [ISO 16610 profile and surface filters](../../stages/iso-16610-filters.md).
+- [Filtering](../../glossary/f.md#filtering) methods are on [ISO 16610 profile and surface filters](../../stages/iso-16610-filters.md).
 
 ## Uncertainty beyond the measurement
 
 - ISO GPS names [correlation uncertainty](../../glossary/c.md#correlation-uncertainty) (between function and specification), specification, method, implementation and measurement uncertainty [Morse et al. 2018b](../../sources/t/tolerancing-managing-uncertainty_morse_2018.md).
-- A Polish paper restates this breakdown and asks that specification uncertainty be taken into account in conformity decisions [Humienny 2007](../../sources/g/geometrical-tolerances-measure-new-iso_humienny_2007.md).
+- A Polish paper restates this breakdown and asks that specification uncertainty be taken into account in [conformity](../../glossary/c.md#conformity) decisions [Humienny 2007](../../sources/g/geometrical-tolerances-measure-new-iso_humienny_2007.md).
   - It notes that classical gauge-based metrology and point-based computational metrology usually give different values for the same part.
 - ISO 1101 states that the default decision rules of ISO 14253-1 apply [ISO 1101:2017](../../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md); ISO 14253-1 sets a default rule with separate rules for proving conformity and nonconformity [ISO 14253-1:2017](../../sources/i/iso-14253-1-decision-rules_iso_2017.md).
 - A Japanese overview explains conformity decisions that shrink the conformance zone by the expanded uncertainty [Takamasu 2010](../../sources/g/gps-international-standardisation-trends_takamasu_2010.md).
@@ -128,6 +128,7 @@ The standards define it fully for some tolerances and leave it to the metrologis
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
+- [Glossary: U](../../glossary/u.md)
 - [Glossary: V](../../glossary/v.md)
 - [ISO 16610 profile and surface filters](../../stages/iso-16610-filters.md)
 - [Metrology vocabulary and basic concepts](../uncertainty-and-conformity/metrology-vocabulary.md)

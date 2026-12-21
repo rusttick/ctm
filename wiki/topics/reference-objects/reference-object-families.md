@@ -2,8 +2,8 @@
 
 # Families of reference objects
 
-A [reference object](../../glossary/r.md#reference-object) is a part whose dimensions or other properties were measured beforehand with a smaller uncertainty, so that a CT scan of it shows how far the CT result is off.
-Reference objects come in families, each built to expose one kind of error: scale, probing, [material influence](../../glossary/m.md#material-influence), scanner geometry, resolution, [defects](../../glossary/d.md#defect), or the errors of one particular task.
+A [reference object](../../glossary/r.md#reference-object) is a part whose dimensions or other properties were measured beforehand with a smaller [uncertainty](../../glossary/u.md#uncertainty), so that a CT scan of it shows how far the CT result is off.
+Reference objects come in families, each built to expose one kind of error: scale, probing, [material influence](../../glossary/m.md#material-influence), scanner geometry, [resolution](../../glossary/r.md#resolution), [defects](../../glossary/d.md#defect), or the errors of one particular task.
 
 ## In brief
 
@@ -126,6 +126,7 @@ The research holds no primary description of the following; they appear in revie
 - [Design criteria and the choice of artefact](artefact-design-and-choice.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
+- [Glossary: R](../../glossary/r.md)
 - [Reference objects and calibration artefacts](README.md)
 - [Topics](../README.md)
 <!-- referenced-by:end -->

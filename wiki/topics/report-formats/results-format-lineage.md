@@ -7,10 +7,10 @@ This page traces that line and lists the neighbouring results formats of other i
 
 ## In brief
 
-- In 2006 a roadmap counted many results formats in use and listed what reporting lacked: attribute data, statistics, links to traceability.
+- In 2006 a roadmap counted many results formats in use and listed what reporting lacked: attribute data, statistics, links to [traceability](../../glossary/t.md#traceability).
 - An automotive industry group demonstrated CMMs exporting results in an XML markup (DML) to other companies' databases in 2004–2005.
 - NIST's QIF work began with a single-part results [schema](../../glossary/s.md#schema) (QMResults) in 2011, designed to carry all first-article report content.
-- [STEP](../../glossary/s.md#step) has an [application protocol](../../glossary/a.md#application-protocol) for dimensional inspection results and one for engineering properties with approval and uncertainty.
+- [STEP](../../glossary/s.md#step) has an [application protocol](../../glossary/a.md#application-protocol) for dimensional inspection results and one for engineering properties with approval and [uncertainty](../../glossary/u.md#uncertainty).
 - [DMIS](../../glossary/d.md#dmis) output files serve both as a log of the measuring program and as a results report.
 - Electronics test, electronics assembly and machining quality data have their own results formats.
 

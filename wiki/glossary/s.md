@@ -93,6 +93,8 @@ Main article: [Generating, validating and revising certificates](../topics/digit
 The detector layer that turns X-rays into visible light, which the pixels then record. (general definition)
 Thickness variation of a powder scintillator can cause rings, and light spreading in it causes veiling glare. [Vågberg et al. 2017](../sources/r/ring-artifact-removal-scintillator-variations_vagberg_2017.md) [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
 
+Main article: [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+
 ### Secular change
 
 *Also: secular changes; long-term dimensional instability; stability coefficient*
@@ -290,6 +292,8 @@ Main article: [Probability of detection](../stages/probability-of-detection.md)
 
 The strength of a signal divided by the strength of its noise; a larger value means a cleaner signal. (general definition)
 
+Main article: [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+
 ### Signed distance
 
 *Also: signed distances; signed distance field; signed distance fields; signed distance function; signed deviation*
@@ -322,7 +326,7 @@ Main article: [Assessing file formats for archiving](../topics/reproducibility-a
 A decision rule without a guard band: an item is accepted when its measured value lies inside the tolerance. [ILAC-G8](../sources/d/decision-rules-statements-conformity_ilac_2019.md)
 Citing that guideline, one note gives up to 50 % probability of false accept at the tolerance limit. [Čop 2023](../sources/s/statements-conformity-laboratories_cop_2023.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [Statements of conformity and guard bands in practice](../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md)
 
 ### Simulated annealing
 
@@ -381,6 +385,16 @@ Heating a powder part below melting so that the particles bond and the part dens
 Its shrinkage causes dimensional deviation and distortion in injection-moulded metal parts. [Nishiyabu 2009](../sources/m/metal-powder-injection-molding-advance_nishiyabu_2009.md)
 
 Main article: [Powder metallurgy and sintering defects](../topics/defects-by-material-and-process/powder-metallurgy-and-sintering-defects.md)
+
+### Size
+
+A term with several senses in the record:
+- in ISO GPS, the size of a [feature of size](f.md#feature-of-size), such as a diameter, taken as a local size ([two-point size](t.md#two-point-size)) or a global one; the Japanese word サイズ, used in place of 寸法, is disputed: see [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md);
+- the physical size of a defect, such as the length, area or volume of a pore that an acceptance limit names: see [Two-dimensional and volumetric acceptance](../topics/defects-by-material-and-process/two-dimensional-and-volumetric-acceptance.md);
+- the edge length of a voxel: see [voxel size](v.md#voxel-size).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 
 ### Skin model
 
@@ -570,7 +584,7 @@ Main article: [How the CT acceptance test designs differ](../topics/ct-standards
 
 A CT test artefact of spheres on parallel shafts standing on a base, with the sphere-centre coordinates as measurands. [Balsamo 2023](../sources/i/iso-tc213-wg10-ct-artefact-debate_balsamo_2023.md)
 
-Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+Main article: [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../topics/reference-objects/sphere-based-length-standards.md)
 
 ### Sphericity
 
@@ -607,6 +621,16 @@ A known effect of total-variation denoising in which smooth grey-value ramps tur
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Standard
+
+A term with several senses in the record:
+- a documentary standard: a published document such as an ISO standard or a national guideline (general definition);
+- a [measurement standard](m.md#measurement-standard) (reference standard, etalon, German Normal), used as a reference in calibration; in CT these are [reference objects](r.md#reference-object);
+- a reference material with certified property values: see [digital reference material document](d.md#digital-reference-material-document) and [Reference-material documents, conformity certificates and test reports](../topics/digital-quality-infrastructure/reference-material-and-conformity-documents.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [CT vocabulary standards](../topics/ct-standards-and-verification/ct-vocabulary-standards.md)
+
 ### Standard deviation for proficiency assessment
 
 *Also: SDPA; σ_pt*
@@ -623,7 +647,7 @@ Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-
 Measurement uncertainty expressed as a standard deviation.
 Standard uncertainties of all inputs combine into a combined standard uncertainty; multiplied by a coverage factor, it gives the expanded uncertainty. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 
 ### Statistical consistency test
 
@@ -657,7 +681,7 @@ Main article: [Statistical and population tolerancing](../topics/tolerancing-gdt
 
 The ISO 10303 standard for exchanging product data; its application protocol AP242 carries 3D geometry and machine-readable GD&T. [ISO 10303-242:2025](../sources/i/iso-10303-242_iso_2025.md)
 
-Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
+Main article: [STEP application protocols](../topics/cad-and-pmi-inputs/step-application-protocols.md)
 
 ### Step cylinder
 
@@ -666,7 +690,7 @@ Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
 A cylinder made of sections of different diameter, so that the path length through it changes along its axis. (general definition)
 On one CT system a step cylinder showed material influence as a difference between inner- and outer-diameter errors. [Matsuzaki et al. 2015](../sources/m/material-dependent-xct-errors_matsuzaki_2015.md)
 
-Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+Main article: [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md)
 
 ### Step gauge
 
@@ -745,7 +769,7 @@ Main article: [Glass, ceramic and coating defects](../topics/defects-by-material
 How small a structure a CT measurement can still resolve in dimensional terms; one proposal measures how well the whole chain transmits spatial frequencies of a surface.
 [Fleßner et al. 2014b](../sources/s/structural-resolution-frequency-response_flessner_2014.md) The interface variant asks whether two facing surfaces can still be told apart. [Busch & Hausotte 2023](../sources/i/interface-structural-resolution-simulation_busch_2023.md)
 
-Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+Main article: [Objects for resolution, image quality and the focal spot](../topics/reference-objects/resolution-and-image-quality-objects.md)
 
 ### Structural similarity index
 
@@ -759,6 +783,8 @@ A score that compares two images in local structure, brightness and contrast; 1 
 
 A local summary of the main directions in which grey values change around a voxel. (general definition)
 One source derives fibre orientation from it at about 3 voxels per fibre diameter. [Baranowski et al. 2020](../sources/l/local-fibre-orientation-roi-ct_baranowski_2020.md)
+
+Main article: [Fibre orientation and length](../stages/fibre-orientation-and-length.md)
 
 ### Structured tessellation
 

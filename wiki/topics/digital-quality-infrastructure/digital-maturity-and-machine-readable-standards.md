@@ -22,7 +22,7 @@ A German white paper of DIN and DKE extends an IEC utility model to six levels [
 - 1: machine-visualisable digital document (PDF, word processor);
 - 2: machine-readable document with content and structure separated (XML, for example the NISO standards tag suite);
 - 3: machine-readable and executable content: granular units tagged so that requirements and recommendations can be found and exported;
-- 4: machine-interpretable content: information models link standard content with implementation, for example for conformity checks;
+- 4: machine-interpretable content: information models link standard content with implementation, for example for [conformity](../../glossary/c.md#conformity) checks;
 - 5: machine-controllable, self-optimising content (visionary).
 
 For each level the paper gives scenarios for creating, managing, delivering and using content. It names building blocks such as XML authoring, content as a service, property repositories (IEC common data dictionary, ECLASS), ReqIF for requirements and RDF. Levels 4 and 5 were largely prospective when it was written.
@@ -54,7 +54,7 @@ Italy's accreditation body repeats a PTB version of the levels: paper, digital, 
 
 ## International commitments
 
-- The General Conference resolution of 2022 invites standardisation, accreditation, conformity-assessment and market-surveillance bodies to join the digital SI work [CGPM 2022 Resolution 2](../../sources/c/cgpm-2022-resolution2-digital-transformation_bipm_2022.md).
+- The General Conference [resolution](../../glossary/r.md#resolution) of 2022 invites standardisation, accreditation, conformity-assessment and market-surveillance bodies to join the digital SI work [CGPM 2022 Resolution 2](../../sources/c/cgpm-2022-resolution2-digital-transformation_bipm_2022.md).
 - A joint statement of intent of ten international bodies, including ISO, IEC, ILAC and OIML, supports it [JSI poster (2025)](../../sources/j/joint-statement-intent-digital-transformation_bipm_2025.md).
 - Details are on [The digital SI: values, units and uncertainty for machines](digital-si-and-units.md).
 

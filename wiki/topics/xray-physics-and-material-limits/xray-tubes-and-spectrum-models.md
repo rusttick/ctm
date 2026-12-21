@@ -33,7 +33,7 @@ Knowing that spread, the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum), i
 - Thermal cycling roughens a tungsten–rhenium reflection anode with cracks, pits and melting; X-rays then cross extra tungsten in the surface, which lowers output and hardens the beam [Siller et al. 2021](../../sources/a/anode-surface-morphology-xray-output_siller_2021.md).
   - A geometric model on measured surfaces predicted the air-kerma loss within under 10 % average error on 12 samples at 100 kV.
   - Surface change from thermal cycling was the main contributor to tube ageing; the study used medical-type stationary anodes.
-- Too high a power density damages the anode, adding spectral filtering and distorting the spot [Schromm et al. 2024](../../sources/r/riveted-joints-xct-challenges_schromm_2024.md).
+- Too high a power density damages the anode, adding spectral [filtering](../../glossary/f.md#filtering) and distorting the spot [Schromm et al. 2024](../../sources/r/riveted-joints-xct-challenges_schromm_2024.md).
 - In a transmission target, X-ray output peaks at the thickness where about 60 % of the electron energy is deposited; thicker targets enlarge the spot [Niu et al. 2019](../../sources/e/electron-beam-transmission-target-microfocus_niu_2019.md). See [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md).
 
 ## Beam quality: half-value layer and effective energy
@@ -77,7 +77,7 @@ Knowing that spread, the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum), i
 
 ## What the models leave out
 
-- The validations read are for diagnostic potentials; no model in the research is validated against measured industrial spectra at 225–450 kV.
+- The [validations](../../glossary/v.md#validation) read are for diagnostic potentials; no model in the research is validated against measured industrial spectra at 225–450 kV.
 - Spectrum models describe the tube; the spectrum a detector "sees" also folds in its energy response. Estimating that effective spectrum from data is on [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md).
 - [Off-focal radiation](../../glossary/o.md#off-focal-radiation) and target wear change the real beam; see [Focal spot, geometric unsharpness and source stability](focal-spot-and-source-stability.md).
 
@@ -137,6 +137,7 @@ Knowing that spread, the [X-ray spectrum](../../glossary/x.md#x-ray-spectrum), i
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: H](../../glossary/h.md)
 - [Glossary: I](../../glossary/i.md)
+- [Glossary: X](../../glossary/x.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [Simulation tools for X-ray physics](xray-simulation-tools.md)
 - [X-ray attenuation and interaction data](xray-attenuation-and-interactions.md)

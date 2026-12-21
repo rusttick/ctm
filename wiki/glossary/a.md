@@ -26,7 +26,7 @@ Main article: [Decision rules and the risk of wrong decisions](../topics/uncerta
 A test, made when a measuring system is installed, that checks it meets its maker's stated limits for each tested characteristic.
 The Japanese CT standard pairs it with reverification tests, which the user repeats periodically. [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
 
-Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 
 ### Access category
 
@@ -96,7 +96,7 @@ Main article: [Defect detection and segmentation](../stages/defect-detection-and
 Making a part by adding material layer by layer from a digital model, rather than by removing or forming material. (general definition)
 Its defects, such as lack of fusion and keyhole pores, differ from those of welding and casting. [NASA-STD-6030](../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md)
 
-Main article: [Defects by material and process](../topics/defects-by-material-and-process/README.md)
+Main article: [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 
 ### Administrative data
 
@@ -334,7 +334,7 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 A standard digital description of an industrial asset, made of submodels for different kinds of data. (general definition)
 One submodel template holds quality-control data for machining: feature definitions with tolerances and, per measurement, the actual value and an in- or out-of-specification result. [IDTA 02049](../sources/i/idta-02049-quality-control-machining_idta_2025.md)
 
-Main article: [Formats for result records](../stages/result-record-formats.md)
+Main article: [Asset administration shell and digital product passports](../topics/digital-quality-infrastructure/asset-administration-shell-and-product-passports.md)
 
 ### Assigned value
 

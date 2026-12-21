@@ -20,7 +20,7 @@ The form of the drawing decides whether its dimensions and tolerances can be rea
 - A drawing-extraction paper states that drawings, not [CAD models](../../glossary/c.md#cad-model), usually remain the contractual and quality-control reference, because tolerances and applicable standards are added there [Scheibel et al. 2021](../../sources/d/dimension-requirements-drawings-qc_scheibel_2021.md).
   - It cites an estimate of 250 million drawings made a year (Henderson 2014), as the paper reports it.
 - A NIST report notes that 2D drawings still dominate as contract documents [Huang et al. 2016](../../sources/q/qif-end-to-end-demo-imts_huang_2016.md); survey and interview evidence is on [Model-based definition: concept and evidence](mbd-concept-and-adoption.md).
-- First article practice numbers each characteristic on the drawing with a balloon; see [ballooned drawing](../../glossary/b.md#ballooned-drawing) and [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
+- [First article](../../glossary/f.md#first-article) practice numbers each characteristic on the drawing with a balloon; see [ballooned drawing](../../glossary/b.md#ballooned-drawing) and [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
 
 ## Drawing practice standards
 

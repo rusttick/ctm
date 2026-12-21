@@ -17,7 +17,7 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
 ## Provenance
 
 - A scoping study with a [national metrology institute](../glossary/n.md#national-metrology-institute) and industry surveyed needs for provenance, curation and data quality [Cheney et al. 2021](../sources/p/provenance-curation-quality-metrology_cheney_2021.md).
-  - Traceability chains already state a result's provenance as an unbroken chain of calibrations with uncertainties.
+  - [Traceability](../glossary/t.md#traceability) chains already state a result's provenance as an unbroken chain of calibrations with uncertainties.
   - Provenance-research techniques had little uptake in industrial metrology; only the life-science participants knew the W3C formats.
   - It is a scoping study with no implementation.
 - W3C PROV models entities, activities and agents, derivations between entities, and bundles that allow provenance of provenance [PROV-DM](../sources/p/prov-data-model_w3c_2013.md).
@@ -48,7 +48,7 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
   - A signature block (a "trace") holds the signature with free metadata, and signatures can vouch for earlier signed files along a hierarchy.
   - The authors built this because the STEP signature then covered all bytes before it and had no place for metadata. It was shown in QIF 2.1.
   - Key and certificate management were left to future work.
-- European signature profiles for XML and PDF define levels up to long-term archive time stamps, so validation stays possible after certificates expire [ETSI EN 319 132-1](../sources/x/xades-baseline-signatures-en-319-132-1_etsi_2024.md) [ETSI EN 319 142-1](../sources/p/pades-baseline-signatures-en-319-142-1_etsi_2024.md).
+- European signature profiles for XML and PDF define levels up to long-term archive time stamps, so [validation](../glossary/v.md#validation) stays possible after certificates expire [ETSI EN 319 132-1](../sources/x/xades-baseline-signatures-en-319-132-1_etsi_2024.md) [ETSI EN 319 142-1](../sources/p/pades-baseline-signatures-en-319-142-1_etsi_2024.md).
 - A [time stamp](../glossary/t.md#time-stamp) authority proves that data existed before a time; it receives only a hash of the data and returns a signed token [RFC 3161](../sources/t/time-stamp-protocol-rfc3161_adams_2001.md).
 - A German guideline keeps the [evidential value](../glossary/e.md#evidential-value) of records by re-time-stamping hash trees ([evidence records](../glossary/e.md#evidence-record)) before algorithms weaken [BSI TR-ESOR](../sources/t/tr-esor-preservation-evidence_bsi_2024.md).
   - Only the evidential value present at the start can be preserved.
@@ -144,7 +144,6 @@ This page gathers what the research recorded on the [provenance](../glossary/p.m
 - [Glossary: A](../glossary/a.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
-- [Glossary: D](../glossary/d.md)
 - [Glossary: E](../glossary/e.md)
 - [Glossary: H](../glossary/h.md)
 - [Glossary: I](../glossary/i.md)

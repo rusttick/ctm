@@ -71,7 +71,7 @@ This [scatter](../glossary/s.md#scatter) lowers contrast, causes [cupping](../gl
 
 - Not read (paywalled or blocked): a two-part scatter correction review (Rührnschopf & Klingenbeck 2011); an industrial cone-beam scatter study with a transport solver (Shiroma);
   a Chinese review (Zhang 2009); Lifton's 2015 thesis.
-- No source attaches an uncertainty to a scatter estimate; one concept paper names it as a possible extension [Ferrucci et al. 2021](../sources/m/monte-carlo-reconstruction-uncertainty-ct_ferrucci_2021.md).
+- No source attaches an [uncertainty](../glossary/u.md#uncertainty) to a scatter estimate; one concept paper names it as a possible extension [Ferrucci et al. 2021](../sources/m/monte-carlo-reconstruction-uncertainty-ct_ferrucci_2021.md).
 - Monte Carlo scatter workflows as correction tools were not studied.
 
 ## See also

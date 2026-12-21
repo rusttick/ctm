@@ -11,7 +11,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 - Defective meshes make the inside-or-outside sign hard; [winding numbers](../glossary/w.md#winding-number) and offset surfaces are two answers.
 - NPL reports write tolerance assessment as constrained optimisation with general distance functions.
 - ISO GPS gives no rule for a single value from most zone tolerances; one paper proposes a "[gauging zone](../glossary/g.md#gauging-zone)".
-- At [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), conformity can be judged from [grey values](../glossary/g.md#grey-value) without a surface.
+- At [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), [conformity](../glossary/c.md#conformity) can be judged from [grey values](../glossary/g.md#grey-value) without a surface.
 - No source defines how points are assigned to CAD faces, and no open code does it for STEP faces.
 
 ## Distance and sign to the nominal
@@ -179,12 +179,7 @@ This needs a distance and a sign to the nominal, a way to assign points to faces
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [General tolerances](../topics/tolerancing-gdt-gps/general-tolerances.md)
 - [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
-- [Glossary: B](../glossary/b.md)
-- [Glossary: C](../glossary/c.md)
-- [Glossary: E](../glossary/e.md)
-- [Glossary: F](../glossary/f.md)
 - [Glossary: G](../glossary/g.md)
-- [Glossary: M](../glossary/m.md)
 - [Glossary: N](../glossary/n.md)
 - [Glossary: P](../glossary/p.md)
 - [Glossary: R](../glossary/r.md)

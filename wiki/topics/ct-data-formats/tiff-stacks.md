@@ -47,7 +47,7 @@ The project's data currently open in Fiji, which bundles ImageJ, so its conventi
 - ImageJ's source code shows how it writes calibration into a TIFF file [ImageJ source code](../../sources/i/imagej-tiff-description-convention_rasband_2026.md):
   - the ImageDescription tag receives newline-separated key=value text that starts with "ImageJ=" and the version;
   - keys include images, channels, slices, frames, unit, spacing (the z step, for stacks only), origins, display range, and a value calibration (cf, c0…, vunit);
-  - pixel width and height go into the standard XResolution and YResolution tags as pixels per unit, so pixel size is 1/resolution;
+  - pixel width and height go into the standard XResolution and YResolution tags as pixels per unit, so pixel size is 1/[resolution](../../glossary/r.md#resolution);
   - the resolution unit can only be none, inch (72 dpi is read as "uncalibrated") or centimetre; µm or mm are carried only by the "unit=" key;
   - further data (regions of interest, overlays, properties) go into two [private tags](../../glossary/p.md#private-tag).
 - The record states the consequence: a reader that ignores ImageDescription sees only XResolution/YResolution in inch or cm, and no z spacing.

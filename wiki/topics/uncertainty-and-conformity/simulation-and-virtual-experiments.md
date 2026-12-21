@@ -2,7 +2,7 @@
 
 # Simulation, virtual instruments and software validation
 
-Instead of writing a formula for every effect, the uncertainty of a measurement can be found by simulating it many times with sampled errors, in a [virtual CMM](../../glossary/v.md#virtual-cmm) or a more general [virtual experiment](../../glossary/v.md#virtual-experiment).
+Instead of writing a formula for every effect, the [uncertainty](../../glossary/u.md#uncertainty) of a measurement can be found by simulating it many times with sampled errors, in a [virtual CMM](../../glossary/v.md#virtual-cmm) or a more general [virtual experiment](../../glossary/v.md#virtual-experiment).
 Standards set requirements for such software, recent work states when its result agrees with the GUM, and older work treats the software itself as part of the uncertainty problem.
 
 ## In brief
@@ -12,7 +12,7 @@ Standards set requirements for such software, recent work states when its result
 - An academic virtual CMM was validated on a calibrated ring gauge; 18 of 20 set-ups met the plausibility criterion.
 - A virtual experiment combined with Monte Carlo agrees with GUM Supplement 1 only under stated conditions, shown first for linear models, then for a class of non-linear ones.
 - A nano-CMM thesis tuned and checked a Monte Carlo program against a substitution result.
-- A reference book on validating metrology software splits the task into model validation, propagation and testing against reference data.
+- A reference book on validating metrology software splits the task into model [validation](../../glossary/v.md#validation), propagation and testing against reference data.
 - The CT application is on [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md).
 
 ## Requirements for simulation software (ISO/TS 15530-4)
@@ -27,7 +27,7 @@ Standards set requirements for such software, recent work states when its result
 
 - VDI/VDE 2617-7 (2008) sets framework conditions for CMM uncertainty by simulation: instrument, workpiece, task, strategy and environment [VDI/VDE 2617-7](../../sources/v/vdi-vde-2617-7-cmm-uncertainty-simulation_vdi_2008.md).
   - It harmonises the basic procedure without restricting how it is realised, and recommends measures that make the procedure transparent and checkable by the user.
-  - Its preview states that a classical budget is very laborious or impossible for most CMM tasks, and that conformity decisions under ISO 14253-1 need [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty).
+  - Its preview states that a classical budget is very laborious or impossible for most CMM tasks, and that [conformity](../../glossary/c.md#conformity) decisions under ISO 14253-1 need [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty).
 - A revision is listed by VDI with a possible publication date of 2027-08. Planned changes:
   - updated influence quantities and evaluation of results by the E_n factor;
   - uncertainty in formats compatible with the [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate);
@@ -115,6 +115,7 @@ Standards set requirements for such software, recent work states when its result
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: V](../../glossary/v.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](monte-carlo-and-bayesian-evaluation.md)
 - [Reference data and testing of fitting software](../../stages/fitting-software-reference-data.md)

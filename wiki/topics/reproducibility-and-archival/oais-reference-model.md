@@ -51,7 +51,7 @@ Most archive standards in the record, from aerospace CAD archiving to national r
 
 - A German standard guides the transfer of information objects from a producer into a long-term archive [DIN 31645:2011](../../sources/d/din-31645-transfer-long-term-archives_din_2011.md).
   - Its contents list covers: selecting what to archive, analysing the export, metadata, identification and documenting [significant properties](../../glossary/s.md#significant-properties).
-  - It also covers defining transfer packages, validation and its degrees of fulfilment, the transfer agreement and protocol, legal conditions, and cost and staff estimates.
+  - It also covers defining transfer packages, [validation](../../glossary/v.md#validation) and its degrees of fulfilment, the transfer agreement and protocol, legal conditions, and cost and staff estimates.
   - It is paywalled; the record holds the contents list.
 - The record names the OAIS producer–archive interface standards but does not hold them.
 

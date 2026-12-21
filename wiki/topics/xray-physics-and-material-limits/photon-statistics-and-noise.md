@@ -18,7 +18,7 @@ Behind long paths through dense material so few photons remain that readings bec
 ## Counting statistics
 
 - The statistical error of a count N is √N; for a fixed path the fractional error of the attenuation measurement is smallest when μx = 2, a transmission of e⁻² ≈ 13.5 % [Lassahn et al. 1979](../../sources/t/transmission-densitometry-xray-gamma_lassahn_1979.md).
-- The same report treats current-mode detectors, where electronic filtering sets an effective averaging time [Lassahn et al. 1979](../../sources/t/transmission-densitometry-xray-gamma_lassahn_1979.md).
+- The same report treats current-mode detectors, where electronic [filtering](../../glossary/f.md#filtering) sets an effective averaging time [Lassahn et al. 1979](../../sources/t/transmission-densitometry-xray-gamma_lassahn_1979.md).
 - It lists further error sources: [dead time](../../glossary/d.md#dead-time) (paralysable and non-paralysable), [pile-up](../../glossary/p.md#pile-up), small-angle [scatter](../../glossary/s.md#scatter) and build-up, detector gain instability and fatigue.
 - Energy-integrating detectors follow compound Poisson statistics, because each photon adds a signal proportional to its energy [Andriiashen et al. 2024](../../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
 - Projection noise in composite CT was measured and shown to be quantum (Poisson) noise, then added to simulations [Uhry 2016](../../sources/x/xray-ct-optimisation-composite-defects_uhry_2016.md).
@@ -28,7 +28,7 @@ Behind long paths through dense material so few photons remain that readings bec
 - Poisson–Gaussian model: σ = √(σ_G² + I/K), photon noise plus electronic and dark noise, with K depending on gain, integration time and spectrum [Yosifov et al. 2026](../../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md).
   - The model does not capture the spatial [correlation](../../glossary/c.md#correlation) of real detector noise.
 - A simulation study set the signal-to-noise ratio at free beam and scaled it with the square root of local intensity, without an intensity-independent term [Reuter et al. 2021](../../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md).
-- [Detector cross-talk](../../glossary/d.md#detector-cross-talk) correlates noise between pixels; a follow-on paper reports that cross-talk reduced noise by about a factor of two and resolution by over 30 % [Karimi et al. 2022](../../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md).
+- [Detector cross-talk](../../glossary/d.md#detector-cross-talk) correlates noise between pixels; a follow-on paper reports that cross-talk reduced noise by about a factor of two and [resolution](../../glossary/r.md#resolution) by over 30 % [Karimi et al. 2022](../../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md).
 - One 150 kV micro-CT detector was linear up to about 2000 counts; its maximum signal-to-noise ratio fell from 180 at 50 kV to 134 at 150 kV for the integration times used [Batranin 2016](../../sources/m/micro-ct-parameters-characteristics-autoabstract_batranin_2016.md). Only the author's abstract was read.
 - A signal model for an energy-integrating detector includes spectrum, mass attenuation, absorbed energy, efficiency, noise and the quantisation interval of the converter [Trinh 2019](../../sources/c/ct-fuel-element-inspection-autoabstract_trinh_2019.md).
 - Detector physics in general is on [X-ray detector physics](xray-detector-physics.md).
@@ -106,6 +106,7 @@ Behind long paths through dense material so few photons remain that readings bec
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: Q](../../glossary/q.md)
+- [Glossary: S](../../glossary/s.md)
 - [Material limits and measurement confidence](material-limits-and-confidence.md)
 - [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
 - [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)

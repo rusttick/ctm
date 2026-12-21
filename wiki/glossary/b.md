@@ -9,7 +9,7 @@
 A CAD model that describes a solid by its exact bounding faces, edges and vertices, each face carrying a mathematical surface. (general definition)
 Semantic GD&T in STEP AP242 is meant only for exact B-rep geometry, not for tessellated geometry. [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md)
 
-Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+Main article: [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 
 ### Back-projection
 
@@ -52,7 +52,7 @@ Main article: [Preservation metadata, packaging and fixity](../topics/reproducib
 A rigid bar carrying two spheres a known distance apart, used to test length measurement. (general definition)
 A review lists a ball bar measured in eight orientations among CT performance-evaluation artefacts. [Muralikrishnan et al. 2021a](../sources/b/b89-4-23-tests-geometry-errors-xct_muralikrishnan_2021.md)
 
-Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+Main article: [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../topics/reference-objects/sphere-based-length-standards.md)
 
 ### Ball grid array
 
@@ -61,7 +61,7 @@ Main article: [Reference objects and calibration artefacts](../topics/reference-
 An electronic package soldered to a board through an array of solder balls (or columns) underneath it, so the joints are hidden from view. (general definition)
 Voids in these joints are inspected by X-ray; CT separates stacked layers that 2D X-ray cannot. [Ghaffarian 2012](../sources/0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md)
 
-Main article: [Defect detection and segmentation](../stages/defect-detection-and-segmentation.md)
+Main article: [Electronics assembly defects](../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 
 ### Ball plate
 
@@ -70,7 +70,7 @@ Main article: [Defect detection and segmentation](../stages/defect-detection-and
 A flat plate carrying a grid of spheres whose centre positions are calibrated. (general definition)
 In one CT test a ball plate covered seven measuring positions with one move. [Moroni & Petrò 2016](../sources/t/threshold-performance-verification-ct_moroni_2016.md)
 
-Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+Main article: [Sphere-based standards: spheres, ball bars, ball plates, sphere forests and tetrahedra](../topics/reference-objects/sphere-based-length-standards.md)
 
 ### Ballooned drawing
 
@@ -130,7 +130,7 @@ Main article: [Uncertainty of the surface position](../stages/surface-position-u
 In a polychromatic X-ray beam the mean photon energy rises along the path through material, because low-energy photons are absorbed first.
 The reconstruction then shows streaks and cupping, and measured edges shift. [Glinz et al. 2022](../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md) [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md)
 
-Main article: [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
+Main article: [Beam hardening: physics and artefacts](../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 
 ### Beam stop array
 
@@ -268,7 +268,7 @@ Main article: [Raw data and data levels in CT files](../topics/ct-data-formats/r
 Getting exactly the same bits in a result when the same computation runs on another platform.
 In iterative solvers, rounding and the order of parallel sums usually prevent it. [Mukunoki et al. 2021](../sources/c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md)
 
-Main article: [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+Main article: [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md)
 
 ### Blind deconvolution
 
@@ -338,7 +338,7 @@ Main article: [Reproducible builds](../topics/reproducibility-and-archival/repro
 
 In Go-ICP, a search that splits the space of rotations and translations into ever smaller cubes and discards every cube whose error bound shows it cannot hold the best alignment. [Yang et al. 2016](../sources/g/go-icp-global-optimal-registration_yang_2016.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Bremsstrahlung
 

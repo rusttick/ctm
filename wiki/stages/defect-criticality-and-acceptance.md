@@ -19,7 +19,7 @@ This page covers what the research holds on judging defects measured by CT: mode
 - 197 fatigue bars of [laser powder-bed-fused](../glossary/l.md#laser-powder-bed-fusion) Ti-6Al-4V were scanned over their gauge length, and each pore was described [Moon et al. 2021](../sources/p/pore-surface-characteristics-fatigue-nn-lpbf_moon_2021.md).
   - For machined bars, fatigue life correlated with average pore size and the pore area projected perpendicular to the load.
   - For grit-blasted bars, surface pores and a pore-free zone under the contour scan mattered.
-  - A neural network with dropout predicted the logarithm of fatigue life with an estimate of its own uncertainty.
+  - A neural network with dropout predicted the logarithm of fatigue life with an estimate of its own [uncertainty](../glossary/u.md#uncertainty).
   - Pores were detected only above about 28–42 µm, at voxels of 14 µm or larger.
   - Training data: 197 bars with fatigue life and CT-derived features; the data are not stated to be public.
 - A probabilistic high-cycle fatigue model uses pore fields generated from a CT scan of a small block of the same cast aluminium alloy [Palchoudhary et al. 2024](../sources/m/multiscale-probabilistic-hcf-process-pores_palchoudhary_2024.md).

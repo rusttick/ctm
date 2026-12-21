@@ -295,7 +295,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 23. Data-level pages, stages hub, start pages (12 pages, 10 glossary entries)
 - [x] 24. Threads, gaps pages, about pages, topics hub (19 pages, 12 glossary entries); the front page was written after run 5
 - [x] 25. Glossary links: done by script (1,948 first-use links added on 255 pages); consolidation moved into the repair runs
-- [>] 26. Audit by the orchestrator (done; findings in § 12), then repair runs
+- [x] 26. Audit by the orchestrator (§ 12), then two repair runs (hub links; glossary senses and main articles)
 
 ## 11. Inconsistencies in the record reported by writers
 
@@ -433,3 +433,14 @@ For the user to decide (nothing done):
 
 - A few record entries for ASTM, IPC and joint ISO/ASTM standards hold more than designation, title and edition (see § 11, run 20).
   The generated source pages mirror them.
+
+Repair results (2026-12-21):
+
+- R1: 93 of the 182 hub links now point to a specific page; "See also" on stage pages and sub-pages gained 160 links to specific topic pages.
+  Verified by diff: outside "See also", only link targets and link text changed.
+- R2: entries that set the senses apart now exist for all twenty terms of `overviews/P0.md` § 6.2 (12 new entries, 8 extended);
+  19 main-article lines added, 44 hub main articles replaced by specific pages, 41 others re-targeted.
+- After R2 the script linked first uses of the new entries (472 links on 215 pages).
+- Final state: `scripts/wiki.py check` reports 0 errors and 0 warnings.
+
+To refresh the wiki after any edit: `python3 scripts/wiki.py build`, then `python3 scripts/wiki.py check`.

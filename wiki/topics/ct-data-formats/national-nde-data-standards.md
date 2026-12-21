@@ -33,7 +33,7 @@ Most were recorded from catalogue data, so the record knows their titles and dat
 - [DIN/TS 25498](../../sources/d/din-ts-25498-diconde-workflow-data-management_din_draft.md) is a draft DIN technical specification titled "Digital Imaging and Communication in non destructive testing (DICONDE) including workflow and data management".
   - The project started on 2025-07-01 and was not published when recorded.
   - Per its abstract, it applies to every NDT procedure that produces digital test data.
-  - It would specify network protocols between conforming devices, the syntax and meaning of commands, a file format and directory structure for exchange media, and what a conformity claim must state.
+  - It would specify network protocols between conforming devices, the syntax and meaning of commands, a file format and directory structure for exchange media, and what a [conformity](../../glossary/c.md#conformity) claim must state.
   - Testing in which indications are judged by eye or by a threshold, without recording digital data, is excluded.
   - A 2026 poster states that it is meant to become a harmonised European standard.
   - Its title and the structure of its abstract follow [ISO 12052:2026](../../sources/i/iso-12052-dicom_iso_2026.md) almost word for word; whether it takes over the ASTM base practice is not stated.

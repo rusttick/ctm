@@ -74,7 +74,7 @@ Each of these steps moves the surface, and the research found no source that sta
   - Repairs are local (on the surface) or global (through a volume); guarantees are often traded against fidelity to the input.
   - Meshes from iso-surfacing are among the inputs considered. Guaranteed minimally invasive repair is listed as open.
 - ManifoldPlus turns any [triangle soup](../glossary/t.md#triangle-soup) into a watertight, orientable manifold mesh [Huang et al. 2020](../sources/m/manifoldplus-watertight-manifold-triangle-soups_huang_2020.md).
-  - Faces between occupied and empty cells of an octree are extracted at a chosen resolution; vertices are then projected back onto the input mesh.
+  - Faces between occupied and empty cells of an octree are extracted at a chosen [resolution](../glossary/r.md#resolution); vertices are then projected back onto the input mesh.
   - It handles double surfaces, open boundaries, self-intersections and parts of zero volume; an optional step keeps sharp features.
   - The voxel step limits fidelity below its resolution unless the [projection](../glossary/p.md#projection) recovers it. Tests used graphics models, not scans.
 - Open item: MeshFix, a repair tool, was excluded and later re-admitted in principle; its licence has not been verified.
@@ -92,7 +92,7 @@ Each of these steps moves the surface, and the research found no source that sta
 
 - No source states how smoothing, decimation, repair, normal estimation or point sampling change diameters, [wall thicknesses](../glossary/w.md#wall-thickness) or [form errors](../glossary/f.md#form-error) of CT-derived surfaces.
 - Not collected: decimation with true error bounds, mesh-to-mesh error tools of the Metro type, and the statistical outlier-removal papers themselves.
-- No source quantifies CT uncertainty from a mesh alone.
+- No source quantifies CT [uncertainty](../glossary/u.md#uncertainty) from a mesh alone.
 
 ## See also
 
@@ -137,6 +137,7 @@ Each of these steps moves the surface, and the research found no source that sta
 ## Referenced by
 
 - [Glossary: C](../glossary/c.md)
+- [Glossary: F](../glossary/f.md)
 - [Glossary: J](../glossary/j.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: N](../glossary/n.md)

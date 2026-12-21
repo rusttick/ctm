@@ -2,8 +2,8 @@
 
 # Reference-material documents, conformity certificates and test reports
 
-The [calibration certificate](../../glossary/c.md#calibration-certificate) was the first quality document to get a [machine-readable](../../glossary/m.md#machine-readable) form, and the same approach is being extended to certificates of reference materials, certificates of conformity, verification certificates and [test reports](../../glossary/t.md#test-report).
-This page describes those document types as the research recorded them, and the open question of which of them, if any, would carry a first article or [inspection report](../../glossary/i.md#inspection-report).
+The [calibration certificate](../../glossary/c.md#calibration-certificate) was the first quality document to get a [machine-readable](../../glossary/m.md#machine-readable) form, and the same approach is being extended to certificates of reference materials, certificates of [conformity](../../glossary/c.md#conformity), verification certificates and [test reports](../../glossary/t.md#test-report).
+This page describes those document types as the research recorded them, and the open question of which of them, if any, would carry a [first article](../../glossary/f.md#first-article) or [inspection report](../../glossary/i.md#inspection-report).
 
 ## In brief
 
@@ -109,4 +109,5 @@ The record keeps this as a question:
 
 - [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md)
 - [Digital quality infrastructure](README.md)
+- [Glossary: S](../../glossary/s.md)
 <!-- referenced-by:end -->

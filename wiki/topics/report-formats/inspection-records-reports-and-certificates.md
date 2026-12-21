@@ -7,7 +7,7 @@ The words differ between sectors and countries, and the same word can mean diffe
 
 ## In brief
 
-- A record holds the measured data; a report summarises and judges them; a certificate attests conformity of an item or a calibration.
+- A record holds the measured data; a report summarises and judges them; a certificate attests [conformity](../../glossary/c.md#conformity) of an item or a calibration.
 - A Chinese military quality procedure defines four classes: inspection specification, inspection record, inspection report and proof of conformity.
 - Laboratory standards separate the [test report](../../glossary/t.md#test-report) from the [calibration certificate](../../glossary/c.md#calibration-certificate); inspection-body standards separate the [inspection report](../../glossary/i.md#inspection-report) from the [inspection certificate](../../glossary/i.md#inspection-certificate).
 - French company metrology separates a verification report (conforms or not) from a calibration certificate (values).
@@ -26,11 +26,11 @@ A university procedure under the Chinese military quality-system standard define
 - Inspector stamps serve as a means of signature; the procedure includes an application form for them.
 - The format of records is left to the inspection department.
 
-A sibling procedure lists the first article record set; it is on [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
+A sibling procedure lists the [first article](../../glossary/f.md#first-article) record set; it is on [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
 
 ## Laboratories and inspection bodies
 
-- A laboratory issues test reports and calibration certificates; the certificate adds uncertainty, conditions and evidence of [traceability](../../glossary/m.md#metrological-traceability) [NIST 17025 crosswalk](../../sources/i/iso17025-78-crosswalk_nist_2018.md).
+- A laboratory issues test reports and calibration certificates; the certificate adds [uncertainty](../../glossary/u.md#uncertainty), conditions and evidence of [traceability](../../glossary/m.md#metrological-traceability) [NIST 17025 crosswalk](../../sources/i/iso17025-78-crosswalk_nist_2018.md).
 - An [inspection body](../../glossary/i.md#inspection-body) issues inspection reports or inspection certificates and keeps inspection records [ISO/IEC 17020](../../sources/i/iso-iec-17020_iso_2012.md).
   - An inspection judges the conformity of a product against requirements, as opposed to stating a test or calibration result.
 - The Italian [accreditation](../../glossary/a.md#accreditation) body harmonises the title "Rapporto di prova" so that a test report is not taken for a certification [Scognamiglio 2024](../../sources/t/test-report-requirements-findings_accredia_2024.md).
@@ -68,7 +68,7 @@ A sibling procedure lists the first article record set; it is on [First article 
 - "Test report", "inspection report" and "certificate" name different classes in Chinese, French and Russian practice.
 - "Inspection certificate" is an inspection-body output under the inspection-body standard and a type of material certificate under the metallic-products standard.
 - Czech practice separates a statement of conformity (výrok o shodě) from a product declaration (prohlášení o shodě).
-- "Traceability" in result formats means a block of record fields, not [metrological traceability](../../glossary/m.md#metrological-traceability); see [inspection traceability](../../glossary/i.md#inspection-traceability).
+- "[Traceability](../../glossary/t.md#traceability)" in result formats means a block of record fields, not [metrological traceability](../../glossary/m.md#metrological-traceability); see [inspection traceability](../../glossary/i.md#inspection-traceability).
 
 ## Gaps and open questions
 
@@ -107,6 +107,7 @@ A sibling procedure lists the first article record set; it is on [First article 
 ## Referenced by
 
 - [First article and approval report forms](fai-and-approval-report-forms.md)
+- [Glossary: C](../../glossary/c.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: V](../../glossary/v.md)
 - [Material certificates and product inspection documents](material-inspection-documents.md)

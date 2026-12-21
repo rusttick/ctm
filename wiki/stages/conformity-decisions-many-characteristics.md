@@ -8,10 +8,10 @@ With hundreds of characteristics on one part, the chance that at least one decis
 ## In brief
 
 - [Decision rules](../glossary/d.md#decision-rule) for one characteristic come from ISO 14253-1 and JCGM 106; a [guard band](../glossary/g.md#guard-band) moves the [acceptance limit](../glossary/a.md#acceptance-limit) inside the tolerance.
-- A CT guideline relates the uncertainty to the tolerance through a [test-process suitability](../glossary/t.md#test-process-suitability) ratio.
+- A CT guideline relates the [uncertainty](../glossary/u.md#uncertainty) to the tolerance through a [test-process suitability](../glossary/t.md#test-process-suitability) ratio.
 - The [total risk](../glossary/t.md#total-risk) of a wrong decision over several correlated characteristics has a Bayesian treatment, worked out on chemical composition.
 - One national [accreditation](../glossary/a.md#accreditation) rule forbids an overall [conformity](../glossary/c.md#conformity-assessment) statement built from partial ones.
-- A CT method judges conformity from [grey values](../glossary/g.md#grey-value) without a [measurand](../glossary/m.md#measurand) and estimates [consumer's](../glossary/c.md#consumers-risk) and [producer's risk](../glossary/p.md#producers-risk) by simulation.
+- A CT method judges [conformity](../glossary/c.md#conformity) from [grey values](../glossary/g.md#grey-value) without a [measurand](../glossary/m.md#measurand) and estimates [consumer's](../glossary/c.md#consumers-risk) and [producer's risk](../glossary/p.md#producers-risk) by simulation.
 - No source treats the combination of hundreds of geometric characteristics.
 
 ## One characteristic
@@ -53,8 +53,8 @@ With hundreds of characteristics on one part, the chance that at least one decis
 
 ## Gaps and open questions
 
-- How the decisions for hundreds of characteristics of one first article combine: no source for geometric characteristics.
-- How JCGM 106 and ISO 14253-1 relate in one contract, and how traceability works when an upstream result is only a conformity statement, are open.
+- How the decisions for hundreds of characteristics of one [first article](../glossary/f.md#first-article) combine: no source for geometric characteristics.
+- How JCGM 106 and ISO 14253-1 relate in one contract, and how [traceability](../glossary/t.md#traceability) works when an upstream result is only a conformity statement, are open.
 - How capability ratios map to GUM budgets for complex geometry is open.
 - A 2023 follow-up guide on multicomponent risk, ISO 14253-3 and ISO/TS 14253-4 were not read.
 
@@ -96,7 +96,6 @@ With hundreds of characteristics on one part, the chance that at least one decis
 - [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
-- [Glossary: C](../glossary/c.md)
 - [Glossary: G](../glossary/g.md)
 - [Glossary: K](../glossary/k.md)
 - [Glossary: P](../glossary/p.md)

@@ -11,7 +11,7 @@ The record holds one implementer practice for identifiers that survive from the 
 - A 2026 joint STEP and QIF practice carries [UUIDs](../../glossary/u.md#uuid) on the product, each semantic PMI characteristic, each feature and [model attributes](../../glossary/m.md#model-attribute), from AP242 Edition 4 to QIF.
 - It recommends UUIDs that can be regenerated from part name or number, serial number, entity type and a persistent entity identifier.
 - QIF files link results to plans either by copying nominal data or by referencing the plan file.
-- QIF also carries signatures and who/when/what traceability, and DMIS 5.3 carries QIF identifiers.
+- QIF also carries signatures and who/when/what [traceability](../../glossary/t.md#traceability), and DMIS 5.3 carries QIF identifiers.
 - A query-based view treats interoperability as answering the same geometric questions, rather than translating files.
 - National standards add the association of inspection data with the model, and a voxel format that holds inspection results.
 
@@ -23,7 +23,7 @@ The record holds one implementer practice for identifiers that survive from the 
   - QIF UUIDs matched across result sets only if the same plan was used;
   - linking was therefore done by hand, which still gave process insight, for example on spindle speed and feed against feature quality;
   - the same data element can have a different context or grouping in each format, so mappings need expertise and time.
-- The public data set behind it pairs the annotated [CAD model](../../glossary/c.md#cad-model) with machine data and QIF results for first article and incoming inspection, 20 instances per part [Hedberg et al. 2019](../../sources/d/design-manufacturing-inspection-data-assembly_hedberg_2019.md).
+- The public data set behind it pairs the annotated [CAD model](../../glossary/c.md#cad-model) with machine data and QIF results for [first article](../../glossary/f.md#first-article) and incoming inspection, 20 instances per part [Hedberg et al. 2019](../../sources/d/design-manufacturing-inspection-data-assembly_hedberg_2019.md).
   - Its CAD definition is in one vendor's native format only, per the directory listing.
 
 ## A joint practice for persistent identifiers
@@ -119,6 +119,9 @@ The record holds one implementer practice for identifiers that survive from the 
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: M](../../glossary/m.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: T](../../glossary/t.md)
+- [Glossary: U](../../glossary/u.md)
 - [Identifiers for instruments, artefacts and documents](../digital-quality-infrastructure/identifiers-for-instruments-and-documents.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [QIF on the input side](qif-product-definition-and-plans.md)

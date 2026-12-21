@@ -119,7 +119,7 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 The length of material an X-ray passes through on its way to the detector. (general definition)
 The ISO CT draft lets error limits depend on it and asks makers to rate a maximum penetration length per material class. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
 
-Main article: [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
+Main article: [Penetration limits and voltage selection](../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 
 ### Percolation
 
@@ -145,15 +145,19 @@ Main article: [Licence landscape of the open-source tools](../threads/licence-la
 An identifier that stays the same for an item across files and versions. (general definition)
 QIF links results to their characteristic definitions across files with such identifiers, which QIF 4.0 calls UUIDs. [Dimensional Metrology Standards Consortium 2018b](../sources/q/qif3-results-statistics-schema_dmsc_2018.md) [Dimensional Metrology Standards Consortium 2023](../sources/q/qif-4-0-draft_dmsc_2024.md)
 
-Main article: [Formats for result records](../stages/result-record-formats.md)
+Main article: [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)
 
 ### Phantom
 
 *Also: phantoms; calibration phantom; test phantom; numerical phantom*
 
 A test object of known shape and material, physical or simulated, used to calibrate a system or to test a method. (general definition)
+The record uses the word in two ways:
+- in CT metrology, one of several names for a [reference object](r.md#reference-object), beside artefact, test body, Prüfkörper and Normal: see [Families of reference objects](../topics/reference-objects/reference-object-families.md);
+- in NDT CT standards, a test phantom for spatial or density resolution, such as the Chinese GB/T phantoms: see [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
 
-Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+Main article: [Families of reference objects](../topics/reference-objects/reference-object-families.md)
 
 ### Phase contrast
 
@@ -188,7 +192,7 @@ Main article: [X-ray attenuation and interaction data](../topics/xray-physics-an
 
 Too few photons reaching the detector behind long paths through dense material, so raw readings can be zero or negative and the log transform fails. [Ding et al. 2018b](../sources/p/poisson-gaussian-statistical-ct-reconstruction_ding_2018.md)
 
-Main article: [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
+Main article: [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 
 ### Photon-counting detector
 
@@ -257,7 +261,7 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 Dimensions, tolerances, datums and notes attached to a 3D CAD model instead of a drawing. (general definition)
 Semantic PMI is machine-readable; graphic (presentation) PMI is only for display. [Lipman & Filliben 2020](../sources/t/testing-gdt-implementations-cad_lipman_2020.md) [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md)
 
-Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
+Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 
 ### PMI test case
 
@@ -298,7 +302,7 @@ Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.
 
 The error used by iterative closest point measured from each point to the tangent plane at its partner, instead of to the partner point itself (point-to-point). [Rusinkiewicz & Levoy 2001](../sources/i/icp-variants-efficient_rusinkiewicz_2001.md) [Segal et al. 2009](../sources/g/generalized-icp_segal_2009.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Poisson surface reconstruction
 
@@ -516,7 +520,7 @@ Main article: [Probability of detection](../stages/probability-of-detection.md)
 In CT acceptance tests, the errors found when a calibrated sphere is measured: the form error (P_F) and the size error (P_S).
 The surface-determination threshold affects both. [Moroni & Petrò 2016](../sources/t/threshold-performance-verification-ct_moroni_2016.md)
 
-Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 
 ### Procedure for uncertainty management
 
@@ -665,8 +669,15 @@ Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-s
 A record of where data came from: which activities, using which inputs, by which people or programs, produced them. [PROV-DM](../sources/p/prov-data-model_w3c_2013.md)
 A metrology study notes that traceability chains already express the provenance of a result. [Cheney et al. 2021](../sources/p/provenance-curation-quality-metrology_cheney_2021.md)
 Database research separates why-provenance, the source records that caused an output to exist, from where-provenance, the place a value was copied from. [Buneman et al. 2001](../sources/w/why-where-data-provenance_buneman_2001.md) The models are compared on [Provenance models](../topics/reproducibility-and-archival/provenance-models.md).
+The record uses the word in several settings:
+- for data and workflows, the W3C PROV model and the record of what a workflow ran: see [Provenance models](../topics/reproducibility-and-archival/provenance-models.md) and [workflow provenance](w.md#workflow-provenance);
+- in CT data files, the processing a file records, such as NeXus NXprocess groups with program, version, date and parameters: see [HDF5, NeXus and Data Exchange](../topics/ct-data-formats/hdf5-nexus-and-data-exchange.md);
+- for software, the signed record of how a build was made: see [build provenance](b.md#build-provenance);
+- for parts, where the material came from, as stated in a [material certificate](m.md#material-certificate);
+- for result records, signatures, identifiers and logs that show who produced a result and that it was not changed: see [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
 
-Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+Main article: [Provenance models](../topics/reproducibility-and-archival/provenance-models.md)
 
 ### Provenance log
 

@@ -11,11 +11,11 @@ Previous: [stage N (dimensional evaluation)](N-dimensional-evaluation.md) · Nex
 
 - Nearly every [defect](../glossary/d.md#defect) method works on a [reconstructed volume](../glossary/r.md#reconstructed-volume); a surface mesh has no interior to analyse.
 - Detection is [segmentation](../glossary/s.md#segmentation): thresholds, mixture models, [random forests](../glossary/r.md#random-forest) and neural networks, each checked against a destructive or optical reference.
-- One free casting guideline defines CT porosity measures and a [porosity key](../glossary/p.md#porosity-key); it states that shape measures depend on resolution.
+- One free casting guideline defines CT porosity measures and a [porosity key](../glossary/p.md#porosity-key); it states that shape measures depend on [resolution](../glossary/r.md#resolution).
 - [Probability of detection](../glossary/p.md#probability-of-detection) for CT rests on two NIST papers; the general statistics come from NASA guides and one model-assisted method paper.
 - Fibre orientation comes from image texture or from tracking single fibres; stated resolution needs start at about 2–3 voxels per fibre diameter.
 - Criticality sources link CT-measured pores to [fatigue](../glossary/f.md#fatigue) life; [fracture mechanics](../glossary/f.md#fracture-mechanics) procedures were not found in open form.
-- No source and no open code gives the uncertainty of pore volume, diameter or [sphericity](../glossary/s.md#sphericity) as a function of threshold and [voxel size](../glossary/v.md#voxel-size).
+- No source and no open code gives the [uncertainty](../glossary/u.md#uncertainty) of pore volume, diameter or [sphericity](../glossary/s.md#sphericity) as a function of threshold and [voxel size](../glossary/v.md#voxel-size).
 
 ## What is possible at each data level
 
@@ -183,7 +183,6 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: C](../glossary/c.md)
-- [Glossary: V](../glossary/v.md)
 - [Learned segmentation](learned-segmentation.md)
 - [Material and defect coverage](../threads/material-and-defect-coverage.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)

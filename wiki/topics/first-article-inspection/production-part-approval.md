@@ -12,7 +12,7 @@ The same scheme appears as initial-sample approval in German practice and has be
 - Approval is full, interim or rejected.
 - The automotive quality-management standard calls it the product approval process and keeps [layout inspection](../../glossary/l.md#layout-inspection) and requalification going in series.
 - German practice calls it Erstbemusterung; its main volume was not read.
-- Aerospace adopted the scheme with first article inspection as one deliverable.
+- Aerospace adopted the scheme with [first article](../../glossary/f.md#first-article) inspection as one deliverable.
 - Studies of practice report workload, document errors and the cost of master samples.
 
 ## The American manual
@@ -27,7 +27,7 @@ The same scheme appears as initial-sample approval in German practice and has be
 - A short Russian review restates up to 18 elements, five submission levels with level 3 as the default, and three approval statuses [Ibragimov et al. 2025](../../sources/p/ppap-russian-practice_ibragimov_2025.md).
 - A paper maps the core tools to the APQP phases and to the evidence for submission level 3, arguing that they are reused rather than made once [Rudolf & Roszak 2022](../../sources/p/ppap-quality-planning-tools_rudolf_2022.md). Only the abstract was read.
 - The parts come from a [significant production run](../../glossary/s.md#significant-production-run); one customer's rules are on [Per-cavity, per-tool and per-site practice](fai-per-cavity-tool-and-site.md).
-- An automotive case structures dimensional validation of stamped busbars in eight steps within APQP [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md):
+- An automotive case structures dimensional [validation](../../glossary/v.md#validation) of stamped busbars in eight steps within APQP [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md):
   - pick critical dimensions from the drawing; define, design and draw gauges and fixtures;
   - check pre-production parts against the drawing as approval evidence; prepare visual aids;
   - write a product inspection standard (criteria, points, method, conditions); run a gauge study on the critical dimensions.

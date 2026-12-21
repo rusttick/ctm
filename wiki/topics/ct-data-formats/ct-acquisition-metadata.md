@@ -23,11 +23,11 @@ A measurement pipeline needs them to correct the data, to judge their quality an
   - geometry and scaling: [source-to-object](../../glossary/s.md#source-to-object-distance) and [object-to-detector](../../glossary/o.md#object-to-detector-distance) distances, magnification, stage motor positions with drift and shift, and measured and reference scaling factors;
   - detector: type, size, pixel size, sensor material and thickness, [binning](../../glossary/b.md#binning), [bit depth](../../glossary/b.md#bit-depth), gain, cooling temperature, [energy threshold](../../glossary/e.md#energy-threshold), bad-pixel map;
   - acquisition: number of [projections](../../glossary/p.md#projection), start, end and step angle, exposure, frames averaged, numbers of dark and bright images, total time, scanning mode;
-  - reconstruction and data: algorithm, software and version, filter, region, image and volume pixel size per axis with uncertainty fields, grey-value representation, bit-depth conversion range, file format and header;
+  - reconstruction and data: algorithm, software and version, filter, region, image and volume pixel size per axis with [uncertainty](../../glossary/u.md#uncertainty) fields, grey-value representation, bit-depth conversion range, file format and header;
   - environment: room temperature and humidity, and in-situ cells.
 - The CTSimU scenario format documents a real industrial scan or fully describes a virtual one [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md):
   - sections for environment, geometry (source, detector, stage), detector, source, samples, acquisition, materials and software settings, plus a separate metadata file for the projection and volume files;
-  - detector: pixel count and pitch, bit depth, integration time, image lag, grey-value response, efficiency curve, noise, resolution or MTF, bad-pixel map, [scintillator](../../glossary/s.md#scintillator), window and filters;
+  - detector: pixel count and pitch, bit depth, integration time, image lag, grey-value response, efficiency curve, noise, [resolution](../../glossary/r.md#resolution) or MTF, bad-pixel map, [scintillator](../../glossary/s.md#scintillator), window and filters;
   - source: voltage, current, target, focal-spot profile, spectrum file, window and filter stacks;
   - acquisition: start and stop angle, direction, stop-and-go or continuous, number of projections, dark and flat counts, whether projections are already corrected, binning;
   - materials: density and composition; non-ideal motion as deviations and drifts, on [Describing projection geometry in files](projection-geometry-conventions.md).
@@ -121,6 +121,7 @@ A measurement pipeline needs them to correct the data, to judge their quality an
 - [Estimating the effective spectrum from tube data and transmission measurements](../xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Glossary: B](../../glossary/b.md)
+- [Glossary: J](../../glossary/j.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: O](../../glossary/o.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)

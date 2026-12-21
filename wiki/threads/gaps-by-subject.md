@@ -15,7 +15,7 @@ Each group names the topic pages whose "Gaps and open questions" section gives t
 
 ## First article inspection
 
-- How many first articles are inspected; whether volumetric reports are accepted; how uncertainty is stated in first article records.
+- How many [first articles](../glossary/f.md#first-article) are inspected; whether volumetric reports are accepted; how [uncertainty](../glossary/u.md#uncertainty) is stated in first article records.
 - Product-specific fixtures; thresholds for a lapse in production; mapping a frozen process.
 - Detail: [First article inspection](../topics/first-article-inspection/README.md), [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md), [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md).
 
@@ -50,7 +50,7 @@ Each group names the topic pages whose "Gaps and open questions" section gives t
 
 - How JCGM 106 and ISO 14253-1 relate in one contract; combining decisions over hundreds of characteristics.
 - How capability ratios map onto GUM budgets for complex geometry; when a [virtual experiment](../glossary/v.md#virtual-experiment) may stand in for a GUM evaluation.
-- [Traceability](../glossary/m.md#metrological-traceability) when an upstream result is only a conformity statement.
+- [Traceability](../glossary/m.md#metrological-traceability) when an upstream result is only a [conformity](../glossary/c.md#conformity) statement.
 - Detail: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md), [Decision rules and the risk of wrong decisions](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md), [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md).
 
 ## CT standards and verification
@@ -91,7 +91,7 @@ Each group names the topic pages whose "Gaps and open questions" section gives t
 ## Digital quality infrastructure
 
 - Which certificate type, if any, carries a first article or [inspection report](../glossary/i.md#inspection-report); no link from certificates to CT objects or results.
-- Numeric resolution lost in [D-SI](../glossary/d.md#d-si); the conformity-certificate specification not read; no mapping of QIF uncertainty to D-SI or STEP.
+- Numeric [resolution](../glossary/r.md#resolution) lost in [D-SI](../glossary/d.md#d-si); the conformity-certificate specification not read; no mapping of QIF uncertainty to D-SI or STEP.
 - Detail: [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md), [Digital certificates and reports as outputs](../topics/report-formats/digital-certificates-and-reports.md), [Results data model and records](results-and-records.md).
 
 ## Tools

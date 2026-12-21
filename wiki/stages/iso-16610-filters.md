@@ -3,7 +3,7 @@
 # ISO 16610 profile and surface filters
 
 The filters of the ISO 16610 series split a measured profile or surface into its short-wavelength [roughness](../glossary/r.md#roughness), longer waviness and overall form, so that each can be evaluated on its own.
-In this wiki "filtering" has three other meanings as well, each handled at a different stage, so this page names the sense it uses.
+In this wiki "[filtering](../glossary/f.md#filtering)" has three other meanings as well, each handled at a different stage, so this page names the sense it uses.
 
 ## In brief
 
@@ -97,6 +97,7 @@ In this wiki "filtering" has three other meanings as well, each handled at a dif
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 - [Glossary: C](../glossary/c.md)
+- [Glossary: F](../glossary/f.md)
 - [Glossary: G](../glossary/g.md)
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)

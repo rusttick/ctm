@@ -129,6 +129,7 @@ The sources give radiographic voltage charts, one CT table, a density-based rule
 - [Beam hardening: physics and artefacts](beam-hardening-physics.md)
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
 - [Estimating the effective spectrum from tube data and transmission measurements](spectrum-estimation-from-transmission.md)
+- [Glossary: P](../../glossary/p.md)
 - [High-energy (MeV) CT](high-energy-mev-ct.md)
 - [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Material limits and measurement confidence](material-limits-and-confidence.md)

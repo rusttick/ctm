@@ -17,7 +17,7 @@ This page lists what each record holds and how long it is kept; how individual r
 
 ## The aerospace report
 
-- The public form templates make up the first article [inspection report](../../glossary/i.md#inspection-report) (FAIR) [9102 forms (IAQG 2020)](../../sources/a/as9102-forms_iaqg_2020.md):
+- The public form templates make up the [first article](../../glossary/f.md#first-article) [inspection report](../../glossary/i.md#inspection-report) (FAIR) [9102 forms (IAQG 2020)](../../sources/a/as9102-forms_iaqg_2020.md):
   - Form 1, [part number accountability](../../glossary/p.md#part-number-accountability): part number, name, serial, report number, revisions, organisation, order, detail or assembly, full or [partial FAI](../../glossary/p.md#partial-fai) with baseline and reason, index of sub-assembly reports, signature, customer approval.
   - Form 2, product accountability: materials, [special processes](../../glossary/s.md#special-process) and functional tests, with specification, supplier, certificate and test report numbers.
   - Form 3, [characteristic accountability](../../glossary/c.md#characteristic-accountability): characteristic number, location, designator, requirement, result, tooling used, [nonconformance](../../glossary/n.md#nonconformance) number, signature.
@@ -28,7 +28,7 @@ This page lists what each record holds and how long it is kept; how individual r
   - Every [design characteristic](../../glossary/d.md#design-characteristic) gets a unique number; reference characteristics may be left out.
 - The Japanese FAQ for Rev B adds interpretations [JAQG 2015](../../sources/0-9/9102-faq-japanese_jaqg_2015.md):
   - CR fields are filled whenever they apply;
-  - parts lists, reports and [ballooned drawings](../../glossary/b.md#ballooned-drawing) may be attached instead of copied, if traceability is kept;
+  - parts lists, reports and [ballooned drawings](../../glossary/b.md#ballooned-drawing) may be attached instead of copied, if [traceability](../../glossary/t.md#traceability) is kept;
   - electronic signatures are allowed if the quality system controls them.
 - A worked example fills the three forms field by field for test specimens [Rusu et al. 2019](../../sources/f/fai-in-production-activity_rusu_2019.md).
 - Special-process suppliers may report on an FAIR or on a detailed [certificate of conformance](../../glossary/c.md#certificate-of-conformance) [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md).
@@ -53,7 +53,7 @@ This page lists what each record holds and how long it is kept; how individual r
 - The manual of the QS-9000 era had 14 items, as a Brazilian case shows [Souza 1998](../../sources/f/first-sample-approval-qs9000-case_souza_1998.md).
 - A German buyer's initial-sample report holds [Endress+Hauser Sicherheitstechnik 2016](../../sources/i/initial-sample-guideline-process-instrumentation_endress_2016.md):
   - ballooned drawings and specifications, a measurement report per requirement with nonconforming dimensions flagged, and the measuring equipment per dimension;
-  - material evidence, process flow and control plan, and a declaration of conformity with each delivery.
+  - material evidence, process flow and control plan, and a declaration of [conformity](../../glossary/c.md#conformity) with each delivery.
 - The German automotive approval volume has a report with a cover sheet and a self-assessment; its free copy is copy-protected and was read no further than title and imprint [VDA Band 2](../../sources/v/vda2-ppf_vda_2026.md).
 - An expanded aerospace package of 15 deliverables includes the FAI [Rosa 2025](../../sources/q/qradle-quality-readiness-ppap-e_rosa_2025.md).
 - At one car maker's parts organisation, submission levels range from a minimal "Level E" to levels with dimensional report, material sheet and safety-characteristic report [Bartík 2021](../../sources/p/ppap-process-improvement-automotive_bartik_2021.md).
@@ -97,7 +97,7 @@ This page lists what each record holds and how long it is kept; how individual r
 ## Gaps and open questions
 
 - Whether the published Rev C changes the form fields.
-- How uncertainty is stated in an FAI record: none of the forms read has a field for it.
+- How [uncertainty](../../glossary/u.md#uncertainty) is stated in an FAI record: none of the forms read has a field for it.
 - How the first-article forms overlap with other measurement report formats; see [Formats for result records](../../stages/result-record-formats.md).
 - A freely readable first-article report clause outside aerospace is listed as a gap.
 

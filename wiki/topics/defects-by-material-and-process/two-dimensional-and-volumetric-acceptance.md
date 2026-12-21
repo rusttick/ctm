@@ -63,7 +63,7 @@ This page lists which criteria are 2D or visual, the few that are volumetric, an
 - Planar defects: [cracks](../../glossary/c.md#crack), [lack of fusion](../../glossary/l.md#lack-of-fusion), [laps](../../glossary/l.md#lap), [cold shuts](../../glossary/c.md#cold-shut), [delaminations](../../glossary/d.md#delamination).
   - CT is poor at cracks lying unfavourably to the beam [Waller et al. 2014](../../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md).
   - Planar defects along the build plane of laser powder-bed fusion have little contained volume and height [MSFC-STD-3716](../../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md).
-  - Dense ceramic column grid arrays limit penetration and resolution [Ghaffarian 2012](../../sources/0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md).
+  - Dense ceramic column grid arrays limit penetration and [resolution](../../glossary/r.md#resolution) [Ghaffarian 2012](../../sources/0-9/3d-xray-ct-bga-cga-workmanship-defects_ghaffarian_2012.md).
 - Geometric defects: [wrinkles and waviness](../../glossary/f.md#fibre-path-defect), gaps and overlaps in fibre placement, [warpage](../../glossary/w.md#warpage), six [springback](../../glossary/s.md#springback) modes of a stamped rail [Jung et al. 2013](../../sources/s/s-rail-springback-mode-classification_jung_2013.md).
 - Inclusions and foreign matter: high-density inclusions in [electron-beam-melted](../../glossary/e.md#electron-beam-melting) titanium, sand and slag in castings, [foreign object debris](../../glossary/f.md#foreign-object-debris) under coatings.
 
@@ -144,6 +144,7 @@ This page lists which criteria are 2D or visual, the few that are volumetric, an
 - [Defects, voids and fill (stage O)](../../stages/O-defects-voids-fill.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glass, ceramic and coating defects](glass-ceramic-and-coating-defects.md)
+- [Glossary: S](../../glossary/s.md)
 - [Pore and void measures](../../stages/pore-and-void-measures.md)
 - [Taxonomy and acceptance layers](taxonomy-and-acceptance-layers.md)
 - [Welding and brazing imperfections](welding-and-brazing-imperfections.md)

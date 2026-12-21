@@ -18,7 +18,7 @@ Four of them exist side by side, because the planned international part for CT w
 
 - An [acceptance test](../../glossary/a.md#acceptance-test) checks that a newly installed system meets the maker's stated [maximum permissible errors](../../glossary/m.md#maximum-permissible-error) (MPEs) [JIS B 7440-11:2024](../../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md).
 - A [reverification test](../../glossary/r.md#reverification-test) repeats it so the user can check the system periodically; an [interim check](../../glossary/i.md#interim-check) is a shorter check in between.
-- The tests check the whole measuring chain on calibrated test objects. They do not give the uncertainty of a measurement on a real part; that is [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty) ([Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md)).
+- The tests check the whole measuring chain on calibrated test objects. They do not give the [uncertainty](../../glossary/u.md#uncertainty) of a measurement on a real part; that is [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty) ([Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md)).
 - How these tests are run as a workflow is on [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md).
 
 ## ISO/DIS 10360-11 (draft, 2021)
@@ -50,8 +50,8 @@ Other concepts in the preview:
   - A full set of mandatory characteristics must be stated either with or without prior knowledge.
 - The specification is for reference standards in air; the software version should be stated.
 
-Seen only as headings in the contents: material classes and homogeneity, thermal expansion of reference standards, roughness and form of standards, the test procedures, conformity for the three kinds of test, and data-sheet indication.
-The annexes cover reference standards for length errors, optional characteristics, resolution statements, a normative adjustment for standards with unusual [thermal expansion](../../glossary/c.md#coefficient-of-thermal-expansion), normative [test value uncertainty](../../glossary/t.md#test-value-uncertainty), a report template and the [GPS matrix](../../glossary/g.md#gps-matrix).
+Seen only as headings in the contents: material classes and homogeneity, thermal expansion of reference standards, roughness and form of standards, the test procedures, [conformity](../../glossary/c.md#conformity) for the three kinds of test, and data-sheet indication.
+The annexes cover reference standards for length errors, optional characteristics, [resolution](../../glossary/r.md#resolution) statements, a normative adjustment for standards with unusual [thermal expansion](../../glossary/c.md#coefficient-of-thermal-expansion), normative [test value uncertainty](../../glossary/t.md#test-value-uncertainty), a report template and the [GPS matrix](../../glossary/g.md#gps-matrix).
 
 ## VDI/VDE 2630-1.3 (Germany, 2011)
 
@@ -81,7 +81,7 @@ The free preview was read: cover, committee page, contents, foreword, introducti
 
 - Established 21 March 2024. Its introduction states that the ISO project was withdrawn unpublished and that the JIS was set up independently, using ISO/DIS 10360-11 as reference.
 - It is a GPS general standard. It applies JIS B 0024 principles and the default [decision rule](../../glossary/d.md#decision-rule) of JIS B 0641-1, the Japanese counterpart of ISO 14253-1.
-- Two aims: a test of form and size errors on spheres, and a test of the indication error on calibrated lengths. The stated benefit is direct traceability to the metre.
+- Two aims: a test of form and size errors on spheres, and a test of the indication error on calibrated lengths. The stated benefit is direct [traceability](../../glossary/t.md#traceability) to the metre.
 - Characteristics: probing form error at 100 % and at 95 % of points, probing size error, and volumetric length measurement error.
 - Clauses cover conformity for acceptance and reverification, examples of acceptance, reverification and interim check, and data-sheet indication.
 - Annex A describes test standards for the volumetric length error.
@@ -130,10 +130,15 @@ The free preview was read: cover, committee page, contents, foreword, introducti
 - [CT standards and performance verification](README.md)
 - [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md)
 - [Families of reference objects](../reference-objects/reference-object-families.md)
+- [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: H](../../glossary/h.md)
+- [Glossary: L](../../glossary/l.md)
 - [Glossary: M](../../glossary/m.md)
+- [Glossary: O](../../glossary/o.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: R](../../glossary/r.md)
 - [Good-practice certificates and the refType vocabulary](../digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md)
 - [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md)

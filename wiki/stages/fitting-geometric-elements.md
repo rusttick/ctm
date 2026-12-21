@@ -67,13 +67,13 @@ The rule used for that fit — least squares, minimum zone, inscribed or circums
   - Each point's [normal](../glossary/n.md#normal-vector) votes for a great circle on the Gaussian sphere, which gives candidate axis directions.
   - Points are then projected along the axis, and a second vote finds centre and radius; found points are removed and the search repeats.
   - Tested on laser scans of pipework, not CT; results depend on the quality of the normals.
-- The survey also reviews filtering, partitioning, [registration](../glossary/r.md#registration) and resampling of dense free-form data before fitting [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md).
+- The survey also reviews [filtering](../glossary/f.md#filtering), partitioning, [registration](../glossary/r.md#registration) and resampling of dense free-form data before fitting [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md).
 
 ## Sampling and point density
 
 - The survey defines least squares for continuous curves and surface patches as an integral [Srinivasan et al. 2012](../sources/e/enduring-appeal-ls-fitting_srinivasan_2012.md).
   - Sampling with unequal density makes discrete fits converge to the wrong result unless the points are weighted by area.
-- For roundness from a minimum-zone program, uncertainty falls as the number of points grows [Kusojin et al. 1984](../sources/r/roundness-uncertainty-number-of-points_kusojin_1984.md).
+- For roundness from a minimum-zone program, [uncertainty](../glossary/u.md#uncertainty) falls as the number of points grows [Kusojin et al. 1984](../sources/r/roundness-uncertainty-number-of-points_kusojin_1984.md).
   - For a shape with a single highest harmonic M, N = 2.2 M / √G points are needed for a [target uncertainty](../glossary/t.md#target-uncertainty) G (from the abstract only).
 - CT-specific effects, such as dense and non-uniform points from a surface mesh, enter the record only through these general sampling papers.
 

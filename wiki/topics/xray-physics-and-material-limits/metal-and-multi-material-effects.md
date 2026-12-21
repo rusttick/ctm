@@ -13,7 +13,7 @@ The sources describe the physics behind these [metal artefacts](../../glossary/m
 - At equal [relative transmission](../../glossary/r.md#relative-transmission), steel gave more noise than aluminium, which the authors attribute to scatter.
 - [Form error](../../glossary/f.md#form-error) and areal texture parameter Sz were the most sensitive [measurands](../../glossary/m.md#measurand); diameters and distances were more robust.
 - A copper [prefilter](../../glossary/p.md#prefilter) removed most streaks around titanium pins in polymer but clearly lowered [contrast-to-noise ratio](../../glossary/c.md#contrast-to-noise-ratio).
-- [Phase contrast](../../glossary/p.md#phase-contrast) imaging showed the least streaking in one comparison, at lower resolution.
+- [Phase contrast](../../glossary/p.md#phase-contrast) imaging showed the least streaking in one comparison, at lower [resolution](../../glossary/r.md#resolution).
 
 ## Where metal artefacts come from
 
@@ -35,7 +35,7 @@ The sources describe the physics behind these [metal artefacts](../../glossary/m
   - Steel plates caused strong noise and artefacts, and the ramps could not be extracted; aluminium had less influence.
   - Lower-density polymers were more affected; the density difference to the metal is the stated reason.
   - Form error and Sz were most affected; diameters, distances, Sa and Sq were more stable.
-  - CT expanded uncertainty was 12–13 µm for diameters and distances and 6–7 µm for form error.
+  - CT expanded [uncertainty](../../glossary/u.md#uncertainty) was 12–13 µm for diameters and distances and 6–7 µm for form error.
 
 ### Relative transmission as an indicator
 

@@ -3,13 +3,13 @@
 # Measurement system analysis and capability
 
 Production quality systems judge a measuring system by how much of the tolerance or of the process spread its variation uses up, through gauge studies and capability ratios rather than through full [uncertainty budgets](../../glossary/u.md#uncertainty-budget).
-These figures sit beside [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) in first article and production part approval, and how the two map onto each other for complex geometry is an open question.
+These figures sit beside [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) in [first article](../../glossary/f.md#first-article) and production part approval, and how the two map onto each other for complex geometry is an open question.
 
 ## In brief
 
 - The automotive [measurement system analysis](../../glossary/m.md#measurement-system-analysis) (MSA) manual evaluates bias, linearity, stability, repeatability and reproducibility, and the number of distinct categories.
 - Widely quoted thresholds (secondary sources): %GRR under 10 % acceptable, 10–30 % conditional, over 30 % unacceptable; at least 5 distinct categories.
-- The German VDA 5 bases capability on the expanded uncertainty; its third edition adds risk classes.
+- The German VDA 5 bases capability on the expanded [uncertainty](../../glossary/u.md#uncertainty); its third edition adds risk classes.
 - ISO 22514-7 defines [measurement process capability](../../glossary/m.md#measurement-process-capability) figures and ratios; its public description says it does not suit complex geometric characteristics such as position.
 - The CMM guideline VDI/VDE 2617-8 compares uncertainty with tolerance in a suitability index, and is explicitly not an accept-or-reject rule.
 - [Process capability indices](../../glossary/p.md#process-capability-index) (Cp, Cpk, Pp, Ppk) are set in other parts of ISO 22514; measurement uncertainty is a precondition of a capability study.
@@ -53,7 +53,7 @@ These figures sit beside [measurement uncertainty](../../glossary/m.md#measureme
 ## Process capability indices (ISO 22514)
 
 - The other parts of ISO 22514 set process capability and performance [ISO 22514 series](../../sources/i/iso-22514-capability-series-other-parts_iso.md):
-  - Part 1 (2014): principles; when a capability study is needed; preconditions including traceability of data and measurement uncertainty;
+  - Part 1 (2014): principles; when a capability study is needed; preconditions including [traceability](../../glossary/t.md#traceability) of data and measurement uncertainty;
   - Part 2: time-dependent distribution models (eight of them), estimation formulas and quantile methods;
   - Part 4 (2016): the common indices and how they are estimated and reported.
 - These indices are the capability evidence that production part approval and [statistical process control](../../glossary/s.md#statistical-process-control) reports use; see [Production part approval and initial-sample approval](../first-article-inspection/production-part-approval.md).

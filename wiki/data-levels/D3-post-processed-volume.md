@@ -10,9 +10,9 @@ Previous: [D2 (reconstructed volume)](D2-reconstructed-volume.md) · Next: [D4 (
 ## In brief
 
 - D3 is a [reconstructed volume](../glossary/r.md#reconstructed-volume) after post-processing chosen by the system, which no source says how to record.
-- Compared with [D2 (reconstructed volume)](D2-reconstructed-volume.md), it has lost the original noise behaviour, because filtering correlates the noise; it may also have lost [bit depth](../glossary/b.md#bit-depth), field of view or the original grid.
+- Compared with [D2 (reconstructed volume)](D2-reconstructed-volume.md), it has lost the original noise behaviour, because [filtering](../glossary/f.md#filtering) correlates the noise; it may also have lost [bit depth](../glossary/b.md#bit-depth), field of view or the original grid.
 - Every stage open at D2 is open here; the outline differs only where methods assume unfiltered noise.
-- Quality measures such as the resolution and the noise spectrum then describe the filtered data, not the scanner.
+- Quality measures such as the [resolution](../glossary/r.md#resolution) and the noise spectrum then describe the filtered data, not the scanner.
 - No source quantifies how the system's filters move the surface position.
 
 ## What this level contains
@@ -65,7 +65,7 @@ Methods, tools with their licences, and sources are on each stage page.
    - Pore counts depend on voxel size: about 1400 pores at high and about 8100 at low resolution in one [additively made](../glossary/a.md#additive-manufacturing) sample [Slotwinski et al. 2014](../sources/p/porosity-measurements-am-process-control_slotwinski_2014.md).
 10. [stage Q (uncertainty)](../stages/Q-uncertainty.md) and [stage S (results data model)](../stages/S-results-data-model.md)
     - As at [D2 (reconstructed volume)](D2-reconstructed-volume.md).
-    - The unknown post-processing is a further uncertainty contributor, for which there is no source.
+    - The unknown post-processing is a further [uncertainty](../glossary/u.md#uncertainty) contributor, for which there is no source.
 
 ## What cannot be done from this level
 

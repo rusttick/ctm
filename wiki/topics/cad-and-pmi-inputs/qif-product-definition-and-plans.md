@@ -26,8 +26,8 @@ It is the one open format in the record that holds a part's geometry, its tolera
 ## What a QIF document holds
 
 - A QIF document may hold, in order [Dimensional Metrology Standards Consortium 2018a](../../sources/q/qif3-mbd-plan-schema_dmsc_2018.md):
-  - header, version history, validation counts, a product-data-quality section, references to other QIF files;
-  - definitions of standards, software and algorithms; pre-inspection traceability; units;
+  - header, version history, [validation](../../glossary/v.md#validation) counts, a product-data-quality section, references to other QIF files;
+  - definitions of standards, software and algorithms; pre-inspection [traceability](../../glossary/t.md#traceability); units;
   - datum and datum-target definitions, transforms, coordinate systems, [datum reference frames](../../glossary/d.md#datum-reference-frame);
   - measurement resources, thread specifications;
   - the product (B-rep geometry and topology, parts, assemblies), features, feature zones, characteristics;
@@ -62,7 +62,7 @@ It is the one open format in the record that holds a part's geometry, its tolera
   - QIF 2.0 had no execution part, so DMIS was used.
 - A NIST experiment translated the CAD model to QIF MBD; inspection software read the PMI, recognised features and characteristics, set datum structures and point strategies, and exported DMIS 5.2 [Hedberg et al. 2022](../../sources/r/requirements-design-manufacturing-inspection_hedberg_2022.md).
   - Results came back as DMIS output and were converted to QIF Results.
-- A public data set pairs an annotated CAD model with QIF 2.1 results for first article and incoming inspection [Hedberg et al. 2019](../../sources/d/design-manufacturing-inspection-data-assembly_hedberg_2019.md).
+- A public data set pairs an annotated CAD model with QIF 2.1 results for [first article](../../glossary/f.md#first-article) and incoming inspection [Hedberg et al. 2019](../../sources/d/design-manufacturing-inspection-data-assembly_hedberg_2019.md).
 - A report on an automated machine–inspect–rework cell chose AP242 for definition and PMI and QIF plans, resources, rules, results and statistics for metrology [White et al. 2020](../../sources/o/open-standards-flexible-manufacturing-mbe_white_2020.md).
 
 ## QIF 4.0 draft
@@ -115,6 +115,7 @@ It is the one open format in the record that holds a part's geometry, its tolera
 - [CAD and PMI inputs](README.md)
 - [Characteristic lists and DMIS](characteristic-lists-and-dmis.md)
 - [Glossary: D](../../glossary/d.md)
+- [Glossary: Q](../../glossary/q.md)
 - [QIF results and statistics](../report-formats/qif-results-and-statistics.md)
 - [Semantic and presentation PMI](semantic-and-presentation-pmi.md)
 - [STEP application protocols](step-application-protocols.md)

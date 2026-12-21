@@ -74,7 +74,7 @@ This page describes the objects built to reveal that [material influence](../../
 - Findings conflict: the hole plate was insensitive in one Japanese set-up and sensitive through hole form errors in another; two other studies report pose dependence.
 - Whether low- and high-material-influence artefacts test the same error sources is open; see [Design criteria and the choice of artefact](artefact-design-and-choice.md).
 - No multi-material artefact for strongly distorting pairs such as steel with plastic was found.
-- No uncertainty statement was yet possible for multi-material internal features [Uhlmann et al. 2015](../../sources/i/internal-features-multimaterial-step-cylinder_uhlmann_2015.md).
+- No [uncertainty](../../glossary/u.md#uncertainty) statement was yet possible for multi-material internal features [Uhlmann et al. 2015](../../sources/i/internal-features-multimaterial-step-cylinder_uhlmann_2015.md).
 
 ## See also
 
@@ -116,6 +116,7 @@ This page describes the objects built to reveal that [material influence](../../
 - [Families of reference objects](reference-object-families.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
 - [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md)
 - [How the CT acceptance test designs differ](../ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 - [Material and defect coverage](../../threads/material-and-defect-coverage.md)

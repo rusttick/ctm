@@ -2,13 +2,13 @@
 
 # Authority conformity inspection and government first article testing
 
-In civil aviation the authority itself checks that early articles conform to the approved design; in US government procurement the contract makes first article approval a gate before production deliveries.
+In civil aviation the authority itself checks that early articles conform to the approved design; in US government procurement the contract makes [first article](../../glossary/f.md#first-article) approval a gate before production deliveries.
 Both sit beside the supplier's own first article inspection, and both let it be reduced, waived or replaced by the supplier's report under stated conditions.
 
 ## In brief
 
 - The US aviation authority's [conformity inspection](../../glossary/c.md#conformity-inspection) confirms that an article matches its approved design and that the facility can make it.
-- Conformity inspection shrinks to spot checks as parts of a manufacturer's quality system are provisionally approved.
+- [Conformity](../../glossary/c.md#conformity) inspection shrinks to spot checks as parts of a manufacturer's quality system are provisionally approved.
 - For low-risk replacement parts, a supplier's first article [inspection report](../../glossary/i.md#inspection-report) may replace the authority's own inspection.
 - US procurement makes [first article testing and approval](../../glossary/f.md#first-article-test) a contract gate ending in approval, conditional approval or disapproval.
 - The defence logistics supplement adds triggers, a lapse rule of 90 days, waivers and a report format; the defence supplement proper adds nothing.
@@ -60,7 +60,7 @@ Both sit beside the supplier's own first article inspection, and both let it be 
 - The Defense Federal Acquisition Regulation Supplement leaves its first-article subpart "Reserved" [DFARS Part 209](../../sources/d/dfars-part-209-contractor-qualifications_dod_2026.md).
   - Its related gate is for aviation and ship critical safety items, whose failure could be catastrophic.
   - Such items may be bought, repaired or overhauled only from sources approved by the design control activity, which qualifies suppliers and products.
-- A naval thesis states that the defence customer accepts supply-chain parts mainly by functional qualification, adding first article inspection and acceptance tests case by case through non-standard contract terms [Ireland 2017](../../sources/a/alternative-ppap-weapon-systems-readiness_ireland_2017.md).
+- A naval thesis states that the defence customer accepts supply-chain parts mainly by functional [qualification](../../glossary/q.md#qualification), adding first article inspection and acceptance tests case by case through non-standard contract terms [Ireland 2017](../../sources/a/alternative-ppap-weapon-systems-readiness_ireland_2017.md).
 - Older military specifications cited data items for an FAI procedure and an FAI report; a current first-article data item number was not found [Ismailov & Lewis 2024](../../sources/m/model-based-first-article-inspection_ndia_2024.md).
 
 ## Model-based FAI data

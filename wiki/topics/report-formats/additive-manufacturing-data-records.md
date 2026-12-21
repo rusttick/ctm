@@ -11,7 +11,7 @@ This page describes the report definitions and data models the research found fo
 - They require X-ray CT on prototypes and, by safety class, on flight parts, with a note on voxel size.
 - A community data dictionary of about 830 items and a data model with a test-inspection-characterisation module record AM data with their pedigree.
 - A layered data architecture links measurement records to the feedstock and process history of the specimen.
-- The ISO/ASTM standards on AM data packages and part qualification are recorded by designation and title only.
+- The ISO/ASTM standards on AM data packages and part [qualification](../../glossary/q.md#qualification) are recorded by designation and title only.
 - One project uses the calibration-certificate [schema](../../glossary/s.md#schema) as a [digital test report](../../glossary/d.md#digital-test-report) for AM parts.
 
 ## Space powder-bed fusion documents

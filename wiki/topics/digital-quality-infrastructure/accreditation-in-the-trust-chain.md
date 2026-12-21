@@ -41,7 +41,7 @@ The trust service practice statement defines the policy for these seals and a fi
 2. Validity period of the certificate.
 3. Revocation status at the reference time, by OCSP or a revocation list ([certificate revocation](../../glossary/c.md#certificate-revocation)).
 4. Certification path to the named root as [trust anchor](../../glossary/t.md#trust-anchor); the issuing authority is also on the machine-readable EU Trusted List.
-5. Presence of DAkkS as admission authority and of the profession identifier with the text "DAkkS accredited conformity assessment body".
+5. Presence of DAkkS as admission authority and of the profession identifier with the text "DAkkS accredited [conformity](../../glossary/c.md#conformity) assessment body".
 
 - For sealed eAttestations the reference time is the moment of sealing.
 - Section 10 shows how the accreditation number is encoded in the certificate's subject serial number:

@@ -9,7 +9,7 @@ It is the one current open [schema](../../glossary/s.md#schema) in the research 
 
 - A QIF results document records, per measured part, the measured features, points and [characteristics](../../glossary/c.md#characteristic), the alignment used and a status, all linked by identifier to the plan.
 - An [inspection traceability](../../glossary/i.md#inspection-traceability) block names organisations, orders, report number, scope, software, operator and times.
-- Measured numbers may carry a combined uncertainty and a mean error; both are optional.
+- Measured numbers may carry a combined [uncertainty](../../glossary/u.md#uncertainty) and a mean error; both are optional.
 - QIF statistics hold first-article, capability, stability, linearity, [bias](../../glossary/b.md#bias) and gauge studies built on result sets.
 - Users have joined QIF results to STEP design data, stored them in databases and used them to carry simulated parts.
 - The 4.0 draft does not mention changes to results, statistics or uncertainty.
@@ -22,7 +22,7 @@ The input side of QIF (product definition and measurement plans) is on [QIF on t
 QIF 3.0 (ANSI/DMSC QIF 3.0-2018, adopted as ISO 23952:2020) is distributed as XML schemas with sample files under the Boost Software Licence [QIF 3.0 schemas](../../sources/q/qif3-results-statistics-schema_dmsc_2018.md).
 The repository also holds C++, C# and Python bindings and samples, including a NIST test-case results file.
 
-- A results set records, for each actual component, its serial number, status and traceability.
+- A results set records, for each actual component, its serial number, status and [traceability](../../glossary/t.md#traceability).
 - It holds measured features, measured point sets, measured characteristics and the actual coordinate-system transforms.
 - An overall inspection status closes the record.
 - Every item links by identifier to the characteristic definitions in the QIF plan, and across files by [persistent identifiers (QPIds)](../../glossary/p.md#persistent-identifier) or [UUIDs](../../glossary/u.md#uuid).

@@ -3,7 +3,7 @@
 # Material certificates and product inspection documents
 
 Materials, semi-finished products and fasteners arrive with inspection documents that state what was tested and who vouches for it.
-A first article record refers to them as material evidence, so their types and contents are part of what an inspection hands over and receives.
+A [first article](../../glossary/f.md#first-article) record refers to them as material evidence, so their types and contents are part of what an inspection hands over and receives.
 
 ## In brief
 
@@ -17,7 +17,7 @@ A first article record refers to them as material evidence, so their types and c
 
 EN 10204:2004 defines the types of [inspection document](../../glossary/m.md#material-certificate) supplied with metallic products such as plates, bars, forgings and castings [EN 10204:2004](../../sources/e/en-10204_cen_2004.md):
 
-| type | name | content and validation |
+| type | name | content and [validation](../../glossary/v.md#validation) |
 |------|------|------------------------|
 | 2.1 | declaration of compliance with the order | no test results |
 | 2.2 | [test report](../../glossary/t.md#test-report) | results of non-specific inspection |

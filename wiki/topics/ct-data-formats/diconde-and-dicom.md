@@ -84,7 +84,7 @@ DICOM's modules are medical, but DICONDE reuses them, and they show which acquis
   - It names [HDF5](../../glossary/h.md#hdf5) as an open alternative with less standardised information models.
 - A 2026 paper states that DICONDE exists only as static PDF documents, with no official XML [schema](../../glossary/s.md#schema), JSON model or [ontology](../../glossary/o.md#ontology) [Leinenbach et al. 2026](../../sources/d/diconde-asset-administration-shell_leinenbach_2026.md).
   - Its authors extracted the tag tables from the PDFs into asset administration shell submodels, one per method document.
-  - It notes that ISO and EN NDT standards demand digital documentation and traceability but define no modality-independent exchange format.
+  - It notes that ISO and EN NDT standards demand digital documentation and [traceability](../../glossary/t.md#traceability) but define no modality-independent exchange format.
 
 ## Open-source tools
 
@@ -143,6 +143,7 @@ DICOM's modules are medical, but DICONDE reuses them, and they show which acquis
 - [CT and NDT report clauses](../report-formats/ct-and-ndt-report-clauses.md)
 - [CT data formats and metadata](README.md)
 - [Glossary: D](../../glossary/d.md)
+- [Glossary: F](../../glossary/f.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: O](../../glossary/o.md)
 - [Glossary: P](../../glossary/p.md)

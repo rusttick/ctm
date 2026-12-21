@@ -42,7 +42,7 @@ Methods, tools with their licences, and sources are on each stage page.
    - Options: [calibration](../glossary/c.md#calibration) of reference objects; geometry calibration inside the workflow (step 4).
    - Missing: which document a test should cite is an open question; no open code evaluates the tests beyond generic fitting.
 3. [stage B (projection correction)](../stages/B-projection-correction.md)
-   - Options: two-point, per-pixel or spectral flat fields; carrying the flat-field uncertainty into reconstruction; [sinogram](../glossary/s.md#sinogram) filters against [rings](../glossary/r.md#ring-artefact) and stripes.
+   - Options: two-point, per-pixel or spectral flat fields; carrying the flat-field [uncertainty](../glossary/u.md#uncertainty) into reconstruction; [sinogram](../glossary/s.md#sinogram) filters against [rings](../glossary/r.md#ring-artefact) and stripes.
    - Options: a [Poisson-Gaussian noise model](../glossary/p.md#poisson-gaussian-noise-model) on raw counts; [scatter](../glossary/s.md#scatter) by kernels, learned estimation or inside reconstruction; [beam-hardening linearisation](../glossary/b.md#beam-hardening-linearisation); [detector lag](../glossary/d.md#detector-lag) only as a hardware mode.
    - Missing: lag, afterglow and burn-in correction for industrial panels; [bad pixel](../glossary/b.md#bad-pixel) detection; drift and [focal-spot](../glossary/f.md#focal-spot) movement from projections.
 4. [stage C (geometry calibration)](../stages/C-geometry-calibration.md)

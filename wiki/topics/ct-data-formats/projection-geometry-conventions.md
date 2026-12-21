@@ -137,6 +137,7 @@ Tools and formats write this down in four different ways, with different frames,
 - [CT data formats and metadata](README.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Glossary: G](../../glossary/g.md)
 - [Glossary: L](../../glossary/l.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
 - [Known inconsistencies in the research record](../../about/record-inconsistencies.md)

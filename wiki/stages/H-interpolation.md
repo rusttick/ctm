@@ -15,7 +15,7 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
 - Probabilistic interpolation gives each voxel a mean and a variance, for example with a [Gaussian process](../glossary/g.md#gaussian-process).
   It needs a reconstruction that outputs such distributions.
 - [Partial-volume](../glossary/p.md#partial-volume-effect) models describe voxels that straddle an interface as a blend of materials.
-- Representing a part as voxels adds an uncertainty of its own, which can be modelled.
+- Representing a part as voxels adds an [uncertainty](../glossary/u.md#uncertainty) of its own, which can be modelled.
 - Open code exists only for the classical kernels; none was found for probabilistic interpolation.
 
 ## What is possible at each data level
@@ -24,7 +24,7 @@ Previous: [stage G (scale correction)](G-scale-correction.md) · Next: [stage I 
   In addition, reconstructions that give a distribution per voxel (Gaussian process or [Markov chain Monte Carlo](../glossary/m.md#markov-chain-monte-carlo)); no open code was found for them.
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): all D2 options on one's own reconstruction; Gaussian-process reconstruction works from [projections](../glossary/p.md#projection) as at D0.
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): classical kernels; interpolation order as model uncertainty; probabilistic level crossing; blurred-interface mixture models; voxel [discretisation uncertainty](../glossary/d.md#discretisation-uncertainty).
-- [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2. The noise-based models assume noise that filtering has since changed.
+- [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2. The noise-based models assume noise that [filtering](../glossary/f.md#filtering) has since changed.
 - [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): no grid is left. A surface with a variance field can be fitted to oriented points; no open code was found.
   The pipeline outline for D4 lists grid interpolation as not applicable.
 

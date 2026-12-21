@@ -2,14 +2,14 @@
 
 # Task-specific uncertainty and test-process suitability for CT
 
-An [acceptance test](../../glossary/a.md#acceptance-test) says how well a CT system measures spheres and lengths; the uncertainty of one feature on one real part needs a separate evaluation, and the documents for that are German guidelines and the general ISO 15530 series.
+An [acceptance test](../../glossary/a.md#acceptance-test) says how well a CT system measures spheres and lengths; the [uncertainty](../../glossary/u.md#uncertainty) of one feature on one real part needs a separate evaluation, and the documents for that are German guidelines and the general ISO 15530 series.
 This page describes those documents and the national studies that built CT budgets without them; the methods are on the stage pages.
 
 ## In brief
 
 - VDI/VDE 2630-2.1 (2015) finds the [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty) of a CT measurement with [calibrated workpieces](../../glossary/c.md#calibrated-workpiece) and compares it with the tolerance as a [test-process suitability](../../glossary/t.md#test-process-suitability) ratio.
 - A free 2023 corrigendum replaces its worked example: 20 repeats over three days by three operators, a budget of five terms, and a suitability ratio checked against a limit.
-- Simulation may replace calibrated workpieces only after two qualifications: of the simulation software (draft part 2.2) and of the digital replica of the measurement (planned part 2.3).
+- Simulation may replace calibrated workpieces only after two [qualifications](../../glossary/q.md#qualification): of the simulation software (draft part 2.2) and of the digital replica of the measurement (planned part 2.3).
 - VDI/VDE 2630-1.2 lists the influencing variables and is described as the basis for CT uncertainty.
 - Chinese, Czech and other national studies built CT budgets from ISO/TS 15530-3, the GUM or ISO 5725; no Chinese [calibration specification](../../glossary/c.md#calibration-specification) for dimensional CT was found.
 - The [test value uncertainty](../../glossary/t.md#test-value-uncertainty) of an acceptance test is a different quantity: see [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md).
@@ -59,7 +59,7 @@ This page describes those documents and the national studies that built CT budge
 - China, size of an internal [defect](../../glossary/d.md#defect), after the Chinese GUM (JJF 1059.1-2012) [Song & Zhang 2023](../../sources/c/ct-defect-size-uncertainty_song_2023.md):
   - a calibrated aluminium cylinder (80 mm × 30 mm) with a drilled hole of 1.5 mm × 8 mm stands in for a defect; ten repeats; a 300 kV microfocus source;
   - corrections for process, detector pixel size, [spatial resolution](../../glossary/s.md#spatial-resolution), [density resolution](../../glossary/d.md#density-resolution), dynamic error, test-piece calibration, temperature and bias, all with sensitivity coefficient 1;
-  - largest contributors: process, pixel size, spatial resolution and systematic error; expanded uncertainty of the defect length about 0.2 mm (k = 2), as stated;
+  - largest contributors: process, pixel size, spatial [resolution](../../glossary/r.md#resolution) and systematic error; expanded uncertainty of the defect length about 0.2 mm (k = 2), as stated;
   - pixel-size and resolution terms were taken as uniform distributions from the maker's specifications.
 - China, calibration method for dimensional CT, from the abstract only: a municipal metrology institute states that the lack of a calibration specification makes CT results hard to trace [Zhan & Yao 2024](../../sources/i/industrial-ct-dimensional-calibration-method_zhan_2024.md).
 - Czech Republic, an [instrument uncertainty](../../glossary/i.md#instrument-uncertainty) for a micro-CT [Budiš 2013](../../sources/x/xray-microtomography-metrology-comparison_budis_2013.md):
@@ -114,6 +114,7 @@ This page describes those documents and the national studies that built CT budge
 - [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: I](../../glossary/i.md)
+- [Glossary: T](../../glossary/t.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [National standards families that parallel ISO](../../threads/national-standards-families.md)
 - [Operator choices in CT performance tests](operator-choices-in-ct-verification.md)

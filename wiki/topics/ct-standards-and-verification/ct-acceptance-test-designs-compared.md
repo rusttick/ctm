@@ -73,7 +73,7 @@ Because results from one design cannot simply be compared with another, the choi
 
 - The ISO draft has a normative annex on [test value uncertainty](../../glossary/t.md#test-value-uncertainty) and one on adjusting results for reference standards with unusual thermal expansion [ISO/DIS 10360-11](../../sources/i/iso-dis-10360-11-preview_iso_2021.md).
 - The earlier draft asked for a standard with an expansion coefficient above 2 × 10⁻⁶ K⁻¹. Otherwise it allowed a substitute calculation for 8–13 × 10⁻⁶ K⁻¹ or an extra length of about 50 % of the largest [Ratajczyk & Kowaluk 2016](../../sources/c/ct-accuracy-verification-methods_ratajczyk_2016.md).
-- ISO 14253-5 sets test value uncertainty for verification tests, and ISO/TS 23165 for coordinate measuring machines [ISO 14253-5:2015](../../sources/i/iso-14253-5-uncertainty-verification-testing_iso_2015.md) [ISO/TS 23165:2006](../../sources/i/iso-ts-23165-cmm-test-uncertainty_iso_2006.md).
+- ISO 14253-5 sets test value [uncertainty](../../glossary/u.md#uncertainty) for verification tests, and ISO/TS 23165 for coordinate measuring machines [ISO 14253-5:2015](../../sources/i/iso-14253-5-uncertainty-verification-testing_iso_2015.md) [ISO/TS 23165:2006](../../sources/i/iso-ts-23165-cmm-test-uncertainty_iso_2006.md).
   - The Japanese calibration guidance references ISO/TS 23165 [NITE IAJapan 2026a](../../sources/j/jcss-technical-guidance-cmm-jct20113_nite_2026.md).
 - One test computed it with a Student t factor for two [degrees of freedom](../../glossary/d.md#degrees-of-freedom) and a thermal term [Zwanenburg et al. 2022](../../sources/p/performance-testing-dimensional-xct-systems_zwanenburg_2022.md).
 - JIS B 7440-11 uses the default [decision rule](../../glossary/d.md#decision-rule) of JIS B 0641-1, the counterpart of ISO 14253-1 [JIS B 7440-11:2024](../../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md) [ISO 14253-1:2017](../../sources/i/iso-14253-1-decision-rules_iso_2017.md).
@@ -138,6 +138,7 @@ A Warsaw group applied the German parameter set to a laboratory metrology CT [Ko
 - [Design criteria and the choice of artefact](../reference-objects/artefact-design-and-choice.md)
 - [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Glossary: G](../../glossary/g.md)
+- [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md)
 - [Hole plates, calotte standards and step gauges](../reference-objects/hole-plates-and-step-gauges.md)

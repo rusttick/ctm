@@ -3,7 +3,7 @@
 # Reference objects for high-energy CT and dense parts
 
 Steel, nickel alloys and thick castings need high [tube voltages](../../glossary/t.md#tube-voltage) or MeV linear accelerators, and the usual artefacts of ruby, aluminium and carbon fibre are then too thin or too transparent to test anything.
-The research found test bodies for resolution, image quality and geometry at these energies, but no calibrated length artefact for dense parts.
+The research found test bodies for [resolution](../../glossary/r.md#resolution), image quality and geometry at these energies, but no calibrated length artefact for dense parts.
 
 ## In brief
 
@@ -37,7 +37,7 @@ The research found test bodies for resolution, image quality and geometry at the
 - BAM calibrated a freely movable 450 kV mesofocus set-up from about 30 [projections](../../glossary/p.md#projection) of three steel spheres in a 3D-printed frame [Zscherpel et al. 2022](../../sources/m/mesofocus-450kv-ct-geometric-calibration_zscherpel_2022.md).
   - Example results: a detector shift of about 7.4 pixels and tilts of about 2.24° and 0.13°.
   - The set-up then scanned a turbine blade 20 cm high and up to 40 mm thick (Ni 63 %, W 13 %, Co 11 %, Cr 8 %).
-  - [Basic spatial resolution](../../glossary/b.md#basic-spatial-resolution) at 450 kV was stated as 0.1 mm (duplex-wire pair D10); no calibration uncertainty was given.
+  - [Basic spatial resolution](../../glossary/b.md#basic-spatial-resolution) at 450 kV was stated as 0.1 mm (duplex-wire pair D10); no calibration [uncertainty](../../glossary/u.md#uncertainty) was given.
 
 ## Resolution and image-quality bodies
 

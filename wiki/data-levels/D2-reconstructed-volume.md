@@ -12,7 +12,7 @@ Previous: [D1 (corrected projections)](D1-corrected-projections.md) · Next: [D3
 - A D2 volume holds one grey value per [voxel](../glossary/v.md#voxel), stored as [floating point](../glossary/f.md#floating-point-arithmetic) or 16-bit, plus the voxel size.
 - The [projections](../glossary/p.md#projection) are gone, so geometry recalibration, scatter correction and polychromatic correction can no longer be made.
 - Very few [artefact](../glossary/a.md#artefact) corrections work from the volume alone, and the research found no open code that is confirmed for that use.
-- Every stage from noise and resolution to the result record can run on D2; the projection stages are done by the system.
+- Every stage from noise and [resolution](../glossary/r.md#resolution) to the result record can run on D2; the projection stages are done by the system.
 - Scale correction has to rely on objects of known size scanned with or beside the part.
 - Experimental [uncertainty](../glossary/m.md#measurement-uncertainty) routes remain; routes that need the projection geometry are lost.
 
@@ -56,7 +56,7 @@ Methods, tools with their licences, and sources are on each stage page.
 5. [stage P (data quality and limits)](../stages/P-data-quality.md)
    - Options: a [local quality value](../glossary/l.md#local-quality-value) per surface point; local [contrast-to-noise ratio](../glossary/c.md#contrast-to-noise-ratio); [detectability limits](../glossary/d.md#detectability-limit).
    - A guideline for castings states a contrast-to-noise ratio of at least 3 and a smallest detail of 2–3 voxels, or 8–27 voxels for a 3D feature [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md).
-   - Missing: maps of reconstruction uncertainty, because no source's D2 export carries a variance; open code for flagging unreliable regions.
+   - Missing: maps of reconstruction [uncertainty](../glossary/u.md#uncertainty), because no source's D2 export carries a variance; open code for flagging unreliable regions.
 6. [stage H (interpolation and sampling)](../stages/H-interpolation.md)
    - Options: classical kernels; the spread between [interpolation](../glossary/i.md#interpolation) orders as model uncertainty; a blurred-interface mixture model for the [partial-volume effect](../glossary/p.md#partial-volume-effect);
      voxel [discretisation uncertainty](../glossary/d.md#discretisation-uncertainty) [Caebergs & Cox 2021](../sources/p/pixel-voxel-uncertainty-emue_caebergs_2021.md).

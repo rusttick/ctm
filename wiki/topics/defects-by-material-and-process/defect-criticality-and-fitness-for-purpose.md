@@ -61,7 +61,7 @@ This page describes how the sources separate the two, and the classes, duty grou
 - A Czech thesis sorts casting defects into permissible, impermissible, repairable and removable by agreement [Jakubec 2015](../../sources/s/steel-casting-defects-classification_jakubec_2015.md).
 - A Polish defect knowledge base for cast iron assigns acceptance classes C-I (reject) to C-III [Sika et al. 2020](../../sources/o/open-atlas-defects-cast-iron_sika_2020.md).
 - NASA's [material review board](../../glossary/m.md#material-review-board) disposes of a part as return, rework, use-as-is or scrap [NASA-STD-5009C](../../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md).
-- How [critical characteristics](../../glossary/c.md#critical-characteristic) are chosen in first article practice is on [First article equivalents across sectors](../first-article-inspection/fai-sector-equivalents.md).
+- How [critical characteristics](../../glossary/c.md#critical-characteristic) are chosen in [first article](../../glossary/f.md#first-article) practice is on [First article equivalents across sectors](../first-article-inspection/fai-sector-equivalents.md).
 
 ## Evidence on the effect of defects
 

@@ -2,7 +2,7 @@
 
 # Uncertainty of learned stages
 
-When a stage of the CT chain is a trained network, for example a [segmentation](../glossary/s.md#segmentation), its output also needs a stated uncertainty, but the methods differ from those used for physical models.
+When a stage of the CT chain is a trained network, for example a [segmentation](../glossary/s.md#segmentation), its output also needs a stated [uncertainty](../glossary/u.md#uncertainty), but the methods differ from those used for physical models.
 This page gathers what the research found: requirements from a [national metrology institute](../glossary/n.md#national-metrology-institute), methods that give a predictive spread, checks of calibration and coverage, and one scheme that passes uncertainty through two learned stages.
 
 ## In brief
@@ -59,7 +59,7 @@ This page gathers what the research found: requirements from a [national metrolo
 
 ## Gaps and open questions
 
-- No open source gives traceable validation procedures for segmentation networks in dimensional CT.
+- No open source gives traceable [validation](../glossary/v.md#validation) procedures for segmentation networks in dimensional CT.
 - No source attaches an uncertainty to a learned artefact-correction or [denoising](../glossary/d.md#denoising) stage.
 - Not read (no open copy): a 2025 metrological framework for classification models, a 2025 paper on traceable [defect](../glossary/d.md#defect) measurement with convolutional networks, and a 2026 review of the field.
 

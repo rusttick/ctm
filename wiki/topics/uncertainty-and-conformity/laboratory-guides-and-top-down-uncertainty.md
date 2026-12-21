@@ -3,11 +3,11 @@
 # Laboratory uncertainty guides and top-down evaluation
 
 [Accreditation bodies](../../glossary/a.md#accreditation) and laboratory associations turn the GUM into step-by-step procedures, worked budgets and binding policies for calibration and testing laboratories.
-They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-evaluation), which take the uncertainty from method-validation, precision and interlaboratory data instead of modelling every effect.
+They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-evaluation), which take the [uncertainty](../../glossary/u.md#uncertainty) from method-validation, precision and interlaboratory data instead of modelling every effect.
 
 ## In brief
 
-- EA-4/02 harmonises uncertainty in calibration across European accreditation: a step-by-step procedure, k = 2 at about 95 %, and annexes on capability, correlation and conformity.
+- EA-4/02 harmonises uncertainty in calibration across European accreditation: a step-by-step procedure, k = 2 at about 95 %, and annexes on capability, correlation and [conformity](../../glossary/c.md#conformity).
 - UKAS M3003 is a 106-page practical guide that adds [coverage factors](../../glossary/c.md#coverage-factor) for a dominant contributor, uncertainty over a range of values, and the E_n comparison.
 - ILAC-G17 lists the accepted approaches for testing: modelling after the GUM, and top-down routes; it has been renamed under the new global accreditation body.
 - German calibration-service guides cover practical budgets, a checklist to validate budgets, and rounding of reported results.
@@ -36,7 +36,7 @@ They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-eval
   - It also covers self-defined specifications and stating one uncertainty for a whole range.
   - It states that the expanded uncertainty is needed for conformity decisions under ISO 14253 and for [test-process suitability](../../glossary/t.md#test-process-suitability) under VDA 5.
   - Annexes give analytical and numerical [sensitivity coefficients](../../glossary/s.md#sensitivity-matrix) and ways to simplify a difficult model.
-- DKD-L 13-2 is a checklist for validating an uncertainty evaluation and documenting the validation [DKD-L 13-2](../../sources/v/validation-uncertainty-budgets-dkd-l-13-2_dkd_2020.md).
+- DKD-L 13-2 is a checklist for validating an uncertainty evaluation and documenting the [validation](../../glossary/v.md#validation) [DKD-L 13-2](../../sources/v/validation-uncertainty-budgets-dkd-l-13-2_dkd_2020.md).
   - It checks the [measurand](../../glossary/m.md#measurand), process, equipment, model, sensitivity coefficients, correlations, budget, effective [degrees of freedom](../../glossary/d.md#degrees-of-freedom) and presentation, with one checklist per measurand.
   - It treats budgets as quality-management documents that need validation before release, like software.
 - DKD-L 13-3 sets rounding rules for certificates [DKD-L 13-3](../../sources/r/rounding-results-uncertainties-dkd-l-13-3_dkd_2021.md).
@@ -110,6 +110,7 @@ They also accept [top-down routes](../../glossary/t.md#top-down-uncertainty-eval
 - [Comparing and combining measurement results](comparing-and-combining-results.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: T](../../glossary/t.md)
+- [Glossary: V](../../glossary/v.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)
 - [National adoptions and guidance on uncertainty and conformity](national-uncertainty-and-conformity-guidance.md)

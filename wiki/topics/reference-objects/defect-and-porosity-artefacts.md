@@ -17,7 +17,7 @@ The sources solve this by making the features open, calibrating them, and then c
 ## Machined and etched pores
 
 - A Padova object is an aluminium cylinder with four pins whose end faces carry micro-milled hemispherical calottes [Hermanek & Carmignato 2016](../../sources/p/porosity-reference-object-xct_hermanek_2016.md).
-  - It holds 72 defects of 100–500 µm, 18 per pin; two optical systems calibrated them with expanded uncertainty 1.8–2.5 µm.
+  - It holds 72 defects of 100–500 µm, 18 per pin; two optical systems calibrated them with expanded [uncertainty](../../glossary/u.md#uncertainty) 1.8–2.5 µm.
   - With the best voltage and current, CT diameter errors stayed below 5 µm and depth errors below 3 µm; the 100–200 µm defects were harder.
   - Diameter and depth only suit regular shapes; volume [measurands](../../glossary/m.md#measurand) were left for later work.
 - A keynote quotes a published criticism that such machined calottes do not represent pores in [additive manufacturing](../../glossary/a.md#additive-manufacturing) [Dewulf et al. 2022](../../sources/m/metrological-traceability-performance-xct_dewulf_2022.md).
@@ -120,6 +120,7 @@ The following are known from abstracts only.
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: F](../../glossary/f.md)
+- [Glossary: R](../../glossary/r.md)
 - [Glossary: U](../../glossary/u.md)
 - [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md)
 - [Objects for resolution, image quality and the focal spot](resolution-and-image-quality-objects.md)

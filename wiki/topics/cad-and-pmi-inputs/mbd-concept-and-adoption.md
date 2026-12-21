@@ -38,7 +38,7 @@ For automated inspection this matters because software can read a model; this pa
 ## Why drawings are still used
 
 - Interviews in two aerospace companies identified seven processes that still depend on drawings [Quintana et al. 2010](../../sources/m/mbd-replace-drawings_quintana_2010.md) [Quintana 2011](../../sources/e/elimination-dessins-modification-ingenierie_quintana_2011.md):
-  - bidding, validation and release, manufacturing, inspection, certification, engineering change management, and long-term storage;
+  - bidding, [validation](../../glossary/v.md#validation) and release, manufacturing, inspection, certification, engineering change management, and long-term storage;
   - the article reports 34 interviews; the thesis reports 34 to 41 across engineering, configuration management, airworthiness, certification, manufacturing, inspection and knowledge management;
   - the paywalled article was read through its full reprint in the thesis.
 - The thesis classes drawing content into core, peripheral and management elements, and states for each whether it stays required, becomes optional, must be adapted or is no longer needed in an annotated model.
@@ -70,7 +70,7 @@ For automated inspection this matters because software can read a model; this pa
   - a skilled programmer's code ran faster per part in large series;
   - the main barrier reported was staff skills, and tool compatibility between systems limited automation.
 - A state-of-the-art review of MBD and model-based enterprise was recorded but not read, because of a bot wall [Goher et al. 2021](../../sources/m/mbd-enterprise-state-of-art_goher_2021.md).
-- A study of first article effort in drawing-based and model-based flows is on [Digital and model-based first article inspection](../first-article-inspection/model-based-fai.md).
+- A study of [first article](../../glossary/f.md#first-article) effort in drawing-based and model-based flows is on [Digital and model-based first article inspection](../first-article-inspection/model-based-fai.md).
 
 ## Gaps and open questions
 

@@ -21,11 +21,11 @@ File formats record each of them differently, and some leave out what a voxel co
   - Detector Element Physical Size and Detector Element Spacing, which differ when there are insensitive gaps.
 - The reconstructed image has its own spacing: the image plane's pixel spacing and the reconstruction pixel spacing of Enhanced CT, with slice spacing measured centre to centre.
 - A heritage CR pipeline used Imager Pixel Spacing for lengths on radiographs [Song 2026](../../sources/h/heritage-ct-dicom-pipeline_song_2026.md).
-- The lab_CT [schema](../../glossary/s.md#schema) holds image and volume pixel sizes per axis with uncertainty fields, and measured and reference scaling factors with a flag to adjust the system scaling [lab_CT schema](../../sources/l/lab-ct-metadata-schema_kit_2024.md).
+- The lab_CT [schema](../../glossary/s.md#schema) holds image and volume pixel sizes per axis with [uncertainty](../../glossary/u.md#uncertainty) fields, and measured and reference scaling factors with a flag to adjust the system scaling [lab_CT schema](../../sources/l/lab-ct-metadata-schema_kit_2024.md).
 - The CTSimU [metadata](../../glossary/m.md#metadata) file records the voxel size of the tomogram next to the scenario [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md).
 - MetaImage separates ElementSpacing (centre-to-centre distance) from ElementSize (physical extent of a voxel); each defaults to the other [MetaIO documentation](../../sources/m/metaio-metaimage-documentation_itk_2012.md).
 - MRC defines voxel size as cell length divided by the number of sampling intervals [Cheng et al. 2015b](../../sources/m/mrc2014-format-extensions_cheng_2015.md).
-- OME-Zarr 0.5 requires exactly one scale per resolution level, in a named unit [OME-NGFF 0.5](../../sources/o/ome-ngff-specification-0-5_ngff_2025.md).
+- OME-Zarr 0.5 requires exactly one scale per [resolution](../../glossary/r.md#resolution) level, in a named unit [OME-NGFF 0.5](../../sources/o/ome-ngff-specification-0-5_ngff_2025.md).
 - ImageJ keeps pixel width, pixel height and voxel depth with one length unit [Ferreira & Rasband 2012](../../sources/i/imagej-user-guide_ferreira_2012.md).
   In a TIFF it writes width and height as resolution tags in inch or cm and the depth only into its description text [ImageJ source code](../../sources/i/imagej-tiff-description-convention_rasband_2026.md).
 - One laboratory data set states its source and detector distances were derived from motor readings, not calibrated independently [Kiss et al. 2023](../../sources/0-9/2detect-ct-dataset-machine-learning_kiss_2023.md).
@@ -132,9 +132,12 @@ File formats record each of them differently, and some leave out what a voxel co
 - [DICONDE and DICOM](diconde-and-dicom.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: A](../../glossary/a.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: G](../../glossary/g.md)
 - [Glossary: H](../../glossary/h.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: R](../../glossary/r.md)
+- [Glossary: V](../../glossary/v.md)
 - [Glossary: W](../../glossary/w.md)
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
 - [Post-processed volume (data level D3)](../../data-levels/D3-post-processed-volume.md)

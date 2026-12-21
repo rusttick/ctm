@@ -31,7 +31,7 @@ On the NDT side, the European CT series became the international ISO 15708 serie
   - Two reasons are given: CT error sources were not settled enough to agree which tests reveal them, and countries pushed their own approaches.
   - A new ISO technical specification on CT was started, led by the Japanese and German national metrology institutes.
   - The working group compared artefact types ([sphere forest](../../glossary/s.md#sphere-forest), [ball plate](../../glossary/b.md#ball-plate), cylinder with spheres) in a [Pugh matrix](../../glossary/p.md#pugh-matrix); whether to prescribe one type or set design criteria was left open.
-  - The same report names a preliminary work item for a technical report on structural resolution and a committee draft of ISO/TS 15530-2 (multiple orientations).
+  - The same report names a preliminary work item for a technical report on structural [resolution](../../glossary/r.md#resolution) and a committee draft of ISO/TS 15530-2 (multiple orientations).
 - 2024: Japan publishes JIS B 7440-11, with the ISO draft as reference [JIS B 7440-11:2024](../../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md).
 - 2026: ISO 10360-102 sets the grammar of the characteristic symbols [ISO 10360-102:2026](../../sources/i/iso-10360-102-symbol-grammar_iso_2026.md).
   - ISO/TC 213 states that working group 10 continues to develop new ISO 10360 parts for CT; no project number is given [ISO/DIS 10360-11](../../sources/i/iso-dis-10360-11-preview_iso_2021.md).
@@ -48,7 +48,7 @@ On the NDT side, the European CT series became the international ISO 15708 serie
 
 ## NDT documents
 
-- 2011: EN 16016 parts 1–4 (terminology; principle, equipment and samples; operation and interpretation; qualification) [EN 16016 series](../../sources/e/en-16016-ct-series_cen_2011.md).
+- 2011: EN 16016 parts 1–4 (terminology; principle, equipment and samples; operation and interpretation; [qualification](../../glossary/q.md#qualification)) [EN 16016 series](../../sources/e/en-16016-ct-series_cen_2011.md).
 - 2017: ISO 15708 editions developed from them by ISO/TC 135/SC 5 with CEN/TC 138 replace them; EN 16016 is later withdrawn (part 4 in 2019).
 - 2024–2025: new editions of ISO 15708-1 (2024), -2, -3 and -4 (2025) [ISO 15708-1:2024](../../sources/i/iso-15708-1-vocabulary-preview_iso_2024.md) [ISO 15708-2:2025](../../sources/i/iso-15708-2-principles-preview_iso_2025.md) [ISO 15708-3:2025](../../sources/i/iso-15708-3_iso_2025.md) [ISO 15708-4:2025](../../sources/i/iso-15708-4-qualification-preview_iso_2025.md).
   - A 2025 paper lists parts 3 and 4 as 2017 editions with minor revisions in 2024, and notes that ISO lacks detail-detection measures [Obaton et al. 2025](../../sources/i/image-quality-ct-standardisation_obaton_2025.md).

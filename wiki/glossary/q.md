@@ -9,7 +9,7 @@
 An XML standard for quality data: product definition, measurement plans, rules, resources and results. [Dimensional Metrology Standards Consortium 2018a](../sources/q/qif3-mbd-plan-schema_dmsc_2018.md)
 Each characteristic has a definition, a nominal, an item on the part and an actual (measured) value.
 
-Main article: [CAD and PMI inputs](../topics/cad-and-pmi-inputs/README.md)
+Main article: [QIF on the input side](../topics/cad-and-pmi-inputs/qif-product-definition-and-plans.md)
 
 ### Quadratic error function
 
@@ -26,6 +26,17 @@ Main article: [Surface representation (stage K)](../stages/K-surface-representat
 A 4 × 4 matrix per vertex that sums squared distances to the planes of its faces; decimation merges vertex pairs where the summed error is smallest. [Garland & Heckbert 1997](../sources/s/surface-simplification-quadric-error-metrics_garland_1997.md)
 
 Main article: [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md)
+
+### Qualification
+
+A term with several senses in the record:
+- in first article practice, approving the first part of a new or changed process, as in Chinese 首件鉴定 and Russian qualification tests: see [first article inspection](f.md#first-article-inspection) and [qualification test](q.md#qualification-test);
+- for a CT system or a CT test procedure, showing that it performs well enough for a task, as ISO 15708-4 guides: see [CT system qualification](c.md#ct-system-qualification);
+- for a part, material or production process, showing that it reliably meets its requirements, as in [installation, operational and performance qualification](i.md#installation-operational-and-performance-qualification) or NASA's qualified material processes for additive parts: see [Process validation and qualification](../topics/first-article-inspection/process-validation-and-qualification.md);
+- for X-ray simulation software, the [basic qualification](b.md#basic-qualification) it must pass under a draft German guideline before it may be used to find CT measurement uncertainty.
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [CT vocabulary standards](../topics/ct-standards-and-verification/ct-vocabulary-standards.md)
 
 ### Qualification test
 

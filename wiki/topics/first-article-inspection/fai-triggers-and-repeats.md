@@ -2,7 +2,7 @@
 
 # When first article inspection is required
 
-A first article inspection is due when a part is first made in series, and again whenever something changes that could affect its characteristics.
+A [first article](../../glossary/f.md#first-article) inspection is due when a part is first made in series, and again whenever something changes that could affect its characteristics.
 The sources list the triggers in similar words but differ in detail, for example on how long production may stop before a repeat is due.
 
 ## In brief
@@ -47,7 +47,7 @@ The sources list the triggers in similar words but differ in detail, for example
   - partial: minor or routing change, new NC programs for critical operations, new equipment, tooling or inspection means, changed special-process parameters, corrections of earlier findings.
 - US procurement: product not supplied before, changed processes or specifications, production stopped for an extended period, an in-service problem, a performance specification, or a need for a manufacturing standard [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md).
 - US defence spare parts: extra first-article samples after a major technical-data change, a production lapse of more than 90 days, or a change of facility, process, material, drawing, specification or source [DLAD Subpart 9.3](../../sources/d/dlad-subpart-9-3-first-article_dla_2024.md).
-- Civil-aviation authority: conformity may be inspected again when new articles are added or the manufacturer expands or relocates [FAA Order 8120.22B](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md).
+- Civil-aviation authority: [conformity](../../glossary/c.md#conformity) may be inspected again when new articles are added or the manufacturer expands or relocates [FAA Order 8120.22B](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md).
 - Chinese military practice: a major design change, a major process-plan change (method, inspection method, tooling, equipment), transfer to another factory, or non-continuous batches [NUAA 2018](../../sources/f/first-article-qualification-procedure_nuaa_2018.md).
 - Chinese civil practice: process change, equipment adjustment, material change, mould repair, restart after a long stop [Chen & Zhang 2026](../../sources/s/supplier-quality-fai-management_chen_2026.md).
   - The paper counts skipped FAIs after such changes among the common problems.
@@ -64,7 +64,7 @@ The sources list the triggers in similar words but differ in detail, for example
 - Automotive resubmissions need only critical and changed or affected dimensions, at one customer [Astemo Americas 2026](../../sources/s/supplier-development-manual-section-02_astemo_2026.md).
 - A method for safety-critical medical and aerospace parts sets the extent of revalidation by the level of the change [Bergs et al. 2020](../../sources/a/alternative-manufacturing-changes-safety-critical_bergs_2020.md):
   - a parameter change inside an already validated window may need only documentation;
-  - a material-level change needs validation of the changed process;
+  - a material-level change needs [validation](../../glossary/v.md#validation) of the changed process;
   - a structural change usually needs full revalidation; in medical technology the authority decides major or minor.
   - The paper cites about €135 k of revalidation for one change of cutting-tool geometry on an aero-engine part.
 

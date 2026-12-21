@@ -34,7 +34,7 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
   - The deviation depends on position in the volume and on how the object is slanted; the authors state it cannot be ignored for large dimensions.
   - Only simple shapes were simulated; a correction from the deviation map is sketched.
 - FDK needs a number of projections set by the sampling theorem (as summarised in [Yue et al. 2025](../sources/o/os-sart-limited-projections-xct-geometric-measurement_yue_2025.md)).
-- Per-view detector motion enters FDK only through interpolating or rebinning the projections, at a cost in resolution [Topcicek et al. 2026](../sources/m/mbir-view-dependent-detector-displacements-cbct_topcicek_2026.md).
+- Per-view detector motion enters FDK only through interpolating or rebinning the projections, at a cost in [resolution](../glossary/r.md#resolution) [Topcicek et al. 2026](../sources/m/mbir-view-dependent-detector-displacements-cbct_topcicek_2026.md).
 
 ### Algebraic methods with few projections
 
@@ -64,7 +64,7 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
   - [Fan beam](../glossary/f.md#fan-beam), one homogeneous material; simulated and real data. The authors' code is on GitHub; its licence was not checked.
 - A [Poisson-Gaussian noise model](../glossary/p.md#poisson-gaussian-noise-model) on raw counts, including zero and negative readings [Ding et al. 2018b](../sources/p/poisson-gaussian-statistical-ct-reconstruction_ding_2018.md).
   - Lower noise and bias than FBP and two other statistical methods at ultra-low dose (authors); relevant to [photon-starved](../glossary/p.md#photon-starvation) paths through dense metal.
-- Further models put into the cost: flat-field uncertainty [Aggrawal et al. 2017](../sources/c/convex-reconstruction-uncertain-flat-fields_aggrawal_2017.md); scatter, updated inside a [polyenergetic reconstruction](../glossary/p.md#polyenergetic-reconstruction) [Mason et al. 2018](../sources/p/polyenergetic-scatter-model-fusion-cbct_mason_2018.md);
+- Further models put into the cost: flat-field [uncertainty](../glossary/u.md#uncertainty) [Aggrawal et al. 2017](../sources/c/convex-reconstruction-uncertain-flat-fields_aggrawal_2017.md); scatter, updated inside a [polyenergetic reconstruction](../glossary/p.md#polyenergetic-reconstruction) [Mason et al. 2018](../sources/p/polyenergetic-scatter-model-fusion-cbct_mason_2018.md);
   per-view detector displacements [Topcicek et al. 2026](../sources/m/mbir-view-dependent-detector-displacements-cbct_topcicek_2026.md). They are described on [Projection correction (stage B)](B-projection-correction.md) and [Geometry calibration (stage C)](C-geometry-calibration.md).
 
 ### Learned reconstruction
@@ -119,7 +119,7 @@ Previous: [stage C (geometry calibration)](C-geometry-calibration.md) · Next: [
 - Helical and laminography reconstruction were not sourced in the research.
 - Among the method sources, only three judge reconstruction choices by dimensional error: the FDK deviation study, the OS-SART study and the Rossides 2022 paper, which has no entry.
 - Many method papers have a medical origin; each source states what transfers.
-- Training targets of the learned methods are reconstructions, not geometry with traceability.
+- Training targets of the learned methods are reconstructions, not geometry with [traceability](../glossary/t.md#traceability).
 - Tool leads not surveyed: Savu, ODL, TomoPhantom, CCPi regularisation toolkit, CASToR, AIR Tools II.
 
 ## See also

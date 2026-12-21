@@ -13,7 +13,7 @@ Previous: [stage K (surface representation)](K-surface-representation.md) · Nex
 - Local methods ([iterative closest point](../glossary/i.md#iterative-closest-point), ICP, and its variants) need a rough start; [global methods](../glossary/g.md#global-registration) find the alignment without one.
 - CT-specific sources register a CAD model to the grey-value volume, to the raw [projections](../glossary/p.md#projection), or to a surface extracted from the volume.
 - Datum alignment is covered only by planar datum fits from one [national metrology institute](../glossary/n.md#national-metrology-institute); no open source compares it with [best-fit alignment](../glossary/b.md#best-fit-alignment) on CT data.
-- The uncertainty of a registration can be estimated as a [covariance](../glossary/c.md#covariance), but no source carries it into CT dimensional results.
+- The [uncertainty](../glossary/u.md#uncertainty) of a registration can be estimated as a [covariance](../glossary/c.md#covariance), but no source carries it into CT dimensional results.
 - Open code exists for many point-based and volume-based methods; none was found for datum or [reference point system](../glossary/r.md#reference-point-system) alignment.
 
 ## What is possible at each data level
@@ -167,17 +167,11 @@ Details, numbers and tools are on [Point-set registration: ICP and global method
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
 - [Glossary: 0-9](../glossary/0-9.md)
-- [Glossary: B](../glossary/b.md)
-- [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
-- [Glossary: F](../glossary/f.md)
-- [Glossary: G](../glossary/g.md)
 - [Glossary: I](../glossary/i.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: N](../glossary/n.md)
-- [Glossary: P](../glossary/p.md)
 - [Glossary: R](../glossary/r.md)
-- [Glossary: T](../glossary/t.md)
 - [Known inconsistencies in the research record](../about/record-inconsistencies.md)
 - [Mesh and point-cloud processing](mesh-and-point-cloud-processing.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)

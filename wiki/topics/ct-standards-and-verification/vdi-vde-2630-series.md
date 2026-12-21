@@ -2,7 +2,7 @@
 
 # The VDI/VDE 2630 guideline series
 
-VDI/VDE 2630 is a German series of guidelines on [computed tomography](../../glossary/c.md#computed-tomography) in dimensional measurement: terms, influencing variables and good practice, [acceptance tests](../../glossary/a.md#acceptance-test), and task-specific uncertainty.
+VDI/VDE 2630 is a German series of guidelines on [computed tomography](../../glossary/c.md#computed-tomography) in dimensional measurement: terms, influencing variables and good practice, [acceptance tests](../../glossary/a.md#acceptance-test), and task-specific [uncertainty](../../glossary/u.md#uncertainty).
 It is the most complete set of CT measuring documents in the record and is cited abroad as the German reference; only its public previews were read.
 
 ## In brief
@@ -23,7 +23,7 @@ It is the most complete set of CT measuring documents in the record and is cited
 | 1.3 | 2011-12 | applying ISO 10360 to CMMs with CT sensors |
 | 1.4 | 2010-06 | measurement procedure and comparability (inactive) |
 | 2.1 | 2015-06 | uncertainty and test-process suitability; corrigendum 2023-04 |
-| 2.2 | draft 2026-01 | uncertainty by simulation: basic qualification of software |
+| 2.2 | draft 2026-01 | uncertainty by simulation: basic [qualification](../../glossary/q.md#qualification) of software |
 | 2.3 | project, 2027-08 | uncertainty by simulation: qualification of digital replicas |
 
 - Sources: [VDI/VDE 2630-1.1](../../sources/v/vdi-vde-2630-1-1-fundamentals_vdi_2016.md), [VDI/VDE 2630-1.2](../../sources/v/vdi-vde-2630-1-2-influencing-variables_vdi_2018.md), [VDI/VDE 2630-1.3](../../sources/v/vdi-vde-2630-1-3-iso10360-ct-sensors_vdi_2011.md), [VDI/VDE 2630-1.4](../../sources/v/vdi-vde-2630-1-4-procedure-comparability_vdi_2010.md), [VDI/VDE 2630-2.1](../../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md), [VDI/VDE 2630-2.2 (draft)](../../sources/v/vdi-vde-2630-2-2-simulation-software-draft_vdi_2026.md), [VDI/VDE 2630-2.3 (project)](../../sources/v/vdi-vde-2630-2-3-digital-twin-project_vdi.md).
@@ -35,7 +35,7 @@ It is the most complete set of CT measuring documents in the record and is cited
 
 - Defines terms of industrial CT with a focus on dimensional measurement of lengths and angles, transferable to other CT uses [VDI/VDE 2630-1.1](../../sources/v/vdi-vde-2630-1-1-fundamentals_vdi_2016.md).
 - Groups: general terms, radiation sources, detectors, scan parameters, image reconstruction, artefacts, dimensional measuring.
-- Annexes describe a CT measurement procedure and resolution terms; German and English indexes give the term pairs.
+- Annexes describe a CT measurement procedure and [resolution](../../glossary/r.md#resolution) terms; German and English indexes give the term pairs.
 - It replaces an earlier edition and, per one catalogue, absorbs part 1.4. Its status is "reviewed and confirmed".
 - Vocabulary across standards is compared on [CT vocabulary standards](ct-vocabulary-standards.md).
 

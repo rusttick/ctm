@@ -44,7 +44,7 @@ Main article: [Forging, rolling and extrusion defects](../topics/defects-by-mate
 Additive manufacturing of metal in which a laser melts thin layers of powder, one after another. (general definition)
 A NASA standard names planar defects along the build plane as the concern that is hard for CT. [MSFC-STD-3716](../sources/m/msfc-std-3716-lpbf-spaceflight-hardware_nasa_2017.md)
 
-Main article: [Defects by material and process](../topics/defects-by-material-and-process/README.md)
+Main article: [Additive manufacturing defects](../topics/defects-by-material-and-process/additive-manufacturing-defects.md)
 
 ### LASSO regression
 
@@ -104,7 +104,7 @@ Main article: [Reports of laboratories and inspection bodies](../topics/report-f
 
 In acceptance tests, the error in measuring a calibrated length, such as the distance between two sphere centres, checked against its maximum permissible error. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
 
-Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 
 ### Level of detail
 
@@ -120,6 +120,8 @@ Main article: [STEP application protocols](../topics/cad-and-pmi-inputs/step-app
 
 The set of points where a function defined over space takes a given value; a surface can be described as the zero level set of such a function.
 [Sellán & Jacobson 2022](../sources/s/stochastic-poisson-surface-reconstruction_sellan_2022.md) The Chan-Vese level-set method is named among region-based surface-determination methods. [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
+
+Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
 
 ### Level-crossing probability
 
@@ -197,7 +199,7 @@ Main article: [Measuring resolution and noise](../stages/resolution-and-noise-me
 An X-ray source that accelerates electrons to megavolt energies, used for very thick or dense parts. (general definition)
 A German CT guideline covers tubes and linear accelerators; a Chinese resolution study used two 6 MV systems. [VDI/VDE 2630-1.2](../sources/v/vdi-vde-2630-1-2-influencing-variables_vdi_2018.md) [Guo et al. 2015](../sources/c/ct-spatial-resolution-two-methods_guo_2015.md)
 
-Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+Main article: [High-energy (MeV) CT](../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
 
 ### Link rot
 

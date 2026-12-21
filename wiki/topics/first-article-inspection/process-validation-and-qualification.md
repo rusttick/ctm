@@ -2,13 +2,13 @@
 
 # Process validation and qualification
 
-Where the output of a process cannot be fully checked afterwards, as with sterile packaging or additively built metal, sectors validate the process itself rather than inspect a first article.
-Medical devices, packaging, additive manufacturing and semiconductor fabs describe this with staged qualification runs, frozen processes and rules for revalidation after a change.
+Where the output of a process cannot be fully checked afterwards, as with sterile packaging or additively built metal, sectors validate the process itself rather than inspect a [first article](../../glossary/f.md#first-article).
+Medical devices, packaging, additive manufacturing and semiconductor fabs describe this with staged [qualification](../../glossary/q.md#qualification) runs, frozen processes and rules for revalidation after a change.
 
 ## In brief
 
 - ISO 9001 and ISO 13485 require [validation](../../glossary/p.md#process-validation) of processes whose output cannot be verified by later monitoring or measurement.
-- The US medical-device rule has no "first article" term; production-start evidence lies in design transfer, process validation and release records.
+- The US medical-device rule has no "first article" term; production-start evidence lies in design transfer, process [validation](../../glossary/v.md#validation) and release records.
 - Validation runs in three stages: [installation, operational and performance qualification](../../glossary/i.md#installation-operational-and-performance-qualification) (IQ, OQ, PQ), with worst-case runs in OQ and repeated lots in PQ.
 - A change triggers revalidation, whose extent depends on the kind of change.
 - Additive-manufacturing guidance extends validation to placement in the build and to differences between machines, and names CT among acceptance methods.
@@ -40,7 +40,7 @@ Medical devices, packaging, additive manufacturing and semiconductor fabs descri
   - IQ of machine, software, infrastructure and environment;
   - OQ of critical parameters such as laser power, scan speed, layer thickness and hatch spacing, on qualification specimens;
   - PQ by repeated full-chain runs with dimensional inspection, NDT, destructive and mechanical tests;
-  - then part qualification, functional testing, a certificate of conformity and approval for serial production by the ministry.
+  - then part qualification, functional testing, a certificate of [conformity](../../glossary/c.md#conformity) and approval for serial production by the ministry.
   - It lists FAI among the aerospace quality-system elements relevant to AM suppliers, and cites ISO/ASTM 52920:2023.
 
 ## Additive manufacturing
@@ -118,6 +118,7 @@ Medical devices, packaging, additive manufacturing and semiconductor fabs descri
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: P](../../glossary/p.md)
+- [Glossary: Q](../../glossary/q.md)
 - [Per-cavity, per-tool and per-site practice](fai-per-cavity-tool-and-site.md)
 - [What first article inspection is](fai-definition-and-scope.md)
 - [When first article inspection is required](fai-triggers-and-repeats.md)

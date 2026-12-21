@@ -12,7 +12,7 @@ This page sets the computing senses beside the measurement sense, so that a clai
 - One scheme orders five properties of a research program: re-runnable, repeatable, reproducible, reusable and replicable.
 - A machine-learning review separates reproducing the outputs, the analysis and the conclusion.
 - Simulation projects separate numerical reproducibility from performance reproducibility, and each community sets its own bounds.
-- A metrology institute's view treats reproduction as one indicator of confidence inside a full uncertainty analysis.
+- A metrology institute's view treats reproduction as one indicator of confidence inside a full [uncertainty](../../glossary/u.md#uncertainty) analysis.
 
 ## The measurement sense
 

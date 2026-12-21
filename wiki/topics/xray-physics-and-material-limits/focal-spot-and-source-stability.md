@@ -20,7 +20,7 @@ The spot's size grows with tube power, it can carry a faint halo of [off-focal r
 - Spot classes, as one project lists them: macro ≥ 1 mm, mini 0.1–1 mm, micro 1–100 µm, nano < 1 µm [Ewert et al. 2021](../../sources/f/focal-spot-structured-targets_ewert_2021.md).
 - The anode's power-density limit couples spot size and power; a rule of thumb is about 1 W per µm of spot diameter [Schromm et al. 2024](../../sources/r/riveted-joints-xct-challenges_schromm_2024.md).
   - The paper's tube ran at 43.5 W with a nominal 43.47 µm spot.
-  - Excessive power density damages the anode, adding spectral filtering and distorting the spot.
+  - Excessive power density damages the anode, adding spectral [filtering](../../glossary/f.md#filtering) and distorting the spot.
 - The same rule of thumb, spot size in µm about equal to power in W, appears in a comparison of 225–320 kV tubes [Illerhaus & Onel 2014](../../sources/t/tube-current-voltage-ct-comparison_illerhaus_2014.md):
   - spot size depends on both voltage and current and was measured separately in the horizontal and vertical directions;
   - for CT with a vertical rotation axis the horizontal size matters most.

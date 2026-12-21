@@ -21,7 +21,7 @@ This page lists, country by country, what the research found and what it looked 
 - JIS B 7442:2013, industrial CT vocabulary in seven term groups [JIS B 7442:2013](../../sources/j/jis-b-7442-industrial-xct-vocabulary_jsa_2013.md); see [CT vocabulary standards](ct-vocabulary-standards.md).
 - The [JCSS](../../glossary/j.md#jcss) calibration guidance for [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine) lists JIS B 7440-11, and the participation policy URP33 applies to it [JCSS guidance JCT20113](../../sources/j/jcss-technical-guidance-cmm-jct20113_nite_2026.md) [IAJapan URP33](../../sources/p/pt-ilc-participation-policy-urp33_iajapan_2026.md); see [Accreditation of CT laboratories](accreditation-of-ct-laboratories.md).
 - A 2022 tutorial by an author at the [national metrology institute](../../glossary/n.md#national-metrology-institute) explains which indicators matter for which task [Matsuzaki 2022](../../sources/x/xct-measurement-performance_matsuzaki_2022.md); see [Image quality and resolution verification](ct-image-quality-verification.md).
-- A JIMA line-pair chart (JIMA-C006-R:2006, by the Japanese inspection instrument makers' association) is the common resolution check [Zwanenburg et al. 2026](../../sources/x/xct-spatial-resolution-verification-objects_zwanenburg_2026.md).
+- A JIMA line-pair chart (JIMA-C006-R:2006, by the Japanese inspection instrument makers' association) is the common [resolution](../../glossary/r.md#resolution) check [Zwanenburg et al. 2026](../../sources/x/xct-spatial-resolution-verification-objects_zwanenburg_2026.md).
 - A Japanese CT accuracy guideline (2013 journal paper) and a 2015 paper on standardisation could not be read.
 
 ## China
@@ -31,7 +31,7 @@ This page lists, country by country, what the research found and what it looked 
 - Military standards GJB 5311 and GJB 5312 (2004) [GJB 5311 and 5312](../../sources/g/gjb-industrial-ct-standards_gjb_2004.md).
 - A 2023 comparison of ISO, ASTM and GB/T CT standards [Xiao & Zhang 2023](../../sources/i/industrial-ct-standards-comparison_xiao_2023.md).
 - Accreditation of CT laboratories under CNAS [Ni et al. 2021](../../sources/i/industrial-ct-laboratory-accreditation-cnas_ni_2021.md); see [Accreditation of CT laboratories](accreditation-of-ct-laboratories.md).
-- Uncertainty and calibration studies [Li et al. 2021](../../sources/i/industrial-ct-dimensional-uncertainty-evaluation_li_2021.md) [Song & Zhang 2023](../../sources/c/ct-defect-size-uncertainty_song_2023.md) [Zhan & Yao 2024](../../sources/i/industrial-ct-dimensional-calibration-method_zhan_2024.md); see [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md).
+- [Uncertainty](../../glossary/u.md#uncertainty) and calibration studies [Li et al. 2021](../../sources/i/industrial-ct-dimensional-uncertainty-evaluation_li_2021.md) [Song & Zhang 2023](../../sources/c/ct-defect-size-uncertainty_song_2023.md) [Zhan & Yao 2024](../../sources/i/industrial-ct-dimensional-calibration-method_zhan_2024.md); see [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md).
 - A comparison of line-pair and disc resolution tests on three systems [Guo et al. 2015](../../sources/c/ct-spatial-resolution-two-methods_guo_2015.md).
 - Not found: a GB/T standard for dimensional CT, and a national or local calibration specification ([JJF](../../glossary/c.md#calibration-specification)) for dimensional CT. The Chinese adoption of ISO 10360 was not checked for a CT part.
 

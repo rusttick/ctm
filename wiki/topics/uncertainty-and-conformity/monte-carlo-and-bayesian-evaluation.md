@@ -13,7 +13,7 @@ The GUM supplements propagate whole distributions by Monte Carlo and extend the 
 - [Bayesian inference](../../glossary/b.md#bayesian-inference) appears throughout the suite and in a German line of work that the record holds only by citation.
 - A Monte Carlo [coverage interval](../../glossary/c.md#coverage-interval) covers a stated proportion of the output distribution, not a parameter such as the mean.
 - For a quantity with a natural bound, the symmetric interval loses its coverage; Bayesian priors are one answer.
-- A Bayesian regression has predicted final-inspection results and their uncertainty from in-process measurements.
+- A Bayesian regression has predicted final-inspection results and their [uncertainty](../../glossary/u.md#uncertainty) from in-process measurements.
 
 ## Propagation of distributions (Supplement 1)
 
@@ -33,7 +33,7 @@ The GUM supplements propagate whole distributions by Monte Carlo and extend the 
 - JCGM 102 extends both the law of propagation and Monte Carlo to models with several outputs, explicit or implicit, real or complex [GUM Supplement 2 (JCGM 102)](../../sources/g/gum-supplement2-multivariate_jcgm_2011.md).
 - It produces an output [covariance](../../glossary/c.md#covariance) matrix and uses [sensitivity matrices](../../glossary/s.md#sensitivity-matrix).
 - It defines multivariate coverage regions: hyper-ellipsoidal, hyper-rectangular, and smallest regions from Monte Carlo.
-- It includes a validation of the multivariate first-order result by Monte Carlo.
+- It includes a [validation](../../glossary/v.md#validation) of the multivariate first-order result by Monte Carlo.
 - The record notes its relevance where one measurement gives several correlated outputs, such as the parameters of a fitted feature; see [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md).
 
 ## Bayesian evaluation
@@ -117,6 +117,7 @@ The GUM supplements propagate whole distributions by Monte Carlo and extend the 
 
 - [Comparing and combining measurement results](comparing-and-combining-results.md)
 - [Glossary: B](../../glossary/b.md)
+- [Glossary: C](../../glossary/c.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: T](../../glossary/t.md)

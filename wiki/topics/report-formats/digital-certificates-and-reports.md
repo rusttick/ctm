@@ -9,10 +9,10 @@ This page covers what the research records about such files as outputs of a meas
 
 - The [digital calibration certificate](../../glossary/d.md#digital-calibration-certificate) is an XML [schema](../../glossary/s.md#schema) with [administrative data](../../glossary/a.md#administrative-data), results, optional comment and document parts, and an optional signature.
 - In an industrial trial two certificates valid against the schema still failed automated import, because their structures differed.
-- The same pattern has been applied to reference-material documents, certificates of conformity and test reports for additively made parts.
+- The same pattern has been applied to reference-material documents, certificates of [conformity](../../glossary/c.md#conformity) and test reports for additively made parts.
 - An [asset administration shell](../../glossary/a.md#asset-administration-shell) [submodel](../../glossary/s.md#submodel) holds "quality documents" for the ISO/IEC 17000 family of certificates and reports.
 - Korea now distributes test reports from seven accredited bodies as signed electronic documents; China has a draft information model for electronic test reports.
-- No source makes a first article report or a CT result into one of these formats.
+- No source makes a [first article](../../glossary/f.md#first-article) report or a CT result into one of these formats.
 
 ## The digital calibration certificate
 
@@ -24,7 +24,7 @@ The schema (version 3.3.0, LGPL-3.0) has four parts, which it calls rings [DCC s
 - An optional free comment, and an optional document part, for example an embedded human-readable PDF.
 - An optional XML [digital signature](../../glossary/d.md#digital-signature).
 
-Statements carry a norm or reference, a traceability flag, validity, the responsible authority and a conformity value: pass, fail, conditionalPass, conditionalFail, noPass or noFail.
+Statements carry a norm or reference, a [traceability](../../glossary/t.md#traceability) flag, validity, the responsible authority and a conformity value: pass, fail, conditionalPass, conditionalFail, noPass or noFail.
 The schema notes funding from two research projects; tools in the publisher's repositories (validator, examples, viewer) were not inspected.
 
 ### Experience in use
@@ -35,7 +35,7 @@ A consortium built a fully digital two-link temperature traceability chain with 
 - organisation-level [digital seals](../../glossary/e.md#electronic-seal) in XAdES form, stated as eIDAS-compliant, were applied and checked after cloud transfer;
 - a human-readable view was rendered by XSLT, and certificates were imported into a calibration management system.
 - Two certificates, both valid against the schema, failed automated import because their structures differed; the authors call for use-case "good practice" sub-schemas.
-- Stated gaps: D-SI lost numeric resolution (1.00 stored as 1), and there was no field for the reference instrument's calibration due date.
+- Stated gaps: D-SI lost numeric [resolution](../../glossary/r.md#resolution) (1.00 stored as 1), and there was no field for the reference instrument's calibration due date.
 - Limits: a demonstration PKI only; long-term storage out of scope; the end user's own process measurements were not in the chain.
 
 Two more papers were recorded but blocked: an overview of the certificate for an end-to-end digital quality infrastructure, and a PDF/A-3 container that embeds the XML in an archival PDF [Hackel et al. 2023](../../sources/d/dcc-end-to-end-quality-infrastructure_hackel_2023.md) [Boschung et al. 2021](../../sources/p/pdfa3-dcc_boschung_2021.md).

@@ -95,7 +95,7 @@ This page gathers the corrections that model this error with the help of a first
 
 - No open composition table for Ti-6Al-4V, AlSi10Mg, PEEK, carbon-fibre lay-ups (fibre and matrix densities, fibre fraction), filled polymers, or density that depends on the additive process.
 - A 2026 study on the attenuation of printed polymers, which reports that it varies with additives and must be measured, was walled and not read.
-- No source gives the uncertainty of composition or density values for CT use.
+- No source gives the [uncertainty](../glossary/u.md#uncertainty) of composition or density values for CT use.
 - Learned beam-hardening correction for multi-material industrial parts: the relevant papers were on NDT.net and not read.
 - Open: whether a finished volume carries enough information for reprojection correction without projections (see [Volume artefact correction (stage E)](E-volume-artefact-correction.md)).
 

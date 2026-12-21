@@ -31,9 +31,9 @@ These pages describe the formats and practices that carry that definition, and w
 - [Tessellated nominals and tolerances on meshes](tessellated-nominals.md) — STL, 3MF, AMF and AP242 tessellation, and tolerances when only a mesh exists.
 - [Product definition for additive manufacturing](additive-manufacturing-product-definition.md) — ASME Y14.46, the two geometries of an AM part, voxel-based nominals.
 - [Characteristic lists and DMIS](characteristic-lists-and-dmis.md) — where characteristic lists come from, QIF designators and criticality, key characteristics, DMIS.
-- [Linking the definition to inspection data](definition-to-inspection-links.md) — [persistent identifiers](../../glossary/p.md#persistent-identifier) from design to results, QIF and DMIS traceability, query-based interoperability.
+- [Linking the definition to inspection data](definition-to-inspection-links.md) — [persistent identifiers](../../glossary/p.md#persistent-identifier) from design to results, QIF and DMIS [traceability](../../glossary/t.md#traceability), query-based interoperability.
 - [Checking the quality of a supplied definition](definition-quality-checking.md) — [product data quality](../../glossary/p.md#product-data-quality), semantic PMI errors, completeness of dimensioning.
-- [Validating translations and archiving CAD](cad-translation-validation-and-archiving.md) — validation properties, model deformation, LOTAR and archiving annotated models.
+- [Validating translations and archiving CAD](cad-translation-validation-and-archiving.md) — [validation](../../glossary/v.md#validation) properties, model deformation, LOTAR and archiving annotated models.
 
 ## How this bears on the pipeline
 

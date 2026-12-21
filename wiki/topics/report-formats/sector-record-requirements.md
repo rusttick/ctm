@@ -9,7 +9,7 @@ This page gathers those rules for space, defence, nuclear, oil and gas, rail, el
 
 - Space standards define each document by a [document requirements definition](../../glossary/d.md#document-requirements-definition); the [inspection report](../../glossary/i.md#inspection-report) links every requirement to its evidence and verdict.
 - US nuclear rules fix the minimum content of inspection and test records: inspector, observation type, results, acceptability and action on deficiencies.
-- NATO final-inspection rules ask for inspection records, status marking, equipment confirmation and a certificate of conformity at release.
+- NATO final-inspection rules ask for inspection records, status marking, equipment confirmation and a certificate of [conformity](../../glossary/c.md#conformity) at release.
 - Oil-and-gas procurement pairs a quality specification with a list of documents to deliver; neither was read.
 - A Chinese medical-device rule and a Chinese construction form set give numbered, per-item result tables with verdicts.
 - Rail, power-generation and electronics documents are recorded from catalogues or by designation only.
@@ -35,7 +35,7 @@ This page gathers those rules for space, defence, nuclear, oil and gas, rail, el
   - documented inspection procedures with acceptance criteria, and kept records of inspection and test that show conformity;
   - recognisable inspection and test status at every stage, and documented competence of inspectors;
   - metrologically confirmed devices, with notice to the [government quality assurance representative](../../glossary/g.md#government-quality-assurance-representative) and of affected, even delivered, product when a device fails recalibration;
-  - records of verification of purchased product, traceability through production, inspection and delivery, and of rework, repair and use-as-is dispositions;
+  - records of verification of purchased product, [traceability](../../glossary/t.md#traceability) through production, inspection and delivery, and of rework, repair and use-as-is dispositions;
   - a certificate of conformity at release, and 10 working days' notice of a witnessed final inspection.
 - The NATO environmental guidelines define an environmental test report: an objective record of all environmental tests with pass or fail against requirements [ČOS 999937 (AECTP-100)](../../sources/a/aectp-100-environmental-guidelines-cos-999937_uos_2021.md).
   - It holds each test in detail, the equipment, facility and instrumentation, the procedure, anomalies and deviations from the test plan.

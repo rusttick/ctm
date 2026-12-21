@@ -34,7 +34,7 @@ Industry criteria and research describe what is checked before a definition is u
   - editions 2008, 2014 and 2021; the 2021 edition extends the scope to shape-related data;
   - per catalogue summaries, AP242 uses its resources for quality criteria and inspection results.
 - Its development was Japanese-led and built on the carmakers' joint PDQ guideline [Hiraoka et al. 2006](../../sources/i/iso-10303-59-shape-data-quality-development_hiraoka_2006.md).
-- A QIF document has sections for validation counts and for product data quality [Dimensional Metrology Standards Consortium 2018a](../../sources/q/qif3-mbd-plan-schema_dmsc_2018.md).
+- A QIF document has sections for [validation](../../glossary/v.md#validation) counts and for product data quality [Dimensional Metrology Standards Consortium 2018a](../../sources/q/qif3-mbd-plan-schema_dmsc_2018.md).
 - [Validation properties](../../glossary/v.md#validation-property), which check that data survived a translation, are on [Validating translations and archiving CAD](cad-translation-validation-and-archiving.md).
 
 ## Levels of model quality

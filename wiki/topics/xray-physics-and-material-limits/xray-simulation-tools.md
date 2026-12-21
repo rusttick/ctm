@@ -10,7 +10,7 @@ The sources use two kinds of simulator: [Monte Carlo](../../glossary/m.md#monte-
 - Monte Carlo codes (Geant4, GATE, MCNP6) model scatter and detector-internal effects; they are slow and need a detailed detector model.
 - Deterministic ray-tracing simulators (gVXR, VXI, and others named only) compute primary attenuation quickly; scatter must be added separately.
 - Simulations that ignored detector physics deviated 50–150 % from measurements in one thesis.
-- A German project builds a simulated replica of a real CT system from measured parameters and tests whether it is good enough for uncertainty work.
+- A German project builds a simulated replica of a real CT system from measured parameters and tests whether it is good enough for [uncertainty](../../glossary/u.md#uncertainty) work.
 - Single-effect simulation attributed hole-plate deviations of 8–18 µm to gain correction, focal-spot blur, detector MTF and noise.
 - Open tools with recorded licences: Geant4 (own licence), GATE (LGPL-3.0), gVXR (BSD-3-Clause), CTSimU toolbox (Apache-2.0), RTK (Apache-2.0), ASTRA Toolbox (GPL-3.0).
 

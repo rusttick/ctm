@@ -19,7 +19,7 @@ Principles that data be findable, accessible, interoperable and reusable. (gener
 A network of CT users works on persistent identifiers and metadata standards to that end. [Gignac et al. 2024](../sources/t/tomography-users-research-network_gignac_2024.md)
 The 2016 paper sets out fifteen principles, from a globally unique persistent identifier to detailed provenance; see [FAIR principles for data, software and measurements](../topics/reproducibility-and-archival/fair-for-data-and-software.md). [Wilkinson et al. 2016](../sources/f/fair-guiding-principles_wilkinson_2016.md)
 
-Main article: [Archiving CT data](../topics/ct-data-formats/ct-data-archival.md)
+Main article: [FAIR principles for data, software and measurements](../topics/reproducibility-and-archival/fair-for-data-and-software.md)
 
 ### FAIR principles for research software
 
@@ -63,7 +63,7 @@ Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 A short numeric signature computed for each point from its neighbourhood, used to propose matching points between two scans without a starting alignment. (general definition)
 Two global methods take their correspondences from FPFH descriptors; the research holds no description of FPFH. [Zhou et al. 2016](../sources/f/fast-global-registration_zhou_2016.md) [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Feature of size
 
@@ -72,7 +72,7 @@ Main article: [Registration (stage L)](../stages/L-registration.md)
 A feature with a size that can be measured between opposite points, such as a cylinder, a sphere or two parallel opposite planes. (general definition)
 ISO 14405-1 defines which kinds of size can be specified for it. [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md)
 
-Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+Main article: [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 
 ### Feature operation
 
@@ -111,7 +111,7 @@ Main article: [Fibre orientation and length](../stages/fibre-orientation-and-len
 
 ### Fibre-length reference object
 
-*Also: fibre artefact; fibre-length artefact; fibre gauge*
+*Also: fibre artefact; fibre-length artefact; fibre-length object; fibre-length objects; fibre gauge*
 
 A dismountable object holding single glass fibres between transparent layers, so their lengths can be calibrated optically, sandwiched between layers of a real composite part. [Zanini & Carmignato 2019](../sources/f/fibre-length-measurement-xct-composites_zanini_2019.md)
 
@@ -177,14 +177,41 @@ An analytical reconstruction: each projection is filtered and then back-projecte
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Filtering
+
+*Also: filter; filters*
+
+A term with several senses in the record:
+- in reconstruction, the filter applied to each projection before it is back-projected: see [filtered back-projection](f.md#filtered-back-projection) and [stage D (reconstruction)](../stages/D-reconstruction.md);
+- in volume processing, smoothing or [denoising](d.md#denoising) of the reconstructed volume: see [stage F (noise and resolution)](../stages/F-noise-and-resolution.md);
+- on point clouds, removing [outliers](o.md#outlier): see [Mesh and point-cloud processing](../stages/mesh-and-point-cloud-processing.md);
+- in dimensional evaluation, the ISO 16610 filters applied to measured profiles and surfaces; ISO GPS leaves the default filter for geometrical tolerances undefined: see [ISO 16610 profile and surface filters](../stages/iso-16610-filters.md);
+- in data files, the compression steps HDF5 applies to each chunk of data: see [filter pipeline](f.md#filter-pipeline) and [codec](c.md#codec);
+- in the scan set-up, a metal plate in the X-ray beam that removes low energies: see [prefilter](p.md#prefilter); DICOM records its material and thickness ([DICONDE and DICOM](../topics/ct-data-formats/diconde-and-dicom.md)).
+The senses are set out in [AREAS.md](../../AREAS.md) and in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+### First article
+
+*Also: first sample; first samples*
+
+A term whose meaning differs between sectors and countries:
+- in aerospace, [first article inspection](f.md#first-article-inspection): a complete check of the first part from a new or changed process, recorded in a report;
+- in the automotive industry, the first samples (Erstmuster) submitted for [production part approval](p.md#production-part-approval-process) before series deliveries;
+- in Russian and Ukrainian practice, [type tests](t.md#type-test) on series items after a change to design or technology; in Russian and Polish practice, [qualification tests](q.md#qualification-test) that judge the first industrial lot;
+- for a civil-aviation authority, the [conformity inspection](c.md#conformity-inspection) of an article against its approved design;
+- in US government procurement, the [first article test](f.md#first-article-test) set in a contract and ended by approval or disapproval.
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [First article equivalents across sectors](../topics/first-article-inspection/fai-sector-equivalents.md)
+
 ### First article inspection
 
-*Also: FAI; first-article inspection; first article inspection report; FAIR; first-article report; first article; first article qualification; first-piece inspection; контроль первого изделия; КПИ; 初回製品検査; 首件检验; 首件鉴定; 초도품검사; перевірка першого виробу; revue de premier article; contrôle de premier article; inspección de primer artículo; ispezione del primo articolo; kontrola pierwszego artykułu; kontrola prvního kusu*
+*Also: FAI; first-article inspection; first article inspection report; FAIR; first-article report; first article qualification; first-piece inspection; контроль первого изделия; КПИ; 初回製品検査; 首件检验; 首件鉴定; 초도품검사; перевірка першого виробу; revue de premier article; contrôle de premier article; inspección de primer artículo; ispezione del primo articolo; kontrola pierwszego artykułu; kontrola prvního kusu*
 
 A complete check of the first part made by a new or changed process against every requirement of its design, recorded in a report. (general definition)
 In aerospace the report is made of three forms: part identity, materials and processes, and a table of characteristics with results. [IAQG 2020](../sources/a/as9102-forms_iaqg_2020.md)
 
-Main article: [First article inspection](../topics/first-article-inspection/README.md)
+Main article: [What first article inspection is](../topics/first-article-inspection/fai-definition-and-scope.md)
 
 ### First article test
 

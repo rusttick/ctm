@@ -9,7 +9,7 @@ ISO 1101 is the base grammar, with companion standards for profiles, patterns, m
 
 - ISO 1101:2017 defines the symbol language: the [tolerance indicator](../../glossary/t.md#tolerance-indicator), its sections, auxiliary indicators and the meaning of each characteristic.
 - Tolerances fall into four groups: form, [orientation](../../glossary/o.md#orientation-tolerance), location and [run-out](../../glossary/r.md#runout); a nesting rule puts form within orientation within location.
-- The 2017 edition added filtering of the toleranced feature, tolerancing of associated features and zone constraints.
+- The 2017 edition added [filtering](../../glossary/f.md#filtering) of the toleranced feature, tolerancing of associated features and zone constraints.
 - ISO 1101 lists filter symbols but defines no default filter, so a callout without one is, by one reading, incomplete.
 - ISO 5458 sets how zones of a [pattern](../../glossary/p.md#pattern-specification) are tied together (CZ, CZR, SIM); ISO 2692 sets the [maximum material requirement](../../glossary/m.md#maximum-material-requirement) and its relatives.
 - All the standards here are paywalled and were read from previews or catalogue text.
@@ -129,7 +129,9 @@ ISO 1101 is the base grammar, with companion standards for profiles, patterns, m
 - [Differences between ISO GPS and ASME Y14.5](iso-asme-differences.md)
 - [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Glossary: A](../../glossary/a.md)
+- [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
+- [Glossary: G](../../glossary/g.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: N](../../glossary/n.md)
 - [Glossary: O](../../glossary/o.md)

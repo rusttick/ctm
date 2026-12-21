@@ -12,9 +12,9 @@ Each level has lost some information that the level above still holds, so the le
 | [D0 (raw projections)](D0-raw-projections.md) | [projections](../glossary/p.md#projection) at each angle, [dark](../glossary/d.md#dark-field) and [flat](../glossary/f.md#flat-field-correction) fields, scan parameters (voltage, current, filter, distances, angles, detector) | nothing: this is the top of the ladder |
 | [D1 (corrected projections)](D1-corrected-projections.md) | corrected projections (flat-field, [bad pixels](../glossary/b.md#bad-pixel), perhaps [beam-hardening linearisation](../glossary/b.md#beam-hardening-linearisation)) | raw noise statistics; the choice of corrections |
 | [D2 (reconstructed volume)](D2-reconstructed-volume.md) | [reconstructed volume](../glossary/r.md#reconstructed-volume) with unfiltered [grey values](../glossary/g.md#grey-value) (floating point or 16-bit) and the [voxel size](../glossary/v.md#voxel-size) | the fixes that need projections: geometry recalibration, [scatter](../glossary/s.md#scatter) and [polychromatic](../glossary/p.md#polychromatic) correction |
-| [D3 (post-processed volume)](D3-post-processed-volume.md) | the volume after post-processing: filters, artefact reduction, perhaps 8-bit, cropped or rescaled | the original noise behaviour, because filtering correlates noise |
+| [D3 (post-processed volume)](D3-post-processed-volume.md) | the volume after post-processing: filters, artefact reduction, perhaps 8-bit, cropped or rescaled | the original noise behaviour, because [filtering](../glossary/f.md#filtering) correlates noise |
 | [D4 (surface mesh or point cloud)](D4-surface-mesh.md) | a surface [mesh](../glossary/t.md#triangle-mesh) (for example [STL](../glossary/s.md#stl)) or a [point cloud](../glossary/p.md#point-cloud) from a [surface determination](../glossary/s.md#surface-determination) | grey values; no interior or [defect](../glossary/d.md#defect) analysis is possible |
-| [D5 (results from the system software)](D5-system-results.md) | measurement or defect results from the system's own software | usable only as a comparison during validation |
+| [D5 (results from the system software)](D5-system-results.md) | measurement or defect results from the system's own software | usable only as a comparison during [validation](../glossary/v.md#validation) |
 
 [Side data](../glossary/s.md#side-data) can come with any level: scans of calibration and [reference objects](../glossary/r.md#reference-object), and the scan settings and logs.
 
@@ -32,7 +32,7 @@ The research therefore outlines one pipeline for each [entry level](../glossary/
 3. [Reconstructed volume (data level D2)](D2-reconstructed-volume.md) — the volume as the system reconstructed it; the full pipeline outline.
    Its second half is on [Pipeline from D2, steps 8 to 14](pipeline-from-d2-steps-8-to-14.md).
 4. [Post-processed volume (data level D3)](D3-post-processed-volume.md) — as D2, but with noise changed by the system's filters.
-5. [Surface mesh or point cloud (data level D4)](D4-surface-mesh.md) — only mesh, alignment, evaluation and point-based uncertainty remain.
+5. [Surface mesh or point cloud (data level D4)](D4-surface-mesh.md) — only mesh, alignment, evaluation and point-based [uncertainty](../glossary/u.md#uncertainty) remain.
 6. [Results from the system software (data level D5)](D5-system-results.md) — the system's own results, for comparison only.
 
 ## See also

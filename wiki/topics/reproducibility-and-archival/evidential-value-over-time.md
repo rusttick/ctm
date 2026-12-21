@@ -9,7 +9,7 @@ This page covers the German guideline on preserving [evidential value](../../glo
 
 - Signatures and time stamps lose their proof value when algorithms or parameters stop being secure, so preserved data must be re-protected in time.
 - A new qualified time stamp over a [hash tree](../../glossary/m.md#merkle-tree) of the records, an [evidence record](../../glossary/e.md#evidence-record), keeps the proof alive.
-- Validation data (certificates, revocation data) should be collected at signing or validation and stored with the record.
+- [Validation](../../glossary/v.md#validation) data (certificates, revocation data) should be collected at signing or validation and stored with the record.
 - Only the evidential value present from the start can be preserved.
 - Self-contained archival packages carry their own evidence; national archives do this with signatures inside packages or ingest reports.
 - Records standards define [authenticity](../../glossary/a.md#authenticity) as identity plus integrity, supported by a documented [chain of custody](../../glossary/c.md#chain-of-custody).

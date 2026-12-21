@@ -10,7 +10,7 @@ CT can measure both over the whole part, but each has several definitions, and t
 - On meshes, thickness is defined by an inward ray or by the [maximum inscribed sphere](../glossary/m.md#maximum-inscribed-sphere); each fails in known places.
 - [Medial axis](../glossary/m.md#medial-axis), [shape diameter function](../glossary/s.md#shape-diameter-function) and voxel or distance-field methods are further definitions.
 - Thickness is the one evaluation topic with methods on voxel grids ([D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md)) as well as on meshes ([D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md)).
-- No read source compares the definitions on CT data, and none gives an uncertainty model for CT wall thickness.
+- No read source compares the definitions on CT data, and none gives an [uncertainty](../glossary/u.md#uncertainty) model for CT wall thickness.
 - Warpage has been reduced to single-number metrics of the deviation from CAD; deviations along the normal fail for large distortions.
 
 ## Definitions of thickness

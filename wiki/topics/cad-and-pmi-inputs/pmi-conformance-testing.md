@@ -7,7 +7,7 @@ NIST built a public test system for this, and its results, together with smaller
 
 ## In brief
 
-- A NIST project built test cases, test [CAD models](../../glossary/c.md#cad-model) and verification and validation results for PMI under ASME Y14.5 and Y14.41.
+- A NIST project built test cases, test [CAD models](../../glossary/c.md#cad-model) and verification and [validation](../../glossary/v.md#validation) results for PMI under ASME Y14.5 and Y14.41.
 - Verification compares a CAD model with the test-case drawing; validation compares a derivative file (STEP, JT, [3D PDF](../../glossary/0-9.md#3d-pdf)) with the native model.
 - In 2014 releases, two CAD systems represented more than 90 % of PMI elements and two about 80 %.
 - Hole dimensions and datum targets were frequent error sources.
@@ -31,7 +31,7 @@ NIST built a public test system for this, and its results, together with smaller
 - The same paper states limits of [conformance testing](../../glossary/c.md#conformance-testing):
   - testing can only show non-conformance, not prove conformance;
   - no uniform set of requirements existed to test software against ISO 1101 and ISO TC 213, or against ASME Y14.5;
-  - engineering software is a recognised contributor to the uncertainty of measured characteristics.
+  - engineering software is a recognised contributor to the [uncertainty](../../glossary/u.md#uncertainty) of measured characteristics.
 - A later paper lists four test scenarios: model capability, round trip, a derivative neutral file against a reference STEP file, and automation [Lipman & Filliben 2020](../../sources/t/testing-gdt-implementations-cad_lipman_2020.md).
   - For STEP it describes coverage analysis, syntax and structure conformance checking, and semantic analysis after import.
 

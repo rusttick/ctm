@@ -8,7 +8,7 @@ These figures describe the data that surface determination works on, and simulat
 ## In brief
 
 - The usual route takes the grey-value profile across an edge ([edge spread function](../glossary/e.md#edge-spread-function)), differentiates it ([line spread function](../glossary/l.md#line-spread-function)) and Fourier transforms it ([modulation transfer function](../glossary/m.md#modulation-transfer-function)).
-- Resolution was lower near the edge of the scan field than on the rotation axis in one study.
+- [Resolution](../glossary/r.md#resolution) was lower near the edge of the scan field than on the rotation axis in one study.
 - An MTF can be estimated from an ordinary image if the blur is Gaussian, without a test object.
 - The [point spread function](../glossary/p.md#point-spread-function) of the projections was measured through a pinhole; a 3D PSF of the volume was measured from small beads.
 - [Structural resolution](../glossary/s.md#structural-resolution) measures the frequency response on surface data instead of grey values.

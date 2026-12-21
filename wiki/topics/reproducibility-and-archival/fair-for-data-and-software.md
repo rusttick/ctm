@@ -11,7 +11,7 @@ This page covers the original principles, their version for research software, a
 - They stress machine-actionability and are steps along a path, not a standard or a technology.
 - Metadata should stay accessible even when the data are gone.
 - The [FAIR principles for research software](../../glossary/f.md#fair-principles-for-research-software) add identifiers for each version, a licence, provenance and references to dependencies.
-- A metrology case study argues that measurement data also need units, [quantity kinds](../../glossary/q.md#quantity-kind), uncertainty and traceability in [machine-readable](../../glossary/m.md#machine-readable) form.
+- A metrology case study argues that measurement data also need units, [quantity kinds](../../glossary/q.md#quantity-kind), [uncertainty](../../glossary/u.md#uncertainty) and [traceability](../../glossary/t.md#traceability) in [machine-readable](../../glossary/m.md#machine-readable) form.
 - The 2026 General Conference on Weights and Measures recognises data as a key asset and encourages FAIR, machine-actionable metrology.
 
 ## The FAIR guiding principles
@@ -50,7 +50,7 @@ This page covers the original principles, their version for research software, a
 
 ## Policy
 
-- Resolution 3 of the 28th General Conference on Weights and Measures (2026) concerns further digital transformation of the global metrology system [CGPM 2026 Resolution 3](../../sources/c/cgpm-2026-resolution3-digital-transformation_bipm_2026.md).
+- [Resolution](../../glossary/r.md#resolution) 3 of the 28th General Conference on Weights and Measures (2026) concerns further digital transformation of the global metrology system [CGPM 2026 Resolution 3](../../sources/c/cgpm-2026-resolution3-digital-transformation_bipm_2026.md).
   - It recognises data as a key asset and notes the growing use of the FAIR principles in government and industry.
   - It encourages a digital framework for machine-actionable unit conversion, harmonised digital metrological frameworks, and digital metrology for AI and sensor networks.
   - It invites institutes to implement machine-actionable digital information and digital certificates; those are on [Digital quality infrastructure](../digital-quality-infrastructure/README.md).

@@ -36,7 +36,7 @@ A measurement pipeline depends on that record: the geometry, the [voxel size](..
 - [stage B (projection correction)](../../stages/B-projection-correction.md) — what counts as [raw data](../../glossary/r.md#raw-data), and dark and flat fields stored with the projections and their angles.
 - [stage C (geometry calibration)](../../stages/C-geometry-calibration.md) — how the measured geometry is written down and exchanged between tools.
 - [stage D (reconstruction)](../../stages/D-reconstruction.md) — reconstruction tools read projections and geometry in their own conventions; vendor formats only through loaders.
-- [stage G (scale correction)](../../stages/G-scale-correction.md) — which spacing a file calls the voxel size, and scaling factors with uncertainty in metadata [schemas](../../glossary/s.md#schema).
+- [stage G (scale correction)](../../stages/G-scale-correction.md) — which spacing a file calls the voxel size, and scaling factors with [uncertainty](../../glossary/u.md#uncertainty) in metadata [schemas](../../glossary/s.md#schema).
 - [stage H (interpolation and sampling)](../../stages/H-interpolation.md) — whether voxel coordinates refer to centres or corners, and how grey values are scaled.
 - [stage J (segmentation)](../../stages/J-segmentation.md) — label volumes stored with the raw data, or material per voxel.
 - [stage K (surface representation)](../../stages/K-surface-representation.md) — VTK formats for meshes and points.

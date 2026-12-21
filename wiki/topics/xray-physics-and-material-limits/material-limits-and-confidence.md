@@ -16,7 +16,7 @@ This page collects what the research holds that bears on that request, from pene
 
 ## What the project asks
 
-- Extract the most accurate dimensional results the data allow, track probabilistic confidence through the entire process, and aim for traceable uncertainty [PROJECT.md](../../../PROJECT.md).
+- Extract the most accurate dimensional results the data allow, track probabilistic confidence through the entire process, and aim for traceable [uncertainty](../../glossary/u.md#uncertainty) [PROJECT.md](../../../PROJECT.md).
 - Recognising the limits of the data is a core part of the process; confidence should be near 1 for the easiest material and near 0 for a block of uranium (stated as hyperbole).
 - Materials of main interest are plastics, metals and composites.
 

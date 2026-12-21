@@ -17,7 +17,7 @@ The sources describe [dual-energy](../../glossary/d.md#dual-energy-ct) and multi
 ## The principle
 
 - In multi-energy radiography the transmitted radiation is recorded in separate energy channels to estimate Zeff independently of density and thickness [Naydenov et al. 2005](../../sources/m/multi-energy-radiography-theory_naydenov_2005.md).
-  - Dual-energy radiography is stated to determine Zeff with accuracy of up to 80–90 %; theory and experiment agreed within 10 %, without a defined uncertainty model.
+  - Dual-energy radiography is stated to determine Zeff with accuracy of up to 80–90 %; theory and experiment agreed within 10 %, without a defined [uncertainty](../../glossary/u.md#uncertainty) model.
   - The pairs of dominant interactions differ by energy window: photoeffect and Compton at tens to hundreds of keV, Compton and [pair production](../../glossary/p.md#pair-production) at a few MeV.
 - The two-basis (Alvarez–Macovski) model writes μ(x,E) = μ1(E)f1(x) + μ2(E)f2(x); a K-edge in the energy range needs an extra basis term [Katsevich 2025](../../sources/b/beam-hardening-streaks-analysis_katsevich_2025.md).
 - Edge energies are tabulated for Z = 10–100 [Deslattes et al. 2005](../../sources/x/xray-transition-energies_deslattes_2005.md).
@@ -28,7 +28,7 @@ The sources describe [dual-energy](../../glossary/d.md#dual-energy-ct) and multi
 - Two filters at one voltage: a "pseudo-monochromatic" method replaces two voltages by two copper [prefilter](../../glossary/p.md#prefilter) thicknesses, chosen from allowed errors in density and Zeff [Trinh 2019](../../sources/c/ct-fuel-element-inspection-autoabstract_trinh_2019.md).
   - Filtration cut throughput about 2.8 times; radial density and Zeff came close to results with monoenergetic gamma rays. Only the author's abstract was read.
 - Stacked ("sandwich") detectors with two [scintillators](../../glossary/s.md#scintillator): one source names scintillator pairs such as ZnSe(Te), CsI(Tl) and CdWO4 [Naydenov et al. 2005](../../sources/m/multi-energy-radiography-theory_naydenov_2005.md); another names dual-layer detectors for dual energy [Linardatos et al. 2021](../../sources/c/cmos-ndt-detector-dqe-mtf-nnps_linardatos_2021.md).
-- A coarse patterned filter grid in front of the detector gives single-shot dual energy at a cost in resolution [Gilbert et al. 2025](../../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md).
+- A coarse patterned filter grid in front of the detector gives single-shot dual energy at a cost in [resolution](../../glossary/r.md#resolution) [Gilbert et al. 2025](../../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md).
 - Energy thresholds of a photon-counting detector (below).
 
 ## Photon-counting detectors

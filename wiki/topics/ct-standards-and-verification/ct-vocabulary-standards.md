@@ -3,7 +3,7 @@
 # CT vocabulary standards
 
 Three vocabularies define the words of industrial CT: an international NDT one (ISO 15708-1), a German one for dimensional measurement (VDI/VDE 2630-1.1) and a Japanese one (JIS B 7442).
-They come from different communities, so some words, such as resolution, qualification and standard, carry different senses in different documents.
+They come from different communities, so some words, such as [resolution](../../glossary/r.md#resolution), [qualification](../../glossary/q.md#qualification) and standard, carry different senses in different documents.
 
 ## In brief
 
@@ -56,11 +56,11 @@ They come from different communities, so some words, such as resolution, qualifi
 The record lists terms that change meaning between documents and communities [overviews/P0.md](../../../overviews/P0.md).
 
 - Resolution: [voxel size](../../glossary/v.md#voxel-size); spatial and [structural resolution](../../glossary/s.md#structural-resolution) measured by MTF, line pairs or hourglass objects; the resolution of a measuring device in GPS and capability terms.
-- Qualification: of a CT system or test procedure under ISO 15708-4 ([CT system qualification](../../glossary/c.md#ct-system-qualification)); of simulation software under VDI/VDE 2630-2.2 ([basic qualification](../../glossary/b.md#basic-qualification)); of a part or process in first article practice.
+- Qualification: of a CT system or test procedure under ISO 15708-4 ([CT system qualification](../../glossary/c.md#ct-system-qualification)); of simulation software under VDI/VDE 2630-2.2 ([basic qualification](../../glossary/b.md#basic-qualification)); of a part or process in [first article](../../glossary/f.md#first-article) practice.
 - Standard: a documentary standard, versus a [measurement standard](../../glossary/m.md#measurement-standard) (reference standard, etalon, Normal), versus a reference material.
 - [Phantom](../../glossary/p.md#phantom): a [reference object](../../glossary/r.md#reference-object) in general, and in NDT CT also a density test phantom (测试卡 in Chinese standards).
 - Interim check: Zwischenprüfung, 中間点検 or 核查 as a CT verification step, versus an intermediate check in a German calibration guideline. See [interim check](../../glossary/i.md#interim-check).
-- Uncertainty: GUM [measurement uncertainty](../../glossary/m.md#measurement-uncertainty), versus the [test value uncertainty](../../glossary/t.md#test-value-uncertainty) of a verification test.
+- [Uncertainty](../../glossary/u.md#uncertainty): GUM [measurement uncertainty](../../glossary/m.md#measurement-uncertainty), versus the [test value uncertainty](../../glossary/t.md#test-value-uncertainty) of a verification test.
 - Reproducibility: the ISO 5725 sense used in [interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison), versus reproducibility of a computation. See [reproducibility](../../glossary/r.md#reproducibility).
 
 ## Gaps and open questions
@@ -95,6 +95,9 @@ The record lists terms that change meaning between documents and communities [ov
 
 - [CT standards and performance verification](README.md)
 - [Defect, imperfection, flaw and discontinuity](../defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+- [Glossary: Q](../../glossary/q.md)
+- [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
 - [The VDI/VDE 2630 guideline series](vdi-vde-2630-series.md)

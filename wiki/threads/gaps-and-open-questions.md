@@ -22,7 +22,7 @@ This page gathers those gaps in one place: the cells of the pipeline with no ope
 ## Where the gaps are
 
 - [Gaps by processing stage](gaps-by-stage.md): from [projection](../glossary/p.md#projection) correction to the result record, each group linked to the stage pages.
-- [Gaps by subject](gaps-by-subject.md): [first article inspection](../glossary/f.md#first-article-inspection), tolerancing, CAD inputs, formats, uncertainty, standards, physics, [reference objects](../glossary/r.md#reference-object), [defects](../glossary/d.md#defect), [reproducibility](../glossary/r.md#reproducibility) and certificates.
+- [Gaps by subject](gaps-by-subject.md): [first article inspection](../glossary/f.md#first-article-inspection), tolerancing, CAD inputs, formats, [uncertainty](../glossary/u.md#uncertainty), standards, physics, [reference objects](../glossary/r.md#reference-object), [defects](../glossary/d.md#defect), [reproducibility](../glossary/r.md#reproducibility) and certificates.
 - Thread pages hold the gaps that run across stages: [Uncertainty from end to end](uncertainty-end-to-end.md), [Results data model and records](results-and-records.md), [Material and defect coverage](material-and-defect-coverage.md), [Tolerancing dialects and CAD inputs across the pipeline](tolerancing-and-cad-inputs.md), [Provenance, identifiers and signatures](provenance-and-identifiers.md).
 
 ## Pipeline cells with no open code
@@ -36,11 +36,11 @@ This page gathers those gaps in one place: the cells of the pipeline with no ope
 
 ## Methods with sources but no open code
 
-- Phantom-based cone-beam [geometry calibration](../glossary/g.md#geometry-calibration); [drift](../glossary/t.md#thermal-drift) and [focal-spot](../glossary/f.md#focal-spot) estimation; resolution and noise [phantom](../glossary/p.md#phantom) evaluation beyond one routine.
+- Phantom-based cone-beam [geometry calibration](../glossary/g.md#geometry-calibration); [drift](../glossary/t.md#thermal-drift) and [focal-spot](../glossary/f.md#focal-spot) estimation; [resolution](../glossary/r.md#resolution) and noise [phantom](../glossary/p.md#phantom) evaluation beyond one routine.
 - Probabilistic [interpolation](../glossary/i.md#interpolation); [sub-voxel](../glossary/s.md#sub-voxel) [surface determination](../glossary/s.md#surface-determination) with per-point uncertainty; edge fitting with a [point spread function](../glossary/p.md#point-spread-function).
 - Image-domain dual-energy decomposition; several mesh-extraction variants as surveyed tools.
 - Registration to CAD in the projections or to a CAD-derived volume; a [datum](../glossary/d.md#datum) or reference-point-system solver; a GD&T zone evaluator on points or meshes.
-- [Minimum-zone](../glossary/m.md#minimum-zone) and [one-sided fitting](../glossary/o.md#one-sided-fit); ISO 16610 profile filters; assigning points to STEP faces; [warpage](../glossary/w.md#warpage) tools; conformity from voxels.
+- [Minimum-zone](../glossary/m.md#minimum-zone) and [one-sided fitting](../glossary/o.md#one-sided-fit); ISO 16610 profile filters; assigning points to STEP faces; [warpage](../glossary/w.md#warpage) tools; [conformity](../glossary/c.md#conformity) from voxels.
 - [Probability of detection](../glossary/p.md#probability-of-detection) and defect-size uncertainty for CT; tracking single fibres; per-region reliability flags.
 - Virtual-CMM and virtual-CT uncertainty; Bayesian tools for dimensional metrology.
 - A QIF results writer for CT; a [DICOM](../glossary/d.md#dicom) report profile for industrial CT; converters between QIF, certificate and shell identifiers.
@@ -56,7 +56,7 @@ Ranks refer to the two access lists: "paywalled" with a date names the section o
 | Gaussian-process fusion of CT and CMM data | paywalled (2026-11-13), rank 2 |
 | reference data for fitting software | paywalled (2026-11-13), rank 3 |
 | CT probability of detection from experiment and simulation | paywalled (2026-11-13), rank 4; manual, rank 124 |
-| uncertainty and traceability of learned stages | paywalled (2026-11-13), ranks 5, 6 |
+| uncertainty and [traceability](../glossary/t.md#traceability) of learned stages | paywalled (2026-11-13), ranks 5, 6 |
 | multi-orientation fusion | paywalled (2026-11-13), rank 7; manual, ranks 121, 135 |
 | minimum zone for spheres, cylinders, cones; free-form profile; ISO 16610 | paywalled (2026-11-13), ranks 9, 16 |
 | 3D point spread function and MTF | paywalled (2026-11-13), rank 10 |
@@ -68,7 +68,7 @@ Ranks refer to the two access lists: "paywalled" with a date names the section o
 | multi-point flat fields; stripe removal | manual, ranks 143–145 |
 | gradient-based and multi-material surface determination | manual, ranks 122, 123, 133 |
 | per-point and simulation-based uncertainty | manual, ranks 125–127, 132 |
-| areal filtering of CT surfaces | manual, rank 128 |
+| areal [filtering](../glossary/f.md#filtering) of CT surfaces | manual, rank 128 |
 | learned scatter and [beam-hardening correction](../glossary/b.md#beam-hardening-correction); filter effects | manual, rank 134 |
 | voxel-size calibration; scale uncertainty | manual, ranks 148, 160 |
 | scan planning and trajectories | manual, ranks 149, 150, 154 |

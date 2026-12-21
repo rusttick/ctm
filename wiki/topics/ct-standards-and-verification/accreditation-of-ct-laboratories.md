@@ -19,7 +19,7 @@ Only Japanese and Chinese sources in the record describe CT within accreditation
 - ISO/IEC 17025:2017 sets general requirements for competence, impartiality and consistent operation of testing and calibration laboratories [ISO/IEC 17025:2017](../../sources/i/iso-iec-17025-laboratory-competence_iso_2017.md).
   - Clause 7.7.1 covers monitoring the validity of results; 7.7.2 covers taking part in [proficiency testing](../../glossary/p.md#proficiency-testing) or other [interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison).
   - Accreditation bodies themselves work under ISO/IEC 17011:2017.
-- Report content under ISO/IEC 17025 is on [Reports of laboratories and inspection bodies](../report-formats/laboratory-and-inspection-body-reports.md); [decision rules](../../glossary/d.md#decision-rule) and uncertainty under accreditation are on [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md).
+- Report content under ISO/IEC 17025 is on [Reports of laboratories and inspection bodies](../report-formats/laboratory-and-inspection-body-reports.md); [decision rules](../../glossary/d.md#decision-rule) and [uncertainty](../../glossary/u.md#uncertainty) under accreditation are on [Statements of conformity and guard bands in practice](../uncertainty-and-conformity/statements-of-conformity-in-practice.md).
 
 ## ILAC and European policy
 
@@ -31,7 +31,7 @@ Only Japanese and Chinese sources in the record describe CT within accreditation
   - For the last two it points to EA-4/21; see [Proficiency testing and the scoring of comparisons](proficiency-testing-and-scoring.md).
 - Appendix B gives availability criteria (competent provider, language, no development needed, timely) and appropriateness criteria.
   - For specialised techniques a scheme covering an important partial aspect may suffice; the [EPTIS](../../glossary/e.md#eptis) database is mentioned.
-- Appendix C summarises risk factors: number of measurements, staff turnover and experience, traceability source, stability of the technique, use of the data, conformity statements, method complexity and validation.
+- Appendix C summarises risk factors: number of measurements, staff turnover and experience, [traceability](../../glossary/t.md#traceability) source, stability of the technique, use of the data, [conformity](../../glossary/c.md#conformity) statements, method complexity and [validation](../../glossary/v.md#validation).
 - EA-4/18 G:2021 helps accreditation bodies judge participation and laboratories set their own level and frequency [EA-4/18 G:2021](../../sources/l/level-frequency-pt-participation_ea_2021.md):
   - level means which activities; frequency means rounds per unit of time;
   - both depend on the laboratory's other quality measures (reference materials, independent techniques, internal control, blind samples, a robust traceability chain) and on risk;
@@ -74,10 +74,10 @@ Only Japanese and Chinese sources in the record describe CT within accreditation
   - only 11 laboratories were accredited for CT, mostly to GJB 5312-2004 (9) and GB/T 29070-2012 (3), some to an ASTM practice, GJB 5311-2004 or HB 20118-2012;
   - the NDT application note had no CT-specific rules, and the accreditation field list had no CT sub-category.
 - It compares inspection intervals across GJB 5312, GB/T 29070, an ASTM practice and ISO 15708-4, for example spatial and [density resolution](../../glossary/d.md#density-resolution) yearly or weekly.
-- It covers personnel qualification, equipment checks (see [Image quality and resolution verification](ct-image-quality-verification.md)), process control, a "black-box" combined uncertainty evaluation and assurance of validity.
+- It covers personnel [qualification](../../glossary/q.md#qualification), equipment checks (see [Image quality and resolution verification](ct-image-quality-verification.md)), process control, a "black-box" combined uncertainty evaluation and assurance of validity.
 - As stated, no ISO/IEC 17043-accredited proficiency-testing provider for industrial CT existed in China or abroad; external checks were bilateral or multilateral comparisons among systems of similar energy and performance.
 - Its recommendations:
-  - yearly calibration of resolution gauges and dimensional reference pieces;
+  - yearly calibration of [resolution](../../glossary/r.md#resolution) gauges and dimensional reference pieces;
   - checks of at least steel-equivalent thickness, best [spatial resolution](../../glossary/s.md#spatial-resolution), best density resolution, smallest detectable flaw and dimensional accuracy;
   - authorised signatories with radiography level III plus CT level II, or CT level III.
 - The military standards are on [NDT standards for CT systems](ndt-ct-standards.md).

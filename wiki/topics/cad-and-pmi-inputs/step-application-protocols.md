@@ -11,7 +11,7 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
 - AP203 (aerospace and defence) and AP214 (automotive) were merged into AP242: decided in 2009, first edition 2014, fourth edition 2025.
 - AP242 is the only STEP protocol carrying semantic PMI, and only on exact [B-rep](../../glossary/b.md#b-rep) geometry; AP203 Ed. 2 and AP214 Ed. 3 carry presentation only.
 - The usual file is the Part 21 clear-text encoding; its 2016 edition adds anchors, signatures and UTF-8.
-- Implementer forum practices fix the details: how PMI, validation properties, tessellation, supplemental geometry, alternative shapes and identifiers are written.
+- Implementer forum practices fix the details: how PMI, [validation](../../glossary/v.md#validation) properties, tessellation, supplemental geometry, alternative shapes and identifiers are written.
 - The ISO texts were not read; what the record holds comes from catalogue pages and from papers and practices that describe them.
 
 ## The family
@@ -23,7 +23,7 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
 - A NIST overview adds 3D PMI, 2D draughting, presentation, form features and shape data quality to the list [Barnard Feeney et al. 2015](../../sources/s/step-tolerancing-portrait_feeney_2015.md).
   - It describes STEP's modular architecture with EXPRESS and XML [schemas](../../glossary/s.md#schema), and AP242 as formed by merging AP203 and AP214.
 - Editions: 2014, 2020, 2022 and 2025 (edition 4); a revision was at committee-draft stage with comments closing April 2026 [ISO 10303-242:2025](../../sources/i/iso-10303-242_iso_2025.md).
-- Edition 4 adds persistent [UUIDs](../../glossary/u.md#uuid) for traceability to downstream QIF systems; see [Linking the definition to inspection data](definition-to-inspection-links.md) [CAx Implementor Forum and Digital Metrology… 2026](../../sources/r/rp-cross-domain-exchange-downstream_caxif_2026.md).
+- Edition 4 adds persistent [UUIDs](../../glossary/u.md#uuid) for [traceability](../../glossary/t.md#traceability) to downstream QIF systems; see [Linking the definition to inspection data](definition-to-inspection-links.md) [CAx Implementor Forum and Digital Metrology… 2026](../../sources/r/rp-cross-domain-exchange-downstream_caxif_2026.md).
 - AP203 and AP214 have no entries of their own in the record; they are known through AP242 sources.
   - The NIST pilot used native CAD with AP203 as backup and assumed AP242 equivalent, because AP242 was not yet published [Hedberg et al. 2016b](../../sources/t/testing-digital-thread_hedberg_2016.md).
   - A survey states that AP203 and AP214 solve interoperability reasonably for explicit (B-rep and mesh) models, and expects AP242 to help with feature-based models [González-Lluch et al. 2017](../../sources/c/cad-model-quality-testing-survey_gonzalezlluch_2017.md).
@@ -48,7 +48,7 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
 - It covers, among other things:
   - declaring the dimensioning standard, ASME or ISO, which sets the envelope or independency default (see [Size tolerances and the envelope question](../tolerancing-gdt-gps/size-tolerancing-and-envelope.md));
   - default decimal places, and the conflict between ASME round-half-even and ISO round-half-up, which it leaves out of scope;
-  - a global modelling uncertainty;
+  - a global modelling [uncertainty](../../glossary/u.md#uncertainty);
   - dimensional location and size entities, values with plus and minus bounds, ranges, limits and fits;
   - association of a tolerance to a feature, to a dimension, to several features, or to the whole part as an all-over or default tolerance;
   - datums, datum systems and datum targets; feature control frames and the supported tolerance types;
@@ -131,6 +131,7 @@ This project's stated input is a CAD STEP file, and only one protocol, AP242, ca
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: L](../../glossary/l.md)
+- [Glossary: S](../../glossary/s.md)
 - [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md)
 - [Known inconsistencies in the research record](../../about/record-inconsistencies.md)
 - [Lineage of results formats](../report-formats/results-format-lineage.md)

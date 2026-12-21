@@ -9,7 +9,7 @@ This page sets these practices side by side; automotive approval and [process va
 
 - Nuclear: [commercial-grade dedication](../../glossary/c.md#commercial-grade-dedication) verifies the critical characteristics of a commercial item by one of four acceptance methods.
 - Space: readiness reviews, [mandatory inspection points](../../glossary/m.md#mandatory-inspection-point) and an [end item data package](../../glossary/e.md#end-item-data-package) stand in for [first article inspection](../../glossary/f.md#first-article-inspection), a term the space rules read do not use.
-- Rail: the rail quality standard requires first article inspection, with an optional first mounting inspection.
+- Rail: the rail quality standard requires [first article](../../glossary/f.md#first-article) inspection, with an optional first mounting inspection.
 - Marine: [type approval](../../glossary/t.md#type-approval) or unit-by-unit design assessment, then a product certificate or a works certificate.
 - Wind energy, electronics, castings, composites and shipbuilding apply first article inspection to installations, circuit boards, casting samples and robotic welds.
 - NATO's contract quality requirements have no first-article clause; contracts add it.
@@ -38,7 +38,7 @@ This page sets these practices side by side; automotive approval and [process va
   - inspections and tests planned at points of maximum assurance, and inspection of all [critical characteristics](../../glossary/c.md#critical-characteristic);
   - operator self-inspection is not enough for critical characteristics;
   - mandatory inspection points agreed with the customer, chosen by criteria such as an irreversible next step, later inaccessibility or a destructive verification;
-  - a manufacturing readiness review before the qualification model and the first flight-standard product of each batch;
+  - a manufacturing readiness review before the [qualification](../../glossary/q.md#qualification) model and the first flight-standard product of each batch;
   - acceptance by a delivery review board on an end item data package.
 - NASA's hardware QA requirements also avoid the term [NPR 8735.2C](../../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md):
   - [production readiness reviews](../../glossary/p.md#production-readiness-review) with government mandatory inspection points and an agreed acceptance data package;
@@ -99,7 +99,7 @@ This page sets these practices side by side; automotive approval and [process va
 - NATO's quality requirements for design, development and production, read as the Czech bilingual edition, hold no first-article clause [NATO AQAP-2110](../../sources/a/aqap-2110-quality-design-development-production_nato_2016.md). Their related duties:
   - notify the government quality representative about subcontracts with critical items and about rejected or repaired risk items;
   - set workmanship criteria by written standards, representative samples or illustrations;
-  - keep traceability where failure could cause loss of equipment, performance or life.
+  - keep [traceability](../../glossary/t.md#traceability) where failure could cause loss of equipment, performance or life.
 - US defence rules on [critical safety items](../../glossary/c.md#critical-safety-item) are on [Authority conformity inspection and government first article testing](authority-and-government-first-article.md).
 
 ## Sectors not covered
@@ -157,6 +157,7 @@ This page sets these practices side by side; automotive approval and [process va
 - [First article records and reports](fai-records-and-reports.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: E](../../glossary/e.md)
+- [Glossary: F](../../glossary/f.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: T](../../glossary/t.md)
 - [National first article regimes](fai-national-regimes.md)

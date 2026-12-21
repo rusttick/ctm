@@ -29,7 +29,7 @@ For dimensional CT a handful have been run since 2009; most primary reports coul
   - most measured the item-1 sphere distances within 10 µm of the reference, but the stated uncertainties were often not consistent with the deviations;
   - form error was harder to measure than dimensions for all participants;
   - outer and inner tube diameters deviated with opposite signs for all, attributed to threshold errors.
-- The authors state that no international standard or guideline for CT uncertainty existed then. The full 2012 journal report is behind a paywall and was not read.
+- The authors state that no international standard or guideline for CT [uncertainty](../../glossary/u.md#uncertainty) existed then. The full 2012 journal report is behind a paywall and was not read.
 - A review adds that participants received procedures, reporting sheets, [CAD models](../../glossary/c.md#cad-model) and nominal values, and that results were anonymous [Sun et al. 2012](../../sources/o/overview-industrial-xct-npl-eng32_sun_2012.md).
 - Later comparisons (CIA-CT and the InteraqCT assembly comparisons) are known only through a thesis summary [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
 
@@ -114,6 +114,8 @@ For dimensional CT a handful have been run since 2009; most primary reports coul
 - [CT standards for additive manufacturing](additive-manufacturing-ct-standards.md)
 - [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: R](../../glossary/r.md)
 - [Key comparisons of plate and step-gauge artefacts](../reference-objects/artefact-key-comparisons.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [Operator choices in CT performance tests](operator-choices-in-ct-verification.md)

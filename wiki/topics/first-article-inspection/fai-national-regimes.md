@@ -8,7 +8,7 @@ Many of these texts could not be read; this page says, country by country, what 
 ## In brief
 
 - Russia and its neighbours: a national aerospace FAI standard that mirrors the international one, and [qualification tests](../../glossary/q.md#qualification-test) of the first industrial [lot](../../glossary/l.md#lot) within a system of test categories.
-- China: military first article qualification under a non-public national standard, an aviation industry standard, and civil first-piece inspection.
+- China: military [first article](../../glossary/f.md#first-article) [qualification](../../glossary/q.md#qualification) under a non-public national standard, an aviation industry standard, and civil first-piece inspection.
 - Japan: a national text of the aerospace FAI standard, [early-stage control](../../glossary/e.md#early-stage-control) in automotive supply, and first-delivery inspection in rail.
 - Korea: a government agency assures the quality of the first production item of a weapon system.
 - Poland and Ukraine: commission tests of first production units, and [type tests](../../glossary/t.md#type-test) after changes.
@@ -51,7 +51,7 @@ Many of these texts could not be read; this page says, country by country, what 
 - An aviation industry standard on FAI requirements for aviation products is recorded from a catalogue entry only [HB 9102-2008](../../sources/h/hb-9102-aviation-fai_cac_2008.md).
 - A practitioner article treats first article qualification of aviation electromechanical equipment and its sub-tier products: purpose, timing and effective implementation [Zhang 2024](../../sources/f/fai-aviation-electromechanical-equipment_zhang_2024.md). Only the abstract was read.
 - A study in a mining-equipment supply chain uses the civil term "first-piece inspection" [Chen & Zhang 2026](../../sources/s/supplier-quality-fai-management_chen_2026.md).
-  - It lists common problems: no unified checklists, judgement rules or sampling rules per part category; skipped FAIs after changes; paper records with poor traceability.
+  - It lists common problems: no unified checklists, judgement rules or sampling rules per part category; skipped FAIs after changes; paper records with poor [traceability](../../glossary/t.md#traceability).
   - It reports, for one company before introducing FAI, supplier incoming acceptance rates from 52.8 % to 95.1 %, 87.2 % in total (2024).
 
 ## Japan
@@ -70,7 +70,7 @@ Many of these texts could not be read; this page says, country by country, what 
 ## Korea
 
 - Quality assurance of the initial-production item is carried out by the government defence quality agency when a weapon system is first contracted for series production [Yu et al. 2021](../../sources/i/initial-product-software-qa-weapon-system_yu_2021.md).
-  - It assesses mass-production feasibility and conformity to the specification fixed after development.
+  - It assesses mass-production feasibility and [conformity](../../glossary/c.md#conformity) to the specification fixed after development.
   - Check items: quality of the production item against development quality; completeness of equipment, jigs, fixtures, facilities and test equipment; contract requirements; correction of shortfalls from operational tests; technical data.
   - For embedded software only the technical data can be checked; the paper proposes a three-part software QA step.
   - The regulation itself was not found on an open official site.

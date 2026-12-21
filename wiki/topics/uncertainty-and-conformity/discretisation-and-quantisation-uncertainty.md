@@ -2,7 +2,7 @@
 
 # Uncertainty from pixels, voxels and quantisation
 
-A CT volume represents a part as a grid of [voxels](../../glossary/v.md#voxel) whose [grey values](../../glossary/g.md#grey-value) come in discrete steps, and both the grid and the steps add uncertainty to anything computed from them.
+A CT volume represents a part as a grid of [voxels](../../glossary/v.md#voxel) whose [grey values](../../glossary/g.md#grey-value) come in discrete steps, and both the grid and the steps add [uncertainty](../../glossary/u.md#uncertainty) to anything computed from them.
 The general metrology record holds two worked treatments of pixel and voxel effects and one of quantised readings; their use for industrial CT is a transfer the record notes, not one the sources make.
 
 ## In brief

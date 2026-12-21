@@ -3,19 +3,19 @@
 # Reports of laboratories and inspection bodies
 
 Testing and calibration laboratories, inspection bodies and verification services that hold an [accreditation](../../glossary/a.md#accreditation) must give their reports a set content, fixed by international standards and read by national accreditation bodies.
-A first article report produced by such a body, or a CT measurement offered as accredited, falls under these rules.
+A [first article](../../glossary/f.md#first-article) report produced by such a body, or a CT measurement offered as accredited, falls under these rules.
 
 ## In brief
 
 - ISO/IEC 17025 sets what every [test report](../../glossary/t.md#test-report) and [calibration certificate](../../glossary/c.md#calibration-certificate) must contain, from page identification to the authoriser.
-- A calibration certificate adds uncertainty, conditions and evidence of [traceability](../../glossary/m.md#metrological-traceability); adjustment results and no recalibration interval unless agreed.
+- A calibration certificate adds [uncertainty](../../glossary/u.md#uncertainty), conditions and evidence of [traceability](../../glossary/m.md#metrological-traceability); adjustment results and no recalibration interval unless agreed.
 - A [statement of conformity](../../glossary/c.md#conformity-assessment) must name the specification and the [decision rule](../../glossary/d.md#decision-rule); the rule is agreed with the customer.
 - ISO/IEC 17020 sets the content of [inspection reports](../../glossary/i.md#inspection-report) and records; its 2026 edition adds a clause on data and digital systems.
 - National rules add form attributes (Russia), title and mark rules (Italy), verification-certificate fields (Russia) and fixed test-report layouts (OIML).
 
 ## Laboratory reports under ISO/IEC 17025
 
-Clause 7.8 of ISO/IEC 17025:2017 covers common items, extra items for test reports and for calibration certificates, sampling, conformity statements, opinions and amendments [ISO/IEC 17025:2017](../../sources/i/iso-iec-17025_iso_2017.md).
+Clause 7.8 of ISO/IEC 17025:2017 covers common items, extra items for test reports and for calibration certificates, sampling, [conformity](../../glossary/c.md#conformity) statements, opinions and amendments [ISO/IEC 17025:2017](../../sources/i/iso-iec-17025_iso_2017.md).
 The standard is paywalled; a one-page NIST crosswalk paraphrases each item [NIST 17025 crosswalk](../../sources/i/iso17025-78-crosswalk_nist_2018.md).
 
 Common content:
@@ -30,7 +30,7 @@ Common content:
 Calibration certificates also always carry:
 
 - [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) in the unit of the [measurand](../../glossary/m.md#measurand), and the conditions that influence results, such as environment;
-- evidence of metrological traceability;
+- evidence of metrological [traceability](../../glossary/t.md#traceability);
 - a conformity statement where asked, with a documented decision rule and risk level;
 - results before and after adjustment where available, and no recommended recalibration interval unless agreed.
 
@@ -63,7 +63,7 @@ The Italian accreditation body published its reading with anonymised assessment 
   - An accreditation-body checklist lists report identification, date of issue, measurement methodology, inspection method, the work ordered and subcontracted results.
 - The 2026 edition replaced it on 2026-04-01 with a three-year transition, as reported by the Spanish accreditation body.
   - It strengthens data and information control, with a new clause on digital systems, artificial intelligence, augmented reality and remote inspection.
-  - It widens validation to software used in inspection; its report-clause numbering was not seen.
+  - It widens [validation](../../glossary/v.md#validation) to software used in inspection; its report-clause numbering was not seen.
 - The accreditation policy for inspection bodies adds notes [ILAC-P15](../../sources/i/ilac-p15-iso17020-application_ilac_2020.md):
   - when a new technology replaces part of an inspection method, such as the human eye, the method is validated and the body decides whether the report states its use;
   - records should identify each item of equipment with significant influence on the result;

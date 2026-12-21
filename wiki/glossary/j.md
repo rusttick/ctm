@@ -53,7 +53,7 @@ Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 A plain-text format for structured data as nested names and values. (general definition)
 One scan-description format for industrial CT is written in it. [WIPANO CTSimU Project 2023](../sources/c/ctsimu-scenario-file-format_bam_2023.md)
 
-Main article: [CT data formats and metadata](../topics/ct-data-formats/README.md)
+Main article: [Acquisition metadata for CT metrology](../topics/ct-data-formats/ct-acquisition-metadata.md)
 
 ### JT
 

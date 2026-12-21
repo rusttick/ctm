@@ -87,7 +87,7 @@ Public databases tabulate these interactions for every element and mixture, and 
 
 ## Gaps and open questions
 
-- Which uncertainty to attach to attenuation data in the 20–600 keV range used by industrial CT.
+- Which [uncertainty](../../glossary/u.md#uncertainty) to attach to attenuation data in the 20–600 keV range used by industrial CT.
 - Composition and density data for real engineering alloys, polymers, ceramics and fillers are not in the research.
 - Near-edge structure that depends on the solid is in no table.
 

@@ -9,7 +9,7 @@ For CT no accredited scheme was found, so the rules for small comparisons and fo
 
 - ISO/IEC 17043:2023 sets requirements for proficiency-testing providers and defines the terms; ISO 13528:2022 gives the statistics. Both were recorded from abstracts and secondary documents.
 - A result is scored against an [assigned value](../../glossary/a.md#assigned-value), with a [z score](../../glossary/z.md#z-score), a [ζ score](../../glossary/z.md#zeta-score) or an [E_n](../../glossary/n.md#normalised-error) value; the usual limits are 2 and 3 for z and ζ, and 1 for E_n.
-- ζ grows with a larger error but also with an under-stated uncertainty.
+- ζ grows with a larger error but also with an under-stated [uncertainty](../../glossary/u.md#uncertainty).
 - Comparisons of at most seven laboratories should not be scored from the participants' own mean and spread; a European guideline sets three scenarios by the kind of assigned value.
 - Comparisons other than proficiency tests (method studies, certification studies, split samples) presume competence and give limited evidence of it.
 - [National metrology institutes](../../glossary/n.md#national-metrology-institute) compare themselves through [key comparisons](../../glossary/k.md#key-comparison), with their own consistency test for many [measurands](../../glossary/m.md#measurand).
@@ -62,7 +62,7 @@ A guide written for laboratories summarises the options of ISO 13528 [Eurachem P
 - A Eurachem leaflet explains what ISO/IEC 17025 7.7.2 means by such comparisons and where they fall short [Eurachem leaflet on ILCs (2024)](../../sources/i/ilcs-other-than-pt-leaflet_eurachem_2024.md).
 - Types: proficiency tests themselves, [method performance (collaborative) studies](../../glossary/m.md#method-performance-study), reference-material certification studies, small comparisons and split-sample comparisons.
 - Limits as stated:
-  - all participants use the procedure under validation, which may not be their routine one;
+  - all participants use the procedure under [validation](../../glossary/v.md#validation), which may not be their routine one;
   - equal-variability models give no per-laboratory performance;
   - extra replication and reporting formats differ from routine work;
   - certification reports may list results without evaluating them;

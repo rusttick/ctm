@@ -49,7 +49,7 @@ Older standards cover spots down to a few micrometres; newer drafts, a European 
 - The 2D spot can also be reconstructed from the direction-dependent edge blur of a pinhole image or the stripe blur of a [Siemens star](../../glossary/s.md#siemens-star) image [Ewert et al. 2021](../../sources/f/focal-spot-structured-targets_ewert_2021.md).
   - Example: a 1.2 µm spot reconstructed from a 240 µm Siemens star image.
   - Calibrated structured targets are stated as a prerequisite for traceable results.
-- A first round robin of five partners found both new methods reproducible, with systems run at their resolution limit [Schumacher et al. 2022](../../sources/f/focal-spot-round-robin-nanoxspot_schumacher_2022.md).
+- A first round robin of five partners found both new methods reproducible, with systems run at their [resolution](../../glossary/r.md#resolution) limit [Schumacher et al. 2022](../../sources/f/focal-spot-round-robin-nanoxspot_schumacher_2022.md).
   - The fit gives only 1D information per measurement; reconstruction needs its boundary conditions met.
 - The project's evaluation software is stated to have an open public version (from CEA); its licence was not checked [Ewert et al. 2022b](../../sources/f/focal-spot-standard-drafts-nanoxspot_ewert_2022.md).
 
@@ -87,7 +87,7 @@ Older standards cover spots down to a few micrometres; newer drafts, a European 
 
 ## Gaps and open questions
 
-- Uncertainty statements for the new micro and nano methods were not yet available in the sources read.
+- [Uncertainty](../../glossary/u.md#uncertainty) statements for the new micro and nano methods were not yet available in the sources read.
 - Chinese focal-spot papers in a nuclear-science journal could not be read.
 - Several standards were recorded from catalogue data only.
 

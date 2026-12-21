@@ -68,7 +68,7 @@ The comparisons are described on [CT interlaboratory comparisons](ct-interlabora
 
 ## Gaps and open questions
 
-- How operator choices (threshold, fit method, filtering, protocol) can be separated from system performance in acceptance tests and comparisons.
+- How operator choices (threshold, fit method, [filtering](../../glossary/f.md#filtering), protocol) can be separated from system performance in acceptance tests and comparisons.
 - Which threshold choice to use; the authors of the two-sphere procedure leave it open.
 - Whether limits should depend on voxel size.
 - How CAD and PreK qualifiers interact with CAD-based surface determination.

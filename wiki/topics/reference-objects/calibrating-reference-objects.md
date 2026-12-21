@@ -2,7 +2,7 @@
 
 # How reference objects are calibrated
 
-A [reference object](../../glossary/r.md#reference-object) is only useful once its features have reference values with a stated uncertainty, measured on an instrument more accurate than CT and traceable to the metre.
+A [reference object](../../glossary/r.md#reference-object) is only useful once its features have reference values with a stated [uncertainty](../../glossary/u.md#uncertainty), measured on an instrument more accurate than CT and traceable to the metre.
 This page describes the routes the sources use: tactile and optical coordinate measurement, microscopy, dismountable designs for internal features, and the calibration of the spheres themselves.
 
 ## In brief
@@ -17,7 +17,7 @@ This page describes the routes the sources use: tactile and optical coordinate m
 ## Tactile coordinate measurement
 
 - The DTU ball plate was calibrated by reversal: measured at 0° and 180°, three times on three days with re-fixturing [Müller et al. 2012](../../sources/c/ct-ball-plate-reference-object_muller_2012.md).
-  - Traceability was transferred from a calibrated CMM ball plate; the budget covers certificate, transfer and [repeatability](../../glossary/r.md#repeatability).
+  - [Traceability](../../glossary/t.md#traceability) was transferred from a calibrated CMM ball plate; the budget covers certificate, transfer and [repeatability](../../glossary/r.md#repeatability).
 - PTB's multi-material cube was probed with a 1 mm coated diamond stylus, as ruby probes are a problem on aluminium [Reiter et al. 2019](../../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
   - About 500 000 points were taken on circumferential lines at 7 heights.
 - DTU's polymer [step gauges](../../glossary/s.md#step-gauge) were calibrated against grade I steel gauge blocks with a simplified budget [Angel et al. 2015](../../sources/p/polymer-step-gauge-stability_angel_2015.md).

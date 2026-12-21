@@ -23,7 +23,7 @@ How many labelled examples a network needs, and where they came from, decides wh
   - On a road-scene benchmark, global and class accuracy were 85.1 % and 56.8 % with 0.048 million parameters (100 layers).
     A [U-Net](../glossary/u.md#u-net) with 1.9 million parameters reached 83.2–85.5 % and 48.4–50.4 %.
   - On tomographic reconstructions of cells, test accuracy was 94.1 % and 93.1 %.
-  - Training data: tens to a few hundred manually labelled images or slices; for the cells, six cells for training, one for validation, one for testing.
+  - Training data: tens to a few hundred manually labelled images or slices; for the cells, six cells for training, one for [validation](../glossary/v.md#validation), one for testing.
 
 ### Self-configuring U-Net
 
@@ -31,7 +31,7 @@ How many labelled examples a network needs, and where they came from, decides wh
   [Isensee et al. 2018](../sources/n/nnunet-self-adapting-framework_isensee_2018.md).
   - Plain 2D and 3D U-Nets configured this way gave the highest mean [Dice score](../glossary/d.md#dice-score) on seven first-phase tasks of a medical segmentation challenge, with one exception, at submission.
   - Training data: tens to hundreds of labelled volumes per task, all medical (CT and MRI).
-  - GPU memory limits patch and batch size. This version gives no uncertainty output.
+  - GPU memory limits patch and batch size. This version gives no [uncertainty](../glossary/u.md#uncertainty) output.
 
 ## Materials-science volumes
 
@@ -129,10 +129,12 @@ How many labelled examples a network needs, and where they came from, decides wh
 - [Defect detection and segmentation](defect-detection-and-segmentation.md)
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Extracting requirements from drawings](../topics/cad-and-pmi-inputs/drawing-requirement-extraction.md)
+- [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: F](../glossary/f.md)
 - [Glossary: J](../glossary/j.md)
 - [Glossary: M](../glossary/m.md)
+- [Glossary: U](../glossary/u.md)
 - [Non-determinism in GPUs and learned components](../topics/reproducibility-and-archival/gpu-and-machine-learning-non-determinism.md)
 - [Processing stages](README.md)
 - [Segmentation (stage J)](J-segmentation.md)

@@ -8,9 +8,9 @@ These national texts set the words used in accredited reports in each language, 
 ## In brief
 
 - Most national decision-rule guides adapt or translate ILAC-G8 (China, Korea, Poland, Germany, Czechia, Spain); some add worked statistics (China, Italy) or calibration-specific procedures (Russia, Germany).
-- China adopts the GUM, its Monte Carlo supplement and the GPS uncertainty and decision-rule standards, and plans to adopt the newer GUM parts and an NDT uncertainty guide.
+- China adopts the GUM, its Monte Carlo supplement and the GPS [uncertainty](../../glossary/u.md#uncertainty) and decision-rule standards, and plans to adopt the newer GUM parts and an NDT uncertainty guide.
 - Japan translates EA-4/02 for its calibration service and rules when a test needs an uncertainty; its JIS texts were not readable.
-- Russia adopts the GUM suite as interstate standards and has a national procedure for conformity decisions in calibration.
+- Russia adopts the GUM suite as interstate standards and has a national procedure for [conformity](../../glossary/c.md#conformity) decisions in calibration.
 - France allows either ISO 14253-1 zones or reporting the probability of a wrong decision.
 - The Czech accreditation body forbids an overall conformity statement built from partial ones.
 - Spanish and Portuguese official translations fix the terms used across their language areas.
@@ -82,7 +82,7 @@ These national texts set the words used in accredited reports in each language, 
   - Separate budgets per characteristic, method and object type; reasons are documented when a component is neglected.
   - Reports name the software, method, positions of measured points and data processing.
   - Conformity: either ISO 14253-1 zones with no statement in the uncertainty zone, or the FD X07-022 approach, which reports the probability of a wrong decision.
-  - CMC and traceability rules are on [Traceability and the calibration hierarchy](traceability-and-calibration-hierarchy.md).
+  - CMC and [traceability](../../glossary/t.md#traceability) rules are on [Traceability and the calibration hierarchy](traceability-and-calibration-hierarchy.md).
 - AFNOR documents: the French GUM (NF ENV 13005), FD X07-022 on decision rules and risk sharing, FD X07-023 on Monte Carlo, FD X07-039 with industrial case studies of ISO/IEC Guide 98-4 [AFNOR documents](../../sources/f/french-afnor-uncertainty-conformity-documents_afnor.md).
   - FD X07-022 stresses that a wrongly estimated uncertainty or distribution strongly changes the sharing of risk. The texts are paywalled.
 

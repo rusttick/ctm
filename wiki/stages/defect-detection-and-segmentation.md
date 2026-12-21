@@ -47,7 +47,7 @@ The research holds threshold, statistical and learned methods for this, each che
 Learned segmentation in general is on [Learned segmentation](learned-segmentation.md); the methods below are specific to defects.
 
 - Three 3D [U-Net](../glossary/u.md#u-net) variants labelled defect voxels in [additively made](../glossary/a.md#additive-manufacturing) cylinders, working on 128³ patches [Wong et al. 2021](../sources/v/volumetric-segmentation-am-defects-3d-unet_wong_2021.md).
-  - Training data: three labelled volumes (about 6.5e8 voxels each), one more for validation; the specimens had 0.37–19.28 % [porosity](../glossary/p.md#porosity).
+  - Training data: three labelled volumes (about 6.5e8 voxels each), one more for [validation](../glossary/v.md#validation); the specimens had 0.37–19.28 % [porosity](../glossary/p.md#porosity).
   - The labels came from Bernsen local thresholding of filtered volumes, so they carry thresholding errors.
   - Mean [IoU](../glossary/j.md#jaccard-index) was 0.863, 0.881 and 0.884; training took 6.6, 14.0 and 20.0 hours on one GPU.
   - Errors concentrated on regions of very few voxels.
@@ -150,7 +150,6 @@ Learned segmentation in general is on [Learned segmentation](learned-segmentatio
 - [Defects, voids and fill (stage O)](O-defects-voids-fill.md)
 - [Electronics assembly defects](../topics/defects-by-material-and-process/electronics-assembly-defects.md)
 - [Glossary: A](../glossary/a.md)
-- [Glossary: B](../glossary/b.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: K](../glossary/k.md)
 - [Glossary: L](../glossary/l.md)

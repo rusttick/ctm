@@ -2,7 +2,7 @@
 
 # The GUM and measurement models
 
-The [GUM](../../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) (Guide to the expression of uncertainty in measurement) is the internationally agreed way to evaluate and state [measurement uncertainty](../../glossary/m.md#measurement-uncertainty); since 2017 the name covers a whole suite of documents.
+The [GUM](../../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) (Guide to the expression of [uncertainty](../../glossary/u.md#uncertainty) in measurement) is the internationally agreed way to evaluate and state [measurement uncertainty](../../glossary/m.md#measurement-uncertainty); since 2017 the name covers a whole suite of documents.
 This page describes the core method, its 2026 amendment on non-linear models, the guidance on building a [measurement model](../../glossary/m.md#measurement-model), the worked examples, and the NIST and German texts that restate or parallel them.
 
 ## In brief
@@ -76,7 +76,7 @@ This page describes the core method, its 2026 amendment on non-linear models, th
 
 - GUM-5 is a 145-page compendium; each example states measurand, model, propagation and interpretation [GUM-5](../../sources/g/gum-part5-examples_jcgm_2026.md).
 - Examples include linear [interpolation](../../glossary/i.md#interpolation), simple linear models with normal and rectangular inputs, second-order effects in a mass calibration, gauge-block calibration, and least squares against Bayesian evaluation for a torque calibration.
-- Others treat conformity assessment with a [decision rule](../../glossary/d.md#decision-rule), homogeneity of reference materials and a multivariate temperature measurement.
+- Others treat [conformity](../../glossary/c.md#conformity) assessment with a [decision rule](../../glossary/d.md#decision-rule), homogeneity of reference materials and a multivariate temperature measurement.
 - Example 11 computes the uncertainty of an area outlined on a pixel image; see [Uncertainty from pixels, voxels and quantisation](discretisation-and-quantisation-uncertainty.md).
 - Several examples came from the European project "Examples of Measurement Uncertainty Evaluation" (EMUE), which published its examples with data and code [EMUE pixel and voxel example](../../sources/p/pixel-voxel-uncertainty-emue_caebergs_2021.md).
 
@@ -131,9 +131,12 @@ This page describes the core method, its 2026 amendment on non-linear models, th
 - [Disagreements between sources, and key years](../../about/source-disagreements-and-key-years.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: E](../../glossary/e.md)
+- [Glossary: G](../../glossary/g.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: O](../../glossary/o.md)
 - [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: T](../../glossary/t.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)

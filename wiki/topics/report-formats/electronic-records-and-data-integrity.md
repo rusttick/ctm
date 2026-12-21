@@ -20,7 +20,7 @@ This page sets out those rules and the national practice the research found; the
 
 Controls for closed systems (§ 11.10):
 
-- system validation and the ability to detect altered records;
+- system [validation](../../glossary/v.md#validation) and the ability to detect altered records;
 - accurate and complete copies, both human-readable and electronic;
 - records protected and retrievable through the retention period, with access limited to authorised people;
 - secure, computer-generated, time-stamped audit trails that do not hide earlier entries;
@@ -73,7 +73,7 @@ Its annex for inspection bodies asks for:
 - The oil-and-gas quality standard raised its [retention period](../../glossary/r.md#retention-period) from 5 years to 10, per secondary sources [API Spec Q1](../../sources/a/api-spec-q1-oil-gas-qms_api_2023.md).
 - The German automotive volume on documented information classifies records and limits archiving to what law demands [VDA Band 1](../../sources/v/vda1-documented-information-retention_vda_2026.md).
   - A contract clause seen in search results cites a 15-year duty for proof documents with reference to it; this was not verified.
-- NATO final-inspection rules ask for kept documented information of inspection and test that shows conformity [ČOS 051673 (AQAP-2131)](../../sources/a/aqap-2131-final-inspection-test-cos-051673_uos_2021.md).
+- NATO final-inspection rules ask for kept documented information of inspection and test that shows [conformity](../../glossary/c.md#conformity) [ČOS 051673 (AQAP-2131)](../../sources/a/aqap-2131-final-inspection-test-cos-051673_uos_2021.md).
 - First-article retention values are on [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
 
 ## Gaps and open questions

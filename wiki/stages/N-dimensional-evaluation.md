@@ -19,9 +19,9 @@ Previous: [stage M (multi-scan fusion)](M-multi-scan-fusion.md) · Next: [stage 
 
 ## What is possible at each data level
 
-- [D0 (raw projections)](../data-levels/D0-raw-projections.md): everything listed for D2 and D4 on one's own reconstruction; in addition, dimensional measurement on radiographs with a model of edge-position uncertainty [Panas et al. 2020](../sources/u/uncertainty-limits-xray-radiographic-metrology_panas_2020.md).
+- [D0 (raw projections)](../data-levels/D0-raw-projections.md): everything listed for D2 and D4 on one's own reconstruction; in addition, dimensional measurement on radiographs with a model of edge-position [uncertainty](../glossary/u.md#uncertainty) [Panas et al. 2020](../sources/u/uncertainty-limits-xray-radiographic-metrology_panas_2020.md).
 - [D1 (corrected projections)](../data-levels/D1-corrected-projections.md): as D0.
-- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): deviations measured along CAD normals inside the volume without a mesh [Malik et al. 2008](../sources/v/variance-comparison-volumetric-industrial-ct_malik_2008.md); conformity checked on [grey values](../glossary/g.md#grey-value) against a voxelised [tolerance zone](../glossary/t.md#tolerance-zone), with no surface [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md); [local thickness](../glossary/l.md#local-thickness) on voxel grids [Dahl & Dahl 2023](../sources/f/fast-local-thickness_dahl_2023.md).
+- [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): deviations measured along CAD normals inside the volume without a mesh [Malik et al. 2008](../sources/v/variance-comparison-volumetric-industrial-ct_malik_2008.md); [conformity](../glossary/c.md#conformity) checked on [grey values](../glossary/g.md#grey-value) against a voxelised [tolerance zone](../glossary/t.md#tolerance-zone), with no surface [Petrò et al. 2021](../sources/s/segmentation-free-ct-geometric-inspection_petro_2021.md); [local thickness](../glossary/l.md#local-thickness) on voxel grids [Dahl & Dahl 2023](../sources/f/fast-local-thickness_dahl_2023.md).
 - [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2; no source studies evaluation on post-processed volumes.
 - [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): fitting, tolerance assessment, deviation to CAD, thickness on meshes, [warpage](../glossary/w.md#warpage), filters and sampling. After [stage I (surface determination)](I-surface-determination.md), all of these also apply to data that entered at D2 or D3.
 
@@ -107,7 +107,7 @@ Details are on [Reference data and testing of fitting software](fitting-software
 - Open from the standards: [combined zone](../glossary/c.md#combined-zone) optionality (SZ, CZ, CZR), the default roundness filter and probe tip, and the [measurand](../glossary/m.md#measurand) of zone specifications.
   [General tolerances](../glossary/g.md#general-tolerance), rounding rules and tolerances on tessellated-only nominals are open as well.
 - Product-standard dialects (EN 755-9, EN 12020-2, EN 10243, ISO 1328) were not read; one paper maps extruded-profile tolerances to ISO GPS [Humienny & Błaszczyk 2021](../sources/a/aluminium-extruded-profiles-tolerances-iso-gps_humienny_2021.md).
-- Not read (walled): reference data sets (Forbes et al. 2016), minimum zone for spheres, cylinders and cones (Forbes 2013), areal filtering of CT surfaces (Townsend et al. 2017).
+- Not read (walled): reference data sets (Forbes et al. 2016), minimum zone for spheres, cylinders and cones (Forbes 2013), areal [filtering](../glossary/f.md#filtering) of CT surfaces (Townsend et al. 2017).
   Also walled: an ISO 14405 size thesis (Peng 2015) and CT-specific GD&T papers.
 - The open literature looks close to saturation for fitting and software testing; it is not saturated for CT-specific evaluation or for filters.
 

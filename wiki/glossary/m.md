@@ -72,6 +72,8 @@ Main article: [Surface representation (stage K)](../stages/K-surface-representat
 A family of methods that draw random samples from a probability distribution step by step.
 In CT reconstruction it gives a distribution of grey values per voxel. [Khoeiniha et al. (about 2025)](../sources/b/bayesian-ct-dimensional-uncertainty_khoeiniha_2025.md)
 
+Main article: [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
+
 ### Markov random field
 
 *Also: MRF; hidden Markov random field; HMRF; Potts model; Gauss-Markov-Potts prior*
@@ -220,7 +222,7 @@ Main article: [Wall thickness and warpage](../stages/wall-thickness-and-warpage.
 An ISO modifier that ties a geometrical tolerance to the size of a feature, typically to secure assembly (MMR) or a minimum wall (LMR). [ISO 2692:2021](../sources/i/iso-2692-mmr-lmr-rpr_iso_2021.md)
 It applies only to cylinders and pairs of parallel opposite planes; ASME expresses the idea with MMC and LMC modifiers.
 
-Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
 ### Maximum permissible error
 
@@ -229,7 +231,7 @@ Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to
 The largest measurement error that a specification allows an instrument to have. [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
 CT acceptance tests state one for each tested characteristic. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md)
 
-Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+Main article: [How the CT acceptance test designs differ](../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
 
 ### Maximum permissible uncertainty
 
@@ -263,7 +265,7 @@ Main article: [Photon statistics, noise and photon starvation](../topics/xray-ph
 The quantity intended to be measured. (general definition)
 One paper argues that ISO GPS does not say how to get a single value from many zone tolerances, and proposes a definition. [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md)
 
-Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 
 ### Measurand taxonomy
 
@@ -350,7 +352,7 @@ Main article: [Traceability and the calibration hierarchy](../topics/uncertainty
 A study of how much of a tolerance or of the process variation a measuring system's repeatability and reproducibility take up. (general definition)
 An automotive case judged one against a GRR below 10 % and at least 5 distinct categories. [Alvarado Retana et al. 2026](../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md)
 
-Main article: [Measuring and recording results in first article inspection](../topics/first-article-inspection/fai-measurement-and-results.md)
+Main article: [Measurement system analysis and capability](../topics/uncertainty-and-conformity/measurement-capability-and-msa.md)
 
 ### Measurement trueness
 
@@ -363,7 +365,7 @@ Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-an
 
 ### Measurement uncertainty
 
-*Also: uncertainty; uncertainty of measurement; Messunsicherheit; incertitude de mesure; nejistota měření; неопределенность измерений; 测量不确定度; 測定不確かさ; 測定の不確かさ; 측정불확도; incertidumbre de medida*
+*Also: uncertainty of measurement; Messunsicherheit; incertitude de mesure; nejistota měření; неопределенность измерений; 测量不确定度; 測定不確かさ; 測定の不確かさ; 측정불확도; incertidumbre de medida*
 
 A non-negative parameter that describes the spread of the values that can reasonably be attributed to the quantity being measured.
 [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md) [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
@@ -507,12 +509,12 @@ Main article: [Reference data and testing of fitting software](../stages/fitting
 
 ### Metrological traceability
 
-*Also: traceability; traceable; traçabilité métrologique; trazabilidad metrológica; rastreabilidade; Rückführung; Rückführbarkeit; raccordement*
+*Also: traceable; traçabilité métrologique; trazabilidad metrológica; rastreabilidade; Rückführung; Rückführbarkeit; raccordement*
 
 The property of a measurement result that relates it to a reference through a documented, unbroken chain of calibrations, each adding to the uncertainty.
 [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 
 ### Metrology information layer
 
@@ -633,7 +635,7 @@ Main article: [Probability of detection](../stages/probability-of-detection.md)
 Using the annotated 3D model, rather than a drawing, as the authoritative product definition. (general definition)
 A study at two suppliers found first-article effort about the same in drawing-based and model-based flows. [Sandia 2018](../sources/m/model-authorized-product-realization_snl_2018.md)
 
-Main article: [Digital and model-based first article inspection](../topics/first-article-inspection/model-based-fai.md)
+Main article: [Model-based definition: concept and evidence](../topics/cad-and-pmi-inputs/mbd-concept-and-adoption.md)
 
 ### Model-based enterprise
 
@@ -675,6 +677,8 @@ Main article: [Measuring resolution and noise](../stages/resolution-and-noise-me
 *Also: monochromatic beam; monoenergetic; single energy*
 
 X-rays of a single photon energy, as from a synchrotron monochromator or in an idealised simulation; laboratory tubes give a polychromatic beam. (general definition)
+
+Main article: [Beam hardening: physics and artefacts](../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 
 ### Monte Carlo arithmetic
 
@@ -743,7 +747,7 @@ Main article: [Surface representation (stage K)](../stages/K-surface-representat
 A calibrated 30 mm cube made of an aluminium half and a titanium half with bore holes, built by PTB for multi-material length tests in CT.
 It has also been used to benchmark beam-hardening corrections on lengths. [Reiter et al. 2019](../sources/b/beam-hardening-multi-material-reference_reiter_2018.md)
 
-Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+Main article: [Artefacts for material influence and multi-material parts](../topics/reference-objects/material-influence-artefacts.md)
 
 ### Multi-orientation tomography
 

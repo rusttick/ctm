@@ -2,7 +2,7 @@
 
 # Task-specific uncertainty in coordinate measurement
 
-On a [coordinate measuring machine](../../glossary/c.md#coordinate-measuring-machine) (CMM) the uncertainty of a result depends on the feature measured, the measuring strategy, the workpiece and the environment, not only on the machine, so it has to be found for each measuring task.
+On a [coordinate measuring machine](../../glossary/c.md#coordinate-measuring-machine) (CMM) the [uncertainty](../../glossary/u.md#uncertainty) of a result depends on the feature measured, the measuring strategy, the workpiece and the environment, not only on the machine, so it has to be found for each measuring task.
 The geometrical product specification (GPS) standards, German and US guidelines and a body of research describe how; CT inherited these routes, and the CT versions are on the stage pages.
 
 ## In brief
@@ -10,7 +10,7 @@ The geometrical product specification (GPS) standards, German and US guidelines 
 - ISO 14253-2 applies the GUM to GPS measurement and calibration and introduces PUMA, an iterative budget refined only where it matters.
 - The ISO 15530 series gives the routes to [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty): an overview, multiple orientations, [calibrated workpieces](../../glossary/c.md#calibrated-workpiece) and simulation.
 - German guidelines VDI/VDE 2617 add simplified analytical budgets (part 11), simulation (part 7) and [test-process suitability](../../glossary/t.md#test-process-suitability) (part 8).
-- ASME B89.7.3.2 gives simplified dimensional guidance in the US series, which also covers planning, credibility of uncertainty statements and SI traceability.
+- ASME B89.7.3.2 gives simplified dimensional guidance in the US series, which also covers planning, credibility of uncertainty statements and SI [traceability](../../glossary/t.md#traceability).
 - A German [accreditation](../../glossary/a.md#accreditation) guideline lists the accepted routes for CMM laboratories, CT included, with a CT example.
 - Research adds designed experiments, freeform surfaces, form-deviation models, artefact calibration and volumetric error models.
 - How these routes are applied to CT is on [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md), [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md) and [Propagating uncertainty through point clouds and fitted features](../../stages/point-cloud-uncertainty-propagation.md).
@@ -22,7 +22,7 @@ The geometrical product specification (GPS) standards, German and US guidelines 
   - start with an upper-bound budget;
   - refine only the dominant contributors;
   - stop when the uncertainty is fit for the task.
-- It covers single results, comparisons of results, and comparison with specifications for conformity.
+- It covers single results, comparisons of results, and comparison with specifications for [conformity](../../glossary/c.md#conformity).
 - The standard is paywalled; the record holds its public description.
 
 ## The ISO 15530 series
@@ -143,7 +143,10 @@ The geometrical product specification (GPS) standards, German and US guidelines 
 ## Referenced by
 
 - [Experimental uncertainty routes](../../stages/experimental-uncertainty-routes.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: I](../../glossary/i.md)
 - [Glossary: P](../../glossary/p.md)
+- [Glossary: T](../../glossary/t.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Measurement uncertainty and conformity](README.md)
 - [Metrology vocabulary and basic concepts](metrology-vocabulary.md)

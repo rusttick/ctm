@@ -11,7 +11,7 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - When no similar part can be calibrated, one route builds the budget from the system's [maximum permissible error](../glossary/m.md#maximum-permissible-error), found on several artefacts.
 - Another repeats the scan of the part in several orientations and corrects scale with a simple calibrated standard (the [multiple measurements approach](../glossary/m.md#multiple-measurements-approach)).
 - A European project developed the orientation route for coordinate measuring machines; it reports a CT trial as encouraging.
-- Reported comparisons on CT: the orientation route came close to substitution; the maximum-permissible-error route gave a larger uncertainty on one part.
+- Reported comparisons on CT: the orientation route came close to substitution; the maximum-permissible-error route gave a larger [uncertainty](../glossary/u.md#uncertainty) on one part.
 - All of these bypass the stage-by-stage chain. They need calibrated references and data at [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md) or [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md).
 
 ## Substitution with calibrated workpieces
@@ -59,9 +59,9 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - Stated limits: turning a large, heavy part by 90° is impractical; the method does not see probe sampling combined with [form error](../glossary/f.md#form-error), nor thermal effects that are not synchronised with the turns.
 - The report states that a slight adaptation was tried on CT with encouraging results, and that ISO/TC 213 took method A as input for ISO 15530-2 (as attributed).
 - The procedure report sets out each step and the spreadsheet calculation [Sato & Balsamo 2021](../sources/e/eucom-d1-report_euramet_2022.md).
-  - It names two uses: calibrating workpieces that later serve for substitution, and verifying conformity under ISO 14253-1.
+  - It names two uses: calibrating workpieces that later serve for substitution, and verifying [conformity](../glossary/c.md#conformity) under ISO 14253-1.
   - It is validated for tactile machines only; other systems may be covered.
-- A validation campaign on prismatic and free-form artefacts compared the methods with reference uncertainties by E_n [Frese et al. 2022](../sources/e/eucom-d3-d4-report_euramet_2022.md).
+- A [validation](../glossary/v.md#validation) campaign on prismatic and free-form artefacts compared the methods with reference uncertainties by E_n [Frese et al. 2022](../sources/e/eucom-d3-d4-report_euramet_2022.md).
   - Method A mostly agreed with the reference and was consistent with itself, tending to be higher than the reference.
   - In some cases it was possibly too high; comparisons of method A with itself failed more often than against the reference, which the report says may mean underestimation and calls for follow-up.
   - The machine-geometry term was the main cause of variability on free-form parts.
@@ -126,7 +126,6 @@ It covers the whole chain at once, from scan to fitted value, but it needs calib
 - [Glossary: C](../glossary/c.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: N](../glossary/n.md)
-- [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: U](../glossary/u.md)
 - [Known inconsistencies in the research record](../about/record-inconsistencies.md)

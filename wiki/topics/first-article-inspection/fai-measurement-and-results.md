@@ -2,7 +2,7 @@
 
 # Measuring and recording results in first article inspection
 
-First article rules say how each result is written down, as a measured value or as a pass or fail, and what the measuring method must be able to do.
+[First article](../../glossary/f.md#first-article) rules say how each result is written down, as a measured value or as a pass or fail, and what the measuring method must be able to do.
 This is where [first article inspection](../../glossary/f.md#first-article-inspection) meets [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) and automated or volumetric inspection such as CT.
 
 ## In brief
@@ -11,7 +11,7 @@ This is where [first article inspection](../../glossary/f.md#first-article-inspe
 - Identical features in several places may be listed one by one or as a minimum and maximum; nonconforming ones are always listed separately.
 - Output of automated inspection may be referenced as pass or fail with the report attached, if each result traces to its characteristic number.
 - The measuring method is recorded for each characteristic; gauge studies are expected for close tolerances.
-- Capability rules differ: "accuracy ratio and measurement uncertainty", uncertainty at most 10 % of the smallest tolerance, or a gauge study below 10 %.
+- Capability rules differ: "accuracy ratio and measurement [uncertainty](../../glossary/u.md#uncertainty)", uncertainty at most 10 % of the smallest tolerance, or a gauge study below 10 %.
 - Sources disagree on whether product-specific fixtures may serve as the inspection medium.
 - X-ray, CT and optical 3D scanning appear as first-article or acceptance evidence in electronics, castings, moulding and additive manufacturing.
 
@@ -61,8 +61,8 @@ This is where [first article inspection](../../glossary/f.md#first-article-inspe
 - An automotive case reports a gauge study on stamped busbars [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md):
   - %GRR 8.5 % ([repeatability](../../glossary/r.md#repeatability) 5.1 %, [reproducibility](../../glossary/r.md#reproducibility) 3.4 %) and 6 distinct categories;
   - judged against the criteria below 10 % and at least 5 categories.
-- An in-house approval study ran MSA on hand gauges with 1/20 mm resolution and on automated in-line measuring machines, plus annual gauge checks [Cappello 2023](../../sources/i/internal-ppap-e-axle-gears_cappello_2023.md).
-- A medical validation measured with a calibrated 150 mm digital caliper of 0.02 mm accuracy and 0.01 mm resolution [Guerra 2020](../../sources/i/injection-moulding-validation-heart-valve-packaging_guerra_2020.md).
+- An in-house approval study ran MSA on hand gauges with 1/20 mm [resolution](../../glossary/r.md#resolution) and on automated in-line measuring machines, plus annual gauge checks [Cappello 2023](../../sources/i/internal-ppap-e-axle-gears_cappello_2023.md).
+- A medical [validation](../../glossary/v.md#validation) measured with a calibrated 150 mm digital caliper of 0.02 mm accuracy and 0.01 mm resolution [Guerra 2020](../../sources/i/injection-moulding-validation-heart-valve-packaging_guerra_2020.md).
 - Independence also covers the equipment: verification equipment should differ from production equipment [EN 9102:2024](../../sources/e/en-9102-2024-first-article-inspection_asdstan_2024.md).
 - European space rules define inspectability, including unambiguous quantified acceptance criteria and tolerancing methods for dimensional inspection [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md).
 
@@ -91,7 +91,7 @@ This is where [first article inspection](../../glossary/f.md#first-article-inspe
   - Internal soundness is graded against radiographic reference levels; radiography is preferred because it leaves a permanent record.
 - Additive medical devices: acceptance may use [NDE](../../glossary/n.md#non-destructive-testing), including CT and micro-CT, for geometry, morphology and some performance characteristics [FDA AM guidance (2017)](../../sources/a/am-medical-devices-technical-considerations_fda_2017.md).
   - The choice of technique should be discussed and documented.
-- Additive defence parts: performance qualification includes dimensional inspection, NDT, destructive and mechanical tests [Živković et al. 2026](../../sources/a/am-quality-assurance-framework-defence_zivkovic_2026.md).
+- Additive defence parts: performance [qualification](../../glossary/q.md#qualification) includes dimensional inspection, NDT, destructive and mechanical tests [Živković et al. 2026](../../sources/a/am-quality-assurance-framework-defence_zivkovic_2026.md).
 - NASA's AM standard requires quantitative NDE with full surface and volume coverage for its highest part class [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md); see [Defect criticality and acceptance](../../stages/defect-criticality-and-acceptance.md).
 
 ## Gaps and open questions

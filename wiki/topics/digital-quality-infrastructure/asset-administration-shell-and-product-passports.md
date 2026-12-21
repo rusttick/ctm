@@ -33,7 +33,7 @@ The [metamodel](../../glossary/m.md#metamodel) specification, version 3.2, under
 
 - A machining quality-control submodel holds feature definitions with tolerances and, per measurement, the actual value and an in- or out-of-specification result [IDTA 02049](../../sources/i/idta-02049-quality-control-machining_idta_2025.md).
 - A steel submodel represents material inspection documents [IDTA 02032](../../sources/i/idta-02032-inspection-documents-steel_idta_2025.md); see [Material certificates and product inspection documents](../report-formats/material-inspection-documents.md).
-- A submodel for [digital quality documents](../../glossary/d.md#digital-quality-document) holds certificates and reports stating conformity, one instance per document [IDTA 02065-1](../../sources/i/idta-02065-digital-quality-documents_idta_2026.md).
+- A submodel for [digital quality documents](../../glossary/d.md#digital-quality-document) holds certificates and reports stating [conformity](../../glossary/c.md#conformity), one instance per document [IDTA 02065-1](../../sources/i/idta-02065-digital-quality-documents_idta_2026.md).
   - It reuses the calibration-certificate namespace; only part 1, the core elements, exists.
 - A German NDE group mapped the [DICONDE](../../glossary/d.md#diconde) tag tables from the standards' PDF files into AAS submodels per method document [Leinenbach et al. 2026](../../sources/d/diconde-asset-administration-shell_leinenbach_2026.md).
   - DICONDE files were then converted to AAS instances that keep the original [metadata](../../glossary/m.md#metadata) structure; see [DICONDE and DICOM](../ct-data-formats/diconde-and-dicom.md).
@@ -74,7 +74,7 @@ The [metamodel](../../glossary/m.md#metamodel) specification, version 3.2, under
 
 ## Gaps and open questions
 
-- No passport or AAS example carries first article, inspection or CT evidence.
+- No passport or AAS example carries [first article](../../glossary/f.md#first-article), inspection or CT evidence.
 - Later parts of the quality-documents submodel are not published.
 - The handover-documentation submodel and the AAS package format were not searched.
 - EN 18219, EN 18223 and the ESPR were seen only by scope or not at all.
@@ -109,6 +109,7 @@ The [metamodel](../../glossary/m.md#metamodel) specification, version 3.2, under
 
 - [Digital maturity of the quality infrastructure and machine-readable standards](digital-maturity-and-machine-readable-standards.md)
 - [Digital quality infrastructure](README.md)
+- [Glossary: A](../../glossary/a.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: G](../../glossary/g.md)
 - [Glossary: S](../../glossary/s.md)

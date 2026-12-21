@@ -7,8 +7,8 @@ They come from ISO and CEN, from ASTM in the United States and from China's nati
 
 ## In brief
 
-- The ISO 15708 series (vocabulary; principles, equipment and samples; operation and interpretation; qualification) replaced the European EN 16016 series of 2011.
-- ISO 15708-4 qualifies both a CT test procedure, for [defects](../../glossary/d.md#defect) or dimensions, and the CT system itself, and includes a resolution and a density-resolution method.
+- The ISO 15708 series (vocabulary; principles, equipment and samples; operation and interpretation; [qualification](../../glossary/q.md#qualification)) replaced the European EN 16016 series of 2011.
+- ISO 15708-4 qualifies both a CT test procedure, for [defects](../../glossary/d.md#defect) or dimensions, and the CT system itself, and includes a [resolution](../../glossary/r.md#resolution) and a density-resolution method.
 - ASTM subcommittee E07.01 has a set of CT guides, practices and test methods; the record holds their designations, titles and editions only.
 - China has a GB/T series of 2011–2018, adoptions of the 2017 ISO parts in 2021, and two military standards; no GB/T standard for dimensional CT was found.
 - A Chinese comparison found ISO 15708 to be one end-to-end process and the ASTM documents to be separate focused ones.

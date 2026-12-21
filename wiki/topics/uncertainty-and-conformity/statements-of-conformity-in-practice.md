@@ -2,7 +2,7 @@
 
 # Statements of conformity and guard bands in practice
 
-[Accreditation](../../glossary/a.md#accreditation) guidance turns the decision-rule framework into rules that a laboratory agrees with its customer and names in its report, with [guard bands](../../glossary/g.md#guard-band) set from the expanded uncertainty or from a target risk.
+[Accreditation](../../glossary/a.md#accreditation) guidance turns the decision-rule framework into rules that a laboratory agrees with its customer and names in its report, with [guard bands](../../glossary/g.md#guard-band) set from the expanded [uncertainty](../../glossary/u.md#uncertainty) or from a target risk.
 [Legal metrology](../../glossary/l.md#legal-metrology) and the GPS equipment standards apply the same ideas to a related question: does a measuring instrument meet its [maximum permissible error](../../glossary/m.md#maximum-permissible-error)?
 
 ## In brief
@@ -17,7 +17,7 @@
 
 ## ILAC-G8 and its successor
 
-- ILAC-G8:09/2019 guides laboratories in choosing and documenting decision rules for statements of conformity under ISO/IEC 17025:2017 [ILAC-G8](../../sources/d/decision-rules-statements-conformity_ilac_2019.md).
+- ILAC-G8:09/2019 guides laboratories in choosing and documenting decision rules for statements of [conformity](../../glossary/c.md#conformity) under ISO/IEC 17025:2017 [ILAC-G8](../../sources/d/decision-rules-statements-conformity_ilac_2019.md).
   - The rule must be agreed with the customer, documented with its level of risk, and named in the report.
   - It uses JCGM 106 for definitions and mathematics and replaces a 2009 guideline on reporting compliance.
 - Rules it describes:
@@ -82,7 +82,7 @@
   - The tester carries the test uncertainty, following the ISO 14253-1 principle.
   - CT verification standards follow it; see [How the CT acceptance test designs differ](../ct-standards-and-verification/ct-acceptance-test-designs-compared.md).
 - ISO 14978:2018 sets the concepts for GPS measuring equipment [ISO 14978:2018](../../sources/i/iso-14978-gps-measuring-equipment_iso_2018.md).
-  - Metrological characteristics include resolution, digital step, error of indication, and temperature-related and geometric characteristics.
+  - Metrological characteristics include [resolution](../../glossary/r.md#resolution), digital step, error of indication, and temperature-related and geometric characteristics.
   - MPEs are specified as functions: constant, proportional, or proportional with a maximum.
   - It sets calibration responsibilities of supplier and user, and has an annex on test uncertainty.
 - A planned German guideline notes that some GPS equipment standards (for example DIN EN ISO 13385-1:2020) state rules on test-value uncertainty rather than GUM uncertainty, which can change the conformity statement [Czaske 2023](../../sources/p/planned-dkd-guideline-decision-rules_czaske_2023.md).
@@ -91,7 +91,7 @@
 
 - UKAS LAB 48 and a EUROLAB leaflet for laboratories' customers were not read.
 - The content of the successor documents of other ILAC policies under Global ACI was not checked.
-- How non-binary statements map onto first article forms, which record only accept or reject, is not addressed; see [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
+- How non-binary statements map onto [first article](../../glossary/f.md#first-article) forms, which record only accept or reject, is not addressed; see [First article records and reports](../first-article-inspection/fai-records-and-reports.md).
 
 ## See also
 
@@ -126,9 +126,12 @@
 - [Acceptance and reverification test documents for CT](../ct-standards-and-verification/ct-acceptance-test-documents.md)
 - [Accreditation of CT laboratories](../ct-standards-and-verification/accreditation-of-ct-laboratories.md)
 - [Decision rules and the risk of wrong decisions](decision-rules-and-conformity-risk.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: G](../../glossary/g.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: N](../../glossary/n.md)
 - [Glossary: P](../../glossary/p.md)
+- [Glossary: S](../../glossary/s.md)
 - [Glossary: T](../../glossary/t.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)
 - [Machine-readable statements of conformity](../digital-quality-infrastructure/machine-readable-conformity-statements.md)

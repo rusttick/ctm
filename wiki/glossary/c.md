@@ -33,9 +33,13 @@ Main article: [Experimental uncertainty routes](../stages/experimental-uncertain
 *Also: calibrations; instrument calibration; wzorcowanie*
 
 A term with several senses in the record:
-- relating the indications of an instrument or the value of a standard to a reference, with a stated uncertainty (general definition); each calibration is a link of the traceability chain [ILAC-P10](../sources/p/policy-metrological-traceability_ilac_2020.md). Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
+- relating the indications of an instrument or the value of a standard to a reference, with a stated uncertainty (general definition); each calibration is a link of the traceability chain [ILAC-P10](../sources/p/policy-metrological-traceability_ilac_2020.md); the result is stated in a [calibration certificate](c.md#calibration-certificate), also in digital form ([digital calibration certificate](d.md#digital-calibration-certificate)). Main article: [Traceability and the calibration hierarchy](../topics/uncertainty-and-conformity/traceability-and-calibration-hierarchy.md)
 - finding the acquisition geometry of a CT scanner: see [geometry calibration](g.md#geometry-calibration);
-- calibrating a reference artefact, or correcting the voxel scale: see [reference object](r.md#reference-object) and [Scale correction (stage G)](../stages/G-scale-correction.md).
+- calibrating a reference artefact, or correcting the voxel scale: see [reference object](r.md#reference-object) and [Scale correction (stage G)](../stages/G-scale-correction.md); how artefacts are calibrated is on [How reference objects are calibrated](../topics/reference-objects/calibrating-reference-objects.md);
+- in "calibrated voxel size", the voxel size a CT data set is delivered with; which of several spacings that is remains an open question in the record: see [voxel size](v.md#voxel-size) and [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
 
 ### Calibration and measurement capability
 
@@ -168,7 +172,22 @@ Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.
 A registration method that, besides its result, can check whether the result is the global optimum, or bound its error.
 TEASER does this for registration from correspondences, given a bound on the noise of the correct ones; the check may fail when noise is large. [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
+
+### Certificate
+
+*Also: certificates*
+
+A term for several kinds of document in the record:
+- a laboratory's [calibration certificate](c.md#calibration-certificate), with results and their uncertainty; French practice sets it apart from a verification report, which states only whether an instrument conforms;
+- a supplier's [certificate of conformance](c.md#certificate-of-conformance), stating that delivered items meet the order;
+- a [material certificate](m.md#material-certificate) or [inspection certificate](i.md#inspection-certificate), with test results for a material or product;
+- machine-readable forms of these: the [digital calibration certificate](d.md#digital-calibration-certificate), the [digital certificate of conformity](d.md#digital-certificate-of-conformity) and the [digital reference material document](d.md#digital-reference-material-document);
+- in digital signatures, an [X.509 certificate](x.md#x509-certificate) that binds a public key to its holder.
+How certificates, reports such as the [test report](t.md#test-report) and [inspection report](i.md#inspection-report), and records are told apart differs between sectors and countries.
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [Records, reports and certificates](../topics/report-formats/inspection-records-reports-and-certificates.md)
 
 ### Certificate of conformance
 
@@ -214,7 +233,7 @@ A feature of a part that has a requirement, such as a dimension with a tolerance
 The first-article forms list each characteristic with its number, requirement and result. [IAQG 2020](../sources/a/as9102-forms_iaqg_2020.md)
 Key characteristics are those whose variation the aerospace standard EN 9103 requires to be managed, from assemblies down to materials. [EN 9103:2023](../sources/e/en-9103-key-characteristics-variation_asdstan_2023.md)
 
-Main article: [First article inspection](../topics/first-article-inspection/README.md)
+Main article: [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 
 ### Characteristic accountability
 
@@ -335,7 +354,7 @@ Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 A probabilistic point-set registration: the points of one set are the centres of a Gaussian mixture fitted to the other set, with an extra uniform term for outliers.
 It needs no explicit point pairs, and has rigid, affine and non-rigid forms. [Myronenko & Song 2010](../sources/c/coherent-point-drift-registration_myronenko_2010.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Cold shut
 
@@ -352,7 +371,7 @@ Main article: [Casting defects](../topics/defects-by-material-and-process/castin
 
 ISO modifiers that group several tolerance zones with fixed location or orientation to each other (CZ, CZR) or state that they apply together (SIM); SZ keeps zones separate. [ISO 5458:2018](../sources/i/iso-5458-pattern-combined-specification_iso_2018.md)
 
-Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
 ### Commercial off-the-shelf
 
@@ -486,14 +505,25 @@ Testing whether software implements a standard correctly, for example whether a 
 
 Main article: [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-inputs/pmi-conformance-testing.md)
 
+### Conformity
+
+A term with several senses in the record:
+- a statement of conformity: the outcome of a [decision rule](d.md#decision-rule) applied to a measured value and its tolerance: see [conformity assessment](c.md#conformity-assessment) and [Statements of conformity and guard bands in practice](../topics/uncertainty-and-conformity/statements-of-conformity-in-practice.md);
+- a manufacturer's declaration of conformity for a product, which Czech practice keeps apart from a laboratory's statement of conformity: see [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md);
+- an aviation authority's [conformity inspection](c.md#conformity-inspection) of an article against its approved design;
+- the conformance of software or a data model to a standard, checked by [conformance testing](c.md#conformance-testing).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+
 ### Conformity assessment
 
-*Also: conformity; conformance; statement of conformity; statements of conformity; conformity statement; Konformitätsaussage; déclaration de conformité; výrok o shodě; 符合性声明; 適合性の表明; 적합성 진술; stwierdzenie zgodności; dichiarazione di conformità*
+*Also: conformance; statement of conformity; statements of conformity; conformity statement; Konformitätsaussage; déclaration de conformité; výrok o shodě; 符合性声明; 適合性の表明; 적합성 진술; stwierdzenie zgodności; dichiarazione di conformità*
 
 Deciding whether an item meets its specified requirements, such as a tolerance, when the measurement has an uncertainty.
 JCGM 106 treats it with probability distributions for the measured quantity. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [Decision rules and the risk of wrong decisions](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 
 ### Conformity inspection
 
@@ -545,7 +575,7 @@ Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignm
 The probability that a nonconforming item is accepted. (general definition)
 JCGM 106 separates the specific risk for one item from the global risk over a population. [JCGM 106](../sources/u/uncertainty-conformity-assessment_jcgm_2012.md)
 
-Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+Main article: [Decision rules and the risk of wrong decisions](../topics/uncertainty-and-conformity/decision-rules-and-conformity-risk.md)
 
 ### Container format
 
@@ -581,7 +611,7 @@ Main article: [Build environments, package managers and containers](../topics/re
 A curve giving, for each detail size, the smallest contrast at which the detail can still be seen.
 For CT it is computed from the contrast discrimination function and the modulation transfer function; it underlies a numerical detail detection sensitivity. [Obaton et al. 2025](../sources/i/image-quality-ct-standardisation_obaton_2025.md)
 
-Main article: [Data quality and limits (stage P)](../stages/P-data-quality.md)
+Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 
 ### Contrast-to-noise ratio
 
@@ -626,11 +656,15 @@ Main article: [Fitting geometric elements](../stages/fitting-geometric-elements.
 A neural network made of learned image filters and trained on examples. (general definition)
 In this wiki such networks reduce artefacts, estimate scatter or act as a prior in reconstruction. [Pramanik et al. 2025](../sources/l/learned-iterative-reconstruction-industrial-cone-beam_pramanik_2025.md) [Iskender & Bresler 2021](../sources/s/scatter-correction-physics-inspired-deep-learning_iskender_2021.md)
 
+Main article: [Learned segmentation](../stages/learned-segmentation.md)
+
 ### Coordinate measuring machine
 
 *Also: CMM*
 
 A machine that measures the coordinates of points on a part, usually by touching it with a probe; CT results are often checked against CMM measurements (general definition).
+
+Main article: [Task-specific uncertainty in coordinate measurement](../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 
 ### Coordinate measuring system
 
@@ -698,7 +732,7 @@ Main article: [The measurand and verification of tolerances](../topics/toleranci
 A pairing of a point in one data set with the point it is taken to match in the other.
 ICP re-pairs points in every iteration; global methods often start from pairs proposed by feature descriptors, most of which may be wrong. [Rusinkiewicz & Levoy 2001](../sources/i/icp-variants-efficient_rusinkiewicz_2001.md) [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Covariance
 
@@ -716,7 +750,7 @@ Main article: [Uncertainty of a registration](../stages/registration-uncertainty
 The number by which a combined standard uncertainty is multiplied to give an expanded uncertainty; the GUM chooses it from the effective degrees of freedom. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 CT budgets in the record use k = 2. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 
 ### Coverage interval
 
@@ -725,7 +759,7 @@ Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and
 An interval that contains the value of a quantity with a stated probability. (general definition)
 D-SI can state uncertainty as a coverage interval with standard uncertainty, bounds and probability, and as hyper-ellipsoidal coverage regions for vectors. [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md)
 
-Main article: [Uncertainty in reports and result formats](../topics/report-formats/uncertainty-in-report-formats.md)
+Main article: [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
 
 ### Crack
 
@@ -820,6 +854,8 @@ Main article: [NDT standards for CT systems](../topics/ct-standards-and-verifica
 ### Cupping
 
 An image artefact in which a homogeneous object shows lower grey values towards its centre than near its edges (general definition).
+
+Main article: [Beam hardening: physics and artefacts](../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 
 ### Cut-off wavelength
 

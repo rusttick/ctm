@@ -8,8 +8,8 @@ Each group names the stage pages whose "Gaps and open questions" section gives t
 ## In brief
 
 - On the [projection](../glossary/p.md#projection) side, [detector lag](../glossary/d.md#detector-lag), [bad pixels](../glossary/b.md#bad-pixel), [drift](../glossary/t.md#thermal-drift) and [focal-spot](../glossary/f.md#focal-spot) movement are thinly covered, and no tomography source on [bitwise-reproducible](../glossary/b.md#bitwise-reproducibility) reconstruction was found.
-- On the volume side, almost no correction works from the volume alone with dimensional validation, and no source relates filters or [resampling](../glossary/i.md#interpolation) to the surface position.
-- No source turns a per-voxel spread into a [traceable](../glossary/m.md#metrological-traceability) uncertainty per surface point, or carries [segmentation](../glossary/s.md#segmentation) or registration uncertainty into dimensions.
+- On the volume side, almost no correction works from the volume alone with dimensional [validation](../glossary/v.md#validation), and no source relates filters or [resampling](../glossary/i.md#interpolation) to the surface position.
+- No source turns a per-voxel spread into a [traceable](../glossary/m.md#metrological-traceability) [uncertainty](../glossary/u.md#uncertainty) per surface point, or carries [segmentation](../glossary/s.md#segmentation) or registration uncertainty into dimensions.
 - Key evaluation algorithms (two-point and [statistical size](../glossary/t.md#two-point-size), [runout](../glossary/r.md#runout), the ISO default filter) have no source; [minimum zone](../glossary/m.md#minimum-zone) and free-form profile have sources but no open code.
 - Most [defect](../glossary/d.md#defect) types other than [porosity](../glossary/p.md#porosity) have no CT method source, and no source gives the size uncertainty of a pore.
 - No source carries one uncertainty from the projections to the result, or maps results between record formats.
@@ -70,7 +70,7 @@ Each group names the stage pages whose "Gaps and open questions" section gives t
 ## Results data model
 
 - [stage S (results data model)](../stages/S-results-data-model.md): mapping between QIF results, certificate and [D-SI](../glossary/d.md#d-si) values, and [DICOM](../glossary/d.md#dicom) reports; signing and archiving CT volumes or projections; lossy-compression error bounds for measurement data.
-- Which certificate type carries a first article report; how to compare pipeline results with the system's own results ([D5 (results from the system software)](../data-levels/D5-system-results.md)) when the system's processing is unknown.
+- Which certificate type carries a [first article](../glossary/f.md#first-article) report; how to compare pipeline results with the system's own results ([D5 (results from the system software)](../data-levels/D5-system-results.md)) when the system's processing is unknown.
 - Detail: [Results data model (stage S)](../stages/S-results-data-model.md), [Formats for result records](../stages/result-record-formats.md), [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md), [Results data model and records](results-and-records.md).
 
 ## See also

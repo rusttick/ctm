@@ -12,7 +12,7 @@ Previous: [stage D (reconstruction)](D-reconstruction.md) · Next: [stage F (noi
 - Very few methods found work from a finished volume alone. Most need the projections, or the projections plus a first reconstruction that is [reprojected](../glossary/f.md#forward-projection).
 - [Beam hardening](../glossary/b.md#beam-hardening) corrections segment a first reconstruction into materials, simulate the error and remove it. One variant works in the [image domain](../glossary/i.md#image-domain) if a [spectrum](../glossary/x.md#x-ray-spectrum) and material values are given.
 - [Metal artefact reduction](../glossary/m.md#metal-artefact-reduction) for industrial parts fills the [metal trace](../glossary/m.md#metal-trace) in each projection by [interpolation](../glossary/i.md#interpolation); a learned medical method extracts the artefact from the image alone.
-- [Ring](../glossary/r.md#ring-artefact) removal on the volume works in polar coordinates and risks a loss of resolution; projection-side ring methods are on [Flat fields and ring correction](flat-field-and-ring-correction.md).
+- [Ring](../glossary/r.md#ring-artefact) removal on the volume works in polar coordinates and risks a loss of [resolution](../glossary/r.md#resolution); projection-side ring methods are on [Flat fields and ring correction](flat-field-and-ring-correction.md).
 - [Cone-beam artefacts](../glossary/c.md#cone-beam-artefact) of a circular scan were reduced inside an [iterative reconstruction](../glossary/i.md#iterative-reconstruction) that models them.
 - No source attaches an [uncertainty](../glossary/m.md#measurement-uncertainty) to a correction, and hardly any validates a volume-only correction on industrial parts against dimensional reference values.
 - No open code is confirmed for volume-only use.
@@ -59,7 +59,7 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 
 ### Rings on the volume
 
-- A review groups ring removal as hardware, [flat-field correction](../glossary/f.md#flat-field-correction), sinogram filtering, polar-coordinate post-processing and dual-domain methods [Zhu et al. 2024](../sources/d/dual-domain-regularization-ring-artifact-ct_zhu_2024.md).
+- A review groups ring removal as hardware, [flat-field correction](../glossary/f.md#flat-field-correction), sinogram [filtering](../glossary/f.md#filtering), polar-coordinate post-processing and dual-domain methods [Zhu et al. 2024](../sources/d/dual-domain-regularization-ring-artifact-ct_zhu_2024.md).
   It states that [polar-coordinate ring removal](../glossary/p.md#polar-coordinate-ring-removal) risks degrading [spatial resolution](../glossary/s.md#spatial-resolution).
 - Polar smoothing (Gaussian, [wavelet-FFT](../glossary/w.md#wavelet-fft-stripe-removal), [total variation](../glossary/t.md#total-variation)) served as a comparison for projection-side methods
   [Wedekind et al. 2023](../sources/r/ring-artifact-correction-feature-sensitive_wedekind_2022.md) [Selim et al. 2022](../sources/s/sparsity-ring-artifact-elimination-ct_selim_2022.md); see [Flat fields and ring correction](flat-field-and-ring-correction.md).
@@ -98,7 +98,7 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 
 ## Uncertainty
 
-- No source attaches an uncertainty to a correction step. Which uncertainty belongs to a learned correction is an open question; see [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
+- No source attaches an [uncertainty](../glossary/u.md#uncertainty) to a correction step. Which uncertainty belongs to a learned correction is an open question; see [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
 - What the stage passes on: with no or over-corrected beam-hardening correction, the [edge offset](../glossary/e.md#edge-offset) of features flips or grows [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md).
 - Dimensional offsets after correction are quantified only in simulation and on phantoms [Cao 2019](../sources/b/beam-hardening-correction-algorithms-industrial-ct-thesis_cao_2019.md) [Reiter et al. 2019](../sources/b/beam-hardening-multi-material-reference_reiter_2018.md).
 - Where the chain breaks: studies on how corrections and filters move the surface position were walled and not read.

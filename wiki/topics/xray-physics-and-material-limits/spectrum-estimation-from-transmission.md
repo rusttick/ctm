@@ -61,7 +61,7 @@ It can be computed from tube and filter settings, fitted to transmission measure
 
 - A simulation followed a step-wedge spectrum estimation with titanium sheets to a beam-hardening correction of an acrylic cylinder [Deshmukh 2025](../../sources/b/beam-hardening-correction-accuracies_deshmukh_2025.md).
 - To keep the corrected reconstruction within ±2.5 %, the spectrum error had to stay below about 5 %. That required, one error source at a time:
-  - transmission-fraction uncertainty better than about ±0.8×10⁻³;
+  - transmission-fraction [uncertainty](../../glossary/u.md#uncertainty) better than about ±0.8×10⁻³;
   - sheet-thickness uncertainty better than about ±1 µm.
 - Combined errors would tighten these limits; [scatter](../../glossary/s.md#scatter) was left out.
 - The step-wedge procedure follows earlier work by Lifton and co-authors, whose thesis on scatter and beam hardening could not be read [Lifton 2015](../../sources/s/scatter-beam-hardening-ct-metrology_lifton_2015.md).

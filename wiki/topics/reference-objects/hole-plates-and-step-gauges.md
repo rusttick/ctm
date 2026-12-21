@@ -20,7 +20,7 @@ Because X-rays must pass through the body of the artefact, they test length meas
 
 - PTB used an aluminium plate of 48 × 48 × 8 mm and a steel plate of 6 × 6 × 1 mm, each with 28 drilled holes [Villarraga-Gómez & Smith 2017](../../sources/m/magnification-dependent-mpe-ct_villarragagomez_2017.md).
   - Each gives 165 characteristics: 62 lengths between centres, 47 lengths between walls, 28 diameters and 28 roundness values.
-  - Features are taken at the mid-plane, where each hole cuts a reference circle; tactile reference values had about 1 µm uncertainty.
+  - Features are taken at the mid-plane, where each hole cuts a reference circle; tactile reference values had about 1 µm [uncertainty](../../glossary/u.md#uncertainty).
 - PTB slides show a hole plate with four primitive directions and a newer asymmetric design of 28 holes that measures 7 lengths in one set-up [Bartscher et al. 2013](../../sources/c/ct-coordinate-metrology-ptb-overview_bartscher_2013.md).
 - A Padova review names a symmetric 7 × 7 design and an asymmetric seven-direction design [Heřmánek 2017](../../sources/r/reference-standards-traceable-xct_hermanek_2017.md).
 - NPL made an aluminium plate of 48 × 48 × 8 mm with holes of 2 mm nominal radius after the PTB design [Corcoran et al. 2016](../../sources/x/xct-performance-observations-holeplate_corcoran_2016.md).
@@ -118,6 +118,7 @@ PTB slides give hole-plate sizes for aluminium at low magnification [Bartscher e
 - [Design criteria and the choice of artefact](artefact-design-and-choice.md)
 - [Families of reference objects](reference-object-families.md)
 - [Glossary: C](../../glossary/c.md)
+- [Glossary: H](../../glossary/h.md)
 - [Glossary: S](../../glossary/s.md)
 - [Good-practice certificates and the refType vocabulary](../digital-quality-infrastructure/good-practice-certificates-and-reftypes.md)
 - [Key comparisons of plate and step-gauge artefacts](artefact-key-comparisons.md)

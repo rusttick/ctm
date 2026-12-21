@@ -2,7 +2,7 @@
 
 # Per-cavity, per-tool and per-site practice
 
-A part made in a multi-cavity mould, on several lines, on several machines or at several sites is in effect made by several processes, and first article rules say how many of each must be checked.
+A part made in a multi-cavity mould, on several lines, on several machines or at several sites is in effect made by several processes, and [first article](../../glossary/f.md#first-article) rules say how many of each must be checked.
 This page collects those rules and the sample sizes the sources state.
 
 ## In brief
@@ -11,7 +11,7 @@ This page collects those rules and the sample sizes the sources state.
 - Automotive rules ask for one piece from every [cavity](../../glossary/c.md#cavity), mould, pattern, die, cell and line, each identified.
 - Moving production to another site triggers a new FAI or inspection in most regimes; one procurement clause ties the first article and production to the same facility.
 - New tools, rebuilt tools and NC programs are proven by FAI before production use.
-- Additive-manufacturing validation covers placement in the build volume and differences between machines.
+- Additive-manufacturing [validation](../../glossary/v.md#validation) covers placement in the build volume and differences between machines.
 - Stated sample sizes range from one piece per cavity to 300-part runs and 50-part capability studies.
 
 ## Per part number and assembly level
@@ -55,7 +55,7 @@ This page collects those rules and the sample sizes the sources state.
 
 - US guidance for additively made medical devices asks for validation across all parts within a build, between builds and between machines [FDA AM guidance (2017)](../../sources/a/am-medical-devices-technical-considerations_fda_2017.md):
   - machines of the same model with identical parameters can still differ;
-  - operational qualification should challenge placement in the build volume (orientation, spacing, packing density, edge or centre) to set placement limits;
+  - operational [qualification](../../glossary/q.md#qualification) should challenge placement in the build volume (orientation, spacing, packing density, edge or centre) to set placement limits;
   - the rules for rejecting one part or the whole build are set before testing;
   - moving a machine is a revalidation trigger.
 - A defence framework notes part-to-part variation between machines with identical parameters and feedstock [Živković et al. 2026](../../sources/a/am-quality-assurance-framework-defence_zivkovic_2026.md).
@@ -65,7 +65,7 @@ This page collects those rules and the sample sizes the sources state.
 - US procurement can require the first article and production at the same facility [FAR Subpart 9.3](../../sources/f/far-subpart-9-3-first-article_gsa_2026.md).
 - Defence spare parts: the report confirms that production will use the same process and facilities; approved units stay at the production facility until all production is accepted [DLAD Subpart 9.3](../../sources/d/dlad-subpart-9-3-first-article_dla_2024.md).
 - Change of location is a trigger in aerospace [SJAC 9102C draft](../../sources/s/sjac-9102c-public-comment-draft_sjac_2023.md), a new site in Russian civil aviation [Blagikh 2017](../../sources/f/fai-procedure-civil-aviation_blagikh_2017.md), and transfer to another factory in Chinese military practice [NUAA 2018](../../sources/f/first-article-qualification-procedure_nuaa_2018.md).
-- The civil-aviation authority may inspect conformity again when a manufacturer relocates [FAA Order 8120.22B](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md).
+- The civil-aviation authority may inspect [conformity](../../glossary/c.md#conformity) again when a manufacturer relocates [FAA Order 8120.22B](../../sources/p/production-approval-procedures-8120-22b_faa_2025.md).
 - Relocation made up 0.33 % of submissions at one automotive buyer in the period observed [Bartík 2021](../../sources/p/ppap-process-improvement-automotive_bartik_2021.md).
 - In semiconductor fabs, [copy exactly](../../glossary/c.md#copy-exactly) freezes the process when it is transferred and ramped up, as a policy that delays changes [Terwiesch & Xu 2004](../../sources/c/copy-exactly-ramp-up-strategy_terwiesch_2004.md). Only the abstract was read.
 
@@ -79,7 +79,7 @@ This page collects those rules and the sample sizes the sources state.
   - three performance lots of 163 parts with 13 sampled per lot (AQL 1 %, lot size 151–280; one reject rejects the lot);
   - acceptance at Cpk and Ppk above 1.33.
 - A defence thesis proposes Ppk at least 1.33 for low-rate initial production and Cpk at least 1.67 for full-rate production [Ireland 2017](../../sources/a/alternative-ppap-weapon-systems-readiness_ireland_2017.md).
-- Nuclear dedication samples per recognised standards, with a documented basis such as homogeneity, complexity, [lot](../../glossary/l.md#lot) or batch, and heat traceability [NRC IP 43004](../../sources/i/ip-43004-commercial-grade-dedication_nrc_2023.md).
+- Nuclear dedication samples per recognised standards, with a documented basis such as homogeneity, complexity, [lot](../../glossary/l.md#lot) or batch, and heat [traceability](../../glossary/t.md#traceability) [NRC IP 43004](../../sources/i/ip-43004-commercial-grade-dedication_nrc_2023.md).
 - The castings column does not specify a number of samples [Charbauski 2020](../../sources/c/casting-sampling-process_charbauski_2020.md).
 
 ## Gaps and open questions

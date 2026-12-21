@@ -2,7 +2,7 @@
 
 # Results data model (stage S)
 
-A result record is what a CT measurement leaves behind: each measured value with its unit and uncertainty, the decision whether the part conforms, and enough about how the value was made to trust it and repeat it.
+A result record is what a CT measurement leaves behind: each measured value with its unit and [uncertainty](../glossary/u.md#uncertainty), the decision whether the part conforms, and enough about how the value was made to trust it and repeat it.
 This stage asks what such a record must hold, which existing formats could carry it, and how it can be protected against later change.
 
 Previous: [stage R (calibration and verification workflows)](R-calibration-and-verification.md) · Next: none (last stage) · Works on: every data level, [D0 (raw projections)](../data-levels/D0-raw-projections.md) to [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md), and results computed by the system ([D5 (results from the system software)](../data-levels/D5-system-results.md)); the record is the same at every level, but the entry level decides what it can point back to
@@ -12,7 +12,7 @@ Previous: [stage R (calibration and verification workflows)](R-calibration-and-v
 - For a [traceable](../glossary/m.md#metrological-traceability) result, each calibration link must state the measured property, the measuring system, a result with documented uncertainty, and the references used.
 - [Machine-readable](../glossary/m.md#machine-readable) formats cover parts of a record: [QIF](../glossary/q.md#qif) for dimensional results, a [DICOM structured report](../glossary/d.md#dicom-structured-report) for image-based measurements, and the [digital calibration certificate](../glossary/d.md#digital-calibration-certificate) with [D-SI](../glossary/d.md#d-si) for calibration data.
 - Uncertainty is optional in QIF results and has no [coverage factor](../glossary/c.md#coverage-factor) there; no source maps results from one format to another.
-- Conformity is recorded as pass or fail and finer states; one certificate guide keeps tolerance limits and [acceptance limits](../glossary/a.md#acceptance-limit) apart.
+- [Conformity](../glossary/c.md#conformity) is recorded as pass or fail and finer states; one certificate guide keeps tolerance limits and [acceptance limits](../glossary/a.md#acceptance-limit) apart.
 - [Provenance](../glossary/p.md#provenance) and [tamper evidence](../glossary/t.md#tamper-evidence) methods exist (signatures inside files, [hash chains](../glossary/h.md#hash-chain), [Merkle tree](../glossary/m.md#merkle-tree) logs, ledgers), but none is specific to CT, and none prevents tampering outright.
 - No source signs or archives CT volumes or [projections](../glossary/p.md#projection); no open code writes QIF results for CT.
 
@@ -23,7 +23,7 @@ Previous: [stage R (calibration and verification workflows)](R-calibration-and-v
 - [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md): the record points to the delivered volume and to one's own processing from there.
 - [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md): as D2. No source describes how the system's post-processing is recorded, or treats it as an uncertainty contributor.
 - [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md): the record can point only to the system's [mesh](../glossary/t.md#triangle-mesh) or [point cloud](../glossary/p.md#point-cloud), not to [grey values](../glossary/g.md#grey-value).
-- [D5 (results from the system software)](../data-levels/D5-system-results.md): no stage runs on the system's own results; they serve only as a comparison during validation.
+- [D5 (results from the system software)](../data-levels/D5-system-results.md): no stage runs on the system's own results; they serve only as a comparison during [validation](../glossary/v.md#validation).
   - Comparison practice comes from [interlaboratory comparisons](../glossary/i.md#interlaboratory-comparison) [Carmignato et al. 2011](../sources/f/first-intercomparison-ct-dimensional_carmignato_2011.md) [Obaton et al. 2023](../sources/x/xct-comparison-campaign-aluminium_obaton_2023.md).
   - Records of this kind appear in two sources: an image-based measurement report and a ledger of inspection results [Bridge et al. 2022](../sources/h/highdicom-python-library-dicom-annotations_bridge_2021.md) [Hafez et al. 2026](../sources/b/bladechain-engine-blade-inspection-traceability_hafez_2026.md).
   - No source describes how to compare a pipeline's results with the system's when the system's processing is unknown.
@@ -35,7 +35,7 @@ The stage map names four parts: value, uncertainty, [conformity](../glossary/c.m
 ### Value, unit and uncertainty
 
 - A NIST policy lists what each link of a calibration chain needs: the measured property, a description of the system or standard, a result with documented uncertainty, the references used at its last calibration, and assurance programmes [Possolo et al. 2021b](../sources/m/metrological-traceability-faq-nist-policy_possolo_2021.md).
-  - The provider of a result is responsible for its traceability, and traceability alone does not make a result fit for purpose.
+  - The provider of a result is responsible for its [traceability](../glossary/t.md#traceability), and traceability alone does not make a result fit for purpose.
 - In QIF results, a measured number may carry a combined uncertainty and a mean error; both are optional [Ríos et al. 2020](../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md) [Dimensional Metrology Standards Consortium 2018b](../sources/q/qif3-results-statistics-schema_dmsc_2018.md).
 - [STEP](../glossary/s.md#step)'s measure schemas carry value and uncertainty qualifiers based on the [GUM](../glossary/g.md#guide-to-the-expression-of-uncertainty-in-measurement) [Ríos et al. 2020](../sources/u/uncertainty-representation-data-transfer-standards_rios_2020.md).
 - D-SI states an [expanded uncertainty](../glossary/s.md#standard-uncertainty) with coverage factor, probability and distribution, or a [coverage interval](../glossary/c.md#coverage-interval); lists of values can carry a [covariance](../glossary/c.md#covariance) matrix [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
@@ -100,7 +100,7 @@ Details are on [Provenance and integrity of result records](result-record-proven
   - QIF leaves uncertainty optional and states no coverage factor [Dimensional Metrology Standards Consortium 2018b](../sources/q/qif3-results-statistics-schema_dmsc_2018.md).
   - The American reporting standard does not address uncertainty or significant digits [ASME Y14.45](../sources/a/asme-y14-45-measurement-data-reporting_asme_2021.md).
   - The machining submodel has no uncertainty element per result in the text read [IDTA 02049](../sources/i/idta-02049-quality-control-machining_idta_2025.md).
-  - D-SI, as used then, did not keep numeric resolution such as trailing zeros [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
+  - D-SI, as used then, did not keep numeric [resolution](../glossary/r.md#resolution) such as trailing zeros [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
   - How uncertainty is stated in first-article records is an open question.
 
 ## Gaps and open questions

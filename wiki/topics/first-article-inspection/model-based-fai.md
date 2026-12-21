@@ -9,7 +9,7 @@ US defence is piloting first-article data delivered as structured model data ins
 
 - The aerospace FAI standard requires characteristics in the [digital product definition](../../glossary/d.md#digital-product-definition) to be extracted when the 2D drawing does not show them all.
 - Characteristics are located by drawing zone on a sheet or by coordinates in a 3D model.
-- A US defence working group chose first article inspection as the pilot for model-based quality data, with a model profile, a [QIF](../../glossary/q.md#qif) mapping and form-compliant outputs.
+- A US defence working group chose [first article](../../glossary/f.md#first-article) inspection as the pilot for model-based quality data, with a model profile, a [QIF](../../glossary/q.md#qif) mapping and form-compliant outputs.
 - A study at two suppliers found first-article effort about the same in drawing-based and [model-based](../../glossary/m.md#model-based-definition) flows.
 - A 2010 workshop noted that the first article report is not part of a [technical data package](../../glossary/t.md#technical-data-package), and that missing process data hinders it downstream.
 - Supplier instructions say what CMM reports for model-defined parts must show.
@@ -53,7 +53,7 @@ US defence is piloting first-article data delivered as structured model data ins
 - A 2010 government–industry workshop on technical data packages in a [model-based enterprise](../../glossary/m.md#model-based-enterprise) listed issues by life-cycle phase [Frechette et al. 2011](../../sources/m/mbe-tdp-requirements_frechette_2011.md):
   - lack of visibility into equipment and process characterisation keeps downstream users, such as FAI, from getting a complete data set;
   - the first article [inspection report](../../glossary/i.md#inspection-report) is not required as part of a technical data package;
-  - one remark notes validation reviews of technical data made without first-article manufacture.
+  - one remark notes [validation](../../glossary/v.md#validation) reviews of technical data made without first-article manufacture.
 
 ## Gaps and open questions
 
@@ -95,7 +95,6 @@ US defence is piloting first-article data delivered as structured model data ins
 - [First article inspection](README.md)
 - [First article records and reports](fai-records-and-reports.md)
 - [Glossary: D](../../glossary/d.md)
-- [Glossary: M](../../glossary/m.md)
 - [Glossary: T](../../glossary/t.md)
 - [Model-based definition: concept and evidence](../cad-and-pmi-inputs/mbd-concept-and-adoption.md)
 - [QIF on the input side](../cad-and-pmi-inputs/qif-product-definition-and-plans.md)

@@ -20,8 +20,8 @@ The word "raw" is used for more than one of them, and each format family can car
 - A Chinese paper, written from a debate while national radiography standards were drafted, argues differently [Sun 2014](../../sources/r/raw-image-data-digital-radiography_sun_2014.md):
   - the original image is the first image after detector calibration (offset or dark, gain or flat, and bad-pixel correction);
   - it is neither the uncorrected converter output nor the offset or gain images themselves;
-  - it should be stored at full resolution and [bit depth](../../glossary/b.md#bit-depth), with only detector calibration before storage;
-  - display processing (windowing, contrast, filtering, magnification) must not overwrite it; the methods and parameters used in evaluation are recorded instead of processed images.
+  - it should be stored at full [resolution](../../glossary/r.md#resolution) and [bit depth](../../glossary/b.md#bit-depth), with only detector calibration before storage;
+  - display processing (windowing, contrast, [filtering](../../glossary/f.md#filtering), magnification) must not overwrite it; the methods and parameters used in evaluation are recorded instead of processed images.
 - In DICOM, stored pixel values and values after [rescaling](../../glossary/r.md#rescale-slope-and-intercept) differ; one pipeline keeps the stored values and labels the rescaled ones "nominal" [Song 2026](../../sources/h/heritage-ct-dicom-pipeline_song_2026.md).
 - The CTSimU scan description has a flag for whether the projections were already corrected, and counts of dark and flat images [CTSimU scenario format](../../sources/c/ctsimu-scenario-file-format_bam_2023.md).
 - The NeXus detector class can state whether flat-field, pixel-mask and other corrections were already applied [NeXus base classes](../../sources/n/nexus-base-classes_niac_2026.md).

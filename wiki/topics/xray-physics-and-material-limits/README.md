@@ -40,12 +40,12 @@ These pages explain that physics for newcomers and collect what the research hol
 - [stage B (projection correction)](../../stages/B-projection-correction.md) — detector noise, glare, lag, scatter and the effective spectrum enter [projection](../../glossary/p.md#projection) correction.
 - [stage C (geometry calibration)](../../stages/C-geometry-calibration.md) — focal-spot drift and [thermal drift](../../glossary/t.md#thermal-drift) move the geometry during a scan.
 - [stage E (volume artefact correction)](../../stages/E-volume-artefact-correction.md) — beam hardening, scatter and metal effects are what volume artefact correction removes.
-- [stage F (noise and resolution)](../../stages/F-noise-and-resolution.md) — noise statistics, focal-spot blur and detector blur set noise and resolution.
+- [stage F (noise and resolution)](../../stages/F-noise-and-resolution.md) — noise statistics, focal-spot blur and detector blur set noise and [resolution](../../glossary/r.md#resolution).
 - [stage I (surface determination)](../../stages/I-surface-determination.md) — beam hardening and phase-contrast fringes shift the edges that [surface determination](../../glossary/s.md#surface-determination) finds.
 - [stage J (segmentation)](../../stages/J-segmentation.md) — material discrimination by energy limits what [segmentation](../../glossary/s.md#segmentation) by material can do.
 - [stage O (defects, voids and fill)](../../stages/O-defects-voids-fill.md) — scatter and starvation change the detectability of [defects](../../glossary/d.md#defect).
 - [stage P (data quality and limits)](../../stages/P-data-quality.md) — starvation, scatter and glare are the physical limits that data-quality indicators must flag.
-- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — the physical effects are contributors to uncertainty, isolated in simulation.
+- [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — the physical effects are contributors to [uncertainty](../../glossary/u.md#uncertainty), isolated in simulation.
 
 ## Open questions across the subject
 

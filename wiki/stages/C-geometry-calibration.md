@@ -12,7 +12,7 @@ Previous: [stage B (projection correction)](B-projection-correction.md) · Next:
 - [Geometry calibration](../glossary/g.md#geometry-calibration) estimates distances, offsets and [tilts](../glossary/d.md#detector-tilt), either as a few parameters for a circular scan or as a full geometry per [projection](../glossary/p.md#projection).
 - Most methods image a [phantom](../glossary/p.md#phantom) of beads or balls; others fit a known object, sharpen the image, or use recorded detector motion.
 - A projection-based calibration cannot fix the global scale of the volume without outside knowledge; scale is [stage G (scale correction)](G-scale-correction.md).
-- Geometry errors are carried into uncertainty by two model-based routes: a cheap edge-displacement model and [Monte Carlo reconstruction](../glossary/m.md#monte-carlo-reconstruction).
+- Geometry errors are carried into [uncertainty](../glossary/u.md#uncertainty) by two model-based routes: a cheap edge-displacement model and [Monte Carlo reconstruction](../glossary/m.md#monte-carlo-reconstruction).
 - Open code covers centre-of-rotation finding and geometry description, not phantom-based [cone beam](../glossary/c.md#cone-beam) calibration.
 
 ## What is possible at each data level

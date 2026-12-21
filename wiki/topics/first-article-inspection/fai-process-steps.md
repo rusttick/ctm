@@ -2,14 +2,14 @@
 
 # Steps of a first article inspection
 
-A [first article inspection](../../glossary/f.md#first-article-inspection) runs from a plan, through making the first article under series conditions and evaluating it, to closing any nonconformances and an approval decision.
+A [first article inspection](../../glossary/f.md#first-article-inspection) runs from a plan, through making the [first article](../../glossary/f.md#first-article) under series conditions and evaluating it, to closing any nonconformances and an approval decision.
 The sequence is much the same across sectors; who reviews, who witnesses and what gate follows differ.
 
 ## In brief
 
 - Planning names the responsible functions, the evidence for each characteristic, the measuring equipment and the customer's review points.
 - Several sectors hold a readiness review before the first production article is made.
-- The first article comes from the [first production run](../../glossary/f.md#first-production-run) under series conditions, not from a prototype or qualification unit.
+- The first article comes from the [first production run](../../glossary/f.md#first-production-run) under series conditions, not from a prototype or [qualification](../../glossary/q.md#qualification) unit.
 - Evaluation checks documents, certificates, sources, tooling, coverage of every characteristic, and part marking.
 - [Nonconformances](../../glossary/n.md#nonconformance) are recorded and corrected, then followed by a partial or full re-inspection; the FAI stays open until they are closed.
 - The customer may re-measure or try to reproduce the measurements before approving.
@@ -24,7 +24,7 @@ The sequence is much the same across sectors; who reviews, who witnesses and wha
   - the objective evidence for each characteristic (ballooned documents, certificates, reports, plans);
   - approved [special processes](../../glossary/s.md#special-process), laboratories and sources;
   - [key characteristics](../../glossary/c.md#characteristic) and critical items;
-  - measuring equipment of suitable resolution and accuracy, with part-specific gauges and tooling identified and traceable;
+  - measuring equipment of suitable [resolution](../../glossary/r.md#resolution) and accuracy, with part-specific gauges and tooling identified and traceable;
   - the customer's FAI review points and the events that call for a new FAI.
 - A paper on the Rev B forms gives the same planning points [Rusu et al. 2019](../../sources/f/fai-in-production-activity_rusu_2019.md).
 - A defence prime's pre-planning checklist adds [Lockheed Martin Missiles and Fire Control 2026](../../sources/m/mfc-quality-fai-guidebook_lockheed_2024.md):
@@ -33,7 +33,7 @@ The sequence is much the same across sectors; who reviews, who witnesses and wha
   - certificates for every parts-list item, 100 % of drawing characteristics, notes and embedded specifications;
   - approved special processors, flow-down to sub-tiers, and change control of the baseline process.
 - The aerospace standard for variation management of key characteristics has seven stages, including trial parts and [measurement system analysis](../../glossary/m.md#measurement-system-analysis); only its contents and scope were read [EN 9103:2023](../../sources/e/en-9103-key-characteristics-variation_asdstan_2023.md).
-- An automotive case structures dimensional validation in eight steps, from picking critical dimensions on the drawing to gauges, fixtures, an inspection standard and a gauge study [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md).
+- An automotive case structures dimensional [validation](../../glossary/v.md#validation) in eight steps, from picking critical dimensions on the drawing to gauges, fixtures, an inspection standard and a gauge study [Alvarado Retana et al. 2026](../../sources/a/apqp-dimensional-validation-busbar_alvarado_2026.md).
 - A space thesis selects the part numbers that need an expanded approval package, including FAI, by a quality readiness level per part number [Rosa 2025](../../sources/q/qradle-quality-readiness-ppap-e_rosa_2025.md).
 - Chinese military practice draws up an FAI list covering at least critical parts, important parts and parts made with key processes [NUAA 2018](../../sources/f/first-article-qualification-procedure_nuaa_2018.md).
   - Process plans, tracking cards and the part itself carry a "first piece" stamp.
@@ -43,7 +43,7 @@ The sequence is much the same across sectors; who reviews, who witnesses and wha
 - European space rules require a [manufacturing readiness review](../../glossary/p.md#production-readiness-review) before the qualification model and before the first flight-standard product of each batch [ECSS-Q-ST-20C](../../sources/e/ecss-q-st-20c-rev2-quality-assurance_ecss_2018.md).
   - It reviews differences from the qualification model, documentation, process verification, risks, calibrated measuring equipment, cleanliness, temperature and humidity.
 - NASA's production readiness review criteria include critical process controls, [government mandatory inspection points](../../glossary/m.md#mandatory-inspection-point) with schedules, and an agreed [acceptance data package](../../glossary/e.md#end-item-data-package) [NPR 8735.2C](../../sources/h/hardware-qa-program-requirements-npr-8735-2c_nasa_2021.md).
-  - Success means sufficient controls against latent [defects](../../glossary/d.md#defect), data systems that capture the conditions of the run, and traceability to material lots and process conditions.
+  - Success means sufficient controls against latent [defects](../../glossary/d.md#defect), data systems that capture the conditions of the run, and [traceability](../../glossary/t.md#traceability) to material lots and process conditions.
 - NASA's additive-manufacturing standard has a readiness review before the first deliverable part [NASA-STD-6030](../../sources/n/nasa-std-6030-am-requirements-spaceflight_nasa_2021.md).
 - A thesis compares US defence readiness reviews and readiness levels with automotive approval [Ireland 2017](../../sources/a/alternative-ppap-weapon-systems-readiness_ireland_2017.md).
   - It states that the defence customer accepts supply-chain parts mainly through functional qualification, adding FAI case by case through contract terms.
@@ -151,6 +151,7 @@ The sequence is much the same across sectors; who reviews, who witnesses and wha
 - [Glossary: N](../../glossary/n.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
+- [Glossary: T](../../glossary/t.md)
 - [National first article regimes](fai-national-regimes.md)
 - [What first article inspection is](fai-definition-and-scope.md)
 <!-- referenced-by:end -->

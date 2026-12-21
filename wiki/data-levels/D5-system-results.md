@@ -23,7 +23,7 @@ Previous: [D4 (surface mesh or point cloud)](D4-surface-mesh.md) · Next: none (
 ## What it has lost
 
 Compared with a surface [mesh](../glossary/t.md#triangle-mesh) or [point cloud](../glossary/p.md#point-cloud) ([D4 (surface mesh or point cloud)](D4-surface-mesh.md)), D5 has lost the measured geometry itself: only the numbers the system chose to report remain.
-The stage map therefore treats D5 as usable only for comparison during validation.
+The stage map therefore treats D5 as usable only for comparison during [validation](../glossary/v.md#validation).
 
 ## Pipeline from D5
 

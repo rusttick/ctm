@@ -7,11 +7,11 @@ This stage measures both and reduces them by [denoising](../glossary/d.md#denois
 
 Previous: [stage E (volume artefact correction)](E-volume-artefact-correction.md) · Next: [stage G (scale correction)](G-scale-correction.md) · Works on: [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md), [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md) (as the stage map tags it); some methods need [D0 (raw projections)](../data-levels/D0-raw-projections.md) or [D1 (corrected projections)](../data-levels/D1-corrected-projections.md)
 
-"Filtering" here means denoising the volume. The reconstruction filter belongs to [stage D (reconstruction)](D-reconstruction.md), point-cloud outlier removal to [stage K (surface representation)](K-surface-representation.md) and ISO 16610 surface filters to [stage N (dimensional evaluation)](N-dimensional-evaluation.md).
+"[Filtering](../glossary/f.md#filtering)" here means denoising the volume. The reconstruction filter belongs to [stage D (reconstruction)](D-reconstruction.md), point-cloud outlier removal to [stage K (surface representation)](K-surface-representation.md) and ISO 16610 surface filters to [stage N (dimensional evaluation)](N-dimensional-evaluation.md).
 
 ## In brief
 
-- Resolution is measured as a [modulation transfer function](../glossary/m.md#modulation-transfer-function) (MTF) from an edge in a slice, from an ordinary image under a Gaussian blur assumption, or on surface data as [structural resolution](../glossary/s.md#structural-resolution).
+- [Resolution](../glossary/r.md#resolution) is measured as a [modulation transfer function](../glossary/m.md#modulation-transfer-function) (MTF) from an edge in a slice, from an ordinary image under a Gaussian blur assumption, or on surface data as [structural resolution](../glossary/s.md#structural-resolution).
 - In one study resolution was lower at the edge of the scan field than on the [rotation axis](../glossary/c.md#centre-of-rotation).
 - Noise is measured as a [noise power spectrum](../glossary/n.md#noise-power-spectrum) from two repeat scans.
 - Denoising ranges from classical filters ([total variation](../glossary/t.md#total-variation), [non-local means](../glossary/n.md#non-local-means), [bilateral](../glossary/b.md#bilateral-filter), [median](../glossary/m.md#median-filter)) to networks.
@@ -93,7 +93,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 
 ## Uncertainty
 
-- No source attaches an [uncertainty](../glossary/m.md#measurement-uncertainty) to a denoising or deconvolution step; which uncertainty belongs to a learned step is open. See [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
+- No source attaches an [uncertainty](../glossary/m.md#measurement-uncertainty) to a denoising or deconvolution step; which [uncertainty](../glossary/u.md#uncertainty) belongs to a learned step is open. See [Uncertainty from end to end](../threads/uncertainty-end-to-end.md).
 - What the stage can pass on: MTF and noise figures that describe the data, and in simulation the share of dimensional deviation each effect causes.
   - On an aluminium [hole plate](../glossary/h.md#hole-plate), detector MTF caused about 0.010 mm and noise about 0.008 mm [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md); details on [Measuring resolution and noise](resolution-and-noise-measurement.md).
 - The resolution study plans to turn the centre-to-edge difference into an uncertainty contribution [Shan et al. 2026](../sources/n/non-uniform-spatial-resolution-xct-mtf_shan_2026.md).
@@ -171,6 +171,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
+- [Glossary: F](../glossary/f.md)
 - [Glossary: G](../glossary/g.md)
 - [Glossary: M](../glossary/m.md)
 - [Glossary: N](../glossary/n.md)

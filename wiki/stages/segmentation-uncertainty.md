@@ -11,7 +11,7 @@ This is the raw material for carrying segmentation doubt into later measurements
 - A probabilistic U-Net samples many plausible segmentations of one image, learned from several annotators.
 - Network probabilities are often overconfident; [calibration](../glossary/c.md#confidence-calibration) measures and corrects this.
 - [Conformal prediction](../glossary/c.md#conformal-prediction) turns network scores into label sets with a stated coverage.
-- No source propagates any of these into surface position or into a dimension with traceability.
+- No source propagates any of these into surface position or into a dimension with [traceability](../glossary/t.md#traceability).
 
 ## Probabilities per voxel
 
@@ -46,7 +46,7 @@ This is the raw material for carrying segmentation doubt into later measurements
 
 - Split conformal prediction is applied to a frozen segmentation network [Mossina et al. 2024](../sources/c/conformal-semantic-segmentation-posthoc_mossina_2024.md).
   - A labelled calibration set fixes a threshold, so that the set of classes kept per pixel contains the true mask at a chosen risk level.
-  - The number of classes kept per pixel is shown as an uncertainty map.
+  - The number of classes kept per pixel is shown as an [uncertainty](../glossary/u.md#uncertainty) map.
   - It needs only per-pixel scores, so it works with any trained model and no retraining.
   - The guarantee is averaged over test images, not per pixel, and needs calibration data exchangeable with the test data. Tests were on street scenes.
 

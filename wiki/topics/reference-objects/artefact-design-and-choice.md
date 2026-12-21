@@ -69,7 +69,7 @@ The disagreement over artefacts is the reason given for abandoning the ISO draft
 
 - Whether artefacts with low and with high material influence test the same error sources is not settled.
 - Whether step cylinders, hole plates or [rotationally asymmetric gauges](../../glossary/r.md#rotationally-asymmetric-gauge) best serve the material-influence test is open; findings conflict.
-- Whether same-material or material-neutral artefacts better support traceability for real parts is open.
+- Whether same-material or material-neutral artefacts better support [traceability](../../glossary/t.md#traceability) for real parts is open.
 - Whether a standard should prescribe one artefact type or design criteria remained undecided in 2023.
 
 ## See also

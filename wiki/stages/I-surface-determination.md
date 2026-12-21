@@ -79,7 +79,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 ### Edge-profile model fitting
 
 - An error-function fit to an edge profile gives the edge location and the blur width.
-  One source used it to measure resolution on projections and slices [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md).
+  One source used it to measure [resolution](../glossary/r.md#resolution) on projections and slices [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md).
 - Locating CT surfaces by fitting a [point spread function](../glossary/p.md#point-spread-function) or [edge spread function](../glossary/e.md#edge-spread-function) model appeared only in slide material that was not used.
   No peer-reviewed open paper on it was read.
 
@@ -92,13 +92,13 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 
 - A CT volume can be compared directly with a voxel model of the nominal by normalised [mutual information](../glossary/m.md#mutual-information), skipping surface determination
   [Moroni et al. 2017](../sources/g/gps-verification-additive-manufacturing_moroni_2017.md).
-- Whether such a comparison can state conformity is an open question.
+- Whether such a comparison can state [conformity](../glossary/c.md#conformity) is an open question.
 
 ## Open-source tools
 
 - [ITK](../software/itk.md) (Apache-2.0), [SimpleITK](../software/simpleitk.md) (Apache-2.0) and [scikit-image](../software/scikit-image.md) (BSD-3-Clause) offer generic thresholds (including Otsu) and gradient filters.
 - [tomopy](../software/tomopy.md) (BSD-style licence with a marking clause) and [CIL](../software/cil.md) (Apache-2.0) have Paganin-type phase-retrieval processors for projections.
-- No open code was found for sub-voxel surface determination with per-point uncertainty, or for point spread or edge spread function fitting.
+- No open code was found for sub-voxel surface determination with per-point [uncertainty](../glossary/u.md#uncertainty), or for point spread or edge spread function fitting.
 
 ## Uncertainty
 
@@ -107,7 +107,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
   - a level-crossing probability per cell from per-voxel mean and [covariance](../glossary/c.md#covariance) [Athawale et al. 2024](../sources/p/probabilistic-marching-cubes-data-driven_athawale_2024.md);
   - the difference between [interpolation](../glossary/i.md#interpolation) orders per vertex [Ouermi et al. 2024](../sources/i/isosurface-uncertainty-interpolation-methods_ouermi_2024.md);
   - a model of edge position and blur in the projections [Panas et al. 2020](../sources/u/uncertainty-limits-xray-radiographic-metrology_panas_2020.md).
-- Where the chain breaks: no source turns per-voxel variance into a standard uncertainty per surface point with traceability.
+- Where the chain breaks: no source turns per-voxel variance into a standard uncertainty per surface point with [traceability](../glossary/t.md#traceability).
 - Experimental routes treat the surface method as one contributor, for example ISO50 against an offset-compensated method
   [Jiménez et al. 2017](../sources/e/experimental-uncertainty-3d-complex-geometry-ct_jimenez_2017.md).
 - At [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md), every contributor based on grey values is lost.
@@ -179,6 +179,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Glossary: G](../glossary/g.md)
 - [Glossary: I](../glossary/i.md)
 - [Glossary: L](../glossary/l.md)
+- [Glossary: O](../glossary/o.md)
 - [Glossary: S](../glossary/s.md)
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 - [Material and defect coverage](../threads/material-and-defect-coverage.md)

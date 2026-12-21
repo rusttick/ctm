@@ -27,7 +27,7 @@ For CT it tells which [defects](../glossary/d.md#defect) a scan can be trusted t
 ### Signal response with defect volumes
 
 - A two-piece 17-4 stainless steel cylinder made by [laser powder bed fusion](../glossary/l.md#laser-powder-bed-fusion) carried 14 slots, 1 mm long and 40 µm deep, 10 µm to 1 mm wide [Kim et al. 2019b](../sources/x/xct-pod-am-defects-signal-response_kim_2019.md).
-  - The slots became internal defects when the pieces were mated; their volumes were measured optically on the open pieces, with 3–13 % uncertainty.
+  - The slots became internal defects when the pieces were mated; their volumes were measured optically on the open pieces, with 3–13 % [uncertainty](../glossary/u.md#uncertainty).
 - CT volumes came from local-contrast thresholding at 18.7 µm pixels; the decision threshold was 8 voxels, from a sampling argument.
 - The POD curve came from a log-scale regression that includes the uncertainty of the [reference volumes](../glossary/r.md#reference-volume); confidence bands came from the [bootstrap](../glossary/b.md#bootstrap).
 - Leaving out the reference uncertainty underestimated POD for the chosen threshold.
@@ -50,7 +50,7 @@ For CT it tells which [defects](../glossary/d.md#defect) a scan can be trusted t
 - Simulated radiographs of voids in acrylic (PMMA), aluminium and iron showed how [scatter](../glossary/s.md#scatter) changes detection by trained networks [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md).
   - Scatter changed the 90 % detectable size by under 5 % in most cases, and by about 15 % (about 0.4 mm) where the [scatter-to-primary ratio](../glossary/s.md#scatter-to-primary-ratio) lay between 1 and 5.
 - A virtual [porosity](../glossary/p.md#porosity) sample gave a minimum detectable radius of about 1.5 voxels (3 µm) with a point source [Bircher et al. 2021](../sources/t/traceable-porosity-digital-twins_bircher_2021.md).
-  - With a finite [focal spot](../glossary/f.md#focal-spot) it was about the spot's width (4 µm); after median filtering, about 3 voxels (6 µm).
+  - With a finite [focal spot](../glossary/f.md#focal-spot) it was about the spot's width (4 µm); after median [filtering](../glossary/f.md#filtering), about 3 voxels (6 µm).
 
 ## Statistics guides, not specific to CT
 

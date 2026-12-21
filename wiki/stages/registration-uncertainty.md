@@ -2,7 +2,7 @@
 
 # Uncertainty of a registration
 
-A [registration](../glossary/r.md#registration) is itself a measurement: it estimates a [rigid transformation](../glossary/r.md#rigid-transformation) from noisy data, and that estimate has an uncertainty.
+A [registration](../glossary/r.md#registration) is itself a measurement: it estimates a [rigid transformation](../glossary/r.md#rigid-transformation) from noisy data, and that estimate has an [uncertainty](../glossary/u.md#uncertainty).
 In CT metrology this uncertainty enters every deviation measured after alignment, yet the research found no source that carries it into CT dimensional results.
 
 ## In brief

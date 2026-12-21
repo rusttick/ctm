@@ -3,15 +3,15 @@
 # Report and output formats
 
 An inspection ends in documents and files: forms signed by people, [machine-readable](../../glossary/m.md#machine-readable) results, certificates, and the records kept behind them.
-Every first article and measurement report format is a design input for this project, so this folder describes what each format and rule asks an inspection to hand over, and in what form.
+Every [first article](../../glossary/f.md#first-article) and measurement report format is a design input for this project, so this folder describes what each format and rule asks an inspection to hand over, and in what form.
 
 ## In brief
 
 - First article and approval reports are forms for people: the aerospace three-form report, the automotive warrant and dimensional results, the German approval report, defence report outlines.
 - [QIF](../../glossary/q.md#qif) results and statistics are the open machine-readable format for dimensional results; DML, STEP AP219 and DMIS output came before or beside it.
-- Uncertainty is required on [calibration certificates](../../glossary/c.md#calibration-certificate), optional in QIF, modelled fully in STEP and D-SI, and absent from first-article forms.
+- [Uncertainty](../../glossary/u.md#uncertainty) is required on [calibration certificates](../../glossary/c.md#calibration-certificate), optional in QIF, modelled fully in STEP and D-SI, and absent from first-article forms.
 - Accredited laboratories and inspection bodies must give reports a set content, including a [decision rule](../../glossary/d.md#decision-rule) for any [statement of conformity](../../glossary/c.md#conformity-assessment).
-- Calibration certificates, conformity certificates and [test reports](../../glossary/t.md#test-report) are becoming signed XML files; [material certificates](../../glossary/m.md#material-certificate) have typed levels of validation.
+- Calibration certificates, [conformity](../../glossary/c.md#conformity) certificates and [test reports](../../glossary/t.md#test-report) are becoming signed XML files; [material certificates](../../glossary/m.md#material-certificate) have typed levels of [validation](../../glossary/v.md#validation).
 - Rules for [electronic records](../../glossary/e.md#electronic-record) ask for [audit trails](../../glossary/a.md#audit-trail), kept original data, bound signatures and defined retention.
 - Space, nuclear, defence, medical-device and construction rules fix record contents; the CT report clause itself was not readable.
 

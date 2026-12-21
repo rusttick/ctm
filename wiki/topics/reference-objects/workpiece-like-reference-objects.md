@@ -2,7 +2,7 @@
 
 # Workpiece-like reference objects and master samples
 
-Generic artefacts show how a CT system performs in general, but the uncertainty of a real measuring task needs a reference that looks like the part: same material, similar size, similar features.
+Generic artefacts show how a CT system performs in general, but the [uncertainty](../../glossary/u.md#uncertainty) of a real measuring task needs a reference that looks like the part: same material, similar size, similar features.
 This page covers such workpiece-like objects, artefacts for [additive manufacturing](../../glossary/a.md#additive-manufacturing) and surface texture, and the master samples that serve as references in production.
 
 ## In brief
@@ -65,7 +65,7 @@ This page covers such workpiece-like objects, artefacts for [additive manufactur
 
 - In automotive production part approval, the master sample is the reference used to calibrate and validate checking fixtures and production devices and to train operators [Fischer 2021](../../sources/m/master-sample-additive-manufacturing-ppap_fischer_2021.md).
   - A Brazilian thesis calls making it a major cost and time bottleneck and proposes making it by additive manufacturing; only the abstract was read.
-- Checking fixtures and master samples in first article and approval practice are on [Production part approval and initial-sample approval](../first-article-inspection/production-part-approval.md).
+- Checking fixtures and master samples in [first article](../../glossary/f.md#first-article) and approval practice are on [Production part approval and initial-sample approval](../first-article-inspection/production-part-approval.md).
 
 ## Assemblies
 
@@ -76,7 +76,7 @@ This page covers such workpiece-like objects, artefacts for [additive manufactur
 
 - The Zaragoza standard's CT results on several systems were left for further work.
 - How the uncertainty of a calibrated artefact carries over to real parts of other material and size is open in the record.
-- Whether same-material artefacts or material-neutral ones better serve traceability of real parts is open; see [Design criteria and the choice of artefact](artefact-design-and-choice.md).
+- Whether same-material artefacts or material-neutral ones better serve [traceability](../../glossary/t.md#traceability) of real parts is open; see [Design criteria and the choice of artefact](artefact-design-and-choice.md).
 
 ## See also
 

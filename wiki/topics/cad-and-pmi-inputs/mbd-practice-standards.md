@@ -51,7 +51,7 @@ For an inspector they decide where the characteristics are found in a model and 
   - each is [authoritative](../../glossary/a.md#authoritative-data) (one can build to it and inspect to it) or reference (it cannot be inspected to).
 - Revision A had an appendix with a model organisation schema and an appendix with [product data quality](../../glossary/p.md#product-data-quality) criteria: 66 geometry criteria and 10 annotation-quality categories [Lipman & Filliben 2020](../../sources/t/testing-gdt-implementations-cad_lipman_2020.md) [Hedberg et al. 2016b](../../sources/t/testing-digital-thread_hedberg_2016.md).
 - Revision B adds 3D-intelligent PDF viewables [US Department of Defense 2018](../../sources/m/mil-std-31000b_dod_2018.md).
-- A US defence pilot for model-based first article data is on [Digital and model-based first article inspection](../first-article-inspection/model-based-fai.md).
+- A US defence pilot for model-based [first article](../../glossary/f.md#first-article) data is on [Digital and model-based first article inspection](../first-article-inspection/model-based-fai.md).
 
 ## Drawing and documentation practice in the US line
 

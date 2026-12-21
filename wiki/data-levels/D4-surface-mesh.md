@@ -13,7 +13,7 @@ Previous: [D3 (post-processed volume)](D3-post-processed-volume.md) · Next: [D5
 - It has lost the grey values: no interior, [defect](../glossary/d.md#defect) or material analysis is possible, and the stages from [stage B (projection correction)](../stages/B-projection-correction.md) to [stage J (segmentation)](../stages/J-segmentation.md) are closed.
 - Open stages: mesh and point operations, [registration](../glossary/r.md#registration), [fusion](../glossary/d.md#data-fusion) of points, dimensional evaluation, and [uncertainty](../glossary/m.md#measurement-uncertainty) from points.
 - Dimensional evaluation has the richest set of methods here, but key algorithms such as minimum-zone fitting have no open code.
-- Every uncertainty contributor that rests on grey values is lost, and no source quantifies CT uncertainty from a mesh alone.
+- Every [uncertainty](../glossary/u.md#uncertainty) contributor that rests on grey values is lost, and no source quantifies CT uncertainty from a mesh alone.
 
 ## What this level contains
 

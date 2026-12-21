@@ -7,10 +7,10 @@ This page explains in plain words what such a measurement involves, what the res
 
 ## In brief
 
-- The project aims at a CT measurement process for first article inspection that is built entirely from open-source parts.
+- The project aims at a CT measurement process for [first article](../glossary/f.md#first-article) inspection that is built entirely from open-source parts.
 - So far only research has been done: sources and tools were collected and described; nothing was chosen, ranked or designed.
 - A CT scan takes X-ray images of a part from many angles and computes from them a 3D volume, in which the part's surface is found and measured.
-- What goes in is a [CAD model](../glossary/c.md#cad-model) with its requirements and the CT data; what comes out is dimensions with uncertainty, a comparison to the CAD model, and [defects](../glossary/d.md#defect).
+- What goes in is a [CAD model](../glossary/c.md#cad-model) with its requirements and the CT data; what comes out is dimensions with [uncertainty](../glossary/u.md#uncertainty), a comparison to the CAD model, and [defects](../glossary/d.md#defect).
 - The research is organised by six data levels (the form in which the scanner delivers its data) and 19 processing stages (the steps from data to result).
 
 ## What the project is for
@@ -33,7 +33,7 @@ This page explains in plain words what such a measurement involves, what the res
 
 ### Accuracy and confidence
 
-- The aim is the most accurate dimensions that the resolution of the scanner data allows.
+- The aim is the most accurate dimensions that the [resolution](../glossary/r.md#resolution) of the scanner data allows.
 - Every measurement should carry a confidence that is tracked through the whole process, with [traceable](../glossary/m.md#metrological-traceability) [measurement uncertainty](../glossary/m.md#measurement-uncertainty) as the aim.
 - Recognising the limits of the data is part of the process.
   Confidence should scale with the data: near 1 for the easiest material, near 0 for something like a block of uranium.

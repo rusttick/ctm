@@ -62,7 +62,7 @@ This page gathers those requirements from pharmaceutical data-integrity guidance
   - A record is content plus metadata describing its context, content, structure and management through time.
   - Decisions rest on risk assessment of business activities in their legal context. The record holds the free preview only.
 - A Spanish interoperability norm sets the minimum content of an organisation's electronic-records policy [Spanish NTI on records policy](../../sources/n/nti-politica-gestion-documentos_boe_2012.md).
-  - Processes: capture with minimum metadata, registration, classification, description, access with traceability, appraisal and retention calendars, preservation, transfer, and destruction.
+  - Processes: capture with minimum metadata, registration, classification, description, access with [traceability](../../glossary/t.md#traceability), appraisal and retention calendars, preservation, transfer, and destruction.
   - Metadata stay permanently linked to each document.
 - The Chinese general standard for archiving electronic documents and managing electronic records was not read; the record holds its catalogue entry [GB/T 18894-2016](../../sources/g/gb-t-18894-electronic-records-archiving_sac_2016.md).
   - Sector standards specialise it, among them one for CAD records drafted with aircraft and space manufacturers [GB/T 17678-2025](../../sources/g/gb-t-17678-cad-files-archiving_sac_2025.md); see [Validating translations and archiving CAD](../cad-and-pmi-inputs/cad-translation-validation-and-archiving.md).

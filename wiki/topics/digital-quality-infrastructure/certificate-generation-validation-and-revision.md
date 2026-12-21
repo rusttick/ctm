@@ -10,7 +10,7 @@ This page gathers what the research recorded on each of these steps for the [dig
 - Laboratories fill certificates from spreadsheets, databases, web forms or wizards; most sources start from a template.
 - [Schema validation](../../glossary/s.md#schema-validation) catches structural errors; logical rules, such as dates in the right order, need [Schematron](../../glossary/s.md#schematron).
 - A certificate can name its schema version and location, so a receiver can fetch the right schema automatically.
-- Certificates valid against the schema can still fail import, so validation alone does not ensure that software understands them.
+- Certificates valid against the schema can still fail import, so [validation](../../glossary/v.md#validation) alone does not ensure that software understands them.
 - One prototype keeps every version of a certificate in a temporal database and shows differences between versions.
 - A signature cannot mark a certificate as superseded; one project added a revision database run by the laboratory.
 

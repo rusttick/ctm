@@ -210,6 +210,7 @@ Main article: [Records, reports and certificates](../topics/report-formats/inspe
 
 A report that states the results of an inspection and judges conformity against requirements. (general definition)
 Space rules ask it to link each requirement to the verification control document, with expected finding, conformance or deviation, signature and date. [ECSS-E-ST-10-02C](../sources/e/ecss-e-st-10-02c-rev1-verification_ecss_2018.md)
+Reports, records and certificates are told apart differently between sectors and countries: see [certificate](c.md#certificate).
 
 Main article: [Records, reports and certificates](../topics/report-formats/inspection-records-reports-and-certificates.md)
 
@@ -261,8 +262,12 @@ Main article: [Additive manufacturing defects](../topics/defects-by-material-and
 
 A short check, between full tests, that a measuring system still performs as before. (general definition)
 ISO 15530-3 and the Japanese CT standard both include one. [ISO 15530-3:2011](../sources/i/iso-15530-3-calibrated-workpieces_iso_2011.md) [JIS B 7440-11:2024](../sources/j/jis-b-7440-11-ct-cms-acceptance_jsa_2024.md)
+The record uses the term in two ways:
+- a verification step for CT and coordinate measuring systems between acceptance or reverification tests (Zwischenprüfung, 中間点検, 核查): see [Calibration and verification workflows (stage R)](../stages/R-calibration-and-verification.md);
+- the intermediate checks of the German calibration guideline for coordinate measuring systems (DKD-R 4-5), with intervals set by risk: see [Task-specific uncertainty in coordinate measurement](../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
 
-Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+Main article: [Calibration and verification workflows (stage R)](../stages/R-calibration-and-verification.md)
 
 ### Interlaboratory comparison
 
@@ -271,7 +276,7 @@ Main article: [CT standards and performance verification](../topics/ct-standards
 Measuring the same object in several laboratories and comparing the results. (general definition)
 The normalised error of ISO/IEC 17043 is one score used for such comparisons. [Frese et al. 2022](../sources/e/eucom-d3-d4-report_euramet_2022.md)
 
-Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+Main article: [CT interlaboratory comparisons](../topics/ct-standards-and-verification/ct-interlaboratory-comparisons.md)
 
 ### International vocabulary of metrology
 
@@ -348,7 +353,7 @@ Main article: [Surface determination (stage I)](../stages/I-surface-determinatio
 A local registration method that repeats two steps: pair points of one set with nearby points of the other, then find the rigid transformation that best aligns the pairs.
 It needs a rough initial alignment. [Rusinkiewicz & Levoy 2001](../sources/i/icp-variants-efficient_rusinkiewicz_2001.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Iterative local thresholding
 

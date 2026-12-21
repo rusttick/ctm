@@ -11,7 +11,7 @@ They decide what a stated CT accuracy means and what evidence a measurement resu
 - No ISO part for CT measuring systems is published: the draft ISO/DIS 10360-11 was deleted in 2022, and German, American and Japanese documents with different test layouts are used side by side.
 - Simulations show where test spheres must sit to reveal geometry errors; studies on real systems show that the surface threshold and the protocol can decide whether a system passes.
 - German guidelines give the route to [task-specific uncertainty](../../glossary/t.md#task-specific-uncertainty) with [calibrated workpieces](../../glossary/c.md#calibrated-workpiece) and set [qualification tests](../../glossary/q.md#qualification-test) before simulation may replace them.
-- On the NDT side, the ISO 15708 series, ASTM practices and Chinese standards cover CT operation, image quality and system qualification; detail-detection measures are being standardised now.
+- On the NDT side, the ISO 15708 series, ASTM practices and Chinese standards cover CT operation, image quality and system [qualification](../../glossary/q.md#qualification); detail-detection measures are being standardised now.
 - A few CT [interlaboratory comparisons](../../glossary/i.md#interlaboratory-comparison) were run; most primary reports could not be read.
 - [Accreditation](../../glossary/a.md#accreditation) rests on ISO/IEC 17025 and on proficiency-testing policies; no accredited CT proficiency-testing scheme was found, and only Japanese and Chinese sources describe CT within accreditation.
 - Many standards were read only as previews, and ASTM and joint ISO/ASTM documents are held by designation, title and edition only.
@@ -24,7 +24,7 @@ They decide what a stated CT accuracy means and what evidence a measurement resu
 - [Operator choices in CT performance tests](operator-choices-in-ct-verification.md) — threshold, protocol and prior knowledge in performance tests.
 - [History and status of CT standardisation](ct-standardisation-history-and-status.md) — the ISO 10360-11 history, planned ISO 15708-5, ASTM and ISO/ASTM drafts.
 - [The VDI/VDE 2630 guideline series](vdi-vde-2630-series.md) — the German guideline series part by part, with influencing variables and good practice.
-- [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md) — VDI/VDE 2630-2.1 to 2.3 and national CT uncertainty studies.
+- [Task-specific uncertainty and test-process suitability for CT](ct-task-specific-uncertainty-standards.md) — VDI/VDE 2630-2.1 to 2.3 and national CT [uncertainty](../../glossary/u.md#uncertainty) studies.
 - [CT vocabulary standards](ct-vocabulary-standards.md) — ISO 15708-1, VDI/VDE 2630-1.1, JIS B 7442, and words with several meanings.
 - [NDT standards for CT systems](ndt-ct-standards.md) — ISO 15708, EN 16016, the ASTM designations and the Chinese GB/T and GJB standards.
 - [Image quality and resolution verification](ct-image-quality-verification.md) — MTF, CDF, CDD, detail detection sensitivity, line pairs, [density resolution](../../glossary/d.md#density-resolution).
@@ -39,7 +39,7 @@ They decide what a stated CT accuracy means and what evidence a measurement resu
 - [stage R (calibration and verification workflows)](../../stages/R-calibration-and-verification.md) — acceptance, reverification and interim tests, [reference objects](../../glossary/r.md#reference-object) and comparisons are the verification workflows of the pipeline.
 - [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — task-specific uncertainty with calibrated workpieces or qualified simulation; test value uncertainty of verification tests.
 - [stage P (data quality and limits)](../../stages/P-data-quality.md) — image-quality measures (MTF, CDF, CDD, detail detection sensitivity) as indicators of data quality.
-- [stage F (noise and resolution)](../../stages/F-noise-and-resolution.md) — resolution test methods: edges, discs, line pairs and 3D line-pair objects.
+- [stage F (noise and resolution)](../../stages/F-noise-and-resolution.md) — [resolution](../../glossary/r.md#resolution) test methods: edges, discs, line pairs and 3D line-pair objects.
 - [stage I (surface determination)](../../stages/I-surface-determination.md) — the threshold can turn a passed [acceptance test](../../glossary/a.md#acceptance-test) into a failed one; probing size and form tests are sensitive to it.
 - [stage A (scan planning)](../../stages/A-scan-planning.md) — the ISO draft rates a maximum [penetration length](../../glossary/p.md#penetration-length) per [material class](../../glossary/m.md#material-class) together with [tube voltage](../../glossary/t.md#tube-voltage), power, [prefilter](../../glossary/p.md#prefilter) and [exposure time](../../glossary/e.md#exposure-time).
 - [stage C (geometry calibration)](../../stages/C-geometry-calibration.md) — the test-position studies tie each geometry error to the test lengths that reveal it.

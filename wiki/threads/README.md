@@ -7,10 +7,10 @@ Each thread follows one such subject in order, says in a few sentences what ever
 
 ## Threads
 
-- [Uncertainty from end to end](uncertainty-end-to-end.md) — what each stage can hand on as uncertainty, from the [projections](../glossary/p.md#projection) to the decision, and where the chain stops.
+- [Uncertainty from end to end](uncertainty-end-to-end.md) — what each stage can hand on as [uncertainty](../glossary/u.md#uncertainty), from the [projections](../glossary/p.md#projection) to the decision, and where the chain stops.
   Also the frameworks, learned stages, material limits and [reproducibility](../glossary/r.md#reproducibility) as contributors.
 - [Results data model and records](results-and-records.md) — what a result must carry and the formats, certificates, signatures and retention rules that carry it.
-  Links the results stage with report formats, digital certificates and first article practice.
+  Links the results stage with report formats, digital certificates and [first article](../glossary/f.md#first-article) practice.
 - [Material and defect coverage](material-and-defect-coverage.md) — for each [material class](../glossary/m.md#material-class), what the research holds from attenuation data to CT studies, and where it is thin.
   Its sub-page [Defect type coverage](defect-type-coverage.md) does the same for each [defect](../glossary/d.md#defect) type, with acceptance and open code.
 - [Tolerancing dialects and CAD inputs across the pipeline](tolerancing-and-cad-inputs.md) — tolerancing dialects and the files that carry requirements, from drawing or model through alignment and evaluation to the report.

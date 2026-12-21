@@ -3,7 +3,7 @@
 # Image quality and resolution verification
 
 Beside dimensional accuracy, a CT system is checked for how sharp, how noisy and how sensitive to small details its images are, with test objects such as discs, line-pair gauges and plates with holes.
-These checks belong to the NDT side and are being standardised now; how resolution and noise are computed from data is on [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md).
+These checks belong to the NDT side and are being standardised now; how [resolution](../../glossary/r.md#resolution) and noise are computed from data is on [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md).
 
 ## In brief
 
@@ -36,7 +36,7 @@ These checks belong to the NDT side and are being standardised now; how resoluti
   - 50 mm disc, 44.6 µm voxels: MTF10 % 8.24 and 7.85 lp/mm, image resolution 60.7 and 63.7 µm, DDS_limit 80.3 and 84.7 µm, for two [beam hardening](../../glossary/b.md#beam-hardening) corrections;
   - 32 mm disc, 8.6 µm voxels: MTF10 % 26.89 lp/mm, image resolution 18.6 µm, DDS_limit 24.9 µm.
 - Image quality depended slightly on the correction, and DDS scaled with [voxel size](../../glossary/v.md#voxel-size). The printed holes were rectangular, so the visual DDS was not yet representative.
-- Stated limits: preliminary; the uncertainty of the measures was not evaluated; dimensional accuracy was not addressed.
+- Stated limits: preliminary; the [uncertainty](../../glossary/u.md#uncertainty) of the measures was not evaluated; dimensional accuracy was not addressed.
 - ISO 15708 lacks CDF, CDD and DDS, the paper states; ASTM E3505-25 covers detail detection sensitivity by its title ([NDT standards for CT systems](ndt-ct-standards.md)).
 - A Russian review states that Russia has no normative base for choosing CT parameters or assessing result quality, and reviews a US disc-based method from the literature [Krupnina et al. 2023](../../sources/x/xct-information-value-metallic-products_krupnina_2023.md):
   - the test object should match the inspected object's attenuation (preferably the same alloy), fill much of the slice, be thick enough and smooth, with its axis normal to the slice;
@@ -124,12 +124,13 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 - [CT standards for additive manufacturing](additive-manufacturing-ct-standards.md)
 - [CT vocabulary standards](ct-vocabulary-standards.md)
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
+- [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: J](../../glossary/j.md)
-- [Glossary: L](../../glossary/l.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
+- [Glossary: R](../../glossary/r.md)
 - [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
 - [Measuring the focal spot](../xray-physics-and-material-limits/focal-spot-measurement.md)
 - [National CT standards and practice](national-ct-standards.md)

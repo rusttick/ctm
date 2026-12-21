@@ -3,7 +3,7 @@
 # Formats for result records
 
 Several published formats can hold parts of a CT result record: dimensional results, image-based measurements, calibration data, production quality data and the forms people sign.
-This page lists what each holds of the record's parts (value, uncertainty, decision, identity, links to evidence) and where each stops short; the formats themselves are described on [Report and output formats](../topics/report-formats/README.md) and [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md).
+This page lists what each holds of the record's parts (value, [uncertainty](../glossary/u.md#uncertainty), decision, identity, links to evidence) and where each stops short; the formats themselves are described on [Report and output formats](../topics/report-formats/README.md) and [Digital quality infrastructure](../topics/digital-quality-infrastructure/README.md).
 
 ## In brief
 
@@ -11,7 +11,7 @@ This page lists what each holds of the record's parts (value, uncertainty, decis
 - STEP has a GUM-based way to qualify a measured value; its inspection protocol exists but was not read.
 - The DICOM measurement report, from medicine, ties measurements to regions in the images they came from.
 - The [digital calibration certificate](../glossary/d.md#digital-calibration-certificate) and its unit format [D-SI](../glossary/d.md#d-si) carry expanded uncertainties, [covariance](../glossary/c.md#covariance) and [conformity](../glossary/c.md#conformity-assessment) statements.
-- Forms for people (first article, measurement reporting) do not say how to state uncertainty.
+- Forms for people ([first article](../glossary/f.md#first-article), measurement reporting) do not say how to state uncertainty.
 - No source maps one format onto another, except one that joins STEP and QIF in a [knowledge graph](../glossary/k.md#knowledge-graph).
 
 ## Dimensional result formats
@@ -54,7 +54,7 @@ This page lists what each holds of the record's parts (value, uncertainty, decis
 ## Certificates and quality data
 
 - The digital [calibration certificate](../glossary/c.md#calibration-certificate) is an [XML](../glossary/x.md#xml) [schema](../glossary/s.md#schema) with [administrative data](../glossary/a.md#administrative-data), measurement results, an optional comment and an optional embedded document, plus an optional [XML signature](../glossary/d.md#digital-signature) [Physikalisch-Technische Bundesanstalt 2019](../sources/d/dcc-xsd_ptb_2024.md).
-  - Results are D-SI quantities; statements carry a reference, a [traceability](../glossary/m.md#metrological-traceability) flag, validity and a conformity value.
+  - Results are D-SI quantities; statements carry a reference, a [traceability](../glossary/m.md#metrological-traceability) flag, validity and a [conformity](../glossary/c.md#conformity) value.
 - D-SI models any number as value, SI unit and uncertainty, with covariance and coverage regions for vectors and matrices [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
 - An [ontology](../glossary/o.md#ontology) mirrors D-SI so that values, units and uncertainties can be linked and reasoned over [Jordan et al. 2025](../sources/s/semantic-si-ontology_jordan_2025.md).
   - Turning the schema into the ontology loses the order of lists, which must be modelled explicitly.
@@ -84,7 +84,7 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 - Uncertainty: optional in QIF, absent from the reporting standard and from the machining submodel's results.
 - Decisions: QIF and the certificate use different status lists; only the certificate guide keeps [acceptance limits](../glossary/a.md#acceptance-limit) beside tolerance limits.
 - Mapping: no source or code maps QIF results to certificates or to DICOM reports.
-- Numbers: D-SI, as used then, lost numeric resolution such as trailing zeros [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
+- Numbers: D-SI, as used then, lost numeric [resolution](../glossary/r.md#resolution) such as trailing zeros [Hutzschenreuter et al. 2020](../sources/d/dsi-guide_hutzschenreuter_2020.md).
 - CT: no profile of the DICOM measurement report for industrial CT, and no QIF results writer for CT results.
 - Choice: which certificate type, if any, carries a first-article report is open.
 
@@ -156,12 +156,9 @@ Acquisition formats are on [CT data formats and metadata](../topics/ct-data-form
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [First article records and reports](../topics/first-article-inspection/fai-records-and-reports.md)
 - [Gaps by processing stage](../threads/gaps-by-stage.md)
-- [Glossary: A](../glossary/a.md)
 - [Glossary: D](../glossary/d.md)
 - [Glossary: K](../glossary/k.md)
-- [Glossary: P](../glossary/p.md)
 - [Glossary: S](../glossary/s.md)
-- [Glossary: U](../glossary/u.md)
 - [Glossary: X](../glossary/x.md)
 - [Known inconsistencies in the research record](../about/record-inconsistencies.md)
 - [Lineage of results formats](../topics/report-formats/results-format-lineage.md)

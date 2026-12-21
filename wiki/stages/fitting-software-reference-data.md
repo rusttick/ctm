@@ -60,7 +60,7 @@ Fitting software can return a wrong diameter or [form error](../glossary/f.md#fo
 
 ## Software as a source of uncertainty
 
-- Software and calculations are on the ISO/TS 14253-2 list of uncertainty contributors but are usually ignored in budgets [Shakarji & Raffaldi 2004](../sources/c/cmm-software-geometry-uncertainties_shakarji_2004.md).
+- Software and calculations are on the ISO/TS 14253-2 list of [uncertainty](../glossary/u.md#uncertainty) contributors but are usually ignored in budgets [Shakarji & Raffaldi 2004](../sources/c/cmm-software-geometry-uncertainties_shakarji_2004.md).
   - The paper recounts the 1988 alert and [methods divergence](../glossary/m.md#methods-divergence), with relative errors up to 50 % attributed to differences in least-squares fitting (citing earlier work).
   - It classifies error types and their causes.
 - Steps it lists for users:

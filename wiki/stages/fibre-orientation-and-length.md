@@ -9,7 +9,7 @@ Two kinds of method exist: texture methods that read an average direction from t
 
 - Texture-based methods, such as the [structure tensor](../glossary/s.md#structure-tensor), give a [fibre orientation tensor](../glossary/f.md#fibre-orientation-tensor) and work when single fibres are not resolved.
 - [Individual-fibre tracking](../glossary/i.md#individual-fibre-tracking) gives position, direction and length of each fibre but needs finer voxels.
-- Stated resolution needs range from about 2–3 voxels per fibre diameter to 5 or more.
+- Stated [resolution](../glossary/r.md#resolution) needs range from about 2–3 voxels per fibre diameter to 5 or more.
 - Length results are more sensitive to resolution than orientation results.
 - Every source builds its ground truth by hand or from another measurement; synthetic ground truth is named as future work.
 - Open code exists for structure-tensor orientation; none was found for individual-fibre tracking.
@@ -21,7 +21,7 @@ Two kinds of method exist: texture methods that read an average direction from t
   - Individual-fibre: segment, separate touching fibres and trace centre lines; this gives length, curvature and position.
 - The review notes that about 1 µm voxels are typical for single glass fibres, and that carbon fibres are harder (thinner, lower contrast).
 - It also notes that different algorithms give different orientations on the same data, and that a small scanned region may not represent the part.
-- It names as obstacles the scarcity of paired process, microstructure and property data, and the lack of uncertainty propagation across scales.
+- It names as obstacles the scarcity of paired process, microstructure and property data, and the lack of [uncertainty](../glossary/u.md#uncertainty) propagation across scales.
 
 ## Accuracy of single-fibre extraction and of orientation
 
@@ -42,7 +42,7 @@ Two kinds of method exist: texture methods that read an average direction from t
   - Tracking is repeated from different start points, and fibres found often enough are kept; detected fibres are not erased, to spare crossing neighbours.
 - The detection rate relative to the nominal fibre content was 94–111 % over five glass-fibre polyamide specimens.
   - Orientation differed from a commercial analysis by about 6 %; the [fibre length distribution](../glossary/f.md#fibre-length-distribution) agreed with an earlier count of about 1000 fibres per specimen.
-- Stated limits: straight fibres only (below about 1 mm); the fibre diameter is an input; validation against other measurements only.
+- Stated limits: straight fibres only (below about 1 mm); the fibre diameter is an input; [validation](../glossary/v.md#validation) against other measurements only.
 - The code's availability is not stated.
 
 ## Orientation over large parts
@@ -117,6 +117,7 @@ Two kinds of method exist: texture methods that read an average direction from t
 - [Glossary: F](../glossary/f.md)
 - [Glossary: H](../glossary/h.md)
 - [Glossary: I](../glossary/i.md)
+- [Glossary: S](../glossary/s.md)
 - [Material and defect coverage](../threads/material-and-defect-coverage.md)
 - [Polymer and elastomer moulding defects](../topics/defects-by-material-and-process/polymer-and-elastomer-moulding-defects.md)
 - [Processing stages](README.md)

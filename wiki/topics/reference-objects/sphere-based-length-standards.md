@@ -35,7 +35,7 @@ This page describes those objects: what they are made of, how they are laid out,
 
 - A Turin thesis built a low-cost [carbon-fibre](../../glossary/f.md#fibre-reinforced-polymer) ball bar with two alumina spheres, centre distance 35.040 ± 0.002 mm, calibrated optically [Vigorelli 2023](../../sources/x/xct-dimensional-cultural-heritage_vigorelli_2023.md).
 - A radiology group used a bought two-sphere bar: 2 mm ruby spheres on a carbon-fibre rod [Scherberich et al. 2025](../../sources/t/two-ball-phantom-ct-measurement-accuracy_scherberich_2025.md).
-  - Certified centre distance 19.89221 mm, uncertainty 0.0008 mm at 20 °C, from an accredited laboratory.
+  - Certified centre distance 19.89221 mm, [uncertainty](../../glossary/u.md#uncertainty) 0.0008 mm at 20 °C, from an accredited laboratory.
   - The bar was held with parafilm and polystyrene foam; one micro-CT read lengths up to about 2 % short.
 - A Czech thesis calibrated three carbon-fibre ball bars of 100, 40 and 4 mm nominal length on a CMM, with U = 1–2 µm (k = 2) [Budiš 2013](../../sources/x/xray-microtomography-metrology-comparison_budis_2013.md).
   - Their certificates state a zero expansion coefficient, which the author treats as expansion neglected.
@@ -145,8 +145,10 @@ This page describes those objects: what they are made of, how they are laid out,
 
 - [Acceptance and reverification test documents for CT](../ct-standards-and-verification/ct-acceptance-test-documents.md)
 - [Families of reference objects](reference-object-families.md)
+- [Glossary: B](../../glossary/b.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: R](../../glossary/r.md)
+- [Glossary: S](../../glossary/s.md)
 - [Glossary: T](../../glossary/t.md)
 - [Hole plates, calotte standards and step gauges](hole-plates-and-step-gauges.md)
 - [How the CT acceptance test designs differ](../ct-standards-and-verification/ct-acceptance-test-designs-compared.md)

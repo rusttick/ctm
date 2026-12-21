@@ -29,7 +29,7 @@ This page lists, country by country, what the research recorded about these prog
 
 - The UK's National Physical Laboratory ran a case study with a composites manufacturing centre [Smith et al. 2024](../../sources/d/dcc-generation-use-case-study_smith_2024.md).
 - A university and national-institute prototype tracks versions of certificates [Galpin et al. 2023](../../sources/d/dcc-modifications-tracking-viewing_galpin_2023.md).
-- A consortium of a national institute, an instrument maker, a pharmaceutical user, a university and a software company built a two-link traceability chain [Nummiluikki et al. 2023](../../sources/d/dcc-industrial-application_nummiluikki_2023.md).
+- A consortium of a national institute, an instrument maker, a pharmaceutical user, a university and a software company built a two-link [traceability](../../glossary/t.md#traceability) chain [Nummiluikki et al. 2023](../../sources/d/dcc-industrial-application_nummiluikki_2023.md).
 - In Finland, Aalto University and PTB built the smart-crane demonstrator [Mustapää et al. 2022](../../sources/s/secure-exchange-metrological-data-crane_mustapaa_2022.md) [Mustapää 2022](../../sources/m/metrology-digitalisation-iiot-thesis_mustapaa_2022.md).
 
 ## United States

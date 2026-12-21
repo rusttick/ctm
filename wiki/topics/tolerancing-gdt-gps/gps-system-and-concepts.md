@@ -11,7 +11,7 @@ Its concepts (features, operations, operators, characteristics) are the vocabula
 - A matrix model sorts the standards by geometrical property and by chain link, and splits them into fundamental, general and complementary standards.
 - ISO 8015 sets the fundamental principles; the ones named in the record are invocation, independency, default, duality, operators and partition.
 - Every specification is read on a [skin model](../../glossary/s.md#skin-model) of the real part through [feature operations](../../glossary/f.md#feature-operation): partition, extraction, filtration, association, collection, construction.
-- A [specification operator](../../glossary/s.md#specification-operator) states what a callout means; a [verification operator](../../glossary/v.md#verification-operator) is what a measurement actually does. The gap between them is a source of uncertainty.
+- A [specification operator](../../glossary/s.md#specification-operator) states what a callout means; a [verification operator](../../glossary/v.md#verification-operator) is what a measurement actually does. The gap between them is a source of [uncertainty](../../glossary/u.md#uncertainty).
 - Nearly all ISO GPS standards are paywalled; the research holds them from previews, catalogue records and secondary papers.
 
 ## The committee and the size of the system

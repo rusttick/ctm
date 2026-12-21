@@ -43,7 +43,7 @@ Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-an
 The uncertainty of one particular measurement (one feature of one part, measured by one procedure), as opposed to a general accuracy figure for the instrument. (general definition)
 For CT the guideline VDI/VDE 2630-2.1 determines it with calibrated workpieces. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
 
-Main article: [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
+Main article: [Task-specific uncertainty in coordinate measurement](../topics/uncertainty-and-conformity/task-specific-dimensional-uncertainty.md)
 
 ### Taylor principle
 
@@ -69,7 +69,7 @@ Main article: [Digital and model-based first article inspection](../topics/first
 A surface made of many small flat facets, usually triangles, as in STL files. (general definition)
 One recommended practice keeps a link from each facet to its exact CAD face so measurement stays exact. [CAx Implementor Forum 2019](../sources/r/rp-tessellated-3d-geometry_caxif_2024.md)
 
-Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+Main article: [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md)
 
 ### Test report
 
@@ -77,6 +77,7 @@ Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to
 
 A document from a testing laboratory that states the test results for the items tested. (general definition)
 ISO/IEC 17025 sets its common content, from identification on every page to the person who authorised it. [NIST 17025 crosswalk](../sources/i/iso17025-78-crosswalk_nist_2018.md)
+Reports, records and certificates are told apart differently between sectors and countries: see [certificate](c.md#certificate).
 
 Main article: [Reports of laboratories and inspection bodies](../topics/report-formats/laboratory-and-inspection-body-reports.md)
 
@@ -104,7 +105,7 @@ Main article: [Statements of conformity and guard bands in practice](../topics/u
 Whether a measurement process is good enough for a given tolerance, judged by comparing its uncertainty with the tolerance.
 The CT guideline VDI/VDE 2630-2.1 states it as a ratio compared with a limit. [VDI/VDE 2630-2.1](../sources/v/vdi-vde-2630-2-1-uncertainty-suitability_vdi_2015.md)
 
-Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+Main article: [Task-specific uncertainty and test-process suitability for CT](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 
 ### Tetrahedron artefact
 
@@ -173,7 +174,7 @@ Main article: [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff
 
 A signed token from a trusted authority proving that data existed before a given time; the authority sees only a hash of the data. [RFC 3161](../sources/t/time-stamp-protocol-rfc3161_adams_2001.md)
 
-Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+Main article: [Signatures, seals and time stamps for quality documents](../topics/digital-quality-infrastructure/signatures-seals-and-time-stamps.md)
 
 ### Title block
 
@@ -268,6 +269,18 @@ The sum of the gradient magnitudes over an image. As a regularisation term it fa
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
+### Traceability
+
+A term with several senses in the record:
+- in metrology, relating a result to a reference such as the SI through an unbroken chain of calibrations: see [metrological traceability](m.md#metrological-traceability);
+- in production records, being able to trace a part and its results back to material lots, process conditions and characteristic numbers: see [Steps of a first article inspection](../topics/first-article-inspection/fai-process-steps.md);
+- in data and software records, tracing a result or a build back to its raw data, inputs and steps: see [Archiving quality and measurement records](../topics/reproducibility-and-archival/quality-and-measurement-record-archiving.md) and [build provenance](b.md#build-provenance);
+- from design to inspection, identifiers that link each item of the product definition to its measured results: see [persistent identifier](p.md#persistent-identifier) and [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md);
+- in QIF files, the block that records who inspected what, for whom and when: see [inspection traceability](i.md#inspection-traceability).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
+
 ### Trajectory
 
 *Also: trajectories; scan trajectory; source trajectory; acquisition trajectory; orbit*
@@ -342,7 +355,7 @@ Main article: [Archiving quality and measurement records](../topics/reproducibil
 A least-squares cost in which each residual counts only up to a set bound, so that larger residuals stop pulling the result. (general definition)
 TEASER uses it to estimate scale, rotation and translation from correspondences that are mostly wrong. [Yang et al. 2021](../sources/t/teaser-certifiable-point-cloud-registration_yang_2020.md)
 
-Main article: [Registration (stage L)](../stages/L-registration.md)
+Main article: [Point-set registration: ICP and global methods](../stages/point-set-registration.md)
 
 ### Trust anchor
 
@@ -410,7 +423,7 @@ Main article: [How reference objects are calibrated](../topics/reference-objects
 
 A size measured between two opposite points; ISO 14405-1 also defines least-squares, inscribed, circumscribed and statistical sizes. [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md)
 
-Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+Main article: [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 
 ### Type A evaluation
 
@@ -418,7 +431,7 @@ Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to
 
 Evaluating a standard uncertainty by statistical analysis of repeated observations. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 
 ### Type approval
 
@@ -435,7 +448,7 @@ Main article: [First article equivalents across sectors](../topics/first-article
 
 Evaluating a standard uncertainty by means other than statistics of repeated observations, such as certificates, specifications or earlier data. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
-Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 
 ### Type evaluation
 

@@ -2,14 +2,14 @@
 
 # Decision rules and the risk of wrong decisions
 
-A measured value close to a tolerance limit cannot show for certain whether the part conforms, because the measurement has an uncertainty.
+A measured value close to a tolerance limit cannot show for certain whether the part conforms, because the measurement has an [uncertainty](../../glossary/u.md#uncertainty).
 A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty is taken into account, and the probability framework behind the rules counts the risks of accepting a nonconforming part or rejecting a conforming one.
 
 ## In brief
 
 - JCGM 106 treats what is known about the [measurand](../../glossary/m.md#measurand) as a probability distribution and computes the [conformance probability](../../glossary/c.md#conformance-probability) of an item.
 - It defines [acceptance limits](../../glossary/a.md#acceptance-limit), [simple acceptance](../../glossary/s.md#simple-acceptance) and [guard bands](../../glossary/g.md#guard-band), [specific](../../glossary/s.md#specific-risk) and [global risk](../../glossary/g.md#global-risk), and the [measurement capability index](../../glossary/m.md#measurement-capability-index).
-- ISO 14253-1 sets the default rule for GPS: separate rules for proving conformity and nonconformity, with the uncertainty counting against whoever makes the claim.
+- ISO 14253-1 sets the default rule for GPS: separate rules for proving [conformity](../../glossary/c.md#conformity) and nonconformity, with the uncertainty counting against whoever makes the claim.
 - Other GPS parts explain that default (ISO/TS 14253-4), give other rules by agreement (ISO/TR 14253-6), and help settle disputes over budgets (ISO 14253-3).
 - The US guideline ASME B89.7.3.1 defines the terms and zones that later [accreditation](../../glossary/a.md#accreditation) guidance uses.
 - Costs of measuring and of wrong decisions can set the uncertainty and the acceptance limits.
@@ -78,7 +78,7 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 ## Gaps and open questions
 
 - How JCGM 106 (probabilistic, using a prior) and ISO 14253-1 (default rule with the uncertainty burden on the prover) relate in a given contract; ISO/TR 14253-6, ISO/TS 14253-4 and ILAC-G8 describe alternatives.
-- How decisions on hundreds of characteristics of one first article combine; no GPS source.
+- How decisions on hundreds of characteristics of one [first article](../../glossary/f.md#first-article) combine; no GPS source.
 - The cost-based papers were not read; ISO 14253-3 and ISO/TS 14253-4 were read only in preview.
 - How [specification uncertainty](../../glossary/s.md#specification-uncertainty) from the GPS standards enters a decision rule; see [The measurand and verification of tolerances](../tolerancing-gdt-gps/tolerance-measurand-and-verification.md).
 
@@ -120,6 +120,7 @@ A [decision rule](../../glossary/d.md#decision-rule) fixes how the uncertainty i
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: C](../../glossary/c.md)
+- [Glossary: D](../../glossary/d.md)
 - [Glossary: T](../../glossary/t.md)
 - [Machine-readable statements of conformity](../digital-quality-infrastructure/machine-readable-conformity-statements.md)
 - [Measurement system analysis and capability](measurement-capability-and-msa.md)

@@ -3,7 +3,7 @@
 # High-energy (MeV) CT
 
 Parts too thick or dense for X-ray tubes, such as large steel components, are scanned with electron [linear accelerators](../../glossary/l.md#linear-accelerator) or [betatrons](../../glossary/b.md#betatron) that produce photons of several MeV.
-At these energies the physics changes: [Compton scattering](../../glossary/c.md#compton-scattering) and [pair production](../../glossary/p.md#pair-production) dominate, [scatter](../../glossary/s.md#scatter) is strong and forward-directed, and detectors absorb little of the beam, so resolution and contrast are much poorer than in micro-CT.
+At these energies the physics changes: [Compton scattering](../../glossary/c.md#compton-scattering) and [pair production](../../glossary/p.md#pair-production) dominate, [scatter](../../glossary/s.md#scatter) is strong and forward-directed, and detectors absorb little of the beam, so [resolution](../../glossary/r.md#resolution) and contrast are much poorer than in micro-CT.
 
 ## In brief
 
@@ -67,7 +67,7 @@ At these energies the physics changes: [Compton scattering](../../glossary/c.md#
 
 - High-energy detector efficiency data beyond simulations.
 - [Reference objects](../../glossary/r.md#reference-object) for heavy metals and MeV dimensional CT are few; see [Reference objects for high-energy CT and dense parts](../reference-objects/high-energy-and-dense-part-artefacts.md).
-- No readable source reports dimensional uncertainty for MeV CT.
+- No readable source reports dimensional [uncertainty](../../glossary/u.md#uncertainty) for MeV CT.
 
 ## See also
 
@@ -104,6 +104,7 @@ At these energies the physics changes: [Compton scattering](../../glossary/c.md#
 
 - [Forging, rolling and extrusion defects](../defects-by-material-and-process/forging-rolling-and-extrusion-defects.md)
 - [Glossary: B](../../glossary/b.md)
+- [Glossary: L](../../glossary/l.md)
 - [Glossary: P](../../glossary/p.md)
 - [Material and defect coverage](../../threads/material-and-defect-coverage.md)
 - [Material discrimination, dual energy and photon counting](material-discrimination-and-spectral-detection.md)

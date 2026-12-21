@@ -57,7 +57,7 @@ Methods, tools with their licences, and sources are on each stage page.
 
 - Redo or change the corrections the system applied, or apply per-pixel and spectral flat fields of one's own.
 - Use statistical models of the raw detector counts, in correction, reconstruction or noise estimation.
-- Carry the uncertainty of the flat fields into the reconstruction.
+- Carry the [uncertainty](../glossary/u.md#uncertainty) of the flat fields into the reconstruction.
 
 ## Gaps specific to this level
 

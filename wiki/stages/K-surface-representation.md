@@ -69,7 +69,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
   [Baktash et al. 2026](../sources/s/subgrid-marching-tetrahedra_baktash_2026.md).
   - Thin sheets and features finer than the grid keep the right connectivity; the mesh is manifold and free of [self-intersections](../glossary/s.md#self-intersection).
   - No inside or outside is needed, so open surfaces are allowed; dual variants keep sharp features.
-  - On graphics shapes at 100³ and 400³ grids, meshes were more accurate for fine features than classic marching tetrahedra at equal resolution or triangle count.
+  - On graphics shapes at 100³ and 400³ grids, meshes were more accurate for fine features than classic marching tetrahedra at equal [resolution](../glossary/r.md#resolution) or triangle count.
   - It needs crossing data that a sampled volume does not give; the paper describes marching along edges when exact crossings are missing.
 
 ### Interfaces between several materials
@@ -88,7 +88,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 
 - STL stores triangles with a normal but no unit and no [metadata](../glossary/m.md#metadata) [Library of Congress 2025e](../sources/s/stl-format-description_loc_2025.md); 3MF adds materials and metadata [3MF Consortium 2025](../sources/0-9/3mf-core-specification_3mfc_2025.md).
 - STEP AP242 can carry [tessellated geometry](../glossary/t.md#tessellated-geometry) [CAx Implementor Forum 2019](../sources/r/rp-tessellated-3d-geometry_caxif_2024.md); PLY and E57 have archival assessments [Library of Congress 2025b](../sources/l/loc-ply-format-description_loc.md) [Library of Congress 2023a](../sources/l/loc-e57-format-description_loc.md).
-  More on [CT data formats and metadata](../topics/ct-data-formats/README.md).
+  More on [Tessellated nominals and tolerances on meshes](../topics/cad-and-pmi-inputs/tessellated-nominals.md) and [Assessing file formats for archiving](../topics/reproducibility-and-archival/archival-format-assessment.md); volume formats are on [CT data formats and metadata](../topics/ct-data-formats/README.md).
 
 ## Open-source tools
 
@@ -101,7 +101,7 @@ Previous: [stage J (segmentation)](J-segmentation.md) · Next: [stage L (registr
 
 ## Uncertainty
 
-- What this stage can produce: the uncertainty of the case decision per cell [Athawale et al. 2021](../sources/u/uncertainty-visualization-mc-topology-cases_athawale_2021.md).
+- What this stage can produce: the [uncertainty](../glossary/u.md#uncertainty) of the case decision per cell [Athawale et al. 2021](../sources/u/uncertainty-visualization-mc-topology-cases_athawale_2021.md).
   Level-crossing probabilities belong to [Uncertainty of the surface position](surface-position-uncertainty.md).
 - Where the chain breaks: no source states the dimensional effect of extraction, smoothing, decimation or repair.
 - At [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md), every contributor based on [grey values](../glossary/g.md#grey-value) is lost; only the mesh remains.

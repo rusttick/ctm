@@ -2,7 +2,7 @@
 
 # Archiving CT data
 
-A first article record may have to be kept for decades, and the CT data behind it may be needed again, so the format must still be readable and the data unchanged long after the scan.
+A [first article](../../glossary/f.md#first-article) record may have to be kept for decades, and the CT data behind it may be needed again, so the format must still be readable and the data unchanged long after the scan.
 The record holds archival assessments of some of the formats CT data use and several examples of practice, but no source on archiving CT volumes or [projections](../../glossary/p.md#projection) as such.
 
 ## In brief
@@ -25,7 +25,7 @@ The record holds archival assessments of some of the formats CT data use and sev
 - The Recommended Formats Statement 2025–26 lists preferred and acceptable formats per content type [LoC Recommended Formats Statement 2025–26](../../sources/r/recommended-formats-statement_loc_2025.md):
   - datasets: character-based formats preferred when complete and lossless; acceptable are open formats endorsed by a community or agency, such as HDF;
   - dataset metadata should include the software that produced or compressed the data, checksums, version specifiers, identifiers and a key to each field;
-  - still images: highest resolution and [bit depth](../../glossary/b.md#bit-depth), uncompressed or [lossless](../../glossary/l.md#lossless-compression); TIFF, JPEG 2000 and PNG preferred; metadata embedded or in a [sidecar file](../../glossary/s.md#sidecar-file);
+  - still images: highest [resolution](../../glossary/r.md#resolution) and [bit depth](../../glossary/b.md#bit-depth), uncompressed or [lossless](../../glossary/l.md#lossless-compression); TIFF, JPEG 2000 and PNG preferred; metadata embedded or in a [sidecar file](../../glossary/s.md#sidecar-file);
   - no category or format for volumetric or tomographic data appears in this edition.
 - The record found no Library of Congress assessment for DICOM, NIfTI, NRRD or Zarr.
 
@@ -119,7 +119,6 @@ The record holds archival assessments of some of the formats CT data use and sev
 - [FAIR principles for data, software and measurements](../reproducibility-and-archival/fair-for-data-and-software.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: C](../../glossary/c.md)
-- [Glossary: F](../../glossary/f.md)
 - [HDF5, NeXus and Data Exchange](hdf5-nexus-and-data-exchange.md)
 - [National standards for NDT image data](national-nde-data-standards.md)
 - [Preservation metadata, packaging and fixity](../reproducibility-and-archival/preservation-metadata-packaging-and-fixity.md)

@@ -33,14 +33,14 @@ This page goes country by country and says which subjects the research holds for
 - Tolerancing: geometrical tolerancing on an older ISO 1101 basis, size after ISO 14405-1; see [National dialects: Japan, China and Korea](../topics/tolerancing-gdt-gps/national-dialects-asia.md).
 - Model-based definition: the JIS B 0060 series on digital product documentation; see [National practice for model-based definition](../topics/cad-and-pmi-inputs/national-mbd-practice.md).
 - A voxel format that carries material per voxel and inspection results; see [National standards for NDT image data](../topics/ct-data-formats/national-nde-data-standards.md).
-- First article: [early-stage control](../glossary/e.md#early-stage-control) in automotive supply and first-delivery inspection in rail; see [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md).
+- [First article](../glossary/f.md#first-article): [early-stage control](../glossary/e.md#early-stage-control) in automotive supply and first-delivery inspection in rail; see [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md).
 
 ## Russia and the CIS (GOST, GOST R)
 
 - Tolerancing: a GPS-derived series and a drawing-rules series in parallel, and a Soviet standard with tolerance groups; see [National dialects: Europe and the Americas](../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md).
 - Model-based definition: the [electronic geometric model](../glossary/e.md#electronic-geometric-model) is a design document [GOST 2.052](../sources/g/gost-2-052-electronic-product-model_rst_2021.md); see [National practice for model-based definition](../topics/cad-and-pmi-inputs/national-mbd-practice.md).
 - Defects: one term per concept, with deprecated synonyms and foreign equivalents [GOST 19200](../sources/g/gost-19200-iron-steel-casting-defect-terms_gost_1980.md); see [National defect schemes and crosswalks](../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md).
-- Reports and uncertainty: fixed report attributes and a federal registry of verification results; the GUM suite adopted as interstate standards. See [National report conventions](../topics/report-formats/national-report-conventions.md) and [National adoptions and guidance on uncertainty and conformity](../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md).
+- Reports and [uncertainty](../glossary/u.md#uncertainty): fixed report attributes and a federal registry of verification results; the GUM suite adopted as interstate standards. See [National report conventions](../topics/report-formats/national-report-conventions.md) and [National adoptions and guidance on uncertainty and conformity](../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md).
 - First article: [qualification tests](../glossary/q.md#qualification-test) of the first industrial lot; see [National first article regimes](../topics/first-article-inspection/fai-national-regimes.md). No national CT standard, according to one 2023 paper.
 
 ## Korea (KS)
@@ -53,7 +53,7 @@ This page goes country by country and says which subjects the research holds for
 ## Czechia and Slovakia (ČSN, STN)
 
 - Defects: Czech casting-defect schemes in several editions; see [National defect schemes and crosswalks](../topics/defects-by-material-and-process/national-defect-schemes-and-crosswalks.md).
-- Uncertainty and conformity: the Czech accreditation body forbids an overall conformity statement built from partial ones; see [National adoptions and guidance on uncertainty and conformity](../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md) and [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md).
+- Uncertainty and [conformity](../glossary/c.md#conformity): the Czech accreditation body forbids an overall conformity statement built from partial ones; see [National adoptions and guidance on uncertainty and conformity](../topics/uncertainty-and-conformity/national-uncertainty-and-conformity-guidance.md) and [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md).
 - CT: a thesis calibrated a micro-CT for length; see [Task-specific uncertainty and test-process suitability for CT](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md).
 - Certificates: a proposal for open national instrument identifiers and a digital-certificate pilot; see [Identifiers for instruments, artefacts and documents](../topics/digital-quality-infrastructure/identifiers-for-instruments-and-documents.md) and [Machine-readable statements of conformity](../topics/digital-quality-infrastructure/machine-readable-conformity-statements.md).
 - PMI: one thesis measured PMI transfer into an inspection program; see [Testing PMI in CAD software and exchange files](../topics/cad-and-pmi-inputs/pmi-conformance-testing.md).

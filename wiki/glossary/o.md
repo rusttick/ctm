@@ -9,7 +9,7 @@
 A reference model for digital archives, with functions such as ingest, archival storage and retrieval; the LOTAR series and VDA 4958 build on it. [EN 9300b](../sources/l/lotar-en9300-series_asd_2026.md) [Ball 2013](../sources/p/preserving-cad_ball_2013.md)
 The free CCSDS text, identical in model to ISO 14721:2025, defines information packages, the designated community and preservation objectives; see [The OAIS reference model](../topics/reproducibility-and-archival/oais-reference-model.md). [OAIS (CCSDS 650.0-M-3)](../sources/o/oais-reference-model_ccsds_2024.md)
 
-Main article: [Validating translations and archiving CAD](../topics/cad-and-pmi-inputs/cad-translation-validation-and-archiving.md)
+Main article: [The OAIS reference model](../topics/reproducibility-and-archival/oais-reference-model.md)
 
 ### Object identifier
 
@@ -42,7 +42,7 @@ Main article: [The GUM and measurement models](../topics/uncertainty-and-conform
 
 An uncalibrated piece of the same material class, placed beside a reference standard in a CT test so that X-rays pass through more material, as in a real part. [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md) [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md)
 
-Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 
 ### OCFL
 
@@ -180,6 +180,8 @@ Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing
 
 A method that chooses one global threshold for the whole volume; it is listed among the global threshold methods for surface determination.
 [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md) It is one of the thresholds offered by [scikit-image](../software/scikit-image.md).
+
+Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
 
 ### Out-of-distribution
 

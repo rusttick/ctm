@@ -78,7 +78,7 @@ A full-text comparison against Y14.5-2018 adds case-by-case differences [Humienn
   - where two-point measurement is impossible, as on a shaft with sector-shaped surfaces, it replaces size callouts by geometrical tolerances. Only search summaries were read.
 - A textbook presents ISO rules with a running ASME comparison: envelope checked by a two-point measurement plus a perfect-form gauge, and Ⓔ against (I) [Tornincasa 2019](../../sources/t/tech-product-documentation-iso-gps-asme_tornincasa_2019.md).
 - A Spanish study dimensions one aluminium bracket twice: to ASME on three 2D views, then to ISO 1101:2017 mostly on the 3D model [Iglesias & Cazzola Duarte 2026](../../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md).
-  - It contrasts ASME's leaning to [functional gauges](../../glossary/f.md#functional-gauge) with ISO's leaning to variables inspection on [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine) with explicit uncertainty.
+  - It contrasts ASME's leaning to [functional gauges](../../glossary/f.md#functional-gauge) with ISO's leaning to variables inspection on [coordinate measuring machines](../../glossary/c.md#coordinate-measuring-machine) with explicit [uncertainty](../../glossary/u.md#uncertainty).
   - It notes a higher total purchase cost for the many ISO standards.
 
 ## Gaps and open questions

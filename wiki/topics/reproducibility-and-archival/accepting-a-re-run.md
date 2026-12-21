@@ -57,7 +57,7 @@ The record shows four criteria in use in different communities, from bit-for-bit
 
 ## Bearing on measurement uncertainty
 
-- A metrology view treats re-obtaining the same result as one indicator of confidence inside a fuller analysis of uncertainty sources [Plant & Hanisch 2018](../../sources/r/reproducibility-metrology-perspective_plant_2018.md).
+- A metrology view treats re-obtaining the same result as one indicator of confidence inside a fuller analysis of [uncertainty](../../glossary/u.md#uncertainty) sources [Plant & Hanisch 2018](../../sources/r/reproducibility-metrology-perspective_plant_2018.md).
 - The research overview lists numerical variability beside [measurement uncertainty](../../glossary/m.md#measurement-uncertainty) as a separate sense of "uncertainty", and as a contributor for [stage Q (uncertainty)](../../stages/Q-uncertainty.md) [overviews/P0.md](../../../overviews/P0.md).
 - How a numerical-variability bound would enter a CT [uncertainty budget](../../glossary/u.md#uncertainty-budget) is not addressed in the record.
 
@@ -97,7 +97,9 @@ The record shows four criteria in use in different communities, from bit-for-bit
 - [Floating-point results across platforms](floating-point-reproducibility.md)
 - [Gaps by subject](../../threads/gaps-by-subject.md)
 - [Glossary: M](../../glossary/m.md)
+- [Glossary: R](../../glossary/r.md)
 - [Glossary: S](../../glossary/s.md)
+- [Glossary: U](../../glossary/u.md)
 - [Non-determinism in GPUs and learned components](gpu-and-machine-learning-non-determinism.md)
 - [Provenance, identifiers and signatures](../../threads/provenance-and-identifiers.md)
 - [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md)

@@ -60,7 +60,7 @@ This page lists the audit standards, lighter certifications and national criteri
 
 ## The Brazilian guideline
 
-- A 2023 resolution of the Brazilian national archives council sets guidelines for trustworthy digital archival repositories (RDC-Arq) [CONARQ RDC-Arq v2](../../sources/d/diretrizes-rdc-arq-v2_conarq_2023.md).
+- A 2023 [resolution](../../glossary/r.md#resolution) of the Brazilian national archives council sets guidelines for trustworthy digital archival repositories (RDC-Arq) [CONARQ RDC-Arq v2](../../sources/d/diretrizes-rdc-arq-v2_conarq_2023.md).
   - It builds on OAIS (the Brazilian adoption ABNT NBR 15472), ISO 16363 and ISO 16919.
   - Preservation must be tied to a trustworthy repository across the whole life cycle of a record, in current, intermediate and permanent phases.
   - Records in early phases are kept in a records-management system that preserves the archival bond and controls the life cycle.

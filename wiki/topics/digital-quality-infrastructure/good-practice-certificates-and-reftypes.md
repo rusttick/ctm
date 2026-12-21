@@ -29,7 +29,7 @@ German expert reports therefore fix a restricted "good practice" form for each k
 - The results part is not harmonised there, because the standards differ more in meaning.
 - The report notes that refTypes do not yet exist for the other certificate types.
 - An [asset administration shell](../../glossary/a.md#asset-administration-shell) [submodel](../../glossary/s.md#submodel) reuses the same core idea for quality documents [IDTA 02065-1](../../sources/i/idta-02065-digital-quality-documents_idta_2026.md); see [Asset administration shell and digital product passports](asset-administration-shell-and-product-passports.md).
-- A report on general conventions, including conformity statements, is cited by all 2026 reports but was not found.
+- A report on general conventions, including [conformity](../../glossary/c.md#conformity) statements, is cited by all 2026 reports but was not found.
 
 ## refType, id and refId
 
@@ -49,7 +49,7 @@ The shared vocabulary is kept by the German calibration service in a thesaurus t
 - Three top terms: refType namespaces; a measurand taxonomy (so far electromagnetic quantities and a template); and 36 usage rules.
   - A usage rule states where a refType may appear, for example in a measurement result, a decision-rule statement or an influence condition.
 - Namespaces include basic, math, length, mass, pressure, temperature, humidity, force, torque, flow, pH and others.
-- The basic namespace (52 terms) includes conformity terms, traceability and scope flags, and identifiers such as certificate, serial and order number.
+- The basic namespace (52 terms) includes conformity terms, [traceability](../../glossary/t.md#traceability) and scope flags, and identifiers such as certificate, serial and order number.
   - The conformity terms are on [Machine-readable statements of conformity](machine-readable-conformity-statements.md).
 - The length namespace (19 terms) covers gauge blocks only: central length, deviation from nominal length, upper and lower deviation, accuracy class, wringability and similar.
 
@@ -59,7 +59,7 @@ The shared vocabulary is kept by the German calibration service in a thesaurus t
 
 The first dimensional guide builds on schema 3.3.0 and D-SI 2.2.1 [DKD-E 4-3](../../sources/d/dcc-gauge-blocks-dkd-e-4-3_bartl_2024.md):
 
-- Results are [D-SI](../../glossary/d.md#d-si) values in metres with expanded uncertainty, [coverage factor](../../glossary/c.md#coverage-factor) and a coverage probability of about 95 % (k = 2).
+- Results are [D-SI](../../glossary/d.md#d-si) values in metres with expanded [uncertainty](../../glossary/u.md#uncertainty), [coverage factor](../../glossary/c.md#coverage-factor) and a coverage probability of about 95 % (k = 2).
 - The accuracy class of ISO 3650 is a character list with a pass or fail element and the governing standard; the class of a set is a separate result.
 - Methods refer to the guideline VDI/VDE/DGQ 2618-3.1.
 - Reference standards and their own certificates are listed under measuring equipment.

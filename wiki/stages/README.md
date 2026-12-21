@@ -28,7 +28,7 @@ For the stages as one chain, with a diagram, read [The processing pipeline](../s
 | [stage P (data quality and limits)](P-data-quality.md) | judges contrast, noise, sharpness and [detectability limits](../glossary/d.md#detectability-limit) | D0 to D3 |
 | [stage Q (uncertainty)](Q-uncertainty.md) | evaluates the [measurement uncertainty](../glossary/m.md#measurement-uncertainty) of each result | all |
 | [stage R (calibration and verification workflows)](R-calibration-and-verification.md) | tests the system and calibrates [reference objects](../glossary/r.md#reference-object) | all |
-| [stage S (results data model)](S-results-data-model.md) | defines the result record: value, uncertainty, decision, [provenance](../glossary/p.md#provenance) | all, and the system's own results ([D5 (results from the system software)](../data-levels/D5-system-results.md)) |
+| [stage S (results data model)](S-results-data-model.md) | defines the result record: value, [uncertainty](../glossary/u.md#uncertainty), decision, [provenance](../glossary/p.md#provenance) | all, and the system's own results ([D5 (results from the system software)](../data-levels/D5-system-results.md)) |
 
 ## Stage × data-level grid
 
@@ -69,7 +69,7 @@ The words mean:
 - At [D1 (corrected projections)](../data-levels/D1-corrected-projections.md), methods that need the raw detector counts drop out of every stage that has them.
 - At [D3 (post-processed volume)](../data-levels/D3-post-processed-volume.md), methods that assume the original noise of the volume may no longer hold, because the system's filters changed it.
 - At D4, [stage R (calibration and verification workflows)](R-calibration-and-verification.md) can test only the whole chain, including the system's own [surface determination](../glossary/s.md#surface-determination).
-- No stage runs on results from the system's own software ([D5 (results from the system software)](../data-levels/D5-system-results.md)); they serve only as a comparison during validation.
+- No stage runs on results from the system's own software ([D5 (results from the system software)](../data-levels/D5-system-results.md)); they serve only as a comparison during [validation](../glossary/v.md#validation).
 - Each stage page has a section on what is possible at each data level, and each [data-level page](../data-levels/README.md) lists the stages in order for data entering there.
 
 ## Sub-pages

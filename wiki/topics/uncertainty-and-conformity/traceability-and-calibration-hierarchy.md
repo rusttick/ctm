@@ -2,7 +2,7 @@
 
 # Traceability and the calibration hierarchy
 
-A measurement result is traceable when it can be related to a reference, for length the SI metre, through an unbroken chain of calibrations, each with a stated uncertainty.
+A measurement result is traceable when it can be related to a reference, for length the SI metre, through an unbroken chain of calibrations, each with a stated [uncertainty](../../glossary/u.md#uncertainty).
 For dimensional measurement the chain runs from the definition of the metre through [national metrology institutes](../../glossary/n.md#national-metrology-institute) and accredited laboratories to the instrument, and international arrangements make each link recognised across borders.
 
 ## In brief
@@ -11,9 +11,9 @@ For dimensional measurement the chain runs from the definition of the metre thro
 - [Accreditation](../../glossary/a.md#accreditation) accepts calibration by a national metrology institute under the [CIPM MRA](../../glossary/c.md#cipm-mra), or by an accredited laboratory under the ILAC arrangement; other routes only when these are not possible.
 - A [calibration and measurement capability](../../glossary/c.md#calibration-and-measurement-capability) (CMC) is the smallest uncertainty a laboratory offers under normal conditions; a certificate may not state less.
 - The top of the length chain is the mise en pratique of the metre: realisation by light travel time, interferometry and, at the nanoscale, the silicon lattice.
-- US dimensional practice has its own traceability document, ASME B89.7.5.
+- US dimensional practice has its own [traceability](../../glossary/t.md#traceability) document, ASME B89.7.5.
 - For CMMs, [acceptance tests](../../glossary/a.md#acceptance-test) and internal calibration are part of the chain; calibration intervals and drift charts keep it in force.
-- When an upstream result is only a conformity statement, a worked example shows how to carry traceability forward.
+- When an upstream result is only a [conformity](../../glossary/c.md#conformity) statement, a worked example shows how to carry traceability forward.
 
 ## What traceability means
 
@@ -119,6 +119,7 @@ For dimensional measurement the chain runs from the definition of the metre thro
 - [FAIR principles for data, software and measurements](../reproducibility-and-archival/fair-for-data-and-software.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: M](../../glossary/m.md)
+- [Glossary: N](../../glossary/n.md)
 - [How reference objects are calibrated](../reference-objects/calibrating-reference-objects.md)
 - [Key comparisons of plate and step-gauge artefacts](../reference-objects/artefact-key-comparisons.md)
 - [Laboratory uncertainty guides and top-down evaluation](laboratory-guides-and-top-down-uncertainty.md)

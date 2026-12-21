@@ -21,7 +21,7 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 - The aim is to find surfaces where [metal artefacts](../glossary/m.md#metal-artefact), joints of several materials or orientation-dependent grey values defeat a global value.
 - Test specimens for joining connections: gauge-block gaps (50 µm), an hourglass-type [structural resolution](../glossary/s.md#structural-resolution) specimen, a bore specimen and a [calotte cube](../glossary/c.md#calotte-cube).
 - [Voxel sizes](../glossary/v.md#voxel-size) went down to about 20 µm; calotte-cube centre distances were 1.6 to 9.0 mm.
-- The edge start gave higher structural and interface resolution than a global-threshold start; gaps down to 30 µm were found in the bore specimen.
+- The edge start gave higher structural and interface [resolution](../glossary/r.md#resolution) than a global-threshold start; gaps down to 30 µm were found in the bore specimen.
 - It supplies the start contour only; the host software's own surface step refines it.
 
 ### Dual-energy fusion
@@ -36,7 +36,7 @@ A single [grey value](../glossary/g.md#grey-value) threshold may not fit all of 
 ### Probability volumes per material
 
 - Local histogram analysis gives [probability density functions](../glossary/p.md#probability-density-function) and posteriors for each material [Heinzl 2008](../sources/a/analysis-visualization-industrial-ct_heinzl_2008.md).
-- The result is a fuzzy probability volume per material, shown with a visualisation of the uncertainty.
+- The result is a fuzzy probability volume per material, shown with a visualisation of the [uncertainty](../glossary/u.md#uncertainty).
 - The [Gaussian mixture model](../glossary/g.md#gaussian-mixture-model) with blurred interfaces works in a similar direction; see [Interpolation and sampling (stage H)](H-interpolation.md)
   [Brenne et al. 2021](../sources/b/blurred-interface-mixture-model-tomography_brenne_2021.md).
 

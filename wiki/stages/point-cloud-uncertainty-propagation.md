@@ -2,7 +2,7 @@
 
 # Propagating uncertainty through point clouds and fitted features
 
-Analytical propagation computes the uncertainty of a result from the uncertainties of its inputs by formulas, instead of repeating the measurement.
+Analytical propagation computes the [uncertainty](../glossary/u.md#uncertainty) of a result from the uncertainties of its inputs by formulas, instead of repeating the measurement.
 For coordinate measurements it starts from the [covariance](../glossary/c.md#covariance) of the measured points and carries it into fitted features and dimensions; the models found were built for [coordinate measuring machines](../glossary/c.md#coordinate-measuring-machine) and would need a covariance for CT points as input.
 
 ## In brief
@@ -46,7 +46,7 @@ For coordinate measurements it starts from the [covariance](../glossary/c.md#cov
 
 ## Validation
 
-- In the project's validation campaign, method B1, tested on a hyperbolic paraboloid, gave a higher uncertainty than the reference and than method A [Frese et al. 2022](../sources/e/eucom-d3-d4-report_euramet_2022.md).
+- In the project's [validation](../glossary/v.md#validation) campaign, method B1, tested on a hyperbolic paraboloid, gave a higher uncertainty than the reference and than method A [Frese et al. 2022](../sources/e/eucom-d3-d4-report_euramet_2022.md).
 - The B methods were under study for a possible ISO 15530-5 [EUCoM consortium 2022](../sources/e/eucom-final-publishable-report_euramet_2022.md).
 
 ## What this means for CT

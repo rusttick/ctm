@@ -9,6 +9,8 @@
 A convolutional neural network design used by several sources for image-to-image tasks such as artefact extraction and volume improvement.
 [Park et al. 2017](../sources/n/nonlinear-decomposition-ct-metal-artifact-reduction_park_2017.md) [Rahman et al. 2023](../sources/d/deep-learning-workflow-accelerated-industrial-xct_rahman_2023.md) The research holds no description of its structure.
 
+Main article: [Learned segmentation](../stages/learned-segmentation.md)
+
 ### U3D
 
 *Also: Universal 3D; ECMA-363*
@@ -16,6 +18,17 @@ A convolutional neural network design used by several sources for image-to-image
 A binary 3D format for meshes, points and lines with levels of detail, embeddable in PDF; it defines no PMI. [Ecma International 2007](../sources/u/u3d-universal-3d-file-format_ecma_2007.md)
 
 Main article: [JT, IGES and 3D PDF](../topics/cad-and-pmi-inputs/lightweight-and-legacy-cad-formats.md)
+
+### Uncertainty
+
+A term with several senses in the record:
+- the GUM's [measurement uncertainty](m.md#measurement-uncertainty): the spread of values that can reasonably be attributed to the measured quantity;
+- in ISO GPS, further terms attached to the specification and the method rather than to the measurement alone, such as [specification uncertainty](s.md#specification-uncertainty), [correlation uncertainty](c.md#correlation-uncertainty) and [method uncertainty](m.md#method-uncertainty): see [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md);
+- in verification tests of instruments, the [test value uncertainty](t.md#test-value-uncertainty) of ISO 14253-5;
+- in computing, the numerical variability of results between runs and platforms: see [Floating-point results across platforms](../topics/reproducibility-and-archival/floating-point-reproducibility.md) and [Accepting a re-run](../topics/reproducibility-and-archival/accepting-a-re-run.md).
+The senses are set out in the research overview [overviews/P0.md](../../overviews/P0.md), § 6.2.
+
+Main article: [Metrology vocabulary and basic concepts](../topics/uncertainty-and-conformity/metrology-vocabulary.md)
 
 ### Uncertainty budget
 
@@ -76,4 +89,4 @@ Main article: [Surface representation (stage K)](../stages/K-surface-representat
 A 128-bit identifier, written as 32 hexadecimal digits in five groups, that is unique without a central registry. (general definition)
 A joint STEP and QIF practice uses UUIDs to link design characteristics to measured results. [CAx Implementor Forum and Digital Metrology… 2026](../sources/r/rp-cross-domain-exchange-downstream_caxif_2026.md)
 
-Main article: [Formats for result records](../stages/result-record-formats.md)
+Main article: [Linking the definition to inspection data](../topics/cad-and-pmi-inputs/definition-to-inspection-links.md)

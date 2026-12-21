@@ -3,7 +3,7 @@
 # Tolerancing specific to manufacturing processes
 
 Castings, mouldings, weldments, composites, extrusions and additive parts are often specified with tolerances and symbols from standards written for that process, beside or instead of the general GPS rules.
-A first article of such a part must be checked against those standards, and some of them are not consistent with ISO GPS.
+A [first article](../../glossary/f.md#first-article) of such a part must be checked against those standards, and some of them are not consistent with ISO GPS.
 
 ## In brief
 
@@ -66,7 +66,7 @@ A first article of such a part must be checked against those standards, and some
   - two voxel sets for the minimum- and maximum-material continua form a voxel [tolerance zone](../../glossary/t.md#tolerance-zone), close in meaning to a non-centred surface profile zone;
   - verification compares a CT volume directly with the voxel nominal by normalised [mutual information](../../glossary/m.md#mutual-information), without surface extraction;
   - on one bracket (CT at 40 kV, 200 µA, 0.075 s integration, 40.71 µm voxels) it reports a value of 0.715 after registration;
-  - whether this value can state conformity needs further study.
+  - whether this value can state [conformity](../../glossary/c.md#conformity) needs further study.
 - A 2022 review of lattice tolerancing splits lattice tolerances into size (strut thickness, cell size), form, orientation and position [Pei et al. 2022](../../sources/g/gdt-am-pbf-lattices-review_pei_2022.md):
   - it reports the [total supplemental surface](../../glossary/t.md#total-supplemental-surface) concept proposed for ASME Y14.46: a surface bounding a lattice region, carrying a tolerance, verified by CMM, CT or [focus-variation microscopy](../../glossary/f.md#focus-variation-microscopy);
   - it states the concept does not cover all lattice classes, and that standardised artefacts and measurement approaches for lattices are missing.

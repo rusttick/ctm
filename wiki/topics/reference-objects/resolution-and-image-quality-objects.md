@@ -18,11 +18,11 @@ This page describes those objects; the methods and figures of merit are on [Meas
 
 ### Hourglass
 
-- The hourglass is two equal spheres touching; the blurred neck where they meet measures resolution [Moroni & Petrò 2018](../../sources/p/performance-verification-3d-xct-discussion_moroni_2018.md).
+- The hourglass is two equal spheres touching; the blurred neck where they meet measures [resolution](../../glossary/r.md#resolution) [Moroni & Petrò 2018](../../sources/p/performance-verification-3d-xct-discussion_moroni_2018.md).
   - One evaluation takes the neck height h from sphere diameter D and neck diameter d as h = D − √(D² − d²), in nine steps.
   - Hourglasses of Ø5 mm and Ø1 mm spheres were used at 37 µm and 2.1 µm voxels.
 - A Padova thesis extends the evaluation to several neck heights and diameters [Zanini 2017](../../sources/x/xct-coordinate-metrology-industrial_zanini_2017.md).
-  - Its hourglasses are of 8 mm alumina, ruby and borosilicate spheres, calibrated for diameter and form on a CMM with 1.5 µm uncertainty.
+  - Its hourglasses are of 8 mm alumina, ruby and borosilicate spheres, calibrated for diameter and form on a CMM with 1.5 µm [uncertainty](../../glossary/u.md#uncertainty).
   - A [median filter](../../glossary/m.md#median-filter) improved [probing errors](../../glossary/p.md#probing-error) on the two spheres while it worsened structural resolution.
 - The primary hourglass paper of 2017 was behind a wall.
 
@@ -121,6 +121,7 @@ This page describes those objects; the methods and figures of merit are on [Meas
 - [Focal spot, geometric unsharpness and source stability](../xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [Glossary: A](../../glossary/a.md)
 - [Glossary: H](../../glossary/h.md)
+- [Glossary: S](../../glossary/s.md)
 - [Image quality and resolution verification](../ct-standards-and-verification/ct-image-quality-verification.md)
 - [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
 - [Measuring the focal spot](../xray-physics-and-material-limits/focal-spot-measurement.md)

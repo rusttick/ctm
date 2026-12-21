@@ -93,7 +93,7 @@ Physics of penetration and material limits is on [Penetration limits and voltage
 
 ## Uncertainty
 
-- Planning produces no uncertainty value of its own. It sets the conditions under which later contributors arise.
+- Planning produces no [uncertainty](../glossary/u.md#uncertainty) value of its own. It sets the conditions under which later contributors arise.
 - The draft ISO acceptance test lets error limits grow with penetration length, for example in the form A + B·L + C·L_p [ISO/DIS 10360-11](../sources/i/iso-dis-10360-11-preview_iso_2021.md).
 - Sources relate quality to material through penetration limits, a transmission threshold, material-dependent errors and [detectability limits](../glossary/d.md#detectability-limit) [Dewulf et al. 2022](../sources/m/metrological-traceability-performance-xct_dewulf_2022.md) [Gallardo et al. 2025](../sources/m/metal-polymer-assembly-xct-intensity_gallardo_2025.md) [Matsuzaki et al. 2015](../sources/m/material-dependent-xct-errors_matsuzaki_2015.md).
 - Where the chain breaks: no source maps material and thickness to a confidence value carried to the result.

@@ -10,7 +10,7 @@ This page describes those objects; the methods that use them are on [Geometry ca
 - Some objects are used in single radiographs, some in full scans; radiographic ones may use dense materials such as steel, tomographic ones must be fully penetrated.
 - Point-marker [phantoms](../../glossary/p.md#phantom) carry small spheres or balls at known places; many designs come from medical cone-beam CT.
 - Thin [hole grids](../../glossary/h.md#hole-grid-standard) in [invar](../../glossary/i.md#invar) foil, imaged in two radiographs 180° apart, gave the voxel size to about 1e-5 at moderate magnification.
-- A tungsten-on-aluminium hole-grid plate was calibrated for detector distortion with 5 µm uncertainty.
+- A tungsten-on-aluminium hole-grid plate was calibrated for detector distortion with 5 µm [uncertainty](../../glossary/u.md#uncertainty).
 - [Multi-sphere standards](../../glossary/m.md#multi-sphere-standard) calibrated down to 100 nm served geometry determination in a European project.
 - Imaging methods often assume a perfectly known phantom; its manufacturing errors enter the estimate.
 

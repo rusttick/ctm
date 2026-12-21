@@ -2,7 +2,7 @@
 
 # Multi-scan fusion (stage M)
 
-Multi-scan [fusion](../glossary/d.md#data-fusion) combines several measurements of one part: CT scans in different orientations, at different energies or resolutions, or CT together with [tactile](../glossary/t.md#tactile-measurement) or optical data.
+Multi-scan [fusion](../glossary/d.md#data-fusion) combines several measurements of one part: CT scans in different orientations, at different energies or [resolutions](../glossary/r.md#resolution), or CT together with [tactile](../glossary/t.md#tactile-measurement) or optical data.
 Each scan sees some regions badly, through artefacts, limited resolution or lower accuracy, and fusion aims to take each region from the data that see it best.
 
 Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensional evaluation)](N-dimensional-evaluation.md) · Works on: [D0 (raw projections)](../data-levels/D0-raw-projections.md), [D1 (corrected projections)](../data-levels/D1-corrected-projections.md) (joint reconstruction); [D2 (reconstructed volume)](../data-levels/D2-reconstructed-volume.md) (fusion of volumes); [D4 (surface mesh or point cloud)](../data-levels/D4-surface-mesh.md) (fusion of points)
@@ -29,7 +29,7 @@ Previous: [stage L (registration)](L-registration.md) · Next: [stage N (dimensi
 
 ### Scans in several orientations
 
-- Scanning in several orientations is [multi-orientation tomography](../glossary/m.md#multi-orientation-tomography). Its CT sources aim at fewer artefacts or fewer views, not at lower uncertainty.
+- Scanning in several orientations is [multi-orientation tomography](../glossary/m.md#multi-orientation-tomography). Its CT sources aim at fewer artefacts or fewer views, not at lower [uncertainty](../glossary/u.md#uncertainty).
 - One study scanned objects reoriented by hand, without a multi-axis stage [Kostenko et al. 2018](../sources/r/registration-based-multi-orientation-tomography_kostenko_2018.md).
   - First reconstructions were registered (moments, then [mutual information](../glossary/m.md#mutual-information)); all projections were then reconstructed together, each scan with its own transform.
   - Compared: weighted fusion of separate [FDK](../glossary/f.md#fdk-algorithm) volumes, [SIRT](../glossary/a.md#algebraic-reconstruction), [penalised weighted least squares](../glossary/p.md#penalised-likelihood) (PWLS) and a robust Student's t variant.

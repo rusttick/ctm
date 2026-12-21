@@ -9,7 +9,7 @@ Exchange files can carry check values that let the receiver confirm nothing chan
 
 - [Validation properties](../../glossary/v.md#validation-property) are values such as volume, surface area and centroid, written into a STEP file so a receiver can recompute and compare them.
 - A cloud of sample points on each face (COPS) lets the receiver check that every translated face stays within an accepted deviation.
-- [Tessellated geometry](../../glossary/t.md#tessellated-geometry) and PMI have their own validation properties.
+- [Tessellated geometry](../../glossary/t.md#tessellated-geometry) and PMI have their own [validation](../../glossary/v.md#validation) properties.
 - When the 3D model is the authority, its geometry can deform in translation, archiving or CAD upgrade; a Japanese paper reports that the US aviation regulator asks industry to define a check against this.
 - [LOTAR](../../glossary/l.md#lotar) (EN 9300) is the aerospace series for long-term archiving and retrieval of CAD and PMI, typically in STEP AP242 with validation properties.
 - An aerospace thesis kept exact geometry in [3D PDF](../../glossary/0-9.md#3d-pdf) with PRC, but annotations and assemblies needed other routes.
@@ -110,7 +110,6 @@ Exchange files can carry check values that let the receiver confirm nothing chan
 - [Checking the quality of a supplied definition](definition-quality-checking.md)
 - [Glossary: C](../../glossary/c.md)
 - [Glossary: L](../../glossary/l.md)
-- [Glossary: O](../../glossary/o.md)
 - [Glossary: V](../../glossary/v.md)
 - [JT, IGES and 3D PDF](lightweight-and-legacy-cad-formats.md)
 - [Keeping the evidential value of archived records](../reproducibility-and-archival/evidential-value-over-time.md)

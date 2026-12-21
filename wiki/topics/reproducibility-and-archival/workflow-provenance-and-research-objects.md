@@ -44,7 +44,7 @@ This page covers levels of [workflow provenance](../../glossary/w.md#workflow-pr
   - The crate does not depend on the archive format that stores it: BagIt, OCFL, git or ZIP.
   - It is referenced by a [persistent identifier](../../glossary/p.md#persistent-identifier).
 - Profiles specialise crates for particular uses; the paper surveys uses in several domains, including regulatory sciences.
-- The authors keep formal semantics light on purpose; validation depends on community profiles.
+- The authors keep formal semantics light on purpose; [validation](../../glossary/v.md#validation) depends on community profiles.
 
 ## Recording workflow runs
 

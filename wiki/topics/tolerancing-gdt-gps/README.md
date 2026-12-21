@@ -26,7 +26,7 @@ A CT measurement can only be judged against such a specification once it is clea
 - [General tolerances](general-tolerances.md) — ISO 22081, the ISO 2768 succession, German values and 3D models, legacy and process-specific tables.
 - [Statistical and population tolerancing](statistical-tolerancing.md) — population specifications, ASME [statistical tolerancing](../../glossary/s.md#statistical-tolerancing), statistical size and rank-order zones.
 - [Formal semantics and proposed tolerancing languages](tolerance-semantics-and-languages.md) — interpretation and representation models, early theories, [GeoSpelling](../../glossary/g.md#geospelling), ontologies and proposed alternative languages.
-- [The measurand and verification of tolerances](tolerance-measurand-and-verification.md) — operators, deriving one value from a zone, open defaults, GPS uncertainty terms, verification standards.
+- [The measurand and verification of tolerances](tolerance-measurand-and-verification.md) — operators, deriving one value from a zone, open defaults, GPS [uncertainty](../../glossary/u.md#uncertainty) terms, verification standards.
 - [Surface texture indications](surface-texture-indications.md) — ISO 21920 profile and ISO 25178 areal indications, acceptance rules, functional specification.
 - [Tolerancing specific to manufacturing processes](process-specific-tolerancing.md) — castings, mouldings, welded structures, composites, extrusion product standards and additive lattices.
 - [Legacy editions on old drawings](legacy-tolerancing-editions.md) — the American and ISO edition chains, German legacy rules, the UK and Canadian standards.
@@ -41,7 +41,7 @@ A CT measurement can only be judged against such a specification once it is clea
   - [ISO 16610 profile and surface filters](../../stages/iso-16610-filters.md) — the filters ISO GPS does not set by default.
 - [stage L (registration)](../../stages/L-registration.md) — datums and [datum reference frames](../../glossary/d.md#datum-reference-frame); the ASME constrained least-squares default and other fitting choices ([Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)).
 - [stage Q (uncertainty)](../../stages/Q-uncertainty.md) — specification and [method uncertainty](../../glossary/m.md#method-uncertainty), and the [definitional uncertainty](../../glossary/d.md#definitional-uncertainty) of an ill-defined measurand, join the [measurement uncertainty](../../glossary/m.md#measurement-uncertainty).
-- [stage I (surface determination)](../../stages/I-surface-determination.md) — one proposal checks conformity on the voxel volume directly, without a surface; whether that can state conformity is open.
+- [stage I (surface determination)](../../stages/I-surface-determination.md) — one proposal checks [conformity](../../glossary/c.md#conformity) on the voxel volume directly, without a surface; whether that can state conformity is open.
 - [stage S (results data model)](../../stages/S-results-data-model.md) — results are reported per tolerance; ASME has a reporting standard built on its actual values.
 
 ## Open questions across the subject

@@ -2,7 +2,7 @@
 
 # Metrology vocabulary and basic concepts
 
-Words such as [measurand](../../glossary/m.md#measurand), error, uncertainty, precision and traceability have fixed meanings in metrology, set by an international vocabulary and its national versions.
+Words such as [measurand](../../glossary/m.md#measurand), error, [uncertainty](../../glossary/u.md#uncertainty), precision and [traceability](../../glossary/t.md#traceability) have fixed meanings in metrology, set by an international vocabulary and its national versions.
 A CT result is stated, checked and argued about in these words, so their exact sense matters before any method is compared.
 
 ## In brief
@@ -13,7 +13,7 @@ A CT result is stated, checked and argued about in these words, so their exact s
 - A fourth edition is a committee draft (2023); it adds nominal properties and their "examination", and is not yet published.
 - The GUM suite has its own introduction, which explains the vocabulary of an uncertainty evaluation step by step.
 - National vocabularies follow the VIM: German DIN 1319, Japanese JIS Z 8103, Russian RMG 29, Chinese JJF 1001, and official Spanish and Portuguese translations.
-- Several words carry different senses in different parts of this wiki: reproducibility, calibration, validation, traceability, resolution.
+- Several words carry different senses in different parts of this wiki: reproducibility, calibration, [validation](../../glossary/v.md#validation), traceability, [resolution](../../glossary/r.md#resolution).
 
 ## The VIM, third edition
 
@@ -81,7 +81,7 @@ The research overview records terms that mean different things in different area
 - Traceability: [metrological traceability](../../glossary/m.md#metrological-traceability) to the SI, as against record or identifier traceability.
 - Uncertainty: GUM measurement uncertainty, as against the GPS terms such as [specification uncertainty](../../glossary/s.md#specification-uncertainty), and [test value uncertainty](../../glossary/t.md#test-value-uncertainty) for instrument checks.
 - Resolution: of a measuring device in GPS and gauge-study terms, as against [voxel size](../../glossary/v.md#voxel-size) or [spatial resolution](../../glossary/s.md#spatial-resolution) in CT.
-- Conformity: a statement of conformity from a [decision rule](../../glossary/d.md#decision-rule), as against an authority's [conformity inspection](../../glossary/c.md#conformity-inspection).
+- [Conformity](../../glossary/c.md#conformity): a statement of conformity from a [decision rule](../../glossary/d.md#decision-rule), as against an authority's [conformity inspection](../../glossary/c.md#conformity-inspection).
   - Czech practice separates a laboratory's statement of conformity from a product declaration of conformity [ČIA MPA 10-01](../../sources/a/application-iso-17025-mpa-10-01_cia_2023.md).
 
 ## Gaps and open questions
@@ -127,11 +127,14 @@ The research overview records terms that mean different things in different area
 
 - [CT vocabulary standards](../ct-standards-and-verification/ct-vocabulary-standards.md)
 - [Defect, imperfection, flaw and discontinuity](../defects-by-material-and-process/defect-imperfection-flaw-vocabulary.md)
+- [Glossary: C](../../glossary/c.md)
 - [Glossary: D](../../glossary/d.md)
 - [Glossary: I](../../glossary/i.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: R](../../glossary/r.md)
 - [Glossary: T](../../glossary/t.md)
+- [Glossary: U](../../glossary/u.md)
+- [Glossary: V](../../glossary/v.md)
 - [Measurement uncertainty and conformity](README.md)
 - [National adoptions and guidance on uncertainty and conformity](national-uncertainty-and-conformity-guidance.md)
 - [Ontologies and semantic approaches for certificates](../digital-quality-infrastructure/ontologies-for-certificates.md)
