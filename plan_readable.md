@@ -251,3 +251,37 @@ Working-rule changes needed:
 - No new research, no gap passes, no analysis or design.
 - No change to any `log.md`, `excluded.md` or source entry.
 - No static-site generator; the same `wiki/` folder could later be served by GitHub Pages if you want search and a sidebar.
+
+## 10. Decisions and progress
+
+Decisions (user, 2026-12-21):
+
+- § 6: all four as recommended (marked general definitions; record stays in place; `scripts/wiki.py` kept in the repository; one page per source).
+- Models: no haiku. Written pages are delegated to opus; sonnet only for simple, verifiable tasks. Runs stay serial.
+- No pilot gate: the whole wiki is built, then the orchestrator audits once and delegates repairs.
+- `README.md` keeps its index form; the first bullet links to `wiki/README.md`, which is the front page.
+- Commits may be pushed to `origin` (this repository only).
+
+Changes to the plan that follow from these:
+
+- The front page is `wiki/README.md`, not the root `README.md`.
+- Writers use link shorthand (`[@key]`, `[[page]]`) that `scripts/wiki.py build` expands; the build also fills each page's "Sources" and "Referenced by".
+- The coverage check works per record file: every source a record file cites must be cited by the pages built from that file.
+
+Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
+
+- [x] 1. Script, skeleton of stub pages, generated source and software pages, writing rules
+- [ ] 2. Stages H, I (pilot for the template; checked by the orchestrator before the next run)
+- [ ] 3. Stages B, C, D
+- [ ] 4. Stages E, F
+- [ ] 5. Stages J, K
+- [ ] 6. Stages L, M
+- [ ] 7. Stage N
+- [ ] 8. Stage O
+- [ ] 9. Stages P, Q, R
+- [ ] 10. Stages A, G, S
+- [ ] 11–22. Topic folders, in the order of the table in § 3.2
+- [ ] 23. Data-level pages, stages hub, start pages
+- [ ] 24. Threads, gaps page, about pages, topics hub, front page
+- [ ] 25. Glossary consolidation and missing links
+- [ ] 26. Audit by the orchestrator, then repair runs

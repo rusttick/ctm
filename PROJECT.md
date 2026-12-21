@@ -110,6 +110,10 @@ Analysis, evaluation matrices and design come after the research phase.
   Put one point or sentence per line.
   Keep tables small and use footnotes as needed.
   Do not spend effort auditing line width or formatting.
+- Exception (user decision 2026-12-21): pages under `wiki/` are written for reading on GitHub and follow `wiki/about/writing-rules.md`.
+  The wiki restates the research record by subject; the record itself (`areas/`, `overviews/`, the root files) stays as it is.
+  `scripts/wiki.py` generates and checks the wiki and is kept in the repository, as an exception to the rule on helper scripts.
+  Glossary entries may give a one-line general definition of common vocabulary that no source defines, marked "general definition".
 - Files live in the project folder, with one subfolder per research area and others as needed
   (the layout is in `RESEARCH_GUIDELINES.md` § 7).
   `README.md` is a very terse index.
@@ -122,6 +126,7 @@ Analysis, evaluation matrices and design come after the research phase.
   Large and temporary files stay out of git (see `.gitignore`).
 - GitHub is read-only: never write to GitHub in any way, and never act on the user's account, repositories or projects.
   `gh` is used only to clone.
+  Exception (user decision 2026-12-21): commits may be pushed to this project's own repository (`origin`) and to no other.
   Anonymous reads (web pages, unauthenticated API calls, clones, release assets and large binaries) are allowed.
   The research-phase permission rules are in `.claude/settings.json`.
   The user will restore their default permissions when research ends.

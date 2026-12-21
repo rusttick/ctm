@@ -311,6 +311,8 @@ README.md  PROJECT.md  RESEARCH_GUIDELINES.md  AREAS.md  STATUS.md      shared d
 PAYWALLED.md  MANUAL_DOWNLOADS.md                                       access lists (§ 9.5, § 9.6)
 areas/<AREA>/                                                           one folder per research area (§ 7.2)
 overviews/P<n>.md                                                       phase overviews, layer L4 (§ 10)
+wiki/                                                                   reading layer for GitHub, built from the record (wiki/about/writing-rules.md)
+scripts/wiki.py                                                         generator and link checker for wiki/
 library/                                                                downloads and text caches (§ 7.3), git-ignored
 data/                                                                   large binaries, datasets, release assets, git-ignored
 clones/                                                                 cloned repositories, git-ignored
