@@ -28,6 +28,15 @@ In CT surface determination it can supply start points that a sub-voxel step the
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
 
+### Casting tolerance grade
+
+*Also: casting tolerance grades; DCTG; GCTG; RMAG; DCTG 15wt; machining allowance grade*
+
+One of the grades in ISO 8062-3 that set general dimensional and geometrical tolerances and machining allowances for castings, named DCTG, GCTG and RMAG. [ISO 8062-3:2023](../sources/i/iso-8062-3-castings-general-tolerances_iso_2023.md)
+The 2023 edition replaced grade DCTG 16 by DCTG 15wt to clarify wall thickness.
+
+Main article: [Tolerancing specific to manufacturing processes](../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
+
 ### Cavity
 
 *Also: cavities; mould cavity; mold cavity; multi-cavity tool; multi-cavity mould; Formnest*
@@ -151,6 +160,15 @@ A shape factor of a single pore defined in the BDG P 203 guideline; the research
 The guideline states that it depends strongly on resolution and should be used only for comparison. [BDG P 203](../sources/b/bdg-p203-ct-porosity-guideline_bdg_2019.md)
 
 Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
+
+### Composite tolerance
+
+*Also: composite tolerancing; composite tolerances; composite position; composite positional tolerance; composite profile; multiple single-segment; PLTZF; FRTZF; 복합윤곽공차*
+
+An ASME callout with one symbol and two or more rows: the upper row locates a pattern or surface to the datums, the lower rows control only orientation, spacing or form. [Qin et al. 2017](../sources/c/composite-positional-tolerance-semantics-ontology_qin_2016.md) [김준호 Kim et al. 2016](../sources/c/composite-multiple-segment-profile_kim_2016.md)
+ISO no longer defines composite frames and uses combined zones instead. [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md)
+
+Main article: [ASME Y14.5 and the American standards line](../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
 
 ### Cone beam
 
@@ -314,6 +332,14 @@ Noise whose values in neighbouring pixels or voxels are not independent of each 
 Detector blur correlates the noise of projections, and reconstruction correlates the noise between voxels. [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md) [Hendriksen et al. 2020](../sources/n/noise2inverse-denoising-tomography_hendriksen_2020.md)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Correlation uncertainty
+
+*Also: niepewność korelacji*
+
+In the GPS uncertainty terms, the uncertainty in how well a specification expresses the function the part must fulfil. [Morse et al. 2018b](../sources/t/tolerancing-managing-uncertainty_morse_2018.md) [Humienny 2007](../sources/g/geometrical-tolerances-measure-new-iso_humienny_2007.md)
+
+Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 
 ### Correspondence
 

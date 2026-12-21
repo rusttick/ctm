@@ -61,7 +61,7 @@ Main article: [First article equivalents across sectors](../topics/first-article
 
 ### Envelope requirement
 
-*Also: envelope; envelope rule; Hüllbedingung; Rule #1; independence principle*
+*Also: envelope; envelope rule; Hüllbedingung; Rule #1*
 
 A rule for features of size that the surface must not cross a perfect-form envelope at maximum material size. (general definition)
 ASME Y14.5 works with Rule #1 and the actual mating envelope; the dimensioning standard declared in a model (ASME or ISO) sets whether envelope or independence is the default. [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md) [CAx Implementor Forum 2024](../sources/r/rp-pmi-representation-presentation-ap242_caxif_2024.md)
@@ -101,6 +101,15 @@ Main article: [Pore and void measures](../stages/pore-and-void-measures.md)
 A smooth step-shaped model of a blurred edge profile; fitting it gives the edge location and the blur width. [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md)
 
 Main article: [Measuring resolution and noise](../stages/resolution-and-noise-measurement.md)
+
+### ESKD
+
+*Also: ЕСКД; Unified system for design documentation; Единая система конструкторской документации*
+
+The Russian and interstate series of standards for design documentation; its standard GOST 2.308 sets how geometrical tolerances are indicated on drawings. [TK 482 2022](../sources/g/gost-r-2-308-explanatory-note_tk482_2022.md)
+In Russia it runs beside a GPS-derived series; a 2023 edition removed most conflicts between them. [GOST R 2.308-2023](../sources/g/gost-r-2-308-form-location-tolerances_rst_2023.md)
+
+Main article: [National dialects: Europe and the Americas](../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 
 ### Essential point set
 

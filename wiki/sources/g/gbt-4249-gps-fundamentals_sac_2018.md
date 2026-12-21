@@ -31,5 +31,5 @@ GB/T 4249-2018 产品几何技术规范（GPS） 基础 概念、原则和规则
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
 <!-- referenced-by:end -->

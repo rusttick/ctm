@@ -46,6 +46,15 @@ Light spreading inside the scintillator that adds signal beyond the directly hit
 
 Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 
+### Verification operator
+
+*Also: verification operators; opérateur de vérification*
+
+The set of operations a measurement actually performs to check a GPS specification, as against the specification operator that states its meaning. [ISO 17450-2:2012](../sources/i/iso-17450-2-tenets-operators-uncertainties_iso_2012.md)
+ISO 5459 leaves the verification operator for datums out of scope. [ISO 5459:2024](../sources/i/iso-5459-datums-datum-systems_iso_2024.md)
+
+Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+
 ### Virtual CMM
 
 *Also: virtual coordinate measuring machine; virtual CMMs; virtual CT*
@@ -54,6 +63,15 @@ A simulation of a coordinate measuring machine, or of a CT system, that repeats 
 ISO/TS 15530-4 sets requirements for such software. [ISO/TS 15530-4:2008](../sources/i/iso-ts-15530-4-simulation_iso_2008.md)
 
 Main article: [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
+
+### Virtual condition
+
+*Also: virtual size; virtual sizes; maximum material virtual size; least material virtual size; MMVS; MMVC; virtual boundary; 最大実体実効状態*
+
+The fixed boundary formed by a feature's maximum (or least) material size combined with its geometrical tolerance; material requirements are read against it. (general definition)
+ISO 2692:2021 allows this virtual size to be indicated directly. [ISO 2692:2021](../sources/i/iso-2692-mmr-lmr-rpr_iso_2021.md) [鈴木伸哉 Suzuki & 小池忠男 Koike 2018](../sources/m/mmr-explanation_suzuki_2018.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
 ### Virtual experiment
 

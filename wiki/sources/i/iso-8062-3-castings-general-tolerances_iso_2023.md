@@ -30,5 +30,8 @@ ISO 8062-3:2023 Geometrical product specifications (GPS) — Dimensional and geo
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
+- [Glossary: C](../../glossary/c.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+- [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

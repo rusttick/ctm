@@ -31,5 +31,5 @@ UNI 7226-1:1986 (part 1, geometrical tolerancing: symbols, indications and defin
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 <!-- referenced-by:end -->

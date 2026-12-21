@@ -24,5 +24,6 @@ GB/T 1958-2017 产品几何技术规范（GPS） 几何公差 检测与验证 / 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

@@ -36,5 +36,10 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Geometrical tolerances and their modifiers](../../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: V](../../glossary/v.md)
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 - [製品の幾何特性仕様（GPS）の国際標準化の動向](../g/gps-international-standardisation-trends_takamasu_2010.md)
 <!-- referenced-by:end -->

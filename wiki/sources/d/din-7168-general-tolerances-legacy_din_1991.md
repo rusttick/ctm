@@ -25,4 +25,6 @@ DIN 7168:1991-04 Allgemeintoleranzen; Längen- und Winkelmaße, Form und Lage; N
 ## Referenced by
 
 - [DIN ISO 2768-2:1991-04 — Allgemeintoleranzen; Toleranzen für Form und Lage ohne einzelne Toleranzeintragung; identisch mit ISO 2768-2:1989 (General tolerances; geometrical tolerances for features without individual tolerance indications)](din-iso-2768-2-general-geometrical-tolerances_din_1991.md)
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
 <!-- referenced-by:end -->

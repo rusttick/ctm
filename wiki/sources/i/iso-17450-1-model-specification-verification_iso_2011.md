@@ -28,5 +28,7 @@ ISO 17450-1:2011 Geometrical product specifications (GPS) â€” General concepts â
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: S](../../glossary/s.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 <!-- referenced-by:end -->

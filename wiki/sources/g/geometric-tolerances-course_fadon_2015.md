@@ -33,5 +33,7 @@ Fadón Salazar, F. (2015). Tema 2.4: Tolerancias geométricas (course "Expresió
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+- [Glossary: P](../../glossary/p.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 <!-- referenced-by:end -->

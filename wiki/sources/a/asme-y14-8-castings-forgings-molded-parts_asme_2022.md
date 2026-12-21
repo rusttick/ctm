@@ -29,4 +29,5 @@ ASME Y14.8-2022 Castings, Forgings, and Molded Parts — Engineering Product Def
 ## Referenced by
 
 - [ASME Y14.37-2019 — Product Definition for Composite Parts](asme-y14-37-composite-parts_asme_2019.md)
+- [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

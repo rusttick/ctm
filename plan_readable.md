@@ -281,7 +281,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 9. Stages P, Q, R (8 pages, 54 glossary entries)
 - [x] 10. Stages A, G, S (5 pages, 47 glossary entries)
 - [x] 11. Topic: first article inspection (13 pages, 53 glossary entries)
-- [ ] 12–22. The other eleven topic folders, in the order of the table in § 3.2
+- [x] 12. Topic: tolerancing, GD&T and GPS (16 pages, 39 glossary entries)
+- [ ] 13–22. The other ten topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -338,3 +339,7 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Digest says "annual" layout inspection citing the IATF FAQ; the entry has no "annual".
   - Digest attributes several points to NASA-STD-6030 and to the Lockheed guidebook that their entries do not hold.
   - Key year differs from citation: Lockheed guidebook (2024 vs 2026 edition), Wikipedia FAI entry (2026 vs 2025).
+- Run 12 (tolerancing):
+  - Feng & Hopp 1991 is recorded twice: in P0-02 and in T05, under two keys.
+  - Earlier ISO 5458 edition: the ISO 5458 entry says 1998, humienny_2020 says 2000, humienny_2023 says 1988.
+  - GOST R 53442-2015 adoption degree: its entry says "not verified"; zimina_2023 calls it a modified adoption of ISO 1101:2012.

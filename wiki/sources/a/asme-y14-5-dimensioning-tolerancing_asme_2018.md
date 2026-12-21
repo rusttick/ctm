@@ -30,5 +30,7 @@ ASME Y14.5-2018 (R2024) Dimensioning and Tolerancing (status: current, stabilize
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
 - [ASME Y14.5-2009 — Dimensioning and Tolerancing — Engineering Drawing and Related Documentation Practices](asme-y14-5-dimensioning-tolerancing_asme_2009.md)
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 <!-- referenced-by:end -->

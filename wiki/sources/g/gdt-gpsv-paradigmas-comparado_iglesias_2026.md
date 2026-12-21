@@ -29,5 +29,12 @@ Iglesias, M.; Cazzola Duarte, G. (2026). Estudio comparado de los paradigmas de 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [ASME Y14.5 and the American standards line](../../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+- [Differences between ISO GPS and ASME Y14.5](../../topics/tolerancing-gdt-gps/iso-asme-differences.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: F](../../glossary/f.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

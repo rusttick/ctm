@@ -24,5 +24,6 @@ ISO 21920-3:2021 Geometrical product specifications (GPS) — Surface texture: P
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Surface texture indications](../../topics/tolerancing-gdt-gps/surface-texture-indications.md)
 <!-- referenced-by:end -->

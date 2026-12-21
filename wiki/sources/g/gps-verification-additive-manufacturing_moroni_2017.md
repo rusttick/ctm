@@ -38,4 +38,6 @@ Moroni, G.; Petrò, S.; Polini, W. (2017). Geometrical product specification and
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
 - [Surface determination (stage I)](../../stages/I-surface-determination.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+- [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

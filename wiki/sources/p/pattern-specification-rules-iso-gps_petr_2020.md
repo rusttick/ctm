@@ -25,5 +25,6 @@ Petr, K. (2020). Application of new rules for pattern specification according IS
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometrical tolerances and their modifiers](../../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+- [Glossary: P](../../glossary/p.md)
 <!-- referenced-by:end -->

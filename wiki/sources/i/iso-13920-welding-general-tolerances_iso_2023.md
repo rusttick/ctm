@@ -23,5 +23,6 @@ ISO 13920:2023 Welding — General tolerances for welded constructions — Dimen
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
+- [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

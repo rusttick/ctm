@@ -32,5 +32,6 @@ Schmidt, K. (2009). Einheitliches Regelwerk zur Tolerierung und Pr√ºfung von Ma√
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

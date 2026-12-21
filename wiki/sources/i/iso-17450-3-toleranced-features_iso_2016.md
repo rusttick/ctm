@@ -23,5 +23,7 @@ ISO 17450-3:2016 Geometrical product specifications (GPS) â€” General concepts â
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 <!-- referenced-by:end -->

@@ -35,5 +35,10 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: T](../../glossary/t.md)
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 - [設計・製図教育に及ぼす改正JIS B 0001:2019を俯瞰する](../r/revised-jis-b0001-2019-review_hirano_2020.md)
 <!-- referenced-by:end -->

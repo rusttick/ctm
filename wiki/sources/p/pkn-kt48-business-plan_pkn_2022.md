@@ -32,5 +32,7 @@ Polski Komitet Normalizacyjny, KT 48 ds. Podstaw Budowy Maszyn (2022). Plan dzia
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 <!-- referenced-by:end -->

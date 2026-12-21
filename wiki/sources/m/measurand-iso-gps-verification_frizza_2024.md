@@ -34,9 +34,13 @@ Frizza, R.; Balsamo, A. (2024). The measurand in ISO GPS verification. CIRP Anna
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Glossary: G](../../glossary/g.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: T](../../glossary/t.md)
+- [Statistical and population tolerancing](../../topics/tolerancing-gdt-gps/statistical-tolerancing.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 - [Towards a Definition of "Geometric Verification Specifications" Within the ISO GPS System](../g/geometric-verification-specifications_maltauro_2023.md)
 <!-- referenced-by:end -->

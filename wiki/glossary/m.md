@@ -254,6 +254,13 @@ Polynomial-chaos and kriging metamodels cut the simulator runs needed for model-
 
 Main article: [Probability of detection](../stages/probability-of-detection.md)
 
+### Method uncertainty
+
+One of the GPS uncertainty terms, named with correlation, specification, implementation and measurement uncertainty. [Morse et al. 2018b](../sources/t/tolerancing-managing-uncertainty_morse_2018.md) [ISO 17450-2:2012](../sources/i/iso-17450-2-tenets-operators-uncertainties_iso_2012.md)
+The record holds the term but not the standard's definition.
+
+Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+
 ### Methods divergence
 
 *Also: method divergence*
@@ -349,6 +356,15 @@ An iterative reconstruction whose cost holds a model of the measurement physics 
 [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md) [Pramanik et al. 2025](../sources/l/learned-iterative-reconstruction-industrial-cone-beam_pramanik_2025.md) [Topcicek et al. 2026](../sources/m/mbir-view-dependent-detector-displacements-cbct_topcicek_2026.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Modifier
+
+*Also: modifiers; specification modifier; size modifier; size modifiers*
+
+A symbol added to a tolerance or size callout that changes what is toleranced or how, such as Ⓔ, Ⓜ, CZ, or a size modifier such as LP or GN. (general definition)
+ISO 1101:2017 added several, among them five for associated toleranced features. [Humienny 2020](../sources/g/gps-language-second-native-language_humienny_2020.md) [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
 ### Modulation transfer function
 

@@ -41,6 +41,17 @@ Humienny, Z.; Zdrojewski, P. (2023). ISO GPS and ASME GD&T standards – differe
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+- [Differences between ISO GPS and ASME Y14.5](../../topics/tolerancing-gdt-gps/iso-asme-differences.md)
+- [Geometrical tolerances and their modifiers](../../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: U](../../glossary/u.md)
 - [Język specyfikacji geometrii wyrobów – tajemniczy i nieznany czy drugi język ojczysty każdego inżyniera? Mechanik 93(7):18–23](../g/gps-language-second-native-language_humienny_2020.md)
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 - [The measurand in ISO GPS verification](../m/measurand-iso-gps-verification_frizza_2024.md)
 <!-- referenced-by:end -->

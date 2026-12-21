@@ -34,5 +34,7 @@ McCaleb, M.R. (1999). A Conceptual Data Model of Datum Systems. Journal of Resea
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [Glossary: D](../../glossary/d.md)
 <!-- referenced-by:end -->

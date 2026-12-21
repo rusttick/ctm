@@ -32,5 +32,7 @@ Pairel, É. (1995). Proposition d'une nouvelle sémantique pour le tolérancemen
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
 - [Métrologie fonctionnelle par calibre virtuel sur machine à mesurer tridimensionnelle](../v/virtual-gauge-functional-metrology_pairel_1995.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 <!-- referenced-by:end -->

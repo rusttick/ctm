@@ -27,4 +27,7 @@ ISO 8015:2011 Geometrical product specifications (GPS) — Fundamentals — Conc
 - [BS 8888:2020 — Technical product documentation and specification](../b/bs-8888-tpd-specification_bsi_2020.md)
 - [DIN 7167:1987-01 — Zusammenhang zwischen Maß-, Form- und Parallelitätstoleranzen; Hüllbedingung ohne Zeichnungseintragung (Relationship between tolerances of size, form and parallelism; envelope requirement without individual indication on the drawing)](../d/din-7167-envelope-requirement-without-indication_din_1987.md)
 - [GB/T 4249-2018 — 产品几何技术规范（GPS） 基础 概念、原则和规则 / Geometrical product specifications (GPS) — Fundamentals — Concepts, principles and rules](../g/gbt-4249-gps-fundamentals_sac_2018.md)
+- [Glossary: I](../../glossary/i.md)
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 <!-- referenced-by:end -->

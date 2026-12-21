@@ -27,5 +27,7 @@ Leonard, P.; Pairel, É.; Giordano, M. (2013). A Simpler and More Formal Geometr
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
 - [Métrologie fonctionnelle par calibre virtuel sur machine à mesurer tridimensionnelle](../v/virtual-gauge-functional-metrology_pairel_1995.md)
 <!-- referenced-by:end -->

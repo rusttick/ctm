@@ -27,5 +27,6 @@ Berglund, J.; Söderberg, R.; Wärmefjord, K.; Leach, R.; Morse, E. (2020). Func
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Surface texture indications](../../topics/tolerancing-gdt-gps/surface-texture-indications.md)
 <!-- referenced-by:end -->

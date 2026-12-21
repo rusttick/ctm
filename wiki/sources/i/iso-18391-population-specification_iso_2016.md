@@ -27,5 +27,6 @@ ISO 18391:2016 Geometrical product specifications (GPS) — Population specifica
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Statistical and population tolerancing](../../topics/tolerancing-gdt-gps/statistical-tolerancing.md)
 <!-- referenced-by:end -->

@@ -29,4 +29,6 @@ Humienny, Z.; Błaszczyk, M. (2021). Tolerances for aluminium alloy-extruded pro
 ## Referenced by
 
 - [Dimensional evaluation (stage N)](../../stages/N-dimensional-evaluation.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

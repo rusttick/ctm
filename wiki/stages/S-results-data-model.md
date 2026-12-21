@@ -170,5 +170,6 @@ Details are on [Provenance and integrity of result records](result-record-proven
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Formats for result records](result-record-formats.md)
 - [Provenance and integrity of result records](result-record-provenance-and-integrity.md)
+- [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 <!-- referenced-by:end -->

@@ -29,5 +29,9 @@ ASME Y14.5.1-2019 Mathematical Definition of Dimensioning and Tolerancing Princi
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
 - [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 <!-- referenced-by:end -->

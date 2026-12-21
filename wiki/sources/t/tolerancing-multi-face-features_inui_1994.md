@@ -33,5 +33,6 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
 <!-- referenced-by:end -->

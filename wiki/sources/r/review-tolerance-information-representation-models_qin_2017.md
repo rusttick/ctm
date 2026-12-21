@@ -30,5 +30,7 @@ Qin, Y.; Qi, Q.; Lu, W.; Liu, X.; Scott, P.J.; Jiang, X. (2018). A review of rep
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [Glossary: O](../../glossary/o.md)
 - [Representation and interpretation of geometric tolerances for polyhedral objects — I. Form tolerances](../p/polyhedral-form-tolerances-representation_roy_1998.md)
 <!-- referenced-by:end -->

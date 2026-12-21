@@ -33,5 +33,8 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
+- [Glossary: C](../../glossary/c.md)
 - [KS A ISO 1101 — 제품의 형상 명세(GPS) — 기하 공차 — 형상, 자세, 위치 및 흔들림 공차 / Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, location and run-out](../k/ks-a-iso-1101-geometrical-tolerancing_kats_2021.md)
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
 <!-- referenced-by:end -->

@@ -19,6 +19,14 @@ Dual contouring simplifies on one, and screened Poisson reconstruction solves on
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### Offset zone
+
+*Also: offset zones; offset tolerance zone*
+
+A tolerance zone built by offsetting the nominal boundary outwards and inwards; the basis of Requicha's 1983 theory of tolerancing. [Requicha 1983](../sources/t/theory-geometric-tolerancing_requicha_1983.md) [Qin et al. 2018](../sources/r/review-tolerance-information-representation-models_qin_2017.md)
+
+Main article: [Formal semantics and proposed tolerancing languages](../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+
 ### One-sided fit
 
 *Also: one-sided fitting; one-sided minimax; two-sided fit; two-sided minimax*
@@ -44,6 +52,15 @@ A way to speed up iterative reconstruction by updating the volume from one subse
 [Yue et al. 2025](../sources/o/os-sart-limited-projections-xct-geometric-measurement_yue_2025.md) [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md)
 
 Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Orientation tolerance
+
+*Also: orientation tolerances; parallelism; perpendicularity; angularity; 姿勢公差; допуск ориентации; tolerancja kierunku*
+
+A geometrical tolerance that limits the orientation of a feature relative to a datum, as parallelism, perpendicularity and angularity do. (general definition)
+Under ISO it limits form as well; under a Polish legacy standard it applied to the substitute feature and did not. [Humienny 2007](../sources/g/geometrical-tolerances-measure-new-iso_humienny_2007.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
 ### Otsu method
 

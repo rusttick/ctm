@@ -33,5 +33,11 @@ Humienny, Z. (2007). Tolerancje geometryczne – jak mierzyć zgodnie z nowymi n
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Differences between ISO GPS and ASME Y14.5](../../topics/tolerancing-gdt-gps/iso-asme-differences.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: O](../../glossary/o.md)
+- [Glossary: S](../../glossary/s.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 - [PN-78/M-02137 — Tolerancje kształtu i położenia. Nazwy i określenia / Tolerances of form and location — names and definitions](../p/pn-78-m-02137-form-location-tolerances_pkn_1978.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

@@ -25,5 +25,7 @@ Maltauro, M.; Morse, E.P. (2023). Towards a Definition of "Geometric Verificatio
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

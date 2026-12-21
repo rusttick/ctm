@@ -23,5 +23,5 @@ ISO 13715:2017 Technical product documentation — Edges of undefined shape — 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometrical tolerances and their modifiers](../../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 <!-- referenced-by:end -->

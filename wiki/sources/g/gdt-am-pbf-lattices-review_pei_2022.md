@@ -30,5 +30,7 @@ Pei, E.; Kabir, I.; Breški, T.; Godec, D.; Nordin, A. (2022). A review of geome
 ## Referenced by
 
 - [Exploring Registration of Optical, CMM and XCT for Verification of Supplemental Surfaces to Define AM Lattices: Application to Cylindrical and Spherical Surfaces](../s/supplemental-surfaces-registration-optical-cmm-xct_praniewicz_2020.md)
+- [Glossary: T](../../glossary/t.md)
 - [ISO/TS 17863:2013 — Geometrical product specification (GPS) — Geometrical tolerancing of moveable assemblies](../i/iso-ts-17863-moveable-assemblies_iso_2013.md)
+- [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

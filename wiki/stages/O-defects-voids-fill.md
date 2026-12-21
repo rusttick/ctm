@@ -179,6 +179,7 @@ Models, standards and the 2D-versus-3D question are on [Defect criticality and a
 - [Pore and void measures](pore-and-void-measures.md)
 - [Probability of detection](probability-of-detection.md)
 - [Segmentation (stage J)](J-segmentation.md)
+- [Tolerancing specific to manufacturing processes](../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Wall thickness and warpage](wall-thickness-and-warpage.md)
 <!-- referenced-by:end -->

@@ -23,5 +23,5 @@ CAN/CSA-B78.2-M91 (R2002) Dimensioning and Tolerancing of Technical Drawings (CS
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
 <!-- referenced-by:end -->

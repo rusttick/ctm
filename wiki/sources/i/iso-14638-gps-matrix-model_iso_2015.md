@@ -24,5 +24,6 @@ ISO 14638:2015 Geometrical product specifications (GPS) — Matrix model (status
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: G](../../glossary/g.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 <!-- referenced-by:end -->

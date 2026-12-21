@@ -196,6 +196,8 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Results data model (stage S)](S-results-data-model.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
 - [Simulation-based uncertainty](simulation-based-uncertainty.md)
+- [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+- [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Uncertainty of a registration](registration-uncertainty.md)
 - [Uncertainty of learned stages](uncertainty-of-learned-stages.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)

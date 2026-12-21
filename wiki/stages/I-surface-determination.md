@@ -182,6 +182,7 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Phase-contrast edge effects](phase-contrast-edge-effects.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Surface representation (stage K)](K-surface-representation.md)
+- [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
 <!-- referenced-by:end -->

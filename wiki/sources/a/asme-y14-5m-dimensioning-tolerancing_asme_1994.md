@@ -31,5 +31,5 @@ ASME Y14.5M-1994 (R2004) Dimensioning and Tolerancing (revision of ANSI Y14.5M-1
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
 <!-- referenced-by:end -->

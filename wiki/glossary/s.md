@@ -204,6 +204,14 @@ The projection data of one detector row arranged by angle, one line per view; a 
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 
+### Skin model
+
+*Also: skin models; modèle de peau*
+
+A model of the real surface of a workpiece, with all its imperfections, on which GPS specifications are defined; a measured point set can stand for it. [Ballu et al. 2015](../sources/f/formal-language-geospelling_ballu_2015.md) [ISO 17450-1:2011](../sources/i/iso-17450-1-model-specification-verification_iso_2011.md)
+
+Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+
 ### Source inspection
 
 *Also: source inspections; source verification*
@@ -264,6 +272,24 @@ The probability of a wrong decision for one particular item, given its measured 
 
 Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
 
+### Specification operator
+
+*Also: specification operators; opérateur de spécification; operator specyfikacji*
+
+The ordered set of operations that states the meaning of a GPS specification. [ISO 17450-2:2012](../sources/i/iso-17450-2-tenets-operators-uncertainties_iso_2012.md)
+ISO 14405-1 and ISO 21920-3 define default specification operators for size and texture. [ISO 14405-1:2025](../sources/i/iso-14405-1-linear-sizes_iso_2025.md) [ISO 21920-3:2021](../sources/i/iso-21920-3-profile-specification-operators_iso_2021.md)
+
+Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+
+### Specification uncertainty
+
+*Also: niepewność specyfikacji*
+
+One of the GPS uncertainty terms, attached to the specification rather than to the measurement. [ISO 17450-2:2012](../sources/i/iso-17450-2-tenets-operators-uncertainties_iso_2012.md) [Morse et al. 2018b](../sources/t/tolerancing-managing-uncertainty_morse_2018.md)
+One paper asks that it be taken into account in conformity decisions; the record does not give the standard's definition. [Humienny 2007](../sources/g/geometrical-tolerances-measure-new-iso_humienny_2007.md)
+
+Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+
 ### Sphere forest
 
 *Also: sphere forests*
@@ -297,6 +323,15 @@ Measurement uncertainty expressed as a standard deviation.
 Standard uncertainties of all inputs combine into a combined standard uncertainty; multiplied by a coverage factor, it gives the expanded uncertainty. [GUM (JCGM 100)](../sources/g/gum-jcgm100_jcgm_2008.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Statistical tolerancing
+
+*Also: statistical tolerance; statistical tolerance symbol; ST; population specification; population specifications*
+
+Tolerancing that sets conditions on the statistics of a characteristic across many parts instead of on each part. (general definition)
+ISO 18391 sets how population specifications are written; ASME has a statistical tolerance symbol. [ISO 18391:2016](../sources/i/iso-18391-population-specification_iso_2016.md) [Lemu 2014](../sources/g/geometric-tolerance-information-intelligent-manufacturing_lemu_2014.md)
+
+Main article: [Statistical and population tolerancing](../topics/tolerancing-gdt-gps/statistical-tolerancing.md)
 
 ### STEP
 
@@ -449,6 +484,15 @@ A dual mesh extraction method, described in the record only as the earlier metho
 [VTK](../software/vtk.md) has a surface nets filter.
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
+### Surface texture parameter
+
+*Also: surface texture parameters; texture parameter; profile parameter; areal parameter; areal parameters; R-parameter; P-parameter; W-parameter; Rz; Rt; Sa*
+
+A number computed from a filtered surface profile or area, such as Ra, Rz or Sa, that a texture callout limits. (general definition)
+ISO 21920-3 sets default filters and lengths for each profile parameter when the callout omits them. [ISO 21920-3:2021](../sources/i/iso-21920-3-profile-specification-operators_iso_2021.md) [Berglund et al. 2020](../sources/f/functional-tolerancing-surface-texture-review_berglund_2020.md)
+
+Main article: [Surface texture indications](../topics/tolerancing-gdt-gps/surface-texture-indications.md)
 
 ### Synchrotron
 

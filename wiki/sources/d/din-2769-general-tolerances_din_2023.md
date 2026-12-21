@@ -31,5 +31,8 @@ DIN 2769:2023 Geometrische Produktspezifikation (GPS) — Allgemeintoleranzen (G
 
 - [3D-i-Allgemeintoleranzen: 3D-Modellierung mit impliziten Allgemeintoleranzen in Anlehnung an DIN ISO 2768-1/2 bzw](../0-9/3d-implicit-general-tolerances-din2769_steger_2025.md)
 - [DIN ISO 2768-2:1991-04 — Allgemeintoleranzen; Toleranzen für Form und Lage ohne einzelne Toleranzeintragung; identisch mit ISO 2768-2:1989 (General tolerances; geometrical tolerances for features without individual tolerance indications)](din-iso-2768-2-general-geometrical-tolerances_din_1991.md)
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
+- [Glossary: G](../../glossary/g.md)
 - [ISO/DIS 2768:2025 — Geometrical product specifications (GPS) — Dimensional tolerancing — Tolerance limits for general specification of linear and angular sizes](../i/iso-dis-2768-general-size-tolerance-limits_iso_2025.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 <!-- referenced-by:end -->

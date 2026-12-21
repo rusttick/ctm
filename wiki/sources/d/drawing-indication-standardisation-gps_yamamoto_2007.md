@@ -35,5 +35,6 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
 - [製品の幾何特性仕様（GPS）の国際標準化の動向](../g/gps-international-standardisation-trends_takamasu_2010.md)
 <!-- referenced-by:end -->

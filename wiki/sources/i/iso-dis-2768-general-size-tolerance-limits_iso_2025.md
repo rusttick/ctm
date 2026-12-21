@@ -30,5 +30,6 @@ ISO/DIS 2768:2025 Geometrical product specifications (GPS) — Dimensional toler
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 <!-- referenced-by:end -->

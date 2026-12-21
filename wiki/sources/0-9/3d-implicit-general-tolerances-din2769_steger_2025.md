@@ -37,4 +37,6 @@ Steger, W.; Lipp, C.; Engelke, T.; Paetzold-Byhain, K.; Robl, P.; Wegner, B. (20
 ## Referenced by
 
 - [Deviation to CAD and tolerance assessment](../../stages/deviation-to-cad-and-tolerance-assessment.md)
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
+- [Glossary: G](../../glossary/g.md)
 <!-- referenced-by:end -->

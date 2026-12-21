@@ -34,7 +34,11 @@ TK 482 (Technical Committee for Standardisation 482) (2022/2023). Пояснит
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 - [DIN 2769:2023 — Geometrische Produktspezifikation (GPS) — Allgemeintoleranzen](../d/din-2769-general-tolerances_din_2023.md)
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
+- [Glossary: E](../../glossary/e.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 - [Гармонизация требований к геометрической точности](geometric-accuracy-harmonisation-gost_zimina_2023.md)
 - [ГОСТ Р 2.308-2023 Единая система конструкторской документации. Допуски формы и расположения поверхностей. Правила выполнения / GOST R 2.308-2023 Unified system](gost-r-2-308-form-location-tolerances_rst_2023.md)
 - [ГОСТ Р 53442-2015 Основные нормы взаимозаменяемости. Характеристики изделий геометрические. Установление геометрических допусков. Допуски формы, ориентации, мес](gost-r-53442-geometrical-tolerances_rst_2015.md)

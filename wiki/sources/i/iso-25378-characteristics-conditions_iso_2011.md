@@ -23,5 +23,5 @@ ISO 25378:2011 Geometrical product specifications (GPS) — Characteristics and 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 <!-- referenced-by:end -->

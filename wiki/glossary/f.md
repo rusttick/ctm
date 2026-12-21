@@ -47,6 +47,14 @@ ISO 14405-1 defines which kinds of size can be specified for it. [ISO 14405-1:20
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
 
+### Feature operation
+
+*Also: feature operations; partition; extraction; filtration; collection; construction*
+
+One of the six operations GPS applies to features of a skin model to state or verify a specification: partition, extraction, filtration, association, collection and construction. [Ballu et al. 2015](../sources/f/formal-language-geospelling_ballu_2015.md) [ISO 17450-1:2011](../sources/i/iso-17450-1-model-specification-verification_iso_2011.md)
+
+Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+
 ### Fibre length distribution
 
 *Also: FLD; fibre length distributions; fibre orientation distribution; FOD*
@@ -213,3 +221,12 @@ The study of how cracks grow and when they cause failure, used to set the larges
 NASA-STD-5009C assumes reliably detectable crack sizes as initial flaws in damage-tolerance analysis; procedures such as BS 7910 and API 579 were not found in open form. [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md)
 
 Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)
+
+### Functional gauge
+
+*Also: functional gauges; functional gauging; soft functional gauging; virtual gauge; calibre virtuel; calibre funcional*
+
+A gauge that embodies the worst-case mating geometry of a part, which the part must fit to conform. (general definition)
+One comparison describes ASME as leaning to attribute inspection with such gauges; a French thesis built a virtual gauge on a CMM. [Iglesias & Cazzola Duarte 2026](../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md) [Pairel 1995b](../sources/v/virtual-gauge-functional-metrology_pairel_1995.md)
+
+Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)

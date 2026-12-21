@@ -28,5 +28,11 @@ Tornincasa, S. (2019). Technical product documentation using ISO GPS – ASME GD
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+- [Differences between ISO GPS and ASME Y14.5](../../topics/tolerancing-gdt-gps/iso-asme-differences.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 - [UNI 7226-1:1986 — and UNI 7226-2 (maximum material principle) — legacy Italian national standards](../u/uni-7226-geometrical-tolerances-legacy_uni_1986.md)
 <!-- referenced-by:end -->

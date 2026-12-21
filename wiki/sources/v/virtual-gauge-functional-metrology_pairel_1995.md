@@ -34,5 +34,9 @@ Pairel, É. (1995). Métrologie fonctionnelle par calibre virtuel sur machine à
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+- [Glossary: F](../../glossary/f.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 - [Proposition d'une nouvelle sémantique pour le tolérancement normalisé — principe de son contrôle sur machine à mesurer tridimensionnelle / Proposition of a new semantics for standardized tolerancing —](../n/new-semantics-standardized-tolerancing_pairel_1995.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

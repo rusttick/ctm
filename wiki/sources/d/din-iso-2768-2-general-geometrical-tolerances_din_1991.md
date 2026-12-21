@@ -24,6 +24,8 @@ DIN ISO 2768-2:1991-04 Allgemeintoleranzen; Toleranzen für Form und Lage ohne e
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
 - [ISO 13920:2023 — Welding — General tolerances for welded constructions — Dimensions for lengths and angles — Shape and position](../i/iso-13920-welding-general-tolerances_iso_2023.md)
 - [ISO/DIS 2768:2025 — Geometrical product specifications (GPS) — Dimensional tolerancing — Tolerance limits for general specification of linear and angular sizes](../i/iso-dis-2768-general-size-tolerance-limits_iso_2025.md)
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
 <!-- referenced-by:end -->

@@ -27,5 +27,7 @@ Requicha, A.A.G. (1983). Toward a Theory of Geometric Tolerancing. International
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [Glossary: O](../../glossary/o.md)
 - [複数の面分からなる形体へ適用可能な幾何公差方式の提案](tolerancing-multi-face-features_inui_1994.md)
 <!-- referenced-by:end -->

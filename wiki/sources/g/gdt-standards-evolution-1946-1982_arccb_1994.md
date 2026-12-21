@@ -31,4 +31,5 @@ US Army Armament Research, Development and Engineering Center, Benét Laboratori
 ## Referenced by
 
 - [ASME Y14.5M-1994 — Dimensioning and Tolerancing](../a/asme-y14-5m-dimensioning-tolerancing_asme_1994.md)
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
 <!-- referenced-by:end -->

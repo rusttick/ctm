@@ -2,6 +2,14 @@
 
 # Glossary: G
 
+### Gauging zone
+
+*Also: gauging zones; inflation factor*
+
+A zone of the same shape and datum constraints as a tolerance zone but of variable width, inflated from zero until it holds the toleranced feature; one paper proposes its final width as the measurand. [Frizza & Balsamo 2024](../sources/m/measurand-iso-gps-verification_frizza_2024.md)
+
+Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
 ### Gauss-Newton method
 
 *Also: Gauss-Newton; Gauss–Newton*
@@ -38,6 +46,15 @@ Used to interpolate or reconstruct, it gives an estimate (the posterior mean) an
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### General tolerance
+
+*Also: general tolerances; general specification; general geometrical specification; general size specification; Allgemeintoleranzen; 普通公差*
+
+A default tolerance that applies to every feature or dimension without a tolerance of its own, usually called up in or near the title block. [ISO 22081:2021](../sources/i/iso-22081-general-geometrical-size-specifications_iso_2021.md) [Steger et al. 2025](../sources/0-9/3d-implicit-general-tolerances-din2769_steger_2025.md)
+ISO 22081 defines the kinds but gives no values; national standards such as DIN 2769 supply them. [DIN 2769:2023](../sources/d/din-2769-general-tolerances_din_2023.md)
+
+Main article: [General tolerances](../topics/tolerancing-gdt-gps/general-tolerances.md)
+
 ### Generalized ICP
 
 *Also: GICP; generalised ICP; plane-to-plane ICP; plane-to-plane*
@@ -73,6 +90,15 @@ The voxel size is the detector pixel size divided by it. [Ferrucci & Ametova 202
 
 Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 
+### Geometrical product specifications
+
+*Also: GPS; ISO GPS; GPS&V; Geometrische Produktspezifikation; 产品几何技术规范; 製品の幾何特性仕様; 제품의 형상 명세; Specyfikacje Geometrii Wyrobów; Geometrické špecifikácie výrobkov; Especificación Geométrica de Producto y Verificación*
+
+The ISO system of standards, from ISO/TC 213, for stating and verifying the size, form, orientation, location and surface texture of workpieces. [ISO 14638:2015](../sources/i/iso-14638-gps-matrix-model_iso_2015.md) [高増潔 Takamasu 2010](../sources/g/gps-international-standardisation-trends_takamasu_2010.md)
+Its American counterpart is ASME Y14.5 GD&T.
+
+Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+
 ### Geometry calibration
 
 *Also: geometric calibration; geometrical calibration*
@@ -80,6 +106,12 @@ Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 Determining the positions and orientations of the source, rotation axis and detector of a CT system, from images of reference objects or by direct measurement. [Ferrucci et al. 2015](../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md)
 
 Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### GeoSpelling
+
+A French-origin model of geometrical specification whose concepts (skin model, operators, operations, characteristics) were adopted into ISO 17450; a 2015 paper gives it a procedural syntax. [Ballu et al. 2015](../sources/f/formal-language-geospelling_ballu_2015.md)
+
+Main article: [Formal semantics and proposed tolerancing languages](../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
 
 ### Global registration
 
@@ -105,6 +137,14 @@ One grey value used for the whole volume to separate material from background; s
 ISO50 and Otsu are global thresholds. [Pirillo et al. 2024](../sources/s/surface-determination-technique-industrial-ct_pirillo_2024.md)
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### GPS matrix
+
+*Also: GPS matrix model; matrix model; chain link; chain links; GPS Masterplan*
+
+The framework of ISO 14638 that sorts GPS standards by geometrical property and by chain link (A to G), showing the scope of each and how they relate. [ISO 14638:2015](../sources/i/iso-14638-gps-matrix-model_iso_2015.md)
+
+Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 
 ### Gradient maximum along the normal
 

@@ -54,6 +54,15 @@ ISO 5459 sets out how datums and datum systems are specified. [ISO 5459:2024](..
 
 Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
 
+### Datum feature simulator
+
+*Also: datum feature simulators; simulated datum feature; practical datum feature; 実用データム形体*
+
+The physical or ideal counterpart, such as a surface plate or a mandrel fitted to a bore, that contacts a datum feature to set up the datum. (general definition)
+A NIST data model of datum systems names it among its concepts; a 1984 JIS clause used the term simulated datum feature. [McCaleb 1999](../sources/c/conceptual-data-model-datum-systems_mccaleb_1999.md) [吉本勇 Yoshimoto 1984](../sources/g/geometrical-tolerances-verification_yoshimoto_1984.md)
+
+Main article: [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+
 ### Datum reference frame
 
 *Also: DRF; datum system; datum systems; datum coordinate system*
@@ -108,6 +117,15 @@ For regression each network can output a mean and a variance. [Lakshminarayanan 
 
 Main article: [Uncertainty of learned stages](../stages/uncertainty-of-learned-stages.md)
 
+### Degrees of freedom
+
+*Also: degree of freedom; DOF*
+
+The independent ways a rigid body can move: three translations and three rotations. (general definition)
+Datums in a datum reference frame are said to lock them; ISO patterns need extra modifiers when datums leave one free. [Iglesias & Cazzola Duarte 2026](../sources/g/gdt-gpsv-paradigmas-comparado_iglesias_2026.md) [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md)
+
+Main article: [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+
 ### Delamination
 
 *Also: delaminations; disbond; disbonds*
@@ -124,6 +142,15 @@ Main article: [Defects by material and process](../topics/defects-by-material-an
 Reducing random noise in an image or volume while keeping its structures. (general definition)
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
+
+### Derived feature
+
+*Also: derived features; integral feature; integral features; median line; median surface; extracted median line; производный элемент; полный элемент*
+
+A feature obtained from real surfaces, such as a median line, median surface or axis, as against an integral feature, which is part of the surface itself. (general definition)
+ISO 1101 calls derived features of perfect form an axis or median plane, and those of imperfect form a median line or median surface. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md) [ISO 17450-3:2016](../sources/i/iso-17450-3-toleranced-features_iso_2016.md)
+
+Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 
 ### Design characteristic
 
@@ -308,3 +335,21 @@ Scanning the same part at a low and a high X-ray energy and combining the two re
 In one industrial workflow the two volumes are registered and fused, each contributing where its edges are reliable. [Heinzl 2008](../sources/a/analysis-visualization-industrial-ct_heinzl_2008.md)
 
 Main article: [Multi-material interfaces](../stages/multi-material-interfaces.md)
+
+### Duality principle
+
+*Also: duality*
+
+The GPS principle that verification mirrors specification. [Maltauro & Morse 2023](../sources/g/geometric-verification-specifications_maltauro_2023.md)
+A tutorial review lists it among the principles of ISO 8015. [Zupan & Kunc 2024](../sources/i/iso-gps-principles-rules-overview_zupan_2024.md)
+
+Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+
+### Dynamic tolerance diagram
+
+*Also: dynamic tolerance diagrams; 動的公差線図*
+
+A diagram used in Japanese teaching to explain the maximum material requirement; American books use a table of size against bonus tolerance instead. [鈴木伸哉 Suzuki & 小池忠男 Koike 2018](../sources/m/mmr-explanation_suzuki_2018.md) [高増潔 Takamasu 2010](../sources/g/gps-international-standardisation-trends_takamasu_2010.md)
+The record names it but does not describe it.
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)

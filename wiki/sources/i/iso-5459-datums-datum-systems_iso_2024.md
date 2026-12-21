@@ -29,5 +29,7 @@ ISO 5459:2024 Geometrical product specifications (GPS) — Geometrical toleranci
 ## Referenced by
 
 - [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 - [Glossary: D](../../glossary/d.md)
+- [Glossary: V](../../glossary/v.md)
 <!-- referenced-by:end -->

@@ -23,5 +23,5 @@ ISO 14405-2:2018 Geometrical product specifications (GPS) — Dimensional tolera
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 <!-- referenced-by:end -->

@@ -29,4 +29,6 @@ Berez, J. (2026). Comparison of computational methods for establishing datum ref
 ## Referenced by
 
 - [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Datums and datum systems](../../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

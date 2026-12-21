@@ -28,5 +28,6 @@ Humienny, Z. (2021). Can ISO GPS and ASME Tolerancing Systems Define the Same Fu
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Differences between ISO GPS and ASME Y14.5](../../topics/tolerancing-gdt-gps/iso-asme-differences.md)
 - [Overview of Principles and Rules of Geometrical Product Specifications According to the Current ISO Standards](iso-gps-principles-rules-overview_zupan_2024.md)
 <!-- referenced-by:end -->

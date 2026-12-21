@@ -26,5 +26,6 @@ ISO/TS 17863:2013 Geometrical product specification (GPS) — Geometrical tolera
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometrical tolerances and their modifiers](../../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 <!-- referenced-by:end -->

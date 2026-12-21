@@ -36,5 +36,11 @@ Ballu, A.; Mathieu, L.; Dantan, J.-Y. (2015). Formal Language for GeoSpelling. J
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: G](../../glossary/g.md)
+- [Glossary: S](../../glossary/s.md)
 - [ISO 17450-1:2011 — Geometrical product specifications (GPS) — General concepts — Part 1: Model for geometrical specification and verification](../i/iso-17450-1-model-specification-verification_iso_2011.md)
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 <!-- referenced-by:end -->

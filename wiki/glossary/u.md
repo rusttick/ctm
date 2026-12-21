@@ -17,6 +17,14 @@ A table of the contributions to a measurement uncertainty, each with its standar
 
 Main article: [Experimental uncertainty routes](../stages/experimental-uncertainty-routes.md)
 
+### Unequally disposed zone
+
+*Also: unequal zone; UZ; unequally disposed profile; unequally disposed*
+
+A profile tolerance zone not centred on the exact surface; ISO writes UZ with a signed offset, ASME an unequally disposed modifier. [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md) [ISO 1660:2017](../sources/i/iso-1660-profile-tolerancing_iso_2017.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+
 ### Unsigned distance field
 
 *Also: UDF; unsigned distance function*

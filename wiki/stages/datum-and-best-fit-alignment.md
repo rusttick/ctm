@@ -97,6 +97,8 @@ Aligning CT data through these datums, instead of by a [best-fit alignment](../g
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
+- [Datums and datum systems](../topics/tolerancing-gdt-gps/datums-and-datum-systems.md)
 - [Deviation to CAD and tolerance assessment](deviation-to-cad-and-tolerance-assessment.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
 - [Fitting geometric elements](fitting-geometric-elements.md)
@@ -105,4 +107,5 @@ Aligning CT data through these datums, instead of by a [best-fit alignment](../g
 - [Glossary: D](../glossary/d.md)
 - [Glossary: R](../glossary/r.md)
 - [Registration (stage L)](L-registration.md)
+- [Tolerancing: GD&T and GPS](../topics/tolerancing-gdt-gps/README.md)
 <!-- referenced-by:end -->

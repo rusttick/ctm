@@ -33,5 +33,6 @@ PN-78/M-02137 Tolerancje kształtu i położenia. Nazwy i określenia / Toleranc
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 - [ГОСТ 24642-81 — Основные нормы взаимозаменяемости. Допуски формы и расположения поверхностей. Основные термины и определения / Basic norms of interchangeability. Tolerances of form and location of surfaces. Basic terms and definitions](../g/gost-24642-form-location-tolerances-terms_gosstandart_1981.md)
 <!-- referenced-by:end -->

@@ -25,5 +25,6 @@ DIN 7167:1987-01 Zusammenhang zwischen Maß-, Form- und Parallelitätstoleranzen
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
 <!-- referenced-by:end -->

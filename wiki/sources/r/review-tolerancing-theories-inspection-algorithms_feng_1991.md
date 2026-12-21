@@ -30,5 +30,10 @@ Feng, S.C.; Hopp, T.H. (1991). A Review of Current Geometric Tolerancing Theorie
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [Glossary: T](../../glossary/t.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 - [Toward a Theory of Geometric Tolerancing](../t/theory-geometric-tolerancing_requicha_1983.md)
 <!-- referenced-by:end -->

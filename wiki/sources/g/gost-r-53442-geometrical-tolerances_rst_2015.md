@@ -30,5 +30,6 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [National dialects: Europe and the Americas](../../topics/tolerancing-gdt-gps/national-dialects-europe-and-americas.md)
 - [Гармонизация требований к геометрической точности](geometric-accuracy-harmonisation-gost_zimina_2023.md)
 <!-- referenced-by:end -->

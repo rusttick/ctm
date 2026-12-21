@@ -36,6 +36,14 @@ A voxel that straddles an interface holds a mix of the grey values of the materi
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### Pattern specification
+
+*Also: pattern; patterns; pattern of holes; tolerance zone pattern; pattern specifications*
+
+A specification that applies to a set of features, with their tolerance zones tied to each other in location or orientation. [ISO 5458:2018](../sources/i/iso-5458-pattern-combined-specification_iso_2018.md) [Petr 2020](../sources/p/pattern-specification-rules-iso-gps_petr_2020.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+
 ### PCA plane fitting
 
 *Also: PCA; principal component analysis*
@@ -384,6 +392,15 @@ A tolerance that keeps a line or surface of any shape inside a zone around its e
 ISO 1660 sets the rules for line and surface profiles, including offset and unequal zones. [ISO 1660:2017](../sources/i/iso-1660-profile-tolerancing_iso_2017.md)
 
 Main article: [Deviation to CAD and tolerance assessment](../stages/deviation-to-cad-and-tolerance-assessment.md)
+
+### Projected tolerance zone
+
+*Also: projected zone; zona de tolerancia proyectada*
+
+A tolerance zone placed outside the feature, over a stated length beyond it, as where a mating part extends past a hole. (general definition)
+ISO 1101 covers it; French and Spanish legacy standards had their own. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md) [Fadón Salazar 2015](../sources/g/geometric-tolerances-course_fadon_2015.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
 ### Projection
 

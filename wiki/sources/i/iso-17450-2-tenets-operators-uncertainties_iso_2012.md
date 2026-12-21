@@ -24,5 +24,9 @@ ISO 17450-2:2012 Geometrical product specifications (GPS) â€” General concepts â
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: V](../../glossary/v.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

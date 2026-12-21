@@ -70,6 +70,14 @@ A patch-based denoising filter that compares small blocks of voxels within a sea
 
 Main article: [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 
+### Non-rigid part
+
+*Also: non-rigid parts; free state; free-state condition; restrained condition; NR; estado libre*
+
+A part that must be held in a stated restraint during inspection because it deforms under its own weight or handling; ISO 10579 marks such requirements NR. [ISO 10579:2010](../sources/i/iso-10579-non-rigid-parts_iso_2010.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+
 ### Non-rigid registration
 
 *Also: deformable registration; non-rigid; displacement field; displacement fields*

@@ -23,5 +23,6 @@ ISO 17450-4:2017 Geometrical product specifications (GPS) — Basic concepts —
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

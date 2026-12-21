@@ -28,5 +28,10 @@ Zupan, S.; Kunc, R. (2024). Overview of Principles and Rules of Geometrical Prod
 ## Referenced by
 
 - [A Brief Analysis of Recent ISO Tolerancing Standards and Their Potential Impact on Digitization of Manufacturing](../r/recent-iso-tolerancing-standards-digitization_morse_2018.md)
+- [Glossary: D](../../glossary/d.md)
 - [ISO 13715:2017 — Technical product documentation — Edges of undefined shape — Indication and dimensioning](iso-13715-edges-undefined-shape_iso_2017.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [Surface texture indications](../../topics/tolerancing-gdt-gps/surface-texture-indications.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

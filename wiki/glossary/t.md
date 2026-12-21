@@ -36,6 +36,14 @@ For CT the guideline VDI/VDE 2630-2.1 determines it with calibrated workpieces. 
 
 Main article: [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 
+### Taylor principle
+
+*Also: Taylor's principle; Taylor rule; Taylor's rule; правило Тейлора; テーラーの原理*
+
+The gauging rule behind the envelope requirement: at maximum material the feature must fit a full-form mating gauge, while at least material only local two-point sizes are checked. [Glukhov & Varepo 2023](../sources/u/unified-reference-system-size-features-part1_glukhov_2023.md) [平野重雄 Hirano et al. 2019](../sources/s/size-tolerance-teaching-errors_hirano_2019.md) [Feng & Hopp 1991b](../sources/r/review-tolerancing-theories-inspection-algorithms_feng_1991.md)
+
+Main article: [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+
 ### Technical data package
 
 *Also: TDP; TDPs; technical data packages*
@@ -63,6 +71,15 @@ The CT guideline VDI/VDE 2630-2.1 states it as a ratio compared with a limit. [V
 
 Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
 
+### Theoretically exact dimension
+
+*Also: TED; TEDs; theoretically exact dimensions; basic dimension; basic dimensions; theoretically exact position; TEP; 理論的に正確な寸法; dimensión teóricamente exacta; dimensión básica; теоретически точный размер; 이론적으로 정확한 치수*
+
+A dimension without a tolerance, shown in a frame, that fixes the exact nominal from which a geometrical tolerance zone is placed; ASME calls it a basic dimension. (general definition) [Morse et al. 2018b](../sources/t/tolerancing-managing-uncertainty_morse_2018.md)
+It has meaning only together with a geometrical tolerance such as position or profile. [平野重雄 Hirano et al. 2020](../sources/r/revised-jis-b0001-2019-review_hirano_2020.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+
 ### Thermal drift
 
 *Also: drift*
@@ -78,6 +95,23 @@ Main article: [Projection correction (stage B)](../stages/B-projection-correctio
 A signed token from a trusted authority proving that data existed before a given time; the authority sees only a hash of the data. [RFC 3161](../sources/t/time-stamp-protocol-rfc3161_adams_2001.md)
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Tolerance acceptance rule
+
+*Also: tolerance acceptance rules; acceptance rule; maximum-tolerance rule; max rule; 16 % rule; 16% rule; median rule*
+
+The rule that says how many measured values of a texture parameter may exceed its limit: ISO 21920-1 has a maximum-tolerance rule (now the default), a 16 % rule and a median rule. [ISO 21920-1:2021](../sources/i/iso-21920-1-surface-texture-indication_iso_2021.md)
+
+Main article: [Surface texture indications](../topics/tolerancing-gdt-gps/surface-texture-indications.md)
+
+### Tolerance indicator
+
+*Also: tolerance indicators; tolerance frame; feature control frame; feature control frames; oznaczenie tolerancji; ramka tolerancji; 기하공차 기입 틀*
+
+The box on a drawing or model that holds a geometrical tolerance: symbol, zone, feature and characteristic, and datum sections. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md)
+ISO renamed the tolerance frame to tolerance indicator in 2017; ASME calls it a feature control frame. [Humienny 2020](../sources/g/gps-language-second-native-language_humienny_2020.md) [Morse et al. 2018b](../sources/t/tolerancing-managing-uncertainty_morse_2018.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
 
 ### Tolerance zone
 
@@ -112,6 +146,14 @@ Main article: [Multi-scan fusion (stage M)](../stages/M-multi-scan-fusion.md)
 The probability of a wrong decision about an item as a whole, over all its controlled characteristics, as against the particular risk for one characteristic. [Kuselman et al. 2021](../sources/f/false-decision-risks-multicomponent-iupac-citac_kuselman_2020.md)
 
 Main article: [Conformity decisions across many characteristics](../stages/conformity-decisions-many-characteristics.md)
+
+### Total supplemental surface
+
+*Also: TSS; theoretical supplemental surface; derived supplemental surface; DSS; supplemental surface; supplemental surfaces*
+
+An imaginary surface bounding a lattice region of an additive part, which carries a profile tolerance in place of the lattice itself; proposed for ASME Y14.46. [Pei et al. 2022](../sources/g/gdt-am-pbf-lattices-review_pei_2022.md) [Praniewicz et al. 2020](../sources/s/supplemental-surfaces-registration-optical-cmm-xct_praniewicz_2020.md)
+
+Main article: [Tolerancing specific to manufacturing processes](../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 
 ### Total variation
 

@@ -23,5 +23,6 @@ ISO 10579:2010 (+Cor 1:2011) Geometrical product specifications (GPS) — Dimens
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometrical tolerances and their modifiers](../../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)
+- [Glossary: N](../../glossary/n.md)
 <!-- referenced-by:end -->

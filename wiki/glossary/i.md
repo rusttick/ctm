@@ -37,6 +37,15 @@ A short proof that a given entry is in a log, checked against the log's signed r
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
 
+### Independency principle
+
+*Also: independency; principle of independency; Unabhängigkeitsprinzip; 独立の原則; 独立原则; principio de independencia; independence principle*
+
+The ISO GPS default that each requirement holds on its own; in particular a size tolerance, read as a two-point size, does not limit form. [平野重雄 Hirano et al. 2019](../sources/s/size-tolerance-teaching-errors_hirano_2019.md) [ISO 8015:2011](../sources/i/iso-8015-gps-fundamentals_iso_2011.md)
+ASME's default is the opposite, Rule #1. [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md)
+
+Main article: [Size tolerances and the envelope question](../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+
 ### Individual-fibre tracking
 
 *Also: fibre tracking; individual fibre tracking; single-fibre extraction; fibre tracking algorithm*
@@ -95,6 +104,14 @@ Main article: [CT standards and performance verification](../topics/ct-standards
 Estimating a value between the points of a grid from the neighbouring grid values, for example with a nearest-neighbour, linear, cubic or B-spline kernel (general definition).
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+
+### Invocation principle
+
+*Also: zasada powołania*
+
+The ISO 8015 rule that citing any ISO GPS standard on a drawing invokes the whole GPS system, unless a regional, national or company standard is named. [Humienny 2020](../sources/g/gps-language-second-native-language_humienny_2020.md)
+
+Main article: [The ISO GPS system and its concepts](../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
 
 ### Iso-surface
 

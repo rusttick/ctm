@@ -37,4 +37,7 @@ Shakarji, C.M.; Srinivasan, V.; Yin, K.; Qi, Q.; Morse, E. (2025). Theory and Co
 
 - [A Constrained L2 Based Algorithm for Standardized Planar Datum Establishment](../c/constrained-l2-planar-datum-establishment_shakarji_2015.md)
 - [Datum and best-fit alignment](../../stages/datum-and-best-fit-alignment.md)
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
+- [Statistical and population tolerancing](../../topics/tolerancing-gdt-gps/statistical-tolerancing.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

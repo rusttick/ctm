@@ -28,5 +28,5 @@ Frechette, S.P.; Jones, A.T.; Fischer, B.R. (2013). Strategy for Testing Conform
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
 <!-- referenced-by:end -->

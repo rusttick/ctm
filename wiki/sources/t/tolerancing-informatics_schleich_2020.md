@@ -26,5 +26,5 @@ Schleich, B.; Anwer, N. (2021). Tolerancing Informatics: Towards Automatic Toler
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
 <!-- referenced-by:end -->

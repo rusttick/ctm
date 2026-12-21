@@ -26,5 +26,5 @@ Roy, U.; Li, B. (1998). Representation and interpretation of geometric tolerance
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Formal semantics and proposed tolerancing languages](../../topics/tolerancing-gdt-gps/tolerance-semantics-and-languages.md)
 <!-- referenced-by:end -->

@@ -24,4 +24,5 @@ ISO 10135:2007 Geometrical product specifications (GPS) — Drawing indications 
 ## Referenced by
 
 - [ISO 20457:2018 — Plastics moulded parts — Tolerances and acceptance conditions](iso-20457-plastics-moulded-parts-tolerances_iso_2018.md)
+- [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

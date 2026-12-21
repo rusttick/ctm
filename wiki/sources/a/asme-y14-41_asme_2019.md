@@ -33,5 +33,6 @@ ASME Y14.41-2019 Digital Product Definition Data Practices (status: current edit
 - [ASME Y14.100-2017 — Engineering Product Definition and Related Documentation Practices](asme-y14-100_asme_2017.md)
 - [ASME Y14.46-2022 — Product Definition for Additive Manufacturing](asme-y14-46_asme_2022.md)
 - [ASME Y14.47-2023 — Model Organization Practices](asme-y14-47_asme_2023.md)
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
 - [Recommended Practices for Supplemental Geometry](../r/rp-supplemental-geometry_caxif_2025.md)
 <!-- referenced-by:end -->

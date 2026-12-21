@@ -36,5 +36,11 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: G](../../glossary/g.md)
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [The ISO GPS system and its concepts](../../topics/tolerancing-gdt-gps/gps-system-and-concepts.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 - [世界標準と今後の動向：図面指示法の標準化―GPS規格―](../d/drawing-indication-standardisation-gps_yamamoto_2007.md)
 <!-- referenced-by:end -->

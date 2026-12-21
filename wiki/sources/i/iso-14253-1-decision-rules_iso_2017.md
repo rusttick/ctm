@@ -39,4 +39,6 @@ ISO 14253-1:2017 Geometrical product specifications (GPS) — Inspection by meas
 - [Glossary: D](../../glossary/d.md)
 - [ISO/IEC 17025:2017 — General requirements for the competence of testing and calibration laboratories](iso-iec-17025_iso_2017.md)
 - [Japanese national standards for metrology terms, uncertainty and GPS decision rules (series entry; status from JSA bibliographic records seen through search res](../j/japanese-national-metrology-standards_jsa.md)
+- [Statistical and population tolerancing](../../topics/tolerancing-gdt-gps/statistical-tolerancing.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->

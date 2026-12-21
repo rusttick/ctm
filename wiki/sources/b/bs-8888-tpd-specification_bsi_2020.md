@@ -29,5 +29,6 @@ BS 8888:2020 Technical product documentation and specification (BSI; published 2
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
+- [Legacy editions on old drawings](../../topics/tolerancing-gdt-gps/legacy-tolerancing-editions.md)
 <!-- referenced-by:end -->

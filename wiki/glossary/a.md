@@ -162,3 +162,12 @@ A secure, time-stamped log of who created, changed or deleted a record and when,
 An accreditation guide asks that changes to inspection records stay traceable to the originals. [G-ENAC-24](../sources/d/data-integrity-guide-g-enac-24_enac_2022.md)
 
 Main article: [Provenance and integrity of result records](../stages/result-record-provenance-and-integrity.md)
+
+### Auxiliary feature indicator
+
+*Also: auxiliary feature indicators; intersection plane; intersection planes; intersection plane indicator; orientation plane; direction feature; collection plane; 辅助要素框格; 相交平面; 方向平面; 方向要素; indicador de plano de intersección*
+
+An extra indicator placed next to an ISO tolerance indicator to fix how a zone or a toleranced line is taken: an intersection plane, an orientation plane, a direction feature or a collection plane. [ISO 1101:2017](../sources/i/iso-1101-geometrical-tolerancing_iso_2017.md)
+One Chinese paper uses them to show how the direction of a zone is set. [李瑜 Li et al. 2026](../sources/t/tolerance-zone-direction-feature-gbt1182_li_2026.md)
+
+Main article: [Geometrical tolerances and their modifiers](../topics/tolerancing-gdt-gps/geometrical-tolerances-and-modifiers.md)

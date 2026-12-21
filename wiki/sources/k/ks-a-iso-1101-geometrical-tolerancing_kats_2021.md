@@ -33,5 +33,9 @@ KS A ISO 1101 제품의 형상 명세(GPS) — 기하 공차 — 형상, 자세,
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [General tolerances](../../topics/tolerancing-gdt-gps/general-tolerances.md)
+- [National dialects: Japan, China and Korea](../../topics/tolerancing-gdt-gps/national-dialects-asia.md)
+- [Size tolerances and the envelope question](../../topics/tolerancing-gdt-gps/size-tolerancing-and-envelope.md)
+- [Surface texture indications](../../topics/tolerancing-gdt-gps/surface-texture-indications.md)
+- [Tolerancing specific to manufacturing processes](../../topics/tolerancing-gdt-gps/process-specific-tolerancing.md)
 <!-- referenced-by:end -->

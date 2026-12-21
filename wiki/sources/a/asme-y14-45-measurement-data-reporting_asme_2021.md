@@ -33,6 +33,8 @@ ASME Y14.45-2021 Measurement Data Reporting (published 2021-12-31; current, reaf
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [ASME Y14.5 and the American standards line](../../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
 - [Formats for result records](../../stages/result-record-formats.md)
 - [Results data model (stage S)](../../stages/S-results-data-model.md)
+- [The measurand and verification of tolerances](../../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
 <!-- referenced-by:end -->
