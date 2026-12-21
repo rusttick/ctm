@@ -1,0 +1,253 @@
+# Plan: make the research readable on GitHub as a linked wiki
+
+Written 2026-12-21 from a review of the whole repository.
+Nothing has been changed yet; this file is the only new file.
+
+## 1. Outcome
+
+- A `wiki/` folder of short, subject-named pages that link to each other, read in the browser on GitHub.
+- You start on the front page, follow a reading path, and click any unfamiliar term to get its definition and its main article.
+- Every page shows where you are (breadcrumb), what it relates to (see also), and what links to it (referenced by).
+- Every claim still leads to its source entry, and every page states which research files it was built from.
+- The existing research files stay as they are, as the research record and audit trail.
+
+## 2. Why it is hard to read today
+
+Findings from the review, with counts taken by script.
+
+1. The files are organised by how the research ran, not by subject.
+   The folders are 12 areas (`P0-01` … `P0-12`) and 11 tracks (`T01` … `T11`), and the digests are layered by pass:
+   seed, then "snowball additions", then "language-sweep additions".
+   One subject therefore appears two or three times inside one file (CT interlaboratory comparisons appear three times in `areas/P0-07/digest.md`).
+2. One subject is spread over many files.
+   Surface determination is in `areas/T02`, `areas/T07`, `areas/P0-07`, `areas/P0-09`, the tool tables in `areas/T10`,
+   and three sections of `overviews/T12.md`.
+3. There are no links.
+   The reading files contain about 2,800 citations by slug (1,654 in brackets, 1,123 bare) and not one hyperlink.
+   Another 230 citations use a short `author_year` key; of the 995 such keys the entries allow, 100 match more than one entry.
+4. Terms are never defined in one place.
+   The source entries name about 4,200 distinct concepts; the digests' terminology sections are lists of terms without definitions.
+   Codes are defined in one file each and used everywhere: stages A–S, data levels D0–D5, layers L1–L4, batches B1–B6,
+   access tags PW/RW/BW, NOC. `T1`–`T4` (source quality tiers) collide with `T01`–`T12` (tracks).
+5. The text is dense.
+   Bullets run to several hundred characters of semicolon-separated items.
+   The stage × data-level tables in `overviews/T12.md` have cells of 500 characters and more, which GitHub renders badly.
+6. Process notes are mixed into subject matter: pass state, saturation evidence, blocked items, access notes.
+7. Source entries sit in 23 files of up to 238 KB and 1,962 lines; the two overviews are about 90 KB and 99 KB.
+
+The content itself is sound and well keyed: 1,304 entries, each under a unique slug or tool name.
+The problem is presentation, so the plan adds a reading layer and does not redo any research.
+
+## 3. Proposed structure
+
+### 3.1 Two layers
+
+- Reading layer: `wiki/`, new, organised by subject, written for GitHub.
+- Research record: everything that exists now (`areas/`, `overviews/`, `AREAS.md`, `STATUS.md`, the access lists), left in place and unchanged.
+  The logs stay append-only, and slugs stay the permanent source ids.
+
+Each wiki page ends with a "Built from" line that links to the record sections it came from.
+After the wiki is accepted, reading and any new writing happen in the wiki; the record is frozen.
+
+### 3.2 Layout
+
+```
+README.md              front page: what this is, where to start, map of the wiki
+wiki/
+  start/               read first: overview.md, pipeline.md, reading-guide.md
+  stages/              19 pages, one per processing stage A–S
+  data-levels/         6 pages, D0–D5, each with the pipeline outline for data entering at that level
+  topics/              12 subject folders (table below), about 100 topic pages
+  threads/             cross-cutting pages: uncertainty end to end, results and records, material and defect coverage,
+                       tolerancing inputs, licences, gaps and open questions
+  glossary/            a.md … z.md: short definitions, original-language terms, link to the main article
+  software/            one page per open-source tool (about 80), plus a table by stage, data level and licence
+  sources/             one page per source (about 1,220), in folders a/ … z/
+  standards.md         every standard by body and number
+  index.md             A–Z list of all articles
+  about/               how the research was done, its rules, and how to read the record
+scripts/wiki.py        generator and link checker (Python standard library only)
+```
+
+Each folder's `README.md` is its hub page; GitHub shows it automatically when you open the folder.
+File names are plain words (`stages/I-surface-determination.md`), so GitHub's file finder (press `t`) works as a page search.
+Sources are split by first letter because GitHub lists at most 1,000 files per folder.
+
+The 12 subject folders replace the opaque area ids:
+
+| folder under `wiki/topics/` | built from |
+|-----------------------------|------------|
+| `first-article-inspection/` | P0-01 |
+| `tolerancing-gdt-gps/` | P0-02 |
+| `cad-and-pmi-inputs/` | P0-03 |
+| `ct-data-formats/` | P0-04 |
+| `report-formats/` | P0-05 |
+| `uncertainty-and-conformity/` | P0-06 |
+| `ct-standards-and-verification/` | P0-07 |
+| `xray-physics-and-material-limits/` | P0-08 |
+| `reference-objects/` | P0-09 |
+| `defects-by-material-and-process/` | P0-10 |
+| `reproducibility-and-archival/` | P0-11 |
+| `digital-quality-infrastructure/` | P0-12 |
+
+The tracks T01–T11 do not get folders: their content goes into the stage pages (T01–T09) and the software pages (T10, T11).
+`overviews/T12.md` and `overviews/P0.md` become the data-level pages, the threads and the hubs.
+
+### 3.3 Page types
+
+| type | count | made by |
+|------|-------|---------|
+| stage | 19 | written from track digests and T12 |
+| data level | 6 | written from T12 § 3 and `AREAS.md` |
+| topic | about 100 | written from the P0 digests, with their topic sections merged by subject |
+| thread | about 8 | written from T12 § 4–6 and P0 § 3, § 5 |
+| glossary entry | 400–600 | written alongside the articles, then consolidated |
+| software | about 80 | generated from T10 and T11 entries |
+| source | about 1,220 | generated from `areas/*/sources.md` |
+| index, standards, hubs | about 20 | generated |
+
+### 3.4 Page template
+
+Every written page has the same parts in the same order.
+A sketch (wording illustrative, links shortened):
+
+```markdown
+[Home](../../README.md) › [Stages](README.md) › I — Surface determination
+
+# Surface determination (stage I)
+
+Surface determination finds where material ends and air, or another material, begins in a CT volume.
+Every dimension measured later depends on where this surface is placed.
+
+Previous: [H Interpolation](H-interpolation.md) · Next: [J Segmentation](J-segmentation.md) ·
+Works on: [D2](../data-levels/D2-reconstructed-volume.md), [D3](../data-levels/D3-post-processed-volume.md)
+
+## In brief
+- The simplest method, the [ISO50 threshold](../glossary/i.md#iso50-threshold), uses one grey value for the whole part.
+- One study reports an offset of up to about 18.5 µm on diameters with it ([Krämer 2016](../sources/m/…kraemer_2016.md)).
+
+## Method families        one short subsection per family, each term linked on first use
+## Open-source tools      links to software pages, with licence
+## Gaps and open questions
+## See also
+## Sources                cited source pages, by readable label
+## Built from             areas/T02/digest.md § 1–3; overviews/T12.md § 2.3, § 3.3 step 7
+## Referenced by          generated list of pages that link here
+```
+
+A source page shows the full title, the citation with a clickable DOI or URL, a one-line facts row
+(type, quality tier in words, access, stages, data levels), the notes from the entry, and "Referenced by".
+Local `library/` paths are dropped from source pages, because `library/` is not in git.
+
+### 3.5 Linking rules
+
+- Every citation is a link to a source page, labelled in readable form (`Krämer 2016`, `ISO/DIS 10360-11`), never a bare slug.
+- The first use of a glossary term in each section links to its glossary entry.
+- Every stage letter and data level is written with its name and linked: "stage I (surface determination)".
+- Area, track, batch and layer codes appear only in "Built from" lines and in `wiki/about/`.
+- Terms with several meanings get a glossary entry that lists each sense and links onward.
+  `overviews/P0.md` § 6.2 already lists 20 of these (filtering, resolution, calibration, traceability, and others).
+- Links are relative paths, which GitHub resolves in the file view; `[[wiki links]]` are not used because GitHub does not render them in a repository.
+
+### 3.6 Writing rules
+
+- A two-sentence lead in plain words opens every page.
+- One idea per bullet; a bullet stays under about 200 characters.
+- A page stays under about 1,500 words; a longer subject is split into sub-pages.
+- Table cells stay short; the big stage × data-level matrix becomes a compact grid of links, with the detail on the stage pages.
+- The research rules still hold: describe, attribute numbers to their source, do not rank or recommend.
+- The IP rules still hold: own words only, nothing from `excluded.md`, and the excluded classes of material stay unmentioned.
+- Content comes from the local corpus only; no web access is needed or used.
+
+### 3.7 How you would read it
+
+1. Start at `README.md`, then `wiki/start/overview.md` (the project and the measurement chain on one page).
+2. Follow `wiki/start/pipeline.md` through the stages in order (each stage page links to the previous and the next),
+   or pick a subject hub under `wiki/topics/`.
+3. Click an unfamiliar term: the glossary gives two lines and a link to the main article; go as deep as you like.
+4. Find your place again with the breadcrumb at the top of every page, the browser's back button,
+   the outline button GitHub puts on every markdown file, or `wiki/index.md`.
+
+## 4. Implementation
+
+Runs are strictly serial, one agent at a time, with the model chosen per task as in the research phase.
+The orchestrating session checks and commits after every run, so an interruption loses at most one run.
+
+| step | work | who | size |
+|------|------|-----|------|
+| 0 | Record your decisions (§ 6); amend the working rules (§ 5) | orchestrator | small |
+| 1 | `scripts/wiki.py`: parse all entries, resolve short keys, generate source and software pages, `standards.md`, and the link checker | orchestrator | small |
+| 2 | Pilot: front page, `start/` pages, stages H and I, their glossary entries; stage I also written by haiku for comparison | sonnet, 1 run; haiku, 1 run | small |
+| — | **Gate: you push and read the pilot on GitHub; the template is adjusted and the model for step 5 is chosen** | you | — |
+| 3 | Skeleton: all hubs and a stub for every planned page, so every link has a target | orchestrator | small |
+| 4 | Stage pages, grouped as the tracks were: B-C-D, E-F, J-K, L-M, N, O, P-Q-R, A-G-S | sonnet, 8 runs | medium |
+| 5 | Topic pages, one subject folder per run | haiku or sonnet (per the pilot), 12 runs | large |
+| 6 | Data-level pages, threads, gaps page, final `start/` pages | sonnet, 2 runs | medium |
+| 7 | Glossary: merge duplicates, add multi-sense entries, add missing term links | haiku, 1–2 runs | medium |
+| 8 | Final check, coverage table, update `README.md`, `PROJECT.md`, `RESEARCH_GUIDELINES.md` § 7, `STATUS.md` | orchestrator | small |
+
+Notes on the steps:
+
+- Step 1 resolves the 230 short keys by looking in the citing file's own area first; what stays ambiguous is listed for a manual decision.
+  75 entries are not named in any digest or overview (43 of them in P0-02, which uses short keys); each must end up cited or listed on a hub.
+- Steps 4 and 5 merge each digest's seed, snowball and language-sweep layers into one account per subject.
+  This is the main rewriting risk and the only part that is not purely systematic.
+  Two script checks (§ 5) catch dropped sources and altered numbers, and every run ends with a spot check of sampled claims against the source entries.
+- Models: no step needs the most capable model.
+  The script produces about 1,320 of the roughly 1,450 pages with no model at all.
+  A stronger model is worth using only for the pilot session, because every later run copies its template and briefing.
+- The original-language terminology lists move into the glossary entries and into a collapsed block on each hub.
+- `PAYWALLED.md` and `MANUAL_DOWNLOADS.md` stay where they are; source pages of unread items link to them.
+
+## 5. Checks: when it is done
+
+`scripts/wiki.py check` must pass with:
+
+- no broken link or anchor anywhere in `wiki/` or `README.md`;
+- no orphan page: everything is reachable from the front page;
+- every source page cited by at least one article or listed on a hub;
+- every topic heading of every digest, and every section of the two overviews, named in at least one "Built from" line (coverage table);
+- every source cited in the record sections a page was built from also cited on that page, or on a named sub-page;
+- every number on a page found in those record sections or in a cited source entry;
+- every glossary entry carrying a definition and a source link, or the "general" mark (§ 6, decision 1);
+- no bare slug and no unexplained code left in article text.
+
+Working-rule changes needed:
+
+- `PROJECT.md` says to write for plain-text reading in an IDE; add that `wiki/` is written for GitHub rendering.
+- `PROJECT.md` and the guidelines keep helper scripts out of the project; `scripts/wiki.py` is an exception (decision 3).
+- `RESEARCH_GUIDELINES.md` § 7 and `README.md` gain the new layout.
+
+## 6. Decisions for you
+
+1. Terms the corpus never defines (for example "voxel").
+   Recommended: a one-line definition in plain words, marked "general definition, not from the corpus", for glossary entries only and never for methods.
+   The strict alternative is to leave such terms undefined, which keeps the clean-room trail pure but leaves holes for the reader.
+2. Where the record lives.
+   Recommended: leave `areas/`, `overviews/` and the root files where they are, because the guidelines and the overviews refer to those paths.
+   The alternative is to move them under `record/` for a cleaner root, at the cost of editing frozen files.
+3. Keep `scripts/wiki.py` in the repository.
+   Recommended: yes, so the link check and the "Referenced by" lists can be refreshed whenever a page changes.
+4. One page per source.
+   Recommended: yes; it gives fast pages, clickable DOIs and "Referenced by" lists.
+   The alternative is to link into the existing `sources.md` files, which works but lands the reader in pages of up to 238 KB.
+
+## 7. Scale
+
+- About 1,320 pages are generated by script.
+- About 135 pages are written, plus 400–600 glossary entries, in about 25 serial agent runs.
+- No run searches or downloads anything, so each should be shorter than a research track was.
+- Rough estimate: the pilot in one session; the rest in about three days at the pace of tracks T01–T12, which ran 2026-11-11 to 2026-11-16.
+  This is an estimate, not a measurement; the pilot will give a real per-page figure.
+
+## 8. What I need from you
+
+- Answers to the four decisions in § 6.
+- A push to `origin` after the pilot and at the end; agents may not write to GitHub under the project rules.
+- A read of the pilot on GitHub, with whatever you would change about the page template.
+
+## 9. Not in this plan
+
+- No new research, no gap passes, no analysis or design.
+- No change to any `log.md`, `excluded.md` or source entry.
+- No static-site generator; the same `wiki/` folder could later be served by GitHub Pages if you want search and a sidebar.
