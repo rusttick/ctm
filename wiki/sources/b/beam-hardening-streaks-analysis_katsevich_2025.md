@@ -40,6 +40,9 @@ Katsevich, A. (2025). Analysis of beam hardening streaks in tomography. [arXiv:2
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 - [Characterization of Metal Artifacts in X-ray Computed Tomography](../m/metal-artifacts-characterization_park_2014.md)
+- [Glossary: M](../../glossary/m.md)
+- [Material discrimination, dual energy and photon counting](../../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
 - [Microlocal analysis of non-linear artifacts in cone beam CT. arXiv:2608.19233](beam-hardening-microlocal-cone-beam_webber_2026.md)
 <!-- referenced-by:end -->

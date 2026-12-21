@@ -71,6 +71,15 @@ ImageJ's raw import asks for exactly these. [Ferreira & Rasband 2012](../sources
 
 Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 
+### Rayleigh scattering
+
+*Also: coherent scattering; coherent scatter; elastic scattering; kohärente Streuung*
+
+Scattering in which the photon changes direction without losing energy. [Cullen et al. 1997](../sources/e/epdl97-evaluated-photon-data-library_cullen_1997.md)
+At the small angles of one micro-CT set-up at 200 kV it contributed more scatter than Compton scattering. [Chyba 2009](../sources/m/monte-carlo-xray-interactions-sample-detector-ct_chyba_2009.md)
+
+Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
+
 ### Rectangular distribution
 
 *Also: rectangular distributions; uniform distribution; uniform distributions*

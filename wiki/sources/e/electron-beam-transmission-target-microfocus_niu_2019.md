@@ -35,5 +35,6 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

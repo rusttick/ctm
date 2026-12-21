@@ -41,4 +41,5 @@ Starman, J.; Tognina, C.; Partain, L.; Fahrig, R. (2012). A forward bias method 
 - [Glossary: D](../../glossary/d.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [RTK](../../software/rtk.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

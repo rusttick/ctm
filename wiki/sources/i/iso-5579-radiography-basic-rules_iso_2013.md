@@ -28,4 +28,5 @@ ISO 5579:2013 / EN ISO 5579:2013 Non-destructive testing — Radiographic testin
 ## Referenced by
 
 - [ISO 17636-2:2022 — EN ISO 17636-2:2022 Non-destructive testing of welds — Radiographic testing — Part 2: X- and gamma-ray techniques with digital detectors](iso-17636-2-digital-radiography-welds_iso_2022.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 <!-- referenced-by:end -->

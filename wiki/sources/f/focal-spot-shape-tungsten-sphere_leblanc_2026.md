@@ -37,5 +37,7 @@ Leblanc, C.; Libertiaux, V.; Béchet, É. (2026). Focal spot shape estimation of
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 <!-- referenced-by:end -->

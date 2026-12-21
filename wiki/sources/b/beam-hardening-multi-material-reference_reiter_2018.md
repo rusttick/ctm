@@ -52,5 +52,7 @@ Reiter, M.; Borges de Oliveira, F.; Bartscher, M.; Gusenbauer, C.; Kastner, J. (
 - [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Glossary: E](../../glossary/e.md)
 - [Glossary: M](../../glossary/m.md)
+- [Material discrimination, dual energy and photon counting](../../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+- [Metal and multi-material effects](../../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
 - [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

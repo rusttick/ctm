@@ -37,5 +37,10 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
+- [Glossary: E](../../glossary/e.md)
+- [Material discrimination, dual energy and photon counting](../../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+- [Metal and multi-material effects](../../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

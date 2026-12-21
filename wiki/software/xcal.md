@@ -30,7 +30,9 @@ Estimates the spectral response of a CT system (source spectrum, filters, detect
 ## Referenced by
 
 - [Beam-hardening correction and material data](../stages/beam-hardening-reprojection-and-material-data.md)
+- [Estimating the effective spectrum from tube data and transmission measurements](../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Scan planning (stage A)](../stages/A-scan-planning.md)
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 <!-- referenced-by:end -->

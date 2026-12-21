@@ -158,7 +158,7 @@ Main article: [Measuring resolution and noise](../stages/resolution-and-noise-me
 
 ### Linear accelerator
 
-*Also: linear accelerators; linac; linacs*
+*Also: linear accelerators; linac; linacs; electron linear accelerator; 电子直线加速器*
 
 An X-ray source that accelerates electrons to megavolt energies, used for very thick or dense parts. (general definition)
 A German CT guideline covers tubes and linear accelerators; a Chinese resolution study used two 6 MV systems. [VDI/VDE 2630-1.2](../sources/v/vdi-vde-2630-1-2-influencing-variables_vdi_2018.md) [Guo et al. 2015](../sources/c/ct-spatial-resolution-two-methods_guo_2015.md)

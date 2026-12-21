@@ -115,8 +115,10 @@ Whatever this fix leaves behind turns into [ring artefacts](../glossary/r.md#rin
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: W](../glossary/w.md)
+- [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Raw data and data levels in CT files](../topics/ct-data-formats/raw-data-and-data-levels.md)
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
+- [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

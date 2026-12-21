@@ -29,5 +29,5 @@ ASTM E2597/E2597M-22 Standard Practice for Manufacturing Characterization of Dig
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

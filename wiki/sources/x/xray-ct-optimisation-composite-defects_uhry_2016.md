@@ -41,5 +41,11 @@ Uhry, C. (2016). Optimisation du procédé de tomographie X appliqué à la dét
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
+- [Glossary: Q](../../glossary/q.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

@@ -34,5 +34,6 @@ Poludniowski, G.; Landry, G.; DeBlois, F.; Evans, P.M.; Verhaegen, F. (2009). Sp
 ## Referenced by
 
 - [SpekPy](../../software/spekpy.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 - [xpecgen](../../software/xpecgen.md)
 <!-- referenced-by:end -->

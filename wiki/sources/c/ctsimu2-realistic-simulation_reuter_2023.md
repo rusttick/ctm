@@ -40,7 +40,10 @@ Reuter, T.; Borges de Oliveira, F.; Abt, C.; Ballach, F.; Bartscher, M.; Bellon,
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
 - [CTSimU Scenario Descriptions — a data format specification in JSON, version 1.2 (2023-09-05)](ctsimu-scenario-file-format_bam_2023.md)
 - [CTSimU toolbox](../../software/ctsimu-toolbox.md)
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [gVXR](../../software/gvxr.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 - [Simulative Untersuchung des Einflusses von Bildrauschen auf dimensionelle Messungen mit industriellen Computertomografen](../i/image-noise-dimensional-ct-simulation_reuter_2021.md)
 <!-- referenced-by:end -->

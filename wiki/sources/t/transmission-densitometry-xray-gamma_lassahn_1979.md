@@ -37,5 +37,13 @@ Lassahn, G.D.; Stephens, A.G.; Taylor, D.J.; Wood, D.B. (1979). X-ray and gamma 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: P](../../glossary/p.md)
+- [Glossary: Q](../../glossary/q.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [X-ray attenuation and interaction data](../../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 <!-- referenced-by:end -->

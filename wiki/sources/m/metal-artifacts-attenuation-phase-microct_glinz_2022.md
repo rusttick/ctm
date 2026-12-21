@@ -39,6 +39,10 @@ Glinz, J.; Zabler, S.; Kastner, J.; Senck, S. (2022). Metal Artifacts in Attenua
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 - [Glossary: B](../../glossary/b.md)
+- [Glossary: G](../../glossary/g.md)
+- [Metal and multi-material effects](../../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 - [Phase-contrast edge effects](../../stages/phase-contrast-edge-effects.md)
 <!-- referenced-by:end -->

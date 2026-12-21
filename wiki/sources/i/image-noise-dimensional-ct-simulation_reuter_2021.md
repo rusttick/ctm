@@ -41,6 +41,10 @@ Reuter, T.; Plotzki, D.; Borges de Oliveira, F.; Hausotte, T. (2021). Simulative
 
 - [CTSimU toolbox](../../software/ctsimu-toolbox.md)
 - [Glossary: C](../../glossary/c.md)
+- [Glossary: Q](../../glossary/q.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 - [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 <!-- referenced-by:end -->

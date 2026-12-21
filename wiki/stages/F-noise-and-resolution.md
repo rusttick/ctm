@@ -161,6 +161,7 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
 - [Data quality and limits (stage P)](P-data-quality.md)
 - [Dimensional evaluation (stage N)](N-dimensional-evaluation.md)
+- [Focal spot, geometric unsharpness and source stability](../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: C](../glossary/c.md)
 - [Glossary: D](../glossary/d.md)
@@ -174,7 +175,9 @@ Methods, set-ups and numbers are on [Measuring resolution and noise](resolution-
 - [Learned segmentation](learned-segmentation.md)
 - [Measuring resolution and noise](resolution-and-noise-measurement.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
+- [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 - [Scale correction (stage G)](G-scale-correction.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
+- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 <!-- referenced-by:end -->

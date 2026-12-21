@@ -34,7 +34,9 @@ ISO 17636-2:2022 (corrected version 2023-02) / EN ISO 17636-2:2022 Non-destructi
 ## Referenced by
 
 - [CT and NDT report clauses](../../topics/report-formats/ct-and-ndt-report-clauses.md)
+- [Glossary: N](../../glossary/n.md)
 - [Guidelines on Training, Examination and Certification in Digital Industrial Radiology Testing (RT-D)](../d/digital-industrial-radiology-training-guidelines_iaea_2015.md)
 - [ISO 17636-1:2022 — EN ISO 17636-1:2022 Non-destructive testing of welds — Radiographic testing — Part 1: X- and gamma-ray techniques with film](iso-17636-1-film-radiography-welds_iso_2022.md)
 - [ISO 19232-5:2018 — EN ISO 19232-5:2018 Non-destructive testing — Image quality of radiographs — Part 5: Determination of the image unsharpness and basic spatial resolution value using duplex wire-type image quality indicators](iso-19232-5-duplex-wire-unsharpness_iso_2018.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 <!-- referenced-by:end -->

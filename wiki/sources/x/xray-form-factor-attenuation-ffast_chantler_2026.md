@@ -40,5 +40,6 @@ Chantler, C.T. (2026). X-Ray Form Factor, Attenuation and Scattering Tables (FFA
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [X-ray attenuation and interaction data](../../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 <!-- referenced-by:end -->

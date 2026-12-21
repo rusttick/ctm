@@ -40,7 +40,10 @@ Shibuya, K.; Nakasone, S.; Yoshii, T.; Yunoki, A.; Sakai, H.; Kimura, H.; Fujiwa
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: A](../../glossary/a.md)
 - [Glossary: B](../../glossary/b.md)
+- [Glossary: E](../../glossary/e.md)
+- [Material discrimination, dual energy and photon counting](../../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
 - [Segmentation (stage J)](../../stages/J-segmentation.md)
 - [Развитие метода мультиэнергетической рентгеновской томографии с применением детекторов на основе микросхем семейства Medipix](../m/multienergy-ct-medipix-detectors-thesis_kozhevnikov_2019.md)
 <!-- referenced-by:end -->

@@ -39,5 +39,8 @@ Hernandez, A.M.; Boone, J.M. (2014). Tungsten anode spectral model using interpo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: E](../../glossary/e.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Technical Note: spektr 3.0—A computational tool for x-ray spectrum modeling and analysis](../s/spektr3-tasmics-toolkit_punnoose_2016.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

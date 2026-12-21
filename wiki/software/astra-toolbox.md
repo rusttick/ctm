@@ -34,5 +34,6 @@ GPU primitives (forward and back projection) for 2D parallel/fan and 3D parallel
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

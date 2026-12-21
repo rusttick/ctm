@@ -39,6 +39,10 @@ Müller, J.; Herold, F.; Schneider, T. (2021). Methode zur Optimierung der Bildq
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 - [Glossary: P](../../glossary/p.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 <!-- referenced-by:end -->

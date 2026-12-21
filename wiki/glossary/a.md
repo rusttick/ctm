@@ -2,6 +2,15 @@
 
 # Glossary: A
 
+### Absorption edge
+
+*Also: absorption edges; K-edge; K-edges; K edge; edge energy*
+
+An energy at which a material's photoelectric absorption jumps up; each inner electron shell (K, L1–L3 and so on) has one. [Berger et al. 2010](../sources/x/xcom-photon-cross-sections_berger_2010.md)
+Edge energies are tabulated for Z = 10–100; the K-edges of aluminium, iron and copper (1.58, 7.11 and 8.98 keV) are too low for photon-counting CT to use. [Deslattes et al. 2005](../sources/x/xray-transition-energies_deslattes_2005.md) [Shibuya et al. 2025](../sources/p/photon-counting-ct-element-discrimination-cdte_shibuya_2025.md)
+
+Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
+
 ### Acceptance limit
 
 *Also: acceptance limits; acceptance interval; acceptance intervals; acceptance zone; acceptance zones; rejection zone; rejection interval; Akzeptanzgrenze; Annahmegrenze; mez přijetí; приемочная граница; 接受限; 채택한계; granica akceptacji; límite de aceptación; limite de aceitação*
@@ -81,6 +90,24 @@ NIfTI stores two, with codes naming their frames. [Cox 2004](../sources/n/nifti-
 
 Main article: [Voxel size, coordinates and grey-value scaling](../topics/ct-data-formats/voxel-size-and-coordinates.md)
 
+### Air gap
+
+*Also: air-gap method*
+
+The distance between the object and the detector; a larger gap lets more scattered photons miss the detector. (general definition)
+One thesis notes that an air gap reduced the scatter-to-primary ratio by a factor of 2–6 in the literature it reviewed. [Bhatia 2016](../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md)
+
+Main article: [Scatter physics](../topics/xray-physics-and-material-limits/scatter-physics.md)
+
+### Air kerma
+
+*Also: kerma*
+
+The kinetic energy that a beam releases per unit mass of air, used as a measure of tube output. (general definition)
+A spectrum toolkit tunes its model to measured air kerma per mAs, and anode wear was measured as air-kerma loss. [Punnoose et al. 2016](../sources/s/spektr3-tasmics-toolkit_punnoose_2016.md) [Siller et al. 2021](../sources/a/anode-surface-morphology-xray-output_siller_2021.md)
+
+Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
+
 ### Aleatoric uncertainty
 
 *Also: aleatoric; heteroscedastic aleatoric uncertainty*
@@ -144,6 +171,15 @@ The AP242 PMI practice and the Japanese 3D drawing standards both define it. [CA
 
 Main article: [Semantic and presentation PMI](../topics/cad-and-pmi-inputs/semantic-and-presentation-pmi.md)
 
+### Anode
+
+*Also: X-ray target; tube target; anode target; reflection target; transmission target; 透射靶*
+
+The metal target in an X-ray tube in which electrons are stopped and X-rays are produced. [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md)
+A reflection target is described by its take-off angle, a thin transmission target by its thickness; thermal cycling roughens reflection targets and lowers their output. [Li et al. 2025](../sources/x/xcal-model-based-spectral-calibration_li_2025.md) [Siller et al. 2021](../sources/a/anode-surface-morphology-xray-output_siller_2021.md)
+
+Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
+
 ### Anti-scatter grid
 
 *Also: anti-scatter grids; 2D anti-scatter grid*
@@ -205,6 +241,15 @@ The CT guideline BDG P 203 states that it is in general not comparable with volu
 
 Main article: [Defect criticality and acceptance](../stages/defect-criticality-and-acceptance.md)
 
+### Areal density
+
+*Also: mass thickness; массовая толщина*
+
+Mass per unit area along the beam path, density times thickness (ρt, in g/cm²); attenuation tables use it in the exponential law. [Xray mass attenuation coefficients (2004)](../sources/x/xray-mass-attenuation-coefficients_hubbell_2004.md)
+A dual-energy study states its test samples in it, for example tungsten of 12.2 g/cm². [Gilbert et al. 2025](../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md)
+
+Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
+
 ### AS9102
 
 *Also: AS9102C; EN 9102; SJAC 9102; JIS Q 9102; IAQG 9102; 9102; 9102 family*
@@ -239,6 +284,15 @@ Main article: [Formats for result records](../stages/result-record-formats.md)
 The value against which participants' results are judged in a proficiency test, for example a certified value, a reference laboratory's value or a robust consensus of participants. [Eurachem PT guide (2021)](../sources/s/selection-use-interpretation-pt-schemes_brookman_2021.md) [ISO/IEC 17043:2023](../sources/i/iso-iec-17043-proficiency-testing-providers_iso_2023.md)
 
 Main article: [Proficiency testing and the scoring of comparisons](../topics/ct-standards-and-verification/proficiency-testing-and-scoring.md)
+
+### Atomic number
+
+*Also: Z*
+
+The number of protons in an atom's nucleus, which fixes the element. (general definition)
+Where Compton scattering dominates, scatter depends on electron density rather than on atomic number; in simulation, lighter materials scattered more photons. [Bhatia 2016](../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md) [Andriiashen et al. 2024](../sources/x/xray-scatter-defect-detection-pod_andriiashen_2024.md)
+
+Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 
 ### Attenuation coefficient
 

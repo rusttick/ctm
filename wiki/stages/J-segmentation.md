@@ -188,6 +188,7 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 - [Glossary: W](../glossary/w.md)
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 - [Learned segmentation](learned-segmentation.md)
+- [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
 - [Multi-material interfaces](multi-material-interfaces.md)
 - [National standards for NDT image data](../topics/ct-data-formats/national-nde-data-standards.md)
 - [Segmentation uncertainty and probabilistic labels](segmentation-uncertainty.md)
@@ -195,4 +196,5 @@ Previous: [stage I (surface determination)](I-surface-determination.md) · Next:
 - [Surface representation (stage K)](K-surface-representation.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Wall thickness and warpage](wall-thickness-and-warpage.md)
+- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 <!-- referenced-by:end -->

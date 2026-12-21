@@ -35,5 +35,6 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 <!-- referenced-by:end -->

@@ -167,6 +167,7 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam hardening: physics and artefacts](../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 - [Beam-hardening correction and material data](beam-hardening-reprojection-and-material-data.md)
 - [Flat fields and ring correction](flat-field-and-ring-correction.md)
 - [Glossary: B](../glossary/b.md)
@@ -176,6 +177,7 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 - [Glossary: P](../glossary/p.md)
 - [Glossary: S](../glossary/s.md)
 - [Glossary: T](../glossary/t.md)
+- [Metal and multi-material effects](../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
 - [Noise and resolution (stage F)](F-noise-and-resolution.md)
 - [Projection correction (stage B)](B-projection-correction.md)
@@ -183,4 +185,5 @@ Methods, numbers and the material data they need are on [Beam-hardening correcti
 - [Scatter estimation and correction](scatter-estimation-and-correction.md)
 - [Segmentation (stage J)](J-segmentation.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
+- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 <!-- referenced-by:end -->

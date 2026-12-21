@@ -40,12 +40,17 @@ Ahmed, O.M.H.; Song, Y. (2018). A Review of Common Beam Hardening Correction Met
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 - [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Glossary: A](../../glossary/a.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: P](../../glossary/p.md)
 - [Glossary: S](../../glossary/s.md)
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
 - [Introduction to computed tomography](../i/introduction-computed-tomography_cantatore_2011.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [The influence of scatter and beam hardening in X-ray computed tomography for dimensional metrology](../s/scatter-beam-hardening-ct-metrology_lifton_2015.md)
 - [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
+- [X-ray attenuation and interaction data](../../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

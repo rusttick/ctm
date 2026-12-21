@@ -44,8 +44,15 @@ Gallardo, D.; Díaz, L.-C.; Albajez, J.A.; Yagüe-Fabra, J.A. (2025). Metal-Poly
 ## Referenced by
 
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
+- [Estimating the effective spectrum from tube data and transmission measurements](../../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
 - [Glossary: R](../../glossary/r.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Metal and multi-material effects](../../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
 - [On the effect of material density in dimensional evaluations by X-ray computed tomography of metal-polymer multi-material parts](metal-polymer-material-density-xct_gallardo_2024.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
 - [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

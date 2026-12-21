@@ -35,6 +35,10 @@ Ewert, U.; Jaenisch, G.-R.; Schumacher, D.; Zscherpel, U.; Deresch, A.; Bircher,
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: S](../../glossary/s.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 - [Neue Testkörper zur Messung der Basisortsauflösung und Unschärfe sowie für die Brennfleckmessung in der Hochenergie-Radiographie [New test bodies for measuring basic spatial resolution and unsharpness and for focal-spot measurement in high-energy radiography]](../d/duplex-plate-iqi-high-energy-radiography_ewert_2022.md)
 - [Traceable x-ray focal spot reconstruction by circular edge analysis: from sub-microfocus to mesofocus](focal-spot-circular-edge-traceable_bircher_2022.md)
 <!-- referenced-by:end -->

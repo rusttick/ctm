@@ -287,7 +287,8 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 - [x] 15. Topic: report and output formats (14 pages, 42 glossary entries)
 - [x] 16. Topic: measurement uncertainty and conformity (15 pages, 43 glossary entries)
 - [x] 17. Topic: CT standards and performance verification (16 pages, 33 glossary entries)
-- [ ] 18–22. The other five topic folders, in the order of the table in § 3.2
+- [x] 18. Topic: X-ray physics and material limits (16 pages, 39 glossary entries)
+- [ ] 19–22. The other four topic folders, in the order of the table in § 3.2
 - [ ] 23. Data-level pages, stages hub, start pages
 - [ ] 24. Threads, gaps page, about pages, topics hub, front page
 - [ ] 25. Glossary consolidation and missing links
@@ -372,3 +373,8 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Polish mode names are read as fan-beam versus cone-beam by Kowaluk 2015 and as stationary versus translational by Ratajczyk 2016.
   - Obaton 2025 gives older editions for ISO 15708 parts 3 and 4 and for ASTM E1814 than the entries record, and lists VDI/VDE 2630-1.4 as current.
   - Counts of CT standards differ between Xiao 2023 and Ni 2021; CT Audit size is 16 systems in Carmignato 2011, fifteen participants in Sun 2012.
+- Run 18 (X-ray physics):
+  - Dewulf 2022: the penetration table by voltage, and its coverage of heel effect and drift, are in `areas/P0-08/digest.md` and `overviews/P0.md` only; the entry in P0-09 holds none of it.
+  - Stritt 2017 thesis: two different DOIs, one in its own entry and one in the follow-up line of the von Deschwanden 2021 entry.
+  - Photonuclear share and TASMIP inherent filtration are stated differently by different entries.
+  - Several P0-08 entries were read through routes that `RESEARCH_GUIDELINES.md` § 5 later disallowed (already noted in `overviews/P0.md` § 7).

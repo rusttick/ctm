@@ -37,5 +37,7 @@ Kueh, A.; Warnett, J.M.; Gibbons, G.J.; Brettschneider, J.A.; Nichols, T.E.; Wil
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Glossary: O](../../glossary/o.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 <!-- referenced-by:end -->

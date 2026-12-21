@@ -32,5 +32,7 @@ House, M.B.; Ross, D.M.; Janucik, F.X.; Friedman, W.D.; Yancey, R.N. (1996). Vis
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 <!-- referenced-by:end -->

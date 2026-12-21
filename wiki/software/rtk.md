@@ -32,10 +32,12 @@ ITK-based C++ library and about 60 command-line applications for circular cone-b
 - [Describing projection geometry in files](../topics/ct-data-formats/projection-geometry-conventions.md)
 - [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 - [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+- [High-energy (MeV) CT](../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)
 - [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 - [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

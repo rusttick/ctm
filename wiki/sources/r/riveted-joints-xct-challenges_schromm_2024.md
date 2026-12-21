@@ -39,5 +39,12 @@ Schromm, T.; Beckmann, F.; Moosmann, J.; Berthe, D.; Pfeiffer, F.; Grosse, C. (2
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [Geometrical model for calculating the effect of surface morphology on total x-ray output of medical x-ray tubes](../a/anode-surface-morphology-xray-output_siller_2021.md)
+- [Glossary: G](../../glossary/g.md)
+- [Material discrimination, dual energy and photon counting](../../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+- [Metal and multi-material effects](../../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

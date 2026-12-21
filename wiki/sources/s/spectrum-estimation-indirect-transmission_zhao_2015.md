@@ -36,5 +36,8 @@ Zhao, W.; Niu, K.; Schafer, S.; Royalty, K. (2015). An indirect transmission mea
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Estimating the effective spectrum from tube data and transmission measurements](../../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
+- [Glossary: P](../../glossary/p.md)
+- [Material discrimination, dual energy and photon counting](../../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 <!-- referenced-by:end -->

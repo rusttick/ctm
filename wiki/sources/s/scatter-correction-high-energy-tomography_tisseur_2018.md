@@ -39,6 +39,11 @@ Tisseur, D.; Bhatia, N.; Estre, N.; Berge, L.; Eck, D.; Payan, E. (2018). Evalua
 ## Referenced by
 
 - [Glossary: M](../../glossary/m.md)
+- [Glossary: P](../../glossary/p.md)
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
+- [X-ray attenuation and interaction data](../../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 <!-- referenced-by:end -->

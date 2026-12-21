@@ -44,5 +44,9 @@ Cullen, D.E.; Hubbell, J.H.; Kissel, L. (1997). EPDL97: the Evaluated Photon Dat
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: R](../../glossary/r.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
+- [X-ray attenuation and interaction data](../../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 <!-- referenced-by:end -->

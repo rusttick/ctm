@@ -39,5 +39,5 @@ Lange, A.; Müller, B.R.; Hentschel, M.P.; Kupsch, A. (2011). Korrektur des Hint
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

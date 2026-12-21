@@ -43,6 +43,12 @@ International Atomic Energy Agency (2015). Guidelines on Training, Examination a
 ## Referenced by
 
 - [A New Methodology for Selecting CT Scanning Parameters Depending on the Density of Materials](../c/ct-voltage-selection-material-density_ostrowska_2024.md)
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Glossary: G](../../glossary/g.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 - [Methode zur Optimierung der Bildqualität mittels Simulation geeigneter Röntgenparameter](../p/prefilter-tube-voltage-optimisation-simulation_mueller_2021.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 <!-- referenced-by:end -->

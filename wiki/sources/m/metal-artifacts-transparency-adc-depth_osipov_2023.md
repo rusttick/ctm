@@ -35,5 +35,8 @@ Osipov, S.P.; Chakhlov, S.V.; Zhvyrblya, V.Yu.; Sednev, D.A.; Osipov, O.S.; Usac
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Metal and multi-material effects](../../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

@@ -39,4 +39,5 @@ Costin, M.; Touron, A. (2022). Méthodes de caractérisation de la tache focale 
 ## Referenced by
 
 - [EMPIR-Projekt NanoXSpot: Neue Normentwürfe für die Brennfleckmessung an Röntgenröhren im Makro-, Mikro- und Nanometerbereich für Hersteller und Anwender](focal-spot-standard-drafts-nanoxspot_ewert_2022.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 <!-- referenced-by:end -->

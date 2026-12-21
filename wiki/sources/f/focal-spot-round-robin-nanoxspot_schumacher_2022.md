@@ -34,4 +34,5 @@ Schumacher, D.; Jaenisch, G.-R.; Ewert, U.; Bircher, B.; Meli, F.; Sofiienko, A.
 ## Referenced by
 
 - [EMPIR-Projekt NanoXSpot: Neue Normentwürfe für die Brennfleckmessung an Röntgenröhren im Makro-, Mikro- und Nanometerbereich für Hersteller und Anwender](focal-spot-standard-drafts-nanoxspot_ewert_2022.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 <!-- referenced-by:end -->

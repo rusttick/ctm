@@ -151,8 +151,10 @@ Previous: [stage O (defects, voids and fill)](O-defects-voids-fill.md) · Next: 
 - [Glossary: C](../glossary/c.md)
 - [Glossary: R](../glossary/r.md)
 - [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+- [Material limits and measurement confidence](../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 - [Probability of detection](probability-of-detection.md)
 - [Scan planning (stage A)](A-scan-planning.md)
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
+- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 <!-- referenced-by:end -->

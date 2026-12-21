@@ -85,3 +85,21 @@ The uncertainty a reading takes on because it is shown in discrete steps. A Germ
 Quantisation in data compression is a different use of the word; see [lossy compression](l.md#lossy-compression).
 
 Main article: [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
+
+### Quantum detection efficiency
+
+*Also: QDE; quantum absorption efficiency; QAE; detector efficiency; Detektoreffizienz*
+
+The fraction of X-ray photons of a given energy that the detector absorbs; for a scintillator of thickness t_d, η(E) = 1 − exp(−μ_d(E)·t_d). Times the tube spectrum it gives the effective spectrum. [Lifton & Malcolm 2021](../sources/x/xray-spectrum-qde-bezier-estimation_lifton_2021.md)
+At MeV energies it is low and depends on energy. [von Deschwanden et al. 2021](../sources/m/mev-cbct-contrast-cupping-hardware_vondeschwanden_2021.md)
+
+Main article: [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+
+### Quantum noise
+
+*Also: photon noise; shot noise; Poisson noise; counting statistics; Schrotrauschen*
+
+Noise from the random arrival of photons: a count N spreads by √N. [Lassahn et al. 1979](../sources/t/transmission-densitometry-xray-gamma_lassahn_1979.md)
+Projection noise in one composite CT study was shown to be of this kind. [Uhry 2016](../sources/x/xray-ct-optimisation-composite-defects_uhry_2016.md) [Reuter et al. 2021](../sources/i/image-noise-dimensional-ct-simulation_reuter_2021.md)
+
+Main article: [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)

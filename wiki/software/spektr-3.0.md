@@ -30,4 +30,6 @@ MATLAB toolkit (I-STAR lab, Johns Hopkins University) for X-ray spectrum calcula
 ## Referenced by
 
 - [Scan planning (stage A)](../stages/A-scan-planning.md)
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
+- [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

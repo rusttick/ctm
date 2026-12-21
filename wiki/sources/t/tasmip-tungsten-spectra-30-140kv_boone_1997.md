@@ -34,5 +34,5 @@ Boone, J.M.; Seibert, J.A. (1997). An accurate method for computer-generating tu
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

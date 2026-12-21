@@ -35,5 +35,5 @@ Guo, X.; Ding, J.; Wang, Q.; Yuan, Y. (2024). 材料对工业CT测量精度影�
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 <!-- referenced-by:end -->

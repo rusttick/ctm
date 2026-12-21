@@ -38,4 +38,6 @@ Bircher, B.A.; Meli, F.; Küng, A.; Sofiienko, A. (2022). Traceable x-ray focal 
 
 - [ASTM E1165-20 — Standard Test Method for Measurement of Focal Spots of Industrial X-Ray Tubes by Pinhole Imaging](../a/astm-e1165-e2903-focal-spot_astm_2020.md)
 - [Focal spot shape estimation of computed X-ray radiography devices using multiple regions of interest on a single image of a tungsten sphere](focal-spot-shape-tungsten-sphere_leblanc_2026.md)
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 <!-- referenced-by:end -->

@@ -30,7 +30,7 @@ Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 
 ### Scatter
 
-*Also: scattered radiation; X-ray scatter; scattered photons; Compton scatter*
+*Also: scattered radiation; X-ray scatter; scattered photons; Compton scatter; Streustrahlung; rayonnement diffusé; рассеянное излучение; 散射; 散乱線*
 
 X-ray photons that change direction in the object, the cabinet or the detector and still reach the detector, adding a smooth background.
 It lowers contrast and causes cupping and streaks; at industrial energies Compton scattering dominates. [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md) [Bhatia 2016](../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md)
@@ -64,7 +64,7 @@ Main article: [Formats for result records](../stages/result-record-formats.md)
 
 ### Scintillator
 
-*Also: scintillator screen*
+*Also: scintillator screen; 섬광체*
 
 The detector layer that turns X-rays into visible light, which the pixels then record. (general definition)
 Thickness variation of a powder scintillator can cause rings, and light spreading in it causes veiling glare. [Vågberg et al. 2017](../sources/r/ring-artifact-removal-scintillator-variations_vagberg_2017.md) [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
@@ -181,6 +181,15 @@ A separate file kept next to a data file to hold metadata the data format cannot
 TIFF data often need one. [De Carlo et al. 2014](../sources/s/scientific-data-exchange-hdf5_decarlo_2014.md)
 
 Main article: [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff-stacks.md)
+
+### Siemens star
+
+*Also: Siemensstern*
+
+A test pattern of radial spokes whose blur shows resolution in every direction. (general definition)
+Its stripe blur was used to reconstruct a 1.2 µm focal spot. [Ewert et al. 2021](../sources/f/focal-spot-structured-targets_ewert_2021.md)
+
+Main article: [Measuring the focal spot](../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 
 ### Signal-response data
 

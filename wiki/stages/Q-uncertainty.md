@@ -191,6 +191,7 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Experimental uncertainty routes](experimental-uncertainty-routes.md)
 - [First article inspection](../topics/first-article-inspection/README.md)
 - [Glossary: T](../glossary/t.md)
+- [Material limits and measurement confidence](../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 - [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
 - [Monte Carlo, multivariate and Bayesian evaluation](../topics/uncertainty-and-conformity/monte-carlo-and-bayesian-evaluation.md)
 - [Multi-scan fusion (stage M)](M-multi-scan-fusion.md)
@@ -209,4 +210,5 @@ Details are on [Conformity decisions across many characteristics](conformity-dec
 - [Uncertainty of a registration](registration-uncertainty.md)
 - [Uncertainty of learned stages](uncertainty-of-learned-stages.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
+- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 <!-- referenced-by:end -->

@@ -36,5 +36,7 @@ Linardatos, D.; Koukou, V.; Martini, N.; Konstantinidis, A.; Bakas, A.; Fountos,
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Material discrimination, dual energy and photon counting](../../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

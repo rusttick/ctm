@@ -107,6 +107,15 @@ A 2023 review groups its influences into equipment, environment, data processing
 
 Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 
+### Inherent filtration
+
+*Also: inherent filter*
+
+Filtering of the beam by the tube's own target and window, before any added filter. (general definition)
+For the radiology TASMIP spectra it equals 1.68 mm aluminium relative to the mammography model; spektr 3.0 gives 1.6 mm aluminium. [Sisniega et al. 2014](../sources/t/tasmip-microfocus-spectra_sisniega_2014.md) [Punnoose et al. 2016](../sources/s/spektr3-tasmics-toolkit_punnoose_2016.md)
+
+Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
+
 ### Inspection and test plan
 
 *Also: ITP; ITPs; inspection and test plans*

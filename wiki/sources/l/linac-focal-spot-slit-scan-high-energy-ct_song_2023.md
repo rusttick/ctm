@@ -37,5 +37,7 @@
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 - [聚焦电子束对透射式微焦点X射线源的影响](../e/electron-beam-transmission-target-microfocus_niu_2019.md)
 <!-- referenced-by:end -->

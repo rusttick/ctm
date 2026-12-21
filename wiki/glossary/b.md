@@ -79,6 +79,15 @@ In a draft German guideline, the test of basic functions and physical correctnes
 
 Main article: [Task-specific uncertainty and test-process suitability for CT](../topics/ct-standards-and-verification/ct-task-specific-uncertainty-standards.md)
 
+### Basic spatial resolution
+
+*Also: SRb; iSRb; interpolated basic spatial resolution; Basisortsauflösung; базовое пространственное разрешение*
+
+A radiography measure of detector or image sharpness, about the effective pixel size; total unsharpness is twice its value. [Ewert & Zscherpel 2014](../sources/d/digital-radiography-minimum-requirements_ewert_2014.md)
+It is read from a duplex-wire indicator. [ISO 19232-5](../sources/i/iso-19232-5-duplex-wire-unsharpness_iso_2018.md)
+
+Main article: [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+
 ### Bayesian inference
 
 *Also: Bayesian approach; Bayesian methods; Bayesian evaluation; Bayesian statistics; Bayes' theorem; prior; prior distribution; posterior; posterior distribution; Bayessche Theorie*
@@ -99,7 +108,7 @@ Main article: [Uncertainty of the surface position](../stages/surface-position-u
 
 ### Beam hardening
 
-*Also: BH*
+*Also: BH; Strahlaufhärtung; durcissement de faisceau; ужесточение спектра; ужесточение пучка; 射线硬化; 射束硬化; 線質硬化; endurecimiento del haz; indurimento del fascio; pengerasan alang*
 
 In a polychromatic X-ray beam the mean photon energy rises along the path through material, because low-energy photons are absorbed first.
 The reconstruction then shows streaks and cupping, and measured edges shift. [Glinz et al. 2022](../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md) [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md)
@@ -149,6 +158,13 @@ Aligning measured data to the CAD model by minimising the distances between all 
 The research found no source that compares best-fit with datum-based alignment on CT data.
 
 Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
+
+### Betatron
+
+A circular electron accelerator used as a source of MeV X-rays. (general definition)
+A dual-energy feasibility study used betatron data with 7.5 and 4 MeV end points. [Gilbert et al. 2025](../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md)
+
+Main article: [High-energy (MeV) CT](../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
 
 ### Bhattacharyya coefficient
 
@@ -221,7 +237,7 @@ Main article: [Acquisition metadata for CT metrology](../topics/ct-data-formats/
 
 ### Bit depth
 
-*Also: bits allocated; bits stored; bit-depth conversion*
+*Also: bits allocated; bits stored; bit-depth conversion; ADC bit depth; разрядность АЦП*
 
 The number of bits used per stored value, for example 8, 16 or 32. (general definition)
 A practice paper asks that the original radiograph be kept at full bit depth. [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)
@@ -279,6 +295,14 @@ Main article: [Probability of detection](../stages/probability-of-detection.md)
 In Go-ICP, a search that splits the space of rotations and translations into ever smaller cubes and discards every cube whose error bound shows it cannot hold the best alignment. [Yang et al. 2016](../sources/g/go-icp-global-optimal-registration_yang_2016.md)
 
 Main article: [Registration (stage L)](../stages/L-registration.md)
+
+### Bremsstrahlung
+
+*Also: braking radiation*
+
+X-rays produced when electrons slow down in the tube target; they form the continuous part of the spectrum, up to the tube voltage. [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md) [Lifton & Malcolm 2021](../sources/x/xray-spectrum-qde-bezier-estimation_lifton_2021.md)
+
+Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 
 ### Build record
 

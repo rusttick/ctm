@@ -29,5 +29,5 @@ ASTM E1165-20 Standard Test Method for Measurement of Focal Spots of Industrial 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 <!-- referenced-by:end -->

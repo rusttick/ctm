@@ -41,5 +41,8 @@ Wils, P. (2011). Tomographie par rayons X : correction des artefacts liés à la
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

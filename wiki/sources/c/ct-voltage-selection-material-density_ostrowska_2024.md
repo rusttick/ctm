@@ -40,5 +40,7 @@ Ostrowska, K.; Sładek, J.A.; Wołkanowski, P.; Dominik, I.; Owczarek, D.; Nykie
 
 - [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
 - [Glossary: T](../../glossary/t.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
 <!-- referenced-by:end -->

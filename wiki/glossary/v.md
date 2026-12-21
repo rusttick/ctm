@@ -65,7 +65,7 @@ Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.
 
 ### Veiling glare
 
-*Also: detector glare; glare*
+*Also: detector glare; glare; Hinterleuchten; back-illumination*
 
 Light spreading inside the scintillator that adds signal beyond the directly hit pixels; one study measured it separately from scatter. [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md)
 

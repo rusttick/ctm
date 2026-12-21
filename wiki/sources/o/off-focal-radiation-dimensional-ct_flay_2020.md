@@ -29,5 +29,7 @@ Flay, N.; Brown, S.; Sun, W.; Blumensath, T.; Su, R. (2020). Effects of off-foca
 ## Referenced by
 
 - [An investigation of the factors associated with the X-ray tube and their influence on dimensional measurement in micro-focus cone-beam industrial X-ray computed tomography systems](../x/xray-tube-factors-dimensional-ct_flay_2016.md)
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Glossary: O](../../glossary/o.md)
 - [Modelling the penumbra in Computed Tomography](../p/penumbra-focal-spot-mixture-model_kueh_2016.md)
 <!-- referenced-by:end -->

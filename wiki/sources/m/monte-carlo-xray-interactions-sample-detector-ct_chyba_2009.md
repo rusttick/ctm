@@ -41,4 +41,9 @@ Chyba, B. (2009). Monte-Carlo Methoden zur Beschreibung der physikalischen Wechs
 ## Referenced by
 
 - [Geant4](../../software/geant4.md)
+- [Glossary: R](../../glossary/r.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

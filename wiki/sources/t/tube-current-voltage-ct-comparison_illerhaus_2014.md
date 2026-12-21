@@ -35,5 +35,9 @@ Illerhaus, B.; Onel, Y. (2014). Mehr Strom oder mehr Spannung, ein Vergleich dre
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Glossary: F](../../glossary/f.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

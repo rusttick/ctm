@@ -60,9 +60,13 @@ Dewulf, W.; Bosse, H.; Carmignato, S.; Leach, R. (2022). Advances in the metrolo
 ## Referenced by
 
 - [Calibration and verification workflows (stage R)](../../stages/R-calibration-and-verification.md)
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [Glossary: O](../../glossary/o.md)
 - [History and status of CT standardisation](../../topics/ct-standards-and-verification/ct-standardisation-history-and-status.md)
 - [How the CT acceptance test designs differ](../../topics/ct-standards-and-verification/ct-acceptance-test-designs-compared.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 - [Scale correction (stage G)](../../stages/G-scale-correction.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
 - [Test positions and sensitivity to geometry errors](../../topics/ct-standards-and-verification/ct-test-positions-and-geometry-errors.md)

@@ -43,6 +43,15 @@ Dual contouring simplifies on one, and screened Poisson reconstruction solves on
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
 
+### Off-focal radiation
+
+*Also: extra-focal radiation; off-focal*
+
+X-rays produced outside the main focal spot of a tube. [Flay et al. 2020](../sources/o/off-focal-radiation-dimensional-ct_flay_2020.md)
+In one micro-focus system it showed as a wide, uniform component of the source, suppressed by a thin copper filter. [Kueh et al. 2016](../sources/p/penumbra-focal-spot-mixture-model_kueh_2016.md)
+
+Main article: [Focal spot, geometric unsharpness and source stability](../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+
 ### Offset zone
 
 *Also: offset zones; offset tolerance zone*

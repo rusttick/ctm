@@ -36,6 +36,7 @@ Python modules from BAM for the CTSimU simulation intercomparison: reading CTSim
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Projection correction (stage B)](../stages/B-projection-correction.md)
 - [Scan planning (stage A)](../stages/A-scan-planning.md)
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
 - [TIFF stacks, BigTIFF and OME-TIFF](../topics/ct-data-formats/tiff-stacks.md)
 - [Uncertainty (stage Q)](../stages/Q-uncertainty.md)

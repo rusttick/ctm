@@ -118,6 +118,7 @@ A measurement pipeline needs them to correct the data, to judge their quality an
 
 - [CT data formats and metadata](README.md)
 - [Describing projection geometry in files](projection-geometry-conventions.md)
+- [Estimating the effective spectrum from tube data and transmission measurements](../xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
 - [Glossary: B](../../glossary/b.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: O](../../glossary/o.md)

@@ -35,6 +35,8 @@ ISO 32543-1:2024 / EN ISO 32543-1:2025 Non-destructive testing — Characteristi
 - [EMPIR-Projekt NanoXSpot: Neue Normentwürfe für die Brennfleckmessung an Röntgenröhren im Makro-, Mikro- und Nanometerbereich für Hersteller und Anwender](../f/focal-spot-standard-drafts-nanoxspot_ewert_2022.md)
 - [EN 12543-1:1999 — Non-destructive testing — Characteristics of focal spots in industrial X-ray systems for use in non-destructive testing — Part 1: Scanning method; EN 12543-3:1999 Part 3: Slit camera radiographic method](../e/en-12543-focal-spot-scanning-slit_cen_1999.md)
 - [Focal spot shape estimation of computed X-ray radiography devices using multiple regions of interest on a single image of a tungsten sphere](../f/focal-spot-shape-tungsten-sphere_leblanc_2026.md)
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 - [Méthodes de caractérisation de la tache focale des générateurs RX de type micro et nano foyer : contribution à l'évolution de la norme EN 12543](../f/focal-spot-characterisation-micro-nano-en12543_costin_2022.md)
 - [Schnelle Messung und tomographische Rekonstruktion von Brennflecken < 5 µm durch Aufnahmen strukturierter Prüfkörper](../f/focal-spot-structured-targets_ewert_2021.md)
 <!-- referenced-by:end -->

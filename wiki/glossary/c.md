@@ -161,6 +161,24 @@ In QIF, the identifier of a characteristic: a balloon-type designator, an option
 
 Main article: [Characteristic lists and DMIS](../topics/cad-and-pmi-inputs/characteristic-lists-and-dmis.md)
 
+### Characteristic radiation
+
+*Also: characteristic lines; characteristic line; characteristic X-rays; Kα; Kβ*
+
+X-rays at sharp energies typical of the target element, added to the bremsstrahlung in a tube spectrum. [Lifton & Malcolm 2021](../sources/x/xray-spectrum-qde-bezier-estimation_lifton_2021.md)
+Their energies (K and L lines) are tabulated for Z = 10–100. [Deslattes et al. 2005](../sources/x/xray-transition-energies_deslattes_2005.md)
+
+Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
+
+### Charge sharing
+
+*Also: разделение заряда*
+
+In a photon-counting detector, the charge from one photon spreading over neighbouring pixels. (general definition)
+One thesis found it driven mainly by charge diffusion during drift. [Kozhevnikov 2019](../sources/m/multienergy-ct-medipix-detectors-thesis_kozhevnikov_2019.md)
+
+Main article: [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+
 ### Chebyshev fit
 
 *Also: Chebyshev fits; minimax fit; Chebyshev association; Chebyshev best fit; Tschebyscheff-Ausgleich*
@@ -273,6 +291,24 @@ An ASME callout with one symbol and two or more rows: the upper row locates a pa
 ISO no longer defines composite frames and uses combined zones instead. [Humienny & Zdrojewski 2023](../sources/i/iso-gps-asme-definitions-measurands_humienny_2023.md)
 
 Main article: [ASME Y14.5 and the American standards line](../topics/tolerancing-gdt-gps/asme-y14-5-system.md)
+
+### Compton scattering
+
+*Also: incoherent scattering; inelastic scattering; Compton effect; inkohärente Streuung*
+
+Scattering in which the photon passes part of its energy to an electron and changes direction. [Cullen et al. 1997](../sources/e/epdl97-evaluated-photon-data-library_cullen_1997.md)
+It dominates at 450 kV in dense metal parts, and from about 0.5 to 4 MeV for most elements. [Lifton et al. 2025](../sources/a/anti-scatter-grid-industrial-xct_lifton_2025.md) [Gilbert et al. 2025](../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md)
+
+Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
+
+### Computed radiography
+
+*Also: CR; imaging plate; imaging plates*
+
+Radiography with reusable imaging plates that are read out after exposure. (general definition)
+Radiography standards set requirements for it beside digital detector arrays. [Ewert & Zscherpel 2014](../sources/d/digital-radiography-minimum-requirements_ewert_2014.md)
+
+Main article: [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 
 ### Cone beam
 
@@ -532,6 +568,15 @@ A thin separation in the material, with little volume but large area. (general d
 NASA's flaw sizes for fracture-critical parts are framed around cracks [NASA-STD-5009C](../sources/n/nasa-std-5009c-nde-fracture-critical_nasa_2023.md); CT is poor at cracks lying unfavourably to the beam. [Waller et al. 2014](../sources/n/nde-additive-manufacturing-state-discipline_waller_2014.md)
 
 Main article: [Defects, voids and fill (stage O)](../stages/O-defects-voids-fill.md)
+
+### Cramér–Rao lower bound
+
+*Also: CRLB; Cramér-Rao lower bound*
+
+The smallest variance that any unbiased estimate can reach for given data and noise. (general definition)
+One study used it to show how much material information MeV dual-energy radiographs contain; measured results tracked the bound. [Gilbert et al. 2025](../sources/m/mev-dual-energy-material-discrimination-crlb_gilbert_2025.md)
+
+Main article: [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
 
 ### Critical characteristic
 

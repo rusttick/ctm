@@ -44,4 +44,5 @@ Vidal, F.P.; et al. (2024). X-ray simulations with gVXR as a useful tool for edu
 - [Glossary: N](../../glossary/n.md)
 - [gVXR](../../software/gvxr.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 <!-- referenced-by:end -->

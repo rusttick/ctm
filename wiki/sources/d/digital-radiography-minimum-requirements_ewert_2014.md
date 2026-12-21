@@ -40,4 +40,10 @@ Ewert, U.; Zscherpel, U. (2014, year inferred from content). Minimum Requirement
 ## Referenced by
 
 - [ASTM E2597/E2597M-22 — Standard Practice for Manufacturing Characterization of Digital Detector Arrays](../a/astm-e2597-dda-characterization_astm_2022.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: N](../../glossary/n.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

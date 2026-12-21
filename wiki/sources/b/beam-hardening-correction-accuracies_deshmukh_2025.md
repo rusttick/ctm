@@ -37,5 +37,9 @@ Deshmukh, N. (2025). Beam hardening correction of Bremsstrahlung X-ray computed 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
+- [Estimating the effective spectrum from tube data and transmission measurements](../../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
 - [The influence of scatter and beam hardening in X-ray computed tomography for dimensional metrology](../s/scatter-beam-hardening-ct-metrology_lifton_2015.md)
 <!-- referenced-by:end -->

@@ -188,4 +188,5 @@ Previous: [stage H (interpolation and sampling)](H-interpolation.md) · Next: [s
 - [Uncertainty (stage Q)](Q-uncertainty.md)
 - [Uncertainty from pixels, voxels and quantisation](../topics/uncertainty-and-conformity/discretisation-and-quantisation-uncertainty.md)
 - [Uncertainty of the surface position](surface-position-uncertainty.md)
+- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 <!-- referenced-by:end -->

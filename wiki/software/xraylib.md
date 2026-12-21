@@ -30,4 +30,6 @@ C library with bindings for X-ray interaction data: cross sections (photoelectri
 ## Referenced by
 
 - [Scan planning (stage A)](../stages/A-scan-planning.md)
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
+- [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 <!-- referenced-by:end -->

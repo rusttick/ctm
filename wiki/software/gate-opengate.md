@@ -30,6 +30,7 @@ Python-scripted Monte Carlo simulation platform built on Geant4, designed for me
 ## Referenced by
 
 - [Scan planning (stage A)](../stages/A-scan-planning.md)
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](../stages/simulation-based-uncertainty.md)
 - [Uncertainty (stage Q)](../stages/Q-uncertainty.md)
 <!-- referenced-by:end -->

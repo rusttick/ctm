@@ -30,5 +30,6 @@ Flay, N. (2016). An investigation of the factors associated with the X-ray tube 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [Modelling the penumbra in Computed Tomography](../p/penumbra-focal-spot-mixture-model_kueh_2016.md)
 <!-- referenced-by:end -->

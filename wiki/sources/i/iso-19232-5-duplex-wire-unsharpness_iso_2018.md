@@ -29,4 +29,8 @@ ISO 19232-5:2018 / EN ISO 19232-5:2018 Non-destructive testing — Image quality
 ## Referenced by
 
 - [ASTM E2597/E2597M-22 — Standard Practice for Manufacturing Characterization of Digital Detector Arrays](../a/astm-e2597-dda-characterization_astm_2022.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: D](../../glossary/d.md)
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

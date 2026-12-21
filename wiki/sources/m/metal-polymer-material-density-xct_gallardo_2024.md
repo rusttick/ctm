@@ -38,5 +38,8 @@ Gallardo, D.; Díaz, L.-C.; Zanini, F.; Albajez, J.A.; Carmignato, S.; Yagüe-Fa
 ## Referenced by
 
 - [Beam-hardening correction and material data](../../stages/beam-hardening-reprojection-and-material-data.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Metal and multi-material effects](../../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
 - [Volume artefact correction (stage E)](../../stages/E-volume-artefact-correction.md)
 <!-- referenced-by:end -->

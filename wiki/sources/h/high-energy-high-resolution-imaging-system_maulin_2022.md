@@ -43,5 +43,7 @@ Maulin, M. (2022). Développement d'un système d'imagerie haute énergie et hau
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

@@ -29,5 +29,6 @@ Stritt, C. (2017). Assessment and Correction of Image Degradation in MeV Cone Be
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
 <!-- referenced-by:end -->

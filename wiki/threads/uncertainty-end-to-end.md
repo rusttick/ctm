@@ -12,6 +12,7 @@ Not yet written.
 - [Dimensional evaluation (stage N)](../stages/N-dimensional-evaluation.md)
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 - [Learned segmentation](../stages/learned-segmentation.md)
+- [Material limits and measurement confidence](../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 - [Noise and resolution (stage F)](../stages/F-noise-and-resolution.md)
 - [Propagating uncertainty through point clouds and fitted features](../stages/point-cloud-uncertainty-propagation.md)
 - [Reconstruction (stage D)](../stages/D-reconstruction.md)

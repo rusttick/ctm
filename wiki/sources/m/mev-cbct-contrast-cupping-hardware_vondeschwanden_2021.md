@@ -41,5 +41,10 @@ von Deschwanden, C.; Schielein, R.; Plamondon, M.; Hofmann, J.; Flisch, A.; Kasp
 ## Referenced by
 
 - [Assessment and Correction of Image Degradation in MeV Cone Beam Computed Tomography](mev-cbct-image-degradation_stritt_2017.md)
+- [Glossary: Q](../../glossary/q.md)
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Penetration limits and voltage selection](../../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [고에너지 X-선 영상검출을 위한 CdWO4 섬광체 두께와 반사체의 반사율 변화에 따른 광 수집량의 변화](../c/cdwo4-scintillator-thickness-high-energy-detector_lim_2020.md)
 <!-- referenced-by:end -->

@@ -41,5 +41,8 @@ Ewert, U.; Jaenisch, G.-R.; Schumacher, D.; Bircher, B.; Meli, F.; Deresch, A. (
 ## Referenced by
 
 - [EMPIR-Projekt NanoXSpot: Ringversuch zur Untersuchung der neu entwickelten Methoden für die Brennfleckmessung an Röntgenröhren im Mikro- und Nanometerbereich](focal-spot-round-robin-nanoxspot_schumacher_2022.md)
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+- [Glossary: D](../../glossary/d.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 - [Mehr Strom oder mehr Spannung, ein Vergleich dreier Röntgenröhren in der CT. DGZfP-Jahrestagung 2014, Potsdam, Di.1.A.1](../t/tube-current-voltage-ct-comparison_illerhaus_2014.md)
 <!-- referenced-by:end -->

@@ -29,4 +29,5 @@ EN 12543-1:1999 Non-destructive testing — Characteristics of focal spots in in
 
 - [ASTM E1165-20 — Standard Test Method for Measurement of Focal Spots of Industrial X-Ray Tubes by Pinhole Imaging](../a/astm-e1165-e2903-focal-spot_astm_2020.md)
 - [ISO 32543-1:2024 — EN ISO 32543-1:2025 Non-destructive testing — Characteristics of focal spots in industrial X-ray systems — Part 1: Pinhole camera radiographic method; ISO 32543-2:2026 Part 2: Edge method with hole or disk type test objects; ISO …](../i/iso-32543-focal-spot-series_iso_2026.md)
+- [Measuring the focal spot](../../topics/xray-physics-and-material-limits/focal-spot-measurement.md)
 <!-- referenced-by:end -->

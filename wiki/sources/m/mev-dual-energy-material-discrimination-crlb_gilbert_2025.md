@@ -38,5 +38,12 @@ Gilbert, A.J.; Campbell, L.W.; Kasparek, D.M.; Rose, P.; Miller, E.A. (2025). Ad
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: C](../../glossary/c.md)
+- [Material discrimination, dual energy and photon counting](../../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
 - [Segmentation (stage J)](../../stages/J-segmentation.md)
+- [X-ray attenuation and interaction data](../../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 <!-- referenced-by:end -->

@@ -129,6 +129,8 @@ These checks belong to the NDT side and are being standardised now; how resoluti
 - [Glossary: L](../../glossary/l.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: P](../../glossary/p.md)
+- [Measuring the focal spot](../xray-physics-and-material-limits/focal-spot-measurement.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
+- [Penetration limits and voltage selection](../xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 <!-- referenced-by:end -->

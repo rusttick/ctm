@@ -106,6 +106,15 @@ The ISO draft pairs each class with a rated maximum penetration length. [ISO/DIS
 
 Main article: [Acceptance and reverification test documents for CT](../topics/ct-standards-and-verification/ct-acceptance-test-documents.md)
 
+### Material decomposition
+
+*Also: basis material decomposition; basis-material decomposition; basis decomposition; Alvarez–Macovski decomposition; two-basis model*
+
+Writing a material's energy-dependent attenuation as a combination of two or more basis functions or basis materials, so that measurements at several energies give the amount of each.
+The Alvarez–Macovski model uses two bases; K-edges in the energy range need extra terms. [Katsevich 2025](../sources/b/beam-hardening-streaks-analysis_katsevich_2025.md) [Kozhevnikov 2019](../sources/m/multienergy-ct-medipix-detectors-thesis_kozhevnikov_2019.md)
+
+Main article: [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+
 ### Material fraction field
 
 *Also: fraction field; label field*
@@ -184,6 +193,15 @@ Main article: [Statements of conformity and guard bands in practice](../topics/u
 A form of marching cubes that reduces the 256 sign patterns of a cell to 33 cases and resolves ambiguous ones by tests on faces and the cell interior, so the mesh is manifold and has no cracks. [Lewiner et al. 2003](../sources/m/marching-cubes-cases-topological-guarantees_lewiner_2003.md)
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
+### Mean free path
+
+*Also: mean free paths; attenuation length*
+
+The average distance a photon travels before it interacts, 1/μ. (general definition)
+For counting statistics on one path, the error of an attenuation measurement is smallest when the path is two mean free paths. [Lassahn et al. 1979](../sources/t/transmission-densitometry-xray-gamma_lassahn_1979.md)
+
+Main article: [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 
 ### Measurand
 
@@ -434,6 +452,15 @@ The property of a measurement result that relates it to a reference through a do
 [VIM (JCGM 200)](../sources/v/vim3-vocabulary-metrology_jcgm_2012.md)
 
 Main article: [Measurement uncertainty and conformity](../topics/uncertainty-and-conformity/README.md)
+
+### Microfocus tube
+
+*Also: microfocus; micro-focus; micro-focus tube; micro-focus tubes; microfocus tubes; microfocus source; nanofocus; minifocus; mesofocus; focal-spot class*
+
+An X-ray tube with a focal spot between about 1 and 100 µm; one project lists macro (≥ 1 mm), mini (0.1–1 mm), micro (1–100 µm) and nano (< 1 µm) spots. [Ewert et al. 2021](../sources/f/focal-spot-structured-targets_ewert_2021.md)
+Microfocus sources are the usual source in industrial micro-CT. [Sisniega et al. 2014](../sources/t/tasmip-microfocus-spectra_sisniega_2014.md)
+
+Main article: [Focal spot, geometric unsharpness and source stability](../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 
 ### Minimum circumscribed fit
 

@@ -202,6 +202,15 @@ The two-point form assumes a straight-line response per pixel; extensions fit a 
 
 Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
 
+### Flat-panel detector
+
+*Also: flat panel; flat panels; flat-panel detectors; digital detector array; digital detector arrays; DDA; DDAs*
+
+The usual CT detector: a scintillator layer on a large array of photodiodes read out as an image. (general definition)
+Radiography calls it a digital detector array; panels become increasingly transparent above about 200 kV. [Ewert & Zscherpel 2014](../sources/d/digital-radiography-minimum-requirements_ewert_2014.md) [Illerhaus & Onel 2014](../sources/t/tube-current-voltage-ct-comparison_illerhaus_2014.md)
+
+Main article: [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+
 ### Flatness
 
 *Also: flatness tolerance*
@@ -222,7 +231,7 @@ Main article: [Surface representation (stage K)](../stages/K-surface-representat
 
 ### Focal spot
 
-*Also: focal-spot; focal spot size*
+*Also: focal-spot; focal spot size; effective focal spot; Brennfleck; tache focale; фокусное пятно; 焦点尺寸; 焦斑; 焦点寸法; 초점 크기*
 
 The small area on the X-ray tube target where the X-rays are produced. (general definition)
 Its size blurs the projections, and thermal drift moves it during a scan. [Karimi et al. 2022](../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md) [de Oliveira et al. 2014](../sources/t/thermal-drift-geometric-errors-ct_deoliveira_2014.md)

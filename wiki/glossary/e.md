@@ -24,6 +24,15 @@ Main article: [Surface determination (stage I)](../stages/I-surface-determinatio
 The grey-value profile across a sharp edge in an image; differentiated, it gives the line spread function and from that the resolution of the system.
 An error-function fit to it gives the edge location and the blur width. [Tilley et al. 2016](../sources/m/mbir-cone-beam-focal-spot-detector-blur_tilley_2017.md)
 
+### Effective atomic number
+
+*Also: Zeff; Z_eff; эффективный атомный номер*
+
+One atomic number that stands for a mixture of elements in how it attenuates X-rays. (general definition)
+Multi-energy radiography estimates it independently of density and thickness. [Naydenov et al. 2005](../sources/m/multi-energy-radiography-theory_naydenov_2005.md) [Trinh 2019](../sources/c/ct-fuel-element-inspection-autoabstract_trinh_2019.md)
+
+Main article: [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+
 ### Effective degrees of freedom
 
 *Also: Welch–Satterthwaite formula; Welch-Satterthwaite formula; Welch–Satterthwaite; 有効自由度; graus de liberdade efetivos*
@@ -33,6 +42,15 @@ It is not the rigid-body sense of [degrees of freedom](d.md#degrees-of-freedom) 
 
 Main article: [The GUM and measurement models](../topics/uncertainty-and-conformity/gum-and-measurement-models.md)
 
+### Effective energy
+
+*Also: mean energy; average energy*
+
+The single photon energy that is attenuated like the whole spectrum. (general definition)
+Spectrum tools report it with the mean energy; TASMICS spectra with 2.5 mm aluminium have effective energies from 17 keV at 20 kV to 138 keV at 640 kV. [Vorbau & Poludniowski 2024](../sources/s/spekpy-web-spectrum-calculations_vorbau_2024.md) [Hernandez & Boone 2014](../sources/t/tasmics-tungsten-spectra-20-640kv_hernandez_2014.md)
+
+Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
+
 ### Elastic surface nets
 
 *Also: constrained elastic surface nets*
@@ -40,6 +58,13 @@ Main article: [The GUM and measurement models](../topics/uncertainty-and-conform
 A method that turns a binary volume into a smooth surface mesh while keeping features; one CT metrology pipeline uses it after a watershed. [Heinzl 2008](../sources/a/analysis-visualization-industrial-ct_heinzl_2008.md)
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
+### Electron density
+
+The number of electrons per unit volume of a material. (general definition)
+Where Compton scattering dominates, scatter depends on it rather than on atomic number, so equivalent thicknesses can be used across materials. [Bhatia 2016](../sources/s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md)
+
+Main article: [Scatter physics](../topics/xray-physics-and-material-limits/scatter-physics.md)
 
 ### Electronic geometric model
 
@@ -102,6 +127,15 @@ The order in which the bytes of a multi-byte number are stored: least significan
 A RAW file does not record it, so its header must. [MetaIO documentation](../sources/m/metaio-metaimage-documentation_itk_2012.md)
 
 Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
+
+### Energy threshold
+
+*Also: energy thresholds; energy bin; energy bins; энергетические пороги*
+
+A set energy level in a photon-counting detector that sorts photons by energy. (general definition)
+Upper thresholds of 60, 120 and 180 keV separated iron from copper; thresholds can be equalised using the end point of the tube spectrum. [Shibuya et al. 2025](../sources/p/photon-counting-ct-element-discrimination-cdte_shibuya_2025.md) [Kozhevnikov 2019](../sources/m/multienergy-ct-medipix-detectors-thesis_kozhevnikov_2019.md)
+
+Main article: [Material discrimination, dual energy and photon counting](../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
 
 ### Engineering drawing
 

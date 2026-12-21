@@ -25,5 +25,5 @@ Trapp, P. (2022). Reduction of Measurement Deviations and Spatial Resolution Opt
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
 <!-- referenced-by:end -->

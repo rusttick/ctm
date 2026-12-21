@@ -99,6 +99,15 @@ The voxel size is the detector pixel size divided by it. [Ferrucci & Ametova 202
 
 Main article: [Scale correction (stage G)](../stages/G-scale-correction.md)
 
+### Geometric unsharpness
+
+*Also: penumbra; Ug; focal-spot blur*
+
+Blur of edges in a projection because the focal spot is not a point; it grows with spot size and magnification.
+No spot blur occurs when the spot is smaller than P/(M − 1), with P the pixel size and M the magnification. [Schromm et al. 2024](../sources/r/riveted-joints-xct-challenges_schromm_2024.md) [International Atomic Energy Agency 2015](../sources/d/digital-industrial-radiology-training-guidelines_iaea_2015.md)
+
+Main article: [Focal spot, geometric unsharpness and source stability](../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
+
 ### Geometrical product specifications
 
 *Also: GPS; ISO GPS; GPS&V; Geometrische Produktspezifikation; 产品几何技术规范; 製品の幾何特性仕様; 제품의 형상 명세; Specyfikacje Geometrii Wyrobów; Geometrické špecifikácie výrobkov; Especificación Geométrica de Producto y Verificación*
@@ -181,6 +190,15 @@ A segmentation that writes the task as an energy, a cost per voxel and label plu
 Multi-label versions exist; solvers differ in speed and memory. [Jensen et al. 2022](../sources/m/min-cut-max-flow-algorithms-review-vision_jensen_2022.md)
 
 Main article: [Segmentation (stage J)](../stages/J-segmentation.md)
+
+### Grating interferometry
+
+*Also: Talbot–Lau interferometer; Talbot–Lau; grating interferometer*
+
+Phase-contrast imaging with gratings in the beam (Talbot–Lau set-up), giving phase and dark-field signals beside attenuation.
+Around titanium pins in polyamide it showed the least streaking of the modes compared, at lower resolution. [Glinz et al. 2022](../sources/m/metal-artifacts-attenuation-phase-microct_glinz_2022.md)
+
+Main article: [Metal and multi-material effects](../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
 
 ### Gravity-centre algorithm
 

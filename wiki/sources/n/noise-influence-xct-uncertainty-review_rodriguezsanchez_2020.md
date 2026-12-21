@@ -28,5 +28,6 @@ Rodríguez-Sánchez, Á.; Thompson, A.; Körner, L.; Brierley, N.; Leach, R. (20
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 - [Simulative Untersuchung des Einflusses von Bildrauschen auf dimensionelle Messungen mit industriellen Computertomografen](../i/image-noise-dimensional-ct-simulation_reuter_2021.md)
 <!-- referenced-by:end -->

@@ -37,6 +37,10 @@ Vorbau, R.; Poludniowski, G.G. (2024). Technical note: SpekPy Web—online x-ray
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Estimating the effective spectrum from tube data and transmission measurements](../../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: H](../../glossary/h.md)
 - [SpekPy](../../software/spekpy.md)
 - [Technical Note: spektr 3.0—A computational tool for x-ray spectrum modeling and analysis](spektr3-tasmics-toolkit_punnoose_2016.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

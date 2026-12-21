@@ -36,5 +36,9 @@ Naydenov, S.V.; Ryzhikov, V.D.; Smith, C.F.; Wood, D. (2005). Multi-Energy Radio
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: E](../../glossary/e.md)
+- [Glossary: P](../../glossary/p.md)
+- [High-energy (MeV) CT](../../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+- [Material discrimination, dual energy and photon counting](../../topics/xray-physics-and-material-limits/material-discrimination-and-spectral-detection.md)
+- [X-ray attenuation and interaction data](../../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 <!-- referenced-by:end -->

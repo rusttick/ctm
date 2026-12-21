@@ -166,8 +166,12 @@ Physics of penetration and material limits is on [X-ray physics and material lim
 - [Glossary: P](../glossary/p.md)
 - [Glossary: R](../glossary/r.md)
 - [Glossary: T](../glossary/t.md)
+- [Penetration limits and voltage selection](../topics/xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 - [Projection correction (stage B)](B-projection-correction.md)
 - [Report and output formats](../topics/report-formats/README.md)
 - [Scale correction (stage G)](G-scale-correction.md)
+- [Simulation tools for X-ray physics](../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](simulation-based-uncertainty.md)
+- [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
+- [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

@@ -136,6 +136,8 @@ This page gathers the corrections that model this error with the help of a first
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam hardening: physics and artefacts](../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
+- [Estimating the effective spectrum from tube data and transmission measurements](../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
 - [Glossary: A](../glossary/a.md)
 - [Glossary: B](../glossary/b.md)
 - [Glossary: E](../glossary/e.md)
@@ -145,4 +147,5 @@ This page gathers the corrections that model this error with the help of a first
 - [Glossary: R](../glossary/r.md)
 - [Glossary: S](../glossary/s.md)
 - [Volume artefact correction (stage E)](E-volume-artefact-correction.md)
+- [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
 <!-- referenced-by:end -->

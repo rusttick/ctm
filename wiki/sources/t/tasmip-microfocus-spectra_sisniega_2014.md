@@ -35,5 +35,8 @@ Sisniega, A.; Desco, M.; Vaquero, J.J. (2014). Modification of the TASMIP x-ray 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: M](../../glossary/m.md)
 - [Technical Note: spektr 3.0—A computational tool for x-ray spectrum modeling and analysis](../s/spektr3-tasmics-toolkit_punnoose_2016.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

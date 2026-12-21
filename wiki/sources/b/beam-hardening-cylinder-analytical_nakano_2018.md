@@ -30,5 +30,5 @@ Nakano, T.; Nakashima, Y. (2018). Analytical expressions for the reconstructed i
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 <!-- referenced-by:end -->

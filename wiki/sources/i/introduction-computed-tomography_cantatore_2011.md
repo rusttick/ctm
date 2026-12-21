@@ -24,5 +24,5 @@ Cantatore, A.; Müller, P. (2011). Introduction to computed tomography. DTU Mech
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 <!-- referenced-by:end -->

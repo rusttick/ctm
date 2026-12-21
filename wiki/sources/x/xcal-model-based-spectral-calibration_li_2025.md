@@ -42,7 +42,11 @@ Li, W.; Mohan, K.A.; Sridhar, V.; Liu, X.; Forien, J.-B.; Bendahan, J.; Singh, S
 ## Referenced by
 
 - [An indirect transmission measurement-based spectrum estimation method for computed tomography](../s/spectrum-estimation-indirect-transmission_zhao_2015.md)
+- [Estimating the effective spectrum from tube data and transmission measurements](../../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
+- [Glossary: A](../../glossary/a.md)
 - [Glossary: X](../../glossary/x.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [Scan planning (stage A)](../../stages/A-scan-planning.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

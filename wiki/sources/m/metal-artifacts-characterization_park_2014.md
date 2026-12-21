@@ -33,5 +33,6 @@ Park, H.S.; Choi, J.K.; Seo, J.K. (2014). Characterization of Metal Artifacts in
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
+- [Metal and multi-material effects](../../topics/xray-physics-and-material-limits/metal-and-multi-material-effects.md)
 <!-- referenced-by:end -->

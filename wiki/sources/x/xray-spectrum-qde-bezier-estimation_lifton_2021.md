@@ -38,4 +38,10 @@ Lifton, J.; Malcolm, A. (2021). Estimating the Product of the X-ray Spectrum and
 ## Referenced by
 
 - [An indirect transmission measurement-based spectrum estimation method for computed tomography](../s/spectrum-estimation-indirect-transmission_zhao_2015.md)
+- [Estimating the effective spectrum from tube data and transmission measurements](../../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: Q](../../glossary/q.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

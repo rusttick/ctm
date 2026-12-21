@@ -29,5 +29,7 @@ Lifton, J.J. (2015). The influence of scatter and beam hardening in X-ray comput
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
+- [Estimating the effective spectrum from tube data and transmission measurements](../../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
 <!-- referenced-by:end -->

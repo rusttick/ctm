@@ -36,6 +36,10 @@ Punnoose, J.; Xu, J.; Sisniega, A.; Zbijewski, W.; Siewerdsen, J.H. (2016). Tech
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Estimating the effective spectrum from tube data and transmission measurements](../../topics/xray-physics-and-material-limits/spectrum-estimation-from-transmission.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: I](../../glossary/i.md)
 - [spektr 3.0](../../software/spektr-3.0.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 - [xraylib](../../software/xraylib.md)
 <!-- referenced-by:end -->

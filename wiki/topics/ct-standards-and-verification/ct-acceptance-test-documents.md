@@ -135,5 +135,6 @@ The free preview was read: cover, committee page, contents, foreword, introducti
 - [How the CT acceptance test designs differ](ct-acceptance-test-designs-compared.md)
 - [National CT standards and practice](national-ct-standards.md)
 - [NDT standards for CT systems](ndt-ct-standards.md)
+- [Penetration limits and voltage selection](../xray-physics-and-material-limits/penetration-limits-and-voltage-selection.md)
 - [The VDI/VDE 2630 guideline series](vdi-vde-2630-series.md)
 <!-- referenced-by:end -->

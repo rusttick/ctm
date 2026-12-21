@@ -45,9 +45,15 @@ Andriiashen, V.; van Liere, R.; van Leeuwen, T.; Batenburg, K.J. (2024). Quantif
 ## Referenced by
 
 - [Data quality and limits (stage P)](../../stages/P-data-quality.md)
+- [Glossary: A](../../glossary/a.md)
 - [Glossary: M](../../glossary/m.md)
 - [Glossary: S](../../glossary/s.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 - [Probability of detection](../../stages/probability-of-detection.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
+- [X-ray tubes and spectrum models](../../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 <!-- referenced-by:end -->

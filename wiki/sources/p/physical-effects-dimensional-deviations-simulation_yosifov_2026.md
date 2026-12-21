@@ -41,11 +41,16 @@ Yosifov, M.; Fernandes, T.L.; Zanini, F.; Carmignato, S.; De Beenhouwer, J.; Sij
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [Glossary: H](../../glossary/h.md)
 - [Glossary: P](../../glossary/p.md)
+- [Material limits and measurement confidence](../../topics/xray-physics-and-material-limits/material-limits-and-confidence.md)
 - [Measuring resolution and noise](../../stages/resolution-and-noise-measurement.md)
 - [Noise and resolution (stage F)](../../stages/F-noise-and-resolution.md)
+- [Photon statistics, noise and photon starvation](../../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 - [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Simulation tools for X-ray physics](../../topics/xray-physics-and-material-limits/xray-simulation-tools.md)
 - [Simulation-based uncertainty](../../stages/simulation-based-uncertainty.md)
 - [Simulative Untersuchung des Einflusses von Bildrauschen auf dimensionelle Messungen mit industriellen Computertomografen](../i/image-noise-dimensional-ct-simulation_reuter_2021.md)
 <!-- referenced-by:end -->

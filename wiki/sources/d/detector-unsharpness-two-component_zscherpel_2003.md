@@ -29,4 +29,6 @@ Zscherpel, U.; Osterloh, K.; Ewert, U. (2003). Unsharpness characteristics of di
 ## Referenced by
 
 - [Korrektur des Hinterleuchtens an CT-Synchrotrondaten](detector-glare-correction-ct-projections_lange_2011.md)
+- [Scatter physics](../../topics/xray-physics-and-material-limits/scatter-physics.md)
+- [X-ray detector physics](../../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 <!-- referenced-by:end -->

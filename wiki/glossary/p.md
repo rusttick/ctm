@@ -2,6 +2,15 @@
 
 # Glossary: P
 
+### Pair production
+
+*Also: triplet production; pair and triplet production; annihilation photons; annihilation radiation*
+
+Conversion of a photon of more than 1.022 MeV into an electron and a positron in the field of a nucleus or an electron. [Berger et al. 2010](../sources/x/xcom-photon-cross-sections_berger_2010.md) [Tisseur et al. 2018](../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md)
+The positron's annihilation adds 511 keV photons to the scatter in MeV CT. [Tisseur et al. 2018](../sources/s/scatter-correction-high-energy-tomography_tisseur_2018.md)
+
+Main article: [High-energy (MeV) CT](../topics/xray-physics-and-material-limits/high-energy-mev-ct.md)
+
 ### Part number accountability
 
 *Also: Form 1; FAI Form 1; product accountability; Form 2; FAI Form 2*
@@ -131,6 +140,15 @@ Single-distance methods need one projection per angle but assume a homogeneous o
 
 Main article: [Phase-contrast edge effects](../stages/phase-contrast-edge-effects.md)
 
+### Photoelectric absorption
+
+*Also: photoelectric effect; photoeffect; photoabsorption; photoelectric*
+
+Absorption of a photon by an atom, which frees an inner electron; the photon disappears. (general definition)
+With Compton scattering it dominates at tens to hundreds of keV; its cross section jumps at absorption edges. [Naydenov et al. 2005](../sources/m/multi-energy-radiography-theory_naydenov_2005.md) [Berger et al. 2010](../sources/x/xcom-photon-cross-sections_berger_2010.md)
+
+Main article: [X-ray attenuation and interaction data](../topics/xray-physics-and-material-limits/xray-attenuation-and-interactions.md)
+
 ### Photon starvation
 
 *Also: photon-starved*
@@ -156,6 +174,15 @@ A factor c in the contrast-detail diagram for how well an observer sees a detail
 A 2025 paper reports that a 2022 round robin confirmed c = 3 for circular holes. [Obaton et al. 2025](../sources/i/image-quality-ct-standardisation_obaton_2025.md)
 
 Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
+
+### Pile-up
+
+*Also: pulse pile-up; наложение событий*
+
+Two photons arriving so close in time that a counting detector records them as one. (general definition)
+It limits direct measurement of the spectrum with energy-resolving detectors at CT flux. [Zhao et al. 2015b](../sources/s/spectrum-estimation-indirect-transmission_zhao_2015.md) [Lassahn et al. 1979](../sources/t/transmission-densitometry-xray-gamma_lassahn_1979.md)
+
+Main article: [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
 
 ### Pinhole plate
 

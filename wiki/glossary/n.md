@@ -185,6 +185,14 @@ Main article: [Experimental uncertainty routes](../stages/experimental-uncertain
 
 The square root of the mean squared difference between a result and a reference, divided by a normalising value; lower means closer. (general definition)
 
+### Normalised signal-to-noise ratio
+
+*Also: SNRN; normalized SNR; normalised SNR*
+
+Signal-to-noise ratio scaled by the basic spatial resolution, so that detectors with different pixel sizes can be compared; radiography standards set minimum values. [Ewert & Zscherpel 2014](../sources/d/digital-radiography-minimum-requirements_ewert_2014.md) [ISO 17636-2](../sources/i/iso-17636-2-digital-radiography-welds_iso_2022.md)
+
+Main article: [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+
 ### NRRD
 
 *Also: nearly raw raster data; .nrrd; .nhdr*

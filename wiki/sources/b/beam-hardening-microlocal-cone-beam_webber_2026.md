@@ -35,5 +35,6 @@ Webber, J.W.; Katsevich, A. (2026). Microlocal analysis of non-linear artifacts 
 ## Referenced by
 
 - [Analysis of beam hardening streaks in tomography](beam-hardening-streaks-analysis_katsevich_2025.md)
+- [Beam hardening: physics and artefacts](../../topics/xray-physics-and-material-limits/beam-hardening-physics.md)
 - [Characterization of Metal Artifacts in X-ray Computed Tomography](../m/metal-artifacts-characterization_park_2014.md)
 <!-- referenced-by:end -->

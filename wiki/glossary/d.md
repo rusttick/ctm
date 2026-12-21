@@ -105,6 +105,13 @@ One paper breaks it into a point, a line through the point and a plane containin
 
 Main article: [Datum and best-fit alignment](../stages/datum-and-best-fit-alignment.md)
 
+### Dead time
+
+The time after a counted event during which a detector cannot count another, so high count rates are underestimated. (general definition)
+A densitometry report gives corrections for paralysable and non-paralysable detectors. [Lassahn et al. 1979](../sources/t/transmission-densitometry-xray-gamma_lassahn_1979.md)
+
+Main article: [Photon statistics, noise and photon starvation](../topics/xray-physics-and-material-limits/photon-statistics-and-noise.md)
+
 ### Decision rule
 
 *Also: decision rules; regola decisionale; Entscheidungsregel; règle de décision; rozhodovací pravidlo; правило принятия решения; 判定规则; 判定ルール; 의사결정 규칙; zasada podejmowania decyzji; regla de decisión*
@@ -296,9 +303,18 @@ A European project uses it to evaluate detail sensitivity in CT. [SensMonCT II c
 
 Main article: [Image quality and resolution verification](../topics/ct-standards-and-verification/ct-image-quality-verification.md)
 
+### Detector cross-talk
+
+*Also: cross-talk; crosstalk*
+
+Signal from one detector pixel leaking into its neighbours, by X-rays or by light.
+In a 450 kV flat panel it was the dominant blur term; its X-ray part depends on energy, its optical part does not. [Karimi et al. 2022](../sources/f/flat-panel-crosstalk-spatial-resolution_karimi_2022.md)
+
+Main article: [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
+
 ### Detector lag
 
-*Also: lag; afterglow; ghosting*
+*Also: lag; afterglow; ghosting; Nachleuchten*
 
 A residual signal that stays in the detector after an exposure and appears in later frames.
 In amorphous-silicon panels it is several percent, mainly from trapped charge, and causes ghosting and a "radar" artefact. [Starman et al. 2012](../sources/d/detector-lag-forward-bias-a-si-flat-panel_starman_2012.md)
@@ -529,7 +545,7 @@ Main article: [Surface representation (stage K)](../stages/K-surface-representat
 
 ### Dual-energy CT
 
-*Also: DECT; dual energy*
+*Also: DECT; dual energy; dual-energy method; метод дуальных энергий*
 
 Scanning the same part at a low and a high X-ray energy and combining the two results.
 In one industrial workflow the two volumes are registered and fused, each contributing where its edges are reliable. [Heinzl 2008](../sources/a/analysis-visualization-industrial-ct_heinzl_2008.md)
@@ -544,6 +560,14 @@ The GPS principle that verification mirrors specification. [Maltauro & Morse 202
 A tutorial review lists it among the principles of ISO 8015. [Zupan & Kunc 2024](../sources/i/iso-gps-principles-rules-overview_zupan_2024.md)
 
 Main article: [The measurand and verification of tolerances](../topics/tolerancing-gdt-gps/tolerance-measurand-and-verification.md)
+
+### Duplex-wire IQI
+
+*Also: duplex wire; duplex wires; duplex-wire indicator; duplex-wire indicators; duplex-wire image quality indicator; Doppeldraht-Bildgüteprüfkörper*
+
+An image quality indicator made of pairs of wires of decreasing size; the contrast dip between the wires of each pair gives total unsharpness and basic spatial resolution. [ISO 19232-5](../sources/i/iso-19232-5-duplex-wire-unsharpness_iso_2018.md) [Ewert et al. 2022b](../sources/f/focal-spot-standard-drafts-nanoxspot_ewert_2022.md)
+
+Main article: [X-ray detector physics](../topics/xray-physics-and-material-limits/xray-detector-physics.md)
 
 ### DXF
 

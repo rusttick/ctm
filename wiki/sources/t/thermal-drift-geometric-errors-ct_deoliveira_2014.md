@@ -37,6 +37,7 @@ de Oliveira, F.B.; Porath, M.C.; Nardelli, V.C.; Arenhart, F.A.; Donatelli, G.D.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Focal spot, geometric unsharpness and source stability](../../topics/xray-physics-and-material-limits/focal-spot-and-source-stability.md)
 - [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 - [Glossary: F](../../glossary/f.md)
 - [Glossary: T](../../glossary/t.md)

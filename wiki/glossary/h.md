@@ -2,6 +2,15 @@
 
 # Glossary: H
 
+### Half-value layer
+
+*Also: HVL; half-value layers; first HVL*
+
+The thickness of a reference material that halves the beam's intensity; a one-number description of beam quality. (general definition)
+SpekPy Web estimates the first HVL within 1.1–3.5 % of international reference beam qualities. [Vorbau & Poludniowski 2024](../sources/s/spekpy-web-spectrum-calculations_vorbau_2024.md)
+
+Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
+
 ### Hash
 
 *Also: hash value; hashes; cryptographic hash; content hash; SHA-256; hash function*
@@ -46,6 +55,13 @@ The part of a file, or a separate small file, that describes the data: type, siz
 A detached NRRD or MetaImage header can describe an existing RAW file without changing it. [NRRD definition (Kindlmann)](../sources/n/nrrd-format-definition_kindlmann_2005.md) [MetaIO documentation](../sources/m/metaio-metaimage-documentation_itk_2012.md)
 
 Main article: [RAW volumes and volume headers](../topics/ct-data-formats/raw-and-volume-headers.md)
+
+### Heel effect
+
+The variation of intensity and spectrum across the beam with the direction in which X-rays leave the target. (general definition)
+SpekPy v2 models it; for industrial reflection targets it is barely quantified. [Poludniowski et al. 2021](../sources/s/spekpy-v2-toolkit-spectra_poludniowski_2021.md)
+
+Main article: [X-ray tubes and spectrum models](../topics/xray-physics-and-material-limits/xray-tubes-and-spectrum-models.md)
 
 ### Helical scan
 
