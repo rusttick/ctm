@@ -2,6 +2,42 @@
 
 # Glossary: D
 
+### Dark field
+
+*Also: dark fields; dark image; dark frame; offset image; offset correction; Dunkelbild*
+
+An image taken without X-rays, giving each pixel's signal with no radiation; it is subtracted before the flat-field division.
+One practice paper counts this offset correction as part of detector calibration. [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)
+
+Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+
+### Detector lag
+
+*Also: lag; afterglow; ghosting*
+
+A residual signal that stays in the detector after an exposure and appears in later frames.
+In amorphous-silicon panels it is several percent, mainly from trapped charge, and causes ghosting and a "radar" artefact. [Starman et al. 2012](../sources/d/detector-lag-forward-bias-a-si-flat-panel_starman_2012.md)
+
+Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### Detector shifting
+
+*Also: detector shift; detector displacement*
+
+Moving the detector by small amounts between views so that pixel errors do not add up to rings.
+The shift differs per view in both directions, so the reconstruction must know it for every view. [Topcicek et al. 2026](../sources/m/mbir-view-dependent-detector-displacements-cbct_topcicek_2026.md)
+
+Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### Detector tilt
+
+*Also: detector slant; detector skew; in-plane rotation; out-of-plane angle*
+
+A rotation of the detector away from its ideal orientation, about any of its three axes.
+Tilt towards the rotation axis is poorly determined from projections alone. [Graetz (Dittmann) 2021](../sources/c/cone-beam-autocalibration-vector-geometry_graetz_2021.md) [Ferrucci et al. 2015](../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md)
+
+Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
 ### Dual-energy CT
 
 *Also: DECT; dual energy*

@@ -38,5 +38,6 @@ Jiang, X.; Wang, X.; Uneri, A.; Zbijewski, W.B.; Stayman, J.W. (2025). Different
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Glossary: S](../../glossary/s.md)
 <!-- referenced-by:end -->

@@ -29,5 +29,5 @@ Python wrapper for the supervoxel MBIR C code sv-mbirct (High Performance Imagin
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Reconstruction (stage D)](../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

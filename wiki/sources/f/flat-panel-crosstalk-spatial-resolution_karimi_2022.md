@@ -38,5 +38,6 @@ Karimi, S.; Townsend, A.; Tringe, J. (2022). Spatial Resolution and Cross-Talk w
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: F](../../glossary/f.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

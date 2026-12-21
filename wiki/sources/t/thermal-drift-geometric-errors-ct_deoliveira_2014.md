@@ -37,5 +37,8 @@ de Oliveira, F.B.; Porath, M.C.; Nardelli, V.C.; Arenhart, F.A.; Donatelli, G.D.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: T](../../glossary/t.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

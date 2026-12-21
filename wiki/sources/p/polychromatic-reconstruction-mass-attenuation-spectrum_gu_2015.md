@@ -38,5 +38,8 @@ Gu, R.; Dogandžić, A. (2015). Polychromatic X-ray CT image reconstruction and 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Glossary: P](../../glossary/p.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

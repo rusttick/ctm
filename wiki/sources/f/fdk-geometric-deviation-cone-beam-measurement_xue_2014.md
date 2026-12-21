@@ -38,5 +38,7 @@ Xue, L.; Suzuki, H.; Ohtake, Y.; Fujimoto, H.; Abe, M.; Sato, O.; Takatsuji, T. 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: F](../../glossary/f.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

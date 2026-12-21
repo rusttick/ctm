@@ -37,5 +37,8 @@ Sun, C. (2014). 数字射线成像中原始图像数据的定义与保存 [Defin
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: F](../../glossary/f.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

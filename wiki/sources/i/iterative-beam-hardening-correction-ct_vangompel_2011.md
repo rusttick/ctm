@@ -37,5 +37,5 @@ Van Gompel, G.; Van Slambrouck, K.; Defrise, M.; Batenburg, K.J.; de Mey, J.; Si
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

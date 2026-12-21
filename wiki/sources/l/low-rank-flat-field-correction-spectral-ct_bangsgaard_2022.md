@@ -38,5 +38,7 @@ Bangsgaard, K.O.; Burca, G.; Ametova, E.; Andersen, M.S.; Jørgensen, J.S. (2022
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
+- [Glossary: P](../../glossary/p.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

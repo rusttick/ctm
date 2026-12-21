@@ -41,5 +41,5 @@ Zscherpel, U.; Barroso, D.; Odermatt, M.; Riedo, A. (2022). Neue Möglichkeiten 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 <!-- referenced-by:end -->

@@ -118,5 +118,6 @@ These methods start from projections ([D0 (raw projections)](../data-levels/D0-r
 - [Glossary: M](../glossary/m.md)
 - [Glossary: P](../glossary/p.md)
 - [Interpolation and sampling (stage H)](H-interpolation.md)
+- [Reconstruction uncertainty and reproducibility](reconstruction-uncertainty-and-reproducibility.md)
 - [Surface determination (stage I)](I-surface-determination.md)
 <!-- referenced-by:end -->

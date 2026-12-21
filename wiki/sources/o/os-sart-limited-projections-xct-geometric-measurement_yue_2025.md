@@ -38,5 +38,7 @@ Yue, K.; Shao, H.; Petrò, S.; Moroni, G. (2025). Application assessment of OS-S
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: O](../../glossary/o.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

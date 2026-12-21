@@ -29,5 +29,6 @@ Tomographic Iterative GPU-based Reconstruction toolbox: MATLAB and Python librar
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Reconstruction (stage D)](../stages/D-reconstruction.md)
+- [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 <!-- referenced-by:end -->

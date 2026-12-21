@@ -38,5 +38,7 @@ Ladikos, A.; Wein, W. (2012). Geometric calibration using bundle adjustment for 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Glossary: B](../../glossary/b.md)
+- [Glossary: P](../../glossary/p.md)
 <!-- referenced-by:end -->

@@ -38,5 +38,7 @@ Tisseur, D.; Bhatia, N.; Estre, N.; Berge, L.; Eck, D.; Payan, E. (2018). Evalua
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: M](../../glossary/m.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 <!-- referenced-by:end -->

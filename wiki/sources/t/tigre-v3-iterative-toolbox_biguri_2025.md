@@ -38,5 +38,7 @@ Biguri, A.; Sadakane, T.; Lindroos, R.; Liu, Y.; Sabaté Landman, M.; Du, Y.; Lo
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 - [TIGRE](../../software/tigre.md)
 <!-- referenced-by:end -->

@@ -28,5 +28,5 @@ Reference code of the Noise2Inverse self-supervised denoising method for tomogra
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 <!-- referenced-by:end -->

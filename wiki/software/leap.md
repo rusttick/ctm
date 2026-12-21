@@ -29,5 +29,9 @@ C++/CUDA library with Python interface (and PyTorch modules) for 3D tomography: 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+- [Projection correction (stage B)](../stages/B-projection-correction.md)
+- [Reconstruction (stage D)](../stages/D-reconstruction.md)
+- [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+- [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 <!-- referenced-by:end -->

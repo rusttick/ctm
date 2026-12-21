@@ -38,5 +38,7 @@ Wedekind, M.; Castillo, S.; Magnor, M. (2023). Feature-Sensitive Ring Artifact C
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
+- [Glossary: R](../../glossary/r.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

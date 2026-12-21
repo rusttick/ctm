@@ -29,5 +29,5 @@ Python modules from BAM for the CTSimU simulation intercomparison: reading CTSim
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Projection correction (stage B)](../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

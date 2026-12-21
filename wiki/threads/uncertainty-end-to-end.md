@@ -9,5 +9,7 @@ Not yet written.
 ## Referenced by
 
 - [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
+- [Reconstruction (stage D)](../stages/D-reconstruction.md)
+- [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 - [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

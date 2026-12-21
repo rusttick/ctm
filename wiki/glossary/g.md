@@ -20,6 +20,14 @@ Used to interpolate or reconstruct, it gives an estimate (the posterior mean) an
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### Geometry calibration
+
+*Also: geometric calibration; geometrical calibration*
+
+Determining the positions and orientations of the source, rotation axis and detector of a CT system, from images of reference objects or by direct measurement. [Ferrucci et al. 2015](../sources/g/geometrical-calibration-xct-review_ferrucci_2015.md)
+
+Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
 ### Global threshold
 
 *Also: global thresholding; threshold*

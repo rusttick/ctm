@@ -46,5 +46,8 @@ Ferrucci, M.; Leach, R. K.; Giusca, C.; Carmignato, S.; Dewulf, W. (2015). Towar
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: G](../../glossary/g.md)
 - [Untersuchung der geometrischen Eigenschaften industrieller CT mit Hilfe eines neuartigen Prüfkörpers und den Methoden der Photogrammetrie [Investigation of the geometric properties of industrial CT with a novel test body and photogrammetric methods]](../c/ct-geometry-test-body-photogrammetry_neukamm_2010.md)
 <!-- referenced-by:end -->

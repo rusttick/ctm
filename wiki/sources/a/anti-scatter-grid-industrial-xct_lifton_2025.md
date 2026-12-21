@@ -41,6 +41,11 @@ Lifton, J.J.; Tan, Z.J.; Filemon, C. (2025). Performance of a focused 2D anti-sc
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: V](../../glossary/v.md)
 - [Korrektur des Hinterleuchtens an CT-Synchrotrondaten](../d/detector-glare-correction-ct-projections_lange_2011.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 - [Scattering correction in cone beam tomography using continuously thickness-adapted kernels](../s/scatter-correction-thickness-adapted-kernels-thesis_bhatia_2016.md)
 <!-- referenced-by:end -->

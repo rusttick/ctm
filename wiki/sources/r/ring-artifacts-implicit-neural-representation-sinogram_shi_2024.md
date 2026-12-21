@@ -39,5 +39,6 @@ Shi, L.; Jiang, X.; Liu, Y.; Liu, C.; Yang, P.; Guo, S.; Zhao, X. (2024/2025). R
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

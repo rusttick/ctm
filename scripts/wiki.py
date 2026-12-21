@@ -826,6 +826,7 @@ def strip_for_prose(text):
 def numbers_in(text):
     text = re.sub(r'\]\([^)]*\)', ']', text)
     text = text.replace('\u202f', ' ').replace('\u00a0', ' ')
+    text = re.sub(r'(?<=\d)\s?[x×]\s?(?=\d)', ' × ', text)
     found = set()
     for m in re.finditer(r'(?<![\w.])\d+(?:[.,]\d+)?(?![\w]|\.\d)', text):
         n = m.group(0)

@@ -39,5 +39,7 @@ Lagerwerf, M.J.; Pelt, D.M.; Palenstijn, W.J.; Batenburg, K.J. (2020). A computa
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: N](../../glossary/n.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

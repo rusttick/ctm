@@ -40,5 +40,7 @@ Iskender, B.; Bresler, Y. (2021/2022). Scatter correction in X-ray CT by physics
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: C](../../glossary/c.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 <!-- referenced-by:end -->

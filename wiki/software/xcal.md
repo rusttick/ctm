@@ -29,5 +29,6 @@ Estimates the spectral response of a CT system (source spectrum, filters, detect
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+- [Projection correction (stage B)](../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

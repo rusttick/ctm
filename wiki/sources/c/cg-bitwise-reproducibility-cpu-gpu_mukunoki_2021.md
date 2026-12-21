@@ -38,5 +38,7 @@ Mukunoki, D.; Ozaki, K.; Ogita, T.; Iakymchuk, R. (2021). Conjugate Gradient Sol
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: B](../../glossary/b.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
+- [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md)
 <!-- referenced-by:end -->

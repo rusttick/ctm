@@ -29,5 +29,6 @@ GPU primitives (forward and back projection) for 2D parallel/fan and 3D parallel
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Reconstruction (stage D)](../stages/D-reconstruction.md)
+- [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
 <!-- referenced-by:end -->

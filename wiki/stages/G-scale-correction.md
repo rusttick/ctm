@@ -8,6 +8,7 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Geometry calibration (stage C)](C-geometry-calibration.md)
 - [Glossary: V](../glossary/v.md)
 - [Interpolation and sampling (stage H)](H-interpolation.md)
 <!-- referenced-by:end -->

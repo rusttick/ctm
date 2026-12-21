@@ -29,5 +29,5 @@ C++ toolkit (Geant4 Collaboration, CERN-hosted) for Monte Carlo transport of par
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 <!-- referenced-by:end -->

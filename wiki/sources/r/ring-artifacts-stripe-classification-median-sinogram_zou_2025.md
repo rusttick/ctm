@@ -38,5 +38,7 @@ Zou, Y.; Qi, M.; Zhang, J.; Zhang, D.; Wang, S.; Zhang, J.; Yao, S.; Jiang, H. (
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [tomopy](../../software/tomopy.md)
 <!-- referenced-by:end -->

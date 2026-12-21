@@ -39,5 +39,9 @@ Topcicek, D.; Majumder, S.; Poling, W.A.; Bruder, D.D.; Feng, Z.; Wang, D.; Wang
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Glossary: D](../../glossary/d.md)
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: M](../../glossary/m.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

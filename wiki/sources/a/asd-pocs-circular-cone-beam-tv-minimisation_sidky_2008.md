@@ -39,7 +39,13 @@ Sidky, E.Y.; Pan, X. (2008). Image reconstruction in circular cone-beam computed
 ## Referenced by
 
 - [CIL](../../software/cil.md)
+- [Glossary: A](../../glossary/a.md)
+- [Glossary: C](../../glossary/c.md)
+- [Glossary: I](../../glossary/i.md)
+- [Glossary: S](../../glossary/s.md)
+- [Glossary: T](../../glossary/t.md)
 - [LEAP](../../software/leap.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 - [RTK](../../software/rtk.md)
 - [TIGRE](../../software/tigre.md)
 <!-- referenced-by:end -->

@@ -29,5 +29,5 @@ Python/Tk GUI (BAM) for CT reconstruction on top of ASTRA, including the DIRECTT
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Reconstruction (stage D)](../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

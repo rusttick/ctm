@@ -11,6 +11,48 @@ In CT surface determination it can supply start points that a sub-voxel step the
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
 
+### Centre of rotation
+
+*Also: CoR; COR; rotation axis; centre-of-rotation offset*
+
+The axis about which the part turns during the scan, and where it falls on the detector; a wrong value blurs and distorts the reconstruction. (general definition)
+Open tools find it from image sharpness or cross-correlation. [CIL](../software/cil.md) [tomopy](../software/tomopy.md)
+
+Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+
+### Cone beam
+
+*Also: cone-beam; cone-beam CT; CBCT; circular cone beam*
+
+A scan geometry in which X-rays spread in a cone from a small source onto a flat detector, so each projection covers a 3D region. (general definition)
+With a circular orbit the data are incomplete away from the central plane. [Xue et al. 2014](../sources/f/fdk-geometric-deviation-cone-beam-measurement_xue_2014.md)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Cone-beam artefact
+
+*Also: cone-beam artefacts; cone-angle artefact; cone-angle artefacts*
+
+A reconstruction error in circular cone-beam CT that grows away from the central plane, where the data are incomplete.
+With FDK it appears as a geometric deviation that depends on position. [Xue et al. 2014](../sources/f/fdk-geometric-deviation-cone-beam-measurement_xue_2014.md) [Sidky & Pan 2008](../sources/a/asd-pocs-circular-cone-beam-tv-minimisation_sidky_2008.md)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Conjugate gradient least squares
+
+*Also: CGLS*
+
+An iterative least-squares reconstruction method, shown in the CIL framework paper together with a discussion of when to stop its iterations. [Jørgensen et al. 2021b](../sources/c/core-imaging-library-python-framework-tomography_jorgensen_2021.md)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Convolutional neural network
+
+*Also: CNN; neural network; neural networks; deep learning; deep network*
+
+A neural network made of learned image filters and trained on examples. (general definition)
+In this wiki such networks reduce artefacts, estimate scatter or act as a prior in reconstruction. [Pramanik et al. 2025](../sources/l/learned-iterative-reconstruction-industrial-cone-beam_pramanik_2025.md) [Iskender & Bresler 2021](../sources/s/scatter-correction-physics-inspired-deep-learning_iskender_2021.md)
+
 ### Coordinate measuring machine
 
 *Also: CMM*

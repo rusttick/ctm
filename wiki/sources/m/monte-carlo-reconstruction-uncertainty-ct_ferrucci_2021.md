@@ -43,7 +43,12 @@ Ferrucci, M.; Ametova, E.; Dewulf, W. (2021). Monte Carlo reconstruction: a conc
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 - [Glossary: M](../../glossary/m.md)
 - [Interpolation and sampling (stage H)](../../stages/H-interpolation.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
+- [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md)
+- [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 - [Uncertainty of the surface position](../../stages/surface-position-uncertainty.md)
 <!-- referenced-by:end -->

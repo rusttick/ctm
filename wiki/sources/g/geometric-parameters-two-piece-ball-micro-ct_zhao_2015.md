@@ -38,5 +38,6 @@ Zhao, J.; Hu, X.; Zou, J.; Hu, X. (2015). Geometric parameters estimation and ca
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

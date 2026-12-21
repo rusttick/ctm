@@ -39,5 +39,6 @@ Ametova, E.; Ferrucci, M.; Chilingaryan, S.; Dewulf, W. (2018). A computationall
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
+- [Reconstruction uncertainty and reproducibility](../../stages/reconstruction-uncertainty-and-reproducibility.md)
 <!-- referenced-by:end -->

@@ -36,3 +36,11 @@ A local-threshold segmentation for thin gaps: a mask is grown around a first est
 [Deng et al. 2016](../sources/i/iterative-local-thresholding-fracture_deng_2016.md)
 
 Main article: [Surface determination (stage I)](../stages/I-surface-determination.md)
+
+### Iterative reconstruction
+
+*Also: iterative reconstructions; iterative methods*
+
+A reconstruction that improves a volume step by step until its simulated projections agree with the measured ones within a tolerance, often with a regularisation term. [Sidky & Pan 2008](../sources/a/asd-pocs-circular-cone-beam-tv-minimisation_sidky_2008.md) [Pramanik et al. 2025](../sources/l/learned-iterative-reconstruction-industrial-cone-beam_pramanik_2025.md)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)

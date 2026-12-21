@@ -2,6 +2,23 @@
 
 # Glossary: B
 
+### Back-projection
+
+*Also: backprojection; back-projector; back-projects; back-projected*
+
+The operation that spreads each measured projection value back along its ray through the volume; it is the counterpart of forward projection. (general definition)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Bad pixel
+
+*Also: bad pixels; dead pixel; defective pixel; defective pixels; bad-pixel correction*
+
+A detector pixel whose response is faulty or missing.
+Bad-pixel correction is part of the detector calibration, with dark and gain correction, that one practice paper places before the original image is stored. [Sun 2014](../sources/r/raw-image-data-digital-radiography_sun_2014.md)
+
+Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
 ### Bayesian reconstruction
 
 *Also: posterior variance; posterior mean*
@@ -20,6 +37,14 @@ The reconstruction then shows streaks and cupping, and measured edges shift. [Gl
 
 Main article: [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
 
+### Beam stop array
+
+*Also: BSA; beam-stop array; beam hole array*
+
+Small absorbers placed in the beam so that scatter can be measured at sparse points behind them and interpolated in between. [Mason et al. 2018](../sources/p/polyenergetic-scatter-model-fusion-cbct_mason_2018.md)
+
+Main article: [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
+
 ### Beam-hardening correction
 
 *Also: BHC*
@@ -28,3 +53,37 @@ A correction for beam hardening, for example a polynomial applied to the data wi
 Too little or too much correction changes the edge offset of measured features. [Tan et al. 2014](../sources/b/beam-hardening-errors-ct-dimensional-simulation_tan_2014.md)
 
 Main article: [Volume artefact correction (stage E)](../stages/E-volume-artefact-correction.md)
+
+### Beam-hardening linearisation
+
+*Also: linearisation; linearization; BH linearisation; single-material linearisation*
+
+A correction that maps the measured attenuation of a polychromatic beam, which grows less than linearly with thickness, onto a straight line.
+Single-material, step-wedge multi-material and segmentation-based variants exist. [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md) [Cao 2019](../sources/b/beam-hardening-correction-algorithms-industrial-ct-thesis_cao_2019.md)
+
+Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### Beer-Lambert law
+
+*Also: Beer–Lambert law; Beer-Lambert; log transform; minus-log*
+
+The law that X-ray intensity falls exponentially with the attenuation along the path, so the logarithm of the normalised intensity gives the attenuation summed along the ray.
+For a polychromatic beam the relation between this value and thickness is not linear. [Ahmed & Song 2018](../sources/b/beam-hardening-correction-methods-review_ahmed_2018.md)
+
+Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### Bitwise reproducibility
+
+*Also: bit-wise reproducibility; bitwise-reproducible; bit-identical*
+
+Getting exactly the same bits in a result when the same computation runs on another platform.
+In iterative solvers, rounding and the order of parallel sums usually prevent it. [Mukunoki et al. 2021](../sources/c/cg-bitwise-reproducibility-cpu-gpu_mukunoki_2021.md)
+
+Main article: [Reconstruction uncertainty and reproducibility](../stages/reconstruction-uncertainty-and-reproducibility.md)
+
+### Bundle adjustment
+
+A calibration in which the geometry of every view and the 3D positions of the markers are optimised together, so that predicted marker images match measured ones.
+The marker positions need not be known precisely beforehand. [Ladikos & Wein 2012](../sources/g/geometric-calibration-bundle-adjustment-cbct_ladikos_2012.md)
+
+Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)

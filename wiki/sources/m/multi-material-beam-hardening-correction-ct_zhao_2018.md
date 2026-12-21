@@ -37,5 +37,5 @@ Zhao, W.; Li, D.; Niu, K.; Qin, W.; Peng, H.; Niu, T. (2018). Multi-materials be
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

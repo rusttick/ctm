@@ -29,5 +29,5 @@ GPU (OpenGL/GLSL) library that simulates X-ray attenuation images of triangle-me
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Scatter estimation and correction](../stages/scatter-estimation-and-correction.md)
 <!-- referenced-by:end -->

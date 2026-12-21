@@ -29,5 +29,6 @@ Python layer over ASTRA that represents acquisition and volume geometries as com
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)
+- [Reconstruction (stage D)](../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

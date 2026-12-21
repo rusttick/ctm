@@ -39,5 +39,7 @@ Ding, Q.; Long, Y.; Zhang, X.; Fessler, J.A. (2018). Statistical image reconstru
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: P](../../glossary/p.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

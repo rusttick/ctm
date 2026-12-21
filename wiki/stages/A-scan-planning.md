@@ -8,5 +8,5 @@ Not yet written.
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Projection correction (stage B)](B-projection-correction.md)
 <!-- referenced-by:end -->

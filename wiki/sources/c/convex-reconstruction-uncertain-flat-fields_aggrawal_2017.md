@@ -39,5 +39,8 @@ Aggrawal, H.O.; Andersen, M.S.; Rose, S.; Sidky, E.Y. (2017). A convex reconstru
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
+- [Glossary: T](../../glossary/t.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

@@ -38,5 +38,6 @@ Cao, W. (2019). Development of Beam Hardening Correction Algorithms for Industri
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: B](../../glossary/b.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

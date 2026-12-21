@@ -272,7 +272,7 @@ Run list (one at a time; `[x]` done, `[>]` running, `[ ]` to do):
 
 - [x] 1. Script, skeleton of stub pages, generated source and software pages, writing rules
 - [x] 2. Stages H, I (pilot; 5 pages, 48 glossary entries; script and rules adjusted from its feedback)
-- [ ] 3. Stages B, C, D
+- [x] 3. Stages B, C, D (6 pages, 61 glossary entries)
 - [ ] 4. Stages E, F
 - [ ] 5. Stages J, K
 - [ ] 6. Stages L, M
@@ -296,3 +296,9 @@ Collected for the audit and for the "about" pages; nothing in the record is chan
   - Two different "Jiménez 2017" papers: a walled Procedia Manufacturing paper named in `areas/T02/digest.md`, and an open Sensors paper that is a T01 entry.
   - Stage H at D4: `overviews/T12.md` § 2.2 gives a D4 cell for H; § 3.5 lists H (grid) as not applicable at D4.
   - `areas/T02/digest.md`: the Phase 0 leads "VUT 2016" and "KIT 2016" could not be identified.
+- Run 3 (stages B, C, D):
+  - `areas/T08/digest.md` cites "rossides_2022" as a P0-08 cross-reference, but no `sources.md` holds that key.
+  - The karimi_2022 entry defines magnification as source-to-centre over source-to-detector (0.7857), the inverse of the usual ratio.
+  - The elbakri_2002 entry describes the penalised weighted least-squares variant as "for pre-log data".
+  - `areas/T08/digest.md` names Lesaint 2017 although it is excluded; the wiki leaves it out.
+  - Wedekind: key says 2022, citation says 2023. de Oliveira 2014: abstract only.

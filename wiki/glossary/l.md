@@ -18,6 +18,14 @@ It shows where a surface may lie, cell by cell; it is not a length uncertainty. 
 
 Main article: [Uncertainty of the surface position](../stages/surface-position-uncertainty.md)
 
+### Limited-angle tomography
+
+*Also: limited angle; limited angles; limited angular range*
+
+A scan that covers only part of the full rotation, so some viewing directions are missing from the data. (general definition)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
 ### Local adaptive threshold
 
 *Also: locally adaptive threshold; local threshold; local adaptive thresholding*

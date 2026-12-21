@@ -38,5 +38,7 @@ Bussy, V. (2024). Integration of a priori data to optimise industrial X-ray tomo
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: F](../../glossary/f.md)
+- [Glossary: S](../../glossary/s.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

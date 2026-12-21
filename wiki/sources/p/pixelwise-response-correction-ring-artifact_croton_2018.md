@@ -38,5 +38,7 @@ Croton, L.C.P.; Ruben, G.; Morgan, K.S.; Paganin, D.M.; Kitchen, M.J. (2018). A 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Flat fields and ring correction](../../stages/flat-field-and-ring-correction.md)
+- [Glossary: F](../../glossary/f.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 <!-- referenced-by:end -->

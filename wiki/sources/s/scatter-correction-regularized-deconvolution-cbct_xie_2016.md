@@ -36,5 +36,6 @@ Xie, S.; Yan, R. (2016). Scattering correction based on regularization de-convol
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 <!-- referenced-by:end -->

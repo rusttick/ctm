@@ -38,5 +38,7 @@ Starman, J.; Tognina, C.; Partain, L.; Fahrig, R. (2012). A forward bias method 
 <!-- referenced-by:start -->
 ## Referenced by
 
+- [Glossary: D](../../glossary/d.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
 - [RTK](../../software/rtk.md)
 <!-- referenced-by:end -->

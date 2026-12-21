@@ -38,5 +38,5 @@ Senchukova, A.; Suuronen, J.; Heikkinen, J.; Roininen, L. (2022/2023). Geometry 
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 <!-- referenced-by:end -->

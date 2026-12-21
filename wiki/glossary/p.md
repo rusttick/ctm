@@ -11,6 +11,23 @@ A voxel that straddles an interface holds a mix of the grey values of the materi
 
 Main article: [Interpolation and sampling (stage H)](../stages/H-interpolation.md)
 
+### Penalised likelihood
+
+*Also: penalized likelihood; penalised weighted least squares; PWLS*
+
+A reconstruction cost made of the statistical likelihood of the measured counts plus a penalty that favours plausible images.
+A penalised weighted least-squares variant also exists. [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
+### Phantom
+
+*Also: phantoms; calibration phantom; test phantom; numerical phantom*
+
+A test object of known shape and material, physical or simulated, used to calibrate a system or to test a method. (general definition)
+
+Main article: [Reference objects and calibration artefacts](../topics/reference-objects/README.md)
+
 ### Phase contrast
 
 *Also: propagation-based phase contrast; in-line phase contrast; edge enhancement*
@@ -29,6 +46,31 @@ Single-distance methods need one projection per angle but assume a homogeneous o
 
 Main article: [Phase-contrast edge effects](../stages/phase-contrast-edge-effects.md)
 
+### Photon starvation
+
+*Also: photon-starved*
+
+Too few photons reaching the detector behind long paths through dense material, so raw readings can be zero or negative and the log transform fails. [Ding et al. 2018b](../sources/p/poisson-gaussian-statistical-ct-reconstruction_ding_2018.md)
+
+Main article: [X-ray physics and material limits](../topics/xray-physics-and-material-limits/README.md)
+
+### Photon-counting detector
+
+*Also: photon-counting detectors; energy-resolving detector; energy-resolving X-ray detectors; spectral detector*
+
+A detector that counts single photons and sorts them into energy bins, so one scan gives several energy channels. (general definition)
+Each channel needs its own flat field. [Bangsgaard et al. 2022](../sources/l/low-rank-flat-field-correction-spectral-ct_bangsgaard_2022.md) [Zhu et al. 2024](../sources/d/dual-domain-regularization-ring-artifact-ct_zhu_2024.md)
+
+Main article: [Flat fields and ring correction](../stages/flat-field-and-ring-correction.md)
+
+### Plug-and-play prior
+
+*Also: plug-and-play; CNN prior*
+
+An iterative reconstruction in which a trained artefact-reduction network serves as the prior, alternating with steps that keep the volume consistent with the data. [Pramanik et al. 2025](../sources/l/learned-iterative-reconstruction-industrial-cone-beam_pramanik_2025.md)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
 ### Point spread function
 
 *Also: PSF*
@@ -46,6 +88,24 @@ A method that fits a surface to points with normals as the zero level set of an 
 The stochastic variant treats that function as a Gaussian process and adds a variance field. [Sellán & Jacobson 2022](../sources/s/stochastic-poisson-surface-reconstruction_sellan_2022.md)
 
 Main article: [Surface representation (stage K)](../stages/K-surface-representation.md)
+
+### Poisson-Gaussian noise model
+
+*Also: Poisson–Gaussian noise model; mixed Poisson-Gaussian; Poisson–Gaussian noise; MPG*
+
+A model of detector readings as Poisson-distributed photon counts plus Gaussian electronic noise; it allows zero and negative readings.
+The electronic-noise level is an input. [Ding et al. 2018b](../sources/p/poisson-gaussian-statistical-ct-reconstruction_ding_2018.md) [Yosifov et al. 2026](../sources/p/physical-effects-dimensional-deviations-simulation_yosifov_2026.md)
+
+Main article: [Projection correction (stage B)](../stages/B-projection-correction.md)
+
+### Polyenergetic reconstruction
+
+*Also: polychromatic reconstruction; polyenergetic model; polychromatic model*
+
+A reconstruction whose forward model follows the energy spectrum of the beam, so beam hardening is modelled rather than corrected afterwards.
+It needs the spectrum and the attenuation curves of the materials, or estimates them. [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md) [Gu & Dogandžić 2015](../sources/p/polychromatic-reconstruction-mass-attenuation-spectrum_gu_2015.md)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
 
 ### Prewitt operator
 
@@ -73,3 +133,20 @@ In CT acceptance tests, the errors found when a calibrated sphere is measured: t
 The surface-determination threshold affects both. [Moroni & Petrò 2016](../sources/t/threshold-performance-verification-ct_moroni_2016.md)
 
 Main article: [CT standards and performance verification](../topics/ct-standards-and-verification/README.md)
+
+### Projection
+
+*Also: projections; radiograph; radiographs; projection image; X-ray projection*
+
+One X-ray image of the part taken at one rotation angle; a CT scan records hundreds or thousands of them. (general definition)
+
+Main article: [Raw projections (data level D0)](../data-levels/D0-raw-projections.md)
+
+### Projection matrix
+
+*Also: projection matrices; direct linear transform; DLT*
+
+A 3×4 matrix that maps a 3D point to its position on the detector for one view; it fixes source and detector pose only up to an overall scale. [Graetz (Dittmann) 2021](../sources/c/cone-beam-autocalibration-vector-geometry_graetz_2021.md)
+The direct linear transform estimates it from marker images. [Ladikos & Wein 2012](../sources/g/geometric-calibration-bundle-adjustment-cbct_ladikos_2012.md)
+
+Main article: [Geometry calibration (stage C)](../stages/C-geometry-calibration.md)

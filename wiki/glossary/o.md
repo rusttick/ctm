@@ -2,6 +2,15 @@
 
 # Glossary: O
 
+### Ordered subsets
+
+*Also: OS; ordered-subsets*
+
+A way to speed up iterative reconstruction by updating the volume from one subset of the projections at a time; how the subsets are chosen is a setting.
+[Yue et al. 2025](../sources/o/os-sart-limited-projections-xct-geometric-measurement_yue_2025.md) [Elbakri & Fessler 2002](../sources/p/polyenergetic-statistical-reconstruction_elbakri_2002.md)
+
+Main article: [Reconstruction (stage D)](../stages/D-reconstruction.md)
+
 ### Otsu method
 
 *Also: Otsu threshold; Otsu*

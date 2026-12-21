@@ -39,4 +39,6 @@ Jørgensen, J.S.; Ametova, E.; Burca, G.; Fardell, G.; Papoutsellis, E.; Pasca, 
 ## Referenced by
 
 - [CIL](../../software/cil.md)
+- [Glossary: C](../../glossary/c.md)
+- [Reconstruction (stage D)](../../stages/D-reconstruction.md)
 <!-- referenced-by:end -->

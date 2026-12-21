@@ -39,5 +39,7 @@ Sun, J.; Duan, J.; Li, G.; Jiang, X.; Zhao, X. (2025). A comprehensive scatter c
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Glossary: S](../../glossary/s.md)
+- [Projection correction (stage B)](../../stages/B-projection-correction.md)
+- [Scatter estimation and correction](../../stages/scatter-estimation-and-correction.md)
 <!-- referenced-by:end -->

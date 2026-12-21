@@ -42,5 +42,5 @@ Kajima, M.; Fujimoto, H.; Watanabe, T.; Abe, M.; Takatsuji, T. (2014). 画像測
 <!-- referenced-by:start -->
 ## Referenced by
 
-No wiki page links here yet.
+- [Geometry calibration (stage C)](../../stages/C-geometry-calibration.md)
 <!-- referenced-by:end -->
